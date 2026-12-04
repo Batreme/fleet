@@ -17,6 +17,7 @@ Logs of past projects, refactors, and investigations—capturing the intended go
 - [2026-11-14-custom-city-streetwear-embroidery](ventures/2026-11-14-custom-city-streetwear-embroidery.md) — Dark heavyweight industrial streetwear e-commerce platform with interactive 2D live embroidery simulator, 3D puff relief preview, Tech Pack generator, and BLIK checkout.
 - [2026-11-15-ui-prompt-designer-and-claude-loop](ventures/2026-11-15-ui-prompt-designer-and-claude-loop.md) — UI Prompt Designer skill ([ui-prompt-designer](../skills/ui-prompt-designer/SKILL.md)), Anthropic `claude-loop` verification workflow ([claude-loop](../skills/claude-loop/SKILL.md)), Batch 1 zero-shot UI Prompt Blueprints (`prompt-blueprint.md`) with full-page desktop/mobile captures, and [UI_EVALS_DASHBOARD](UI_EVALS_DASHBOARD.md).
 - [2026-11-23-full-behavioral-journey-webp](ventures/2026-11-23-full-behavioral-journey-webp.md) — Full top-to-bottom `behavioral_journey_v2` crawl & WebP (`q=82`) migration across all 575 targets (`435/435` live at `25.0/25.0`, `0` legacy PNGs, `140/140` blocked C15-clean, labeled desktop/mobile journey filmstrips, interactive UI probes, multi-page subpage crawls, and enriched Sections 5–8 blueprints).
+- [2026-12-04-ui-prompt-composer](ventures/2026-12-04-ui-prompt-composer.md) — Grounded UI Prompt Composer (`reverse-harness index-prompts` / `compose` + `skills/ui-prompt-composer`), hybrid SQLite + `sqlite-vec` retrieval over all 435 live `behavioral_journey_v2` blueprints, deterministic prompt quality validator, and benchmark verification.
 
 ---
 
@@ -31,6 +32,7 @@ Logs of past projects, refactors, and investigations—capturing the intended go
 Reusable autonomous agent skills:
 
 - [ui-prompt-designer](../skills/ui-prompt-designer/SKILL.md) — Reverse-engineers web properties, design tokens, DOM hierarchies, and visual assets into actionable, production-grade AI prompt blueprints.
+- [ui-prompt-composer](../skills/ui-prompt-composer/SKILL.md) — Synthesizes high-craft, zero-AI-slop Master UI Generation Prompts from any natural-language brief by retrieving and harmonizing verified live `behavioral_journey_v2` blueprints, WebP filmstrips, and playbooks.
 - [claude-loop](../skills/claude-loop/SKILL.md) — Anthropic Claude-powered review loop for autonomous multi-round rubrics verification.
 - [leaving-pr-comments](../skills/leaving-pr-comments/SKILL.md) — High-craft PR review feedback and merge guardrails.
 - [takeover](../skills/takeover/SKILL.md) — Takeover existing branches, pull requests, and agent thread workflows.
