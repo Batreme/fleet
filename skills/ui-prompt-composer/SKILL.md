@@ -28,14 +28,15 @@ Optional flags:
 - `--out <path.md>` — save the full Markdown report (provenance table + copy-paste fenced prompt).
 - `--json` — return structured JSON (`intent`, `references`, `playbooks`, `fenced_prompt`, `validation`).
 
-### 3. Visually Inspect & Refine (High-Craft Pass)
-1. Inspect the **matched live references** returned in the provenance table (`wiki/targets/<slug>/assets/desktop-journey.webp`, `mobile-journey.webp`, and `prompt-blueprint.md`).
-2. Read the matched **playbook(s)** in `wiki/playbooks/` when domain-specific structural patterns apply.
-3. Verify the deterministic **validation gate** passed (`validation.ok == True`):
-   - **Polarity lock**: Light requests strictly filter for light canvases (`luma >= 110`); dark requests strictly filter for dark canvases (`luma < 110`).
+### 3. Visually Inspect, Attach WebPs & Refine (High-Craft Pass)
+1. Inspect the **matched live references** returned in the provenance table (paths are relative to the `fleet/` repository root: `wiki/targets/<slug>/assets/desktop-journey.webp`, `mobile-journey.webp`, and `prompt-blueprint.md`).
+2. When handing the composed prompt to a multimodal coding/UI model, **attach the primary reference's `desktop-journey.webp` and `mobile-journey.webp`** alongside the prompt so visual composition and scroll rhythm are directly grounded.
+3. Read the matched **playbook(s)** in `wiki/playbooks/` when domain-specific structural patterns apply.
+4. Verify the deterministic **validation gate** passed (`validation.ok == True`):
+   - **Polarity & WCAG 2.1 contrast lock**: Light requests strictly filter for light canvases (`luma >= 110`); dark requests strictly filter for dark canvases (`luma < 110`); `--ink-primary` and `--ink-muted` enforce `>= 4.5:1` contrast and `--focus-ring` enforces `>= 3.0:1`.
    - **Zero brand/domain leakage**: No third-party reference brand names, domains, or slugs appear inside the fenced Master Generation Prompt.
-   - **Zero AI slop**: No generic clichés (*"modern clean interface"*, *"vibrant gradient"*, *"Lorem ipsum"*), and every token (`:root`), harmonized surface/hairline neutral, normalized type scale, ease-out reveal curve, container width, scroll chapter, kebab-case hover diff, and vertical-matched Desktop (`1440px`) + Mobile (`390px`) wireframe is concrete and self-consistent.
-4. Tailor the brand name, copy direction, and domain-specific sections to the user's exact request without breaking the harmonized `:root` token contract or scroll/motion physics.
+   - **Zero AI slop**: No generic clichés, valid ascending CSS `:root` radii (`--radius-sm <= --radius-md`), container `<= 1440px`, open-source fallback font stacks, ease-out reveal curves, and non-truncated per-vertical Desktop (`1440px`) + Mobile (`390px`) wireframes.
+5. Tailor the brand name, copy direction, and domain-specific sections to the user's exact request without breaking the harmonized `:root` token contract or scroll/motion physics.
 
 ---
 
