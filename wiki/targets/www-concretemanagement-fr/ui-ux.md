@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-concretemanagement-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -37,8 +37,8 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#141416` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#222222` | `.w-slider-nav-invert > div.w-ac... { background-color: #222222 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Elevated Surface / Card Substrate** | `#272729` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#97968d` | live computed `a` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--_colors---kaki--base`)** | `#dcd9c8` | `var(--_colors---kaki--base)` in `:root` |
@@ -77,8 +77,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.hero> — `L’immobilier, pensé pour vous`)**:
    - Landmark `<section class="hero">` presenting display lead `L’immobilier, pensé pour vous` and copy excerpt *"Demander une estimation"* over `#141416` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.presentation> — `Concrete est une structure de gest`)**:
-   - Landmark `<section class="presentation u-section">` rendering section `Concrete est une structure de gestion patrimonial...` with copy *"Gestion moyenne durée"*, asset references (`cdn.prod.website-files.com`, `concrete-3b73a4.webflow.shared.4d...`, `69809783d135718ad587d127_favicon.png`, `69809785d587f5575f03e822_favicon-...`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="presentation u-section">` rendering section `Concrete est une structure de gestion patrimonial...` with copy *"Gestion moyenne durée"*, asset references (`cdn.prod.website-files.com`, `concrete-3b73a4.webflow.shared.4d...`, `6966b775df972f14cbe2922c_sejour.avif`, `6966dd1e2ebbe8ba350e409e_sejour-2...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.stacking> — `Votre patrimoine, notre expertise`)**:
-   - Landmark `<section class="stacking u-section">` framing `Votre patrimoine, notre expertise` and `Gestion moyenne durée` (*"Gestion courte durée"*) with `#222222` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<section class="stacking u-section">` framing `Votre patrimoine, notre expertise` and `Gestion moyenne durée` (*"Gestion courte durée"*) with `#272729` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.portail-btn> — `https://www.concretemanagement.fr/`)**:
    - Landmark `<footer class="portail-btn">` anchoring `Concrete.` footer links (`Paris · Lausanne · Propriétaires + · Locataires + · À propos`), copy *"Trouver un appartement"*, and `#3898ec` structural dividers.

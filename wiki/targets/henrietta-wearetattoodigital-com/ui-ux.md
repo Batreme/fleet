@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: henrietta-wearetattoodigital-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `henrietta-wearetattoodigital-com` (**Henrietta Said : Scandalously Spicy**)
 - **Production URL**: [https://henrietta.wearetattoodigital.com/](https://henrietta.wearetattoodigital.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#ffa500`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#333333`)
 - **Summary**: It’s hard to contain this kind of spiciness. That’s why we’re bringing our scandalously spicy selves to the mainstream with bold wing-fla...
 - **Total Clean CSS Variables Extracted**: `21` (curated live-grounded set below)
 
@@ -35,10 +35,10 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#e3a898` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#333333` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | live computed `nav` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffa500` | `.button-v-1.buffalo { color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Interactive Accent / Highlight** | `#333333` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#333333` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 | **Variable Token (`--kimchi-red`)** | `#d32929` | `var(--kimchi-red)` in `:root` |
 | **Variable Token (`--light-grey`)** | `#eae6e3` | `var(--light-grey)` in `:root` |
@@ -79,10 +79,10 @@ http_status: 200
 1. **Brand Header & Navigation Bar (<nav.our-products-list> — `henrietta-wearetattoodigital-com`)**:
    - Landmark `<nav class="our-products-list w-dropdown-list">` (`1440px`) hosting `Henrietta Said : Scandalously Spicy` navigation (`ancho kimchi · original buffalo · lemon pepper`), DOM attributes (`data-wf-domain="henrietta.wearetattoo..."`, `data-wf-page="69fc9bd508ea045856fc2e42"`, `data-wf-site="69fc9bd208ea045856fc2c0a"`, `data-preloader-counter`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<div.preloader> — `KIMCHI`)**:
-   - Landmark `<div class="preloader">` presenting display lead `KIMCHI` and copy excerpt *"Jumbo roasted peanuts with a fusion of flavorfully fun ancho kimc"* over `#e3a898` canvas and `#333333` ink.
-3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Jumbo roasted peanuts with a fusio`)**:
-   - Landmark `<div class="preloader">` rendering section `Jumbo roasted peanuts with a fusion of flavorful` with copy *"Jumbo roasted peanuts with bodaciously bold Nashville hot Chicken"*, asset references (`cdn.prod.website-files.com`, `henrietta-said.webflow.shared.afe...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
-4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `Jumbo roasted peanuts with bodacio`)**:
-   - Landmark `<div class="preloader">` framing `Jumbo roasted peanuts with bodaciously bold Nash` and `Jumbo roasted peanuts with totally twangy buffal` (*"Jumbo roasted peanuts with totally twangy buffalo vinegar seasoni"*) with `#dddddd` surface cards, `#ffa500` accents, and `summary { display: block; }`.
+   - Landmark `<div class="preloader">` presenting display lead `KIMCHI` and copy excerpt *"It’s hard to contain this kind of spiciness. That’s why we’re bri"* over `#e3a898` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Henrietta Said : Scandalously Sp P`)**:
+   - Landmark `<div class="preloader">` rendering section `Henrietta Said : Scandalously Sp Primary Showcase` with copy *"KIMCHI"*, asset references (`cdn.prod.website-files.com`, `henrietta-said.webflow.shared.afe...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
+4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `henrietta-wearetattoodigital-com I`)**:
+   - Landmark `<div class="preloader">` framing `henrietta-wearetattoodigital-com Interactive Matrix` and `henrietta-wearetattoodigital-com Archive & Directory` (*"Henrietta Said : Scandalously Sp Primary Showcase"*) with `#dddddd` surface cards, `#333333` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.w-mod-ix3> — `https://henrietta.wearetattoodigital.com/`)**:
-   - Landmark `<footer class="w-mod-ix3">` anchoring `Henrietta Said : Scandalously Sp` footer links (`ancho kimchi · original buffalo · lemon pepper`), copy *"Jumbo roasted peanuts with primarily primo lemon pepper seas"*, and `#e2e2e2` structural dividers.
+   - Landmark `<footer class="w-mod-ix3">` anchoring `Henrietta Said : Scandalously Sp` footer links (`ancho kimchi · original buffalo · lemon pepper`), copy *"henrietta-wearetattoodigital-com Interactive Matrix"*, and `#e2e2e2` structural dividers.

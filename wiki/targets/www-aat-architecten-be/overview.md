@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-aat-architecten-be"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://www.aat-architecten.be/"
 final_url: "https://www.aat-architecten.be/"
 status: analyzed

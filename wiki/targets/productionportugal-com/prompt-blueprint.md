@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: productionportugal-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "productionportugal-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`)"
 ---
 
 # UI Design System & Master Generation Blueprint: productionportugal-com
@@ -30,8 +30,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Production Portugal: Your trusted film production company in Portugal an...** (`https://productionportugal.com/`). Dive into cinematic excellence with expert location scouting. Explore possibilities with Production Portugal - Your Trusted film producti...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff0063` accents.
   - **Grounded Typographic Hierarchy**: Uses `Neue Haas Grotesk Display Pro` across display (`Production Portugal: Your trusted fi`) and body copy.
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ff0080` | `var(--base-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#ff0063` | `var(--_colours---brand)` in `:root` |
-| **Secondary / Muted Copy** | `#7f7f7f` | `.switcher__button { color: #7f7f7f }` |
+| **Secondary / Muted Copy** | `#808080` | `.current-project-text-grey { color: grey }` (`#808080`) |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--_colours---color--grey--grey-100`)** | `#6b6d79` | `var(--_colours---color--grey--grey-100)` in `:root` |
 | **Variable Token (`--home__about__links-edge`)** | `#ff1972` | `var(--home__about__links-edge)` in `:root` |
@@ -101,7 +101,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: rule `h1` (`font-size: 2em`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 96px`, `line-height: 1.08`, `font-weight: 700`); rule `h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 96px`, `line-height: 81.6px`, `font-weight: 700`, `letter-spacing: -2.88px`); rule `h2` (`font-size: 32px`, `line-height: 36px`).
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 11.52px`, `font-weight: 700`, `letter-spacing: -0.36px`); rule `body` (`font-size: 14px`, `line-height: 20px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 11.52px`, `font-weight: 700`, `letter-spacing: -0.36px`); rule `small` (`font-size: 80%`).
@@ -114,11 +114,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.16,1,0.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `productionportugal-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `productionportugal-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `productionportugal-com` stylesheet.
+- **Selector `.client-popup`**: `transition: opacity .3s ease-in-out` extracted from `productionportugal-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.home__about>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7800px`, deepest scrollY reached `6900px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -177,9 +177,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 2. **Hero Stage & Focal Lead (<section.home__hero> — `Production Portugal: Your trusted `)**:
    - Landmark `<section class="home__hero">` presenting display lead `Production Portugal: Your trusted film productio` and copy excerpt *"At PSP Production, every project is guided by senior executive pr"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.home__about> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.home__brands> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `summary { display: block; }`.
+   - Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://productionportugal.com/`)**:
    - Landmark `<footer class="footer">` anchoring `Production Portugal: Your truste` footer links (`[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`), copy *"Volkswagen Abt E-Line"*, and `#3898ec` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,7 +207,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `productionportugal-com` (**Production Portugal: Your trusted film production company in Portugal an...** — `https://productionportugal.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`).
 - **Identity & Domain Context**: Dive into cinematic excellence with expert location scouting. Explore possibilities with Production Portugal - Your Trusted film producti...
 - **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ff0063`.
 - **Site-Specific Differentiators**:
@@ -244,7 +244,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ff0080` — grounded in `var(--base-bg)` in `:root`
 - **Interactive Accent / Highlight**: `#ff0063` — grounded in `var(--_colours---brand)` in `:root`
-- **Secondary / Muted Copy**: `#7f7f7f` — grounded in `.switcher__button { color: #7f7f7f }`
+- **Secondary / Muted Copy**: `#808080` — grounded in `.current-project-text-grey { color: grey }` (`#808080`)
 - **Structural Hairline Border**: `#3898ec` — grounded in `.w-select:focus { border-color: #3898ec }`
 - **Variable Token (`--_colours---color--grey--grey-100`)**: `#6b6d79` — grounded in `var(--_colours---color--grey--grey-100)` in `:root`
 - **Variable Token (`--home__about__links-edge`)**: `#ff1972` — grounded in `var(--home__about__links-edge)` in `:root`
@@ -266,7 +266,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Neue Haas Grotesk Display Pro`
 - **Body Font Stack**: `Neue Haas Grotesk Display Pro`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: rule `h1` (`font-size: 2em`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 96px`, `line-height: 1.08`, `font-weight: 700`); rule `h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 96px`, `line-height: 81.6px`, `font-weight: 700`, `letter-spacing: -2.88px`); rule `h2` (`font-size: 32px`, `line-height: 36px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 11.52px`, `font-weight: 700`, `letter-spacing: -0.36px`); rule `body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 11.52px`, `font-weight: 700`, `letter-spacing: -0.36px`); rule `small` (`font-size: 80%`)
@@ -275,19 +275,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `productionportugal-com` (`Production Portugal: Your trusted film production company in Portugal an...`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `productionportugal-com`)**:
    - DOM & Selectors: Landmark `<header class="header">` (`1440x55px`) hosting `Production Portugal: Your trusted fi` navigation (`[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`), DOM attributes (`data-wf-domain="productionportugal.com"`, `data-wf-page="69f205b2a0439779a1d74754"`, `data-wf-site="69f205b0a0439779a1d746f7"`, `data-home-intro-title="Minute Maid"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `productionportugal-com`)` (`productionportugal-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.16,1,0.3,1)` transitions and links `[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — productionportugal-com)** (`productionportugal-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.16,1,0.3,1)` transitions and links `[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`.
 2. **Hero Stage & Focal Lead (<section.home__hero> — `Production Portugal: Your trusted `)**:
    - DOM & Selectors: Landmark `<section class="home__hero">` presenting display lead `Production Portugal: Your trusted film productio` and copy excerpt *"At PSP Production, every project is guided by senior executive pr"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Production Portugal: Your trusted film productio`.
 3. **Primary Showcase & Content Grid (<section.home__about> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home__about> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home__about> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home__brands> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home__brands> — `Technical Architecture & Narrative`)` uses `3px`, `100%`, `50%`, `2px` radii, `#ff0063` highlights, and assets (cdn.prod.website-files.com, psp-6eb01f.webflow.shared.c80d7d9..., 6a68884496439a79375f31d1_PSP-Logo...).
+   - DOM & Selectors: Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home__brands> — Technical Architecture & Narrative)** uses `3px`, `100%`, `50%`, `2px` radii, `#ff0063` highlights, and assets (cdn.prod.website-files.com, psp-6eb01f.webflow.shared.c80d7d9..., 6a68884496439a79375f31d1_PSP-Logo...).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://productionportugal.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Production Portugal: Your truste` footer links (`[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`), copy *"Volkswagen Abt E-Line"*, and `#3898ec` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://productionportugal.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="productionportugal.com", data-wf-page="69f205b2a0439779a1d74754", data-wf-site="69f205b0a0439779a1d746f7").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://productionportugal.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="productionportugal.com", data-wf-page="69f205b2a0439779a1d74754", data-wf-site="69f205b0a0439779a1d746f7").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"At PSP Production, every project is guided by senior executive producers with deca..."*
@@ -299,20 +299,22 @@ Scaffold `productionportugal-com` (`Production Portugal: Your trusted film produ
 - **Primary Easing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.16,1,0.3,1)`
 - **Extracted Stylesheet Rules (`productionportugal-com`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `productionportugal-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `productionportugal-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `productionportugal-com` stylesheet.
+- **Selector `.client-popup`**: `transition: opacity .3s ease-in-out` extracted from `productionportugal-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.home__about>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7800px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 12% (12%) -> ®WE’RE A LEADING PREMIUM FU... (25%) -> ®WE’RE A LEADING PREMIUM FU... (49%) -> ®WE’RE A LEADING PREMIUM FU... (62%) -> ®WE’RE A LEADING PREMIUM FU... (86%) -> ®WE’RE A LEADING PREMIUM FU... (99%) -> ®WE’RE A LEADING PREMIUM FU... (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, direct), `/about-us` (about, direct), `/long-format` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`productionportugal-com`)**: Orchestrate `<section.home__hero>` (`Production Portugal: Your trusted...`, `96.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`productionportugal-com`)**: Implement `native` progression up to `7800px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`productionportugal-com`)**: Hero (0%) -> Section @ 12% (12%) -> ®WE’RE A LEADING PREMIUM FU... (25%) -> ®WE’RE A LEADING PREMIUM FU... (49%) -> ®WE’RE A LEADING PREMIUM FU... (62%) -> ®WE’RE A LEADING PREMIUM FU... (86%) -> ®WE’RE A LEADING PREMIUM FU... (99%) -> ®WE’RE A LEADING PREMIUM FU... (100%).
+- **Hover & State Micro-Physics (`productionportugal-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home__hero>` and `<section.home__about>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`productionportugal-com`)**: Scaffold internal routes `/work` (listing, direct), `/about-us` (about, direct), `/long-format` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `productionportugal-com`.

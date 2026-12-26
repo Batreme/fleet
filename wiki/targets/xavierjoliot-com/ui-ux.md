@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: xavierjoliot-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Space Mono`
 - **Body Font Stack**: `Space Mono`
 - **Monospace / Technical Font Stack**: `Space Mono`
-- **Hero Display (`H1`)**: observed font-size ladder: `15px`, `14.5px`, `13px`, `12px`, `1em`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 41px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: rule `h2` (`font-size: 22px`)
 - **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `p` (`font-size: 13.5px`, `line-height: 1.65`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 13px`, `line-height: 13px`, `font-weight: 600`, `letter-spacing: 1.82px`); CSS variables `--default-mono-font-family: var(--font-mono)`; rule `small` (`letter-spacing: .16em`, `font-weight: 500`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 13px`, `line-height: 13px`, `font-weight: 600`, `letter-spacing: 1.82px`); CSS variables `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -78,12 +78,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.top> — `xavierjoliot-com`)**:
-   - Landmark `<header class="top">` (`1420x36px`) hosting `Xavier Joliot · Développeur Créatif` navigation (`FR · EN`), DOM attributes (`data-precedence="next"`, `data-label="Connexion"`, `data-n="1"`, `data-n="2"`), and stylesheet rule `nded_fdf5727d-module__3a_gmq__cla... { font-family:Unbounded,Unbounded Fallback;font-style:normal }`.
+   - Landmark `<header class="top">` (`1420x36px`) hosting `Xavier Joliot · Développeur Créatif` navigation (`FR · EN`), DOM attributes (`data-n="1"`, `data-n="2"`, `data-n="3"`, `data-n="4"`), and stylesheet rule `.vt323_5f314158-module__Uq9pwa__c... { font-family:VT323,VT323 Fallback;font-style:normal;font-weight:400 }`.
 2. **Hero Stage & Focal Lead (<section.screen> — `Xavier Joliot · Développeur Créati`)**:
    - Landmark `<section class="screen">` presenting display lead `Xavier Joliot · Développeur Créatif` and copy excerpt *"Je pense la marque, je conçois l'interface, je développe le produ"* over `#1c1730` canvas and `#f4ead9` ink.
 3. **Primary Showcase & Content Grid (<section.screen:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="screen">` rendering section `Featured Work & Interactive Showcase` with copy *"3615 Développeur créatif"*, asset references (`0c8c4ded07fff55c-s.p.5c4452a7.woff2`, `1ccf8ef962b3f693-s.p.1edb596a.woff2`, `374a88ea0960b3d4-s.p.eb0a589c.woff2`, `8d05cfa5faa8406c-s.p.4adea45d.woff2`), and grid rule `unded_fdf5727d-module__3a_gmq__va... { --font-unbounded:"Unbounded","Unbounded Fallback" }`.
+   - Landmark `<section class="screen">` rendering section `Featured Work & Interactive Showcase` with copy *"3615 Développeur créatif"*, asset references (`0c8c4ded07fff55c-s.p.5c4452a7.woff2`, `1ccf8ef962b3f693-s.p.1edb596a.woff2`, `374a88ea0960b3d4-s.p.eb0a589c.woff2`, `8d05cfa5faa8406c-s.p.4adea45d.woff2`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.screen:nth(3)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="screen">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"© 2026 Xavier Joliot"*) with `#0b0907` surface cards, `#ffd23f` accents, and `etch_f484a735-module__S-MHga__cla... { font-family:Chakra Petch,Chakra Petch Fallback;font-style:normal }`.
+   - Landmark `<section class="screen">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"© 2026 Xavier Joliot"*) with `#0b0907` surface cards, `#ffd23f` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.sp> — `https://xavierjoliot.com`)**:
    - Landmark `<footer class="sp">` anchoring `Xavier Joliot · Développeur Créa` footer links (`FR · EN`), copy *"Développement · Branding · UI/UX · Stratégie"*, and `#3a2f5e` structural dividers.

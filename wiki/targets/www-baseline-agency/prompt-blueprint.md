@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-baseline-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-baseline-agency"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-baseline-agency
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Baseline · Brand identity systems, designed and built** (`https://www.baseline.agency/`). Brand identity studio in Cluj-Napoca led by Victor Deaconu. Positioning, identity, rules and guidelines in 3 to 4 weeks, for brands that...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`You got here with your brand working`) and body copy, paired with `IBM Plex Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2vw`, padding `.1875rem`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2vw`, padding `.1875rem`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9350px` / doc `17185px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.1875rem` lateral canvas padding with `2vw` grid gap.
-- **Border Radius Scale**: `.25rem`, `.35625rem`, `.375rem`, `.9375rem`.
+- **Border Radius Scale**: `0.25rem`, `0.356rem`, `0.375rem`, `0.938rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2vw`).
@@ -61,10 +61,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#d0d0d0` | `:focus { background-color: #d0d0d0 }` |
-| **Interactive Accent / Highlight** | `#000000` | `.S6Hkya_link:hover { color: #000000 }` |
-| **Secondary / Muted Copy** | `#0d0d0d` | `:focus-visible { color: #0d0d0d }` |
-| **Structural Hairline Border** | `#cecece` | `25 { border-color: #cecece }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of live computed `body` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#000000` | `.border-black { border-color: #000000 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,7 +99,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 46.5333px`, `line-height: 44.2067px`, `font-weight: 700`, `letter-spacing: -1.396px`); CSS variables `--t-display: clamp(calc(34*1px),calc(30.1*1px) + 1.04vw,calc(48.07*1px))`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 53.48px`, `line-height: 53.48px`, `font-weight: 600`, `letter-spacing: -1.6044px`).
 - **Body Copy**: live computed `body` (`font-size: 15.28px`, `line-height: 22.92px`, `font-weight: 400`); CSS variables `--t-body: clamp(calc(16*1px),calc(15.45*1px) + .148vw,calc(18*1px))`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15.28px`, `line-height: 18.145px`, `font-weight: 700`, `letter-spacing: -0.6112px`); CSS variables `--t-label: calc(14*1px)`, `--default-mono-font-family: var(--font-mono)`, `--about-small: clamp(calc(11 * 1px), .88vw, calc(24 * 1px))`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15.28px`, `line-height: 18.145px`, `font-weight: 700`, `letter-spacing: -0.6112px`); CSS variables `--t-label: calc(14*1px)`, `--default-mono-font-family: var(--font-mono)`, `--about-small: clamp(calc(11 * 1px), .88vw, calc(24 * 1px))`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-baseline-agency` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-baseline-agency` stylesheet.
-- **Selector `opacity\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-baseline-agency` stylesheet.
+- **Selector `.LW-vgW_cta`**: `transition: opacity .3s,visibility 0s linear .3s` extracted from `www-baseline-agency` stylesheet.
+- **Selector `.LW-vgW_dim`**: `transition: opacity 0s linear .3s` extracted from `www-baseline-agency` stylesheet.
+- **Selector `.LW-vgW_line>span`**: `transition: transform 0s linear .3s` extracted from `www-baseline-agency` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.relative>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17185px`, deepest scrollY reached `9350px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -167,15 +167,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `www-baseline-agency`)**:
-   - Landmark `<header class="lenis">` (`1440px`) hosting `Baseline · Brand identity systems, d` navigation (`About > A b o u t`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.LINzvG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Landmark `<header class="lenis">` (`1440px`) hosting `Baseline · Brand identity systems, d` navigation (`About > A b o u t`), DOM attributes (`data-track-location="header"`, `data-char`, `data-bar="true"`, `data-bar="true"`), and stylesheet rule `.LINzvG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.hero-drift> — `You got here with your brand worki`)**:
    - Landmark `<section class="hero-drift relative">` presenting display lead `You got here with your brand working against you....` and copy excerpt *"You've grown this far despite the brand and website built when yo"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.relative> — `You've grown this far despite the `)**:
-   - Landmark `<section class="relative text-white">` rendering section `You've grown this far despite the brand and webs` with copy *"Baseline B a s e l i n e Studio S t u d i o"*, asset references (`41q-9hyqnol8s.css`, `11vyltt-w7ouz.css`, `027ldshog-_ys.css`, `3ya-20k_dn7en.js`), and grid rule `.LINzvG_variable { --font-inter:"Inter", "Inter Fallback" }`.
+   - Landmark `<section class="relative text-white">` rendering section `You've grown this far despite the brand and webs` with copy *"Baseline B a s e l i n e Studio S t u d i o"*, asset references (`41q-9hyqnol8s.css`, `11vyltt-w7ouz.css`, `027ldshog-_ys.css`, `manifest.webmanifest`), and grid rule `.PJ4aQa_className { font-family:Inter Tight,Inter Tight Fallback;font-style:normal;font-weig... }`.
 4. **Interactive Detail & Feature Matrix (<article.flex> — `Baseline B a s e l i n e Studio S `)**:
-   - Landmark `<article class="flex flex-col">` framing `Baseline B a s e l i n e Studio S t u d i o` and `Baseline B a s e l i n e` (*"Baseline B a s e l i n e"*) with `#d0d0d0` surface cards, `#000000` accents, and `.PJ4aQa_className { font-family:Inter Tight,Inter Tight Fallback;font-style:normal;font-weig... }`.
+   - Landmark `<article class="flex flex-col">` framing `Baseline B a s e l i n e Studio S t u d i o` and `Baseline B a s e l i n e` (*"Baseline B a s e l i n e"*) with `#f2f2f2` surface cards, `#000000` accents, and `.F7FJha_className { font-family:Hedvig Letters Serif,Hedvig Letters Serif Fallback;font-styl... }`.
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://www.baseline.agency/`)**:
-   - Landmark `<footer class="relative w-full">` anchoring `Baseline · Brand identity system` footer links (`About > A b o u t`), copy *"Studio S t u d i o"*, and `#cecece` structural dividers.
+   - Landmark `<footer class="relative w-full">` anchoring `Baseline · Brand identity system` footer links (`About > A b o u t`), copy *"Studio S t u d i o"*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `You got here with your brand working against you....` · sticky/fixed elements: `5`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Section @ 5%` · sticky/fixed elements: `5`
@@ -201,13 +201,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-baseline-agency` (**Baseline · Brand identity systems, designed and built** — `https://www.baseline.agency/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`).
 - **Identity & Domain Context**: Brand identity studio in Cluj-Napoca led by Victor Deaconu. Positioning, identity, rules and guidelines in 3 to 4 weeks, for brands that...
 - **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`You got here with your brand working`) and body copy, paired with `IBM Plex Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2vw`, padding `.1875rem`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2vw`, padding `.1875rem`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-baseline-agency` in your global stylesheet:
@@ -236,10 +236,10 @@ Declare and consume these exact custom properties extracted from `www-baseline-a
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#d0d0d0` — grounded in `:focus { background-color: #d0d0d0 }`
-- **Interactive Accent / Highlight**: `#000000` — grounded in `.S6Hkya_link:hover { color: #000000 }`
-- **Secondary / Muted Copy**: `#0d0d0d` — grounded in `:focus-visible { color: #0d0d0d }`
-- **Structural Hairline Border**: `#cecece` — grounded in `25 { border-color: #cecece }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of live computed `body` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#000000` — grounded in `.border-black { border-color: #000000 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -249,7 +249,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2vw`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.1875rem` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `.25rem`, `.35625rem`, `.375rem`, `.9375rem`
+- **Corner Radii**: `0.25rem`, `0.356rem`, `0.375rem`, `0.938rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter`
@@ -258,25 +258,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 46.5333px`, `line-height: 44.2067px`, `font-weight: 700`, `letter-spacing: -1.396px`); CSS variables `--t-display: clamp(calc(34*1px),calc(30.1*1px) + 1.04vw,calc(48.07*1px))`
 - **H2 Section Rule**: live computed `h2` (`font-size: 53.48px`, `line-height: 53.48px`, `font-weight: 600`, `letter-spacing: -1.6044px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 15.28px`, `line-height: 22.92px`, `font-weight: 400`); CSS variables `--t-body: clamp(calc(16*1px),calc(15.45*1px) + .148vw,calc(18*1px))`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15.28px`, `line-height: 18.145px`, `font-weight: 700`, `letter-spacing: -0.6112px`); CSS variables `--t-label: calc(14*1px)`, `--default-mono-font-family: var(--font-mono)`, `--about-small: clamp(calc(11 * 1px), .88vw, calc(24 * 1px))`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15.28px`, `line-height: 18.145px`, `font-weight: 700`, `letter-spacing: -0.6112px`); CSS variables `--t-label: calc(14*1px)`, `--default-mono-font-family: var(--font-mono)`, `--about-small: clamp(calc(11 * 1px), .88vw, calc(24 * 1px))`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-baseline-agency` (`Baseline · Brand identity systems, designed and built`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `www-baseline-agency`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440px`) hosting `Baseline · Brand identity systems, d` navigation (`About > A b o u t`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.LINzvG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `www-baseline-agency`)` (`www-baseline-agency`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `About > A b o u t`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440px`) hosting `Baseline · Brand identity systems, d` navigation (`About > A b o u t`), DOM attributes (`data-track-location="header"`, `data-char`, `data-bar="true"`, `data-bar="true"`), and stylesheet rule `.LINzvG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — www-baseline-agency)** (`www-baseline-agency`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `About > A b o u t`.
 2. **Hero Stage & Focal Lead (<section.hero-drift> — `You got here with your brand worki`)**:
    - DOM & Selectors: Landmark `<section class="hero-drift relative">` presenting display lead `You got here with your brand working against you....` and copy excerpt *"You've grown this far despite the brand and website built when yo"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `You got here with your brand working against you....`.
 3. **Primary Showcase & Content Grid (<section.relative> — `You've grown this far despite the `)**:
-   - DOM & Selectors: Landmark `<section class="relative text-white">` rendering section `You've grown this far despite the brand and webs` with copy *"Baseline B a s e l i n e Studio S t u d i o"*, asset references (`41q-9hyqnol8s.css`, `11vyltt-w7ouz.css`, `027ldshog-_ys.css`, `3ya-20k_dn7en.js`), and grid rule `.LINzvG_variable { --font-inter:"Inter", "Inter Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.relative> — `You've grown this far despite the `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2vw`) on desktop and Single-column vertical stack at `390px` viewport width with `.1875rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="relative text-white">` rendering section `You've grown this far despite the brand and webs` with copy *"Baseline B a s e l i n e Studio S t u d i o"*, asset references (`41q-9hyqnol8s.css`, `11vyltt-w7ouz.css`, `027ldshog-_ys.css`, `manifest.webmanifest`), and grid rule `.PJ4aQa_className { font-family:Inter Tight,Inter Tight Fallback;font-style:normal;font-weig... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.relative> — You've grown this far despite the )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2vw`) on desktop and Single-column vertical stack at `390px` viewport width with `.1875rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.flex> — `Baseline B a s e l i n e Studio S `)**:
-   - DOM & Selectors: Landmark `<article class="flex flex-col">` framing `Baseline B a s e l i n e Studio S t u d i o` and `Baseline B a s e l i n e` (*"Baseline B a s e l i n e"*) with `#d0d0d0` surface cards, `#000000` accents, and `.PJ4aQa_className { font-family:Inter Tight,Inter Tight Fallback;font-style:normal;font-weig... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.flex> — `Baseline B a s e l i n e Studio S `)` uses `.25rem`, `.35625rem`, `.375rem`, `.9375rem` radii, `#000000` highlights, and assets (41q-9hyqnol8s.css, 11vyltt-w7ouz.css, 027ldshog-_ys.css).
+   - DOM & Selectors: Landmark `<article class="flex flex-col">` framing `Baseline B a s e l i n e Studio S t u d i o` and `Baseline B a s e l i n e` (*"Baseline B a s e l i n e"*) with `#f2f2f2` surface cards, `#000000` accents, and `.F7FJha_className { font-family:Hedvig Letters Serif,Hedvig Letters Serif Fallback;font-styl... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.flex> — Baseline B a s e l i n e Studio S )** uses `0.25rem`, `0.356rem`, `0.375rem`, `0.938rem` radii, `#000000` highlights, and assets (41q-9hyqnol8s.css, 11vyltt-w7ouz.css, 027ldshog-_ys.css).
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://www.baseline.agency/`)**:
-   - DOM & Selectors: Landmark `<footer class="relative w-full">` anchoring `Baseline · Brand identity system` footer links (`About > A b o u t`), copy *"Studio S t u d i o"*, and `#cecece` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.relative> — `https://www.baseline.agency/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `.1875rem` lateral canvas padding with `2vw` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="relative w-full">` anchoring `Baseline · Brand identity system` footer links (`About > A b o u t`), copy *"Studio S t u d i o"*, and `#000000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.relative> — https://www.baseline.agency/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `.1875rem` lateral canvas padding with `2vw` grid gap and attributes (data-track-location="header", data-char, data-bar="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"You've grown this far despite the brand and website built when you were half this..."*
@@ -288,20 +288,22 @@ Scaffold `www-baseline-agency` (`Baseline · Brand identity systems, designed an
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-baseline-agency`)**:
 - `.LINzvG_className { font-family:Inter,Inter Fallback;font-style:normal }`
-- `.LINzvG_variable { --font-inter:"Inter", "Inter Fallback" }`
 - `.PJ4aQa_className { font-family:Inter Tight,Inter Tight Fallback;font-style:normal;font-weig... }`
-- `.PJ4aQa_variable { --font-inter-tight:"Inter Tight", "Inter Tight Fallback" }`
 - `.F7FJha_className { font-family:Hedvig Letters Serif,Hedvig Letters Serif Fallback;font-styl... }`
+- `.kTngoG_className { font-family:Averia Serif Libre,Averia Serif Libre Fallback;font-style:no... }`
+- `._5qCx7q_className { font-family:Geist,Geist Fallback;font-style:normal }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-baseline-agency` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-baseline-agency` stylesheet.
-- **Selector `opacity\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-baseline-agency` stylesheet.
+- **Selector `.LW-vgW_cta`**: `transition: opacity .3s,visibility 0s linear .3s` extracted from `www-baseline-agency` stylesheet.
+- **Selector `.LW-vgW_dim`**: `transition: opacity 0s linear .3s` extracted from `www-baseline-agency` stylesheet.
+- **Selector `.LW-vgW_line>span`**: `transition: transform 0s linear .3s` extracted from `www-baseline-agency` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.relative>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17185px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: You got here with your bran... (0%) -> Section @ 5% (5%) -> Section @ 16% (16%) -> Section @ 26% (26%) -> Section @ 31% (31%) -> #about (42%) -> We rebuild it as one system (52%) -> People get it before you ex... (57%).
-- **Multi-Page Routes**: Scaffold internal routes `/case-study/v21` (detail, direct), `/about` (about, direct), `/case-study/somnia` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-baseline-agency`)**: Orchestrate `<section.hero-drift>` (`You got here with your brand work...`, `46.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-baseline-agency`)**: Implement `native` progression up to `17185px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-baseline-agency`)**: You got here with your bran... (0%) -> Section @ 5% (5%) -> Section @ 16% (16%) -> Section @ 26% (26%) -> Section @ 31% (31%) -> #about (42%) -> We rebuild it as one system (52%) -> People get it before you ex... (57%).
+- **Hover & State Micro-Physics (`www-baseline-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero-drift>` and `<section.relative>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-baseline-agency`)**: Scaffold internal routes `/case-study/v21` (detail, direct), `/about` (about, direct), `/case-study/somnia` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-baseline-agency`.

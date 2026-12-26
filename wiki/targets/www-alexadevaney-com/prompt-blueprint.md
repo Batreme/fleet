@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-alexadevaney-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-alexadevaney-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `#333333` ink, `#000080` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas, `#000000` ink, `#000080` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-alexadevaney-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **North County San Diego Luxury Homes – Alexa Devaney** (`https://www.alexadevaney.com/`). Alexa Devaney, Senior Realtor Associate with The Oppenheim Group, helps families buy and sell luxury homes from Encinitas and Carlsbad to...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `#333333` ink, `#000080` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas, `#000000` ink, `#000080` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#000080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000080` accents.
   - **Grounded Typographic Hierarchy**: Uses `Montserrat` across display (`A Family-First Realtor for North Cou`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 18px`, padding `18px`) with `cubic-bezier(.4,0,.2,1)` easing.
 
@@ -60,11 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f7f6f4` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#333333` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.navbar.scrolled { background-color: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#000080` | `.lp-btn--outline { color: navy }` (`#000080`) |
-| **Secondary / Muted Copy** | `#b6b0a6` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#f8f7f5` | `.sidemenu__nav li { border-bottom: #f8f7f5 }` |
+| **Interactive Accent / Highlight** | `#000080` | `.lp-btn--outline:hover { background: navy }` (`#000080`) |
+| **Secondary / Muted Copy** | `#333333` | live computed `footer` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#dedddc` | `.idx-embed__frame { border: #dedddc }` |
 | **Variable Token (`--navy`)** | `#004f71` | `var(--navy)` in `:root` |
 | **Variable Token (`--taupe`)** | `#88786a` | `var(--taupe)` in `:root` |
 | **Variable Token (`--cream`)** | `#fbf9f7` | `var(--cream)` in `:root` |
@@ -115,7 +115,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `html[data-intro=play] .intro`**: `transition: opacity .6s cubic-bezier(.4,0,.2,1)` extracted from `www-alexadevaney-com` stylesheet.
 - **Selector `html[data-intro=leaving] .intro__orb`**: `transition: scale .6s ease-in` extracted from `www-alexadevaney-com` stylesheet.
-- **Selector `html[data-intro=leaving] .intro__...`**: `transition: translate .6s ease-in` extracted from `www-alexadevaney-com` stylesheet.
+- **Selector `html[data-intro=leaving] .intro__content`**: `transition: translate .6s ease-in` extracted from `www-alexadevaney-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<nav.navbar>` and `<section.hn-statement>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.video-section>` and `<section.hn-statement>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.video-section> (w=1440px)                     | │
 │ | H1: A Family-First Realtor for North County                        | │
-│ | Substrate: #f7f6f4 | Ink: #333333 | Accent: #000080                | │
+│ | Substrate: #f7f6f4 | Ink: #000000 | Accent: #000080                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hn-statement>) max-w: 1320px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -147,7 +147,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.hn-stats>) — North County San Dieg         | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.intro__emble) | https://www.alexadevaney.com/        │
+│ [ FOOTER (<footer.header__left) | https://www.alexadevaney.com/        │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -167,21 +167,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.hn-stats>) — 1-Col (North County San D)     | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.intro__emble) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.header__left) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.navbar> — `www-alexadevaney-com`)**:
-   - Landmark `<nav class="navbar">` (`1440x79px`) hosting `North County San Diego Luxury Homes ` navigation (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), DOM attributes (`data-intro="done"`, `data-precedence="next"`, `data-precedence="next"`, `data-nimg="fill"`), and stylesheet rule `.intro { display:none }`.
+   - Landmark `<nav class="navbar">` (`1440x79px`) hosting `North County San Diego Luxury Homes ` navigation (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), DOM attributes (`data-intro="done"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `.intro { display:none }`.
 2. **Hero Stage & Focal Lead (<section.video-section> — `A Family-First Realtor for North C`)**:
-   - Landmark `<section class="video-section hn-hero">` presenting display lead `A Family-First Realtor for North County` and copy excerpt *"Surf breaks, bluff-top streets, and a laid-back coastal village f"* over `#f7f6f4` canvas and `#333333` ink.
+   - Landmark `<section class="video-section hn-hero">` presenting display lead `A Family-First Realtor for North County` and copy excerpt *"Surf breaks, bluff-top streets, and a laid-back coastal village f"* over `#f7f6f4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hn-statement> — `Surf breaks, bluff-top streets, an`)**:
-   - Landmark `<section class="hn-statement">` rendering section `Surf breaks, bluff-top streets, and a laid-back ` with copy *"Communities North County San Diego View all communities → Encinit"*, asset references (`og-emblem.webp`, `og-wordmark-light.webp`, `og-wordmark-dark.webp`, `og-ring-decal.webp`), and grid rule `.intro__orb { scale:1.12;transition:scale .6s ease-in }`.
+   - Landmark `<section class="hn-statement">` rendering section `Surf breaks, bluff-top streets, and a laid-back ` with copy *"Communities North County San Diego View all communities → Encinit"*, asset references (`og-emblem.webp`, `og-wordmark-light.webp`, `og-wordmark-dark.webp`, `og-ring-decal.webp`), and grid rule `.intro__content { position:relative;display:flex;flex-direction:column;align-items:center;... }`.
 4. **Interactive Detail & Feature Matrix (<section.hn-stats> — `Communities North County San Diego`)**:
-   - Landmark `<section class="hn-stats">` framing `Communities North County San Diego View all comm` and `North County San Diego` (*"North County San Diego"*) with `#ffffff` surface cards, `#000080` accents, and `.intro__content { position:relative;display:flex;flex-direction:column;align-items:center;... }`.
-5. **Colophon & Global Directory Footer (<footer.intro__emblem> — `https://www.alexadevaney.com/`)**:
-   - Landmark `<footer class="intro__emblem">` anchoring `North County San Diego Luxury Ho` footer links (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), copy *"Encinitas → Surf breaks, bluff-top streets, and a laid-back "*, and `#f8f7f5` structural dividers.
+   - Landmark `<section class="hn-stats">` framing `Communities North County San Diego View all comm` and `North County San Diego` (*"North County San Diego"*) with `#ffffff` surface cards, `#000080` accents, and `.intro__emblem { width:72px;height:auto;animation:introRise 1s cubic-bezier(.4,0,.2,1) .... }`.
+5. **Colophon & Global Directory Footer (<footer.header__left> — `https://www.alexadevaney.com/`)**:
+   - Landmark `<footer class="header__left">` anchoring `North County San Diego Luxury Ho` footer links (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), copy *"Encinitas → Surf breaks, bluff-top streets, and a laid-back "*, and `#dedddc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `A Family-First Realtor for North County` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `13%`): Active landmark `For more than ten years I have sold homes across...` · sticky/fixed elements: `1`
@@ -207,11 +207,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-alexadevaney-com` (**North County San Diego Luxury Homes – Alexa Devaney** — `https://www.alexadevaney.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f7f6f4` canvas, `#333333` ink, `#000080` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas, `#000000` ink, `#000080` accent).
 - **Identity & Domain Context**: Alexa Devaney, Senior Realtor Associate with The Oppenheim Group, helps families buy and sell luxury homes from Encinitas and Carlsbad to...
-- **Primary Substrate**: `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#333333`, **Accent / Highlight**: `#000080`.
+- **Primary Substrate**: `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000080`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#000080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000080` accents.
   - **Grounded Typographic Hierarchy**: Uses `Montserrat` across display (`A Family-First Realtor for North Cou`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 18px`, padding `18px`) with `cubic-bezier(.4,0,.2,1)` easing.
 
@@ -241,11 +241,11 @@ Declare and consume these exact custom properties extracted from `www-alexadevan
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f7f6f4` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#333333` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.navbar.scrolled { background-color: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#000080` — grounded in `.lp-btn--outline { color: navy }` (`#000080`)
-- **Secondary / Muted Copy**: `#b6b0a6` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#f8f7f5` — grounded in `.sidemenu__nav li { border-bottom: #f8f7f5 }`
+- **Interactive Accent / Highlight**: `#000080` — grounded in `.lp-btn--outline:hover { background: navy }` (`#000080`)
+- **Secondary / Muted Copy**: `#333333` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#dedddc` — grounded in `.idx-embed__frame { border: #dedddc }`
 - **Variable Token (`--navy`)**: `#004f71` — grounded in `var(--navy)` in `:root`
 - **Variable Token (`--taupe`)**: `#88786a` — grounded in `var(--taupe)` in `:root`
 - **Variable Token (`--cream`)**: `#fbf9f7` — grounded in `var(--cream)` in `:root`
@@ -273,20 +273,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-alexadevaney-com` (`North County San Diego Luxury Homes – Alexa Devaney`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.navbar> — `www-alexadevaney-com`)**:
-   - DOM & Selectors: Landmark `<nav class="navbar">` (`1440x79px`) hosting `North County San Diego Luxury Homes ` navigation (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), DOM attributes (`data-intro="done"`, `data-precedence="next"`, `data-precedence="next"`, `data-nimg="fill"`), and stylesheet rule `.intro { display:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.navbar> — `www-alexadevaney-com`)` (`www-alexadevaney-com`) adapts across `@media (max-width:600px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1240px)`, `@media (max-width:992px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.77,0,.175,1)` transitions and links `Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`.
+   - DOM & Selectors: Landmark `<nav class="navbar">` (`1440x79px`) hosting `North County San Diego Luxury Homes ` navigation (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), DOM attributes (`data-intro="done"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `.intro { display:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.navbar> — www-alexadevaney-com)** (`www-alexadevaney-com`) adapts across `@media (max-width:600px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1240px)`, `@media (max-width:992px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.77,0,.175,1)` transitions and links `Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`.
 2. **Hero Stage & Focal Lead (<section.video-section> — `A Family-First Realtor for North C`)**:
-   - DOM & Selectors: Landmark `<section class="video-section hn-hero">` presenting display lead `A Family-First Realtor for North County` and copy excerpt *"Surf breaks, bluff-top streets, and a laid-back coastal village f"* over `#f7f6f4` canvas and `#333333` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f6f4` background with `#333333` headline `A Family-First Realtor for North County`.
+   - DOM & Selectors: Landmark `<section class="video-section hn-hero">` presenting display lead `A Family-First Realtor for North County` and copy excerpt *"Surf breaks, bluff-top streets, and a laid-back coastal village f"* over `#f7f6f4` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f6f4` background with `#000000` headline `A Family-First Realtor for North County`.
 3. **Primary Showcase & Content Grid (<section.hn-statement> — `Surf breaks, bluff-top streets, an`)**:
-   - DOM & Selectors: Landmark `<section class="hn-statement">` rendering section `Surf breaks, bluff-top streets, and a laid-back ` with copy *"Communities North County San Diego View all communities → Encinit"*, asset references (`og-emblem.webp`, `og-wordmark-light.webp`, `og-wordmark-dark.webp`, `og-ring-decal.webp`), and grid rule `.intro__orb { scale:1.12;transition:scale .6s ease-in }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hn-statement> — `Surf breaks, bluff-top streets, an`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hn-statement">` rendering section `Surf breaks, bluff-top streets, and a laid-back ` with copy *"Communities North County San Diego View all communities → Encinit"*, asset references (`og-emblem.webp`, `og-wordmark-light.webp`, `og-wordmark-dark.webp`, `og-ring-decal.webp`), and grid rule `.intro__content { position:relative;display:flex;flex-direction:column;align-items:center;... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hn-statement> — Surf breaks, bluff-top streets, an)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.hn-stats> — `Communities North County San Diego`)**:
-   - DOM & Selectors: Landmark `<section class="hn-stats">` framing `Communities North County San Diego View all comm` and `North County San Diego` (*"North County San Diego"*) with `#ffffff` surface cards, `#000080` accents, and `.intro__content { position:relative;display:flex;flex-direction:column;align-items:center;... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hn-stats> — `Communities North County San Diego`)` uses `50%`, `999px`, `2px`, `4px` radii, `#000080` highlights, and assets (og-emblem.webp, og-wordmark-light.webp, og-wordmark-dark.webp).
-5. **Colophon & Global Directory Footer (<footer.intro__emblem> — `https://www.alexadevaney.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="intro__emblem">` anchoring `North County San Diego Luxury Ho` footer links (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), copy *"Encinitas → Surf breaks, bluff-top streets, and a laid-back "*, and `#f8f7f5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.intro__emblem> — `https://www.alexadevaney.com/`)` aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `18px` lateral canvas padding with `18px` grid gap and attributes (data-intro="done", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<section class="hn-stats">` framing `Communities North County San Diego View all comm` and `North County San Diego` (*"North County San Diego"*) with `#ffffff` surface cards, `#000080` accents, and `.intro__emblem { width:72px;height:auto;animation:introRise 1s cubic-bezier(.4,0,.2,1) .... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hn-stats> — Communities North County San Diego)** uses `50%`, `999px`, `2px`, `4px` radii, `#000080` highlights, and assets (og-emblem.webp, og-wordmark-light.webp, og-wordmark-dark.webp).
+5. **Colophon & Global Directory Footer (<footer.header__left> — `https://www.alexadevaney.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="header__left">` anchoring `North County San Diego Luxury Ho` footer links (`Buy · Sell · Old Encinitas · Leucadia · Cardiff-by-the-Sea`), copy *"Encinitas → Surf breaks, bluff-top streets, and a laid-back "*, and `#dedddc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.header__left> — https://www.alexadevaney.com/)** aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `18px` lateral canvas padding with `18px` grid gap and attributes (data-intro="done", data-nimg="fill", data-nimg="fill").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Surf breaks, bluff-top streets, and a laid-back coastal village from Leucadia to C..."*
@@ -298,21 +298,23 @@ Scaffold `www-alexadevaney-com` (`North County San Diego Luxury Homes – Alexa 
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.77,0,.175,1)`
 - **Extracted Stylesheet Rules (`www-alexadevaney-com`)**:
 - `.intro { display:none }`
-- `.intro__orb { scale:1.12;transition:scale .6s ease-in }`
 - `.intro__content { position:relative;display:flex;flex-direction:column;align-items:center;... }`
-- `.intro__wordmark { filter:brightness(0) invert(1) drop-shadow(0 1px 12px rgba(42,4,9,.35)) }`
 - `.intro__emblem { width:72px;height:auto;animation:introRise 1s cubic-bezier(.4,0,.2,1) .... }`
+- `.intro__wordmark { width:clamp(170px,22vw,240px);height:auto;animation:introRise 1s cubic-b... }`
+- `html { scroll-behavior:smooth }`
 - **Per-Selector Transition Rules**:
 - **Selector `html[data-intro=play] .intro`**: `transition: opacity .6s cubic-bezier(.4,0,.2,1)` extracted from `www-alexadevaney-com` stylesheet.
 - **Selector `html[data-intro=leaving] .intro__orb`**: `transition: scale .6s ease-in` extracted from `www-alexadevaney-com` stylesheet.
-- **Selector `html[data-intro=leaving] .intro__...`**: `transition: translate .6s ease-in` extracted from `www-alexadevaney-com` stylesheet.
+- **Selector `html[data-intro=leaving] .intro__content`**: `transition: translate .6s ease-in` extracted from `www-alexadevaney-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<nav.navbar>` and `<section.hn-statement>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.video-section>` and `<section.hn-statement>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7606px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: A Family-First Realtor for... (0%) -> For more than ten years I h... (13%) -> Featured Properties (25%) -> Carlsbad (38%) -> Meet Alexa Devaney (63%) -> Raising My Family Here, Too (76%) -> LET'S TALK ABOUT YOUR NEXT... (89%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/portfolio` (listing, MPA), `/areas/encinitas` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-alexadevaney-com`)**: Orchestrate `<section.video-section>` (`A Family-First Realtor for North...`, `84.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-alexadevaney-com`)**: Implement `native` progression up to `7606px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-alexadevaney-com`)**: A Family-First Realtor for... (0%) -> For more than ten years I h... (13%) -> Featured Properties (25%) -> Carlsbad (38%) -> Meet Alexa Devaney (63%) -> Raising My Family Here, Too (76%) -> LET'S TALK ABOUT YOUR NEXT... (89%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-alexadevaney-com`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-alexadevaney-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.video-section>` and `<section.hn-statement>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-alexadevaney-com`)**: Scaffold internal routes `/portfolio` (listing, MPA), `/areas/encinitas` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-alexadevaney-com`.

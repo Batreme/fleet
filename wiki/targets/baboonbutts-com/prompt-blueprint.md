@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: baboonbutts-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "baboonbutts-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Baboon Butts - The redder the better!** (`https://baboonbutts.com/`). This Cheeky ad campaign to show how effective a little strategy – and a lot of raunchy visuals and messaging – can be.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#00c2ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#00c2ff` accents.
   - **Grounded Typographic Hierarchy**: Uses `mono45-headline` across display (`Before billboards, branding, and bil`) and body copy, paired with `mono45-headline` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1314px` container bounds (`gap: 8px`, padding `10px`) with `cubic-bezier(.45,.05,.55,.95)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1314px` container bounds (`gap: 8px`, padding `10px`) with `cubic-bezier(.45,.05,.55,.95)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9878px` / doc `10778px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1314px` (live computed `main` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `10px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `1440px`, `.5rem`, `5px`, `3px`.
+- **Border Radius Scale**: `1440px`, `0.5rem`, `5px`, `3px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1314px`, `gap: 8px`).
@@ -63,13 +63,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#204ce5` | `var(--gf-field-pg-prog-bar-bg-color-blue)` in `:root` |
 | **Interactive Accent / Highlight** | `#00c2ff` | `var(--gf-field-pg-prog-bar-bg-gradient-blues)` in `:root` |
-| **Secondary / Muted Copy** | `#112337` | `var(--gf-color-secondary-contrast)` in `:root` |
-| **Structural Hairline Border** | `#204ce5` | `gform-datepicker-calendar td.se... { border: #204ce5 }` |
+| **Secondary / Muted Copy** | `#f2f3f5` | `var(--gf-color-secondary-darker)` in `:root` |
+| **Structural Hairline Border** | `#686e77` | `.gform-theme--foundation .gform... { border: #686e77 }` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
 | **Variable Token (`--wp-editor-canvas-background`)** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -78,18 +75,18 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
-| `--wp--style--global--content-size` | `82.125rem` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `82.125rem` | Layout / Spatial Grid Token |
 | `--header-height` | `90px` | Layout / Spatial Grid Token |
 | `--gf-form-gap-x` | `32px` | Layout / Spatial Grid Token |
+| `--gf-form-gap-y` | `50px` | Layout / Spatial Grid Token |
+| `--gf-ctrl-bg-color` | `var(--wp--preset--color--form-background)` | Canvas / Surface Token |
+| `--gf-ctrl-border-color` | `var(--wp--preset--color--form-border)` | Brand / Palette Token |
+| `--gf-ctrl-color` | `var(--wp--preset--color--white)` | Brand / Palette Token |
+| `--gf-ctrl-label-color-primary` | `var(--wp--preset--color--white)` | Brand / Palette Token |
+| `--gf-ctrl-label-font-size-primary` | `var(--wp--preset--font-size--32-px)` | Brand / Palette Token |
+| `--gf-ctrl-label-font-size-req` | `var(--wp--preset--font-size--32-px)` | Typography / Scale Token |
+| `--gf-ctrl-font-size` | `var(--wp--preset--font-size--32-px)` | Typography / Scale Token |
+| `--gf-ctrl-bg-color-error` | `var(--wp--preset--color--form-background)` | Canvas / Surface Token |
+| `--gf-ctrl-border-color-error` | `var(--wp--preset--color--primary)` | Brand / Palette Token |
 
 ---
 
@@ -116,9 +113,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `a`**: `transition: color 0.3s ease-out` extracted from `baboonbutts-com` stylesheet.
 - **Selector `.observable .molecule`**: `transition: opacity 0.3s ease-in` extracted from `baboonbutts-com` stylesheet.
-- **Selector `.observable .in-view .molecule`**: `transition: opacity 0.1s linear` extracted from `baboonbutts-com` stylesheet.
+- **Selector `.observable .atom`**: `transition: transform 0.1s ease-in` extracted from `baboonbutts-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.45,.05,.55,.95)`)**: Governs interactive state transitions across `<header.wp-block-thirtysixblocks-header>` and `<section.wp-block-thirtysixblocks-image>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10778px`, deepest scrollY reached `9878px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -172,15 +169,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.wp-block-thirtysixblocks-header> — `baboonbutts-com`)**:
-   - Landmark `<header class="wp-block-thirtysixblocks-header">` (`1440x90px`) hosting `Baboon Butts - The redder the better` navigation (`Get a Hold of Us`), DOM attributes (`data-magnet`, `data-magnet-movement="80"`, `data-magnet-rotation="15"`, `data-magnet-smooth="0.5"`), and stylesheet rule `.gform-theme--framework ::before { box-sizing:border-box }`.
+   - Landmark `<header class="wp-block-thirtysixblocks-header">` (`1440x90px`) hosting `Baboon Butts - The redder the better` navigation (`Get a Hold of Us`), DOM attributes (`data-magnet`, `data-magnet-movement="80"`, `data-magnet-rotation="15"`, `data-magnet-smooth="0.5"`), and stylesheet rule `.gform-theme--framework img { max-inline-size:100%;max-block-size:100% }`.
 2. **Hero Stage & Focal Lead (<section.wp-block-thirtysixblocks-slide> — `Before billboards, branding, and b`)**:
    - Landmark `<section class="wp-block-thirtysixblocks-slide slide-intro">` presenting display lead `Before billboards, branding, and billion-dollar a...` and copy excerpt *"“*” indicates required fields"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.wp-block-thirtysixblocks-image> — `Meet one of nature’s most eye-catc`)**:
-   - Landmark `<section class="wp-block-thirtysixblocks-image">` rendering section `Meet one of nature’s most eye-catching advertisin...` with copy *"A cheeky look at one of nature’s most successful forms of adverti"*, asset references (`insight.min.js`, `use.typekit.net`, `style-index.css`, `bmx2okd.css`), and grid rule `.gform-theme--framework button { cursor:revert }`.
+   - Landmark `<section class="wp-block-thirtysixblocks-image">` rendering section `Meet one of nature’s most eye-catching advertisin...` with copy *"A cheeky look at one of nature’s most successful forms of adverti"*, asset references (`use.typekit.net`, `style-index.css`, `bmx2okd.css`, `style.css`), and grid rule `.gform-theme--framework textarea { white-space:revert }`.
 4. **Interactive Detail & Feature Matrix (<section.wp-block-thirtysixblocks-slide:nth(2)> — `The baboon’s brilliantly bold back`)**:
-   - Landmark `<section class="wp-block-thirtysixblocks-slide">` framing `The baboon’s brilliantly bold backside. T h e b a...` and `For female baboons, a bright, swollen backside is...` (*"Before billboards, branding, and billion-dollar ad campaigns, nat"*) with `#204ce5` surface cards, `#00c2ff` accents, and `.gform-theme--framework img { max-inline-size:100%;max-block-size:100% }`.
+   - Landmark `<section class="wp-block-thirtysixblocks-slide">` framing `The baboon’s brilliantly bold backside. T h e b a...` and `For female baboons, a bright, swollen backside is...` (*"Before billboards, branding, and billion-dollar ad campaigns, nat"*) with `#204ce5` surface cards, `#00c2ff` accents, and `.gform-theme--framework ::-moz-pl... { color:unset }`.
 5. **Colophon & Global Directory Footer (<footer.wp-block-thirtysixblocks-footer> — `https://baboonbutts.com/`)**:
-   - Landmark `<footer class="wp-block-thirtysixblocks-footer">` anchoring `Baboon Butts - The redder the be` footer links (`Get a Hold of Us`), copy *"B e f o r e b i l l b o a r d s , b r a n d i n g , a n d b "*, and `#204ce5` structural dividers.
+   - Landmark `<footer class="wp-block-thirtysixblocks-footer">` anchoring `Baboon Butts - The redder the be` footer links (`Get a Hold of Us`), copy *"Meet one of nature’s most eye-catching advertising assets…"*, and `#686e77` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `9%`): Active landmark `BEFORE BILLBOARDS, BRANDING, AND BILLION-DOLLAR A...` · sticky/fixed elements: `4`
@@ -207,7 +204,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#00c2ff` accents.
   - **Grounded Typographic Hierarchy**: Uses `mono45-headline` across display (`Before billboards, branding, and bil`) and body copy, paired with `mono45-headline` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1314px` container bounds (`gap: 8px`, padding `10px`) with `cubic-bezier(.45,.05,.55,.95)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1314px` container bounds (`gap: 8px`, padding `10px`) with `cubic-bezier(.45,.05,.55,.95)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `baboonbutts-com` in your global stylesheet:
@@ -218,18 +215,18 @@ Declare and consume these exact custom properties extracted from `baboonbutts-co
   --wp-block-synced-color--rgb: 122,0,223; /* Brand / Palette Token (baboonbutts-com) */
   --wp-bound-block-color: var(--wp-block-synced-color); /* Brand / Palette Token (baboonbutts-com) */
   --wp-editor-canvas-background: #ddd; /* Canvas / Surface Token (baboonbutts-com) */
-  --wp-admin-theme-color: #007cba; /* Brand / Palette Token (baboonbutts-com) */
-  --wp-admin-theme-color--rgb: 0,124,186; /* Brand / Palette Token (baboonbutts-com) */
-  --wp-admin-theme-color-darker-10: #006ba1; /* Canvas / Surface Token (baboonbutts-com) */
-  --wp-admin-theme-color-darker-10--rgb: 0,107,160.5; /* Canvas / Surface Token (baboonbutts-com) */
-  --wp-admin-theme-color-darker-20: #005a87; /* Canvas / Surface Token (baboonbutts-com) */
-  --wp-admin-theme-color-darker-20--rgb: 0,90,135; /* Canvas / Surface Token (baboonbutts-com) */
-  --wp-admin-border-width-focus: 2px; /* Layout / Spatial Grid Token (baboonbutts-com) */
-  --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height,0px); /* Dimension / Scale Token (baboonbutts-com) */
-  --wp--style--global--content-size: 82.125rem; /* Layout / Spatial Grid Token (baboonbutts-com) */
-  --wp--style--global--wide-size: 82.125rem; /* Layout / Spatial Grid Token (baboonbutts-com) */
   --header-height: 90px; /* Layout / Spatial Grid Token (baboonbutts-com) */
   --gf-form-gap-x: 32px; /* Layout / Spatial Grid Token (baboonbutts-com) */
+  --gf-form-gap-y: 50px; /* Layout / Spatial Grid Token (baboonbutts-com) */
+  --gf-ctrl-bg-color: var(--wp--preset--color--form-background); /* Canvas / Surface Token (baboonbutts-com) */
+  --gf-ctrl-border-color: var(--wp--preset--color--form-border); /* Brand / Palette Token (baboonbutts-com) */
+  --gf-ctrl-color: var(--wp--preset--color--white); /* Brand / Palette Token (baboonbutts-com) */
+  --gf-ctrl-label-color-primary: var(--wp--preset--color--white); /* Brand / Palette Token (baboonbutts-com) */
+  --gf-ctrl-label-font-size-primary: var(--wp--preset--font-size--32-px); /* Brand / Palette Token (baboonbutts-com) */
+  --gf-ctrl-label-font-size-req: var(--wp--preset--font-size--32-px); /* Typography / Scale Token (baboonbutts-com) */
+  --gf-ctrl-font-size: var(--wp--preset--font-size--32-px); /* Typography / Scale Token (baboonbutts-com) */
+  --gf-ctrl-bg-color-error: var(--wp--preset--color--form-background); /* Canvas / Surface Token (baboonbutts-com) */
+  --gf-ctrl-border-color-error: var(--wp--preset--color--primary); /* Brand / Palette Token (baboonbutts-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -238,13 +235,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#204ce5` — grounded in `var(--gf-field-pg-prog-bar-bg-color-blue)` in `:root`
 - **Interactive Accent / Highlight**: `#00c2ff` — grounded in `var(--gf-field-pg-prog-bar-bg-gradient-blues)` in `:root`
-- **Secondary / Muted Copy**: `#112337` — grounded in `var(--gf-color-secondary-contrast)` in `:root`
-- **Structural Hairline Border**: `#204ce5` — grounded in `gform-datepicker-calendar td.se... { border: #204ce5 }`
+- **Secondary / Muted Copy**: `#f2f3f5` — grounded in `var(--gf-color-secondary-darker)` in `:root`
+- **Structural Hairline Border**: `#686e77` — grounded in `.gform-theme--foundation .gform... { border: #686e77 }`
 - **Variable Token (`--wp-block-synced-color`)**: `#7a00df` — grounded in `var(--wp-block-synced-color)` in `:root`
 - **Variable Token (`--wp-editor-canvas-background`)**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Variable Token (`--wp-admin-theme-color`)**: `#007cba` — grounded in `var(--wp-admin-theme-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-10`)**: `#006ba1` — grounded in `var(--wp-admin-theme-color-darker-10)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-20`)**: `#005a87` — grounded in `var(--wp-admin-theme-color-darker-20)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -254,7 +248,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1314px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `10px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion: no-preference)`, `@media screen and (max-height: 600px)`, `@media screen and (min-width: 420px)`, `@media screen and (min-width: 768px)`
-- **Corner Radii**: `1440px`, `.5rem`, `5px`, `3px`
+- **Corner Radii**: `1440px`, `0.5rem`, `5px`, `3px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `mono45-headline`
@@ -268,45 +262,46 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `baboonbutts-com` (`Baboon Butts - The redder the better!`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.wp-block-thirtysixblocks-header> — `baboonbutts-com`)**:
-   - DOM & Selectors: Landmark `<header class="wp-block-thirtysixblocks-header">` (`1440x90px`) hosting `Baboon Butts - The redder the better` navigation (`Get a Hold of Us`), DOM attributes (`data-magnet`, `data-magnet-movement="80"`, `data-magnet-rotation="15"`, `data-magnet-smooth="0.5"`), and stylesheet rule `.gform-theme--framework ::before { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.wp-block-thirtysixblocks-header> — `baboonbutts-com`)` (`baboonbutts-com`) adapts across `@media (prefers-reduced-motion: no-preference)`, `@media screen and (max-height: 600px)`, `@media screen and (min-width: 420px)`, `@media screen and (min-width: 768px)` with `cubic-bezier(.45,.05,.55,.95)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Get a Hold of Us`.
+   - DOM & Selectors: Landmark `<header class="wp-block-thirtysixblocks-header">` (`1440x90px`) hosting `Baboon Butts - The redder the better` navigation (`Get a Hold of Us`), DOM attributes (`data-magnet`, `data-magnet-movement="80"`, `data-magnet-rotation="15"`, `data-magnet-smooth="0.5"`), and stylesheet rule `.gform-theme--framework img { max-inline-size:100%;max-block-size:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.wp-block-thirtysixblocks-header> — baboonbutts-com)** (`baboonbutts-com`) adapts across `@media (prefers-reduced-motion: no-preference)`, `@media screen and (max-height: 600px)`, `@media screen and (min-width: 420px)`, `@media screen and (min-width: 768px)` with `cubic-bezier(.45,.05,.55,.95)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Get a Hold of Us`.
 2. **Hero Stage & Focal Lead (<section.wp-block-thirtysixblocks-slide> — `Before billboards, branding, and b`)**:
    - DOM & Selectors: Landmark `<section class="wp-block-thirtysixblocks-slide slide-intro">` presenting display lead `Before billboards, branding, and billion-dollar a...` and copy excerpt *"“*” indicates required fields"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Before billboards, branding, and billion-dollar a...`.
 3. **Primary Showcase & Content Grid (<section.wp-block-thirtysixblocks-image> — `Meet one of nature’s most eye-catc`)**:
-   - DOM & Selectors: Landmark `<section class="wp-block-thirtysixblocks-image">` rendering section `Meet one of nature’s most eye-catching advertisin...` with copy *"A cheeky look at one of nature’s most successful forms of adverti"*, asset references (`insight.min.js`, `use.typekit.net`, `style-index.css`, `bmx2okd.css`), and grid rule `.gform-theme--framework button { cursor:revert }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.wp-block-thirtysixblocks-image> — `Meet one of nature’s most eye-catc`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1314px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="wp-block-thirtysixblocks-image">` rendering section `Meet one of nature’s most eye-catching advertisin...` with copy *"A cheeky look at one of nature’s most successful forms of adverti"*, asset references (`use.typekit.net`, `style-index.css`, `bmx2okd.css`, `style.css`), and grid rule `.gform-theme--framework textarea { white-space:revert }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.wp-block-thirtysixblocks-image> — Meet one of nature’s most eye-catc)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1314px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.wp-block-thirtysixblocks-slide:nth(2)> — `The baboon’s brilliantly bold back`)**:
-   - DOM & Selectors: Landmark `<section class="wp-block-thirtysixblocks-slide">` framing `The baboon’s brilliantly bold backside. T h e b a...` and `For female baboons, a bright, swollen backside is...` (*"Before billboards, branding, and billion-dollar ad campaigns, nat"*) with `#204ce5` surface cards, `#00c2ff` accents, and `.gform-theme--framework img { max-inline-size:100%;max-block-size:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.wp-block-thirtysixblocks-slide:nth(2)> — `The baboon’s brilliantly bold back`)` uses `1440px`, `.5rem`, `5px`, `3px` radii, `#00c2ff` highlights, and assets (insight.min.js, use.typekit.net, style-index.css).
+   - DOM & Selectors: Landmark `<section class="wp-block-thirtysixblocks-slide">` framing `The baboon’s brilliantly bold backside. T h e b a...` and `For female baboons, a bright, swollen backside is...` (*"Before billboards, branding, and billion-dollar ad campaigns, nat"*) with `#204ce5` surface cards, `#00c2ff` accents, and `.gform-theme--framework ::-moz-pl... { color:unset }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.wp-block-thirtysixblocks-slide:nth(2)> — The baboon’s brilliantly bold back)** uses `1440px`, `0.5rem`, `5px`, `3px` radii, `#00c2ff` highlights, and assets (use.typekit.net, style-index.css, bmx2okd.css).
 5. **Colophon & Global Directory Footer (<footer.wp-block-thirtysixblocks-footer> — `https://baboonbutts.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="wp-block-thirtysixblocks-footer">` anchoring `Baboon Butts - The redder the be` footer links (`Get a Hold of Us`), copy *"B e f o r e b i l l b o a r d s , b r a n d i n g , a n d b "*, and `#204ce5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wp-block-thirtysixblocks-footer> — `https://baboonbutts.com/`)` aligns to `1314px` (live computed `main` `max-width`) with `10px` lateral canvas padding with `8px` grid gap and attributes (data-magnet, data-magnet-movement="80", data-magnet-rotation="15").
+   - DOM & Selectors: Landmark `<footer class="wp-block-thirtysixblocks-footer">` anchoring `Baboon Butts - The redder the be` footer links (`Get a Hold of Us`), copy *"Meet one of nature’s most eye-catching advertising assets…"*, and `#686e77` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wp-block-thirtysixblocks-footer> — https://baboonbutts.com/)** aligns to `1314px` (live computed `main` `max-width`) with `10px` lateral canvas padding with `8px` grid gap and attributes (data-magnet, data-magnet-movement="80", data-magnet-rotation="15").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"“*” indicates required fields"*
 - Copy Excerpt 2: *"A cheeky look at one of nature’s most successful forms of advertising."*
 - Copy Excerpt 3: *"Before billboards, branding, and billion-dollar ad campaigns, nature was already t..."*
-- Copy Excerpt 4: *"B e f o r e b i l l b o a r d s , b r a n d i n g , a n d b i l l i o n – d o l l..."*
+- Copy Excerpt 4: *"Meet one of nature’s most eye-catching advertising assets…"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.45,.05,.55,.95)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.34,1.56,.64,1)`
 - **Extracted Stylesheet Rules (`baboonbutts-com`)**:
-- `.gform-theme--framework ::before { box-sizing:border-box }`
-- `.gform-theme--framework button { cursor:revert }`
 - `.gform-theme--framework img { max-inline-size:100%;max-block-size:100% }`
-- `.gform-theme--framework table { border-collapse:collapse }`
-- `.gform-theme--framework textarea { -webkit-user-select:auto }`
+- `.gform-theme--framework textarea { white-space:revert }`
+- `.gform-theme--framework ::-moz-pl... { color:unset }`
+- `h1 { font-size: clamp(3rem, -3.3099rem + 13.1627vw, 7.5rem); line-height: 0.8; }`
+- `h3 { font-size: clamp(2.8125rem, -0.2548rem + 6.3985vw, 5rem); line-height: 0... }`
 - **Per-Selector Transition Rules**:
 - **Selector `a`**: `transition: color 0.3s ease-out` extracted from `baboonbutts-com` stylesheet.
 - **Selector `.observable .molecule`**: `transition: opacity 0.3s ease-in` extracted from `baboonbutts-com` stylesheet.
-- **Selector `.observable .in-view .molecule`**: `transition: opacity 0.1s linear` extracted from `baboonbutts-com` stylesheet.
+- **Selector `.observable .atom`**: `transition: transform 0.1s ease-in` extracted from `baboonbutts-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.45,.05,.55,.95)`)**: Governs interactive state transitions across `<header.wp-block-thirtysixblocks-header>` and `<section.wp-block-thirtysixblocks-image>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10778px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Hero (0%) -> BEFORE BILLBOARDS, BRANDING... (9%) -> MEET ONE OF NATURE’S MOST E... (17%) -> THE BABOON’S BRILLIANTLY BO... (26%) -> AND THE MESSAGE GETS NOTICE... (43%) -> MILLIONS OF YEARS OF EVOLUT... (52%) -> Footer (95%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.3s, 0.3s ease-out, ease-out`.
+- **Dynamic Hero Entry Choreography (`baboonbutts-com`)**: Orchestrate `<section.wp-block-thirtysixblocks-slide>` (`Before billboards, branding, and...`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.45,.05,.55,.95)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`baboonbutts-com`)**: Implement `native` progression up to `10778px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`baboonbutts-com`)**: Hero (0%) -> BEFORE BILLBOARDS, BRANDING... (9%) -> MEET ONE OF NATURE’S MOST E... (17%) -> THE BABOON’S BRILLIANTLY BO... (26%) -> AND THE MESSAGE GETS NOTICE... (43%) -> MILLIONS OF YEARS OF EVOLUT... (52%) -> Footer (95%) -> Footer (100%).
+- **Hover Micro-Interaction (`baboonbutts-com` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.3s, 0.3s ease-out, ease-out` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `baboonbutts-com`.

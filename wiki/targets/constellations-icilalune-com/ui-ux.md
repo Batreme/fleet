@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: constellations-icilalune-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `constellations-icilalune-com` (**Constellation(s) — Immersive virtual 3D art exhibitions**)
 - **Production URL**: [https://constellations.icilalune.com/](https://constellations.icilalune.com/)
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×3312px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#111111` ink, `#ec3013` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#000000` ink, `#ec3013` accent)
 - **Summary**: Immersive virtual galleries: step into the worlds of AG Z, David Bartus, Palash Bag, Jonas Togo, Laura Meinhardt, François Glineur, Adam...
 - **Total Clean CSS Variables Extracted**: `48` (curated live-grounded set below)
 
@@ -35,7 +35,7 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f8f8f8` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111111` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f2f2` | `var(--color-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#ec3013` | `var(--color-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#201e1d` | `var(--color-text)` in `:root` |
@@ -79,12 +79,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.sc-host> — `constellations-icilalune-com`)**:
-   - Landmark `<header class="sc-host">` (`1440px`) hosting `Constellation(s) — Immersive virtual` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-dc-tpl="1"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-sc-name="Root"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+   - Landmark `<header class="sc-host">` (`1440px`) hosting `Constellation(s) — Immersive virtual` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sc-name="Root"`, `data-dc-tpl="4"`, `data-screen-label="Artists"`, `data-dc-tpl="5"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.sc-interp> — `Artists`)**:
-   - Landmark `<section class="sc-interp">` presenting display lead `Artists` and copy excerpt *"Immersive virtual galleries: step into the worlds of AG Z, David "* over `#f8f8f8` canvas and `#111111` ink.
+   - Landmark `<section class="sc-interp">` presenting display lead `Artists` and copy excerpt *"Immersive virtual galleries: step into the worlds of AG Z, David "* over `#f8f8f8` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.scp0> — `Immersive virtual galleries: step `)**:
-   - Landmark `<section class="scp0">` rendering section `Immersive virtual galleries: step into the world` with copy *"AG Z — Ten Thousand Li · Travel and street photography, China"*, asset references (`manifest.webmanifest`, `favicon.svg`, `favicon-32.png`, `favicon-16.png`), and grid rule `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`.
+   - Landmark `<section class="scp0">` rendering section `Immersive virtual galleries: step into the world` with copy *"AG Z — Ten Thousand Li · Travel and street photography, China"*, asset references (`manifest.webmanifest`, `arimo-latin.woff2`, `unpkg.com`, `styles.css`), and grid rule `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`.
 4. **Interactive Detail & Feature Matrix (<section.scp1> — `AG Z — Ten Thousand Li · Travel an`)**:
-   - Landmark `<section class="scp1">` framing `AG Z — Ten Thousand Li · Travel and street photo` and `David Bartus — From Above · Landscape and drone ` (*"David Bartus — From Above · Landscape and drone photography, Hung"*) with `#f3f2f2` surface cards, `#ec3013` accents, and `h4 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); }`.
+   - Landmark `<section class="scp1">` framing `AG Z — Ten Thousand Li · Travel and street photo` and `David Bartus — From Above · Landscape and drone ` (*"David Bartus — From Above · Landscape and drone photography, Hung"*) with `#f3f2f2` surface cards, `#ec3013` accents, and `.grayscale { filter:grayscale(1) contrast(1.08) }`.
 5. **Colophon & Global Directory Footer (<footer.scp2> — `https://constellations.icilalune.com/`)**:
    - Landmark `<footer class="scp2">` anchoring `Constellation(s) — Immersive vir` footer links (`Overview · Index · Archive · About · Contact`), copy *"Palash Bag — Still Water · Macro photography, India"*, and `#201e1d` structural dividers.

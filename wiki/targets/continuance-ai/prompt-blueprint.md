@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: continuance-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "continuance-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Continuance - A novel by Chris Bennett** (`https://continuance.ai/`). A near-future thriller about the people we'd do anything to keep — and what it costs when we succeed.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#343849`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#343849` accents.
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (live computed `body` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `20.3398px` lateral canvas padding with `47.9806px` grid gap.
-- **Border Radius Scale**: `50%`, `var(--card-back-radius)`, `4px`, `.0625rem`.
+- **Border Radius Scale**: `50%`, `4px`, `0.062rem`, `0.125rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 47.9806px`).
@@ -96,10 +96,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 - **Technical / Metadata Stack**: `Roboto Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 187.864px`, `line-height: 216.044px`, `font-weight: 400`, `letter-spacing: -3px`); rule `,h1` (`font-size: var(--font-size-4xl)`).
-- **Section Heading (`H2`)**: observed font-size ladder: `187.864px`, `16px`, `15.3786px`, `140px`, `var(--font-size-sx)`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 187.864px`, `line-height: 216.044px`, `font-weight: 400`, `letter-spacing: -3px`); rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: rule `).h2` (`font-size: var(--font-size-3xl)`, `line-height: .875`, `letter-spacing: calc(-3px/var(--font-...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); CSS variables `--font-family-body: "Roboto Mono","Roboto Mono Fallback"`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,9 +111,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 ### Per-Element Transition & Choreography Rules
 - **Selector `.RandomDots_random-dot__Ptk0X`**: `transition: opacity .1s` extracted from `continuance-ai` stylesheet.
 - **Selector `.WhyNowCard_why-now__card__MXJaO`**: `transition: z-index 0s .8s` extracted from `continuance-ai` stylesheet.
-- **Selector `.WhyNowCard_why-now__card-front__...`**: `transition: transform .8s ease` extracted from `continuance-ai` stylesheet.
+- **Selector `.ButtonMobileMenu_btn-label___e2Hl:after`**: `transition: opacity .3s ease` extracted from `continuance-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.85,0,.15,1)`)**: Governs interactive state transitions across `<nav.SiteIndexNav_site-index-nav__60kV3>` and `<main.home:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -166,13 +166,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.SiteIndexNav_site-index-nav__60kV3> — `continuance-ai`)**:
-   - Landmark `<nav class="SiteIndexNav_site-index-nav__60kV3">` (`1x1px`) hosting `Continuance - A novel by Chris Benne` navigation (`Get the book · Why now · About the author · Top secret · Privacy policy`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.not-found_not-found__code-bg__i2F7C { width:100%;height:100%;z-index:2 }`.
+   - Landmark `<nav class="SiteIndexNav_site-index-nav__60kV3">` (`1x1px`) hosting `Continuance - A novel by Chris Benne` navigation (`Get the book · Why now · About the author · Top secret · Privacy policy`), DOM attributes (`data-tooltip="start"`, `data-cursor="pointer"`, `data-cursor="pointer"`, `data-tooltip="Kaiku Ind."`), and stylesheet rule `.not-found_not-found__code-bg__i2F7C { width:100%;height:100%;z-index:2 }`.
 2. **Hero Stage & Focal Lead (<main.home> — `C O N T I N U A N C E`)**:
    - Landmark `<main class="home">` presenting display lead `C O N T I N U A N C E` and copy excerpt *"SYNCHRONIZING WITH KAIKU SYSTEM _"* over `#f4f4f4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.home:nth(2)> — `C o n t i n u a n c e`)**:
-   - Landmark `<main class="home">` rendering section `C o n t i n u a n c e` with copy *"Mapping neural signatures..."*, asset references (`0807ff31c16ab04c.css`, `a4eac32ba22d1fcc.css`, `a5188067206b89ec.css`, `5b6568268f4e7c11.css`), and grid rule `ot-found_not-found__status-label_... { color:var(--c-font-tertiary);margin-right:calc(5rem/var(--fz-base)) }`.
+   - Landmark `<main class="home">` rendering section `C o n t i n u a n c e` with copy *"Mapping neural signatures..."*, asset references (`0807ff31c16ab04c.css`, `a4eac32ba22d1fcc.css`, `a5188067206b89ec.css`, `5b6568268f4e7c11.css`), and grid rule `.not-found_not-found__status-labe... { color:var(--c-font-tertiary);margin-right:calc(5rem/var(--fz-base)) }`.
 4. **Interactive Detail & Feature Matrix (<main.home:nth(3)> — `Mapping neural signatures...`)**:
-   - Landmark `<main class="home">` framing `Mapping neural signatures...` and `Synchronizing with Kaiku System _` (*"Synchronizing with Kaiku System _"*) with `#c8c8ca` surface cards, `#343849` accents, and `not-found_not-found__error-label_... { color:var(--c-brand-secondary);font-size:var(--font-size-2xl);letter-spa... }`.
+   - Landmark `<main class="home">` framing `Mapping neural signatures...` and `Synchronizing with Kaiku System _` (*"Synchronizing with Kaiku System _"*) with `#c8c8ca` surface cards, `#343849` accents, and `.not-found_not-found__error-label... { color:var(--c-brand-secondary);font-size:var(--font-size-2xl);letter-spa... }`.
 5. **Colophon & Global Directory Footer (<footer.Footer_footer__2_6CR> — `https://continuance.ai/`)**:
    - Landmark `<footer class="Footer_footer__2_6CR">` anchoring `Continuance - A novel by Chris B` footer links (`Get the book · Why now · About the author · Top secret · Privacy policy`), copy *"Synchronizing with Kaiku System"*, and `#ffa500` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -236,34 +236,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 47.9806px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `20.3398px` horizontal padding
 - **Media Queries**: `@media (max-width:1023px)`, `@media (min-width:1024px)`, `@media (min-width:1440px)`, `@media (min-width:769px)`
-- **Corner Radii**: `50%`, `var(--card-back-radius)`, `4px`, `.0625rem`
+- **Corner Radii**: `50%`, `4px`, `0.062rem`, `0.125rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `objectSans`
 - **Body Font Stack**: `Roboto Mono`
 - **Monospace / Technical Font Stack**: `Roboto Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 187.864px`, `line-height: 216.044px`, `font-weight: 400`, `letter-spacing: -3px`); rule `,h1` (`font-size: var(--font-size-4xl)`)
-- **H2 Section Rule**: observed font-size ladder: `187.864px`, `16px`, `15.3786px`, `140px`, `var(--font-size-sx)`
+- **H1 Display Rule**: live computed `h1` (`font-size: 187.864px`, `line-height: 216.044px`, `font-weight: 400`, `letter-spacing: -3px`); rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: rule `).h2` (`font-size: var(--font-size-3xl)`, `line-height: .875`, `letter-spacing: calc(-3px/var(--font-...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); CSS variables `--font-family-body: "Roboto Mono","Roboto Mono Fallback"`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `continuance-ai` (`Continuance - A novel by Chris Bennett`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.SiteIndexNav_site-index-nav__60kV3> — `continuance-ai`)**:
-   - DOM & Selectors: Landmark `<nav class="SiteIndexNav_site-index-nav__60kV3">` (`1x1px`) hosting `Continuance - A novel by Chris Benne` navigation (`Get the book · Why now · About the author · Top secret · Privacy policy`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.not-found_not-found__code-bg__i2F7C { width:100%;height:100%;z-index:2 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.SiteIndexNav_site-index-nav__60kV3> — `continuance-ai`)` (`continuance-ai`) adapts across `@media (max-width:1023px)`, `@media (min-width:1024px)`, `@media (min-width:1440px)`, `@media (min-width:769px)` with `cubic-bezier(.85,0,.15,1)`, `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(0.06,0,0,1)` transitions and links `Get the book · Why now · About the author · Top secret · Privacy policy`.
+   - DOM & Selectors: Landmark `<nav class="SiteIndexNav_site-index-nav__60kV3">` (`1x1px`) hosting `Continuance - A novel by Chris Benne` navigation (`Get the book · Why now · About the author · Top secret · Privacy policy`), DOM attributes (`data-tooltip="start"`, `data-cursor="pointer"`, `data-cursor="pointer"`, `data-tooltip="Kaiku Ind."`), and stylesheet rule `.not-found_not-found__code-bg__i2F7C { width:100%;height:100%;z-index:2 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.SiteIndexNav_site-index-nav__60kV3> — continuance-ai)** (`continuance-ai`) adapts across `@media (max-width:1023px)`, `@media (min-width:1024px)`, `@media (min-width:1440px)`, `@media (min-width:769px)` with `cubic-bezier(.85,0,.15,1)`, `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(0.06,0,0,1)` transitions and links `Get the book · Why now · About the author · Top secret · Privacy policy`.
 2. **Hero Stage & Focal Lead (<main.home> — `C O N T I N U A N C E`)**:
    - DOM & Selectors: Landmark `<main class="home">` presenting display lead `C O N T I N U A N C E` and copy excerpt *"SYNCHRONIZING WITH KAIKU SYSTEM _"* over `#f4f4f4` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#f4f4f4` background with `#000000` headline `C O N T I N U A N C E`.
 3. **Primary Showcase & Content Grid (<main.home:nth(2)> — `C o n t i n u a n c e`)**:
-   - DOM & Selectors: Landmark `<main class="home">` rendering section `C o n t i n u a n c e` with copy *"Mapping neural signatures..."*, asset references (`0807ff31c16ab04c.css`, `a4eac32ba22d1fcc.css`, `a5188067206b89ec.css`, `5b6568268f4e7c11.css`), and grid rule `ot-found_not-found__status-label_... { color:var(--c-font-tertiary);margin-right:calc(5rem/var(--fz-base)) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.home:nth(2)> — `C o n t i n u a n c e`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 47.9806px`) on desktop and Single-column vertical stack at `390px` viewport width with `20.3398px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="home">` rendering section `C o n t i n u a n c e` with copy *"Mapping neural signatures..."*, asset references (`0807ff31c16ab04c.css`, `a4eac32ba22d1fcc.css`, `a5188067206b89ec.css`, `5b6568268f4e7c11.css`), and grid rule `.not-found_not-found__status-labe... { color:var(--c-font-tertiary);margin-right:calc(5rem/var(--fz-base)) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.home:nth(2)> — C o n t i n u a n c e)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 47.9806px`) on desktop and Single-column vertical stack at `390px` viewport width with `20.3398px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.home:nth(3)> — `Mapping neural signatures...`)**:
-   - DOM & Selectors: Landmark `<main class="home">` framing `Mapping neural signatures...` and `Synchronizing with Kaiku System _` (*"Synchronizing with Kaiku System _"*) with `#c8c8ca` surface cards, `#343849` accents, and `not-found_not-found__error-label_... { color:var(--c-brand-secondary);font-size:var(--font-size-2xl);letter-spa... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.home:nth(3)> — `Mapping neural signatures...`)` uses `50%`, `var(--card-back-radius)`, `4px`, `.0625rem` radii, `#343849` highlights, and assets (0807ff31c16ab04c.css, a4eac32ba22d1fcc.css, a5188067206b89ec.css).
+   - DOM & Selectors: Landmark `<main class="home">` framing `Mapping neural signatures...` and `Synchronizing with Kaiku System _` (*"Synchronizing with Kaiku System _"*) with `#c8c8ca` surface cards, `#343849` accents, and `.not-found_not-found__error-label... { color:var(--c-brand-secondary);font-size:var(--font-size-2xl);letter-spa... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.home:nth(3)> — Mapping neural signatures...)** uses `50%`, `4px`, `0.062rem`, `0.125rem` radii, `#343849` highlights, and assets (0807ff31c16ab04c.css, a4eac32ba22d1fcc.css, a5188067206b89ec.css).
 5. **Colophon & Global Directory Footer (<footer.Footer_footer__2_6CR> — `https://continuance.ai/`)**:
    - DOM & Selectors: Landmark `<footer class="Footer_footer__2_6CR">` anchoring `Continuance - A novel by Chris B` footer links (`Get the book · Why now · About the author · Top secret · Privacy policy`), copy *"Synchronizing with Kaiku System"*, and `#ffa500` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.Footer_footer__2_6CR> — `https://continuance.ai/`)` aligns to `1440px` (live computed `body` `max-width`) with `20.3398px` lateral canvas padding with `47.9806px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.Footer_footer__2_6CR> — https://continuance.ai/)** aligns to `1440px` (live computed `body` `max-width`) with `20.3398px` lateral canvas padding with `47.9806px` grid gap and attributes (data-tooltip="start", data-cursor="pointer", data-cursor="pointer").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"SYNCHRONIZING WITH KAIKU SYSTEM _"*
@@ -275,19 +275,21 @@ Scaffold `continuance-ai` (`Continuance - A novel by Chris Bennett`) with these 
 - **Primary Easing Functions**: `cubic-bezier(.85,0,.15,1)`, `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(0.06,0,0,1)`
 - **Extracted Stylesheet Rules (`continuance-ai`)**:
 - `.not-found_not-found__code-bg__i2F7C { width:100%;height:100%;z-index:2 }`
-- `ot-found_not-found__status-label_... { color:var(--c-font-tertiary);margin-right:calc(5rem/var(--fz-base)) }`
-- `not-found_not-found__error-label_... { color:var(--c-brand-secondary);font-size:var(--font-size-2xl);letter-spa... }`
-- `ound_not-found__error-msg__Vl7dG:... { content:"";display:block;position:absolute;width:9px;height:9px;backgrou... }`
+- `.not-found_not-found__status-labe... { color:var(--c-font-tertiary);margin-right:calc(5rem/var(--fz-base)) }`
+- `.not-found_not-found__error-label... { color:var(--c-brand-secondary);font-size:var(--font-size-2xl);letter-spa... }`
 - `.not-found_not-found__redirect__D... { font-size:var(--font-size-sx);line-height:125%;color:var(--c-bg-tertiary... }`
+- `.not-found_not-found__redirect-ic... { width:20px;height:20px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.RandomDots_random-dot__Ptk0X`**: `transition: opacity .1s` extracted from `continuance-ai` stylesheet.
 - **Selector `.WhyNowCard_why-now__card__MXJaO`**: `transition: z-index 0s .8s` extracted from `continuance-ai` stylesheet.
-- **Selector `.WhyNowCard_why-now__card-front__...`**: `transition: transform .8s ease` extracted from `continuance-ai` stylesheet.
+- **Selector `.ButtonMobileMenu_btn-label___e2Hl:after`**: `transition: opacity .3s ease` extracted from `continuance-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.85,0,.15,1)`)**: Governs interactive state transitions across `<nav.SiteIndexNav_site-index-nav__60kV3>` and `<main.home:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: C O N T I N U A N C E (0%).
+- **Dynamic Hero Entry Choreography (`continuance-ai`)**: Orchestrate `<main.home>` (`C O N T I N U A N C E`, `187.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.85,0,.15,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`continuance-ai`)**: Implement `native` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`continuance-ai`)**: C O N T I N U A N C E (0%).
+- **Hover & State Micro-Physics (`continuance-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.home>` and `<main.home:nth(2)>` with `cubic-bezier(.85,0,.15,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `continuance-ai`.

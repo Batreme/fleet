@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: wedding-s-tmro-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "wedding-s-tmro-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f7f7` / `#3
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Wedding Invitation · Yuri & Tomoro** (`https://wedding.s-tmro.com/`). 結婚式へのご招待です。日時は2026年11月29日（いい肉の日）、10:00に受付、10:30に開始です。会場は桜通線「国際センター」駅近くのレストラン「recipe」です。
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f7f7f7` / `#333333`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f7f7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f7f7` / `#3
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10472px` / doc `11373px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `10px` lateral canvas padding with `40px` grid gap.
-- **Border Radius Scale**: `2px`, `6px`, `8px`, `0px`.
+- **Border Radius Scale**: `2px`, `6px`, `8px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`).
@@ -97,7 +97,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f7f7` / `#3
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: rule `h1` (`font-size: 3em`, `font-weight: 700`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 48px`, `line-height: 1.08`, `font-weight: 600`); rule `h1` (`font-size: 3em`, `font-weight: 700`).
 - **Section Heading (`H2`)**: rule `h2` (`font-size: 2em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `body` (`line-height: 1`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 36px`, `line-height: 36px`, `font-weight: 400`, `letter-spacing: 0.72px`).
@@ -110,9 +110,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f7f7` / `#3
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0.4,0,1)`, `cubic-bezier(.4,.4,0,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `wedding-s-tmro-com` stylesheet.
 - **Selector `body`**: `transition: background 0.5s cubic-bezier(0.4,0.4,0,1)` extracted from `wedding-s-tmro-com` stylesheet.
-- **Selector `.video-container`**: `transition: all 0.3s cubic-bezier(0.4,0.4,0,1)` extracted from `wedding-s-tmro-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0.4,0,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.section:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -167,13 +165,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f7f7` / `#3
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `wedding-s-tmro-com`)**:
-   - Landmark `<header class="lenis">` (`1440px`) hosting `Wedding Invitation · Yuri & Tomoro` navigation (`@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`), DOM attributes (`data-appear`, `data-inited-appear`, `data-sd-img-src="https://storage.googl..."`, `data-sd-img-src="https://storage.googl..."`), and stylesheet rule `html.lenis body { height: auto; }`.
+   - Landmark `<header class="lenis">` (`1440px`) hosting `Wedding Invitation · Yuri & Tomoro` navigation (`@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`), DOM attributes (`data-appear`, `data-inited-appear`, `data-sd-img-src="https://storage.googl..."`, `data-sd-img-src="https://storage.googl..."`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events: none; }`.
 2. **Hero Stage & Focal Lead (<section.section> — `Wedding Invitation · Yuri & Tomoro`)**:
    - Landmark `<section class="section">` presenting display lead `Wedding Invitation · Yuri & Tomoro` and copy excerpt *"Yuri Kunimatsu & Tomoro Sugawara Wedding Ceremony"* over `#f7f7f7` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="section">` rendering section `Featured Work & Interactive Showcase` with copy *"“ii-fuku-nohi” & “ii-niku-nohi”"*, asset references (`84a82c89-316b-4152-8b5a-bb944f91e1b1`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.lenis-stopped { overflow: clip; }`.
+   - Landmark `<section class="section">` rendering section `Featured Work & Interactive Showcase` with copy *"“ii-fuku-nohi” & “ii-niku-nohi”"*, asset references (`84a82c89-316b-4152-8b5a-bb944f91e1b1`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `html { height: 100%; padding: 0; margin: 0; scroll-behavior: smooth; -webkit-fo... }`.
 4. **Interactive Detail & Feature Matrix (<section.section:nth(3)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="section">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"mixture restaurant"*) with `#ffffff` surface cards, `#333333` accents, and `.lenis.lenis-smooth iframe { pointer-events: none; }`.
+   - Landmark `<section class="section">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"mixture restaurant"*) with `#ffffff` surface cards, `#333333` accents, and `button { pointer-events: all; cursor: pointer; user-select: none; }`.
 5. **Colophon & Global Directory Footer (<footer.text> — `https://wedding.s-tmro.com/`)**:
    - Landmark `<footer class="text">` anchoring `Wedding Invitation · Yuri & Tomo` footer links (`@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`), copy *"Good clothes Good meats Good Fortunes"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -245,13 +243,13 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `10px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion: reduce)`, `@media (min-resolution: 1.5dppx)`, `@media (min-resolution: 1dppx) and (max-resolution: 1.5dppx)`, `@media (max-resolution: 1dppx)`
-- **Corner Radii**: `2px`, `6px`, `8px`, `0px`
+- **Corner Radii**: `2px`, `6px`, `8px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Stack Sans Notch`
 - **Body Font Stack**: `Italianno`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: rule `h1` (`font-size: 3em`, `font-weight: 700`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 48px`, `line-height: 1.08`, `font-weight: 600`); rule `h1` (`font-size: 3em`, `font-weight: 700`)
 - **H2 Section Rule**: rule `h2` (`font-size: 2em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `body` (`line-height: 1`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 36px`, `line-height: 36px`, `font-weight: 400`, `letter-spacing: 0.72px`)
@@ -259,20 +257,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `wedding-s-tmro-com` (`Wedding Invitation · Yuri & Tomoro`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `wedding-s-tmro-com`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440px`) hosting `Wedding Invitation · Yuri & Tomoro` navigation (`@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`), DOM attributes (`data-appear`, `data-inited-appear`, `data-sd-img-src="https://storage.googl..."`, `data-sd-img-src="https://storage.googl..."`), and stylesheet rule `html.lenis body { height: auto; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `wedding-s-tmro-com`)` (`wedding-s-tmro-com`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-resolution: 1.5dppx)`, `@media (min-resolution: 1dppx) and (max-resolution: 1.5dppx)`, `@media (max-resolution: 1dppx)` with `cubic-bezier(0.4,0.4,0,1)`, `cubic-bezier(.4,.4,0,1)` transitions and links `@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440px`) hosting `Wedding Invitation · Yuri & Tomoro` navigation (`@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`), DOM attributes (`data-appear`, `data-inited-appear`, `data-sd-img-src="https://storage.googl..."`, `data-sd-img-src="https://storage.googl..."`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events: none; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — wedding-s-tmro-com)** (`wedding-s-tmro-com`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-resolution: 1.5dppx)`, `@media (min-resolution: 1dppx) and (max-resolution: 1.5dppx)`, `@media (max-resolution: 1dppx)` with `cubic-bezier(0.4,0.4,0,1)`, `cubic-bezier(.4,.4,0,1)` transitions and links `@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`.
 2. **Hero Stage & Focal Lead (<section.section> — `Wedding Invitation · Yuri & Tomoro`)**:
    - DOM & Selectors: Landmark `<section class="section">` presenting display lead `Wedding Invitation · Yuri & Tomoro` and copy excerpt *"Yuri Kunimatsu & Tomoro Sugawara Wedding Ceremony"* over `#f7f7f7` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f7f7` background with `#000000` headline `Wedding Invitation · Yuri & Tomoro`.
 3. **Primary Showcase & Content Grid (<section.section:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<section class="section">` rendering section `Featured Work & Interactive Showcase` with copy *"“ii-fuku-nohi” & “ii-niku-nohi”"*, asset references (`84a82c89-316b-4152-8b5a-bb944f91e1b1`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.lenis-stopped { overflow: clip; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section:nth(2)> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section">` rendering section `Featured Work & Interactive Showcase` with copy *"“ii-fuku-nohi” & “ii-niku-nohi”"*, asset references (`84a82c89-316b-4152-8b5a-bb944f91e1b1`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `html { height: 100%; padding: 0; margin: 0; scroll-behavior: smooth; -webkit-fo... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section:nth(2)> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section:nth(3)> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="section">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"mixture restaurant"*) with `#ffffff` surface cards, `#333333` accents, and `.lenis.lenis-smooth iframe { pointer-events: none; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section:nth(3)> — `Technical Architecture & Narrative`)` uses `2px`, `6px`, `8px`, `0px` radii, `#333333` highlights, and assets (84a82c89-316b-4152-8b5a-bb944f91e1b1, fonts.googleapis.com, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<section class="section">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"mixture restaurant"*) with `#ffffff` surface cards, `#333333` accents, and `button { pointer-events: all; cursor: pointer; user-select: none; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section:nth(3)> — Technical Architecture & Narrative)** uses `2px`, `6px`, `8px` radii, `#333333` highlights, and assets (84a82c89-316b-4152-8b5a-bb944f91e1b1, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.text> — `https://wedding.s-tmro.com/`)**:
    - DOM & Selectors: Landmark `<footer class="text">` anchoring `Wedding Invitation · Yuri & Tomo` footer links (`@recipe · MESSAGE · INFORMATION · YOUR REPLY · @recipe @recipe`), copy *"Good clothes Good meats Good Fortunes"*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.text> — `https://wedding.s-tmro.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `40px` grid gap and attributes (data-appear, data-inited-appear, data-sd-img-src="https://storage.googl...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.text> — https://wedding.s-tmro.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `40px` grid gap and attributes (data-appear, data-inited-appear, data-sd-img-src="https://storage.googl...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Yuri Kunimatsu & Tomoro Sugawara Wedding Ceremony"*
@@ -283,20 +281,20 @@ Scaffold `wedding-s-tmro-com` (`Wedding Invitation · Yuri & Tomoro`) with these
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.4,0.4,0,1)`, `cubic-bezier(.4,.4,0,1)`
 - **Extracted Stylesheet Rules (`wedding-s-tmro-com`)**:
-- `html.lenis body { height: auto; }`
-- `.lenis-stopped { overflow: clip; }`
 - `.lenis.lenis-smooth iframe { pointer-events: none; }`
-- `.lenis.lenis-autoToggle { transition-property: overflow; transition-duration: 1ms; transition-beha... }`
 - `html { height: 100%; padding: 0; margin: 0; scroll-behavior: smooth; -webkit-fo... }`
+- `button { pointer-events: all; cursor: pointer; user-select: none; }`
+- `.img { height: auto; }`
+- `.box::-webkit-scrollbar { display: none; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `wedding-s-tmro-com` stylesheet.
 - **Selector `body`**: `transition: background 0.5s cubic-bezier(0.4,0.4,0,1)` extracted from `wedding-s-tmro-com` stylesheet.
-- **Selector `.video-container`**: `transition: all 0.3s cubic-bezier(0.4,0.4,0,1)` extracted from `wedding-s-tmro-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0.4,0,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.section:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11373px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: #message (0%) -> #message (8%) -> #message (24%) -> Section @ 41% (41%) -> #reply (65%) -> #reply (81%) -> #reply (97%) -> #reply (100%).
+- **Dynamic Hero Entry Choreography (`wedding-s-tmro-com`)**: Orchestrate `<section.section>` (`Wedding Invitation · Yuri & Tomoro`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0.4,0,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`wedding-s-tmro-com`)**: Implement `native` progression up to `11373px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`wedding-s-tmro-com`)**: #message (0%) -> #message (8%) -> #message (24%) -> Section @ 41% (41%) -> #reply (65%) -> #reply (81%) -> #reply (97%) -> #reply (100%).
+- **Hover & State Micro-Physics (`wedding-s-tmro-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.section:nth(2)>` with `cubic-bezier(0.4,0.4,0,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `wedding-s-tmro-com`.

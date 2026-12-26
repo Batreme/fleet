@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-bitwip-fr_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-bitwip-fr_en"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Communications consulting agency for Overseas France · Bitwip** (`https://www.bitwip.fr/en`). Communications consulting agency in Overseas France and Occitanie: strategy, branding, web and campaigns. French Guiana, Martinique, Guad...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas, `#ffffff` ink, `#fc622a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121414` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fc622a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Cabinet Grotesk` across display (`Bitwip, tech and creative communicat`) and body copy, paired with `SF Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `74em` container bounds (`gap: 31.68px`, padding `12px`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `74em` container bounds (`gap: 31.68px`, padding `12px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=11342px` / doc `12242px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `74em` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `12px` lateral canvas padding with `31.68px` grid gap.
-- **Border Radius Scale**: `50%`, `999px`, `6px`, `var(--pill)`.
+- **Border Radius Scale**: `50%`, `999px`, `6px`, `31px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 74em`, `gap: 31.68px`).
@@ -61,14 +61,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#121414` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0a0a0a` | `.nav__bar::before { background: #0a0a0a }` |
+| **Elevated Surface / Card Substrate** | `#333333` | `.phero__kb { background: #333333 }` |
 | **Interactive Accent / Highlight** | `#fc622a` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#b23c0b` | `var(--papaye-ink)` in `:root` |
+| **Secondary / Muted Copy** | `#808080` | contrast-calibrated muted step derived from live computed `html` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#333535` | `var(--line)` in `:root` (`rgba(255,255,255,.14)`) |
 | **Variable Token (`--noir`)** | `#000000` | `var(--noir)` in `:root` |
 | **Variable Token (`--ink`)** | `#0b0b0b` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-2`)** | `#141414` | `var(--ink-2)` in `:root` |
 | **Variable Token (`--papaye-titre`)** | `#ee5520` | `var(--papaye-titre)` in `:root` |
+| **Variable Token (`--papaye-ink`)** | `#b23c0b` | `var(--papaye-ink)` in `:root` |
 | **Variable Token (`--papier`)** | `#f4efe7` | `var(--papier)` in `:root` |
 | **Variable Token (`--papier-2`)** | `#eae3d8` | `var(--papier-2)` in `:root` |
 | **Variable Token (`--encre`)** | `#121212` | `var(--encre)` in `:root` |
@@ -103,10 +104,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 - **Technical / Metadata Stack**: `SF Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 37.76px`, `line-height: 58.528px`, `font-weight: 400`); CSS variables `--t-h1: clamp(2.75rem,1.6rem + 4.6vw,6rem)`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 91.84px`, `line-height: 90.0032px`, `font-weight: 500`, `letter-spacing: -3.6736px`); CSS variables `--t-h2: clamp(2.375rem,1.55rem + 3.4vw,5rem)`; rule `h2` (`font-size: var(--t-h3)`, `line-height: 1.12`, `letter-spacing: -.025em`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--t-body: clamp(1.0625rem,1rem + .2vw,1.1875rem)`; rule `p` (`font-size: clamp(1.625rem,.9rem + 1.6vw,...`, `line-height: 1.16`, `letter-spacing: -.03em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--f-label: "Clash Display","Cabinet Grotesk","Helvetica Neue",Arial,sans-serif`, `--t-small: .9375rem`, `--t-label: .75rem`; rule `.label` (`font-size: .6875rem`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 37.76px`, `line-height: 58.528px`, `font-weight: 400`); CSS variables `--t-h1: clamp(2.75rem,1.6rem + 4.6vw,6rem)`; rule `).h1` (`font-size: var(--t-h1)`, `line-height: .98`, `letter-spacing: -.035em`, `font-weight: 500`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 91.84px`, `line-height: 90.0032px`, `font-weight: 500`, `letter-spacing: -3.6736px`); CSS variables `--t-h2: clamp(2.375rem,1.55rem + 3.4vw,5rem)`; rule `).h2` (`font-size: var(--t-h2)`, `line-height: 1`, `letter-spacing: -.035em`, `font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--t-body: clamp(1.0625rem,1rem + .2vw,1.1875rem)`; rule `)body` (`font-size: var(--t-body)`, `line-height: 1.55`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--f-label: "Clash Display","Cabinet Grotesk","Helvetica Neue",Arial,sans-serif`, `--t-small: .9375rem`, `--t-label: .75rem`; rule `).label` (`font-size: var(--t-label)`, `line-height: 1.2`, `letter-spacing: .14em`, `font-weight: 600`).
 
 ---
 
@@ -117,10 +118,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.skip`**: `transition: top .2s` extracted from `www-bitwip-fr_en` stylesheet.
-- **Selector `.sw__in .etoile)`**: `transition: none` extracted from `www-bitwip-fr_en` stylesheet.
 - **Selector `.forme--fin`**: `transition: rotate .9s var(--ease)` extracted from `www-bitwip-fr_en` stylesheet.
+- **Selector `.btn::before`**: `transition: transform .7s var(--ease)` extracted from `www-bitwip-fr_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.sec>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hh>` and `<section.sec>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `12242px`, deepest scrollY reached `11342px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -177,15 +178,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `www-bitwip-fr_en`)**:
-   - Landmark `<header class="nav nav--allegee">` (`721x76px`) hosting `Communications consulting agency for` navigation (`Services · All our services · Work · View all work · Culture & tourism`), DOM attributes (`data-gdifilm="direct"`, `data-page="accueil"`, `data-variante="allegee"`, `data-entree`), and stylesheet rule `root { --gc-x:0px }`.
+   - Landmark `<header class="nav nav--allegee">` (`721x76px`) hosting `Communications consulting agency for` navigation (`Services · All our services · Work · View all work · Culture & tourism`), DOM attributes (`data-gdifilm="direct"`, `data-page="accueil"`, `data-variante="allegee"`, `data-entree`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1... }`.
 2. **Hero Stage & Focal Lead (<section.hh> — `Bitwip, tech and creative communic`)**:
    - Landmark `<section class="hh mj">` presenting display lead `Bitwip, tech and creative communications agency T...` and copy excerpt *"Bitwip supports impact-driven projects in Overseas France and acr"* over `#121414` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.sec> — `We believe in meaningful communica`)**:
-   - Landmark `<section class="sec papier">` rendering section `We believe in meaningful communication` with copy *"Bitwip, tech and creative communications agency"*, asset references (`mesure.js`, `consentement.js`, `favicon-b-fond-noir.webp`, `CabinetGrotesk-900.woff2`), and grid rule `after { box-sizing:border-box }`.
+   - Landmark `<section class="sec papier">` rendering section `We believe in meaningful communication` with copy *"Committed to CSR AFNOR"*, asset references (`CabinetGrotesk-900.woff2`, `showreel-bitwip-agence-communicat...`, `Baila-Regular.woff2`, `CabinetGrotesk-300.woff2`), and grid rule `main { background:var(--noir) }`.
 4. **Interactive Detail & Feature Matrix (<section.sec:nth(2)> — `Our services`)**:
-   - Landmark `<section class="sec">` framing `Our services` and `Strategy & consulting` (*"The communications agency where"*) with `#0a0a0a` surface cards, `#fc622a` accents, and `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1... }`.
+   - Landmark `<section class="sec">` framing `Our services` and `Strategy & consulting` (*"Activator France Num"*) with `#333333` surface cards, `#fc622a` accents, and `img { height:auto }`.
 5. **Colophon & Global Directory Footer (<footer.pied> — `https://www.bitwip.fr/en`)**:
-   - Landmark `<footer class="pied">` anchoring `Communications consulting agency` footer links (`Services · All our services · Work · View all work · Culture & tourism`), copy *"c r e a t i v i t y"*, and `#333535` structural dividers.
+   - Landmark `<footer class="pied">` anchoring `Communications consulting agency` footer links (`Services · All our services · Work · View all work · Culture & tourism`), copy *"Founded in French Guiana in 2012, Bitwip is a team working a"*, and `#333535` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Bitwip, tech and creative communications agency T...` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `7%`): Active landmark `#hh` · sticky/fixed elements: `2`
@@ -217,7 +218,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121414` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fc622a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Cabinet Grotesk` across display (`Bitwip, tech and creative communicat`) and body copy, paired with `SF Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `74em` container bounds (`gap: 31.68px`, padding `12px`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `74em` container bounds (`gap: 31.68px`, padding `12px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-bitwip-fr_en` in your global stylesheet:
@@ -246,14 +247,15 @@ Declare and consume these exact custom properties extracted from `www-bitwip-fr_
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#121414` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#0a0a0a` — grounded in `.nav__bar::before { background: #0a0a0a }`
+- **Elevated Surface / Card Substrate**: `#333333` — grounded in `.phero__kb { background: #333333 }`
 - **Interactive Accent / Highlight**: `#fc622a` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#b23c0b` — grounded in `var(--papaye-ink)` in `:root`
+- **Secondary / Muted Copy**: `#808080` — grounded in contrast-calibrated muted step derived from live computed `html` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#333535` — grounded in `var(--line)` in `:root` (`rgba(255,255,255,.14)`)
 - **Variable Token (`--noir`)**: `#000000` — grounded in `var(--noir)` in `:root`
 - **Variable Token (`--ink`)**: `#0b0b0b` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--ink-2`)**: `#141414` — grounded in `var(--ink-2)` in `:root`
 - **Variable Token (`--papaye-titre`)**: `#ee5520` — grounded in `var(--papaye-titre)` in `:root`
+- **Variable Token (`--papaye-ink`)**: `#b23c0b` — grounded in `var(--papaye-ink)` in `:root`
 - **Variable Token (`--papier`)**: `#f4efe7` — grounded in `var(--papier)` in `:root`
 - **Variable Token (`--papier-2`)**: `#eae3d8` — grounded in `var(--papier-2)` in `:root`
 - **Variable Token (`--encre`)**: `#121212` — grounded in `var(--encre)` in `:root`
@@ -266,60 +268,62 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 74em`, `gap: 31.68px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `12px` horizontal padding
 - **Media Queries**: `@media (max-width:900px)`, `@media (max-width:760px)`, `@media (max-width:340px)`, `@media (prefers-reduced-motion:no-preference)`
-- **Corner Radii**: `50%`, `999px`, `6px`, `var(--pill)`
+- **Corner Radii**: `50%`, `999px`, `6px`, `31px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Cabinet Grotesk`
 - **Body Font Stack**: `Cabinet Grotesk`
 - **Monospace / Technical Font Stack**: `SF Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 37.76px`, `line-height: 58.528px`, `font-weight: 400`); CSS variables `--t-h1: clamp(2.75rem,1.6rem + 4.6vw,6rem)`
-- **H2 Section Rule**: live computed `h2` (`font-size: 91.84px`, `line-height: 90.0032px`, `font-weight: 500`, `letter-spacing: -3.6736px`); CSS variables `--t-h2: clamp(2.375rem,1.55rem + 3.4vw,5rem)`; rule `h2` (`font-size: var(--t-h3)`, `line-height: 1.12`, `letter-spacing: -.025em`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--t-body: clamp(1.0625rem,1rem + .2vw,1.1875rem)`; rule `p` (`font-size: clamp(1.625rem,.9rem + 1.6vw,...`, `line-height: 1.16`, `letter-spacing: -.03em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--f-label: "Clash Display","Cabinet Grotesk","Helvetica Neue",Arial,sans-serif`, `--t-small: .9375rem`, `--t-label: .75rem`; rule `.label` (`font-size: .6875rem`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 37.76px`, `line-height: 58.528px`, `font-weight: 400`); CSS variables `--t-h1: clamp(2.75rem,1.6rem + 4.6vw,6rem)`; rule `).h1` (`font-size: var(--t-h1)`, `line-height: .98`, `letter-spacing: -.035em`, `font-weight: 500`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 91.84px`, `line-height: 90.0032px`, `font-weight: 500`, `letter-spacing: -3.6736px`); CSS variables `--t-h2: clamp(2.375rem,1.55rem + 3.4vw,5rem)`; rule `).h2` (`font-size: var(--t-h2)`, `line-height: 1`, `letter-spacing: -.035em`, `font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--t-body: clamp(1.0625rem,1rem + .2vw,1.1875rem)`; rule `)body` (`font-size: var(--t-body)`, `line-height: 1.55`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18.88px`, `line-height: 29.264px`, `font-weight: 400`); CSS variables `--f-label: "Clash Display","Cabinet Grotesk","Helvetica Neue",Arial,sans-serif`, `--t-small: .9375rem`, `--t-label: .75rem`; rule `).label` (`font-size: var(--t-label)`, `line-height: 1.2`, `letter-spacing: .14em`, `font-weight: 600`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-bitwip-fr_en` (`Communications consulting agency for Overseas France · Bitwip`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `www-bitwip-fr_en`)**:
-   - DOM & Selectors: Landmark `<header class="nav nav--allegee">` (`721x76px`) hosting `Communications consulting agency for` navigation (`Services · All our services · Work · View all work · Culture & tourism`), DOM attributes (`data-gdifilm="direct"`, `data-page="accueil"`, `data-variante="allegee"`, `data-entree`), and stylesheet rule `root { --gc-x:0px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `www-bitwip-fr_en`)` (`www-bitwip-fr_en`) adapts across `@media (max-width:900px)`, `@media (max-width:760px)`, `@media (max-width:340px)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Services · All our services · Work · View all work · Culture & tourism`.
+   - DOM & Selectors: Landmark `<header class="nav nav--allegee">` (`721x76px`) hosting `Communications consulting agency for` navigation (`Services · All our services · Work · View all work · Culture & tourism`), DOM attributes (`data-gdifilm="direct"`, `data-page="accueil"`, `data-variante="allegee"`, `data-entree`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — www-bitwip-fr_en)** (`www-bitwip-fr_en`) adapts across `@media (max-width:900px)`, `@media (max-width:760px)`, `@media (max-width:340px)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Services · All our services · Work · View all work · Culture & tourism`.
 2. **Hero Stage & Focal Lead (<section.hh> — `Bitwip, tech and creative communic`)**:
    - DOM & Selectors: Landmark `<section class="hh mj">` presenting display lead `Bitwip, tech and creative communications agency T...` and copy excerpt *"Bitwip supports impact-driven projects in Overseas France and acr"* over `#121414` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#121414` background with `#ffffff` headline `Bitwip, tech and creative communications agency T...`.
 3. **Primary Showcase & Content Grid (<section.sec> — `We believe in meaningful communica`)**:
-   - DOM & Selectors: Landmark `<section class="sec papier">` rendering section `We believe in meaningful communication` with copy *"Bitwip, tech and creative communications agency"*, asset references (`mesure.js`, `consentement.js`, `favicon-b-fond-noir.webp`, `CabinetGrotesk-900.woff2`), and grid rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sec> — `We believe in meaningful communica`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 74em`, `gap: 31.68px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="sec papier">` rendering section `We believe in meaningful communication` with copy *"Committed to CSR AFNOR"*, asset references (`CabinetGrotesk-900.woff2`, `showreel-bitwip-agence-communicat...`, `Baila-Regular.woff2`, `CabinetGrotesk-300.woff2`), and grid rule `main { background:var(--noir) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.sec> — We believe in meaningful communica)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 74em`, `gap: 31.68px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sec:nth(2)> — `Our services`)**:
-   - DOM & Selectors: Landmark `<section class="sec">` framing `Our services` and `Strategy & consulting` (*"The communications agency where"*) with `#0a0a0a` surface cards, `#fc622a` accents, and `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sec:nth(2)> — `Our services`)` uses `50%`, `999px`, `6px`, `var(--pill)` radii, `#fc622a` highlights, and assets (mesure.js, consentement.js, favicon-b-fond-noir.webp).
+   - DOM & Selectors: Landmark `<section class="sec">` framing `Our services` and `Strategy & consulting` (*"Activator France Num"*) with `#333333` surface cards, `#fc622a` accents, and `img { height:auto }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sec:nth(2)> — Our services)** uses `50%`, `999px`, `6px`, `31px` radii, `#fc622a` highlights, and assets (CabinetGrotesk-900.woff2, showreel-bitwip-agence-communicat..., Baila-Regular.woff2).
 5. **Colophon & Global Directory Footer (<footer.pied> — `https://www.bitwip.fr/en`)**:
-   - DOM & Selectors: Landmark `<footer class="pied">` anchoring `Communications consulting agency` footer links (`Services · All our services · Work · View all work · Culture & tourism`), copy *"c r e a t i v i t y"*, and `#333535` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.pied> — `https://www.bitwip.fr/en`)` aligns to `74em` (non-`@media` desktop container stylesheet rule) with `12px` lateral canvas padding with `31.68px` grid gap and attributes (data-gdifilm="direct", data-page="accueil", data-variante="allegee").
+   - DOM & Selectors: Landmark `<footer class="pied">` anchoring `Communications consulting agency` footer links (`Services · All our services · Work · View all work · Culture & tourism`), copy *"Founded in French Guiana in 2012, Bitwip is a team working a"*, and `#333535` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.pied> — https://www.bitwip.fr/en)** aligns to `74em` (non-`@media` desktop container stylesheet rule) with `12px` lateral canvas padding with `31.68px` grid gap and attributes (data-gdifilm="direct", data-page="accueil", data-variante="allegee").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Bitwip supports impact-driven projects in Overseas France and across the French-sp..."*
-- Copy Excerpt 2: *"Bitwip, tech and creative communications agency"*
-- Copy Excerpt 3: *"The communications agency where"*
-- Copy Excerpt 4: *"c r e a t i v i t y"*
+- Copy Excerpt 2: *"Committed to CSR AFNOR"*
+- Copy Excerpt 3: *"Activator France Num"*
+- Copy Excerpt 4: *"Founded in French Guiana in 2012, Bitwip is a team working across French Guiana, M..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`www-bitwip-fr_en`)**:
-- `root { --gc-x:0px }`
-- `after { box-sizing:border-box }`
 - `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1... }`
-- `html.is-geste:root { scroll-behavior:smooth }`
 - `main { background:var(--noir) }`
+- `img { height:auto }`
+- `button { background:none;border:0;padding:0;cursor:pointer }`
+- `html.vt-local { view-transition-name:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.skip`**: `transition: top .2s` extracted from `www-bitwip-fr_en` stylesheet.
-- **Selector `.sw__in .etoile)`**: `transition: none` extracted from `www-bitwip-fr_en` stylesheet.
 - **Selector `.forme--fin`**: `transition: rotate .9s var(--ease)` extracted from `www-bitwip-fr_en` stylesheet.
+- **Selector `.btn::before`**: `transition: transform .7s var(--ease)` extracted from `www-bitwip-fr_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.sec>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hh>` and `<section.sec>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12242px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Bitwip, tech and creative c... (0%) -> #hh (7%) -> #expertises (22%) -> Mobapi (45%) -> More than 100 clients trust us (60%) -> 14 stores, one territory: h... (82%) -> Footer (97%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Services submenu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/en/work` (detail, MPA), `/en/about` (detail, direct), `/en/news` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-bitwip-fr_en`)**: Orchestrate `<section.hh>` (`Bitwip, tech and creative communi...`, `37.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-bitwip-fr_en`)**: Implement `native` progression up to `12242px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-bitwip-fr_en`)**: Bitwip, tech and creative c... (0%) -> #hh (7%) -> #expertises (22%) -> Mobapi (45%) -> More than 100 clients trust us (60%) -> 14 stores, one territory: h... (82%) -> Footer (97%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-bitwip-fr_en`)**: Replicate interactive menu toggle (`Services submenu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-bitwip-fr_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hh>` and `<section.sec>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-bitwip-fr_en`)**: Scaffold internal routes `/en/work` (detail, MPA), `/en/about` (detail, direct), `/en/news` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-bitwip-fr_en`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ladolfinajumping-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "ladolfinajumping-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fbe0b6` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#162638` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: ladolfinajumping-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **La Dolfina Jumping. World class genetics, breed in Argentina** (`https://ladolfinajumping.com/`). We are dedicated to create the finest show jumping horses through our cutting-edge breeding program in Argentina by sourcing and importin...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fbe0b6` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#162638` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fbe0b6` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#162638` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Marcellus` for display copy (`DELIVERING ACCESS TO EXCEPTIONAL BLO`) with `Dualis Lite`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 10px`, padding `45vw`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 10px`, padding `45vw`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine.
 
 ---
 
@@ -62,15 +62,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `main` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f3f3` | `.loader__progress:before { background-color: #f3f3f3 }` |
-| **Interactive Accent / Highlight** | `#fbe0b6` | `var(--color-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#c7bcac` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#be7e21` | `.cursor-dot { border: #be7e21 }` |
+| **Interactive Accent / Highlight** | `#162638` | live computed `button` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#162638` | live computed `button` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#dddddd` | `.tree--horizontal li:before { border-left: #dddddd }` |
+| **Variable Token (`--color-primary`)** | `#fbe0b6` | `var(--color-primary)` in `:root` |
 | **Variable Token (`--color-secondary`)** | `#0a1b2e` | `var(--color-secondary)` in `:root` |
+| **Variable Token (`--color-tertiary`)** | `#be7e21` | `var(--color-tertiary)` in `:root` |
+| **Variable Token (`--color-quaternary`)** | `#c7bcac` | `var(--color-quaternary)` in `:root` |
 | **Variable Token (`--color-p`)** | `#475768` | `var(--color-p)` in `:root` |
 | **Variable Token (`--color-dark-strong`)** | `#0d1620` | `var(--color-dark-strong)` in `:root` |
-| **Variable Token (`--color-footer`)** | `#162638` | `var(--color-footer)` in `:root` |
 | **Variable Token (`--form-brdr`)** | `#efe7dc` | `var(--form-brdr)` in `:root` |
-| **Variable Token (`--swiper-theme-color`)** | `#007aff` | `var(--swiper-theme-color)` in stylesheet |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -87,10 +88,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--color-footer` | `#162638` | Brand / Palette Token |
 | `--form-brdr` | `2px solid #efe7dc` | Color / Atmospheric Token |
 | `--font-secondary` | `"Alpine Script"` | Brand / Palette Token |
-| `--swiper-theme-color` | `#007aff` | Brand / Palette Token |
-| `--swiper-navigation-size` | `44px` | Layout / Spatial Grid Token |
 | `--ladolfinajumping-bg` | `#ffffff` | Canvas Substrate (from live computed `main` `background-color` (`computed_styles.json`)) |
 | `--ladolfinajumping-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--ladolfinajumping-surface` | `#f3f3f3` | Surface Substrate (computed-derived) |
+| `--ladolfinajumping-accent` | `#162638` | Interactive Accent (computed-derived) |
 
 ---
 
@@ -103,8 +104,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 75px`, `font-weight: 400`, `letter-spacing: 15px`); rule `h1` (`letter-spacing: .25em`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: 7.5px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-weight: 500`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: 7.5px`); rule `)h2` (`letter-spacing: .125em`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)p` (`letter-spacing: .125em`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 
 ---
@@ -119,7 +120,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Selector `.o-btn:before`**: `transition: .35s` extracted from `ladolfinajumping-com` stylesheet.
 - **Selector `.o-close`**: `transition: .5s` extracted from `ladolfinajumping-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.record__header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -139,7 +140,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.modal__wrapper> (w=1440px)                    | │
 │ | H1: DELIVERING ACCESS TO EXCEPTIONAL BLOODLINES                    | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #fbe0b6                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #162638                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.record__header>) max-w: 1680px             | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,15 +175,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `ladolfinajumping-com`)**:
-   - Landmark `<header class="header has--bg-darken">` (`1440x900px`) hosting `La Dolfina Jumping. World class gene` navigation (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), DOM attributes (`data-speed="0.5"`, `data-transition="opacity-in"`, `data-speed="0.25"`, `data-transition="opacity-scale-in-group"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="header has--bg-darken">` (`1440x900px`) hosting `La Dolfina Jumping. World class gene` navigation (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), DOM attributes (`data-speed="0.5"`, `data-transition="opacity-in"`, `data-speed="0.25"`, `data-transition="opacity-scale-in-group"`), and stylesheet rule `html { height:auto;font-size:16px }`.
 2. **Hero Stage & Focal Lead (<article.modal__wrapper> — `DELIVERING ACCESS TO EXCEPTIONAL B`)**:
    - Landmark `<article class="modal__wrapper record">` presenting display lead `DELIVERING ACCESS TO EXCEPTIONAL BLOODLINES` and copy excerpt *"LA DOLFINA JUMPING IS A CUTTING-EDGE BREEDING PROGRAM CREATED BY "* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.record__header> — `La Dolfina Balouna`)**:
-   - Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`289546863693632`, `fbevents.js`, `gtm.js`, `favicon.png`), and grid rule `html { height:auto;font-size:16px }`.
+   - Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `alpine-script.woff`), and grid rule `html.lenis { height:auto;scroll-behavior:initial }`.
 4. **Interactive Detail & Feature Matrix (<section.record__title> — `Premium studs`)**:
-   - Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#fbe0b6` accents, and `html.lenis { height:auto;scroll-behavior:initial }`.
+   - Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `body { user-select:none;margin:0;padding:0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ladolfinajumping.com/`)**:
-   - Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#be7e21` structural dividers.
+   - Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#dddddd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `DELIVERING ACCESS TO EXCEPTIONAL BLOODLINES` · sticky/fixed elements: `1`
 - **Step 02** (`y=0px`, `8%`): Active landmark `AN EXCLUSIVE BRAND` · sticky/fixed elements: `1`
@@ -207,13 +208,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `ladolfinajumping-com` (**La Dolfina Jumping. World class genetics, breed in Argentina** — `https://ladolfinajumping.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fbe0b6` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#162638` accent).
 - **Identity & Domain Context**: We are dedicated to create the finest show jumping horses through our cutting-edge breeding program in Argentina by sourcing and importin...
-- **Primary Substrate**: `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#fbe0b6`.
+- **Primary Substrate**: `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#162638`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fbe0b6` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#162638` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Marcellus` for display copy (`DELIVERING ACCESS TO EXCEPTIONAL BLO`) with `Dualis Lite`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 10px`, padding `45vw`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 10px`, padding `45vw`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `ladolfinajumping-com` in your global stylesheet:
@@ -232,10 +233,10 @@ Declare and consume these exact custom properties extracted from `ladolfinajumpi
   --color-footer: #162638; /* Brand / Palette Token (ladolfinajumping-com) */
   --form-brdr: 2px solid #efe7dc; /* Color / Atmospheric Token (ladolfinajumping-com) */
   --font-secondary: "Alpine Script"; /* Brand / Palette Token (ladolfinajumping-com) */
-  --swiper-theme-color: #007aff; /* Brand / Palette Token (ladolfinajumping-com) */
-  --swiper-navigation-size: 44px; /* Layout / Spatial Grid Token (ladolfinajumping-com) */
   --ladolfinajumping-bg: #ffffff; /* Canvas Substrate (from live computed `main` `background-color` (`computed_styles.json`)) (ladolfinajumping-com) */
   --ladolfinajumping-ink: #000000; /* Primary Typography Ink (computed-derived) (ladolfinajumping-com) */
+  --ladolfinajumping-surface: #f3f3f3; /* Surface Substrate (computed-derived) (ladolfinajumping-com) */
+  --ladolfinajumping-accent: #162638; /* Interactive Accent (computed-derived) (ladolfinajumping-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -243,15 +244,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `main` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f3f3` — grounded in `.loader__progress:before { background-color: #f3f3f3 }`
-- **Interactive Accent / Highlight**: `#fbe0b6` — grounded in `var(--color-primary)` in `:root`
-- **Secondary / Muted Copy**: `#c7bcac` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#be7e21` — grounded in `.cursor-dot { border: #be7e21 }`
+- **Interactive Accent / Highlight**: `#162638` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#162638` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#dddddd` — grounded in `.tree--horizontal li:before { border-left: #dddddd }`
+- **Variable Token (`--color-primary`)**: `#fbe0b6` — grounded in `var(--color-primary)` in `:root`
 - **Variable Token (`--color-secondary`)**: `#0a1b2e` — grounded in `var(--color-secondary)` in `:root`
+- **Variable Token (`--color-tertiary`)**: `#be7e21` — grounded in `var(--color-tertiary)` in `:root`
+- **Variable Token (`--color-quaternary`)**: `#c7bcac` — grounded in `var(--color-quaternary)` in `:root`
 - **Variable Token (`--color-p`)**: `#475768` — grounded in `var(--color-p)` in `:root`
 - **Variable Token (`--color-dark-strong`)**: `#0d1620` — grounded in `var(--color-dark-strong)` in `:root`
-- **Variable Token (`--color-footer`)**: `#162638` — grounded in `var(--color-footer)` in `:root`
 - **Variable Token (`--form-brdr`)**: `#efe7dc` — grounded in `var(--form-brdr)` in `:root`
-- **Variable Token (`--swiper-theme-color`)**: `#007aff` — grounded in `var(--swiper-theme-color)` in stylesheet
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -268,27 +270,27 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Body Font Stack**: `Dualis Lite`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 60px`, `line-height: 75px`, `font-weight: 400`, `letter-spacing: 15px`); rule `h1` (`letter-spacing: .25em`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 60px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: 7.5px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-weight: 500`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 60px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: 7.5px`); rule `)h2` (`letter-spacing: .125em`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)p` (`letter-spacing: .125em`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ladolfinajumping-com` (`La Dolfina Jumping. World class genetics, breed in Argentina`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `ladolfinajumping-com`)**:
-   - DOM & Selectors: Landmark `<header class="header has--bg-darken">` (`1440x900px`) hosting `La Dolfina Jumping. World class gene` navigation (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), DOM attributes (`data-speed="0.5"`, `data-transition="opacity-in"`, `data-speed="0.25"`, `data-transition="opacity-scale-in-group"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `ladolfinajumping-com`)` (`ladolfinajumping-com`) adapts across `@media (max-width: 600px)`, `@media (min-width: 600px)`, `@media (min-width: 1024px)`, `@media (min-width: 1256px)` with `cubic-bezier(.4,0,.2,1)` transitions and links `Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`.
+   - DOM & Selectors: Landmark `<header class="header has--bg-darken">` (`1440x900px`) hosting `La Dolfina Jumping. World class gene` navigation (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), DOM attributes (`data-speed="0.5"`, `data-transition="opacity-in"`, `data-speed="0.25"`, `data-transition="opacity-scale-in-group"`), and stylesheet rule `html { height:auto;font-size:16px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — ladolfinajumping-com)** (`ladolfinajumping-com`) adapts across `@media (max-width: 600px)`, `@media (min-width: 600px)`, `@media (min-width: 1024px)`, `@media (min-width: 1256px)` with `cubic-bezier(.4,0,.2,1)` transitions and links `Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`.
 2. **Hero Stage & Focal Lead (<article.modal__wrapper> — `DELIVERING ACCESS TO EXCEPTIONAL B`)**:
    - DOM & Selectors: Landmark `<article class="modal__wrapper record">` presenting display lead `DELIVERING ACCESS TO EXCEPTIONAL BLOODLINES` and copy excerpt *"LA DOLFINA JUMPING IS A CUTTING-EDGE BREEDING PROGRAM CREATED BY "* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `DELIVERING ACCESS TO EXCEPTIONAL BLOODLINES`.
 3. **Primary Showcase & Content Grid (<section.record__header> — `La Dolfina Balouna`)**:
-   - DOM & Selectors: Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`289546863693632`, `fbevents.js`, `gtm.js`, `favicon.png`), and grid rule `html { height:auto;font-size:16px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.record__header> — `La Dolfina Balouna`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `45vw` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `alpine-script.woff`), and grid rule `html.lenis { height:auto;scroll-behavior:initial }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.record__header> — La Dolfina Balouna)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `45vw` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.record__title> — `Premium studs`)**:
-   - DOM & Selectors: Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#fbe0b6` accents, and `html.lenis { height:auto;scroll-behavior:initial }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.record__title> — `Premium studs`)` uses `100px`, `99px`, `50px`, `100%` radii, `#fbe0b6` highlights, and assets (289546863693632, fbevents.js, gtm.js).
+   - DOM & Selectors: Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `body { user-select:none;margin:0;padding:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.record__title> — Premium studs)** uses `100px`, `99px`, `50px`, `100%` radii, `#162638` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ladolfinajumping.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#be7e21` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://ladolfinajumping.com/`)` aligns to `1680px` (non-`@media` desktop container stylesheet rule) with `45vw` lateral canvas padding with `10px` grid gap and attributes (data-speed="0.5", data-transition="opacity-in", data-speed="0.25").
+   - DOM & Selectors: Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#dddddd` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://ladolfinajumping.com/)** aligns to `1680px` (non-`@media` desktop container stylesheet rule) with `45vw` lateral canvas padding with `10px` grid gap and attributes (data-speed="0.5", data-transition="opacity-in", data-speed="0.25").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"LA DOLFINA JUMPING IS A CUTTING-EDGE BREEDING PROGRAM CREATED BY ADOLFO CAMBIASO A..."*
@@ -299,21 +301,23 @@ Scaffold `ladolfinajumping-com` (`La Dolfina Jumping. World class genetics, bree
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`ladolfinajumping-com`)**:
-- `after { box-sizing:border-box }`
 - `html { height:auto;font-size:16px }`
 - `html.lenis { height:auto;scroll-behavior:initial }`
-- `.lenis.lenis-smooth { scroll-behavior:auto }`
-- `.scroll-container { height:100vh;overflow-y:scroll }`
+- `body { user-select:none;margin:0;padding:0 }`
+- `section { overflow:hidden }`
+- `h2 span { display:block }`
 - **Per-Selector Transition Rules**:
 - **Selector `.o-btn`**: `transition: .35s` extracted from `ladolfinajumping-com` stylesheet.
 - **Selector `.o-btn:before`**: `transition: .35s` extracted from `ladolfinajumping-com` stylesheet.
 - **Selector `.o-close`**: `transition: .5s` extracted from `ladolfinajumping-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.record__header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: DELIVERING ACCESS TO EXCEPT... (0%) -> AN EXCLUSIVE BRAND (8%) -> Adolfo Cambiaso (17%) -> Adolfo Cambiaso (25%) -> BREEDING (33%) -> 2026 (42%) -> STALLIONS (50%) -> #jumping-stud (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/index-es.html` (other, MPA), `/index.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ladolfinajumping-com`)**: Orchestrate `<article.modal__wrapper>` (`DELIVERING ACCESS TO EXCEPTIONAL...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`ladolfinajumping-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ladolfinajumping-com`)**: DELIVERING ACCESS TO EXCEPT... (0%) -> AN EXCLUSIVE BRAND (8%) -> Adolfo Cambiaso (17%) -> Adolfo Cambiaso (25%) -> BREEDING (33%) -> 2026 (42%) -> STALLIONS (50%) -> #jumping-stud (58%).
+- **Hover & State Micro-Physics (`ladolfinajumping-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.modal__wrapper>` and `<section.record__header>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`ladolfinajumping-com`)**: Scaffold internal routes `/index-es.html` (other, MPA), `/index.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ladolfinajumping-com`.

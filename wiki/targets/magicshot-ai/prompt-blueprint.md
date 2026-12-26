@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: magicshot-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "magicshot-ai"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI Image, Video & Audio Generator all in One Plan** (`https://magicshot.ai`). Generate images, video, and audio with top AI models and countless tools under one subscription. No five tabs, no five invoices, one plan...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas, `#ffffff` ink, `#a22bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#a22bff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Archivo` across display (`Every AI model. One plan. Endless co`) and body copy, paired with `Martian Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 24px`, padding `.125rem`) with `cubic-bezier(.4,0,1,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 24px`, padding `.125rem`) with `cubic-bezier(.4,0,1,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=13589px` / doc `14489px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.125rem` lateral canvas padding with `24px` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `8px`, `4px`, `var(--radius-card)`.
+- **Border Radius Scale**: `9999px`, `8px`, `4px`, `0.75rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 24px`).
@@ -64,7 +64,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 | **Elevated Surface / Card Substrate** | `#121218` | `var(--color-surface-900)` in `:root` |
 | **Interactive Accent / Highlight** | `#a22bff` | `var(--color-brand-500)` in `:root` |
 | **Secondary / Muted Copy** | `#8d8999` | `var(--color-ink-400)` in `:root` |
-| **Structural Hairline Border** | `#7740a7` | `.key:hover { border-color: #7740a7 }` |
+| **Structural Hairline Border** | `#74727c` | `.key-outline { border-color: #74727c }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -98,8 +98,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 51.2px`, `line-height: 55.296px`, `font-weight: 800`, `letter-spacing: -1.792px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 48px`, `font-weight: 700`, `letter-spacing: -1.44px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.5rem`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `small` (`font-size: .625rem`, `letter-spacing: .16em`, `font-weight: 600`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 1rem`, `line-height: 1.55`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `magicshot-ai` stylesheet.
 - **Selector `html[data-motion] img[loading=lazy]`**: `transition: opacity .6s` extracted from `magicshot-ai` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .001ms!important` extracted from `magicshot-ai` stylesheet.
+- **Selector `.article-body a`**: `transition: text-decoration-color .15s` extracted from `magicshot-ai` stylesheet.
+- **Selector `.lamp`**: `transition: background-color .16s,box-shadow .16s` extracted from `magicshot-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.section-y:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.section-y>` and `<section.section-y:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `14489px`, deepest scrollY reached `13589px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -171,15 +171,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `magicshot-ai`)**:
-   - Landmark `<header class="site-header top-0">` (`1440x65px`) hosting `AI Image, Video & Audio Generator al` navigation (`Image · Video · Photoshoot · Photo Editing · Audio`), DOM attributes (`data-motion`, `data-id="DB8MR53C77UC0DK7DIE0"`, `data-navigate-track="reload"`, `data-navigate-track="reload"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="site-header top-0">` (`1440x65px`) hosting `AI Image, Video & Audio Generator al` navigation (`Image · Video · Photoshoot · Photo Editing · Audio`), DOM attributes (`data-motion`, `data-animate`, `data-search-palette`, `data-search-scrim`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.section-y> — `Every AI model. One plan. Endless `)**:
    - Landmark `<section class="section-y pt-6">` presenting display lead `Every AI model. One plan. Endless content.` and copy excerpt *"Headshots, product shots, video ads and more, made in seconds fro"* over `#0a0a0f` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.section-y:nth(2)> — `Thanksgiving Feast Challenge is on`)**:
-   - Landmark `<section class="section-y">` rendering section `Thanksgiving Feast Challenge is on` with copy *"Thanksgiving Feast Challenge · win 100k credits"*, asset references (`d2q9lphzn5ioni.cloudfront.net`, `favicon-96x96.png`, `favicon.svg`, `favicon.ico`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="section-y">` rendering section `Thanksgiving Feast Challenge is on` with copy *"Thanksgiving Feast Challenge · win 100k credits"*, asset references (`d2q9lphzn5ioni.cloudfront.net`, `site.webmanifest`, `archivo-var-DXrUVZxZ.woff2`, `martian-mono-var-JetRpfbz.woff2`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.section-y:nth(3)> — `Images, video, photoshoots, edits `)**:
-   - Landmark `<section class="section-y">` framing `Images, video, photoshoots, edits and audio. One...` and `Generate images from a single prompt` (*"What will you create today?"*) with `#121218` surface cards, `#a22bff` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="section-y">` framing `Images, video, photoshoots, edits and audio. One...` and `Generate images from a single prompt` (*"What will you create today?"*) with `#121218` surface cards, `#a22bff` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.border-surface-800> — `https://magicshot.ai`)**:
-   - Landmark `<footer class="border-surface-800 bg-surface-950">` anchoring `AI Image, Video & Audio Generato` footer links (`Image · Video · Photoshoot · Photo Editing · Audio`), copy *"See What You Can Make"*, and `#7740a7` structural dividers.
+   - Landmark `<footer class="border-surface-800 bg-surface-950">` anchoring `AI Image, Video & Audio Generato` footer links (`Image · Video · Photoshoot · Photo Editing · Audio`), copy *"See What You Can Make"*, and `#74727c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Every AI model. One plan. Endless content.` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `6%`): Active landmark `Thanksgiving Feast Challenge is on` · sticky/fixed elements: `1`
@@ -211,7 +211,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#a22bff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Archivo` across display (`Every AI model. One plan. Endless co`) and body copy, paired with `Martian Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 24px`, padding `.125rem`) with `cubic-bezier(.4,0,1,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 24px`, padding `.125rem`) with `cubic-bezier(.4,0,1,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `magicshot-ai` in your global stylesheet:
@@ -243,7 +243,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Elevated Surface / Card Substrate**: `#121218` — grounded in `var(--color-surface-900)` in `:root`
 - **Interactive Accent / Highlight**: `#a22bff` — grounded in `var(--color-brand-500)` in `:root`
 - **Secondary / Muted Copy**: `#8d8999` — grounded in `var(--color-ink-400)` in `:root`
-- **Structural Hairline Border**: `#7740a7` — grounded in `.key:hover { border-color: #7740a7 }`
+- **Structural Hairline Border**: `#74727c` — grounded in `.key-outline { border-color: #74727c }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -253,7 +253,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 24px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.125rem` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)`, `@media (width>=40rem)`, `@media (width>=48rem)`
-- **Corner Radii**: `3.35544e+07px`, `8px`, `4px`, `var(--radius-card)`
+- **Corner Radii**: `9999px`, `8px`, `4px`, `0.75rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Archivo`
@@ -261,26 +261,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Martian Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 51.2px`, `line-height: 55.296px`, `font-weight: 800`, `letter-spacing: -1.792px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 48px`, `font-weight: 700`, `letter-spacing: -1.44px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.5rem`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `small` (`font-size: .625rem`, `letter-spacing: .16em`, `font-weight: 600`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 1rem`, `line-height: 1.55`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `magicshot-ai` (`AI Image, Video & Audio Generator all in One Plan`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `magicshot-ai`)**:
-   - DOM & Selectors: Landmark `<header class="site-header top-0">` (`1440x65px`) hosting `AI Image, Video & Audio Generator al` navigation (`Image · Video · Photoshoot · Photo Editing · Audio`), DOM attributes (`data-motion`, `data-id="DB8MR53C77UC0DK7DIE0"`, `data-navigate-track="reload"`, `data-navigate-track="reload"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `magicshot-ai`)` (`magicshot-ai`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)`, `@media (width>=40rem)`, `@media (width>=48rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Image · Video · Photoshoot · Photo Editing · Audio`.
+   - DOM & Selectors: Landmark `<header class="site-header top-0">` (`1440x65px`) hosting `AI Image, Video & Audio Generator al` navigation (`Image · Video · Photoshoot · Photo Editing · Audio`), DOM attributes (`data-motion`, `data-animate`, `data-search-palette`, `data-search-scrim`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — magicshot-ai)** (`magicshot-ai`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)`, `@media (width>=40rem)`, `@media (width>=48rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Image · Video · Photoshoot · Photo Editing · Audio`.
 2. **Hero Stage & Focal Lead (<section.section-y> — `Every AI model. One plan. Endless `)**:
    - DOM & Selectors: Landmark `<section class="section-y pt-6">` presenting display lead `Every AI model. One plan. Endless content.` and copy excerpt *"Headshots, product shots, video ads and more, made in seconds fro"* over `#0a0a0f` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#0a0a0f` background with `#ffffff` headline `Every AI model. One plan. Endless content.`.
 3. **Primary Showcase & Content Grid (<section.section-y:nth(2)> — `Thanksgiving Feast Challenge is on`)**:
-   - DOM & Selectors: Landmark `<section class="section-y">` rendering section `Thanksgiving Feast Challenge is on` with copy *"Thanksgiving Feast Challenge · win 100k credits"*, asset references (`d2q9lphzn5ioni.cloudfront.net`, `favicon-96x96.png`, `favicon.svg`, `favicon.ico`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section-y:nth(2)> — `Thanksgiving Feast Challenge is on`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `.125rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section-y">` rendering section `Thanksgiving Feast Challenge is on` with copy *"Thanksgiving Feast Challenge · win 100k credits"*, asset references (`d2q9lphzn5ioni.cloudfront.net`, `site.webmanifest`, `archivo-var-DXrUVZxZ.woff2`, `martian-mono-var-JetRpfbz.woff2`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section-y:nth(2)> — Thanksgiving Feast Challenge is on)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `.125rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section-y:nth(3)> — `Images, video, photoshoots, edits `)**:
-   - DOM & Selectors: Landmark `<section class="section-y">` framing `Images, video, photoshoots, edits and audio. One...` and `Generate images from a single prompt` (*"What will you create today?"*) with `#121218` surface cards, `#a22bff` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section-y:nth(3)> — `Images, video, photoshoots, edits `)` uses `3.35544e+07px`, `8px`, `4px`, `var(--radius-card)` radii, `#a22bff` highlights, and assets (d2q9lphzn5ioni.cloudfront.net, favicon-96x96.png, favicon.svg).
+   - DOM & Selectors: Landmark `<section class="section-y">` framing `Images, video, photoshoots, edits and audio. One...` and `Generate images from a single prompt` (*"What will you create today?"*) with `#121218` surface cards, `#a22bff` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section-y:nth(3)> — Images, video, photoshoots, edits )** uses `9999px`, `8px`, `4px`, `0.75rem` radii, `#a22bff` highlights, and assets (d2q9lphzn5ioni.cloudfront.net, site.webmanifest, archivo-var-DXrUVZxZ.woff2).
 5. **Colophon & Global Directory Footer (<footer.border-surface-800> — `https://magicshot.ai`)**:
-   - DOM & Selectors: Landmark `<footer class="border-surface-800 bg-surface-950">` anchoring `AI Image, Video & Audio Generato` footer links (`Image · Video · Photoshoot · Photo Editing · Audio`), copy *"See What You Can Make"*, and `#7740a7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.border-surface-800> — `https://magicshot.ai`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `.125rem` lateral canvas padding with `24px` grid gap and attributes (data-motion, data-id="DB8MR53C77UC0DK7DIE0", data-navigate-track="reload").
+   - DOM & Selectors: Landmark `<footer class="border-surface-800 bg-surface-950">` anchoring `AI Image, Video & Audio Generato` footer links (`Image · Video · Photoshoot · Photo Editing · Audio`), copy *"See What You Can Make"*, and `#74727c` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.border-surface-800> — https://magicshot.ai)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `.125rem` lateral canvas padding with `24px` grid gap and attributes (data-motion, data-animate, data-search-palette).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Headshots, product shots, video ads and more, made in seconds from a single prompt..."*
@@ -291,22 +291,24 @@ Scaffold `magicshot-ai` (`AI Image, Video & Audio Generator all in One Plan`) wi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`magicshot-ai`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `magicshot-ai` stylesheet.
 - **Selector `html[data-motion] img[loading=lazy]`**: `transition: opacity .6s` extracted from `magicshot-ai` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .001ms!important` extracted from `magicshot-ai` stylesheet.
+- **Selector `.article-body a`**: `transition: text-decoration-color .15s` extracted from `magicshot-ai` stylesheet.
+- **Selector `.lamp`**: `transition: background-color .16s,box-shadow .16s` extracted from `magicshot-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.section-y:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.section-y>` and `<section.section-y:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `14489px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Every AI model. One plan. E... (0%) -> Thanksgiving Feast Challeng... (6%) -> AI Headshot Generator (25%) -> Section @ 44% (44%) -> One tab. Every tool. (56%) -> Plans for every creator (75%) -> Start with a sentence. (94%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Show AI Image Generation Tools`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/solutions` (listing, MPA), `/ai-image-generator/photo-generator` (detail, direct), `/pricing` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`magicshot-ai`)**: Orchestrate `<section.section-y>` (`Every AI model. One plan. Endless...`, `51.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`magicshot-ai`)**: Implement `native` progression up to `14489px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`magicshot-ai`)**: Every AI model. One plan. E... (0%) -> Thanksgiving Feast Challeng... (6%) -> AI Headshot Generator (25%) -> Section @ 44% (44%) -> One tab. Every tool. (56%) -> Plans for every creator (75%) -> Start with a sentence. (94%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`magicshot-ai`)**: Replicate interactive menu toggle (`Show AI Image Generation Tools`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`magicshot-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section-y>` and `<section.section-y:nth(2)>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`magicshot-ai`)**: Scaffold internal routes `/solutions` (listing, MPA), `/ai-image-generator/photo-generator` (detail, direct), `/pricing` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `magicshot-ai`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: kamdalej-sk_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "kamdalej-sk_en"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#882d00` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: kamdalej-sk_en
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mastercard · Where Next** (`https://kamdalej.sk/en`). A digital tool helping people in Slovakia find better career opportunities by matching their skills with real labour market needs
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#882d00` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#882d00` accents.
   - **Grounded Typographic Hierarchy**: Uses `Mark Offc For MC` across display (`WhereNext can you move forward profe`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 40px`, padding `var(--pad_x6)`) with `cubic-bezier(.215,.61,.355,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 40px`, padding `var(--pad_x6)`) with `cubic-bezier(.215,.61,.355,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×5796px` (`assets/desktop-journey.webp`, `7` keyframes up to `y=4787px` / doc `5687px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `var(--pad_x6)` lateral canvas padding with `40px` grid gap.
-- **Border Radius Scale**: `56px`, `var(--pad_x4)`, `24px`, `4px`.
+- **Border Radius Scale**: `56px`, `24px`, `4px`, `32px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`).
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f3f1` | `var(--bg_100)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `form label a:hover { color: blue }` (`#0000ff`) |
+| **Interactive Accent / Highlight** | `#882d00` | `.tooltip:hover>button.icon.icon... { color: #882d00 }` |
 | **Secondary / Muted Copy** | `#756c66` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ffa500` | `.simpleImg:before { border: #ffa500 }` |
 
@@ -96,8 +96,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 300`); CSS variables `--fz-h1-mob: 40`, `--fz-h1: 64`; rule `.title` (`font-size: calc(var(--fz-body-xs) * 1px...`, `font-weight: var(--fw-medium)`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 52px`, `line-height: 57.9956px`, `font-weight: 500`); CSS variables `--fz-h2-mob: 36`, `--fz-h2: 52`; rule `h2` (`font-size: 1.5rem`, `line-height: 1.25`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 300`); CSS variables `--fz-h1-mob: 40`, `--fz-h1: 64`; rule `)h1` (`font-size: calc(var(--fz-h1-mob) * 1px * 1)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 52px`, `line-height: 57.9956px`, `font-weight: 500`); CSS variables `--fz-h2-mob: 36`, `--fz-h2: 52`; rule `)h2` (`font-size: calc(var(--fz-h2-mob) * 1px * 1)`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: -0.24px`); CSS variables `--fz-body-xl-mob: 30`, `--fz-body-xl: 36`, `--fz-body-l-mob: 20`; rule `p` (`font-size: 14px`, `line-height: 20px`, `font-weight: var(--fw-normal)`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: -0.24px`); rule `.label` (`font-size: calc(var(--fz-body-xs) * 1px...`, `line-height: 14px`, `font-weight: var(--fw-normal)`).
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `prefers-reduced-motion:reduce)`**: `transition: 1ms!important` extracted from `kamdalej-sk_en` stylesheet.
-- **Selector `button.burger`**: `transition: .2s` extracted from `kamdalej-sk_en` stylesheet.
-- **Selector `button.burger span`**: `transition: .2s` extracted from `kamdalej-sk_en` stylesheet.
+- **Selector `main .tooltip_cont:popover-open`**: `transition: opacity .15s,-webkit-transform .15s` extracted from `kamdalej-sk_en` stylesheet.
+- **Selector `.quizProfileProgress>div`**: `transition: width .3s` extracted from `kamdalej-sk_en` stylesheet.
+- **Selector `.quizProfileWhy summary .icon-down`**: `transition: -webkit-transform .2s` extracted from `kamdalej-sk_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.loaded>` and `<section.heroForm>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.heroForm>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5687px`, deepest scrollY reached `4787px` across `7` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -134,7 +134,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: WhereNext can you move forward professionally?                 | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #882d00                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.heroForm>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,15 +169,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.loaded> — `kamdalej-sk_en`)**:
-   - Landmark `<header class="loaded">` (`1440x72px`) hosting `Mastercard · Where Next` navigation (`Work Permit`), DOM attributes (`data-document-language="true"`, `data-domain-script="019c98a8-e583-7fb5-a6..."`, `data-v-app`, `data-v-a006813b`), and stylesheet rule `.flash { -webkit-animation-name:flash;animation-name:flash }`.
+   - Landmark `<header class="loaded">` (`1440x72px`) hosting `Mastercard · Where Next` navigation (`Work Permit`), DOM attributes (`data-v-app`, `data-v-a006813b`, `data-animation="reveal-up"`, `data-v-ec10337f`), and stylesheet rule `.flash { -webkit-animation-name:flash;animation-name:flash }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `WhereNext can you move forward pro`)**:
    - Landmark `<section class="hero heroMain">` presenting display lead `WhereNext can you move forward professionally?` and copy excerpt *"Tetiana (Ukraine) Former warehouse worker, now construction engin"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.heroForm> — `Powered by trusted partners`)**:
-   - Landmark `<section class="heroForm">` rendering section `Powered by trusted partners` with copy *"Former warehouse worker,"*, asset references (`fav.svg`, `cdn.cookielaw.org`, `assets.adobedtm.com`, `otSDKStub.js`), and grid rule `.pulse { -webkit-animation-name:pulse;animation-name:pulse }`.
+   - Landmark `<section class="heroForm">` rendering section `Powered by trusted partners` with copy *"We’ll help you find job opportunities that suit you and show you "*, asset references (`fav.svg`, `cdn.cookielaw.org`, `assets.adobedtm.com`, `index-BbwklhDe.css`), and grid rule `.rubberBand { -webkit-animation-name:rubberBand;animation-name:rubberBand }`.
 4. **Interactive Detail & Feature Matrix (<section.partners> — `Create your professional growth pa`)**:
-   - Landmark `<section class="partners">` framing `Create your professional growth path` and `Work experience` (*"now construction engineer."*) with `#f6f3f1` surface cards, `#0000ff` accents, and `.rubberBand { -webkit-animation-name:rubberBand;animation-name:rubberBand }`.
+   - Landmark `<section class="partners">` framing `Create your professional growth path` and `Work experience` (*"Take the first step: complete a short quiz and learn more."*) with `#f6f3f1` surface cards, `#882d00` accents, and `.swing { -webkit-transform-origin:top center;transform-origin:top center;-webkit-... }`.
 5. **Colophon & Global Directory Footer (<footer.aic> — `https://kamdalej.sk/en`)**:
-   - Landmark `<footer class="aic">` anchoring `Mastercard · Where Next` footer links (`Work Permit`), copy *"Noura (Lebanon) Former call center agent, now Head of Reserv"*, and `#ffa500` structural dividers.
+   - Landmark `<footer class="aic">` anchoring `Mastercard · Where Next` footer links (`Work Permit`), copy *"Answer the first question and start the Quiz:"*, and `#ffa500` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `WhereNext can you move forward professionally?` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `18%`): Active landmark `Powered by trusted partners` · sticky/fixed elements: `0`
@@ -202,13 +202,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `kamdalej-sk_en` (**Mastercard · Where Next** — `https://kamdalej.sk/en`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#882d00` accent).
 - **Identity & Domain Context**: A digital tool helping people in Slovakia find better career opportunities by matching their skills with real labour market needs
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#882d00`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#882d00` accents.
   - **Grounded Typographic Hierarchy**: Uses `Mark Offc For MC` across display (`WhereNext can you move forward profe`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 40px`, padding `var(--pad_x6)`) with `cubic-bezier(.215,.61,.355,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 40px`, padding `var(--pad_x6)`) with `cubic-bezier(.215,.61,.355,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `kamdalej-sk_en` in your global stylesheet:
@@ -238,7 +238,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f3f1` — grounded in `var(--bg_100)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `form label a:hover { color: blue }` (`#0000ff`)
+- **Interactive Accent / Highlight**: `#882d00` — grounded in `.tooltip:hover>button.icon.icon... { color: #882d00 }`
 - **Secondary / Muted Copy**: `#756c66` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#ffa500` — grounded in `.simpleImg:before { border: #ffa500 }`
 
@@ -250,60 +250,61 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--pad_x6)` horizontal padding
 - **Media Queries**: `@media (print),(prefers-reduced-motion:reduce)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:768px)`, `@media screen and (min-width:1600px)`
-- **Corner Radii**: `56px`, `var(--pad_x4)`, `24px`, `4px`
+- **Corner Radii**: `56px`, `24px`, `4px`, `32px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Mark Offc For MC`
 - **Body Font Stack**: `Mark Offc For MC`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 300`); CSS variables `--fz-h1-mob: 40`, `--fz-h1: 64`; rule `.title` (`font-size: calc(var(--fz-body-xs) * 1px...`, `font-weight: var(--fw-medium)`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 52px`, `line-height: 57.9956px`, `font-weight: 500`); CSS variables `--fz-h2-mob: 36`, `--fz-h2: 52`; rule `h2` (`font-size: 1.5rem`, `line-height: 1.25`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 300`); CSS variables `--fz-h1-mob: 40`, `--fz-h1: 64`; rule `)h1` (`font-size: calc(var(--fz-h1-mob) * 1px * 1)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 52px`, `line-height: 57.9956px`, `font-weight: 500`); CSS variables `--fz-h2-mob: 36`, `--fz-h2: 52`; rule `)h2` (`font-size: calc(var(--fz-h2-mob) * 1px * 1)`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: -0.24px`); CSS variables `--fz-body-xl-mob: 30`, `--fz-body-xl: 36`, `--fz-body-l-mob: 20`; rule `p` (`font-size: 14px`, `line-height: 20px`, `font-weight: var(--fw-normal)`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: -0.24px`); rule `.label` (`font-size: calc(var(--fz-body-xs) * 1px...`, `line-height: 14px`, `font-weight: var(--fw-normal)`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `kamdalej-sk_en` (`Mastercard · Where Next`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.loaded> — `kamdalej-sk_en`)**:
-   - DOM & Selectors: Landmark `<header class="loaded">` (`1440x72px`) hosting `Mastercard · Where Next` navigation (`Work Permit`), DOM attributes (`data-document-language="true"`, `data-domain-script="019c98a8-e583-7fb5-a6..."`, `data-v-app`, `data-v-a006813b`), and stylesheet rule `.flash { -webkit-animation-name:flash;animation-name:flash }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.loaded> — `kamdalej-sk_en`)` (`kamdalej-sk_en`) adapts across `@media (print),(prefers-reduced-motion:reduce)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:768px)`, `@media screen and (min-width:1600px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)` transitions and links `Work Permit`.
+   - DOM & Selectors: Landmark `<header class="loaded">` (`1440x72px`) hosting `Mastercard · Where Next` navigation (`Work Permit`), DOM attributes (`data-v-app`, `data-v-a006813b`, `data-animation="reveal-up"`, `data-v-ec10337f`), and stylesheet rule `.flash { -webkit-animation-name:flash;animation-name:flash }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.loaded> — kamdalej-sk_en)** (`kamdalej-sk_en`) adapts across `@media (print),(prefers-reduced-motion:reduce)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:768px)`, `@media screen and (min-width:1600px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)` transitions and links `Work Permit`.
 2. **Hero Stage & Focal Lead (<section.hero> — `WhereNext can you move forward pro`)**:
    - DOM & Selectors: Landmark `<section class="hero heroMain">` presenting display lead `WhereNext can you move forward professionally?` and copy excerpt *"Tetiana (Ukraine) Former warehouse worker, now construction engin"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `WhereNext can you move forward professionally?`.
 3. **Primary Showcase & Content Grid (<section.heroForm> — `Powered by trusted partners`)**:
-   - DOM & Selectors: Landmark `<section class="heroForm">` rendering section `Powered by trusted partners` with copy *"Former warehouse worker,"*, asset references (`fav.svg`, `cdn.cookielaw.org`, `assets.adobedtm.com`, `otSDKStub.js`), and grid rule `.pulse { -webkit-animation-name:pulse;animation-name:pulse }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.heroForm> — `Powered by trusted partners`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--pad_x6)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="heroForm">` rendering section `Powered by trusted partners` with copy *"We’ll help you find job opportunities that suit you and show you "*, asset references (`fav.svg`, `cdn.cookielaw.org`, `assets.adobedtm.com`, `index-BbwklhDe.css`), and grid rule `.rubberBand { -webkit-animation-name:rubberBand;animation-name:rubberBand }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.heroForm> — Powered by trusted partners)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--pad_x6)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.partners> — `Create your professional growth pa`)**:
-   - DOM & Selectors: Landmark `<section class="partners">` framing `Create your professional growth path` and `Work experience` (*"now construction engineer."*) with `#f6f3f1` surface cards, `#0000ff` accents, and `.rubberBand { -webkit-animation-name:rubberBand;animation-name:rubberBand }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.partners> — `Create your professional growth pa`)` uses `56px`, `var(--pad_x4)`, `24px`, `4px` radii, `#0000ff` highlights, and assets (fav.svg, cdn.cookielaw.org, assets.adobedtm.com).
+   - DOM & Selectors: Landmark `<section class="partners">` framing `Create your professional growth path` and `Work experience` (*"Take the first step: complete a short quiz and learn more."*) with `#f6f3f1` surface cards, `#882d00` accents, and `.swing { -webkit-transform-origin:top center;transform-origin:top center;-webkit-... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.partners> — Create your professional growth pa)** uses `56px`, `24px`, `4px`, `32px` radii, `#882d00` highlights, and assets (fav.svg, cdn.cookielaw.org, assets.adobedtm.com).
 5. **Colophon & Global Directory Footer (<footer.aic> — `https://kamdalej.sk/en`)**:
-   - DOM & Selectors: Landmark `<footer class="aic">` anchoring `Mastercard · Where Next` footer links (`Work Permit`), copy *"Noura (Lebanon) Former call center agent, now Head of Reserv"*, and `#ffa500` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.aic> — `https://kamdalej.sk/en`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--pad_x6)` lateral canvas padding with `40px` grid gap and attributes (data-document-language="true", data-domain-script="019c98a8-e583-7fb5-a6...", data-v-app).
+   - DOM & Selectors: Landmark `<footer class="aic">` anchoring `Mastercard · Where Next` footer links (`Work Permit`), copy *"Answer the first question and start the Quiz:"*, and `#ffa500` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.aic> — https://kamdalej.sk/en)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--pad_x6)` lateral canvas padding with `40px` grid gap and attributes (data-v-app, data-v-a006813b, data-animation="reveal-up").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Tetiana (Ukraine) Former warehouse worker, now construction engineer."*
-- Copy Excerpt 2: *"Former warehouse worker,"*
-- Copy Excerpt 3: *"now construction engineer."*
-- Copy Excerpt 4: *"Noura (Lebanon) Former call center agent, now Head of Reservations."*
+- Copy Excerpt 2: *"We’ll help you find job opportunities that suit you and show you the skills you ne..."*
+- Copy Excerpt 3: *"Take the first step: complete a short quiz and learn more."*
+- Copy Excerpt 4: *"Answer the first question and start the Quiz:"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)`
 - **Extracted Stylesheet Rules (`kamdalej-sk_en`)**:
 - `.flash { -webkit-animation-name:flash;animation-name:flash }`
-- `.pulse { -webkit-animation-name:pulse;animation-name:pulse }`
 - `.rubberBand { -webkit-animation-name:rubberBand;animation-name:rubberBand }`
-- `.shake { -webkit-animation-name:shake;animation-name:shake }`
 - `.swing { -webkit-transform-origin:top center;transform-origin:top center;-webkit-... }`
+- `.wobble { -webkit-animation-name:wobble;animation-name:wobble }`
+- `.bounceIn { -webkit-animation-duration:.75s;animation-duration:.75s;-webkit-animatio... }`
 - **Per-Selector Transition Rules**:
-- **Selector `prefers-reduced-motion:reduce)`**: `transition: 1ms!important` extracted from `kamdalej-sk_en` stylesheet.
-- **Selector `button.burger`**: `transition: .2s` extracted from `kamdalej-sk_en` stylesheet.
-- **Selector `button.burger span`**: `transition: .2s` extracted from `kamdalej-sk_en` stylesheet.
+- **Selector `main .tooltip_cont:popover-open`**: `transition: opacity .15s,-webkit-transform .15s` extracted from `kamdalej-sk_en` stylesheet.
+- **Selector `.quizProfileProgress>div`**: `transition: width .3s` extracted from `kamdalej-sk_en` stylesheet.
+- **Selector `.quizProfileWhy summary .icon-down`**: `transition: -webkit-transform .2s` extracted from `kamdalej-sk_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.loaded>` and `<section.heroForm>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.heroForm>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5687px` across 7 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WhereNext can you move forw... (0%) -> Powered by trusted partners (18%) -> Residency (36%) -> Helpful links for migrants (53%) -> We rely on verified data an... (71%) -> Frequently Asked Questions (89%) -> Ready to find your next car... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor, borderColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/en/about-the-tool` (detail, SPA), `/en/heretostay` (detail, direct), `/en/faq` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`kamdalej-sk_en`)**: Orchestrate `<section.hero>` (`WhereNext can you move forward pr...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`kamdalej-sk_en`)**: Implement `native` progression up to `5687px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`kamdalej-sk_en`)**: WhereNext can you move forw... (0%) -> Powered by trusted partners (18%) -> Residency (36%) -> Helpful links for migrants (53%) -> We rely on verified data an... (71%) -> Frequently Asked Questions (89%) -> Ready to find your next car... (100%).
+- **Hover Micro-Interaction (`kamdalej-sk_en` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`kamdalej-sk_en`)**: Scaffold internal routes `/en/about-the-tool` (detail, SPA), `/en/heretostay` (detail, direct), `/en/faq` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `kamdalej-sk_en`.

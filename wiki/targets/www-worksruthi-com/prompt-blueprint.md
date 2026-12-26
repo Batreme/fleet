@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-worksruthi-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-worksruthi-com"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=0.0)"
 archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e33529`)"
 ---
 
@@ -30,10 +31,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **meet Sruthi. a copywriter, marketer and artist with chutzpah.** (`https://www.worksruthi.com/`). you've built something good and nobody's talking about it yet? i write and design the art that helps capitalists sell their stuff. loudly.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e33529`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f3e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1c1b1a` primary typography and `#e33529` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f3e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e33529` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Impact` for display copy (`SRUTHI`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--s4)`, padding `40px`) with `cubic-bezier(.22,1,.36,1)` easing and GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +47,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8836px` / doc `9736px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `40px` lateral canvas padding with `var(--s4)` grid gap.
-- **Border Radius Scale**: `16px`, `999px`, `8px`, `.25rem`.
+- **Border Radius Scale**: `16px`, `999px`, `8px`, `0.25rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--s4)`).
@@ -60,11 +62,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f3f3e9` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1c1b1a` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f4f0e5` | `.cork-paper { background: #f4f0e5 }` |
 | **Interactive Accent / Highlight** | `#e33529` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#e33529` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#808080` | `.f-col .lead { border-bottom: #808080 }` |
+| **Secondary / Muted Copy** | `#1c1b1a` | live computed `nav` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#bebeb6` | calibrated hairline divider step between `#f3f3e9` and `#000000` |
 | **Variable Token (`--cherub`)** | `#f4ced3` | `var(--cherub)` in `:root` |
 | **Variable Token (`--sail`)** | `#afd8fb` | `var(--sail)` in `:root` |
 | **Variable Token (`--cobalt`)** | `#2b52d9` | `var(--cobalt)` in `:root` |
@@ -102,10 +104,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 161.973px`, `line-height: 126.339px`, `font-weight: 400`); CSS variables `--font-display: "Impact", "Arial Narrow", sans-serif`, `--h1: calc(clamp(72px, calc(28.17px + 11.24vw), 190px) * var(--vp-scale))`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 46px`, `line-height: 46px`, `font-weight: 400`); CSS variables `--h2: calc(clamp(62px, calc(28.57px + 8.57vw), 152px) * var(--vp-scale))`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); rule `p` (`font-size: calc(var(--h9) * .7)`, `line-height: 1.3`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", "SF Mono", Menlo, monospace`, `--lh-small: 1.14`, `--default-mono-font-family: var(--font-mono)`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 161.973px`, `line-height: 126.339px`, `font-weight: 400`); CSS variables `--font-display: "Impact", "Arial Narrow", sans-serif`, `--h1: calc(clamp(72px, calc(28.17px + 11.24vw), 190px) * var(--vp-scale))`; rule `).h1` (`font-size: var(--h1)`, `line-height: var(--lh-monument)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 46px`, `line-height: 46px`, `font-weight: 400`); CSS variables `--h2: calc(clamp(62px, calc(28.57px + 8.57vw), 152px) * var(--vp-scale))`; rule `).h2` (`font-size: var(--h2)`, `line-height: var(--lh-monument)`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); rule `)body` (`font-size: var(--p1-size)`, `line-height: var(--p1-lh)`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", "SF Mono", Menlo, monospace`, `--lh-small: 1.14`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,8 +118,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `body:has(.gsap-ticker)`**: `transition: --ticker-h .4s var(--ease-site)` extracted from `www-worksruthi-com` stylesheet.
-- **Selector `:root.gsap-ticker-still body`**: `transition: none` extracted from `www-worksruthi-com` stylesheet.
 - **Selector `body:has(.gsap-ticker) #site-nav`**: `transition: transform .4s var(--ease-site), top .4s var(--ease-site)` extracted from `www-worksruthi-com` stylesheet.
+- **Selector `.gsap-ticker`**: `transition: translate .4s var(--ease-site), visibility 0s` extracted from `www-worksruthi-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.has-tc>` and `<section.bq>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -139,7 +141,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: SRUTHI                                                         | │
-│ | Substrate: #f3f3e9 | Ink: #1c1b1a | Accent: #e33529                | │
+│ | Substrate: #f3f3e9 | Ink: #000000 | Accent: #e33529                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.bq>) max-w: 96rem                          | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,15 +176,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.has-tc> — `www-worksruthi-com`)**:
-   - Landmark `<header class="has-tc">` (`1440x64px`) hosting `meet Sruthi. a copywriter, marketer ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`), and stylesheet rule `.pf canvas { width:100%;height:100%;display:block }`.
+   - Landmark `<header class="has-tc">` (`1440x64px`) hosting `meet Sruthi. a copywriter, marketer ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-cursor="open"`, `data-cursor-tone="photo"`, `data-cursor="open"`, `data-cursor-tone="light"`), and stylesheet rule `.pf canvas { width:100%;height:100%;display:block }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `SRUTHI`)**:
-   - Landmark `<section class="hero in">` presenting display lead `SRUTHI` and copy excerpt *"handmade with 🫀 and 🧠 and"* over `#f3f3e9` canvas and `#1c1b1a` ink.
+   - Landmark `<section class="hero in">` presenting display lead `SRUTHI` and copy excerpt *"handmade with 🫀 and 🧠 and"* over `#f3f3e9` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.bq> — `sruthi`)**:
-   - Landmark `<section class="bq">` rendering section `sruthi` with copy *"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3 MY WEBSITE"*, asset references (`Impact.woff2`, `0_vr5kr4-0c-u.css`, `3y62y2uuds32t.css`, `1mlftcslf095m.js`), and grid rule `.pf:focus-visible { outline:2px solid var(--cobalt);outline-offset:-8px;border-radius:16px }`.
+   - Landmark `<section class="bq">` rendering section `sruthi` with copy *"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3 MY WEBSITE"*, asset references (`Impact.woff2`, `0_vr5kr4-0c-u.css`, `3y62y2uuds32t.css`, `0ulgh2yrbathr.css`), and grid rule `.pl-frame { justify-content:center;align-items:center;display:flex;position:absolute... }`.
 4. **Interactive Detail & Feature Matrix (<section.sfold> — `MY WEBSITE IS NOW ON AWWWARDS??!! `)**:
-   - Landmark `<section class="sfold">` framing `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` and `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` (*"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3"*) with `#f4f0e5` surface cards, `#e33529` accents, and `.pl-frame { justify-content:center;align-items:center;display:flex;position:absolute... }`.
+   - Landmark `<section class="sfold">` framing `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` and `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` (*"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3"*) with `#f4f0e5` surface cards, `#e33529` accents, and `.pl-frame.is-cinnabar { background:var(--cinnabar) }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.worksruthi.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `meet Sruthi. a copywriter, marke` footer links (`Overview · Index · Archive · About · Contact`), copy *"a copywriter/marketer/artist with chutzpah. a c o p y w r i "*, and `#808080` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `meet Sruthi. a copywriter, marke` footer links (`Overview · Index · Archive · About · Contact`), copy *"a copywriter/marketer/artist with chutzpah. a c o p y w r i "*, and `#bebeb6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `SRUTHI` · sticky/fixed elements: `4`
 - **Step 02** (`y=850px`, `10%`): Active landmark `#top` · sticky/fixed elements: `4`
@@ -210,9 +212,9 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f3f3e9` / `#e33529`).
 - **Identity & Domain Context**: you've built something good and nobody's talking about it yet? i write and design the art that helps capitalists sell their stuff. loudly.
-- **Primary Substrate**: `#f3f3e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1c1b1a`, **Accent / Highlight**: `#e33529`.
+- **Primary Substrate**: `#f3f3e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e33529`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f3e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1c1b1a` primary typography and `#e33529` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f3e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e33529` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Impact` for display copy (`SRUTHI`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--s4)`, padding `40px`) with `cubic-bezier(.22,1,.36,1)` easing and GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -242,11 +244,11 @@ Declare and consume these exact custom properties extracted from `www-worksruthi
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f3f3e9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1c1b1a` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f4f0e5` — grounded in `.cork-paper { background: #f4f0e5 }`
 - **Interactive Accent / Highlight**: `#e33529` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#e33529` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#808080` — grounded in `.f-col .lead { border-bottom: #808080 }`
+- **Secondary / Muted Copy**: `#1c1b1a` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#bebeb6` — grounded in calibrated hairline divider step between `#f3f3e9` and `#000000`
 - **Variable Token (`--cherub`)**: `#f4ced3` — grounded in `var(--cherub)` in `:root`
 - **Variable Token (`--sail`)**: `#afd8fb` — grounded in `var(--sail)` in `:root`
 - **Variable Token (`--cobalt`)**: `#2b52d9` — grounded in `var(--cobalt)` in `:root`
@@ -262,34 +264,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--s4)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `40px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1024px)`, `@media (min-width:1025px),(min-width:810px) and (min-aspect-rati...`, `@media (min-width:810px)`
-- **Corner Radii**: `16px`, `999px`, `8px`, `.25rem`
+- **Corner Radii**: `16px`, `999px`, `8px`, `0.25rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Impact`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 161.973px`, `line-height: 126.339px`, `font-weight: 400`); CSS variables `--font-display: "Impact", "Arial Narrow", sans-serif`, `--h1: calc(clamp(72px, calc(28.17px + 11.24vw), 190px) * var(--vp-scale))`
-- **H2 Section Rule**: live computed `h2` (`font-size: 46px`, `line-height: 46px`, `font-weight: 400`); CSS variables `--h2: calc(clamp(62px, calc(28.57px + 8.57vw), 152px) * var(--vp-scale))`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); rule `p` (`font-size: calc(var(--h9) * .7)`, `line-height: 1.3`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", "SF Mono", Menlo, monospace`, `--lh-small: 1.14`, `--default-mono-font-family: var(--font-mono)`
+- **H1 Display Rule**: live computed `h1` (`font-size: 161.973px`, `line-height: 126.339px`, `font-weight: 400`); CSS variables `--font-display: "Impact", "Arial Narrow", sans-serif`, `--h1: calc(clamp(72px, calc(28.17px + 11.24vw), 190px) * var(--vp-scale))`; rule `).h1` (`font-size: var(--h1)`, `line-height: var(--lh-monument)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 46px`, `line-height: 46px`, `font-weight: 400`); CSS variables `--h2: calc(clamp(62px, calc(28.57px + 8.57vw), 152px) * var(--vp-scale))`; rule `).h2` (`font-size: var(--h2)`, `line-height: var(--lh-monument)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); rule `)body` (`font-size: var(--p1-size)`, `line-height: var(--p1-lh)`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 22.4px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", "SF Mono", Menlo, monospace`, `--lh-small: 1.14`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-worksruthi-com` (`meet Sruthi. a copywriter, marketer and artist with chutzpah.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.has-tc> — `www-worksruthi-com`)**:
-   - DOM & Selectors: Landmark `<header class="has-tc">` (`1440x64px`) hosting `meet Sruthi. a copywriter, marketer ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`), and stylesheet rule `.pf canvas { width:100%;height:100%;display:block }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.has-tc> — `www-worksruthi-com`)` (`www-worksruthi-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1024px)`, `@media (min-width:1025px),(min-width:810px) and (min-aspect-rati...`, `@media (min-width:810px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="has-tc">` (`1440x64px`) hosting `meet Sruthi. a copywriter, marketer ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-cursor="open"`, `data-cursor-tone="photo"`, `data-cursor="open"`, `data-cursor-tone="light"`), and stylesheet rule `.pf canvas { width:100%;height:100%;display:block }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.has-tc> — www-worksruthi-com)** (`www-worksruthi-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1024px)`, `@media (min-width:1025px),(min-width:810px) and (min-aspect-rati...`, `@media (min-width:810px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero> — `SRUTHI`)**:
-   - DOM & Selectors: Landmark `<section class="hero in">` presenting display lead `SRUTHI` and copy excerpt *"handmade with 🫀 and 🧠 and"* over `#f3f3e9` canvas and `#1c1b1a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f3f3e9` background with `#1c1b1a` headline `SRUTHI`.
+   - DOM & Selectors: Landmark `<section class="hero in">` presenting display lead `SRUTHI` and copy excerpt *"handmade with 🫀 and 🧠 and"* over `#f3f3e9` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f3f3e9` background with `#000000` headline `SRUTHI`.
 3. **Primary Showcase & Content Grid (<section.bq> — `sruthi`)**:
-   - DOM & Selectors: Landmark `<section class="bq">` rendering section `sruthi` with copy *"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3 MY WEBSITE"*, asset references (`Impact.woff2`, `0_vr5kr4-0c-u.css`, `3y62y2uuds32t.css`, `1mlftcslf095m.js`), and grid rule `.pf:focus-visible { outline:2px solid var(--cobalt);outline-offset:-8px;border-radius:16px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bq> — `sruthi`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--s4)`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bq">` rendering section `sruthi` with copy *"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3 MY WEBSITE"*, asset references (`Impact.woff2`, `0_vr5kr4-0c-u.css`, `3y62y2uuds32t.css`, `0ulgh2yrbathr.css`), and grid rule `.pl-frame { justify-content:center;align-items:center;display:flex;position:absolute... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bq> — sruthi)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--s4)`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sfold> — `MY WEBSITE IS NOW ON AWWWARDS??!! `)**:
-   - DOM & Selectors: Landmark `<section class="sfold">` framing `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` and `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` (*"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3"*) with `#f4f0e5` surface cards, `#e33529` accents, and `.pl-frame { justify-content:center;align-items:center;display:flex;position:absolute... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sfold> — `MY WEBSITE IS NOW ON AWWWARDS??!! `)` uses `16px`, `999px`, `8px`, `.25rem` radii, `#e33529` highlights, and assets (Impact.woff2, 0_vr5kr4-0c-u.css, 3y62y2uuds32t.css).
+   - DOM & Selectors: Landmark `<section class="sfold">` framing `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` and `MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE ` (*"MY WEBSITE IS NOW ON AWWWARDS??!! VOTE FOR MEEE <3<3<3"*) with `#f4f0e5` surface cards, `#e33529` accents, and `.pl-frame.is-cinnabar { background:var(--cinnabar) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sfold> — MY WEBSITE IS NOW ON AWWWARDS??!! )** uses `16px`, `999px`, `8px`, `0.25rem` radii, `#e33529` highlights, and assets (Impact.woff2, 0_vr5kr4-0c-u.css, 3y62y2uuds32t.css).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.worksruthi.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `meet Sruthi. a copywriter, marke` footer links (`Overview · Index · Archive · About · Contact`), copy *"a copywriter/marketer/artist with chutzpah. a c o p y w r i "*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://www.worksruthi.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `var(--s4)` grid gap and attributes (data-precedence="next", data-precedence="next", data-sdkn="@vercel/analytics/next").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `meet Sruthi. a copywriter, marke` footer links (`Overview · Index · Archive · About · Contact`), copy *"a copywriter/marketer/artist with chutzpah. a c o p y w r i "*, and `#bebeb6` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://www.worksruthi.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `var(--s4)` grid gap and attributes (data-cursor="open", data-cursor-tone="photo", data-cursor="open").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"handmade with 🫀 and 🧠 and"*
@@ -301,21 +303,23 @@ Scaffold `www-worksruthi-com` (`meet Sruthi. a copywriter, marketer and artist w
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.65,0,.35,1)`
 - **Extracted Stylesheet Rules (`www-worksruthi-com`)**:
 - `.pf canvas { width:100%;height:100%;display:block }`
-- `.pf:focus-visible { outline:2px solid var(--cobalt);outline-offset:-8px;border-radius:16px }`
 - `.pl-frame { justify-content:center;align-items:center;display:flex;position:absolute... }`
-- `.pl-frame.is-black { background:000 }`
 - `.pl-frame.is-cinnabar { background:var(--cinnabar) }`
+- `.pl-probe { visibility:hidden;position:absolute;top:0;left:0 }`
+- `.pl-bar { z-index:5;background:000;height:50%;position:absolute;left:0;right:0;tra... }`
 - **Per-Selector Transition Rules**:
 - **Selector `body:has(.gsap-ticker)`**: `transition: --ticker-h .4s var(--ease-site)` extracted from `www-worksruthi-com` stylesheet.
-- **Selector `:root.gsap-ticker-still body`**: `transition: none` extracted from `www-worksruthi-com` stylesheet.
 - **Selector `body:has(.gsap-ticker) #site-nav`**: `transition: transform .4s var(--ease-site), top .4s var(--ease-site)` extracted from `www-worksruthi-com` stylesheet.
+- **Selector `.gsap-ticker`**: `transition: translate .4s var(--ease-site), visibility 0s` extracted from `www-worksruthi-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.has-tc>` and `<section.bq>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9736px` across 8 distinct viewport chapters using GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: SRUTHI (0%) -> #top (10%) -> I'M YOUR PERSON TO GET SH*T... (29%) -> WORK I'M SUPER PROUD OF (48%) -> WORK I'M SUPER PROUD OF (58%) -> BEFORE YOU ASK (77%) -> Footer (96%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, direct), `/about` (about, direct), `/b-roll` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-worksruthi-com`)**: Orchestrate `<section.hero>` (`SRUTHI`, `162.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-worksruthi-com`)**: Implement `native` progression up to `9736px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-worksruthi-com`)**: SRUTHI (0%) -> #top (10%) -> I'M YOUR PERSON TO GET SH*T... (29%) -> WORK I'M SUPER PROUD OF (48%) -> WORK I'M SUPER PROUD OF (58%) -> BEFORE YOU ASK (77%) -> Footer (96%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-worksruthi-com`)**: Replicate interactive menu toggle (`menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-worksruthi-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.bq>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-worksruthi-com`)**: Scaffold internal routes `/work` (listing, direct), `/about` (about, direct), `/b-roll` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-worksruthi-com`.

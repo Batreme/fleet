@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: dwell-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,9 +14,9 @@ http_status: 200
 - **Target**: `dwell-au` (**Dwell · A new way home**)
 - **Production URL**: [https://dwell.au/](https://dwell.au/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×3312px`, Mobile `390×872px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#373710`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#c32e2e`)
 - **Summary**: Dwell is a third housing option that lets you have a home and build wealth without a deposit or mortgage. Discover a new way home.
-- **Total Clean CSS Variables Extracted**: `203` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `200` (curated live-grounded set below)
 
 ---
 
@@ -36,8 +36,8 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#161605` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f5f4ed` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#3e3e38` | `.glass:before { background: #3e3e38 }` |
-| **Interactive Accent / Highlight** | `#373710` | live computed `button` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#000000` | `.faq-player-surface { background: #000000 }` |
+| **Interactive Accent / Highlight** | `#c32e2e` | `var(--color-ember)` in `:root` |
 | **Secondary / Muted Copy** | `#aad1ee` | live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#3a3a27` | `var(--field-hover-border)` in `:root` (`5d5d4980`) |
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.skip-link> — `dwell-au`)**:
-   - Landmark `<header class="skip-link">` (`1440x108px`) hosting `Dwell · A new way home` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-fab-register`, `data-header="sky"`, `data-hero="true"`, `data-hero-title="true"`), and stylesheet rule `body { background-image:none }`.
+   - Landmark `<header class="skip-link">` (`1440x108px`) hosting `Dwell · A new way home` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-fab-register`, `data-header="sky"`, `data-hero="true"`, `data-hero-title="true"`), and stylesheet rule `main { flex:1;min-block-size:0 }`.
 2. **Hero Stage & Focal Lead (<section.hero-scroll> — `a new a n e w way w a y home h o m`)**:
    - Landmark `<section class="hero-scroll hero-rest">` presenting display lead `a new a n e w way w a y home h o m e` and copy excerpt *"An accessible, debt-free path to having a home and growing your w"* over `#161605` canvas and `#f5f4ed` ink.
 3. **Primary Showcase & Content Grid (<section.scroll> — `A new A n e w way w a y home h o m`)**:
-   - Landmark `<section class="scroll">` rendering section `A new A n e w way w a y home h o m e` with copy *"An accessible, debt-free path to"*, asset references (`loader-house.webp`, `favicon-96x96.png`, `favicon.svg`, `favicon.ico`), and grid rule `main { flex:1;min-block-size:0 }`.
+   - Landmark `<section class="scroll">` rendering section `A new A n e w way w a y home h o m e` with copy *"When it comes to how we live, we've only ever had two choices. W "*, asset references (`loader-house.webp`, `bogart-alt-latin-08548c5b52877c5a...`, `c9f5e8f04cd3a9adb.bin`, `_-6ynff586.css`), and grid rule `.page { display:flow-root;overflow:clip;min-block-size:100%;padding-block-start:... }`.
 4. **Interactive Detail & Feature Matrix (<section.scroll:nth(2)> — `meet m e e t Dwell D w e l l`)**:
-   - Landmark `<section class="scroll">` framing `meet m e e t Dwell D w e l l` and `Build B u i l d for the f o r t h e future f u t...` (*"having a home and growing your"*) with `#3e3e38` surface cards, `#373710` accents, and `.page_ { display:block;overflow:visible;block-size:auto }`.
-5. **Colophon & Global Directory Footer (<footer.button-text> — `https://dwell.au/`)**:
-   - Landmark `<footer class="button-text">` anchoring `Dwell · A new way home` footer links (`Overview · Index · Archive · About · Contact`), copy *"wealth - no deposit, no mortgage."*, and `#3a3a27` structural dividers.
+   - Landmark `<section class="scroll">` framing `meet m e e t Dwell D w e l l` and `compared c o m p a r e d with traditional w i t h...` (*"When it comes to how we live, we've only ever had two choices."*) with `#000000` surface cards, `#c32e2e` accents, and `gl { position:fixed;z-index:var(--z-gl);pointer-events:none;visibility:hidden... }`.
+5. **Colophon & Global Directory Footer (<footer.menu-card> — `https://dwell.au/`)**:
+   - Landmark `<footer class="menu-card">` anchoring `Dwell · A new way home` footer links (`Overview · Index · Archive · About · Contact`), copy *"rent r e n t or o r buy b u y"*, and `#3a3a27` structural dividers.

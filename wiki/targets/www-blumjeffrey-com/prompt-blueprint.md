@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-blumjeffrey-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-blumjeffrey-com"
 status: analyzed
 capture: live
@@ -31,12 +31,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas
 
 - **Brand Essence & Persona**: **Jeffrey Blum — AI Digital Creative Director** (`https://www.blumjeffrey.com`). Jeffrey Blum is a New York-based AI Digital Creative Director building creative systems, intelligent workflows, brand platforms, and digi...
 - **Final Redirected URL**: [https://blumjeffrey.com/](https://blumjeffrey.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas, `#f5f5f0` ink, `#378ef0` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f0` primary typography and `#378ef0` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Barlow Condensed` for display copy (`SHAPE VISION. BUILD SYSTEMS.`) with `Barlow` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 32px`, padding `48px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 32px`, padding `48px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -99,7 +99,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 138.24px`, `line-height: 121.651px`, `font-weight: 900`, `letter-spacing: -2.7648px`); rule `h1` (`font-size: clamp(64px,9.6vw,180px)`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 158.4px`, `line-height: 139.392px`, `font-weight: 900`, `letter-spacing: -3.168px`); rule `h2` (`font-size: clamp(64px,9vw,170px)`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); rule `p` (`font-size: clamp(2rem,4vw,4rem)`, `line-height: .9`, `font-weight: 900`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); rule `)body` (`line-height: 1.6`, `font-weight: 300`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); CSS variables `--mono: "JetBrains Mono",ui-monospace,monospace`, `--ho-mono: "Barlow",sans-serif`; rule `small` (`font-size: .6rem`, `letter-spacing: .22em`, `font-weight: 600`).
 
 ---
@@ -110,11 +110,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1.35,.5,1)`, `cubic-bezier(.3,0,0,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.cursor-ring`**: `transition: width .3s,height .3s,background .3s,border-color .3s,opacity ....` extracted from `www-blumjeffrey-com` stylesheet.
 - **Selector `nav`**: `transition: all .4s` extracted from `www-blumjeffrey-com` stylesheet.
-- **Selector `nav.ho-idx`**: `transition: none` extracted from `www-blumjeffrey-com` stylesheet.
+- **Selector `.nav-links a`**: `transition: color .2s` extracted from `www-blumjeffrey-com` stylesheet.
+- **Selector `.nav-cta`**: `transition: opacity .2s` extracted from `www-blumjeffrey-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.cs-hero>` and `<section.home-v2>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `20823px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -169,13 +169,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.cs-hero> — `www-blumjeffrey-com`)**:
-   - Landmark `<header class="cs-hero">` (`1440px`) hosting `Jeffrey Blum — AI Digital Creative D` navigation (`Work · Lab · Speaking · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-motion="gsap"`), and stylesheet rule `rlow_f90c7aff-module__zTBjaq__cla... { font-family:Barlow,Barlow Fallback;font-style:normal }`.
+   - Landmark `<header class="cs-hero">` (`1440px`) hosting `Jeffrey Blum — AI Digital Creative D` navigation (`Work · Lab · Speaking · About · Contact`), DOM attributes (`data-motion="gsap"`, `data-cursor="view"`, `data-cursor="view"`, `data-s="1.0"`), and stylesheet rule `.barlow_f90c7aff-module__zTBjaq__... { font-family:Barlow,Barlow Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.home> — `SHAPE VISION. BUILD SYSTEMS.`)**:
    - Landmark `<section class="home">` presenting display lead `SHAPE VISION. BUILD SYSTEMS.` and copy excerpt *"AI DIGITAL CREATIVE DIRECTOR · NEW YORK"* over `#080808` canvas and `#f5f5f0` ink.
 3. **Primary Showcase & Content Grid (<section.home-v2> — `Shape vision. Build systems.`)**:
-   - Landmark `<section class="home-v2">` rendering section `Shape vision. Build systems.` with copy *"AI Digital Creative Director · New York"*, asset references (`235a0ef330592118-s.p.b3cd1641.woff2`, `303804218d80822e-s.p.9b40bd6c.woff2`, `4f530f52d514af96-s.p.52297690.woff2`, `81cef6a21128489e-s.p.6cf41120.woff2`), and grid rule `arlow_f90c7aff-module__zTBjaq__va... { --fb:"Barlow","Barlow Fallback" }`.
+   - Landmark `<section class="home-v2">` rendering section `Shape vision. Build systems.` with copy *"AI Digital Creative Director · New York"*, asset references (`235a0ef330592118-s.p.b3cd1641.woff2`, `303804218d80822e-s.p.9b40bd6c.woff2`, `4f530f52d514af96-s.p.52297690.woff2`, `81cef6a21128489e-s.p.6cf41120.woff2`), and grid rule `.inter_16f1d632-module__AgB7uG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.clients-scene> — `Recent projects`)**:
-   - Landmark `<section class="clients-scene">` framing `Recent projects` and `M·A·C Design System` (*"Hey, Jeffrey here. I design digital experiences and the intellige"*) with `#070707` surface cards, `#378ef0` accents, and `nsed_96399e51-module__mcdnOa__cla... { font-family:Barlow Condensed,Barlow Condensed Fallback;font-style:normal }`.
+   - Landmark `<section class="clients-scene">` framing `Recent projects` and `M·A·C Design System` (*"Hey, Jeffrey here. I design digital experiences and the intellige"*) with `#070707` surface cards, `#378ef0` accents, and `.jost_4613950f-module__NhjK_q__cl... { font-family:Jost,Jost Fallback;font-style:normal }`.
 5. **Colophon & Global Directory Footer (<footer.ft> — `https://www.blumjeffrey.com`)**:
    - Landmark `<footer class="ft fixed">` anchoring `Jeffrey Blum — AI Digital Creati` footer links (`Work · Lab · Speaking · About · Contact`), copy *"From Swiss watchmakers to global beauty. Digital products, c"*, and `#2a2a2a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,7 +209,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f0` primary typography and `#378ef0` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Barlow Condensed` for display copy (`SHAPE VISION. BUILD SYSTEMS.`) with `Barlow` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 32px`, padding `48px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 32px`, padding `48px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-blumjeffrey-com` in your global stylesheet:
@@ -259,26 +259,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 138.24px`, `line-height: 121.651px`, `font-weight: 900`, `letter-spacing: -2.7648px`); rule `h1` (`font-size: clamp(64px,9.6vw,180px)`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 158.4px`, `line-height: 139.392px`, `font-weight: 900`, `letter-spacing: -3.168px`); rule `h2` (`font-size: clamp(64px,9vw,170px)`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); rule `p` (`font-size: clamp(2rem,4vw,4rem)`, `line-height: .9`, `font-weight: 900`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); rule `)body` (`line-height: 1.6`, `font-weight: 300`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); CSS variables `--mono: "JetBrains Mono",ui-monospace,monospace`, `--ho-mono: "Barlow",sans-serif`; rule `small` (`font-size: .6rem`, `letter-spacing: .22em`, `font-weight: 600`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-blumjeffrey-com` (`Jeffrey Blum — AI Digital Creative Director`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.cs-hero> — `www-blumjeffrey-com`)**:
-   - DOM & Selectors: Landmark `<header class="cs-hero">` (`1440px`) hosting `Jeffrey Blum — AI Digital Creative D` navigation (`Work · Lab · Speaking · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-motion="gsap"`), and stylesheet rule `rlow_f90c7aff-module__zTBjaq__cla... { font-family:Barlow,Barlow Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.cs-hero> — `www-blumjeffrey-com`)` (`www-blumjeffrey-com`) adapts across `@media (max-width:1024px)`, `@media (max-width:640px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1024px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1.35,.5,1)`, `cubic-bezier(.3,0,0,1)` transitions and links `Work · Lab · Speaking · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="cs-hero">` (`1440px`) hosting `Jeffrey Blum — AI Digital Creative D` navigation (`Work · Lab · Speaking · About · Contact`), DOM attributes (`data-motion="gsap"`, `data-cursor="view"`, `data-cursor="view"`, `data-s="1.0"`), and stylesheet rule `.barlow_f90c7aff-module__zTBjaq__... { font-family:Barlow,Barlow Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.cs-hero> — www-blumjeffrey-com)** (`www-blumjeffrey-com`) adapts across `@media (max-width:1024px)`, `@media (max-width:640px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1024px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1.35,.5,1)`, `cubic-bezier(.3,0,0,1)` transitions and links `Work · Lab · Speaking · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.home> — `SHAPE VISION. BUILD SYSTEMS.`)**:
    - DOM & Selectors: Landmark `<section class="home">` presenting display lead `SHAPE VISION. BUILD SYSTEMS.` and copy excerpt *"AI DIGITAL CREATIVE DIRECTOR · NEW YORK"* over `#080808` canvas and `#f5f5f0` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#080808` background with `#f5f5f0` headline `SHAPE VISION. BUILD SYSTEMS.`.
 3. **Primary Showcase & Content Grid (<section.home-v2> — `Shape vision. Build systems.`)**:
-   - DOM & Selectors: Landmark `<section class="home-v2">` rendering section `Shape vision. Build systems.` with copy *"AI Digital Creative Director · New York"*, asset references (`235a0ef330592118-s.p.b3cd1641.woff2`, `303804218d80822e-s.p.9b40bd6c.woff2`, `4f530f52d514af96-s.p.52297690.woff2`, `81cef6a21128489e-s.p.6cf41120.woff2`), and grid rule `arlow_f90c7aff-module__zTBjaq__va... { --fb:"Barlow","Barlow Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home-v2> — `Shape vision. Build systems.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home-v2">` rendering section `Shape vision. Build systems.` with copy *"AI Digital Creative Director · New York"*, asset references (`235a0ef330592118-s.p.b3cd1641.woff2`, `303804218d80822e-s.p.9b40bd6c.woff2`, `4f530f52d514af96-s.p.52297690.woff2`, `81cef6a21128489e-s.p.6cf41120.woff2`), and grid rule `.inter_16f1d632-module__AgB7uG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home-v2> — Shape vision. Build systems.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.clients-scene> — `Recent projects`)**:
-   - DOM & Selectors: Landmark `<section class="clients-scene">` framing `Recent projects` and `M·A·C Design System` (*"Hey, Jeffrey here. I design digital experiences and the intellige"*) with `#070707` surface cards, `#378ef0` accents, and `nsed_96399e51-module__mcdnOa__cla... { font-family:Barlow Condensed,Barlow Condensed Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.clients-scene> — `Recent projects`)` uses `50%` radii, `#378ef0` highlights, and assets (235a0ef330592118-s.p.b3cd1641.woff2, 303804218d80822e-s.p.9b40bd6c.woff2, 4f530f52d514af96-s.p.52297690.woff2).
+   - DOM & Selectors: Landmark `<section class="clients-scene">` framing `Recent projects` and `M·A·C Design System` (*"Hey, Jeffrey here. I design digital experiences and the intellige"*) with `#070707` surface cards, `#378ef0` accents, and `.jost_4613950f-module__NhjK_q__cl... { font-family:Jost,Jost Fallback;font-style:normal }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.clients-scene> — Recent projects)** uses `50%` radii, `#378ef0` highlights, and assets (235a0ef330592118-s.p.b3cd1641.woff2, 303804218d80822e-s.p.9b40bd6c.woff2, 4f530f52d514af96-s.p.52297690.woff2).
 5. **Colophon & Global Directory Footer (<footer.ft> — `https://www.blumjeffrey.com`)**:
    - DOM & Selectors: Landmark `<footer class="ft fixed">` anchoring `Jeffrey Blum — AI Digital Creati` footer links (`Work · Lab · Speaking · About · Contact`), copy *"From Swiss watchmakers to global beauty. Digital products, c"*, and `#2a2a2a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.ft> — `https://www.blumjeffrey.com`)` aligns to `1320px` (non-`@media` desktop container stylesheet rule) with `48px` lateral canvas padding with `32px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ft> — https://www.blumjeffrey.com)** aligns to `1320px` (non-`@media` desktop container stylesheet rule) with `48px` lateral canvas padding with `32px` grid gap and attributes (data-motion="gsap", data-cursor="view", data-cursor="view").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"AI DIGITAL CREATIVE DIRECTOR · NEW YORK"*
@@ -289,21 +289,23 @@ Scaffold `www-blumjeffrey-com` (`Jeffrey Blum — AI Digital Creative Director`)
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1.35,.5,1)`, `cubic-bezier(.3,0,0,1)`
 - **Extracted Stylesheet Rules (`www-blumjeffrey-com`)**:
-- `rlow_f90c7aff-module__zTBjaq__cla... { font-family:Barlow,Barlow Fallback;font-style:normal }`
-- `arlow_f90c7aff-module__zTBjaq__va... { --fb:"Barlow","Barlow Fallback" }`
-- `nsed_96399e51-module__mcdnOa__cla... { font-family:Barlow Condensed,Barlow Condensed Fallback;font-style:normal }`
-- `ensed_96399e51-module__mcdnOa__va... { --fd:"Barlow Condensed","Barlow Condensed Fallback" }`
-- `nter_16f1d632-module__AgB7uG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`
+- `.barlow_f90c7aff-module__zTBjaq__... { font-family:Barlow,Barlow Fallback;font-style:normal }`
+- `.inter_16f1d632-module__AgB7uG__c... { font-family:Inter,Inter Fallback;font-style:normal }`
+- `.jost_4613950f-module__NhjK_q__cl... { font-family:Jost,Jost Fallback;font-style:normal }`
+- `html { scroll-behavior:smooth }`
+- `body.case-open { overflow:hidden }`
 - **Per-Selector Transition Rules**:
-- **Selector `.cursor-ring`**: `transition: width .3s,height .3s,background .3s,border-color .3s,opacity ....` extracted from `www-blumjeffrey-com` stylesheet.
 - **Selector `nav`**: `transition: all .4s` extracted from `www-blumjeffrey-com` stylesheet.
-- **Selector `nav.ho-idx`**: `transition: none` extracted from `www-blumjeffrey-com` stylesheet.
+- **Selector `.nav-links a`**: `transition: color .2s` extracted from `www-blumjeffrey-com` stylesheet.
+- **Selector `.nav-cta`**: `transition: opacity .2s` extracted from `www-blumjeffrey-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.cs-hero>` and `<section.home-v2>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `20823px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: LET'S BUILD SOMETHING (0%) -> SHAPE VISION. BUILD SYSTEMS. (4%) -> LET'S BUILD SOMETHING (17%) -> LET'S BUILD SOMETHING (30%) -> LET'S BUILD SOMETHING (43%) -> LET'S BUILD SOMETHING (55%) -> LET'S BUILD SOMETHING (68%) -> LET'S BUILD SOMETHING (72%).
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, MPA), `/lab/taste-index` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-blumjeffrey-com`)**: Orchestrate `<section.home>` (`SHAPE VISION. BUILD SYSTEMS.`, `138.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`www-blumjeffrey-com`)**: Implement `native` progression up to `20823px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-blumjeffrey-com`)**: LET'S BUILD SOMETHING (0%) -> SHAPE VISION. BUILD SYSTEMS. (4%) -> LET'S BUILD SOMETHING (17%) -> LET'S BUILD SOMETHING (30%) -> LET'S BUILD SOMETHING (43%) -> LET'S BUILD SOMETHING (55%) -> LET'S BUILD SOMETHING (68%) -> LET'S BUILD SOMETHING (72%).
+- **Hover & State Micro-Physics (`www-blumjeffrey-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home>` and `<section.home-v2>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-blumjeffrey-com`)**: Scaffold internal routes `/work` (listing, MPA), `/lab/taste-index` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-blumjeffrey-com`.

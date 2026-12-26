@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ksenpanchenko-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "ksenpanchenko-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ksen Panchenko — UX/UI & Product Designer in Dublin · FinTech & SaaS** (`https://ksenpanchenko.com/`). Ksen (Kseniia) Panchenko, independent UX/UI & Product Designer in Dublin: websites, products and design systems for FinTech and SaaS — pl...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c63a10`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f0ec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c63a10` accents.
@@ -117,8 +117,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.sw__reel`**: `transition: opacity .55s var(--ease-out),visibility 0s .55s` extracted from `ksenpanchenko-com` stylesheet.
-- **Selector `.sw__reel.is-active`**: `transition: opacity .55s var(--ease-out) .08s,visibility 0s` extracted from `ksenpanchenko-com` stylesheet.
-- **Selector `.cs-next__reel) .sw__reel img`**: `transition: none` extracted from `ksenpanchenko-com` stylesheet.
+- **Selector `.sw__win`**: `transition: translate .8s cubic-bezier(.16,1,.3,1)` extracted from `ksenpanchenko-com` stylesheet.
+- **Selector `.pr__tab`**: `transition: background-color .25s,color .25s` extracted from `ksenpanchenko-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.sw>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -176,15 +176,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `ksenpanchenko-com`)**:
-   - Landmark `<header class="nav">` (`1440x56px`) hosting `Ksen Panchenko — UX/UI & Product Des` navigation (`Work · About`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-end="1"`), and stylesheet rule `.sw__reel.is-active { opacity:1;visibility:visible;transition:opacity .55s var(--ease-out) .08... }`.
+   - Landmark `<header class="nav">` (`1440x56px`) hosting `Ksen Panchenko — UX/UI & Product Des` navigation (`Work · About`), DOM attributes (`data-hidden="false"`, `data-magnetic="true"`, `data-i="0"`, `data-i="1"`), and stylesheet rule `.sw__reel.is-active { opacity:1;visibility:visible;transition:opacity .55s var(--ease-out) .08... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Ksen Panchenko — UX/UI & Product D`)**:
    - Landmark `<section class="hero">` presenting display lead `Ksen Panchenko — UX/UI & Product Designer in Dubl...` and copy excerpt *"Available for projects"* over `#f1f0ec` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.sw> — `Selected work`)**:
-   - Landmark `<section class="sw">` rendering section `Selected work` with copy *"Gold London Design Awards 2026 · Emerald24 · UI Design"*, asset references (`7cb8e1b9ab81be17-s.p.woff2`, `dbccb4a9e22cbf0d-s.p.woff2`, `e872e3f251959e82-s.p.woff2`, `kseniia-cutout.webp`), and grid rule `.sw__reel img { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacit... }`.
+   - Landmark `<section class="sw">` rendering section `Selected work` with copy *"Gold London Design Awards 2026 · Emerald24 · UI Design"*, asset references (`7cb8e1b9ab81be17-s.p.woff2`, `dbccb4a9e22cbf0d-s.p.woff2`, `e872e3f251959e82-s.p.woff2`, `kseniia-cutout.webp`), and grid rule `.sw__reel.is-active .sw__win { translate:0 0 }`.
 4. **Interactive Detail & Feature Matrix (<section.philo> — `Product & UX`)**:
-   - Landmark `<section class="philo">` framing `Product & UX` and `Web & Systems` (*"London Design Awards 2026 · Emerald24 · UI Design"*) with `#ffffff` surface cards, `#c63a10` accents, and `.sw__reel.is-active .sw__win { translate:0 0 }`.
+   - Landmark `<section class="philo">` framing `Product & UX` and `Web & Systems` (*"London Design Awards 2026 · Emerald24 · UI Design"*) with `#ffffff` surface cards, `#c63a10` accents, and `.sw__bar i { width:clamp(4px,.75cqw,8px);height:clamp(4px,.75cqw,8px);border-radius:9... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ksenpanchenko.com/`)**:
-   - Landmark `<footer class="footer">` anchoring `Ksen Panchenko — UX/UI & Product` footer links (`Work · About`), copy *"Ksen Panchenko — UX/UI & Product Designer in Dublin."*, and `#e3e2de` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Ksen Panchenko — UX/UI & Product` footer links (`Work · About`), copy *"t h a t c l i c k s"*, and `#e3e2de` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Ksen Panchenko — UX/UI & Product Designer in Dubl...` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `12%`): Active landmark `Selected work` · sticky/fixed elements: `2`
@@ -279,45 +279,47 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ksenpanchenko-com` (`Ksen Panchenko — UX/UI & Product Designer in Dublin · FinTech & SaaS`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `ksenpanchenko-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1440x56px`) hosting `Ksen Panchenko — UX/UI & Product Des` navigation (`Work · About`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-end="1"`), and stylesheet rule `.sw__reel.is-active { opacity:1;visibility:visible;transition:opacity .55s var(--ease-out) .08... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `ksenpanchenko-com`)` (`ksenpanchenko-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1023px)`, `@media (min-width:768px) and (max-width:1023px)`, `@media (max-width:767px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(0.645,0.045,0.355,1)` transitions and links `Work · About`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`1440x56px`) hosting `Ksen Panchenko — UX/UI & Product Des` navigation (`Work · About`), DOM attributes (`data-hidden="false"`, `data-magnetic="true"`, `data-i="0"`, `data-i="1"`), and stylesheet rule `.sw__reel.is-active { opacity:1;visibility:visible;transition:opacity .55s var(--ease-out) .08... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — ksenpanchenko-com)** (`ksenpanchenko-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:1023px)`, `@media (min-width:768px) and (max-width:1023px)`, `@media (max-width:767px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(0.645,0.045,0.355,1)` transitions and links `Work · About`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Ksen Panchenko — UX/UI & Product D`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Ksen Panchenko — UX/UI & Product Designer in Dubl...` and copy excerpt *"Available for projects"* over `#f1f0ec` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1f0ec` background with `#000000` headline `Ksen Panchenko — UX/UI & Product Designer in Dubl...`.
 3. **Primary Showcase & Content Grid (<section.sw> — `Selected work`)**:
-   - DOM & Selectors: Landmark `<section class="sw">` rendering section `Selected work` with copy *"Gold London Design Awards 2026 · Emerald24 · UI Design"*, asset references (`7cb8e1b9ab81be17-s.p.woff2`, `dbccb4a9e22cbf0d-s.p.woff2`, `e872e3f251959e82-s.p.woff2`, `kseniia-cutout.webp`), and grid rule `.sw__reel img { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacit... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sw> — `Selected work`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: normal 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="sw">` rendering section `Selected work` with copy *"Gold London Design Awards 2026 · Emerald24 · UI Design"*, asset references (`7cb8e1b9ab81be17-s.p.woff2`, `dbccb4a9e22cbf0d-s.p.woff2`, `e872e3f251959e82-s.p.woff2`, `kseniia-cutout.webp`), and grid rule `.sw__reel.is-active .sw__win { translate:0 0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.sw> — Selected work)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: normal 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.philo> — `Product & UX`)**:
-   - DOM & Selectors: Landmark `<section class="philo">` framing `Product & UX` and `Web & Systems` (*"London Design Awards 2026 · Emerald24 · UI Design"*) with `#ffffff` surface cards, `#c63a10` accents, and `.sw__reel.is-active .sw__win { translate:0 0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.philo> — `Product & UX`)` uses `100px`, `4px`, `14px`, `999px` radii, `#c63a10` highlights, and assets (7cb8e1b9ab81be17-s.p.woff2, dbccb4a9e22cbf0d-s.p.woff2, e872e3f251959e82-s.p.woff2).
+   - DOM & Selectors: Landmark `<section class="philo">` framing `Product & UX` and `Web & Systems` (*"London Design Awards 2026 · Emerald24 · UI Design"*) with `#ffffff` surface cards, `#c63a10` accents, and `.sw__bar i { width:clamp(4px,.75cqw,8px);height:clamp(4px,.75cqw,8px);border-radius:9... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.philo> — Product & UX)** uses `100px`, `4px`, `14px`, `999px` radii, `#c63a10` highlights, and assets (7cb8e1b9ab81be17-s.p.woff2, dbccb4a9e22cbf0d-s.p.woff2, e872e3f251959e82-s.p.woff2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ksenpanchenko.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Ksen Panchenko — UX/UI & Product` footer links (`Work · About`), copy *"Ksen Panchenko — UX/UI & Product Designer in Dublin."*, and `#e3e2de` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://ksenpanchenko.com/`)` aligns to `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `normal 16px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Ksen Panchenko — UX/UI & Product` footer links (`Work · About`), copy *"t h a t c l i c k s"*, and `#e3e2de` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://ksenpanchenko.com/)** aligns to `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `normal 16px` grid gap and attributes (data-hidden="false", data-magnetic="true", data-i="0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Available for projects"*
 - Copy Excerpt 2: *"Gold London Design Awards 2026 · Emerald24 · UI Design"*
 - Copy Excerpt 3: *"London Design Awards 2026 · Emerald24 · UI Design"*
-- Copy Excerpt 4: *"Ksen Panchenko — UX/UI & Product Designer in Dublin."*
+- Copy Excerpt 4: *"t h a t c l i c k s"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(0.645,0.045,0.355,1)`
 - **Extracted Stylesheet Rules (`ksenpanchenko-com`)**:
 - `.sw__reel.is-active { opacity:1;visibility:visible;transition:opacity .55s var(--ease-out) .08... }`
-- `.sw__reel img { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacit... }`
 - `.sw__reel.is-active .sw__win { translate:0 0 }`
 - `.sw__bar i { width:clamp(4px,.75cqw,8px);height:clamp(4px,.75cqw,8px);border-radius:9... }`
-- `.sw__screen { position:relative;aspect-ratio:1600/906 }`
+- `.sw__screen video { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;displa... }`
+- `.sw__win { transition:none;translate:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.sw__reel`**: `transition: opacity .55s var(--ease-out),visibility 0s .55s` extracted from `ksenpanchenko-com` stylesheet.
-- **Selector `.sw__reel.is-active`**: `transition: opacity .55s var(--ease-out) .08s,visibility 0s` extracted from `ksenpanchenko-com` stylesheet.
-- **Selector `.cs-next__reel) .sw__reel img`**: `transition: none` extracted from `ksenpanchenko-com` stylesheet.
+- **Selector `.sw__win`**: `transition: translate .8s cubic-bezier(.16,1,.3,1)` extracted from `ksenpanchenko-com` stylesheet.
+- **Selector `.pr__tab`**: `transition: background-color .25s,color .25s` extracted from `ksenpanchenko-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.sw>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8165px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Ksen Panchenko — UX/UI & Pr... (0%) -> Selected work (12%) -> Selected work (23%) -> Selected work (47%) -> Philosophy (58%) -> Social & Content (82%) -> Footer (94%) -> Have a question? Drop me a... (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, SPA), `/work/emerald24` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ksenpanchenko-com`)**: Orchestrate `<section.hero>` (`Ksen Panchenko — UX/UI & Product...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`ksenpanchenko-com`)**: Implement `native` progression up to `8165px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ksenpanchenko-com`)**: Ksen Panchenko — UX/UI & Pr... (0%) -> Selected work (12%) -> Selected work (23%) -> Selected work (47%) -> Philosophy (58%) -> Social & Content (82%) -> Footer (94%) -> Have a question? Drop me a... (100%).
+- **Hover & State Micro-Physics (`ksenpanchenko-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.sw>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`ksenpanchenko-com`)**: Scaffold internal routes `/work` (listing, SPA), `/work/emerald24` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ksenpanchenko-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: perappelgren-de"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `neueMontreal`
 - **Body Font Stack**: `neueMontreal`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: observed font-size ladder: `22px`, `16px`, `29px`, `10px`, `1em`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 29px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 22px`, `line-height: 28px`, `font-weight: 400`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -35,12 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0f0f15` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#1f1f2b` | `:hover { background-color: #1f1f2b }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#213547` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#33333d` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#33333d` | hairline divider derived from live computed `p` `color` (`computed_styles.json`) |
-| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
 
 ---
 
@@ -68,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.home-nav> — `perappelgren-de`)**:
-   - Landmark `<nav class="home-nav top-0">` (`1440x40px`) hosting `Per Appelgren · Fashion & Beauty Pho` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r182"`, `data-gallery-title-track="true"`, `data-cursor="arrow"`), and stylesheet rule `real_94799760-module__C5EBEW__cla... { font-family:neueMontreal,neueMontreal Fallback }`.
+   - Landmark `<nav class="home-nav top-0">` (`1440x40px`) hosting `Per Appelgren · Fashion & Beauty Pho` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r182"`, `data-gallery-title-track="true"`, `data-cursor="arrow"`, `data-cursor="arrow"`), and stylesheet rule `.vemior_bd07f20d-module__cotiFq__... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `Per Appelgren · Fashion & Beauty P`)**:
-   - Landmark `<section class="relative w-full">` presenting display lead `Per Appelgren · Fashion & Beauty Photographer, P` and copy excerpt *"Hi! I am Per! I'm a German-Swedish photographer based between Par"* over `#ffffff` canvas and `#0f0f15` ink.
-3. **Primary Showcase & Content Grid (<section.w-full> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="relative w-full">` rendering section `Featured Work & Interactive Showcase` with copy *"CASABLANCA PRE-FALL ´26 CAMPAIGN"*, asset references (`vemior-s.p.0loat6znd6m5-.otf`, `12mrv9~q-_9yg.css`, `0wjx1qarcnur7.js`, `14x4ulv7j4.e5.js`), and grid rule `treal_94799760-module__C5EBEW__va... { --font-neue-montreal:"neueMontreal", "neueMontreal Fallback" }`.
-4. **Interactive Detail & Feature Matrix (<section.h-auto> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="h-auto relative">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"ARCHIVE A R C H I V E"*) with `#1f1f2b` surface cards, `#213547` accents, and `mior_bd07f20d-module__cotiFq__cla... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`.
+   - Landmark `<section class="relative w-full">` presenting display lead `Per Appelgren · Fashion & Beauty Photographer, P` and copy excerpt *"Hi! I am Per! I'm a German-Swedish photographer based between Par"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.h-auto> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="h-auto relative">` rendering section `Featured Work & Interactive Showcase` with copy *"ARCHIVE A R C H I V E"*, asset references (`vemior-s.p.0loat6znd6m5-.otf`, `12mrv9~q-_9yg.css`, `perappelgren.de`), and grid rule `small { font-size:80% }`.
+4. **Interactive Detail & Feature Matrix (<section.bg-transparent> — `Technical Architecture & Narrative`)**:
+   - Landmark `<section class="bg-transparent relative">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"CONTACT C O N T A C T"*) with `#f2f2f2` surface cards, `#213547` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.z-42> — `https://perappelgren.de/`)**:
-   - Landmark `<footer class="z-42 relative">` anchoring `Per Appelgren · Fashion & Beauty` footer links (`Overview · Index · Archive · About · Contact`), copy *"CONTACT C O N T A C T"*, and `#33333d` structural dividers.
+   - Landmark `<footer class="z-42 relative">` anchoring `Per Appelgren · Fashion & Beauty` footer links (`Overview · Index · Archive · About · Contact`), copy *"My work blurs between the lines of fashion and beauty, defin"*, and `#c7c7c7` structural dividers.

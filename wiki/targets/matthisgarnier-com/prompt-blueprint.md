@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: matthisgarnier-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "matthisgarnier-com"
 status: analyzed
 capture: live
@@ -31,12 +31,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 
 - **Brand Essence & Persona**: **Matthis Garnier · Head of Creative Engineering, Polymarket** (`https://matthisgarnier.com`). Matthis Garnier, Head of Creative Engineering at Polymarket, New York. Previously design director at SVZ and Hours Global; founded Cohem...
 - **Final Redirected URL**: [https://www.matthisgarnier.com/](https://www.matthisgarnier.com/)
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2c6be7`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ececec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#181818` primary typography and `#2c6be7` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ececec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2c6be7` accents.
   - **Grounded Typographic Hierarchy**: Pairs `handFont` for display copy (`matthis garnier`) with `areal` and `arealMono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1267px` container bounds (`gap: 12px`, padding `5px`) with `cubic-bezier(.4,0,1,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1267px` container bounds (`gap: 12px`, padding `5px`) with `cubic-bezier(.4,0,1,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -46,7 +46,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1267px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `5px` lateral canvas padding with `12px` grid gap.
-- **Border Radius Scale**: `4px`, `.25rem`, `12px`, `2px`.
+- **Border Radius Scale**: `4px`, `0.25rem`, `12px`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1267px`, `gap: 12px`).
@@ -61,10 +61,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ececec` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#181818` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fcfcfc` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#2c6be7` | `var(--nfl-brand)` in `:root` |
-| **Secondary / Muted Copy** | `#19a4dc` | `var(--room-ink-cyan)` in `:root` |
+| **Secondary / Muted Copy** | `#6a6a6a` | live computed `a` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#c1c1c1` | `.sc-ball-body { stroke: #c1c1c1 }` |
 | **Variable Token (`--g-1`)** | `#fafafa` | `var(--g-1)` in `:root` |
 | **Variable Token (`--g-2`)** | `#f3f3f3` | `var(--g-2)` in `:root` |
@@ -72,11 +72,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 | **Variable Token (`--g-5`)** | `#d4d4d4` | `var(--g-5)` in `:root` |
 | **Variable Token (`--g-6`)** | `#bcbcbc` | `var(--g-6)` in `:root` |
 | **Variable Token (`--g-7`)** | `#8e8e8e` | `var(--g-7)` in `:root` |
-| **Variable Token (`--g-8`)** | `#6a6a6a` | `var(--g-8)` in `:root` |
 | **Variable Token (`--g-9`)** | `#474747` | `var(--g-9)` in `:root` |
 | **Variable Token (`--g-10`)** | `#2a2a2a` | `var(--g-10)` in `:root` |
+| **Variable Token (`--g-11`)** | `#181818` | `var(--g-11)` in `:root` |
 | **Variable Token (`--g-12`)** | `#0a0a0a` | `var(--g-12)` in `:root` |
-| **Variable Token (`--shade`)** | `#000000` | `var(--shade)` in `:root` |
 | **Variable Token (`--sticker-paper`)** | `#f7f4ec` | `var(--sticker-paper)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -112,7 +111,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 205.98px`, `line-height: 175.083px`, `font-weight: 400`); rule `h1` (`font-size: 18px`, `letter-spacing: 0`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48.96px`, `line-height: 44.064px`, `font-weight: 400`, `letter-spacing: -2.2032px`); rule `h2` (`font-size: 13px`, `line-height: 1.4`, `letter-spacing: 0`, `font-weight: 500`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(26px,3vw,46px)`, `line-height: 1.15`, `letter-spacing: -.025em`, `font-weight: 500`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 16.2px`, `font-weight: 400`); CSS variables `--mono-font: var(--font-areal), system-ui, sans-serif`, `--font-areal-mono: "arealMono", "arealMono Fallback", ui-monospace, monospace`, `--font-mono: var(--font-areal-mono), ui-monospace, monospace`; rule `.meta` (`font-size: 11px`, `line-height: 1.25`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 16.2px`, `font-weight: 400`); CSS variables `--mono-font: var(--font-areal), system-ui, sans-serif`, `--font-areal-mono: "arealMono", "arealMono Fallback", ui-monospace, monospace`, `--font-mono: var(--font-areal-mono), ui-monospace, monospace`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -122,11 +121,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `matthisgarnier-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `matthisgarnier-com` stylesheet.
-- **Selector `.ease-in`**: `transition: var(--ease-in)` extracted from `matthisgarnier-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.topbar>` and `<section.story-desk-module__g7DRpa__index>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.phrase-module__goyKLG__word`**: `transition: transform var(--phrase-dur) var(--phrase-ease)` extracted from `matthisgarnier-com` stylesheet.
+- **Selector `.inspo-module__neXQKq__wall`**: `transition: opacity .32s cubic-bezier(.4,0,1,1)` extracted from `matthisgarnier-com` stylesheet.
+- **Selector `.static-module__uGrFeW__tile img`**: `transition: transform .42s cubic-bezier(.4,0,1,1)` extracted from `matthisgarnier-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.topbar>` and `<section.mecard:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -146,16 +145,16 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 │ ====================================================================== │
 │ [ <nav.topbar> (1440x28px)            | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.story-desk-module__g7DRpa__ (w=1440px)        | │
+│ | HERO STAGE: <section.mecard> (w=1440px)                            | │
 │ | H1: matthis garnier                                                | │
-│ | Substrate: #ececec | Ink: #181818 | Accent: #2c6be7                | │
+│ | Substrate: #ececec | Ink: #000000 | Accent: #2c6be7                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.story-desk-module) max-w: 1267px           | │
+│ | SHOWCASE GRID (<section.mecard:nth(2)>) max-w: 1267px              | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Matthis Garnier              |  | Building for an information  | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.story-desk-module) — questions are everyth | │
+│ | DETAIL MODULE (<section.mecard:nth(3)>) — Posters                  | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.taskbar>    ) | https://matthisgarnier.com           │
 └────────────────────────────────────────────────────────────────────────┘
@@ -168,14 +167,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 │ ====================================================================== │
 │ [ HEADER BAR (<nav.topbar>            ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.story-desk-modu) — 390px Vertical Lead        | │
+│ | HERO STAGE (<section.mecard>) — 390px Vertical Lead                | │
 │ | H1: matthis garnier                                                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.story-desk-mo) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<section.mecard:nth(2)) — 1-Col Stack              | │
 │ | [ Item 1: Matthis Garnier                                        ] | │
 │ | [ Item 2: Building for an information market.                    ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.story-desk-modu) — 1-Col (questions are ever) │
+│ | DETAIL STACK (<section.mecard:nth(3)>) — 1-Col (Posters)           | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.taskbar>    ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -183,15 +182,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.topbar> — `matthisgarnier-com`)**:
-   - Landmark `<nav class="topbar">` (`1440x28px`) hosting `Matthis Garnier · Head of Creative E` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="light"`, `data-three="off"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `areal_724eab9-module__J7fCQG__cla... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`.
-2. **Hero Stage & Focal Lead (<section.story-desk-module__g7DRpa__win> — `matthis garnier`)**:
-   - Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__cover">` presenting display lead `matthis garnier` and copy excerpt *"NYC 16:01 LA 13:01 PAR 22:01 TUL 16:01 NYC 16:01 LA 13:01 PAR 22:"* over `#ececec` canvas and `#181818` ink.
-3. **Primary Showcase & Content Grid (<section.story-desk-module__g7DRpa__index> — `Matthis Garnier`)**:
-   - Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__index">` rendering section `Matthis Garnier` with copy *"Head of Creative Engineering at Polymarket"*, asset references (`7ebf22b5a21034f8-s.p.3strvg7o-g5v...`, `ABCArealMonoVariable-s.p.28z6jix4...`, `ABCArealVariable-s.p.0r-_z7ct5is3...`, `DaftFont-s.p.1r6c1opwgow9_.woff2`), and grid rule `.areal_724eab9-module__J7fCQG__va... { --font-areal:"areal", "areal Fallback", system-ui, sans-serif }`.
-4. **Interactive Detail & Feature Matrix (<section.story-desk-module__g7DRpa__year> — `Building for an information market`)**:
-   - Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__year">` framing `Building for an information market.` and `questions are everything, on tape` (*"Founded Cohem, a creative and consulting studio for small and mid"*) with `#fcfcfc` surface cards, `#2c6be7` accents, and `lmono_17dd977-module__Rb1R-a__cla... { font-family:arealMono,arealMono Fallback,ui-monospace,monospace;font-sty... }`.
+   - Landmark `<nav class="topbar">` (`1440x28px`) hosting `Matthis Garnier · Head of Creative E` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="light"`, `data-three="off"`, `data-hl`, `data-silent="true"`), and stylesheet rule `.areal_724eab9-module__J7fCQG__cl... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`.
+2. **Hero Stage & Focal Lead (<section.mecard> — `matthis garnier`)**:
+   - Landmark `<section class="mecard">` presenting display lead `matthis garnier` and copy excerpt *"Head of Creative Engineering at Polymarket"* over `#ececec` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.mecard:nth(2)> — `Matthis Garnier`)**:
+   - Landmark `<section class="mecard">` rendering section `Matthis Garnier` with copy *"Founded Cohem, a creative and consulting studio for small and mid"*, asset references (`7ebf22b5a21034f8-s.p.3strvg7o-g5v...`, `ABCArealMonoVariable-s.p.28z6jix4...`, `ABCArealVariable-s.p.0r-_z7ct5is3...`, `DaftFont-s.p.1r6c1opwgow9_.woff2`), and grid rule `.arealmono_17dd977-module__Rb1R-a... { --font-areal-mono:"arealMono", "arealMono Fallback", ui-monospace, monos... }`.
+4. **Interactive Detail & Feature Matrix (<section.mecard:nth(3)> — `Building for an information market`)**:
+   - Landmark `<section class="mecard">` framing `Building for an information market.` and `Posters` (*"Finsweet Multidisciplinary Designer"*) with `#fcfcfc` surface cards, `#2c6be7` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.taskbar> — `https://matthisgarnier.com`)**:
-   - Landmark `<footer class="taskbar">` anchoring `Matthis Garnier · Head of Creati` footer links (`Overview · Index · Archive · About · Contact`), copy *"Finsweet Multidisciplinary Designer"*, and `#c1c1c1` structural dividers.
+   - Landmark `<footer class="taskbar">` anchoring `Matthis Garnier · Head of Creati` footer links (`Overview · Index · Archive · About · Contact`), copy *"Multidisciplinary Designer"*, and `#c1c1c1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `matthis garnier` · sticky/fixed elements: `4`
 
@@ -207,11 +206,11 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ececec` / `#2c6be7`).
 - **Identity & Domain Context**: Matthis Garnier, Head of Creative Engineering at Polymarket, New York. Previously design director at SVZ and Hours Global; founded Cohem...
-- **Primary Substrate**: `#ececec` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#181818`, **Accent / Highlight**: `#2c6be7`.
+- **Primary Substrate**: `#ececec` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2c6be7`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ececec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#181818` primary typography and `#2c6be7` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ececec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2c6be7` accents.
   - **Grounded Typographic Hierarchy**: Pairs `handFont` for display copy (`matthis garnier`) with `areal` and `arealMono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1267px` container bounds (`gap: 12px`, padding `5px`) with `cubic-bezier(.4,0,1,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1267px` container bounds (`gap: 12px`, padding `5px`) with `cubic-bezier(.4,0,1,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `matthisgarnier-com` in your global stylesheet:
@@ -239,10 +238,10 @@ Declare and consume these exact custom properties extracted from `matthisgarnier
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ececec` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#181818` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fcfcfc` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#2c6be7` — grounded in `var(--nfl-brand)` in `:root`
-- **Secondary / Muted Copy**: `#19a4dc` — grounded in `var(--room-ink-cyan)` in `:root`
+- **Secondary / Muted Copy**: `#6a6a6a` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#c1c1c1` — grounded in `.sc-ball-body { stroke: #c1c1c1 }`
 - **Variable Token (`--g-1`)**: `#fafafa` — grounded in `var(--g-1)` in `:root`
 - **Variable Token (`--g-2`)**: `#f3f3f3` — grounded in `var(--g-2)` in `:root`
@@ -250,11 +249,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Variable Token (`--g-5`)**: `#d4d4d4` — grounded in `var(--g-5)` in `:root`
 - **Variable Token (`--g-6`)**: `#bcbcbc` — grounded in `var(--g-6)` in `:root`
 - **Variable Token (`--g-7`)**: `#8e8e8e` — grounded in `var(--g-7)` in `:root`
-- **Variable Token (`--g-8`)**: `#6a6a6a` — grounded in `var(--g-8)` in `:root`
 - **Variable Token (`--g-9`)**: `#474747` — grounded in `var(--g-9)` in `:root`
 - **Variable Token (`--g-10`)**: `#2a2a2a` — grounded in `var(--g-10)` in `:root`
+- **Variable Token (`--g-11`)**: `#181818` — grounded in `var(--g-11)` in `:root`
 - **Variable Token (`--g-12`)**: `#0a0a0a` — grounded in `var(--g-12)` in `:root`
-- **Variable Token (`--shade`)**: `#000000` — grounded in `var(--shade)` in `:root`
 - **Variable Token (`--sticker-paper`)**: `#f7f4ec` — grounded in `var(--sticker-paper)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -265,7 +263,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1267px`, `gap: 12px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `5px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `4px`, `.25rem`, `12px`, `2px`
+- **Corner Radii**: `4px`, `0.25rem`, `12px`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `handFont`
@@ -274,49 +272,51 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 205.98px`, `line-height: 175.083px`, `font-weight: 400`); rule `h1` (`font-size: 18px`, `letter-spacing: 0`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 48.96px`, `line-height: 44.064px`, `font-weight: 400`, `letter-spacing: -2.2032px`); rule `h2` (`font-size: 13px`, `line-height: 1.4`, `letter-spacing: 0`, `font-weight: 500`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(26px,3vw,46px)`, `line-height: 1.15`, `letter-spacing: -.025em`, `font-weight: 500`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 16.2px`, `font-weight: 400`); CSS variables `--mono-font: var(--font-areal), system-ui, sans-serif`, `--font-areal-mono: "arealMono", "arealMono Fallback", ui-monospace, monospace`, `--font-mono: var(--font-areal-mono), ui-monospace, monospace`; rule `.meta` (`font-size: 11px`, `line-height: 1.25`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 16.2px`, `font-weight: 400`); CSS variables `--mono-font: var(--font-areal), system-ui, sans-serif`, `--font-areal-mono: "arealMono", "arealMono Fallback", ui-monospace, monospace`, `--font-mono: var(--font-areal-mono), ui-monospace, monospace`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `matthisgarnier-com` (`Matthis Garnier · Head of Creative Engineering, Polymarket`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.topbar> — `matthisgarnier-com`)**:
-   - DOM & Selectors: Landmark `<nav class="topbar">` (`1440x28px`) hosting `Matthis Garnier · Head of Creative E` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="light"`, `data-three="off"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `areal_724eab9-module__J7fCQG__cla... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.topbar> — `matthisgarnier-com`)` (`matthisgarnier-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<section.story-desk-module__g7DRpa__win> — `matthis garnier`)**:
-   - DOM & Selectors: Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__cover">` presenting display lead `matthis garnier` and copy excerpt *"NYC 16:01 LA 13:01 PAR 22:01 TUL 16:01 NYC 16:01 LA 13:01 PAR 22:"* over `#ececec` canvas and `#181818` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#ececec` background with `#181818` headline `matthis garnier`.
-3. **Primary Showcase & Content Grid (<section.story-desk-module__g7DRpa__index> — `Matthis Garnier`)**:
-   - DOM & Selectors: Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__index">` rendering section `Matthis Garnier` with copy *"Head of Creative Engineering at Polymarket"*, asset references (`7ebf22b5a21034f8-s.p.3strvg7o-g5v...`, `ABCArealMonoVariable-s.p.28z6jix4...`, `ABCArealVariable-s.p.0r-_z7ct5is3...`, `DaftFont-s.p.1r6c1opwgow9_.woff2`), and grid rule `.areal_724eab9-module__J7fCQG__va... { --font-areal:"areal", "areal Fallback", system-ui, sans-serif }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.story-desk-module__g7DRpa__index> — `Matthis Garnier`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1267px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `5px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.story-desk-module__g7DRpa__year> — `Building for an information market`)**:
-   - DOM & Selectors: Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__year">` framing `Building for an information market.` and `questions are everything, on tape` (*"Founded Cohem, a creative and consulting studio for small and mid"*) with `#fcfcfc` surface cards, `#2c6be7` accents, and `lmono_17dd977-module__Rb1R-a__cla... { font-family:arealMono,arealMono Fallback,ui-monospace,monospace;font-sty... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.story-desk-module__g7DRpa__year> — `Building for an information market`)` uses `4px`, `.25rem`, `12px`, `2px` radii, `#2c6be7` highlights, and assets (7ebf22b5a21034f8-s.p.3strvg7o-g5v..., ABCArealMonoVariable-s.p.28z6jix4..., ABCArealVariable-s.p.0r-_z7ct5is3...).
+   - DOM & Selectors: Landmark `<nav class="topbar">` (`1440x28px`) hosting `Matthis Garnier · Head of Creative E` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="light"`, `data-three="off"`, `data-hl`, `data-silent="true"`), and stylesheet rule `.areal_724eab9-module__J7fCQG__cl... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.topbar> — matthisgarnier-com)** (`matthisgarnier-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+2. **Hero Stage & Focal Lead (<section.mecard> — `matthis garnier`)**:
+   - DOM & Selectors: Landmark `<section class="mecard">` presenting display lead `matthis garnier` and copy excerpt *"Head of Creative Engineering at Polymarket"* over `#ececec` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#ececec` background with `#000000` headline `matthis garnier`.
+3. **Primary Showcase & Content Grid (<section.mecard:nth(2)> — `Matthis Garnier`)**:
+   - DOM & Selectors: Landmark `<section class="mecard">` rendering section `Matthis Garnier` with copy *"Founded Cohem, a creative and consulting studio for small and mid"*, asset references (`7ebf22b5a21034f8-s.p.3strvg7o-g5v...`, `ABCArealMonoVariable-s.p.28z6jix4...`, `ABCArealVariable-s.p.0r-_z7ct5is3...`, `DaftFont-s.p.1r6c1opwgow9_.woff2`), and grid rule `.arealmono_17dd977-module__Rb1R-a... { --font-areal-mono:"arealMono", "arealMono Fallback", ui-monospace, monos... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.mecard:nth(2)> — Matthis Garnier)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1267px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `5px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.mecard:nth(3)> — `Building for an information market`)**:
+   - DOM & Selectors: Landmark `<section class="mecard">` framing `Building for an information market.` and `Posters` (*"Finsweet Multidisciplinary Designer"*) with `#fcfcfc` surface cards, `#2c6be7` accents, and `small { font-size:80% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.mecard:nth(3)> — Building for an information market)** uses `4px`, `0.25rem`, `12px`, `2px` radii, `#2c6be7` highlights, and assets (7ebf22b5a21034f8-s.p.3strvg7o-g5v..., ABCArealMonoVariable-s.p.28z6jix4..., ABCArealVariable-s.p.0r-_z7ct5is3...).
 5. **Colophon & Global Directory Footer (<footer.taskbar> — `https://matthisgarnier.com`)**:
-   - DOM & Selectors: Landmark `<footer class="taskbar">` anchoring `Matthis Garnier · Head of Creati` footer links (`Overview · Index · Archive · About · Contact`), copy *"Finsweet Multidisciplinary Designer"*, and `#c1c1c1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.taskbar> — `https://matthisgarnier.com`)` aligns to `1267px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `5px` lateral canvas padding with `12px` grid gap and attributes (data-theme="light", data-three="off", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="taskbar">` anchoring `Matthis Garnier · Head of Creati` footer links (`Overview · Index · Archive · About · Contact`), copy *"Multidisciplinary Designer"*, and `#c1c1c1` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.taskbar> — https://matthisgarnier.com)** aligns to `1267px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `5px` lateral canvas padding with `12px` grid gap and attributes (data-theme="light", data-three="off", data-hl).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"NYC 16:01 LA 13:01 PAR 22:01 TUL 16:01 NYC 16:01 LA 13:01 PAR 22:01 TUL 16:01"*
-- Copy Excerpt 2: *"Head of Creative Engineering at Polymarket"*
-- Copy Excerpt 3: *"Founded Cohem, a creative and consulting studio for small and mid-sized businesses..."*
-- Copy Excerpt 4: *"Finsweet Multidisciplinary Designer"*
+- Copy Excerpt 1: *"Head of Creative Engineering at Polymarket"*
+- Copy Excerpt 2: *"Founded Cohem, a creative and consulting studio for small and mid-sized businesses..."*
+- Copy Excerpt 3: *"Finsweet Multidisciplinary Designer"*
+- Copy Excerpt 4: *"Multidisciplinary Designer"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`matthisgarnier-com`)**:
-- `areal_724eab9-module__J7fCQG__cla... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`
-- `.areal_724eab9-module__J7fCQG__va... { --font-areal:"areal", "areal Fallback", system-ui, sans-serif }`
-- `lmono_17dd977-module__Rb1R-a__cla... { font-family:arealMono,arealMono Fallback,ui-monospace,monospace;font-sty... }`
-- `almono_17dd977-module__Rb1R-a__va... { --font-areal-mono:"arealMono", "arealMono Fallback", ui-monospace, monos... }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
+- `.areal_724eab9-module__J7fCQG__cl... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`
+- `.arealmono_17dd977-module__Rb1R-a... { --font-areal-mono:"arealMono", "arealMono Fallback", ui-monospace, monos... }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `matthisgarnier-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `matthisgarnier-com` stylesheet.
-- **Selector `.ease-in`**: `transition: var(--ease-in)` extracted from `matthisgarnier-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.topbar>` and `<section.story-desk-module__g7DRpa__index>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.phrase-module__goyKLG__word`**: `transition: transform var(--phrase-dur) var(--phrase-ease)` extracted from `matthisgarnier-com` stylesheet.
+- **Selector `.inspo-module__neXQKq__wall`**: `transition: opacity .32s cubic-bezier(.4,0,1,1)` extracted from `matthisgarnier-com` stylesheet.
+- **Selector `.static-module__uGrFeW__tile img`**: `transition: transform .42s cubic-bezier(.4,0,1,1)` extracted from `matthisgarnier-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.topbar>` and `<section.mecard:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: matthis garnier (0%).
+- **Dynamic Hero Entry Choreography (`matthisgarnier-com`)**: Orchestrate `<section.mecard>` (`matthis garnier`, `206.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`matthisgarnier-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`matthisgarnier-com`)**: matthis garnier (0%).
+- **Hover & State Micro-Physics (`matthisgarnier-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mecard>` and `<section.mecard:nth(2)>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `matthisgarnier-com`.

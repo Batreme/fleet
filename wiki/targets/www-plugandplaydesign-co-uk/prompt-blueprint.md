@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-plugandplaydesign-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-plugandplaydesign-co-uk"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `#080808` ink, `#808080` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#fafafa` canvas, `#000000` ink, `#808080` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-plugandplaydesign-co-uk
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Web Design Agency London & Guildford · Plug & Play** (`https://www.plugandplaydesign.co.uk/`). Award-winning web design agency in London and Guildford. High-performance websites and digital retainers that drive measurable growth.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `#080808` ink, `#808080` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#fafafa` canvas, `#000000` ink, `#808080` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#080808` primary typography and `#808080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#808080` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Web Design Agency in London and Surr`) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1328px` container bounds (`gap: 8px`, padding `48px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1328px` container bounds (`gap: 8px`, padding `48px`) with `cubic-bezier(0,0,.2,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `17101px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1328px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `48px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `.25rem`, `var(--radius-cursor-tooltip)`, `var(--radius-full)`.
+- **Border Radius Scale**: `9999px`, `0.25rem`, `1rem`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1328px`, `gap: 8px`).
@@ -60,11 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fafafa` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#080808` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.bg-white { background-color: white }` (`#ffffff`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#808080` | `.bg-grey-50 { background-color: grey }` (`#808080`) |
 | **Interactive Accent / Highlight** | `#808080` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#808080` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#808080` | hairline divider derived from live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c3c3c3` | calibrated hairline divider step between `#fafafa` and `#000000` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -96,10 +96,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.28px`); rule `h1` (`font-size: var(--text-body-sm)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 400`); rule `h1` (`font-size: var(--text-body-sm)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 32px`, `line-height: 38.4px`, `font-weight: 400`, `letter-spacing: -0.64px`); rule `h2` (`font-size: var(--text-body-sm)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-body-sm: .875rem`, `--text-body-sm--line-height: 1.4`, `--text-body-sm--letter-spacing: -.02em`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,"SF Mono",Menlo,monospace`, `--default-mono-font-family: var(--font-mono)`, `--text-caption: .75rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,"SF Mono",Menlo,monospace`, `--default-mono-font-family: var(--font-mono)`, `--text-caption: .75rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.7,.2,.18,.85)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-plugandplaydesign-co-uk` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-plugandplaydesign-co-uk` stylesheet.
-- **Selector `opacity\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-plugandplaydesign-co-uk` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.bg-background>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.preview-select`**: `transition: outline-color .6s` extracted from `www-plugandplaydesign-co-uk` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.bg-background>` and `<section.bg-background>`.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17101px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -131,11 +129,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Web Design Agency London & Guildford · Plu │
 │ ====================================================================== │
-│ [ <header.inset-x-0> (1440x60px)      | Web Design · Branding · Digi ] │
+│ [ <header.bg-background> (1440x60px)  | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.px-page> (w=1440px)                           | │
 │ | H1: Web Design Agency in London and Surrey                         | │
-│ | Substrate: #fafafa | Ink: #080808 | Accent: #808080                | │
+│ | Substrate: #fafafa | Ink: #000000 | Accent: #808080                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.bg-background>) max-w: 1328px              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -153,7 +151,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 8px)        │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.inset-x-0>      ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.bg-background>  ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<section.px-page>) — 390px Vertical Lead               | │
 │ | H1: Web Design Agency in London and Surrey                         | │
@@ -169,16 +167,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.inset-x-0> — `www-plugandplaydesign-co-uk`)**:
-   - Landmark `<header class="inset-x-0 z-40">` (`1440x60px`) hosting `Web Design Agency London & Guildford` navigation (`Web Design · Branding · Digital Marketing · UX / UI Design · eCommerce`), DOM attributes (`data-hero-enter`, `data-precedence="next"`, `data-precedence="next"`, `data-domain="plugandplaydesign.co.uk"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+1. **Brand Header & Navigation Bar (<header.bg-background> — `www-plugandplaydesign-co-uk`)**:
+   - Landmark `<header class="bg-background">` (`1440x60px`) hosting `Web Design Agency London & Guildford` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hero-enter`, `data-footer-scrolling-text`, `data-alpine-devtools-right-click`, `data-nav-chrome`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.px-page> — `Web Design Agency in London and Su`)**:
-   - Landmark `<section class="px-page pt-section">` presenting display lead `Web Design Agency in London and Surrey` and copy excerpt *"Plug and Play is a creative web design agency based in Guildford,"* over `#fafafa` canvas and `#080808` ink.
+   - Landmark `<section class="px-page pt-section">` presenting display lead `Web Design Agency in London and Surrey` and copy excerpt *"Plug and Play is a creative web design agency based in Guildford,"* over `#fafafa` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.bg-background> — `Web Design Agency`)**:
-   - Landmark `<section class="bg-background px-page">` rendering section `Web Design Agency` with copy *"Websites that drive results,"*, asset references (`ca4cfa437ae45d18.css`, `dd5d352a082118c1.css`, `webpack-43624c9fe997cbf4.js`, `cf303062-0b72e54636065547.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="bg-background px-page">` rendering section `Web Design Agency` with copy *"Websites that drive results,"*, asset references (`ca4cfa437ae45d18.css`, `dd5d352a082118c1.css`, `llms.txt`, `pnpdcouk.wpenginepowered.com`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.w-screen> — `Websites that drive results, digit`)**:
-   - Landmark `<section class="w-screen">` framing `Websites that drive results, digital retainers th...` and `Critical thinking. Creativity. Innovation.` (*"digital retainers that deliver growth."*) with `#ffffff` surface cards, `#808080` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="w-screen">` framing `Websites that drive results, digital retainers th...` and `Critical thinking. Creativity. Innovation.` (*"digital retainers that deliver growth."*) with `#808080` surface cards, `#808080` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.bg-background> — `https://www.plugandplaydesign.co.uk/`)**:
-   - Landmark `<footer class="bg-background px-page">` anchoring `Web Design Agency London & Guild` footer links (`Web Design · Branding · Digital Marketing · UX / UI Design · eCommerce`), copy *"Trusted by ambitious organisations across every major sector"*, and `#808080` structural dividers.
+   - Landmark `<footer class="bg-background px-page">` anchoring `Web Design Agency London & Guild` footer links (`Overview · Index · Archive · About · Contact`), copy *"Trusted by ambitious organisations across every major sector"*, and `#c3c3c3` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Web Design Agency` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Section @ 5%` · sticky/fixed elements: `2`
@@ -203,13 +201,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-plugandplaydesign-co-uk` (**Web Design Agency London & Guildford · Plug & Play** — `https://www.plugandplaydesign.co.uk/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `#080808` ink, `#808080` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#fafafa` canvas, `#000000` ink, `#808080` accent).
 - **Identity & Domain Context**: Award-winning web design agency in London and Guildford. High-performance websites and digital retainers that drive measurable growth.
-- **Primary Substrate**: `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#080808`, **Accent / Highlight**: `#808080`.
+- **Primary Substrate**: `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#808080`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#080808` primary typography and `#808080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#808080` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Web Design Agency in London and Surr`) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1328px` container bounds (`gap: 8px`, padding `48px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1328px` container bounds (`gap: 8px`, padding `48px`) with `cubic-bezier(0,0,.2,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-plugandplaydesign-co-uk` in your global stylesheet:
@@ -237,11 +235,11 @@ Declare and consume these exact custom properties extracted from `www-plugandpla
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fafafa` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#080808` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.bg-white { background-color: white }` (`#ffffff`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#808080` — grounded in `.bg-grey-50 { background-color: grey }` (`#808080`)
 - **Interactive Accent / Highlight**: `#808080` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#808080` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#808080` — grounded in hairline divider derived from live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#c3c3c3` — grounded in calibrated hairline divider step between `#fafafa` and `#000000`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -251,34 +249,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1328px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `48px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:67.5rem)`
-- **Corner Radii**: `3.35544e+07px`, `.25rem`, `var(--radius-cursor-tooltip)`, `var(--radius-full)`
+- **Corner Radii**: `9999px`, `0.25rem`, `1rem`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.28px`); rule `h1` (`font-size: var(--text-body-sm)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 400`); rule `h1` (`font-size: var(--text-body-sm)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 32px`, `line-height: 38.4px`, `font-weight: 400`, `letter-spacing: -0.64px`); rule `h2` (`font-size: var(--text-body-sm)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-body-sm: .875rem`, `--text-body-sm--line-height: 1.4`, `--text-body-sm--letter-spacing: -.02em`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,"SF Mono",Menlo,monospace`, `--default-mono-font-family: var(--font-mono)`, `--text-caption: .75rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,"SF Mono",Menlo,monospace`, `--default-mono-font-family: var(--font-mono)`, `--text-caption: .75rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-plugandplaydesign-co-uk` (`Web Design Agency London & Guildford · Plug & Play`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.inset-x-0> — `www-plugandplaydesign-co-uk`)**:
-   - DOM & Selectors: Landmark `<header class="inset-x-0 z-40">` (`1440x60px`) hosting `Web Design Agency London & Guildford` navigation (`Web Design · Branding · Digital Marketing · UX / UI Design · eCommerce`), DOM attributes (`data-hero-enter`, `data-precedence="next"`, `data-precedence="next"`, `data-domain="plugandplaydesign.co.uk"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.inset-x-0> — `www-plugandplaydesign-co-uk`)` (`www-plugandplaydesign-co-uk`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:67.5rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.7,.2,.18,.85)` transitions and links `Web Design · Branding · Digital Marketing · UX / UI Design · eCommerce`.
+1. **Brand Header & Navigation Bar (<header.bg-background> — `www-plugandplaydesign-co-uk`)**:
+   - DOM & Selectors: Landmark `<header class="bg-background">` (`1440x60px`) hosting `Web Design Agency London & Guildford` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hero-enter`, `data-footer-scrolling-text`, `data-alpine-devtools-right-click`, `data-nav-chrome`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bg-background> — www-plugandplaydesign-co-uk)** (`www-plugandplaydesign-co-uk`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:67.5rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.7,.2,.18,.85)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.px-page> — `Web Design Agency in London and Su`)**:
-   - DOM & Selectors: Landmark `<section class="px-page pt-section">` presenting display lead `Web Design Agency in London and Surrey` and copy excerpt *"Plug and Play is a creative web design agency based in Guildford,"* over `#fafafa` canvas and `#080808` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fafafa` background with `#080808` headline `Web Design Agency in London and Surrey`.
+   - DOM & Selectors: Landmark `<section class="px-page pt-section">` presenting display lead `Web Design Agency in London and Surrey` and copy excerpt *"Plug and Play is a creative web design agency based in Guildford,"* over `#fafafa` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fafafa` background with `#000000` headline `Web Design Agency in London and Surrey`.
 3. **Primary Showcase & Content Grid (<section.bg-background> — `Web Design Agency`)**:
-   - DOM & Selectors: Landmark `<section class="bg-background px-page">` rendering section `Web Design Agency` with copy *"Websites that drive results,"*, asset references (`ca4cfa437ae45d18.css`, `dd5d352a082118c1.css`, `webpack-43624c9fe997cbf4.js`, `cf303062-0b72e54636065547.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bg-background> — `Web Design Agency`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1328px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bg-background px-page">` rendering section `Web Design Agency` with copy *"Websites that drive results,"*, asset references (`ca4cfa437ae45d18.css`, `dd5d352a082118c1.css`, `llms.txt`, `pnpdcouk.wpenginepowered.com`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bg-background> — Web Design Agency)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1328px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.w-screen> — `Websites that drive results, digit`)**:
-   - DOM & Selectors: Landmark `<section class="w-screen">` framing `Websites that drive results, digital retainers th...` and `Critical thinking. Creativity. Innovation.` (*"digital retainers that deliver growth."*) with `#ffffff` surface cards, `#808080` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.w-screen> — `Websites that drive results, digit`)` uses `3.35544e+07px`, `.25rem`, `var(--radius-cursor-tooltip)`, `var(--radius-full)` radii, `#808080` highlights, and assets (ca4cfa437ae45d18.css, dd5d352a082118c1.css, webpack-43624c9fe997cbf4.js).
+   - DOM & Selectors: Landmark `<section class="w-screen">` framing `Websites that drive results, digital retainers th...` and `Critical thinking. Creativity. Innovation.` (*"digital retainers that deliver growth."*) with `#808080` surface cards, `#808080` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.w-screen> — Websites that drive results, digit)** uses `9999px`, `0.25rem`, `1rem`, `0.5rem` radii, `#808080` highlights, and assets (ca4cfa437ae45d18.css, dd5d352a082118c1.css, llms.txt).
 5. **Colophon & Global Directory Footer (<footer.bg-background> — `https://www.plugandplaydesign.co.uk/`)**:
-   - DOM & Selectors: Landmark `<footer class="bg-background px-page">` anchoring `Web Design Agency London & Guild` footer links (`Web Design · Branding · Digital Marketing · UX / UI Design · eCommerce`), copy *"Trusted by ambitious organisations across every major sector"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-background> — `https://www.plugandplaydesign.co.uk/`)` aligns to `1328px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `48px` lateral canvas padding with `8px` grid gap and attributes (data-hero-enter, data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="bg-background px-page">` anchoring `Web Design Agency London & Guild` footer links (`Overview · Index · Archive · About · Contact`), copy *"Trusted by ambitious organisations across every major sector"*, and `#c3c3c3` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-background> — https://www.plugandplaydesign.co.uk/)** aligns to `1328px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `48px` lateral canvas padding with `8px` grid gap and attributes (data-hero-enter, data-footer-scrolling-text, data-alpine-devtools-right-click).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Plug and Play is a creative web design agency based in Guildford, Surrey, serving..."*
@@ -289,22 +287,22 @@ Scaffold `www-plugandplaydesign-co-uk` (`Web Design Agency London & Guildford ·
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.7,.2,.18,.85)`
 - **Extracted Stylesheet Rules (`www-plugandplaydesign-co-uk`)**:
-- `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-plugandplaydesign-co-uk` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-plugandplaydesign-co-uk` stylesheet.
-- **Selector `opacity\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-plugandplaydesign-co-uk` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.bg-background>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.preview-select`**: `transition: outline-color .6s` extracted from `www-plugandplaydesign-co-uk` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.bg-background>` and `<section.bg-background>`.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17101px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Web Design Agency (0%) -> Section @ 5% (5%) -> Critical thinking. Creativi... (21%) -> Chambers & Partners (37%) -> Eco Online (52%) -> Section @ 68% (68%) -> Section @ 84% (84%) -> Latest insights (89%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Services`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/work/chambers/` (detail, direct), `/about-us/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-plugandplaydesign-co-uk`)**: Orchestrate `<section.px-page>` (`Web Design Agency in London and S...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-plugandplaydesign-co-uk`)**: Implement `native` progression up to `17101px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-plugandplaydesign-co-uk`)**: Web Design Agency (0%) -> Section @ 5% (5%) -> Critical thinking. Creativi... (21%) -> Chambers & Partners (37%) -> Eco Online (52%) -> Section @ 68% (68%) -> Section @ 84% (84%) -> Latest insights (89%).
+- **Navigation Drawer / Menu State (`www-plugandplaydesign-co-uk`)**: Replicate interactive menu toggle (`Services`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-plugandplaydesign-co-uk`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.px-page>` and `<section.bg-background>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-plugandplaydesign-co-uk`)**: Scaffold internal routes `/work/chambers/` (detail, direct), `/about-us/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-plugandplaydesign-co-uk`.

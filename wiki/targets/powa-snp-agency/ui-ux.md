@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: powa-snp-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -21,12 +21,12 @@ http_status: 200
 ---
 
 ## Typography & Hierarchy
-- **Display Font Stack**: `__figtree_6417dc`
-- **Body Font Stack**: `__figtree_6417dc`
+- **Display Font Stack**: `Figtree`
+- **Body Font Stack**: `Figtree`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 131.25px`, `line-height: 105px`, `font-weight: 800`, `letter-spacing: -2.625px`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 131.25px`, `line-height: 105px`, `font-weight: 800`, `letter-spacing: -2.625px`)
-- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 15px`, `font-weight: 400`); rule `p` (`letter-spacing: -.02em`)
+- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 15px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 13.125px`, `line-height: 17.7188px`, `font-weight: 400`, `letter-spacing: -0.13125px`)
 
 ---
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#f6f4f2` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#242424` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.WaterfallImageAnimation_item__... { background: #ffffff }` |
+| **Elevated Surface / Card Substrate** | `#fdfaff` | `.StyledButton_preset-circle-whi... { background: #fdfaff }` |
 | **Interactive Accent / Highlight** | `#a133ff` | `var(--primary-purple)` in `:root` |
-| **Secondary / Muted Copy** | `#adabaa` | `var(--secondary-grey)` in `:root` |
-| **Structural Hairline Border** | `#acaba9` | `.StyledButton_preset-payment__z... { border: #acaba9 }` |
+| **Secondary / Muted Copy** | `#393939` | live computed `h2` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#acaba9` | `.Essentials_preset-popup__UlfDL { border-top: #acaba9 }` |
 
 ---
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.fonts-loaded> — `powa-snp-agency`)**:
-   - Landmark `<header class="fonts-loaded">` (`1440px`) hosting `Donate to POWA & Stand for Women's E` navigation (`Get in touch · DONATE AND CREATE`), DOM attributes (`data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`), and stylesheet rule `.__className_6417dc { font-family:__figtree_6417dc,__figtree_Fallback_6417dc }`.
+   - Landmark `<header class="fonts-loaded">` (`1440px`) hosting `Donate to POWA & Stand for Women's E` navigation (`Get in touch · DONATE AND CREATE`), DOM attributes (`data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `.__className_6417dc { font-family:__figtree_6417dc,__figtree_Fallback_6417dc }`.
 2. **Hero Stage & Focal Lead (<section.Land_root__Wp6AW> — `CREATE + DONATE`)**:
    - Landmark `<section class="Land_root__Wp6AW Home_land__wexsp">` presenting display lead `CREATE + DONATE` and copy excerpt *"A safe future for women won’t happen by itself. We have to design"* over `#f6f4f2` canvas and `#242424` ink.
 3. **Primary Showcase & Content Grid (<section.Intro_root__El5X_> — `together we can make a difference`)**:
-   - Landmark `<section class="Intro_root__El5X_">` rendering section `together we can make a difference` with copy *"to fight the abuse against women"*, asset references (`light-apple-touch-icon.png`, `light-favicon-32x32.png`, `light-favicon-16x16.png`, `light-site.webmanifest`), and grid rule `.__variable_6417dc { --primary-font:"__figtree_6417dc","__figtree_Fallback_6417dc" }`.
+   - Landmark `<section class="Intro_root__El5X_">` rendering section `together we can make a difference` with copy *"to fight the abuse against women"*, asset references (`81319cf5b60424ded33d11cb4895cc03_...`, `Frame_1000005734_acd3e56cbd.jpg`, `Frame_1000005766_e77d8928b3.jpg`, `Group_1000004705_7bd0870d28.jpg`), and grid rule `html { box-sizing:border-box;height:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.Intro_root__El5X_:nth(2)> — `to fight the abuse against women`)**:
-   - Landmark `<section class="Intro_root__El5X_">` framing `to fight the abuse against women` and `powa-snp-agency Archive & Directory` (*"together we can make a difference"*) with `#ffffff` surface cards, `#a133ff` accents, and `before { box-sizing:inherit }`.
+   - Landmark `<section class="Intro_root__El5X_">` framing `to fight the abuse against women` and `powa-snp-agency Archive & Directory` (*"together we can make a difference"*) with `#fdfaff` surface cards, `#a133ff` accents, and `table { border-collapse:collapse;border-spacing:0 }`.
 5. **Colophon & Global Directory Footer (<footer.Cursor_innerWrap__BCUuD> — `https://powa.snp.agency/`)**:
    - Landmark `<footer class="Cursor_innerWrap__BCUuD">` anchoring `Donate to POWA & Stand for Women` footer links (`Get in touch · DONATE AND CREATE`), copy *"to fight the abuse against women"*, and `#acaba9` structural dividers.

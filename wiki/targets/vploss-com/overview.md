@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: vploss-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://vploss.com"
 final_url: "https://vploss.com/"
 status: analyzed

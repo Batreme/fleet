@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: altufanulu-com_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "altufanulu-com_en"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ee` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#050a34` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: altufanulu-com_en
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Altufan Ulu Law Office · Istanbul Legal Counsel** (`https://altufanulu.com/en/`). Altufan Ulu Law Office provides trusted, fast and strategic legal services in Istanbul. Expert counsel across corporate, employment, IP,...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#050a34` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#050a34` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Victor Serif` for display copy (`Trusted, fast and strategic legal se`) with `Inter`.
   - **Calibrated Spatial Grid & Motion**: Combines `107rem` container bounds (`gap: 1rem`, padding `20px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -62,15 +62,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f6f6` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#edeef1` | `.au-pub-card__author { border-right: #edeef1 }` |
-| **Variable Token (`--bg-blue`)** | `#050a34` | `var(--bg-blue)` in `:root` |
+| **Interactive Accent / Highlight** | `#050a34` | `.au-cc-btn--accept { color: #050a34 }` |
+| **Secondary / Muted Copy** | `#555555` | `.iti__country-check { color: #555555 }` |
+| **Structural Hairline Border** | `#d2d3da` | `.au-pub-tag { border: #d2d3da }` |
 | **Variable Token (`--bg-grey`)** | `#f4f4f5` | `var(--bg-grey)` in `:root` |
 | **Variable Token (`--bg`)** | `#fdfaf6` | `var(--bg)` in `:root` |
 | **Variable Token (`--bg-green-1`)** | `#263a05` | `var(--bg-green-1)` in `:root` |
 | **Variable Token (`--bg-green-2`)** | `#003726` | `var(--bg-green-2)` in `:root` |
-| **Variable Token (`--swiper-theme-color`)** | `#007aff` | `var(--swiper-theme-color)` in stylesheet |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -81,16 +79,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--bg` | `#fdfaf6` | Canvas / Surface Token |
 | `--bg-green-1` | `#263a05` | Canvas / Surface Token |
 | `--bg-green-2` | `#003726` | Canvas / Surface Token |
-| `--swiper-theme-color` | `#007aff` | Brand / Palette Token |
-| `--swiper-navigation-size` | `44px` | Layout / Spatial Grid Token |
-| `--swiper-preloader-color` | `#fff` | Brand / Palette Token |
 | `--altufanulu-com-e-bg` | `#ffffff` | Canvas Substrate (from live computed `browser-default` `background-color` (`computed_styles.json`)) |
 | `--altufanulu-com-e-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--altufanulu-com-e-surface` | `#f6f6f6` | Surface Substrate (computed-derived) |
-| `--altufanulu-com-e-accent` | `#0000ee` | Interactive Accent (computed-derived) |
-| `--altufanulu-com-e-muted` | `#0000ee` | Secondary Ink (computed-derived) |
-| `--altufanulu-com-e-border` | `#edeef1` | Structural Border (computed-derived) |
+| `--altufanulu-com-e-accent` | `#050a34` | Interactive Accent (computed-derived) |
+| `--altufanulu-com-e-muted` | `#555555` | Secondary Ink (computed-derived) |
+| `--altufanulu-com-e-border` | `#d2d3da` | Structural Border (computed-derived) |
 | `--altufanulu-com-e-container` | `107rem` | Container Bound (computed-derived) |
+| `--altufanulu-com-e-gap` | `1rem` | Grid Gutter (computed-derived) |
+| `--altufanulu-com-e-pad` | `20px` | Lateral Padding (computed-derived) |
+| `--altufanulu-com-e-ease` | `cubic-bezier(.16,1,.3,1)` | Primary Easing Function |
 
 ---
 
@@ -102,8 +100,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 70px`, `line-height: 77px`, `font-weight: 400`); rule `h1` (`font-size: 5rem`, `line-height: 1.1`, `font-weight: 300`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: normal`, `font-weight: 500`, `letter-spacing: -0.48px`); rule `h2` (`font-size: 2.4rem`, `letter-spacing: -.02em`, `font-weight: 500`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 70px`, `line-height: 77px`, `font-weight: 400`); rule `)h1` (`font-size: 10rem`, `line-height: 1.2`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: normal`, `font-weight: 500`, `letter-spacing: -0.48px`); rule `)h2` (`font-size: 5.5rem`).
 - **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); rule `p` (`line-height: 1.75`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); rule `small` (`font-size: 2rem`).
 
@@ -140,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-content> (w=1440px)                      | │
 │ | H1: Trusted, fast and strategic legal services.                    | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #0000ee                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #050a34                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.padding>) max-w: 107rem                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,15 +173,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `altufanulu-com_en`)**:
-   - Landmark `<header class="lenis">` (`1440x130px`) hosting `Altufan Ulu Law Office · Istanbul Le` navigation (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), DOM attributes (`data-optimized="1"`, `data-optimized="1"`, `data-no-transition`, `data-barba="wrapper"`), and stylesheet rule `root { font-size:10px!important }`.
+   - Landmark `<header class="lenis">` (`1440x130px`) hosting `Altufan Ulu Law Office · Istanbul Le` navigation (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), DOM attributes (`data-no-transition`, `data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`), and stylesheet rule `img { max-width:100%;height:auto }`.
 2. **Hero Stage & Focal Lead (<section.hero-content> — `Trusted, fast and strategic legal `)**:
    - Landmark `<section class="hero-content">` presenting display lead `Trusted, fast and strategic legal services.` and copy excerpt *"We give every case the focus it deserves. When needed, we bring t"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.padding> — `WHY ALTUFAN ULU?`)**:
-   - Landmark `<section class="padding">` rendering section `WHY ALTUFAN ULU?` with copy *"Learn more about our approach to legal matters, our working philo"*, asset references (`apple-touch-icon.png`, `favicon-32x32.png`, `favicon-16x16.png`, `site.webmanifest`), and grid rule `pre { margin:0;padding:0 }`.
+   - Landmark `<section class="padding">` rendering section `WHY ALTUFAN ULU?` with copy *"Learn more about our approach to legal matters, our working philo"*, asset references (`VictorSerif-Regular.woff2`, `VictorSerif-Medium.woff2`, `Inter-Light.woff2`, `Inter-Regular.woff2`), and grid rule `.custom-headline figure::after { content:'';position:absolute;inset:0;background:rgb(5 10 52 / .15);point... }`.
 4. **Interactive Detail & Feature Matrix (<section.padding:nth(2)> — `BOUTIQUE STRUCTURE, INDEPENDENT AP`)**:
-   - Landmark `<section class="padding">` framing `BOUTIQUE STRUCTURE, INDEPENDENT APPROACH` and `STRATEGIC SOLUTIONS` (*"Legal matters are approached with foresight, analysis and a disci"*) with `#f6f6f6` surface cards, `#0000ee` accents, and `img { max-width:100%;height:auto }`.
-5. **Colophon & Global Directory Footer (<footer.page-template-page-en-home> — `https://altufanulu.com/en/`)**:
-   - Landmark `<footer class="page-template-page-en-home">` anchoring `Altufan Ulu Law Office · Istanbu` footer links (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), copy *"01 BOUTIQUE STRUCTURE, INDEPENDENT APPROACH We give every ca"*, and `#edeef1` structural dividers.
+   - Landmark `<section class="padding">` framing `BOUTIQUE STRUCTURE, INDEPENDENT APPROACH` and `STRATEGIC SOLUTIONS` (*"Legal matters are approached with foresight, analysis and a disci"*) with `#f6f6f6` surface cards, `#050a34` accents, and `.au-cc-panel--visible { display:block }`.
+5. **Colophon & Global Directory Footer (<footer.page-template-page-en-home-php> — `https://altufanulu.com/en/`)**:
+   - Landmark `<footer class="page-template-page-en-home-php">` anchoring `Altufan Ulu Law Office · Istanbu` footer links (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), copy *"01 BOUTIQUE STRUCTURE, INDEPENDENT APPROACH We give every ca"*, and `#d2d3da` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Trusted, fast and strategic legal services.` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `18%`): Active landmark `WHY ALTUFAN ULU?` · sticky/fixed elements: `1`
@@ -208,11 +206,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `altufanulu-com_en` (**Altufan Ulu Law Office · Istanbul Legal Counsel** — `https://altufanulu.com/en/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ee` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#050a34` accent).
 - **Identity & Domain Context**: Altufan Ulu Law Office provides trusted, fast and strategic legal services in Istanbul. Expert counsel across corporate, employment, IP,...
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#050a34`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#050a34` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Victor Serif` for display copy (`Trusted, fast and strategic legal se`) with `Inter`.
   - **Calibrated Spatial Grid & Motion**: Combines `107rem` container bounds (`gap: 1rem`, padding `20px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -227,16 +225,16 @@ Declare and consume these exact custom properties extracted from `altufanulu-com
   --bg: #fdfaf6; /* Canvas / Surface Token (altufanulu-com_en) */
   --bg-green-1: #263a05; /* Canvas / Surface Token (altufanulu-com_en) */
   --bg-green-2: #003726; /* Canvas / Surface Token (altufanulu-com_en) */
-  --swiper-theme-color: #007aff; /* Brand / Palette Token (altufanulu-com_en) */
-  --swiper-navigation-size: 44px; /* Layout / Spatial Grid Token (altufanulu-com_en) */
-  --swiper-preloader-color: #fff; /* Brand / Palette Token (altufanulu-com_en) */
   --altufanulu-com-e-bg: #ffffff; /* Canvas Substrate (from live computed `browser-default` `background-color` (`computed_styles.json`)) (altufanulu-com_en) */
   --altufanulu-com-e-ink: #000000; /* Primary Typography Ink (computed-derived) (altufanulu-com_en) */
   --altufanulu-com-e-surface: #f6f6f6; /* Surface Substrate (computed-derived) (altufanulu-com_en) */
-  --altufanulu-com-e-accent: #0000ee; /* Interactive Accent (computed-derived) (altufanulu-com_en) */
-  --altufanulu-com-e-muted: #0000ee; /* Secondary Ink (computed-derived) (altufanulu-com_en) */
-  --altufanulu-com-e-border: #edeef1; /* Structural Border (computed-derived) (altufanulu-com_en) */
+  --altufanulu-com-e-accent: #050a34; /* Interactive Accent (computed-derived) (altufanulu-com_en) */
+  --altufanulu-com-e-muted: #555555; /* Secondary Ink (computed-derived) (altufanulu-com_en) */
+  --altufanulu-com-e-border: #d2d3da; /* Structural Border (computed-derived) (altufanulu-com_en) */
   --altufanulu-com-e-container: 107rem; /* Container Bound (computed-derived) (altufanulu-com_en) */
+  --altufanulu-com-e-gap: 1rem; /* Grid Gutter (computed-derived) (altufanulu-com_en) */
+  --altufanulu-com-e-pad: 20px; /* Lateral Padding (computed-derived) (altufanulu-com_en) */
+  --altufanulu-com-e-ease: cubic-bezier(.16,1,.3,1); /* Primary Easing Function (altufanulu-com_en) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -244,15 +242,13 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f6f6` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#edeef1` — grounded in `.au-pub-card__author { border-right: #edeef1 }`
-- **Variable Token (`--bg-blue`)**: `#050a34` — grounded in `var(--bg-blue)` in `:root`
+- **Interactive Accent / Highlight**: `#050a34` — grounded in `.au-cc-btn--accept { color: #050a34 }`
+- **Secondary / Muted Copy**: `#555555` — grounded in `.iti__country-check { color: #555555 }`
+- **Structural Hairline Border**: `#d2d3da` — grounded in `.au-pub-tag { border: #d2d3da }`
 - **Variable Token (`--bg-grey`)**: `#f4f4f5` — grounded in `var(--bg-grey)` in `:root`
 - **Variable Token (`--bg`)**: `#fdfaf6` — grounded in `var(--bg)` in `:root`
 - **Variable Token (`--bg-green-1`)**: `#263a05` — grounded in `var(--bg-green-1)` in `:root`
 - **Variable Token (`--bg-green-2`)**: `#003726` — grounded in `var(--bg-green-2)` in `:root`
-- **Variable Token (`--swiper-theme-color`)**: `#007aff` — grounded in `var(--swiper-theme-color)` in stylesheet
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×5796px` (multi-frame vertical journey filmstrip (5796px), `1440px` standard desktop width).
@@ -268,28 +264,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Victor Serif`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 70px`, `line-height: 77px`, `font-weight: 400`); rule `h1` (`font-size: 5rem`, `line-height: 1.1`, `font-weight: 300`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: normal`, `font-weight: 500`, `letter-spacing: -0.48px`); rule `h2` (`font-size: 2.4rem`, `letter-spacing: -.02em`, `font-weight: 500`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 70px`, `line-height: 77px`, `font-weight: 400`); rule `)h1` (`font-size: 10rem`, `line-height: 1.2`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: normal`, `font-weight: 500`, `letter-spacing: -0.48px`); rule `)h2` (`font-size: 5.5rem`)
 - **Body Copy Rule**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); rule `p` (`line-height: 1.75`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); rule `small` (`font-size: 2rem`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `altufanulu-com_en` (`Altufan Ulu Law Office · Istanbul Legal Counsel`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `altufanulu-com_en`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x130px`) hosting `Altufan Ulu Law Office · Istanbul Le` navigation (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), DOM attributes (`data-optimized="1"`, `data-optimized="1"`, `data-no-transition`, `data-barba="wrapper"`), and stylesheet rule `root { font-size:10px!important }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `altufanulu-com_en`)` (`altufanulu-com_en`) adapts across `@media (max-width:1024px)`, `@media (max-width:480px)`, `@media only screen and (max-width:1024px)`, `@media only screen and (max-width:768px)` with `cubic-bezier(.16,1,.3,1)` transitions and links `HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x130px`) hosting `Altufan Ulu Law Office · Istanbul Le` navigation (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), DOM attributes (`data-no-transition`, `data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`), and stylesheet rule `img { max-width:100%;height:auto }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — altufanulu-com_en)** (`altufanulu-com_en`) adapts across `@media (max-width:1024px)`, `@media (max-width:480px)`, `@media only screen and (max-width:1024px)`, `@media only screen and (max-width:768px)` with `cubic-bezier(.16,1,.3,1)` transitions and links `HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`.
 2. **Hero Stage & Focal Lead (<section.hero-content> — `Trusted, fast and strategic legal `)**:
    - DOM & Selectors: Landmark `<section class="hero-content">` presenting display lead `Trusted, fast and strategic legal services.` and copy excerpt *"We give every case the focus it deserves. When needed, we bring t"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Trusted, fast and strategic legal services.`.
 3. **Primary Showcase & Content Grid (<section.padding> — `WHY ALTUFAN ULU?`)**:
-   - DOM & Selectors: Landmark `<section class="padding">` rendering section `WHY ALTUFAN ULU?` with copy *"Learn more about our approach to legal matters, our working philo"*, asset references (`apple-touch-icon.png`, `favicon-32x32.png`, `favicon-16x16.png`, `site.webmanifest`), and grid rule `pre { margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.padding> — `WHY ALTUFAN ULU?`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 107rem`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="padding">` rendering section `WHY ALTUFAN ULU?` with copy *"Learn more about our approach to legal matters, our working philo"*, asset references (`VictorSerif-Regular.woff2`, `VictorSerif-Medium.woff2`, `Inter-Light.woff2`, `Inter-Regular.woff2`), and grid rule `.custom-headline figure::after { content:'';position:absolute;inset:0;background:rgb(5 10 52 / .15);point... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.padding> — WHY ALTUFAN ULU?)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 107rem`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.padding:nth(2)> — `BOUTIQUE STRUCTURE, INDEPENDENT AP`)**:
-   - DOM & Selectors: Landmark `<section class="padding">` framing `BOUTIQUE STRUCTURE, INDEPENDENT APPROACH` and `STRATEGIC SOLUTIONS` (*"Legal matters are approached with foresight, analysis and a disci"*) with `#f6f6f6` surface cards, `#0000ee` accents, and `img { max-width:100%;height:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.padding:nth(2)> — `BOUTIQUE STRUCTURE, INDEPENDENT AP`)` uses `2px`, `50%`, `1px`, `3px` radii, `#0000ee` highlights, and assets (apple-touch-icon.png, favicon-32x32.png, favicon-16x16.png).
-5. **Colophon & Global Directory Footer (<footer.page-template-page-en-home> — `https://altufanulu.com/en/`)**:
-   - DOM & Selectors: Landmark `<footer class="page-template-page-en-home">` anchoring `Altufan Ulu Law Office · Istanbu` footer links (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), copy *"01 BOUTIQUE STRUCTURE, INDEPENDENT APPROACH We give every ca"*, and `#edeef1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.page-template-page-en-home> — `https://altufanulu.com/en/`)` aligns to `107rem` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `1rem` grid gap and attributes (data-optimized="1", data-optimized="1", data-no-transition).
+   - DOM & Selectors: Landmark `<section class="padding">` framing `BOUTIQUE STRUCTURE, INDEPENDENT APPROACH` and `STRATEGIC SOLUTIONS` (*"Legal matters are approached with foresight, analysis and a disci"*) with `#f6f6f6` surface cards, `#050a34` accents, and `.au-cc-panel--visible { display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.padding:nth(2)> — BOUTIQUE STRUCTURE, INDEPENDENT AP)** uses `2px`, `50%`, `1px`, `3px` radii, `#050a34` highlights, and assets (VictorSerif-Regular.woff2, VictorSerif-Medium.woff2, Inter-Light.woff2).
+5. **Colophon & Global Directory Footer (<footer.page-template-page-en-home-php> — `https://altufanulu.com/en/`)**:
+   - DOM & Selectors: Landmark `<footer class="page-template-page-en-home-php">` anchoring `Altufan Ulu Law Office · Istanbu` footer links (`HOME · ABOUT US · PRACTICE AREAS · SECTORS · CAREER`), copy *"01 BOUTIQUE STRUCTURE, INDEPENDENT APPROACH We give every ca"*, and `#d2d3da` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.page-template-page-en-home-php> — https://altufanulu.com/en/)** aligns to `107rem` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `1rem` grid gap and attributes (data-no-transition, data-barba="wrapper", data-barba="container").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We give every case the focus it deserves. When needed, we bring together the right..."*
@@ -300,11 +296,11 @@ Scaffold `altufanulu-com_en` (`Altufan Ulu Law Office · Istanbul Legal Counsel`
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`altufanulu-com_en`)**:
-- `root { font-size:10px!important }`
-- `pre { margin:0;padding:0 }`
 - `img { max-width:100%;height:auto }`
-- `.custom-headline figure { position:relative }`
 - `.custom-headline figure::after { content:'';position:absolute;inset:0;background:rgb(5 10 52 / .15);point... }`
+- `.au-cc-panel--visible { display:block }`
+- `.au-cc-title { font-size:1.5rem;font-weight:600;color:f5f0e8;margin:0;line-height:1 }`
+- `.au-cc-close:hover { color:f5f0e8 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.au-cc-close`**: `transition: color 0.2s` extracted from `altufanulu-com_en` stylesheet.
 - **Selector `.au-cc-btn`**: `transition: background 0.2s,color 0.2s,border-color 0.2s` extracted from `altufanulu-com_en` stylesheet.
@@ -312,10 +308,11 @@ Scaffold `altufanulu-com_en` (`Altufan Ulu Law Office · Istanbul Legal Counsel`
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.padding>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6009px` across 7 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Trusted, fast and strategic... (0%) -> WHY ALTUFAN ULU? (18%) -> Section @ 35% (35%) -> PRACTICE AREAS (50%) -> SECTORS (67%) -> Section @ 86% (86%) -> Footer (95%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor, borderColor` with `0.4s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/en/about/` (detail, direct), `/en/practice-areas/` (detail, direct), `/en/sectors/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`altufanulu-com_en`)**: Orchestrate `<section.hero-content>` (`Trusted, fast and strategic legal...`, `70.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`altufanulu-com_en`)**: Implement `native` progression up to `6009px` across `7` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`altufanulu-com_en`)**: Trusted, fast and strategic... (0%) -> WHY ALTUFAN ULU? (18%) -> Section @ 35% (35%) -> PRACTICE AREAS (50%) -> SECTORS (67%) -> Section @ 86% (86%) -> Footer (95%).
+- **Hover Micro-Interaction (`altufanulu-com_en` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.4s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`altufanulu-com_en`)**: Scaffold internal routes `/en/about/` (detail, direct), `/en/practice-areas/` (detail, direct), `/en/sectors/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `altufanulu-com_en`.

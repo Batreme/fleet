@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: sibaldesign-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -38,13 +38,13 @@ http_status: 200
 | **Primary Typography Ink** | `#eaf1ff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0d1320` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#5fe0ff` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#7f90b4` | live computed `footer` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#c3d0e8` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#232e45` | `var(--line)` in `:root` |
 | **Variable Token (`--ink-000`)** | `#04060b` | `var(--ink-000)` in `:root` |
 | **Variable Token (`--ink-300`)** | `#131b2b` | `var(--ink-300)` in `:root` |
 | **Variable Token (`--line-hi`)** | `#33415f` | `var(--line-hi)` in `:root` |
+| **Variable Token (`--dim`)** | `#7f90b4` | `var(--dim)` in `:root` |
 | **Variable Token (`--mid`)** | `#a3b4d4` | `var(--mid)` in `:root` |
-| **Variable Token (`--fg`)** | `#c3d0e8` | `var(--fg)` in `:root` |
 | **Variable Token (`--flash`)** | `#7ce9ff` | `var(--flash)` in `:root` |
 
 ---
@@ -72,13 +72,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.nav> — `sibaldesign-com`)**:
-   - Landmark `<header class="nav">` (`1440x56px`) hosting `Jeff Sibal — Visual & Digital Design` navigation (`PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`), DOM attributes (`data-boot="splash"`, `data-line`, `data-nav`, `data-text="A VISUAL &"`), and stylesheet rule `after { box-sizing:border-box }`.
-2. **Hero Stage & Focal Lead (<section.hero> — `A VISUAL & DIGITAL DESIGNER`)**:
-   - Landmark `<section class="hero">` presenting display lead `A VISUAL & DIGITAL DESIGNER` and copy excerpt *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"* over `#080c15` canvas and `#eaf1ff` ink.
-3. **Primary Showcase & Content Grid (<section.sec> — `Video Testimonial Service`)**:
-   - Landmark `<section class="sec">` rendering section `Video Testimonial Service` with copy *"« JEFF.OF.ALL.TRADES"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `fonts.googleapis.com`), and grid rule `body { height:100% }`.
-4. **Interactive Detail & Feature Matrix (<section.hz> — `Agency Project Board`)**:
-   - Landmark `<section class="sec hz">` framing `Agency Project Board` and `Credit Union Campaigns` (*"Twenty-plus years across web, UI/UX, email marketing, video and p"*) with `#0d1320` surface cards, `#5fe0ff` accents, and `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
-5. **Colophon & Global Directory Footer (<footer.foot> — `https://sibaldesign.com/`)**:
-   - Landmark `<footer class="foot">` anchoring `Jeff Sibal — Visual & Digital De` footer links (`PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`), copy *"SOUTHERN CALIFORNIA"*, and `#232e45` structural dividers.
+1. **Brand Header & Navigation Bar (<header.hz-on> — `sibaldesign-com`)**:
+   - Landmark `<header class="hz-on">` (`1440x56px`) hosting `Jeff Sibal — Visual & Digital Design` navigation (`RESUME DOWNLOAD ↓`), DOM attributes (`data-boot="splash"`, `data-line`, `data-text="A VISUAL &"`, `data-text="DIGITAL DESIGNER"`), and stylesheet rule `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
+2. **Hero Stage & Focal Lead (<section.boot> — `Jeff Sibal — Visual & Digital Desi`)**:
+   - Landmark `<section class="boot">` presenting display lead `Jeff Sibal — Visual & Digital Designer · SIBALDE` and copy excerpt *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"* over `#080c15` canvas and `#eaf1ff` ink.
+3. **Primary Showcase & Content Grid (<section.boot:nth(2)> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="boot">` rendering section `Featured Work & Interactive Showcase` with copy *"« JEFF.OF.ALL.TRADES"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `index-CD0HL1OQ.css`), and grid rule `.field { position:fixed;inset:0;z-index:0;pointer-events:none }`.
+4. **Interactive Detail & Feature Matrix (<article.panel> — `Technical Architecture & Narrative`)**:
+   - Landmark `<article class="panel band">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Twenty-plus years across web, UI/UX, email marketing, video and p"*) with `#0d1320` surface cards, `#5fe0ff` accents, and `.field__vignette { position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%... }`.
+5. **Colophon & Global Directory Footer (<footer.splash__mark> — `https://sibaldesign.com/`)**:
+   - Landmark `<footer class="splash__mark">` anchoring `Jeff Sibal — Visual & Digital De` footer links (`RESUME DOWNLOAD ↓`), copy *"SOUTHERN CALIFORNIA"*, and `#232e45` structural dividers.

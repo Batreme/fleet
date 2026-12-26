@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-routedurhum-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-routedurhum-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fcf150` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008080` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-routedurhum-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Route du Rhum 2026 – Destination Guadeloupe · Site Officiel** (`https://www.routedurhum.com/`). Suivez la Route du Rhum, course légendaire entre Saint-Malo et la Guadeloupe. Skippers, actualités, villages de Saint-Malo à la Guadeloupe.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fcf150` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008080` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fcf150` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008080` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Montserrat` for display copy (`Route du Rhum, Destination Guadeloup`) with `Varien`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.83,0,.17,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.83,0,.17,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10971px` / doc `11876px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `12px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `6px`, `50%`, `var(--corvid-border-radius)`, `24px`.
+- **Border Radius Scale**: `6px`, `50%`, `24px`, `5px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`).
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f2f6f9` | `var(--rn-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#fcf150` | `rdr-dernieres-infos .rdi-badge-... { background: #fcf150 }` |
+| **Interactive Accent / Highlight** | `#008080` | `rdr-accueil-apercu .cta:hover .... { color: teal }` (`#008080`) |
 | **Secondary / Muted Copy** | `#7b8aa0` | `var(--ink-3)` in `:root` |
 | **Structural Hairline Border** | `#e1e6ee` | `var(--line)` in `:root` |
 
@@ -96,7 +96,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 20px`, `line-height: normal`, `font-weight: 700`); CSS variables `--display: inline-block`, `--comp-display: unset`, `--container-display: grid`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 63.4px`, `line-height: 1.08`, `font-weight: 700`); CSS variables `--display: inline-block`, `--comp-display: unset`, `--container-display: grid`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 63.36px`, `line-height: 65.2608px`, `font-weight: 700`); CSS variables `--wst-font-style-h2: var(--font_2)`, `--item-depth2-direction: inherit`, `--item-depth2-align: inherit`; rule `h2` (`font-size: clamp(34px,min(4.6vw,7.4vh),7...`, `line-height: 1.1`).
 - **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--wst-font-style-body-large: var(--font_7)`, `--wst-font-style-body-medium: var(--font_8)`, `--wst-font-style-body-small: var(--font_9)`; rule `p` (`font-size: 13px`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--wst-font-style-body-small: var(--font_9)`, `--wst-font-style-body-x-small: var(--font_10)`; rule `small` (`letter-spacing: 0`).
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.83,0,.17,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.64,0,.78,0)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `id^=oldHoverBox-]`**: `transition: opacity .5s,visibility .5s` extracted from `www-routedurhum-com` stylesheet.
-- **Selector `access-widget-ui::part(acsb-trigger)`**: `transition: width .2s cubic-bezier(.83,0,.17,1) !important` extracted from `www-routedurhum-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none !important` extracted from `www-routedurhum-com` stylesheet.
+- **Selector `access-widget-ui::part(acsb-trigger)`**: `transition: width .2s cubic-bezier(.83,0,.17,1)` extracted from `www-routedurhum-com` stylesheet.
+- **Selector `.bWoigz`**: `transition: opacity var(--transition-duration) cubic-bezier(.83,0,.17,1)` extracted from `www-routedurhum-com` stylesheet.
+- **Selector `.sAGPNe`**: `transition: opacity var(--transition-duration) cubic-bezier(.83,0,.17,1)` extracted from `www-routedurhum-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.83,0,.17,1)`)**: Governs interactive state transitions across `<header.gt>` and `<section.em>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.ke5pl1>` and `<section.em>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11876px`, deepest scrollY reached `10971px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -135,14 +135,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.ke5pl1> (w=1440px)                            | │
 │ | H1: Route du Rhum, Destination Guadeloupe                          | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #fcf150                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #008080                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.em>) max-w: 1440px                         | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Saint-Malo est en fête !     |  | Jean Le Cam, le retour du Ro | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.hero>) — Se souvenir des belle             | │
+│ | DETAIL MODULE (<section.hero>) — La course en direct               | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.comp-mmxzg4m) | https://www.routedurhum.com/         │
 └────────────────────────────────────────────────────────────────────────┘
@@ -162,7 +162,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ | [ Item 1: Saint-Malo est en fête !                               ] | │
 │ | [ Item 2: Jean Le Cam, le retour du Roi                          ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.hero>) — 1-Col (Se souvenir des be)         | │
+│ | DETAIL STACK (<section.hero>) — 1-Col (La course en direc)         | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.comp-mmxzg4m) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -170,13 +170,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.gt> — `www-routedurhum-com`)**:
-   - Landmark `<header class="gt est-pause">` (`1440px`) hosting `Route du Rhum 2026 – Destination Gua` navigation (`Cartographie Carto · Classement`), DOM attributes (`data-rdr-entete="dessus"`, `data-url="https://static.parast..."`, `data-url="https://static.parast..."`, `data-url="https://static.parast..."`), and stylesheet rule `root:active-view-transition { view-transition-name:none }`.
+   - Landmark `<header class="gt est-pause">` (`1440px`) hosting `Route du Rhum 2026 – Destination Gua` navigation (`Cartographie Carto · Classement`), DOM attributes (`data-rdr-entete="dessus"`, `data-cpt-aria="Compte à rebours jusq..."`, `data-fmt="https://static.wixsta..."`, `data-compte`), and stylesheet rule `body { overflow-x:auto;overflow-y:scroll }`.
 2. **Hero Stage & Focal Lead (<section.ke5pl1> — `Route du Rhum, Destination Guadelo`)**:
    - Landmark `<section class="ke5pl1 comp-muf996vx">` presenting display lead `Route du Rhum, Destination Guadeloupe` and copy excerpt *"ARRIVÉES EN GUADELOUPE · COMMENT LES SUIVRE EN COURSE SUIVEZ LA F"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.em> — `Saint-Malo est en fête !`)**:
-   - Landmark `<section class="em">` rendering section `Saint-Malo est en fête !` with copy *"Là où les rêves prennent le large"*, asset references (`7bb303_9e59bb8f77444a2fbb905831b5...`, `minified.js`, `focus-within-polyfill.js`, `cdn.jsdelivr.net`), and grid rule `root::view-transition { pointer-events:none }`.
+   - Landmark `<section class="em">` rendering section `Saint-Malo est en fête !` with copy *"Là où les rêves prennent le large"*, asset references (`7bb303_9e59bb8f77444a2fbb905831b5...`, `cdn.jsdelivr.net`, `static.wixstatic.com`, `file.woff2`), and grid rule `interact-element { display:contents }`.
 4. **Interactive Detail & Feature Matrix (<section.hero> — `Jean Le Cam, le retour du Roi`)**:
-   - Landmark `<section class="hero est-photo">` framing `Jean Le Cam, le retour du Roi` and `Se souvenir des belles choses` (*"Route du Rhum Destination Guadeloupe Départ le dimanche 1 er nove"*) with `#f2f6f9` surface cards, `#fcf150` accents, and `SITE_HEADER { view-transition-name:header-group }`.
+   - Landmark `<section class="hero est-photo">` framing `Jean Le Cam, le retour du Roi` and `La course en direct` (*"Route du Rhum Destination Guadeloupe Départ le dimanche 1 er nove"*) with `#f2f6f9` surface cards, `#008080` accents, and `ins { text-decoration:none }`.
 5. **Colophon & Global Directory Footer (<footer.comp-mmxzg4ms> — `https://www.routedurhum.com/`)**:
    - Landmark `<footer class="comp-mmxzg4ms S829f_">` anchoring `Route du Rhum 2026 – Destination` footer links (`Cartographie Carto · Classement`), copy *"Route du Rhum Destination Guadeloupe"*, and `#e1e6ee` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-routedurhum-com` (**Route du Rhum 2026 – Destination Guadeloupe · Site Officiel** — `https://www.routedurhum.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fcf150` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008080` accent).
 - **Identity & Domain Context**: Suivez la Route du Rhum, course légendaire entre Saint-Malo et la Guadeloupe. Skippers, actualités, villages de Saint-Malo à la Guadeloupe.
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#fcf150`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#008080`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fcf150` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008080` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Montserrat` for display copy (`Route du Rhum, Destination Guadeloup`) with `Varien`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.83,0,.17,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.83,0,.17,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-routedurhum-com` in your global stylesheet:
@@ -240,7 +240,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f2f6f9` — grounded in `var(--rn-bg)` in `:root`
-- **Interactive Accent / Highlight**: `#fcf150` — grounded in `rdr-dernieres-infos .rdi-badge-... { background: #fcf150 }`
+- **Interactive Accent / Highlight**: `#008080` — grounded in `rdr-accueil-apercu .cta:hover .... { color: teal }` (`#008080`)
 - **Secondary / Muted Copy**: `#7b8aa0` — grounded in `var(--ink-3)` in `:root`
 - **Structural Hairline Border**: `#e1e6ee` — grounded in `var(--line)` in `:root`
 
@@ -252,13 +252,13 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `12px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1025px)`, `@media (max-width:750px)`, `@media (max-width:760px)`
-- **Corner Radii**: `6px`, `50%`, `var(--corvid-border-radius)`, `24px`
+- **Corner Radii**: `6px`, `50%`, `24px`, `5px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Montserrat`
 - **Body Font Stack**: `Varien`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 20px`, `line-height: normal`, `font-weight: 700`); CSS variables `--display: inline-block`, `--comp-display: unset`, `--container-display: grid`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 63.4px`, `line-height: 1.08`, `font-weight: 700`); CSS variables `--display: inline-block`, `--comp-display: unset`, `--container-display: grid`
 - **H2 Section Rule**: live computed `h2` (`font-size: 63.36px`, `line-height: 65.2608px`, `font-weight: 700`); CSS variables `--wst-font-style-h2: var(--font_2)`, `--item-depth2-direction: inherit`, `--item-depth2-align: inherit`; rule `h2` (`font-size: clamp(34px,min(4.6vw,7.4vh),7...`, `line-height: 1.1`)
 - **Body Copy Rule**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--wst-font-style-body-large: var(--font_7)`, `--wst-font-style-body-medium: var(--font_8)`, `--wst-font-style-body-small: var(--font_9)`; rule `p` (`font-size: 13px`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--wst-font-style-body-small: var(--font_9)`, `--wst-font-style-body-x-small: var(--font_10)`; rule `small` (`letter-spacing: 0`)
@@ -266,20 +266,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-routedurhum-com` (`Route du Rhum 2026 – Destination Guadeloupe · Site Officiel`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.gt> — `www-routedurhum-com`)**:
-   - DOM & Selectors: Landmark `<header class="gt est-pause">` (`1440px`) hosting `Route du Rhum 2026 – Destination Gua` navigation (`Cartographie Carto · Classement`), DOM attributes (`data-rdr-entete="dessus"`, `data-url="https://static.parast..."`, `data-url="https://static.parast..."`, `data-url="https://static.parast..."`), and stylesheet rule `root:active-view-transition { view-transition-name:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.gt> — `www-routedurhum-com`)` (`www-routedurhum-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1025px)`, `@media (max-width:750px)`, `@media (max-width:760px)` with `cubic-bezier(.83,0,.17,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.64,0,.78,0)` transitions and links `Cartographie Carto · Classement`.
+   - DOM & Selectors: Landmark `<header class="gt est-pause">` (`1440px`) hosting `Route du Rhum 2026 – Destination Gua` navigation (`Cartographie Carto · Classement`), DOM attributes (`data-rdr-entete="dessus"`, `data-cpt-aria="Compte à rebours jusq..."`, `data-fmt="https://static.wixsta..."`, `data-compte`), and stylesheet rule `body { overflow-x:auto;overflow-y:scroll }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.gt> — www-routedurhum-com)** (`www-routedurhum-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1025px)`, `@media (max-width:750px)`, `@media (max-width:760px)` with `cubic-bezier(.83,0,.17,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.64,0,.78,0)` transitions and links `Cartographie Carto · Classement`.
 2. **Hero Stage & Focal Lead (<section.ke5pl1> — `Route du Rhum, Destination Guadelo`)**:
    - DOM & Selectors: Landmark `<section class="ke5pl1 comp-muf996vx">` presenting display lead `Route du Rhum, Destination Guadeloupe` and copy excerpt *"ARRIVÉES EN GUADELOUPE · COMMENT LES SUIVRE EN COURSE SUIVEZ LA F"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Route du Rhum, Destination Guadeloupe`.
 3. **Primary Showcase & Content Grid (<section.em> — `Saint-Malo est en fête !`)**:
-   - DOM & Selectors: Landmark `<section class="em">` rendering section `Saint-Malo est en fête !` with copy *"Là où les rêves prennent le large"*, asset references (`7bb303_9e59bb8f77444a2fbb905831b5...`, `minified.js`, `focus-within-polyfill.js`, `cdn.jsdelivr.net`), and grid rule `root::view-transition { pointer-events:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.em> — `Saint-Malo est en fête !`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="em">` rendering section `Saint-Malo est en fête !` with copy *"Là où les rêves prennent le large"*, asset references (`7bb303_9e59bb8f77444a2fbb905831b5...`, `cdn.jsdelivr.net`, `static.wixstatic.com`, `file.woff2`), and grid rule `interact-element { display:contents }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.em> — Saint-Malo est en fête !)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.hero> — `Jean Le Cam, le retour du Roi`)**:
-   - DOM & Selectors: Landmark `<section class="hero est-photo">` framing `Jean Le Cam, le retour du Roi` and `Se souvenir des belles choses` (*"Route du Rhum Destination Guadeloupe Départ le dimanche 1 er nove"*) with `#f2f6f9` surface cards, `#fcf150` accents, and `SITE_HEADER { view-transition-name:header-group }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hero> — `Jean Le Cam, le retour du Roi`)` uses `6px`, `50%`, `var(--corvid-border-radius)`, `24px` radii, `#fcf150` highlights, and assets (7bb303_9e59bb8f77444a2fbb905831b5..., minified.js, focus-within-polyfill.js).
+   - DOM & Selectors: Landmark `<section class="hero est-photo">` framing `Jean Le Cam, le retour du Roi` and `La course en direct` (*"Route du Rhum Destination Guadeloupe Départ le dimanche 1 er nove"*) with `#f2f6f9` surface cards, `#008080` accents, and `ins { text-decoration:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hero> — Jean Le Cam, le retour du Roi)** uses `6px`, `50%`, `24px`, `5px` radii, `#008080` highlights, and assets (7bb303_9e59bb8f77444a2fbb905831b5..., cdn.jsdelivr.net, static.wixstatic.com).
 5. **Colophon & Global Directory Footer (<footer.comp-mmxzg4ms> — `https://www.routedurhum.com/`)**:
    - DOM & Selectors: Landmark `<footer class="comp-mmxzg4ms S829f_">` anchoring `Route du Rhum 2026 – Destination` footer links (`Cartographie Carto · Classement`), copy *"Route du Rhum Destination Guadeloupe"*, and `#e1e6ee` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.comp-mmxzg4ms> — `https://www.routedurhum.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `8px` grid gap and attributes (data-rdr-entete="dessus", data-url="https://static.parast...", data-url="https://static.parast...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.comp-mmxzg4ms> — https://www.routedurhum.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `8px` grid gap and attributes (data-rdr-entete="dessus", data-cpt-aria="Compte à rebours jusq...", data-fmt="https://static.wixsta...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"ARRIVÉES EN GUADELOUPE · COMMENT LES SUIVRE EN COURSE SUIVEZ LA FLOTTE SUR LA CART..."*
@@ -290,22 +290,24 @@ Scaffold `www-routedurhum-com` (`Route du Rhum 2026 – Destination Guadeloupe �
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.83,0,.17,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.64,0,.78,0)`
 - **Extracted Stylesheet Rules (`www-routedurhum-com`)**:
-- `root:active-view-transition { view-transition-name:none }`
-- `root::view-transition { pointer-events:none }`
-- `SITE_HEADER { view-transition-name:header-group }`
-- `WIX_ADS { view-transition-name:wix-ads-group }`
-- `SITE_FOOTER { view-transition-name:footer-group }`
+- `body { overflow-x:auto;overflow-y:scroll }`
+- `interact-element { display:contents }`
+- `ins { text-decoration:none }`
+- `table { border-collapse:collapse;border-spacing:0 }`
+- `.testStyles { overflow-y:hidden }`
 - **Per-Selector Transition Rules**:
-- **Selector `id^=oldHoverBox-]`**: `transition: opacity .5s,visibility .5s` extracted from `www-routedurhum-com` stylesheet.
-- **Selector `access-widget-ui::part(acsb-trigger)`**: `transition: width .2s cubic-bezier(.83,0,.17,1) !important` extracted from `www-routedurhum-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none !important` extracted from `www-routedurhum-com` stylesheet.
+- **Selector `access-widget-ui::part(acsb-trigger)`**: `transition: width .2s cubic-bezier(.83,0,.17,1)` extracted from `www-routedurhum-com` stylesheet.
+- **Selector `.bWoigz`**: `transition: opacity var(--transition-duration) cubic-bezier(.83,0,.17,1)` extracted from `www-routedurhum-com` stylesheet.
+- **Selector `.sAGPNe`**: `transition: opacity var(--transition-duration) cubic-bezier(.83,0,.17,1)` extracted from `www-routedurhum-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.83,0,.17,1)`)**: Governs interactive state transitions across `<header.gt>` and `<section.em>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.ke5pl1>` and `<section.em>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11876px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: JEAN LE CAM, LE RETOUR DU ROI (0%) -> LA COURSE EN DIRECT (8%) -> 🎥 LES NOUVELLES DU BORD EN... (23%) -> VIVEZ VOTRE RHUM (39%) -> TYMAL EST SUR LE VILLAGE (62%) -> #comp-mmxzg4ms_r_comp-mm3m1ky0 (77%) -> Footer (93%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Plus de pages Actualités`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/nos-partenaires/r%C3%A9gion-guadeloupe` (detail, direct), `/contact` (about, direct), `/nos-partenaires/ville-de-saint-malo` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-routedurhum-com`)**: Orchestrate `<section.ke5pl1>` (`Route du Rhum, Destination Guadel...`, `63.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.83,0,.17,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-routedurhum-com`)**: Implement `native` progression up to `11876px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-routedurhum-com`)**: JEAN LE CAM, LE RETOUR DU ROI (0%) -> LA COURSE EN DIRECT (8%) -> 🎥 LES NOUVELLES DU BORD EN... (23%) -> VIVEZ VOTRE RHUM (39%) -> TYMAL EST SUR LE VILLAGE (62%) -> #comp-mmxzg4ms_r_comp-mm3m1ky0 (77%) -> Footer (93%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-routedurhum-com`)**: Replicate interactive menu toggle (`Plus de pages Actualités`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-routedurhum-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.ke5pl1>` and `<section.em>` with `cubic-bezier(.83,0,.17,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-routedurhum-com`)**: Scaffold internal routes `/nos-partenaires/r%C3%A9gion-guadeloupe` (detail, direct), `/contact` (about, direct), `/nos-partenaires/ville-de-saint-malo` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-routedurhum-com`.

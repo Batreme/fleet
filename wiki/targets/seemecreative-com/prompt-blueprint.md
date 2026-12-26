@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seemecreative-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "seemecreative-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 3
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#ffa500` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#f05304` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: seemecreative-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **SEE ME Creative** (`https://seemecreative.com/`). SEE ME emerged from the desire to forge a creative environment that reimagines the ways in which we tell, create, and share stories.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#ffa500` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#f05304` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#f05304` accents.
   - **Grounded Typographic Hierarchy**: Uses `ABC Favorit` across display (`SEE ME Creative`) and body copy, paired with `ABC Favorit Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px`, padding `25px`) with `cubic-bezier(0.4,0,0.2,1)` easing.
 
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#f8f7f7` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#333333` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `:after { background-color: #ffffff }` |
-| **Interactive Accent / Highlight** | `#ffa500` | `.menu a.router-link-active .index { color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#ffa500` | `.glyph { color: orange }` (`#ffa500`) |
-| **Structural Hairline Border** | `#ffa500` | `path { stroke: #ffa500 }` |
+| **Elevated Surface / Card Substrate** | `#ffffff` | `html { background-color: white }` (`#ffffff`) |
+| **Interactive Accent / Highlight** | `#f05304` | WCAG 3.0:1+ calibrated accent derived from `var(--color-orange)` in `:root` |
+| **Secondary / Muted Copy** | `#707070` | contrast-calibrated muted step derived from `::selection { color: white }` (`#ffffff`) |
+| **Structural Hairline Border** | `#cdcccc` | calibrated hairline divider step between `#f8f7f7` and `#333333` |
 | **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 | **Variable Token (`--color-gray`)** | `#b2b2b2` | `var(--color-gray)` in `:root` |
 | **Variable Token (`--color-orange`)** | `#ff5600` | `var(--color-orange)` in `:root` |
@@ -114,9 +114,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0,0.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `st-featured .index .number[data-v...`**: `transition: opacity .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
-- **Selector `ock-artist-featured .title[data-v...`**: `transition: color .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
-- **Selector `ist-featured .image[data-v-6c3b37...`**: `transition: filter .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
+- **Selector `.block-work .meta[data-v-40ec51fd]`**: `transition: opacity .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
+- **Selector `.block-work .image[data-v-40ec51fd]`**: `transition: all .2s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
+- **Selector `.wp-image .media[data-v-09154d7c]`**: `transition: opacity .4s ease-in-out` extracted from `seemecreative-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.global-header>` and `<section.page-home>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.page>` and `<section.page-home>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.page> (w=1440px)                              | │
 │ | H1: SEE ME Creative                                                | │
-│ | Substrate: #f8f7f7 | Ink: #333333 | Accent: #ffa500                | │
+│ | Substrate: #f8f7f7 | Ink: #333333 | Accent: #f05304                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.page-home>) max-w: 1440px                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,15 +173,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.global-header> — `seemecreative-com`)**:
-   - Landmark `<header class="global-header header">` (`1440x66px`) hosting `SEE ME Creative` navigation (`001 Work · 002 Artists · 003 About · 004 News`), DOM attributes (`data-capo`, `data-v-344bacdf`, `data-v-bd05448e`, `data-v-61c5c60e`), and stylesheet rule `.tag { color:var(--color-charcoal);font-size:10px;font-weight:400;line-height:201% }`.
+   - Landmark `<header class="global-header header">` (`1440x66px`) hosting `SEE ME Creative` navigation (`001 Work · 002 Artists · 003 About · 004 News`), DOM attributes (`data-capo`, `data-v-344bacdf`, `data-v-bd05448e`, `data-v-61c5c60e`), and stylesheet rule `.carousel-scrolljack { max-width:100vw;opacity:0;overflow:hidden;position:relative;transition:o... }`.
 2. **Hero Stage & Focal Lead (<section.page> — `SEE ME Creative`)**:
    - Landmark `<section class="page page-home">` presenting display lead `SEE ME Creative` and copy excerpt *"sayhello@seemecreative.com"* over `#f8f7f7` canvas and `#333333` ink.
 3. **Primary Showcase & Content Grid (<section.page-home> — `Where your vision goes to grow`)**:
-   - Landmark `<section class="page page-home">` rendering section `Where your vision goes to grow` with copy *"SEE ME Creative"*, asset references (`entry.BKkY1yHX.css`, `wp-image.abO9u4pg.css`, `grid-work.Dsp1qX9O.css`, `grid-masonry.BnNvLTuH.css`), and grid rule `.tag:after { color:var(--color-charcoal) }`.
+   - Landmark `<section class="page page-home">` rendering section `Where your vision goes to grow` with copy *"SEE ME Creative"*, asset references (`entry.BKkY1yHX.css`, `wp-image.abO9u4pg.css`, `grid-work.Dsp1qX9O.css`, `grid-masonry.BnNvLTuH.css`), and grid rule `html.theme-detail { background-color:var(--color-off-white) }`.
 4. **Interactive Detail & Feature Matrix (<section.page:nth(2)> — `WE ARE A FULL-SERVICE CREATIVE AGE`)**:
-   - Landmark `<section class="page page-home">` framing `WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO...` and `「 WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING...` (*"Where your vision goes to grow"*) with `#ffffff` surface cards, `#ffa500` accents, and `.media { transition:filter .4s var(--easing-motion) }`.
+   - Landmark `<section class="page page-home">` framing `WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO...` and `「 WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING...` (*"Where your vision goes to grow"*) with `#ffffff` surface cards, `#f05304` accents, and `.title .line { display:block }`.
 5. **Colophon & Global Directory Footer (<footer.wp-seo> — `https://seemecreative.com/`)**:
-   - Landmark `<footer class="wp-seo">` anchoring `SEE ME Creative` footer links (`001 Work · 002 Artists · 003 About · 004 News`), copy *"WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO..."*, and `#ffa500` structural dividers.
+   - Landmark `<footer class="wp-seo">` anchoring `SEE ME Creative` footer links (`001 Work · 002 Artists · 003 About · 004 News`), copy *"WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO..."*, and `#cdcccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Where your vision goes to grow` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `56%`): Active landmark `Merrell` · sticky/fixed elements: `1`
@@ -202,11 +202,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `seemecreative-com` (**SEE ME Creative** — `https://seemecreative.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#ffa500` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#f05304` accent).
 - **Identity & Domain Context**: SEE ME emerged from the desire to forge a creative environment that reimagines the ways in which we tell, create, and share stories.
-- **Primary Substrate**: `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#333333`, **Accent / Highlight**: `#ffa500`.
+- **Primary Substrate**: `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#333333`, **Accent / Highlight**: `#f05304`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#f05304` accents.
   - **Grounded Typographic Hierarchy**: Uses `ABC Favorit` across display (`SEE ME Creative`) and body copy, paired with `ABC Favorit Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px`, padding `25px`) with `cubic-bezier(0.4,0,0.2,1)` easing.
 
@@ -237,10 +237,10 @@ Declare and consume these exact custom properties extracted from `seemecreative-
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f8f7f7` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#333333` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `:after { background-color: #ffffff }`
-- **Interactive Accent / Highlight**: `#ffa500` — grounded in `.menu a.router-link-active .index { color: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#ffa500` — grounded in `.glyph { color: orange }` (`#ffa500`)
-- **Structural Hairline Border**: `#ffa500` — grounded in `path { stroke: #ffa500 }`
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `html { background-color: white }` (`#ffffff`)
+- **Interactive Accent / Highlight**: `#f05304` — grounded in WCAG 3.0:1+ calibrated accent derived from `var(--color-orange)` in `:root`
+- **Secondary / Muted Copy**: `#707070` — grounded in contrast-calibrated muted step derived from `::selection { color: white }` (`#ffffff`)
+- **Structural Hairline Border**: `#cdcccc` — grounded in calibrated hairline divider step between `#f8f7f7` and `#333333`
 - **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
 - **Variable Token (`--color-gray`)**: `#b2b2b2` — grounded in `var(--color-gray)` in `:root`
 - **Variable Token (`--color-orange`)**: `#ff5600` — grounded in `var(--color-orange)` in `:root`
@@ -269,20 +269,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `seemecreative-com` (`SEE ME Creative`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.global-header> — `seemecreative-com`)**:
-   - DOM & Selectors: Landmark `<header class="global-header header">` (`1440x66px`) hosting `SEE ME Creative` navigation (`001 Work · 002 Artists · 003 About · 004 News`), DOM attributes (`data-capo`, `data-v-344bacdf`, `data-v-bd05448e`, `data-v-61c5c60e`), and stylesheet rule `.tag { color:var(--color-charcoal);font-size:10px;font-weight:400;line-height:201% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.global-header> — `seemecreative-com`)` (`seemecreative-com`) adapts across `@media only screen and (max-width:850px)`, `@media only screen and (max-width:1024px)`, `@media only screen and (min-width:1800px)`, `@media only screen and (max-width:1799px)` with `cubic-bezier(0.4,0,0.2,1)` transitions and links `001 Work · 002 Artists · 003 About · 004 News`.
+   - DOM & Selectors: Landmark `<header class="global-header header">` (`1440x66px`) hosting `SEE ME Creative` navigation (`001 Work · 002 Artists · 003 About · 004 News`), DOM attributes (`data-capo`, `data-v-344bacdf`, `data-v-bd05448e`, `data-v-61c5c60e`), and stylesheet rule `.carousel-scrolljack { max-width:100vw;opacity:0;overflow:hidden;position:relative;transition:o... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.global-header> — seemecreative-com)** (`seemecreative-com`) adapts across `@media only screen and (max-width:850px)`, `@media only screen and (max-width:1024px)`, `@media only screen and (min-width:1800px)`, `@media only screen and (max-width:1799px)` with `cubic-bezier(0.4,0,0.2,1)` transitions and links `001 Work · 002 Artists · 003 About · 004 News`.
 2. **Hero Stage & Focal Lead (<section.page> — `SEE ME Creative`)**:
    - DOM & Selectors: Landmark `<section class="page page-home">` presenting display lead `SEE ME Creative` and copy excerpt *"sayhello@seemecreative.com"* over `#f8f7f7` canvas and `#333333` ink.
    - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×2616px` mobile) sets `#f8f7f7` background with `#333333` headline `SEE ME Creative`.
 3. **Primary Showcase & Content Grid (<section.page-home> — `Where your vision goes to grow`)**:
-   - DOM & Selectors: Landmark `<section class="page page-home">` rendering section `Where your vision goes to grow` with copy *"SEE ME Creative"*, asset references (`entry.BKkY1yHX.css`, `wp-image.abO9u4pg.css`, `grid-work.Dsp1qX9O.css`, `grid-masonry.BnNvLTuH.css`), and grid rule `.tag:after { color:var(--color-charcoal) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.page-home> — `Where your vision goes to grow`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `25px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="page page-home">` rendering section `Where your vision goes to grow` with copy *"SEE ME Creative"*, asset references (`entry.BKkY1yHX.css`, `wp-image.abO9u4pg.css`, `grid-work.Dsp1qX9O.css`, `grid-masonry.BnNvLTuH.css`), and grid rule `html.theme-detail { background-color:var(--color-off-white) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.page-home> — Where your vision goes to grow)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `25px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.page:nth(2)> — `WE ARE A FULL-SERVICE CREATIVE AGE`)**:
-   - DOM & Selectors: Landmark `<section class="page page-home">` framing `WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO...` and `「 WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING...` (*"Where your vision goes to grow"*) with `#ffffff` surface cards, `#ffa500` accents, and `.media { transition:filter .4s var(--easing-motion) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.page:nth(2)> — `WE ARE A FULL-SERVICE CREATIVE AGE`)` uses `2px`, `15px` radii, `#ffa500` highlights, and assets (entry.BKkY1yHX.css, wp-image.abO9u4pg.css, grid-work.Dsp1qX9O.css).
+   - DOM & Selectors: Landmark `<section class="page page-home">` framing `WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO...` and `「 WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING...` (*"Where your vision goes to grow"*) with `#ffffff` surface cards, `#f05304` accents, and `.title .line { display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.page:nth(2)> — WE ARE A FULL-SERVICE CREATIVE AGE)** uses `2px`, `15px` radii, `#f05304` highlights, and assets (entry.BKkY1yHX.css, wp-image.abO9u4pg.css, grid-work.Dsp1qX9O.css).
 5. **Colophon & Global Directory Footer (<footer.wp-seo> — `https://seemecreative.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="wp-seo">` anchoring `SEE ME Creative` footer links (`001 Work · 002 Artists · 003 About · 004 News`), copy *"WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO..."*, and `#ffa500` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wp-seo> — `https://seemecreative.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `25px` lateral canvas padding with `20px` grid gap and attributes (data-capo, data-v-344bacdf, data-v-bd05448e).
+   - DOM & Selectors: Landmark `<footer class="wp-seo">` anchoring `SEE ME Creative` footer links (`001 Work · 002 Artists · 003 About · 004 News`), copy *"WE ARE A FULL-SERVICE CREATIVE AGENCY BUILDING WO..."*, and `#cdcccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wp-seo> — https://seemecreative.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `25px` lateral canvas padding with `20px` grid gap and attributes (data-capo, data-v-344bacdf, data-v-bd05448e).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"sayhello@seemecreative.com"*
@@ -290,22 +290,23 @@ Scaffold `seemecreative-com` (`SEE ME Creative`) with these exact structural reg
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.4,0,0.2,1)`
 - **Extracted Stylesheet Rules (`seemecreative-com`)**:
-- `.tag { color:var(--color-charcoal);font-size:10px;font-weight:400;line-height:201% }`
-- `.tag:after { color:var(--color-charcoal) }`
-- `.media { transition:filter .4s var(--easing-motion) }`
-- `after { color:var(--color-white);content:var(--separator) }`
-- `last-of-type { margin-right:0 }`
+- `.carousel-scrolljack { max-width:100vw;opacity:0;overflow:hidden;position:relative;transition:o... }`
+- `html.theme-detail { background-color:var(--color-off-white) }`
+- `.title .line { display:block }`
+- `.svg path { transition:fill .4s }`
+- `.page { z-index:100 }`
 - **Per-Selector Transition Rules**:
-- **Selector `st-featured .index .number[data-v...`**: `transition: opacity .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
-- **Selector `ock-artist-featured .title[data-v...`**: `transition: color .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
-- **Selector `ist-featured .image[data-v-6c3b37...`**: `transition: filter .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
+- **Selector `.block-work .meta[data-v-40ec51fd]`**: `transition: opacity .4s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
+- **Selector `.block-work .image[data-v-40ec51fd]`**: `transition: all .2s var(--easing-motion)` extracted from `seemecreative-com` stylesheet.
+- **Selector `.wp-image .media[data-v-09154d7c]`**: `transition: opacity .4s ease-in-out` extracted from `seemecreative-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.global-header>` and `<section.page-home>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.page>` and `<section.page-home>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `2422px` across 3 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Where your vision goes to grow (0%) -> Merrell (56%) -> Where artists can be and be... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.4s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/work/` (listing, MPA), `/featured/merrell-holiday-2/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`seemecreative-com`)**: Orchestrate `<section.page>` (`SEE ME Creative`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`seemecreative-com`)**: Implement `native` progression up to `2422px` across `3` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`seemecreative-com`)**: Where your vision goes to grow (0%) -> Merrell (56%) -> Where artists can be and be... (100%).
+- **Hover Micro-Interaction (`seemecreative-com` · `primary_cta`)**: Animate `color, borderColor` with `0.4s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`seemecreative-com`)**: Scaffold internal routes `/work/` (listing, MPA), `/featured/merrell-holiday-2/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `seemecreative-com`.

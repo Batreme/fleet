@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: peabodyhouse-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "peabodyhouse-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 2
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#008080`)"
 ---
 
 # UI Design System & Master Generation Blueprint: peabodyhouse-com
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Peabody House • Digital Brand World Implementation Studio** (`https://peabodyhouse.com`). Peabody House is a Milwaukee-based digital studio that turns brand aspirations into elevated, scalable design systems. Led by human expre...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#008080`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#26211e` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008080` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Peabody House` for display copy (`Peabody House is a digital brand wor`) with `PP Neue Montreal` and `SpotifyMixMono`.
   - **Calibrated Spatial Grid & Motion**: Combines `960px` container bounds (`gap: .5rem`, padding `.25rem`) with `cubic-bezier(.45,0,.55,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -60,11 +60,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#faf6f3` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#26211e` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#c5f0c9` | `var(--encore-verified-badge-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.cta:hover .cta-line { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#f3727f` | `var(--text-negative)` in `:root` |
-| **Structural Hairline Border** | `#008080` | `.cta:before { border-top-color: #008080 }` |
+| **Interactive Accent / Highlight** | `#008080` | `.cta:focus .cta-line { color: teal }` (`#008080`) |
+| **Secondary / Muted Copy** | `#26211e` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#000000` | `footer.svelte-352yma { border-top: #000000 }` |
 | **Variable Token (`--color-accent`)** | `#dc942f` | `var(--color-accent)` in `:root` |
 | **Variable Token (`--color-blue`)** | `#517bb3` | `var(--color-blue)` in `:root` |
 | **Variable Token (`--color-teal`)** | `#71c7b7` | `var(--color-teal)` in `:root` |
@@ -102,7 +102,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 68px`, `line-height: 76.5px`, `font-weight: 400`); CSS variables `--text-link-standalone-display: block`, `--encore-overlay-trigger-display: block`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 60.48px`, `line-height: 63.504px`, `font-weight: 400`); rule `,.h2` (`font-size: clamp(2.0257rem,1.4626rem + 2...`, `line-height: 1.125`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 60.48px`, `line-height: 63.504px`, `font-weight: 400`); rule `.h2` (`font-size: clamp(2.0257rem,1.4626rem + 2...`, `line-height: 1.125`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: "PP Neue Montreal", sans-serif`, `--font-size-base: 16px`.
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--encore-text-size-smaller-3: 0.625rem`, `--encore-text-size-smaller-2: 0.75rem`, `--encore-text-size-smaller: 0.875rem`.
 
@@ -115,8 +115,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.search-panel.svelte-1w6by2l`**: `transition: opacity .15s ease,transform .15s ease,visibility .15s ease` extracted from `peabodyhouse-com` stylesheet.
-- **Selector `.search-panel.is-dragging.svelte-...`**: `transition: none` extracted from `peabodyhouse-com` stylesheet.
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: opacity .15s ease,visibility .15s ease` extracted from `peabodyhouse-com` stylesheet.
+- **Selector `.cta`**: `transition: color .1s ease-out` extracted from `peabodyhouse-com` stylesheet.
+- **Selector `.cta-host .cta-line`**: `transition: color .1s ease-out` extracted from `peabodyhouse-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.45,0,.55,1)`)**: Governs interactive state transitions across `<header.svelte-126o6dr>` and `<section.subhero>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +138,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Peabody House is a digital brand world implementa...           | │
-│ | Substrate: #faf6f3 | Ink: #26211e | Accent: #0000ff                | │
+│ | Substrate: #faf6f3 | Ink: #000000 | Accent: #008080                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.subhero>) max-w: 960px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,13 +175,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 1. **Brand Header & Navigation Bar (<header.svelte-126o6dr> — `peabodyhouse-com`)**:
    - Landmark `<header class="svelte-126o6dr">` (`1436x28px`) hosting `Peabody House • Digital Brand World ` navigation (`Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-text="Peabody House"`, `data-text="Expertise"`, `data-text="Works"`), and stylesheet rule `.search.svelte-1w6by2l { position:relative;display:inline-flex;align-items:center }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Peabody House is a digital brand w`)**:
-   - Landmark `<section class="hero svelte-x35jl1">` presenting display lead `Peabody House is a digital brand world implementa...` and copy excerpt *"Peabody House is a digital brand world implementation studio."* over `#faf6f3` canvas and `#26211e` ink.
+   - Landmark `<section class="hero svelte-x35jl1">` presenting display lead `Peabody House is a digital brand world implementa...` and copy excerpt *"Peabody House is a digital brand world implementation studio."* over `#faf6f3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.subhero> — `The ordeal of being perceived.`)**:
-   - Landmark `<section class="subhero svelte-x35jl1">` rendering section `The ordeal of being perceived.` with copy *"We future-proof brand aspirations into elevated, scalable design "*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `.search-panel.is-open.svelte-1w6by2l { opacity:1;visibility:visible;pointer-events:auto;transform:none }`.
+   - Landmark `<section class="subhero svelte-x35jl1">` rendering section `The ordeal of being perceived.` with copy *"We future-proof brand aspirations into elevated, scalable design "*, asset references (`site.webmanifest`, `PeabodyHouse-Regular.woff2`, `PeabodyHouse-Pixelated-latin.woff2`, `0.MRp3lwRp.css`), and grid rule `.search-panel.is-open.svelte-1w6by2l { opacity:1;visibility:visible;pointer-events:auto;transform:none }`.
 4. **Interactive Detail & Feature Matrix (<section.service-cards> — `What does Peabody House do?`)**:
-   - Landmark `<section class="service-cards svelte-1cpv9bu">` framing `What does Peabody House do?` and `Technical Implementation` (*"Your audience is more perceptible than you may think. How you aff"*) with `#c5f0c9` surface cards, `#0000ff` accents, and `arch-panel.is-positioned.svelte-1... { position:fixed;top:var(--panel-y);left:var(--panel-x);right:auto }`.
+   - Landmark `<section class="service-cards svelte-1cpv9bu">` framing `What does Peabody House do?` and `Technical Implementation` (*"Your audience is more perceptible than you may think. How you aff"*) with `#c5f0c9` surface cards, `#008080` accents, and `.search-panel.is-dragging.svelte-... { transition:none;-webkit-user-select:none;user-select:none;cursor:grabbing }`.
 5. **Colophon & Global Directory Footer (<footer.js-line-displacement> — `https://peabodyhouse.com`)**:
-   - Landmark `<footer class="js-line-displacement svelte-352yma">` anchoring `Peabody House • Digital Brand Wo` footer links (`Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`), copy *"People are more sensitive than ever to AI in 2026, and AI-pr"*, and `#008080` structural dividers.
+   - Landmark `<footer class="js-line-displacement svelte-352yma">` anchoring `Peabody House • Digital Brand Wo` footer links (`Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`), copy *"People are more sensitive than ever to AI in 2026, and AI-pr"*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Peabod.?[;*=/<+ :·]-(/,)=<[?+[<(/ !,)·=!,*=:>+:>...` · sticky/fixed elements: `1`
 - **Step 02** (`y=0px`, `100%`): Active landmark `Viewport` · sticky/fixed elements: `0`
@@ -196,11 +196,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `peabodyhouse-com` (**Peabody House • Digital Brand World Implementation Studio** — `https://peabodyhouse.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#008080`).
 - **Identity & Domain Context**: Peabody House is a Milwaukee-based digital studio that turns brand aspirations into elevated, scalable design systems. Led by human expre...
-- **Primary Substrate**: `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#26211e`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#008080`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#26211e` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008080` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Peabody House` for display copy (`Peabody House is a digital brand wor`) with `PP Neue Montreal` and `SpotifyMixMono`.
   - **Calibrated Spatial Grid & Motion**: Combines `960px` container bounds (`gap: .5rem`, padding `.25rem`) with `cubic-bezier(.45,0,.55,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -230,11 +230,11 @@ Declare and consume these exact custom properties extracted from `peabodyhouse-c
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#faf6f3` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#26211e` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#c5f0c9` — grounded in `var(--encore-verified-badge-background)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.cta:hover .cta-line { color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#f3727f` — grounded in `var(--text-negative)` in `:root`
-- **Structural Hairline Border**: `#008080` — grounded in `.cta:before { border-top-color: #008080 }`
+- **Interactive Accent / Highlight**: `#008080` — grounded in `.cta:focus .cta-line { color: teal }` (`#008080`)
+- **Secondary / Muted Copy**: `#26211e` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#000000` — grounded in `footer.svelte-352yma { border-top: #000000 }`
 - **Variable Token (`--color-accent`)**: `#dc942f` — grounded in `var(--color-accent)` in `:root`
 - **Variable Token (`--color-blue`)**: `#517bb3` — grounded in `var(--color-blue)` in `:root`
 - **Variable Token (`--color-teal`)**: `#71c7b7` — grounded in `var(--color-teal)` in `:root`
@@ -256,7 +256,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Body Font Stack**: `PP Neue Montreal`
 - **Monospace / Technical Font Stack**: `SpotifyMixMono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 68px`, `line-height: 76.5px`, `font-weight: 400`); CSS variables `--text-link-standalone-display: block`, `--encore-overlay-trigger-display: block`
-- **H2 Section Rule**: live computed `h2` (`font-size: 60.48px`, `line-height: 63.504px`, `font-weight: 400`); rule `,.h2` (`font-size: clamp(2.0257rem,1.4626rem + 2...`, `line-height: 1.125`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 60.48px`, `line-height: 63.504px`, `font-weight: 400`); rule `.h2` (`font-size: clamp(2.0257rem,1.4626rem + 2...`, `line-height: 1.125`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: "PP Neue Montreal", sans-serif`, `--font-size-base: 16px`
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--encore-text-size-smaller-3: 0.625rem`, `--encore-text-size-smaller-2: 0.75rem`, `--encore-text-size-smaller: 0.875rem`
 
@@ -264,19 +264,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `peabodyhouse-com` (`Peabody House • Digital Brand World Implementation Studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.svelte-126o6dr> — `peabodyhouse-com`)**:
    - DOM & Selectors: Landmark `<header class="svelte-126o6dr">` (`1436x28px`) hosting `Peabody House • Digital Brand World ` navigation (`Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-text="Peabody House"`, `data-text="Expertise"`, `data-text="Works"`), and stylesheet rule `.search.svelte-1w6by2l { position:relative;display:inline-flex;align-items:center }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.svelte-126o6dr> — `peabodyhouse-com`)` (`peabodyhouse-com`) adapts across `@media (min-width: 48rem)`, `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 64rem)`, `@media (max-width: 63.99rem)` with `cubic-bezier(.45,0,.55,1)`, `cubic-bezier(.65,.05,.36,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.svelte-126o6dr> — peabodyhouse-com)** (`peabodyhouse-com`) adapts across `@media (min-width: 48rem)`, `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 64rem)`, `@media (max-width: 63.99rem)` with `cubic-bezier(.45,0,.55,1)`, `cubic-bezier(.65,.05,.36,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Peabody House is a digital brand w`)**:
-   - DOM & Selectors: Landmark `<section class="hero svelte-x35jl1">` presenting display lead `Peabody House is a digital brand world implementa...` and copy excerpt *"Peabody House is a digital brand world implementation studio."* over `#faf6f3` canvas and `#26211e` ink.
-   - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#faf6f3` background with `#26211e` headline `Peabody House is a digital brand world implementa...`.
+   - DOM & Selectors: Landmark `<section class="hero svelte-x35jl1">` presenting display lead `Peabody House is a digital brand world implementa...` and copy excerpt *"Peabody House is a digital brand world implementation studio."* over `#faf6f3` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#faf6f3` background with `#000000` headline `Peabody House is a digital brand world implementa...`.
 3. **Primary Showcase & Content Grid (<section.subhero> — `The ordeal of being perceived.`)**:
-   - DOM & Selectors: Landmark `<section class="subhero svelte-x35jl1">` rendering section `The ordeal of being perceived.` with copy *"We future-proof brand aspirations into elevated, scalable design "*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `.search-panel.is-open.svelte-1w6by2l { opacity:1;visibility:visible;pointer-events:auto;transform:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.subhero> — `The ordeal of being perceived.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 960px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="subhero svelte-x35jl1">` rendering section `The ordeal of being perceived.` with copy *"We future-proof brand aspirations into elevated, scalable design "*, asset references (`site.webmanifest`, `PeabodyHouse-Regular.woff2`, `PeabodyHouse-Pixelated-latin.woff2`, `0.MRp3lwRp.css`), and grid rule `.search-panel.is-open.svelte-1w6by2l { opacity:1;visibility:visible;pointer-events:auto;transform:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.subhero> — The ordeal of being perceived.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 960px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.service-cards> — `What does Peabody House do?`)**:
-   - DOM & Selectors: Landmark `<section class="service-cards svelte-1cpv9bu">` framing `What does Peabody House do?` and `Technical Implementation` (*"Your audience is more perceptible than you may think. How you aff"*) with `#c5f0c9` surface cards, `#0000ff` accents, and `arch-panel.is-positioned.svelte-1... { position:fixed;top:var(--panel-y);left:var(--panel-x);right:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.service-cards> — `What does Peabody House do?`)` uses `1px`, `50%`, `99px`, `12px` radii, `#0000ff` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="service-cards svelte-1cpv9bu">` framing `What does Peabody House do?` and `Technical Implementation` (*"Your audience is more perceptible than you may think. How you aff"*) with `#c5f0c9` surface cards, `#008080` accents, and `.search-panel.is-dragging.svelte-... { transition:none;-webkit-user-select:none;user-select:none;cursor:grabbing }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.service-cards> — What does Peabody House do?)** uses `1px`, `50%`, `99px`, `12px` radii, `#008080` highlights, and assets (site.webmanifest, PeabodyHouse-Regular.woff2, PeabodyHouse-Pixelated-latin.woff2).
 5. **Colophon & Global Directory Footer (<footer.js-line-displacement> — `https://peabodyhouse.com`)**:
-   - DOM & Selectors: Landmark `<footer class="js-line-displacement svelte-352yma">` anchoring `Peabody House • Digital Brand Wo` footer links (`Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`), copy *"People are more sensitive than ever to AI in 2026, and AI-pr"*, and `#008080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.js-line-displacement> — `https://peabodyhouse.com`)` aligns to `960px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.25rem` lateral canvas padding with `.5rem` grid gap and attributes (data-sveltekit-preload-data="hover", data-text="Peabody House", data-text="Expertise").
+   - DOM & Selectors: Landmark `<footer class="js-line-displacement svelte-352yma">` anchoring `Peabody House • Digital Brand Wo` footer links (`Expertise Expertise · Works Works · Studio Studio · Contact Contact · Expertise`), copy *"People are more sensitive than ever to AI in 2026, and AI-pr"*, and `#000000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.js-line-displacement> — https://peabodyhouse.com)** aligns to `960px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.25rem` lateral canvas padding with `.5rem` grid gap and attributes (data-sveltekit-preload-data="hover", data-text="Peabody House", data-text="Expertise").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Peabody House is a digital brand world implementation studio."*
@@ -289,19 +289,21 @@ Scaffold `peabodyhouse-com` (`Peabody House • Digital Brand World Implementati
 - **Extracted Stylesheet Rules (`peabodyhouse-com`)**:
 - `.search.svelte-1w6by2l { position:relative;display:inline-flex;align-items:center }`
 - `.search-panel.is-open.svelte-1w6by2l { opacity:1;visibility:visible;pointer-events:auto;transform:none }`
-- `arch-panel.is-positioned.svelte-1... { position:fixed;top:var(--panel-y);left:var(--panel-x);right:auto }`
-- `search-panel.is-dragging.svelte-1... { transition:none;-webkit-user-select:none;user-select:none;cursor:grabbing }`
+- `.search-panel.is-dragging.svelte-... { transition:none;-webkit-user-select:none;user-select:none;cursor:grabbing }`
 - `.search-field__icon.svelte-1w6by2l { flex:0 0 auto;color:var(--color-black);opacity:.55 }`
+- `.search-cats.svelte-1w6by2l { display:flex;flex-wrap:wrap;gap:2px;padding:2px;border-block-end:2px sol... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.search-panel.svelte-1w6by2l`**: `transition: opacity .15s ease,transform .15s ease,visibility .15s ease` extracted from `peabodyhouse-com` stylesheet.
-- **Selector `.search-panel.is-dragging.svelte-...`**: `transition: none` extracted from `peabodyhouse-com` stylesheet.
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: opacity .15s ease,visibility .15s ease` extracted from `peabodyhouse-com` stylesheet.
+- **Selector `.cta`**: `transition: color .1s ease-out` extracted from `peabodyhouse-com` stylesheet.
+- **Selector `.cta-host .cta-line`**: `transition: color .1s ease-out` extracted from `peabodyhouse-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.45,0,.55,1)`)**: Governs interactive state transitions across `<header.svelte-126o6dr>` and `<section.subhero>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6542px` across 2 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Peabod.?[;*=/<+ :·]-(/,)=<[... (0%) -> Viewport (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open player`) with Escape-to-close keyboard handling.
+- **Dynamic Hero Entry Choreography (`peabodyhouse-com`)**: Orchestrate `<section.hero>` (`Peabody House is a digital brand...`, `68.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.45,0,.55,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`peabodyhouse-com`)**: Implement `native` progression up to `6542px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`peabodyhouse-com`)**: Peabod.?[;*=/<+ :·]-(/,)=<[... (0%) -> Viewport (100%).
+- **Navigation Drawer / Menu State (`peabodyhouse-com`)**: Replicate interactive menu toggle (`Open player`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`peabodyhouse-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.subhero>` with `cubic-bezier(.45,0,.55,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `peabodyhouse-com`.

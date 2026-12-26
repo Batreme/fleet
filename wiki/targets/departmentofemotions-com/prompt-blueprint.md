@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: departmentofemotions-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "departmentofemotions-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f9f3` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Department of Emotions** (`https://departmentofemotions.com/`). Explore your emotions with an interactive feeling wheel, body-language examples, somatic sensations, and behavioral experiences.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f9f9f3` canvas, `#000000` ink, `#212c24` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9f9f3` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#212c24` accents.
@@ -64,7 +64,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f9f3` canvas, `
 | **Elevated Surface / Card Substrate** | `#ffffff` | `html { background: #ffffff }` |
 | **Interactive Accent / Highlight** | `#212c24` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#212c24` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#6f7f74` | `.explorer-page button:focus-vis... { border-color: #6f7f74 }` |
+| **Structural Hairline Border** | `#c2c2be` | calibrated hairline divider step between `#f9f9f3` and `#000000` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -111,7 +111,6 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f9f3` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.explorer-sector`**: `transition: opacity var(--wheel-fade-duration, .18s) ease-out` extracted from `departmentofemotions-com` stylesheet.
 - **Selector `.wheel-strokes`**: `transition: opacity var(--wheel-fade-duration, .18s) ease-out` extracted from `departmentofemotions-com` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none!important` extracted from `departmentofemotions-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<nav.lab-switcher>` and `<section.experience-section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.wheel-workspace>` and `<section.experience-section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -171,11 +170,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f9f3` canvas, `
 2. **Hero Stage & Focal Lead (<section.wheel-workspace> — `Joy`)**:
    - Landmark `<section class="wheel-workspace">` presenting display lead `Joy` and copy excerpt *"A bright sense of pleasure, connection, or delight in being alive"* over `#f9f9f3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.experience-section> — `How it may feel in the body`)**:
-   - Landmark `<section class="experience-section">` rendering section `How it may feel in the body` with copy *"01 Warmth spreading through the chest."*, asset references (`favicon.ico`, `favicon-32.png`, `favicon.svg`, `apple-touch-icon.png`), and grid rule `.privacy-brand { display:inline-flex;align-items:center;gap:5px;font-weight:650;font-size... }`.
+   - Landmark `<section class="experience-section">` rendering section `How it may feel in the body` with copy *"01 Warmth spreading through the chest."*, asset references (`index-CVN-kS-e.css`, `WheelLab-aMek3aiD.css`, `department-of-emotions.svg`), and grid rule `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`.
 4. **Interactive Detail & Feature Matrix (<section.experience-section:nth(2)> — `Possible body language & behaviors`)**:
-   - Landmark `<section class="experience-section">` framing `Possible body language & behaviors` and `Warmth spreading through the chest.` (*"Warmth spreading through the chest."*) with `#ffffff` surface cards, `#212c24` accents, and `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`.
+   - Landmark `<section class="experience-section">` framing `Possible body language & behaviors` and `Warmth spreading through the chest.` (*"Warmth spreading through the chest."*) with `#ffffff` surface cards, `#212c24` accents, and `.privacy-page a { color:inherit;text-underline-offset:3px }`.
 5. **Colophon & Global Directory Footer (<footer.sidebar-footer> — `https://departmentofemotions.com/`)**:
-   - Landmark `<footer class="sidebar-footer">` anchoring `Department of Emotions` footer links (`Overview · Index · Archive · About · Contact`), copy *"02 A light, energetic feeling in the body."*, and `#6f7f74` structural dividers.
+   - Landmark `<footer class="sidebar-footer">` anchoring `Department of Emotions` footer links (`Overview · Index · Archive · About · Contact`), copy *"02 A light, energetic feeling in the body."*, and `#c2c2be` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Joy` · sticky/fixed elements: `0`
 - **Step 02** (`y=0px`, `8%`): Active landmark `Illustrious` · sticky/fixed elements: `0`
@@ -228,7 +227,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `html { background: #ffffff }`
 - **Interactive Accent / Highlight**: `#212c24` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#212c24` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#6f7f74` — grounded in `.explorer-page button:focus-vis... { border-color: #6f7f74 }`
+- **Structural Hairline Border**: `#c2c2be` — grounded in calibrated hairline divider step between `#f9f9f3` and `#000000`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×1656px` (full-page live capture (1656px), `1440px` standard desktop width).
@@ -253,19 +252,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `departmentofemotions-com` (`Department of Emotions`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.lab-switcher> — `departmentofemotions-com`)**:
    - DOM & Selectors: Landmark `<nav class="lab-switcher">` (`400x42px`) hosting `Department of Emotions` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wheel="feelings"`, `data-moving="true"`, `data-sector-index="0"`, `data-emotion="Anger"`), and stylesheet rule `.privacy-page { max-width:648px;margin-inline:auto;padding:64px 24px;color:212c24;font:1... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.lab-switcher> — `departmentofemotions-com`)` (`departmentofemotions-com`) adapts across `@media (max-width:600px)`, `@media (min-width:1101px),(orientation:landscape)`, `@media (min-width:1024px)and (max-width:1279px)`, `@media (min-width:1024px)and (max-width:1100px)and (orientation:...` with `cubic-bezier(.23,1,.32,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.lab-switcher> — departmentofemotions-com)** (`departmentofemotions-com`) adapts across `@media (max-width:600px)`, `@media (min-width:1101px),(orientation:landscape)`, `@media (min-width:1024px)and (max-width:1279px)`, `@media (min-width:1024px)and (max-width:1100px)and (orientation:...` with `cubic-bezier(.23,1,.32,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.wheel-workspace> — `Joy`)**:
    - DOM & Selectors: Landmark `<section class="wheel-workspace">` presenting display lead `Joy` and copy excerpt *"A bright sense of pleasure, connection, or delight in being alive"* over `#f9f9f3` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×872px` mobile) sets `#f9f9f3` background with `#000000` headline `Joy`.
 3. **Primary Showcase & Content Grid (<section.experience-section> — `How it may feel in the body`)**:
-   - DOM & Selectors: Landmark `<section class="experience-section">` rendering section `How it may feel in the body` with copy *"01 Warmth spreading through the chest."*, asset references (`favicon.ico`, `favicon-32.png`, `favicon.svg`, `apple-touch-icon.png`), and grid rule `.privacy-brand { display:inline-flex;align-items:center;gap:5px;font-weight:650;font-size... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.experience-section> — `How it may feel in the body`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1520px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `64px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="experience-section">` rendering section `How it may feel in the body` with copy *"01 Warmth spreading through the chest."*, asset references (`index-CVN-kS-e.css`, `WheelLab-aMek3aiD.css`, `department-of-emotions.svg`), and grid rule `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.experience-section> — How it may feel in the body)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1520px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `64px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.experience-section:nth(2)> — `Possible body language & behaviors`)**:
-   - DOM & Selectors: Landmark `<section class="experience-section">` framing `Possible body language & behaviors` and `Warmth spreading through the chest.` (*"Warmth spreading through the chest."*) with `#ffffff` surface cards, `#212c24` accents, and `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.experience-section:nth(2)> — `Possible body language & behaviors`)` uses `50%`, `1px`, `22px` radii, `#212c24` highlights, and assets (favicon.ico, favicon-32.png, favicon.svg).
+   - DOM & Selectors: Landmark `<section class="experience-section">` framing `Possible body language & behaviors` and `Warmth spreading through the chest.` (*"Warmth spreading through the chest."*) with `#ffffff` surface cards, `#212c24` accents, and `.privacy-page a { color:inherit;text-underline-offset:3px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.experience-section:nth(2)> — Possible body language & behaviors)** uses `50%`, `1px`, `22px` radii, `#212c24` highlights, and assets (index-CVN-kS-e.css, WheelLab-aMek3aiD.css, department-of-emotions.svg).
 5. **Colophon & Global Directory Footer (<footer.sidebar-footer> — `https://departmentofemotions.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="sidebar-footer">` anchoring `Department of Emotions` footer links (`Overview · Index · Archive · About · Contact`), copy *"02 A light, energetic feeling in the body."*, and `#6f7f74` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sidebar-footer> — `https://departmentofemotions.com/`)` aligns to `1520px` (non-`@media` desktop container stylesheet rule) with `64px` lateral canvas padding with `12px` grid gap and attributes (data-wheel="feelings", data-moving="true", data-sector-index="0").
+   - DOM & Selectors: Landmark `<footer class="sidebar-footer">` anchoring `Department of Emotions` footer links (`Overview · Index · Archive · About · Contact`), copy *"02 A light, energetic feeling in the body."*, and `#c2c2be` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sidebar-footer> — https://departmentofemotions.com/)** aligns to `1520px` (non-`@media` desktop container stylesheet rule) with `64px` lateral canvas padding with `12px` grid gap and attributes (data-wheel="feelings", data-moving="true", data-sector-index="0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A bright sense of pleasure, connection, or delight in being alive."*
@@ -277,19 +276,20 @@ Scaffold `departmentofemotions-com` (`Department of Emotions`) with these exact 
 - **Primary Easing Functions**: `cubic-bezier(.23,1,.32,1)`
 - **Extracted Stylesheet Rules (`departmentofemotions-com`)**:
 - `.privacy-page { max-width:648px;margin-inline:auto;padding:64px 24px;color:212c24;font:1... }`
-- `.privacy-brand { display:inline-flex;align-items:center;gap:5px;font-weight:650;font-size... }`
 - `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`
-- `.privacy-page h2 { margin-top:32px;font-size:11px;letter-spacing:1.4px;text-transform:upper... }`
 - `.privacy-page a { color:inherit;text-underline-offset:3px }`
+- `html { background:fff;scrollbar-gutter:stable }`
+- `body { margin:0;min-height:100vh;-webkit-font-smoothing:antialiased }`
 - **Per-Selector Transition Rules**:
 - **Selector `.explorer-sector`**: `transition: opacity var(--wheel-fade-duration, .18s) ease-out` extracted from `departmentofemotions-com` stylesheet.
 - **Selector `.wheel-strokes`**: `transition: opacity var(--wheel-fade-duration, .18s) ease-out` extracted from `departmentofemotions-com` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none!important` extracted from `departmentofemotions-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<nav.lab-switcher>` and `<section.experience-section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.wheel-workspace>` and `<section.experience-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 2 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Joy (0%) -> Illustrious (8%).
+- **Dynamic Hero Entry Choreography (`departmentofemotions-com`)**: Orchestrate `<section.wheel-workspace>` (`Joy`, `42.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`departmentofemotions-com`)**: Implement `wheel` progression up to `900px` across `2` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`departmentofemotions-com`)**: Joy (0%) -> Illustrious (8%).
+- **Hover & State Micro-Physics (`departmentofemotions-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.wheel-workspace>` and `<section.experience-section>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `departmentofemotions-com`.

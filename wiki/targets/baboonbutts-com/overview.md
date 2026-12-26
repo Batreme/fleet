@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: baboonbutts-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://baboonbutts.com/"
 final_url: "https://baboonbutts.com/"
 status: analyzed

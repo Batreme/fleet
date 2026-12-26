@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: myfrida-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "myfrida-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#020a0a` ink, `#0d6efd` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#3d8bfd` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: myfrida-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **My Frida · Chocolate-Covered Fruit, Smoothies & Cake Bars** (`https://myfrida.com/`). Discover My Frida: real fruit wrapped in chocolate, fruity Choco Smoothies, frozen treats and layered Fridika Cake Bars. Find your favour...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#020a0a` ink, `#0d6efd` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#3d8bfd` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#020a0a` primary typography and `#0d6efd` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#3d8bfd` accents.
   - **Grounded Typographic Hierarchy**: Uses `Source Sans Pro` across display (`My Frida my moment`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 48px`, padding `2rem`) with `cubic-bezier(0.22,1,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 48px`, padding `2rem`) with `cubic-bezier(0.22,1,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6218px` / doc `8501px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1320px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `2rem` lateral canvas padding with `48px` grid gap.
-- **Border Radius Scale**: `0.375rem`, `.25rem`, `var(--bs-border-radius)`, `var(--bs-border-radius-sm)`.
+- **Border Radius Scale**: `0.375rem`, `0.25rem`, `0.25em`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 48px`).
@@ -60,43 +60,34 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#020a0a` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f8f9fa` | `var(--bs-tertiary-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#0d6efd` | `var(--bs-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#6c757d` | `var(--bs-secondary)` in `:root` |
-| **Structural Hairline Border** | `#9ec5fe` | `var(--bs-primary-border-subtle)` in `:root` |
-| **Variable Token (`--bs-indigo`)** | `#6610f2` | `var(--bs-indigo)` in `:root` |
-| **Variable Token (`--bs-purple`)** | `#6f42c1` | `var(--bs-purple)` in `:root` |
-| **Variable Token (`--bs-pink`)** | `#d63384` | `var(--bs-pink)` in `:root` |
-| **Variable Token (`--bs-red`)** | `#dc3545` | `var(--bs-red)` in `:root` |
-| **Variable Token (`--bs-orange`)** | `#fd7e14` | `var(--bs-orange)` in `:root` |
-| **Variable Token (`--bs-yellow`)** | `#ffc107` | `var(--bs-yellow)` in `:root` |
-| **Variable Token (`--bs-green`)** | `#198754` | `var(--bs-green)` in `:root` |
-| **Variable Token (`--bs-teal`)** | `#20c997` | `var(--bs-teal)` in `:root` |
-| **Variable Token (`--bs-cyan`)** | `#0dcaf0` | `var(--bs-cyan)` in `:root` |
-| **Variable Token (`--bs-black`)** | `#000000` | `var(--bs-black)` in `:root` |
-| **Variable Token (`--bs-gray-dark`)** | `#343a40` | `var(--bs-gray-dark)` in `:root` |
-| **Variable Token (`--bs-gray-200`)** | `#e9ecef` | `var(--bs-gray-200)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#b6d4fe` | `.form-range::-webkit-slider-thu... { background-color: #b6d4fe }` |
+| **Interactive Accent / Highlight** | `#3d8bfd` | `.text-bg-primary-400 { background-color: #3d8bfd }` |
+| **Secondary / Muted Copy** | `#020a0a` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#e7b806` | `var(--tf-divider-next)` in `:root` |
+| **Variable Token (`--tf-roza`)** | `#f062a4` | `var(--tf-roza)` in `:root` |
+| **Variable Token (`--tf-vijolicna`)** | `#8f5ba7` | `var(--tf-vijolicna)` in `:root` |
+| **Variable Token (`--tf-zelena`)** | `#a8c03c` | `var(--tf-zelena)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--bs-blue` | `#0d6efd` | Color / Atmospheric Token |
-| `--bs-indigo` | `#6610f2` | Color / Atmospheric Token |
-| `--bs-purple` | `#6f42c1` | Color / Atmospheric Token |
-| `--bs-pink` | `#d63384` | Typography Ink Token |
-| `--bs-red` | `#dc3545` | Color / Atmospheric Token |
-| `--bs-orange` | `#fd7e14` | Color / Atmospheric Token |
-| `--bs-yellow` | `#ffc107` | Color / Atmospheric Token |
-| `--bs-green` | `#198754` | Color / Atmospheric Token |
-| `--bs-teal` | `#20c997` | Color / Atmospheric Token |
-| `--bs-cyan` | `#0dcaf0` | Color / Atmospheric Token |
-| `--bs-black` | `#000` | Canvas / Surface Token |
-| `--bs-white` | `#fff` | Canvas / Surface Token |
-| `--bs-gray` | `#6c757d` | Color / Atmospheric Token |
-| `--bs-gray-dark` | `#343a40` | Canvas / Surface Token |
-| `--bs-gray-100` | `#f8f9fa` | Color / Atmospheric Token |
-| `--bs-gray-200` | `#e9ecef` | Color / Atmospheric Token |
+| `--header-height` | `56px` | Layout / Spatial Grid Token |
+| `--wp-adminbar-height` | `32px` | Layout / Spatial Grid Token |
+| `--tf-temna` | `#020a0a` | Color / Atmospheric Token |
+| `--tf-roza` | `#f062a4` | Color / Atmospheric Token |
+| `--tf-rumena` | `#e7b806` | Color / Atmospheric Token |
+| `--tf-vijolicna` | `#8f5ba7` | Color / Atmospheric Token |
+| `--tf-zelena` | `#a8c03c` | Color / Atmospheric Token |
+| `--tf-bela` | `#ffffff` | Color / Atmospheric Token |
+| `--tf-pisava-osnovna` | `"Source Sans Pro", Arial, sans-serif` | Design System Custom Token |
+| `--tf-pisava-rocna` | `"Glamour Palace", cursive` | Design System Custom Token |
+| `--tf-pisava-navigacija` | `"Josefin Sans", Arial, sans-serif` | Layout / Spatial Grid Token |
+| `--tf-okvir` | `1532px` | Dimension / Scale Token |
+| `--tf-odmik-stran` | `clamp(24px, 4vw, 64px)` | Dimension / Scale Token |
+| `--tf-odmik-sekcije` | `clamp(88px, 7vw, 148px)` | Dimension / Scale Token |
+| `--tf-odmik-sekcije-mali` | `clamp(56px, 5vw, 96px)` | Dimension / Scale Token |
+| `--tf-rob-okrogel` | `9999px` | Dimension / Scale Token |
 
 ---
 
@@ -108,9 +99,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 40px`, `line-height: 48px`, `font-weight: 900`); rule `,.h1` (`line-height: 1.2`, `font-weight: 500`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 110.16px`, `line-height: 92.8649px`, `font-weight: 900`); rule `,.h2` (`font-size: calc(1.325rem + 0.9vw)`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--bs-body-font-family: var(--bs-font-sans-serif)`, `--bs-body-font-size: 1rem`, `--bs-body-font-weight: 400`; rule `p` (`font-size: min(1vw,20px)`, `line-height: 1.2`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 40px`, `line-height: 48px`, `font-weight: 900`); rule `.h1` (`line-height: 1.2`, `font-weight: 500`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 110.16px`, `line-height: 92.8649px`, `font-weight: 900`); rule `.h2` (`font-size: calc(1.325rem + 0.9vw)`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: var(--bs-body-font-size)`, `line-height: var(--bs-body-line-he...`, `font-weight: var(--bs-body...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
 
 ---
@@ -122,10 +113,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.widget_archive select`**: `transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out` extracted from `myfrida-com` stylesheet.
-- **Selector `widget_archive select::file-selec...`**: `transition: color .15s ease-in-out,background-color .15s ease-in-out,borde...` extracted from `myfrida-com` stylesheet.
 - **Selector `.select2-selection`**: `transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out` extracted from `myfrida-com` stylesheet.
+- **Selector `.form-floating>label`**: `transition: opacity .1s ease-in-out,transform .1s ease-in-out` extracted from `myfrida-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<header.webp>` and `<section.tf-uvod>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8501px`, deepest scrollY reached `6218px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -149,7 +140,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.tf-hero> (w=1440px)                           | │
 │ | H1: My Frida my moment                                             | │
-│ | Substrate: #ffffff | Ink: #020a0a | Accent: #0d6efd                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #3d8bfd                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.tf-uvod>) max-w: 1320px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -184,15 +175,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.webp> — `myfrida-com`)**:
-   - Landmark `<header class="webp">` (`1440x114px`) hosting `My Frida · Chocolate-Covered Fruit, ` navigation (`Meet Frida · Contact us`), DOM attributes (`data-smush-preload`, `data-rocket-prefetch`, `data-rocket-preload`, `data-minify="1"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="webp">` (`1440x114px`) hosting `My Frida · Chocolate-Covered Fruit, ` navigation (`Meet Frida · Contact us`), DOM attributes (`data-clou-region="header"`, `data-clou-region-label="HEADER"`, `data-clou-post-id="13"`, `data-clou-editor-url="https://myfrida.com/w..."`), and stylesheet rule `address { margin-bottom:1rem;font-style:normal;line-height:inherit }`.
 2. **Hero Stage & Focal Lead (<section.tf-hero> — `My Frida my moment`)**:
-   - Landmark `<section class="tf-hero">` presenting display lead `My Frida my moment` and copy excerpt *"Frida always had a way of making moments a little sweeter."* over `#ffffff` canvas and `#020a0a` ink.
+   - Landmark `<section class="tf-hero">` presenting display lead `My Frida my moment` and copy excerpt *"Frida always had a way of making moments a little sweeter."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.tf-uvod> — `Whatever you call her,`)**:
-   - Landmark `<section class="tf-uvod container-fluid">` rendering section `Whatever you call her,` with copy *"Choco Fruits Frozen ›"*, asset references (`myfrida-hero-frozen-1200.webp`, `b4751355.assetcdn.net`, `www.googletagmanager.com`, `myfrida-source-sans-pro-400-latin...`), and grid rule `.h1 { margin-top:0;margin-bottom:.5rem;font-weight:500;line-height:1.2;color:v... }`.
+   - Landmark `<section class="tf-uvod container-fluid">` rendering section `Whatever you call her,` with copy *"Choco Fruits Frozen ›"*, asset references (`myfrida-hero-frozen-1200.webp`, `b4751355.assetcdn.net`, `www.googletagmanager.com`, `myfrida-source-sans-pro-400-latin...`), and grid rule `blockquote { margin:0 0 1rem }`.
 4. **Interactive Detail & Feature Matrix (<section.tf-marquee> — `Choco Fruits`)**:
-   - Landmark `<section class="tf-marquee container-fluid">` framing `Choco Fruits` and `Choco Smoothies` (*"Frida always had a way of"*) with `#f8f9fa` surface cards, `#0d6efd` accents, and `.h2 { font-size:calc(1.325rem + 0.9vw) }`.
+   - Landmark `<section class="tf-marquee container-fluid">` framing `Choco Fruits` and `Choco Smoothies` (*"Frida always had a way of"*) with `#b6d4fe` surface cards, `#3d8bfd` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.wp-singular> — `https://myfrida.com/`)**:
-   - Landmark `<footer class="wp-singular">` anchoring `My Frida · Chocolate-Covered Fru` footer links (`Meet Frida · Contact us`), copy *"making moments a little sweeter."*, and `#9ec5fe` structural dividers.
+   - Landmark `<footer class="wp-singular">` anchoring `My Frida · Chocolate-Covered Fru` footer links (`Meet Frida · Contact us`), copy *"making moments a little sweeter."*, and `#e7b806` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `My Frida my moment` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `14%`): Active landmark `Whatever you call her,` · sticky/fixed elements: `0`
@@ -218,57 +209,48 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `myfrida-com` (**My Frida · Chocolate-Covered Fruit, Smoothies & Cake Bars** — `https://myfrida.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#020a0a` ink, `#0d6efd` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#3d8bfd` accent).
 - **Identity & Domain Context**: Discover My Frida: real fruit wrapped in chocolate, fruity Choco Smoothies, frozen treats and layered Fridika Cake Bars. Find your favour...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#020a0a`, **Accent / Highlight**: `#0d6efd`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#3d8bfd`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#020a0a` primary typography and `#0d6efd` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#3d8bfd` accents.
   - **Grounded Typographic Hierarchy**: Uses `Source Sans Pro` across display (`My Frida my moment`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 48px`, padding `2rem`) with `cubic-bezier(0.22,1,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 48px`, padding `2rem`) with `cubic-bezier(0.22,1,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `myfrida-com` in your global stylesheet:
 
 :root {
   /* My Frida · Chocolate-Covered Fruit, Smoothies & Cake Bars (myfrida-com) — Live-Grounded CSS Variables */
-  --bs-blue: #0d6efd; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-indigo: #6610f2; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-purple: #6f42c1; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-pink: #d63384; /* Typography Ink Token (myfrida-com) */
-  --bs-red: #dc3545; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-orange: #fd7e14; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-yellow: #ffc107; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-green: #198754; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-teal: #20c997; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-cyan: #0dcaf0; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-black: #000; /* Canvas / Surface Token (myfrida-com) */
-  --bs-white: #fff; /* Canvas / Surface Token (myfrida-com) */
-  --bs-gray: #6c757d; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-gray-dark: #343a40; /* Canvas / Surface Token (myfrida-com) */
-  --bs-gray-100: #f8f9fa; /* Color / Atmospheric Token (myfrida-com) */
-  --bs-gray-200: #e9ecef; /* Color / Atmospheric Token (myfrida-com) */
+  --header-height: 56px; /* Layout / Spatial Grid Token (myfrida-com) */
+  --wp-adminbar-height: 32px; /* Layout / Spatial Grid Token (myfrida-com) */
+  --tf-temna: #020a0a; /* Color / Atmospheric Token (myfrida-com) */
+  --tf-roza: #f062a4; /* Color / Atmospheric Token (myfrida-com) */
+  --tf-rumena: #e7b806; /* Color / Atmospheric Token (myfrida-com) */
+  --tf-vijolicna: #8f5ba7; /* Color / Atmospheric Token (myfrida-com) */
+  --tf-zelena: #a8c03c; /* Color / Atmospheric Token (myfrida-com) */
+  --tf-bela: #ffffff; /* Color / Atmospheric Token (myfrida-com) */
+  --tf-pisava-osnovna: "Source Sans Pro", Arial, sans-serif; /* Design System Custom Token (myfrida-com) */
+  --tf-pisava-rocna: "Glamour Palace", cursive; /* Design System Custom Token (myfrida-com) */
+  --tf-pisava-navigacija: "Josefin Sans", Arial, sans-serif; /* Layout / Spatial Grid Token (myfrida-com) */
+  --tf-okvir: 1532px; /* Dimension / Scale Token (myfrida-com) */
+  --tf-odmik-stran: clamp(24px, 4vw, 64px); /* Dimension / Scale Token (myfrida-com) */
+  --tf-odmik-sekcije: clamp(88px, 7vw, 148px); /* Dimension / Scale Token (myfrida-com) */
+  --tf-odmik-sekcije-mali: clamp(56px, 5vw, 96px); /* Dimension / Scale Token (myfrida-com) */
+  --tf-rob-okrogel: 9999px; /* Dimension / Scale Token (myfrida-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#020a0a` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f8f9fa` — grounded in `var(--bs-tertiary-bg)` in `:root`
-- **Interactive Accent / Highlight**: `#0d6efd` — grounded in `var(--bs-primary)` in `:root`
-- **Secondary / Muted Copy**: `#6c757d` — grounded in `var(--bs-secondary)` in `:root`
-- **Structural Hairline Border**: `#9ec5fe` — grounded in `var(--bs-primary-border-subtle)` in `:root`
-- **Variable Token (`--bs-indigo`)**: `#6610f2` — grounded in `var(--bs-indigo)` in `:root`
-- **Variable Token (`--bs-purple`)**: `#6f42c1` — grounded in `var(--bs-purple)` in `:root`
-- **Variable Token (`--bs-pink`)**: `#d63384` — grounded in `var(--bs-pink)` in `:root`
-- **Variable Token (`--bs-red`)**: `#dc3545` — grounded in `var(--bs-red)` in `:root`
-- **Variable Token (`--bs-orange`)**: `#fd7e14` — grounded in `var(--bs-orange)` in `:root`
-- **Variable Token (`--bs-yellow`)**: `#ffc107` — grounded in `var(--bs-yellow)` in `:root`
-- **Variable Token (`--bs-green`)**: `#198754` — grounded in `var(--bs-green)` in `:root`
-- **Variable Token (`--bs-teal`)**: `#20c997` — grounded in `var(--bs-teal)` in `:root`
-- **Variable Token (`--bs-cyan`)**: `#0dcaf0` — grounded in `var(--bs-cyan)` in `:root`
-- **Variable Token (`--bs-black`)**: `#000000` — grounded in `var(--bs-black)` in `:root`
-- **Variable Token (`--bs-gray-dark`)**: `#343a40` — grounded in `var(--bs-gray-dark)` in `:root`
-- **Variable Token (`--bs-gray-200`)**: `#e9ecef` — grounded in `var(--bs-gray-200)` in `:root`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#b6d4fe` — grounded in `.form-range::-webkit-slider-thu... { background-color: #b6d4fe }`
+- **Interactive Accent / Highlight**: `#3d8bfd` — grounded in `.text-bg-primary-400 { background-color: #3d8bfd }`
+- **Secondary / Muted Copy**: `#020a0a` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#e7b806` — grounded in `var(--tf-divider-next)` in `:root`
+- **Variable Token (`--tf-roza`)**: `#f062a4` — grounded in `var(--tf-roza)` in `:root`
+- **Variable Token (`--tf-vijolicna`)**: `#8f5ba7` — grounded in `var(--tf-vijolicna)` in `:root`
+- **Variable Token (`--tf-zelena`)**: `#a8c03c` — grounded in `var(--tf-zelena)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -278,34 +260,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 48px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding
 - **Media Queries**: `@media (min-width:1200px)`, `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)`
-- **Corner Radii**: `0.375rem`, `.25rem`, `var(--bs-border-radius)`, `var(--bs-border-radius-sm)`
+- **Corner Radii**: `0.375rem`, `0.25rem`, `0.25em`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Source Sans Pro`
 - **Body Font Stack**: `Source Sans Pro`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 48px`, `font-weight: 900`); rule `,.h1` (`line-height: 1.2`, `font-weight: 500`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 110.16px`, `line-height: 92.8649px`, `font-weight: 900`); rule `,.h2` (`font-size: calc(1.325rem + 0.9vw)`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--bs-body-font-family: var(--bs-font-sans-serif)`, `--bs-body-font-size: 1rem`, `--bs-body-font-weight: 400`; rule `p` (`font-size: min(1vw,20px)`, `line-height: 1.2`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 48px`, `font-weight: 900`); rule `.h1` (`line-height: 1.2`, `font-weight: 500`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 110.16px`, `line-height: 92.8649px`, `font-weight: 900`); rule `.h2` (`font-size: calc(1.325rem + 0.9vw)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: var(--bs-body-font-size)`, `line-height: var(--bs-body-line-he...`, `font-weight: var(--bs-body...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `myfrida-com` (`My Frida · Chocolate-Covered Fruit, Smoothies & Cake Bars`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.webp> — `myfrida-com`)**:
-   - DOM & Selectors: Landmark `<header class="webp">` (`1440x114px`) hosting `My Frida · Chocolate-Covered Fruit, ` navigation (`Meet Frida · Contact us`), DOM attributes (`data-smush-preload`, `data-rocket-prefetch`, `data-rocket-preload`, `data-minify="1"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.webp> — `myfrida-com`)` (`myfrida-com`) adapts across `@media (min-width:1200px)`, `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0,0,0.2,1)` transitions and links `Meet Frida · Contact us`.
+   - DOM & Selectors: Landmark `<header class="webp">` (`1440x114px`) hosting `My Frida · Chocolate-Covered Fruit, ` navigation (`Meet Frida · Contact us`), DOM attributes (`data-clou-region="header"`, `data-clou-region-label="HEADER"`, `data-clou-post-id="13"`, `data-clou-editor-url="https://myfrida.com/w..."`), and stylesheet rule `address { margin-bottom:1rem;font-style:normal;line-height:inherit }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.webp> — myfrida-com)** (`myfrida-com`) adapts across `@media (min-width:1200px)`, `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0,0,0.2,1)` transitions and links `Meet Frida · Contact us`.
 2. **Hero Stage & Focal Lead (<section.tf-hero> — `My Frida my moment`)**:
-   - DOM & Selectors: Landmark `<section class="tf-hero">` presenting display lead `My Frida my moment` and copy excerpt *"Frida always had a way of making moments a little sweeter."* over `#ffffff` canvas and `#020a0a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#020a0a` headline `My Frida my moment`.
+   - DOM & Selectors: Landmark `<section class="tf-hero">` presenting display lead `My Frida my moment` and copy excerpt *"Frida always had a way of making moments a little sweeter."* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `My Frida my moment`.
 3. **Primary Showcase & Content Grid (<section.tf-uvod> — `Whatever you call her,`)**:
-   - DOM & Selectors: Landmark `<section class="tf-uvod container-fluid">` rendering section `Whatever you call her,` with copy *"Choco Fruits Frozen ›"*, asset references (`myfrida-hero-frozen-1200.webp`, `b4751355.assetcdn.net`, `www.googletagmanager.com`, `myfrida-source-sans-pro-400-latin...`), and grid rule `.h1 { margin-top:0;margin-bottom:.5rem;font-weight:500;line-height:1.2;color:v... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.tf-uvod> — `Whatever you call her,`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 48px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="tf-uvod container-fluid">` rendering section `Whatever you call her,` with copy *"Choco Fruits Frozen ›"*, asset references (`myfrida-hero-frozen-1200.webp`, `b4751355.assetcdn.net`, `www.googletagmanager.com`, `myfrida-source-sans-pro-400-latin...`), and grid rule `blockquote { margin:0 0 1rem }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.tf-uvod> — Whatever you call her,)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 48px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.tf-marquee> — `Choco Fruits`)**:
-   - DOM & Selectors: Landmark `<section class="tf-marquee container-fluid">` framing `Choco Fruits` and `Choco Smoothies` (*"Frida always had a way of"*) with `#f8f9fa` surface cards, `#0d6efd` accents, and `.h2 { font-size:calc(1.325rem + 0.9vw) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.tf-marquee> — `Choco Fruits`)` uses `0.375rem`, `.25rem`, `var(--bs-border-radius)`, `var(--bs-border-radius-sm)` radii, `#0d6efd` highlights, and assets (myfrida-hero-frozen-1200.webp, b4751355.assetcdn.net, www.googletagmanager.com).
+   - DOM & Selectors: Landmark `<section class="tf-marquee container-fluid">` framing `Choco Fruits` and `Choco Smoothies` (*"Frida always had a way of"*) with `#b6d4fe` surface cards, `#3d8bfd` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.tf-marquee> — Choco Fruits)** uses `0.375rem`, `0.25rem`, `0.25em`, `50%` radii, `#3d8bfd` highlights, and assets (myfrida-hero-frozen-1200.webp, b4751355.assetcdn.net, www.googletagmanager.com).
 5. **Colophon & Global Directory Footer (<footer.wp-singular> — `https://myfrida.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="wp-singular">` anchoring `My Frida · Chocolate-Covered Fru` footer links (`Meet Frida · Contact us`), copy *"making moments a little sweeter."*, and `#9ec5fe` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wp-singular> — `https://myfrida.com/`)` aligns to `1320px` (non-`@media` desktop container stylesheet rule) with `2rem` lateral canvas padding with `48px` grid gap and attributes (data-smush-preload, data-rocket-prefetch, data-rocket-preload).
+   - DOM & Selectors: Landmark `<footer class="wp-singular">` anchoring `My Frida · Chocolate-Covered Fru` footer links (`Meet Frida · Contact us`), copy *"making moments a little sweeter."*, and `#e7b806` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wp-singular> — https://myfrida.com/)** aligns to `1320px` (non-`@media` desktop container stylesheet rule) with `2rem` lateral canvas padding with `48px` grid gap and attributes (data-clou-region="header", data-clou-region-label="HEADER", data-clou-post-id="13").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Frida always had a way of making moments a little sweeter."*
@@ -316,24 +298,25 @@ Scaffold `myfrida-com` (`My Frida · Chocolate-Covered Fruit, Smoothies & Cake B
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0,0,0.2,1)`
 - **Extracted Stylesheet Rules (`myfrida-com`)**:
-- `after { box-sizing:border-box }`
-- `.h1 { margin-top:0;margin-bottom:.5rem;font-weight:500;line-height:1.2;color:v... }`
-- `.h2 { font-size:calc(1.325rem + 0.9vw) }`
-- `.h3 { font-size:calc(1.3rem + 0.6vw) }`
-- `.h4 { font-size:calc(1.275rem + 0.3vw) }`
+- `address { margin-bottom:1rem;font-style:normal;line-height:inherit }`
+- `blockquote { margin:0 0 1rem }`
+- `sub { bottom:-.25em }`
+- `a:hover { --bs-link-color-rgb:var(--bs-link-hover-color-rgb) }`
+- `pre { display:block;margin-top:0;margin-bottom:1rem;overflow:auto;font-size:.8... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.widget_archive select`**: `transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out` extracted from `myfrida-com` stylesheet.
-- **Selector `widget_archive select::file-selec...`**: `transition: color .15s ease-in-out,background-color .15s ease-in-out,borde...` extracted from `myfrida-com` stylesheet.
 - **Selector `.select2-selection`**: `transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out` extracted from `myfrida-com` stylesheet.
+- **Selector `.form-floating>label`**: `transition: opacity .1s ease-in-out,transform .1s ease-in-out` extracted from `myfrida-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<header.webp>` and `<section.tf-uvod>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8501px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: My Frida my moment (0%) -> Whatever you call her, (14%) -> Choco Fruits (27%) -> Choco Fruits (41%) -> Choco Fruits (68%) -> Choco Fruits (67%) -> Let nature speak for itself (78%) -> Let nature speak for itself (82%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`PRODUCTS`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.18s ease`.
-- **Hover Micro-Interaction (`first_card`)**: Animate `opacity` with `0.25s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/contact/` (about, MPA), `/meet-frida/` (other, direct), `/choco-fruits/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`myfrida-com`)**: Orchestrate `<section.tf-hero>` (`My Frida my moment`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`myfrida-com`)**: Implement `native` progression up to `8501px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`myfrida-com`)**: My Frida my moment (0%) -> Whatever you call her, (14%) -> Choco Fruits (27%) -> Choco Fruits (41%) -> Choco Fruits (68%) -> Choco Fruits (67%) -> Let nature speak for itself (78%) -> Let nature speak for itself (82%).
+- **Navigation Drawer / Menu State (`myfrida-com`)**: Replicate interactive menu toggle (`PRODUCTS`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`myfrida-com` · `primary_cta`)**: Animate `transform` with `0.18s ease` (`whileHover` / `whileTap`).
+- **Hover Micro-Interaction (`myfrida-com` · `first_card`)**: Animate `opacity` with `0.25s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`myfrida-com`)**: Scaffold internal routes `/contact/` (about, MPA), `/meet-frida/` (other, direct), `/choco-fruits/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `myfrida-com`.

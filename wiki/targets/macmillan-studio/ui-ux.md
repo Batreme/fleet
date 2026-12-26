@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: macmillan-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `HelveticaNowDisplayMedium`
 - **Body Font Stack**: `HelveticaNowDisplayBold`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 52px`, `line-height: 1.08`, `font-weight: 700`)
 - **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 52px`, `line-height: 56px`, `font-weight: 700`, `letter-spacing: -0.875px`)
 - **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`); rule `p` (`font-size: max(4vw,1.5rem)`, `line-height: max(4.8vw,1.8rem)`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`)
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#808080` | `.home__services__service__conte... { background-color: grey }` (`#808080`) |
-| **Interactive Accent / Highlight** | `#808080` | `home__projects__buttons__button... { color: grey }` (`#808080`) |
-| **Secondary / Muted Copy** | `#808080` | `ome__projects__project__collabo... { color: grey }` (`#808080`) |
-| **Structural Hairline Border** | `#ffff00` | `.home__projects__videos video { border: #ffff00 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#808080` | `.home__projects__project__colla... { color: grey }` (`#808080`) |
+| **Secondary / Muted Copy** | `#808080` | `.home__projects__project__colla... { color: grey }` (`#808080`) |
+| **Structural Hairline Border** | `#000000` | `.accordion { border-bottom: #000000 }` |
 | **Variable Token (`--lime`)** | `#bdff00` | `var(--lime)` in `:root` |
 | **Variable Token (`--light-grey`)** | `#d3d6da` | `var(--light-grey)` in `:root` |
 | **Variable Token (`--dark-grey`)** | `#818388` | `var(--dark-grey)` in `:root` |
@@ -74,8 +74,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.home__hero> — `MacMillan Studio—Independent Devel`)**:
    - Landmark `<section class="home__hero">` presenting display lead `MacMillan Studio—Independent Development Studio l...` and copy excerpt *"Independent Tech Lead—Developer"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home__hero:nth(2)> — `Joining your team as a freelancer `)**:
-   - Landmark `<section class="home__hero">` rendering section `Joining your team as a freelancer or taking on th...` with copy *"Over a decade of experience implementing fully custom, high-quali"*, asset references (`entry.CkIT_B6y.css`, `default.Kg7iOwm3.css`, `Pause.BHNIHZ0n.css`, `_slug_.DfTMbnN4.css`), and grid rule `.accordion--first { border-top:.2rem solid 000 }`.
+   - Landmark `<section class="home__hero">` rendering section `Joining your team as a freelancer or taking on th...` with copy *"Over a decade of experience implementing fully custom, high-quali"*, asset references (`entry.CkIT_B6y.css`, `default.Kg7iOwm3.css`, `Pause.BHNIHZ0n.css`, `_slug_.DfTMbnN4.css`), and grid rule `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`.
 4. **Interactive Detail & Feature Matrix (<section.home__hero:nth(3)> — `Installations`)**:
-   - Landmark `<section class="home__hero">` framing `Installations` and `Site Maintainance` (*"Joining your team as a freelancer or taking on the project indepe"*) with `#808080` surface cards, `#808080` accents, and `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`.
+   - Landmark `<section class="home__hero">` framing `Installations` and `Site Maintainance` (*"Joining your team as a freelancer or taking on the project indepe"*) with `#f2f2f2` surface cards, `#808080` accents, and `.accordion__title__content { align-items:center;display:flex }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://macmillan.studio`)**:
-   - Landmark `<footer class="footer">` anchoring `Christian MacMillan · Independen` footer links (`Projects, · Services, · About`), copy *"From large-scale websites to creative campaign landing pages"*, and `#ffff00` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Christian MacMillan · Independen` footer links (`Projects, · Services, · About`), copy *"From large-scale websites to creative campaign landing pages"*, and `#000000` structural dividers.

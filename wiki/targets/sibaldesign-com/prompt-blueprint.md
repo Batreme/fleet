@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sibaldesign-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "sibaldesign-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080c15` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Jeff Sibal — Visual & Digital Designer · SIBALDESIGN** (`https://sibaldesign.com/`). Jeff Sibal, visual and digital designer in Southern California. Twenty-plus years across web, UI/UX, email, video and photography. I desi...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#080c15` / `#5fe0ff`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080c15` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#eaf1ff` primary typography and `#5fe0ff` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Chakra Petch` across display (`A VISUAL & DIGITAL DESIGNER`) and body copy, paired with `JetBrains Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 34px`, padding `44px`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Grounded Typographic Hierarchy**: Uses `Chakra Petch` across display (`Jeff Sibal — Visual & Digital Design`) and body copy, paired with `JetBrains Mono` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 34px`, padding `44px`) with `cubic-bezier(.16,1,.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -63,13 +63,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080c15` / `#
 | **Primary Typography Ink** | `#eaf1ff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0d1320` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#5fe0ff` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#7f90b4` | live computed `footer` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#c3d0e8` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#232e45` | `var(--line)` in `:root` |
 | **Variable Token (`--ink-000`)** | `#04060b` | `var(--ink-000)` in `:root` |
 | **Variable Token (`--ink-300`)** | `#131b2b` | `var(--ink-300)` in `:root` |
 | **Variable Token (`--line-hi`)** | `#33415f` | `var(--line-hi)` in `:root` |
+| **Variable Token (`--dim`)** | `#7f90b4` | `var(--dim)` in `:root` |
 | **Variable Token (`--mid`)** | `#a3b4d4` | `var(--mid)` in `:root` |
-| **Variable Token (`--fg`)** | `#c3d0e8` | `var(--fg)` in `:root` |
 | **Variable Token (`--flash`)** | `#7ce9ff` | `var(--flash)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -118,8 +118,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080c15` / `#
 - **Selector `body:before`**: `transition: opacity 1.6s var(--ease) .1s` extracted from `sibaldesign-com` stylesheet.
 - **Selector `#streaks`**: `transition: opacity 1.6s var(--ease) .6s` extracted from `sibaldesign-com` stylesheet.
 - **Selector `.enter__rule`**: `transition: width .5s var(--ease),background .3s` extracted from `sibaldesign-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.sec>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.hz-on>` and `<section.boot:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `10853px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -133,20 +133,20 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080c15` / `#
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Jeff Sibal — Visual & Digital Designer · S │
 │ ====================================================================== │
-│ [ <header.nav> (1440x56px)            | PROFILE · PROJECTS · EXPERIE ] │
+│ [ <header.hz-on> (1440x56px)          | RESUME DOWNLOAD ↓            ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.hero> (w=1440px)                              | │
-│ | H1: A VISUAL & DIGITAL DESIGNER                                    | │
+│ | HERO STAGE: <section.boot> (w=1440px)                              | │
+│ | H1: Jeff Sibal — Visual & Digital Designer · SIBALDE               | │
 │ | Substrate: #080c15 | Ink: #eaf1ff | Accent: #5fe0ff                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.sec>) max-w: 1352px                        | │
+│ | SHOWCASE GRID (<section.boot:nth(2)>) max-w: 1352px                | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Video Testimonial Service    |  | Agency Project Board         | | │
+│ | | Featured Work & Interactive  |  | Technical Architecture & Nar | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.hz>) — Credit Union Campaign               | │
+│ | DETAIL MODULE (<article.panel>) — Global Directory & Co            | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.foot>       ) | https://sibaldesign.com/             │
+│ [ FOOTER (<footer.splash__mark) | https://sibaldesign.com/             │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -155,32 +155,32 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080c15` / `#
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 34px)       │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.nav>            ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.hz-on>          ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.hero>) — 390px Vertical Lead                  | │
-│ | H1: A VISUAL & DIGITAL DESIGNER                                    | │
+│ | HERO STAGE (<section.boot>) — 390px Vertical Lead                  | │
+│ | H1: Jeff Sibal — Visual & Digital Designer · SIBALDE               | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.sec>) — 1-Col Stack                       | │
-│ | [ Item 1: Video Testimonial Service                              ] | │
-│ | [ Item 2: Agency Project Board                                   ] | │
+│ | SHOWCASE STACK (<section.boot:nth(2)>) — 1-Col Stack               | │
+│ | [ Item 1: Featured Work & Interactive Showcase                   ] | │
+│ | [ Item 2: Technical Architecture & Narrative                     ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.hz>) — 1-Col (Credit Union Campa)           | │
+│ | DETAIL STACK (<article.panel>) — 1-Col (Global Directory &)        | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.foot>       ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.splash__mark) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.nav> — `sibaldesign-com`)**:
-   - Landmark `<header class="nav">` (`1440x56px`) hosting `Jeff Sibal — Visual & Digital Design` navigation (`PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`), DOM attributes (`data-boot="splash"`, `data-line`, `data-nav`, `data-text="A VISUAL &"`), and stylesheet rule `after { box-sizing:border-box }`.
-2. **Hero Stage & Focal Lead (<section.hero> — `A VISUAL & DIGITAL DESIGNER`)**:
-   - Landmark `<section class="hero">` presenting display lead `A VISUAL & DIGITAL DESIGNER` and copy excerpt *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"* over `#080c15` canvas and `#eaf1ff` ink.
-3. **Primary Showcase & Content Grid (<section.sec> — `Video Testimonial Service`)**:
-   - Landmark `<section class="sec">` rendering section `Video Testimonial Service` with copy *"« JEFF.OF.ALL.TRADES"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `fonts.googleapis.com`), and grid rule `body { height:100% }`.
-4. **Interactive Detail & Feature Matrix (<section.hz> — `Agency Project Board`)**:
-   - Landmark `<section class="sec hz">` framing `Agency Project Board` and `Credit Union Campaigns` (*"Twenty-plus years across web, UI/UX, email marketing, video and p"*) with `#0d1320` surface cards, `#5fe0ff` accents, and `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
-5. **Colophon & Global Directory Footer (<footer.foot> — `https://sibaldesign.com/`)**:
-   - Landmark `<footer class="foot">` anchoring `Jeff Sibal — Visual & Digital De` footer links (`PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`), copy *"SOUTHERN CALIFORNIA"*, and `#232e45` structural dividers.
+1. **Brand Header & Navigation Bar (<header.hz-on> — `sibaldesign-com`)**:
+   - Landmark `<header class="hz-on">` (`1440x56px`) hosting `Jeff Sibal — Visual & Digital Design` navigation (`RESUME DOWNLOAD ↓`), DOM attributes (`data-boot="splash"`, `data-line`, `data-text="A VISUAL &"`, `data-text="DIGITAL DESIGNER"`), and stylesheet rule `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
+2. **Hero Stage & Focal Lead (<section.boot> — `Jeff Sibal — Visual & Digital Desi`)**:
+   - Landmark `<section class="boot">` presenting display lead `Jeff Sibal — Visual & Digital Designer · SIBALDE` and copy excerpt *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"* over `#080c15` canvas and `#eaf1ff` ink.
+3. **Primary Showcase & Content Grid (<section.boot:nth(2)> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="boot">` rendering section `Featured Work & Interactive Showcase` with copy *"« JEFF.OF.ALL.TRADES"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `index-CD0HL1OQ.css`), and grid rule `.field { position:fixed;inset:0;z-index:0;pointer-events:none }`.
+4. **Interactive Detail & Feature Matrix (<article.panel> — `Technical Architecture & Narrative`)**:
+   - Landmark `<article class="panel band">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Twenty-plus years across web, UI/UX, email marketing, video and p"*) with `#0d1320` surface cards, `#5fe0ff` accents, and `.field__vignette { position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%... }`.
+5. **Colophon & Global Directory Footer (<footer.splash__mark> — `https://sibaldesign.com/`)**:
+   - Landmark `<footer class="splash__mark">` anchoring `Jeff Sibal — Visual & Digital De` footer links (`RESUME DOWNLOAD ↓`), copy *"SOUTHERN CALIFORNIA"*, and `#232e45` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `#splash` · sticky/fixed elements: `2`
 
@@ -199,8 +199,8 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Primary Substrate**: `#080c15` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#eaf1ff`, **Accent / Highlight**: `#5fe0ff`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080c15` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#eaf1ff` primary typography and `#5fe0ff` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Chakra Petch` across display (`A VISUAL & DIGITAL DESIGNER`) and body copy, paired with `JetBrains Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 34px`, padding `44px`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Grounded Typographic Hierarchy**: Uses `Chakra Petch` across display (`Jeff Sibal — Visual & Digital Design`) and body copy, paired with `JetBrains Mono` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 34px`, padding `44px`) with `cubic-bezier(.16,1,.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `sibaldesign-com` in your global stylesheet:
@@ -231,13 +231,13 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#eaf1ff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#0d1320` — grounded in live computed `a` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#5fe0ff` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#7f90b4` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#c3d0e8` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#232e45` — grounded in `var(--line)` in `:root`
 - **Variable Token (`--ink-000`)**: `#04060b` — grounded in `var(--ink-000)` in `:root`
 - **Variable Token (`--ink-300`)**: `#131b2b` — grounded in `var(--ink-300)` in `:root`
 - **Variable Token (`--line-hi`)**: `#33415f` — grounded in `var(--line-hi)` in `:root`
+- **Variable Token (`--dim`)**: `#7f90b4` — grounded in `var(--dim)` in `:root`
 - **Variable Token (`--mid`)**: `#a3b4d4` — grounded in `var(--mid)` in `:root`
-- **Variable Token (`--fg`)**: `#c3d0e8` — grounded in `var(--fg)` in `:root`
 - **Variable Token (`--flash`)**: `#7ce9ff` — grounded in `var(--flash)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -261,21 +261,21 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `sibaldesign-com` (`Jeff Sibal — Visual & Digital Designer · SIBALDESIGN`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.nav> — `sibaldesign-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1440x56px`) hosting `Jeff Sibal — Visual & Digital Design` navigation (`PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`), DOM attributes (`data-boot="splash"`, `data-line`, `data-nav`, `data-text="A VISUAL &"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `sibaldesign-com`)` (`sibaldesign-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:860px)`, `@media (max-width:560px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.5,.05,.25,1)` transitions and links `PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`.
-2. **Hero Stage & Focal Lead (<section.hero> — `A VISUAL & DIGITAL DESIGNER`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `A VISUAL & DIGITAL DESIGNER` and copy excerpt *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"* over `#080c15` canvas and `#eaf1ff` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#080c15` background with `#eaf1ff` headline `A VISUAL & DIGITAL DESIGNER`.
-3. **Primary Showcase & Content Grid (<section.sec> — `Video Testimonial Service`)**:
-   - DOM & Selectors: Landmark `<section class="sec">` rendering section `Video Testimonial Service` with copy *"« JEFF.OF.ALL.TRADES"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `fonts.googleapis.com`), and grid rule `body { height:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sec> — `Video Testimonial Service`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1352px`, `gap: 34px`) on desktop and Single-column vertical stack at `390px` viewport width with `44px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.hz> — `Agency Project Board`)**:
-   - DOM & Selectors: Landmark `<section class="sec hz">` framing `Agency Project Board` and `Credit Union Campaigns` (*"Twenty-plus years across web, UI/UX, email marketing, video and p"*) with `#0d1320` surface cards, `#5fe0ff` accents, and `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hz> — `Agency Project Board`)` uses `0px` (sharp unrounded corners) radii, `#5fe0ff` highlights, and assets (favicon.svg, favicon-32.png, apple-touch-icon.png).
-5. **Colophon & Global Directory Footer (<footer.foot> — `https://sibaldesign.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="foot">` anchoring `Jeff Sibal — Visual & Digital De` footer links (`PROFILE · PROJECTS · EXPERIENCE · PHOTOS · EQUIPMENT`), copy *"SOUTHERN CALIFORNIA"*, and `#232e45` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://sibaldesign.com/`)` aligns to `1352px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `44px` lateral canvas padding with `34px` grid gap and attributes (data-boot="splash", data-line, data-nav).
+1. **Brand Header & Navigation Bar (<header.hz-on> — `sibaldesign-com`)**:
+   - DOM & Selectors: Landmark `<header class="hz-on">` (`1440x56px`) hosting `Jeff Sibal — Visual & Digital Design` navigation (`RESUME DOWNLOAD ↓`), DOM attributes (`data-boot="splash"`, `data-line`, `data-text="A VISUAL &"`, `data-text="DIGITAL DESIGNER"`), and stylesheet rule `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hz-on> — sibaldesign-com)** (`sibaldesign-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:860px)`, `@media (max-width:560px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.5,.05,.25,1)` transitions and links `RESUME DOWNLOAD ↓`.
+2. **Hero Stage & Focal Lead (<section.boot> — `Jeff Sibal — Visual & Digital Desi`)**:
+   - DOM & Selectors: Landmark `<section class="boot">` presenting display lead `Jeff Sibal — Visual & Digital Designer · SIBALDE` and copy excerpt *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"* over `#080c15` canvas and `#eaf1ff` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#080c15` background with `#eaf1ff` headline `Jeff Sibal — Visual & Digital Designer · SIBALDE`.
+3. **Primary Showcase & Content Grid (<section.boot:nth(2)> — `Featured Work & Interactive Showca`)**:
+   - DOM & Selectors: Landmark `<section class="boot">` rendering section `Featured Work & Interactive Showcase` with copy *"« JEFF.OF.ALL.TRADES"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `index-CD0HL1OQ.css`), and grid rule `.field { position:fixed;inset:0;z-index:0;pointer-events:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.boot:nth(2)> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1352px`, `gap: 34px`) on desktop and Single-column vertical stack at `390px` viewport width with `44px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.panel> — `Technical Architecture & Narrative`)**:
+   - DOM & Selectors: Landmark `<article class="panel band">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Twenty-plus years across web, UI/UX, email marketing, video and p"*) with `#0d1320` surface cards, `#5fe0ff` accents, and `.field__vignette { position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.panel> — Technical Architecture & Narrative)** uses `0px` (sharp unrounded corners) radii, `#5fe0ff` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
+5. **Colophon & Global Directory Footer (<footer.splash__mark> — `https://sibaldesign.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="splash__mark">` anchoring `Jeff Sibal — Visual & Digital De` footer links (`RESUME DOWNLOAD ↓`), copy *"SOUTHERN CALIFORNIA"*, and `#232e45` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.splash__mark> — https://sibaldesign.com/)** aligns to `1352px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `44px` lateral canvas padding with `34px` grid gap and attributes (data-boot="splash", data-line, data-text="A VISUAL &").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"COPYRIGHT 2026 · CREATED BY JEFF SIBAL"*
@@ -286,20 +286,22 @@ Scaffold `sibaldesign-com` (`Jeff Sibal — Visual & Digital Designer · SIBALDE
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.5,.05,.25,1)`
 - **Extracted Stylesheet Rules (`sibaldesign-com`)**:
-- `after { box-sizing:border-box }`
-- `body { height:100% }`
 - `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`
-- `figure { margin:0;padding:0 }`
-- `selection { background:var(--accent);color:var(--ink-000) }`
+- `.field { position:fixed;inset:0;z-index:0;pointer-events:none }`
+- `.field__vignette { position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%... }`
+- `.boot.is-out { animation:bootOut .7s var(--ease-io) forwards }`
+- `.splash__plate { width:min(760px,86vw) }`
 - **Per-Selector Transition Rules**:
 - **Selector `body:before`**: `transition: opacity 1.6s var(--ease) .1s` extracted from `sibaldesign-com` stylesheet.
 - **Selector `#streaks`**: `transition: opacity 1.6s var(--ease) .6s` extracted from `sibaldesign-com` stylesheet.
 - **Selector `.enter__rule`**: `transition: width .5s var(--ease),background .3s` extracted from `sibaldesign-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.sec>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.hz-on>` and `<section.boot:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `10853px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: #splash (0%).
+- **Dynamic Hero Entry Choreography (`sibaldesign-com`)**: Orchestrate `<section.boot>` (`Jeff Sibal — Visual & Digital Des...`, `104.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`sibaldesign-com`)**: Implement `wheel` progression up to `10853px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sibaldesign-com`)**: #splash (0%).
+- **Hover & State Micro-Physics (`sibaldesign-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.boot>` and `<section.boot:nth(2)>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sibaldesign-com`.

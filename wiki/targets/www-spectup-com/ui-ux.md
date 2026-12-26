@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-spectup-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-spectup-com` (**Private Capital Advisory: Capital Raising and M&A · spectup**)
 - **Production URL**: [https://www.spectup.com/](https://www.spectup.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#ffff00`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#121212` / `#f8f32b`)
 - **Summary**: Private capital advisory with $760M+ advised, raised or placed since 2022: capital raising for companies and funds, fund placement and M&...
 - **Total Clean CSS Variables Extracted**: `189` (curated live-grounded set below)
 
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 196px`, `line-height: 176.4px`, `font-weight: 620`, `letter-spacing: -10.192px`); CSS variables `--t-h1: clamp(30px,4.2vw,64px)`, `--kh-h1: 196.0px`; rule `.h1` (`font-size: clamp(19px,min(2.05vw,3.3vh),...`, `letter-spacing: -.018em`, `font-weight: 400`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 120.96px`, `line-height: 113.702px`, `font-weight: 500`, `letter-spacing: -5.08032px`); CSS variables `--t-h2: clamp(22px,2.5vw,36px)`; rule `h2` (`font-size: clamp(24px,2.9vw,52px)`, `line-height: 1.06`, `letter-spacing: -.032em`, `font-weight: 500`)
-- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 23.25px`, `font-weight: 400`, `letter-spacing: 0.03px`); CSS variables `--t-body: 15px`; rule `p` (`font-size: clamp(13px,1.05vw,17px)`, `line-height: 1.5`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 23.25px`, `font-weight: 400`, `letter-spacing: 0.03px`); CSS variables `--t-meta: 12.5px`, `--mono: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace`, `--ck-mono: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace`; rule `.meta` (`font-size: var(--t-meta)`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 196px`, `line-height: 176.4px`, `font-weight: 620`, `letter-spacing: -10.192px`); CSS variables `--t-h1: clamp(30px,4.2vw,64px)`, `--kh-h1: 196.0px`; rule `).h1` (`font-size: var(--t-h1)`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 120.96px`, `line-height: 113.702px`, `font-weight: 500`, `letter-spacing: -5.08032px`); CSS variables `--t-h2: clamp(22px,2.5vw,36px)`; rule `).h2` (`font-size: var(--t-h2)`)
+- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 23.25px`, `font-weight: 400`, `letter-spacing: 0.03px`); CSS variables `--t-body: 15px`; rule `)body` (`font-size: var(--t-body)`, `line-height: 1.55`, `letter-spacing: .002em`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 23.25px`, `font-weight: 400`, `letter-spacing: 0.03px`); CSS variables `--t-meta: 12.5px`, `--mono: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace`, `--ck-mono: ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace`; rule `).meta` (`font-size: var(--t-meta)`)
 
 ---
 
@@ -37,10 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#121212` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fafafa` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1a1a19` | `var(--m-panel)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffff00` | `.navlinks a:hover i { color: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#8a8a84` | `.trow .tt { color: #8a8a84 }` |
+| **Interactive Accent / Highlight** | `#f8f32b` | live computed `a` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#8f8f8a` | `.cmp-old b { color: #8f8f8a }` |
 | **Structural Hairline Border** | `#323232` | `var(--line-d)` in `:root` (`rgba(250,250,250,.14)`) |
-| **Variable Token (`--yellow`)** | `#f8f32b` | `var(--yellow)` in `:root` |
 | **Variable Token (`--g-d`)** | `#8a8a8a` | `var(--g-d)` in `:root` |
 | **Variable Token (`--g-l`)** | `#6b6b6b` | `var(--g-l)` in `:root` |
 
@@ -70,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.mo> — `www-spectup-com`)**:
-   - Landmark `<nav class="mo">` (`1440x84px`) hosting `Private Capital Advisory: Capital Ra` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-nosnippet`, `data-mnbound="1"`, `data-l="The firm"`, `data-lf-cf`), and stylesheet rule `view-transition { navigation:auto }`.
+   - Landmark `<nav class="mo">` (`1440x84px`) hosting `Private Capital Advisory: Capital Ra` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-nosnippet`, `data-lf-cf`, `data-base="/assets/"`, `data-drift-s="120"`), and stylesheet rule `site-nav { min-height:74px }`.
 2. **Hero Stage & Focal Lead (<section.kh> — `PRIVATE CAPITAL ADVISORY : Access `)**:
    - Landmark `<section class="kh in">` presenting display lead `PRIVATE CAPITAL ADVISORY : Access to private capi...` and copy excerpt *"spectup is a private capital advisory firm running capital raisin"* over `#121212` canvas and `#fafafa` ink.
 3. **Primary Showcase & Content Grid (<section.s--light> — `Private capital advisory : A c c e`)**:
-   - Landmark `<section class="s--light offrest">` rendering section `Private capital advisory : A c c e s s t o p r i...` with copy *"Private capital advisory :"*, asset references (`insight.min.js`, `favicon.ico`, `favicon-32.png`, `favicon-192.png`), and grid rule `from { opacity:0;transform:translateY(10px) }`.
+   - Landmark `<section class="s--light offrest">` rendering section `Private capital advisory : A c c e s s t o p r i...` with copy *"Top Capital Market Consulting Company 2026 18 Clutch reviews"*, asset references (`alps-blue-hour-phone-poster.webp`, `alps-blue-hour-desktop-poster.webp`, `inter-latin.woff2`, `site.css`), and grid rule `html { -webkit-font-smoothing:antialiased;overflow-x:clip }`.
 4. **Interactive Detail & Feature Matrix (<section.s--flush> — `spectup’s track record`)**:
-   - Landmark `<section class="s--light s--flush">` framing `spectup’s track record` and `How we get capital raises, M&A deals and secondar...` (*"p r i v a t e c a p i t a l ."*) with `#1a1a19` surface cards, `#ffff00` accents, and `nav { view-transition-name:sitenav }`.
+   - Landmark `<section class="s--light s--flush">` framing `spectup’s track record` and `How we get capital raises, M&A deals and secondar...` (*"Raised, placed and advised since 2022"*) with `#1a1a19` surface cards, `#f8f32b` accents, and `html.gtop { background:var(--ground-top,var(--ink)) }`.
 5. **Colophon & Global Directory Footer (<footer.ft> — `https://www.spectup.com/`)**:
-   - Landmark `<footer class="ft has-canvas">` anchoring `Private Capital Advisory: Capita` footer links (`Overview · Index · Archive · About · Contact`), copy *"Top Capital Market Consulting Company 2026 18 Clutch reviews"*, and `#323232` structural dividers.
+   - Landmark `<footer class="ft has-canvas">` anchoring `Private Capital Advisory: Capita` footer links (`Overview · Index · Archive · About · Contact`), copy *"Capital raised on raises we ran, for companies and funds"*, and `#323232` structural dividers.

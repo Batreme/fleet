@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: clubcharlestown-com-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "clubcharlestown-com-au"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#333333` ink, `#eb8f00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c77405` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: clubcharlestown-com-au
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Home · Club Charlestown** (`https://clubcharlestown.com.au/`). We're a vibrant, family-friendly club where everyone belongs. Come in and discover a place to relax, have fun, and connect with friends a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#333333` ink, `#eb8f00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c77405` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#eb8f00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c77405` accents.
   - **Grounded Typographic Hierarchy**: Pairs `gotham` for display copy (`Welcome To Club Charlestown`) with `Segoe UI`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: .5rem`, padding `.5rem`) with `cubic-bezier(0.77,0,0.175,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: .5rem`, padding `.5rem`) with `cubic-bezier(0.77,0,0.175,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×5796px` (`assets/desktop-journey.webp`, `7` keyframes up to `y=4990px` / doc `5899px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1600px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.5rem` lateral canvas padding with `.5rem` grid gap.
-- **Border Radius Scale**: `3px`, `50%`, `8px`, `var(--border-radius)`.
+- **Border Radius Scale**: `3px`, `50%`, `8px`, `5px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: .5rem`).
@@ -60,13 +60,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#333333` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f9fafb` | `var(--bg-color-disabled)` in `:root` |
-| **Interactive Accent / Highlight** | `#eb8f00` | `.ui-state-active a:visited { color: #eb8f00 }` |
-| **Secondary / Muted Copy** | `#8d8d8d` | `var(--ss-font-placeholder-color)` in `:root` |
+| **Interactive Accent / Highlight** | `#c77405` | `.ui-state-hover a:hover { color: #c77405 }` |
+| **Secondary / Muted Copy** | `#667085` | `var(--text-color-disabled)` in `:root` |
 | **Structural Hairline Border** | `#dcdee2` | `var(--ss-border-color)` in `:root` |
 | **Variable Token (`--ss-primary-color`)** | `#5897fb` | `var(--ss-primary-color)` in `:root` |
 | **Variable Token (`--ss-font-color`)** | `#4d4d4d` | `var(--ss-font-color)` in `:root` |
+| **Variable Token (`--ss-font-placeholder-color`)** | `#8d8d8d` | `var(--ss-font-placeholder-color)` in `:root` |
 | **Variable Token (`--ss-highlight-color`)** | `#fffb8c` | `var(--ss-highlight-color)` in `:root` |
 | **Variable Token (`--ss-success-color`)** | `#00b755` | `var(--ss-success-color)` in `:root` |
 | **Variable Token (`--ss-error-color`)** | `#dc3545` | `var(--ss-error-color)` in `:root` |
@@ -101,10 +102,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); CSS variables `--page-title-display: block`, `--display: flex`, `--n-menu-wrapper-display: flex`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 90px`, `line-height: 90px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: var(--form-desc-size)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--label-padding: 0px 0px 5px 0px`, `--arrow-prev-caption-spacing: 15px`, `--arrow-next-caption-spacing: 15px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 90px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--page-title-display: block`, `--display: flex`, `--n-menu-wrapper-display: flex`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 90px`, `line-height: 90px`, `font-weight: 400`); rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--label-padding: 0px 0px 5px 0px`, `--arrow-prev-caption-spacing: 15px`, `--arrow-next-caption-spacing: 15px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -114,11 +115,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.2,0,0,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `textarea`**: `transition: all .3s` extracted from `clubcharlestown-com-au` stylesheet.
-- **Selector `button`**: `transition: all .3s` extracted from `clubcharlestown-com-au` stylesheet.
-- **Selector `-holder .site-navigation-toggle-i...`**: `transition: all .2s ease-in-out` extracted from `clubcharlestown-com-au` stylesheet.
+- **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `clubcharlestown-com-au` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `clubcharlestown-com-au` stylesheet.
+- **Selector `.with_frm_style .frm_form_fields`**: `transition: opacity 0.1s linear` extracted from `clubcharlestown-com-au` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.77,0,0.175,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<main.post-7>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5899px`, deepest scrollY reached `4990px` across `7` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -138,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <main.site-main> (w=1440px)                            | │
 │ | H1: Welcome To Club Charlestown                                    | │
-│ | Substrate: #ffffff | Ink: #333333 | Accent: #eb8f00                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #c77405                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.post-7>) max-w: 1600px                        | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,11 +176,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 1. **Brand Header & Navigation Bar (<header.elementor> — `clubcharlestown-com-au`)**:
    - Landmark `<header class="elementor elementor-27">` (`1440x163px`) hosting `Home · Club Charlestown` navigation (`What's On What's On · What's On · Functions · Courtesy Bus · Bowls Bowls`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="27"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `.tk-gotham-xnarrow { font-family: "gotham-xnarrow",sans-serif; }`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `Welcome To Club Charlestown`)**:
-   - Landmark `<main class="site-main post-7">` presenting display lead `Welcome To Club Charlestown` and copy excerpt *"We’re a vibrant, family-friendly club where everyone belongs. Com"* over `#ffffff` canvas and `#333333` ink.
+   - Landmark `<main class="site-main post-7">` presenting display lead `Welcome To Club Charlestown` and copy excerpt *"We’re a vibrant, family-friendly club where everyone belongs. Com"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.post-7> — `Welcome to Club Charlestown`)**:
-   - Landmark `<main class="site-main post-7">` rendering section `Welcome to Club Charlestown` with copy *"Explore our Bistro & Bars Explore our Bistro & Bars"*, asset references (`recaptcha__en.js`, `www.googletagmanager.com`, `embed`, `ckx4srt.css`), and grid rule `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`.
+   - Landmark `<main class="site-main post-7">` rendering section `Welcome to Club Charlestown` with copy *"Explore our Bistro & Bars Explore our Bistro & Bars"*, asset references (`www.googletagmanager.com`, `embed`, `ckx4srt.css`, `formidableforms1.css`), and grid rule `.tk-gotham-condensed { font-family: "gotham-condensed",sans-serif; }`.
 4. **Interactive Detail & Feature Matrix (<main.page> — `Beyond a Club, It's a Community`)**:
-   - Landmark `<main class="site-main post-7">` framing `Beyond a Club, It's a Community` and `Club Lambton` (*"Explore our Bistro & Bars"*) with `#f9fafb` surface cards, `#eb8f00` accents, and `.tk-gotham-condensed { font-family: "gotham-condensed",sans-serif; }`.
+   - Landmark `<main class="site-main post-7">` framing `Beyond a Club, It's a Community` and `Club Lambton` (*"Explore our Bistro & Bars"*) with `#f9fafb` surface cards, `#c77405` accents, and `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://clubcharlestown.com.au/`)**:
    - Landmark `<footer class="elementor elementor-63">` anchoring `Home · Club Charlestown` footer links (`What's On What's On · What's On · Functions · Courtesy Bus · Bowls Bowls`), copy *"Book a Table Book a Table"*, and `#dcdee2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -206,13 +207,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `clubcharlestown-com-au` (**Home · Club Charlestown** — `https://clubcharlestown.com.au/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#333333` ink, `#eb8f00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c77405` accent).
 - **Identity & Domain Context**: We're a vibrant, family-friendly club where everyone belongs. Come in and discover a place to relax, have fun, and connect with friends a...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#333333`, **Accent / Highlight**: `#eb8f00`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#c77405`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#eb8f00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c77405` accents.
   - **Grounded Typographic Hierarchy**: Pairs `gotham` for display copy (`Welcome To Club Charlestown`) with `Segoe UI`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: .5rem`, padding `.5rem`) with `cubic-bezier(0.77,0,0.175,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: .5rem`, padding `.5rem`) with `cubic-bezier(0.77,0,0.175,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `clubcharlestown-com-au` in your global stylesheet:
@@ -240,13 +241,14 @@ Declare and consume these exact custom properties extracted from `clubcharlestow
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#333333` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f9fafb` — grounded in `var(--bg-color-disabled)` in `:root`
-- **Interactive Accent / Highlight**: `#eb8f00` — grounded in `.ui-state-active a:visited { color: #eb8f00 }`
-- **Secondary / Muted Copy**: `#8d8d8d` — grounded in `var(--ss-font-placeholder-color)` in `:root`
+- **Interactive Accent / Highlight**: `#c77405` — grounded in `.ui-state-hover a:hover { color: #c77405 }`
+- **Secondary / Muted Copy**: `#667085` — grounded in `var(--text-color-disabled)` in `:root`
 - **Structural Hairline Border**: `#dcdee2` — grounded in `var(--ss-border-color)` in `:root`
 - **Variable Token (`--ss-primary-color`)**: `#5897fb` — grounded in `var(--ss-primary-color)` in `:root`
 - **Variable Token (`--ss-font-color`)**: `#4d4d4d` — grounded in `var(--ss-font-color)` in `:root`
+- **Variable Token (`--ss-font-placeholder-color`)**: `#8d8d8d` — grounded in `var(--ss-font-placeholder-color)` in `:root`
 - **Variable Token (`--ss-highlight-color`)**: `#fffb8c` — grounded in `var(--ss-highlight-color)` in `:root`
 - **Variable Token (`--ss-success-color`)**: `#00b755` — grounded in `var(--ss-success-color)` in `:root`
 - **Variable Token (`--ss-error-color`)**: `#dc3545` — grounded in `var(--ss-error-color)` in `:root`
@@ -259,34 +261,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: .5rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding
 - **Media Queries**: `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)`
-- **Corner Radii**: `3px`, `50%`, `8px`, `var(--border-radius)`
+- **Corner Radii**: `3px`, `50%`, `8px`, `5px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `gotham`
 - **Body Font Stack**: `Segoe UI`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); CSS variables `--page-title-display: block`, `--display: flex`, `--n-menu-wrapper-display: flex`
-- **H2 Section Rule**: live computed `h2` (`font-size: 90px`, `line-height: 90px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: var(--form-desc-size)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--label-padding: 0px 0px 5px 0px`, `--arrow-prev-caption-spacing: 15px`, `--arrow-next-caption-spacing: 15px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 90px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--page-title-display: block`, `--display: flex`, `--n-menu-wrapper-display: flex`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 90px`, `line-height: 90px`, `font-weight: 400`); rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--label-padding: 0px 0px 5px 0px`, `--arrow-prev-caption-spacing: 15px`, `--arrow-next-caption-spacing: 15px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `clubcharlestown-com-au` (`Home · Club Charlestown`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `clubcharlestown-com-au`)**:
    - DOM & Selectors: Landmark `<header class="elementor elementor-27">` (`1440x163px`) hosting `Home · Club Charlestown` navigation (`What's On What's On · What's On · Functions · Courtesy Bus · Bowls Bowls`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="27"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `.tk-gotham-xnarrow { font-family: "gotham-xnarrow",sans-serif; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `clubcharlestown-com-au`)` (`clubcharlestown-com-au`) adapts across `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)` with `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.2,0,0,1)` transitions and links `What's On What's On · What's On · Functions · Courtesy Bus · Bowls Bowls`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — clubcharlestown-com-au)** (`clubcharlestown-com-au`) adapts across `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)` with `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.2,0,0,1)` transitions and links `What's On What's On · What's On · Functions · Courtesy Bus · Bowls Bowls`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `Welcome To Club Charlestown`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-7">` presenting display lead `Welcome To Club Charlestown` and copy excerpt *"We’re a vibrant, family-friendly club where everyone belongs. Com"* over `#ffffff` canvas and `#333333` ink.
-   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#333333` headline `Welcome To Club Charlestown`.
+   - DOM & Selectors: Landmark `<main class="site-main post-7">` presenting display lead `Welcome To Club Charlestown` and copy excerpt *"We’re a vibrant, family-friendly club where everyone belongs. Com"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Welcome To Club Charlestown`.
 3. **Primary Showcase & Content Grid (<main.post-7> — `Welcome to Club Charlestown`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-7">` rendering section `Welcome to Club Charlestown` with copy *"Explore our Bistro & Bars Explore our Bistro & Bars"*, asset references (`recaptcha__en.js`, `www.googletagmanager.com`, `embed`, `ckx4srt.css`), and grid rule `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.post-7> — `Welcome to Club Charlestown`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="site-main post-7">` rendering section `Welcome to Club Charlestown` with copy *"Explore our Bistro & Bars Explore our Bistro & Bars"*, asset references (`www.googletagmanager.com`, `embed`, `ckx4srt.css`, `formidableforms1.css`), and grid rule `.tk-gotham-condensed { font-family: "gotham-condensed",sans-serif; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.post-7> — Welcome to Club Charlestown)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.page> — `Beyond a Club, It's a Community`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-7">` framing `Beyond a Club, It's a Community` and `Club Lambton` (*"Explore our Bistro & Bars"*) with `#f9fafb` surface cards, `#eb8f00` accents, and `.tk-gotham-condensed { font-family: "gotham-condensed",sans-serif; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.page> — `Beyond a Club, It's a Community`)` uses `3px`, `50%`, `8px`, `var(--border-radius)` radii, `#eb8f00` highlights, and assets (recaptcha__en.js, www.googletagmanager.com, embed).
+   - DOM & Selectors: Landmark `<main class="site-main post-7">` framing `Beyond a Club, It's a Community` and `Club Lambton` (*"Explore our Bistro & Bars"*) with `#f9fafb` surface cards, `#c77405` accents, and `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.page> — Beyond a Club, It's a Community)** uses `3px`, `50%`, `8px`, `5px` radii, `#c77405` highlights, and assets (www.googletagmanager.com, embed, ckx4srt.css).
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://clubcharlestown.com.au/`)**:
    - DOM & Selectors: Landmark `<footer class="elementor elementor-63">` anchoring `Home · Club Charlestown` footer links (`What's On What's On · What's On · Functions · Courtesy Bus · Bowls Bowls`), copy *"Book a Table Book a Table"*, and `#dcdee2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.elementor> — `https://clubcharlestown.com.au/`)` aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `.5rem` lateral canvas padding with `.5rem` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="27").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.elementor> — https://clubcharlestown.com.au/)** aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `.5rem` lateral canvas padding with `.5rem` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="27").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We’re a vibrant, family-friendly club where everyone belongs. Come in and discover..."*
@@ -298,20 +300,22 @@ Scaffold `clubcharlestown-com-au` (`Home · Club Charlestown`) with these exact 
 - **Primary Easing Functions**: `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.2,0,0,1)`
 - **Extracted Stylesheet Rules (`clubcharlestown-com-au`)**:
 - `.tk-gotham-xnarrow { font-family: "gotham-xnarrow",sans-serif; }`
-- `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`
 - `.tk-gotham-condensed { font-family: "gotham-condensed",sans-serif; }`
-- `.tk-gotham { font-family: "gotham",sans-serif; }`
-- `.dce-visibility-section-hidden { display: none !important; }`
+- `html { line-height:1.15;-webkit-text-size-adjust:100% }`
+- `pre { font-family:monospace,monospace;font-size:1em;white-space:pre-wrap }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
-- **Selector `textarea`**: `transition: all .3s` extracted from `clubcharlestown-com-au` stylesheet.
-- **Selector `button`**: `transition: all .3s` extracted from `clubcharlestown-com-au` stylesheet.
-- **Selector `-holder .site-navigation-toggle-i...`**: `transition: all .2s ease-in-out` extracted from `clubcharlestown-com-au` stylesheet.
+- **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `clubcharlestown-com-au` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `clubcharlestown-com-au` stylesheet.
+- **Selector `.with_frm_style .frm_form_fields`**: `transition: opacity 0.1s linear` extracted from `clubcharlestown-com-au` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.77,0,0.175,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<main.post-7>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5899px` across 7 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Welcome To Club Charlestown (0%) -> Where Locals Meet (17%) -> Moments To Remember (34%) -> Events Near You (51%) -> The Next-Level Membership (68%) -> Find Your Next Event (85%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/whats-on/details/specialty-trivia/` (detail, direct), `/careers/` (about, direct), `/whats-on/details/new-years-eve/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`clubcharlestown-com-au`)**: Orchestrate `<main.site-main>` (`Welcome To Club Charlestown`, `90.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.77,0,0.175,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`clubcharlestown-com-au`)**: Implement `native` progression up to `5899px` across `7` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`clubcharlestown-com-au`)**: Welcome To Club Charlestown (0%) -> Where Locals Meet (17%) -> Moments To Remember (34%) -> Events Near You (51%) -> The Next-Level Membership (68%) -> Find Your Next Event (85%) -> Footer (100%).
+- **Hover & State Micro-Physics (`clubcharlestown-com-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.site-main>` and `<main.post-7>` with `cubic-bezier(0.77,0,0.175,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`clubcharlestown-com-au`)**: Scaffold internal routes `/whats-on/details/specialty-trivia/` (detail, direct), `/careers/` (about, direct), `/whats-on/details/new-years-eve/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `clubcharlestown-com-au`.

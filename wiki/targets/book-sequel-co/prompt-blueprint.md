@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: book-sequel-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "book-sequel-co"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The First Fifty** (`https://book.sequel.co/`). The film can't play in this viewer. Open on desktop
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e6e6e6`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `canvas-modal-luma` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e6e6e6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Geist Mono` for display copy (`The First Fifty`) with `Bradford` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `var(--gutter)`) with `cubic-bezier(.2,.8,.2,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `var(--gutter)`) with `cubic-bezier(.2,.8,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Typography Ink** | `#ffffff` | `var(--ink)` in `:root` |
 | **Elevated Surface / Card Substrate** | `#0d0d0d` | `var(--paper)` in `:root` |
 | **Interactive Accent / Highlight** | `#e6e6e6` | `.pill .pill-cta:hover { background: #e6e6e6 }` |
-| **Secondary / Muted Copy** | `#777777` | `.exh-label .el-no { color: #777777 }` |
+| **Secondary / Muted Copy** | `#8a8a8e` | `.co-site { color: #8a8a8e }` |
 | **Structural Hairline Border** | `#333333` | `.bk-rail li { border-left: #333333 }` |
 | **Variable Token (`--dark-grey`)** | `#181818` | `var(--dark-grey)` in `:root` |
 | **Variable Token (`--mid-grey`)** | `#282828` | `var(--mid-grey)` in `:root` |
@@ -98,7 +98,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--display: "HD Colton", "VisueltPro", system-ui, sans-serif`, `--type-display: clamp(4rem, 9vw, 7rem)`; rule `h1` (`font-size: clamp(1.75rem, 2.6vw, 2.5rem)`, `line-height: 1.02`, `letter-spacing: -.02em`, `font-weight: 500`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--display: "HD Colton", "VisueltPro", system-ui, sans-serif`, `--type-display: clamp(4rem, 9vw, 7rem)`; rule `h1` (`font-size: clamp(1.75rem, 2.6vw, 2.5rem)`, `line-height: 1.02`, `letter-spacing: -.02em`, `font-weight: 500`).
 - **Section Heading (`H2`)**: rule `h2` (`font-size: clamp(2rem, 4.4vw, 3.5rem)`, `line-height: 1`, `letter-spacing: .01em`, `font-weight: 900`).
 - **Body Copy**: CSS variables `--type-body: 1rem`; rule `body` (`font-size: var(--type-body)`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: CSS variables `--mono: "Geist Mono", ui-monospace, monospace`, `--type-label: .875rem`, `--type-meta: .8125rem`; rule `small` (`font-size: .5625rem`, `letter-spacing: .14em`).
@@ -115,7 +115,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Selector `.film-thumb img`**: `transition: transform .5s cubic-bezier(.2,.8,.2,1)` extracted from `book-sequel-co` stylesheet.
 - **Selector `.film-thumb .play`**: `transition: transform .2s ease-out` extracted from `book-sequel-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.hero-top>` and `<section.hero>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -172,9 +172,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 2. **Hero Stage & Focal Lead (<section.chero> — `The First Fifty`)**:
    - Landmark `<section class="chero">` presenting display lead `The First Fifty` and copy excerpt *"The film can't play in this viewer. Open on desktop"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.hero> — `The film can't play in this viewer`)**:
-   - Landmark `<section class="hero">` rendering section `The film can't play in this viewer. Open on desk` with copy *"Limited edition book 01:11"*, asset references (`favicon.png`, `script.js`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif... }`.
+   - Landmark `<section class="hero">` rendering section `The film can't play in this viewer. Open on desk` with copy *"Limited edition book 01:11"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `43.webp`), and grid rule `img { max-width:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.page-home> — `Limited edition book 01:11`)**:
-   - Landmark `<section class="page-home">` framing `Limited edition book 01:11` and `VOLUME I · LIMITED EDITION` (*"VOLUME I · LIMITED EDITION"*) with `#0d0d0d` surface cards, `#e6e6e6` accents, and `img { max-width:100% }`.
+   - Landmark `<section class="page-home">` framing `Limited edition book 01:11` and `VOLUME I · LIMITED EDITION` (*"VOLUME I · LIMITED EDITION"*) with `#0d0d0d` surface cards, `#e6e6e6` accents, and `body { font-family: var(--sans); font-size: var(--type-body); line-height: 1.5;... }`.
 5. **Colophon & Global Directory Footer (<footer.sf> — `https://book.sequel.co/`)**:
    - Landmark `<footer class="sf js">` anchoring `The First Fifty` footer links (`Book · Cast · Posters`), copy *"Be first to hear when The First Fifty, the posters and the f"*, and `#333333` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -196,7 +196,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `canvas-modal-luma` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e6e6e6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Geist Mono` for display copy (`The First Fifty`) with `Bradford` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `var(--gutter)`) with `cubic-bezier(.2,.8,.2,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `var(--gutter)`) with `cubic-bezier(.2,.8,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `book-sequel-co` in your global stylesheet:
@@ -227,7 +227,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in `var(--ink)` in `:root`
 - **Elevated Surface / Card Substrate**: `#0d0d0d` — grounded in `var(--paper)` in `:root`
 - **Interactive Accent / Highlight**: `#e6e6e6` — grounded in `.pill .pill-cta:hover { background: #e6e6e6 }`
-- **Secondary / Muted Copy**: `#777777` — grounded in `.exh-label .el-no { color: #777777 }`
+- **Secondary / Muted Copy**: `#8a8a8e` — grounded in `.co-site { color: #8a8a8e }`
 - **Structural Hairline Border**: `#333333` — grounded in `.bk-rail li { border-left: #333333 }`
 - **Variable Token (`--dark-grey`)**: `#181818` — grounded in `var(--dark-grey)` in `:root`
 - **Variable Token (`--mid-grey`)**: `#282828` — grounded in `var(--mid-grey)` in `:root`
@@ -246,7 +246,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Geist Mono`
 - **Body Font Stack**: `Bradford`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: CSS variables `--display: "HD Colton", "VisueltPro", system-ui, sans-serif`, `--type-display: clamp(4rem, 9vw, 7rem)`; rule `h1` (`font-size: clamp(1.75rem, 2.6vw, 2.5rem)`, `line-height: 1.02`, `letter-spacing: -.02em`, `font-weight: 500`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--display: "HD Colton", "VisueltPro", system-ui, sans-serif`, `--type-display: clamp(4rem, 9vw, 7rem)`; rule `h1` (`font-size: clamp(1.75rem, 2.6vw, 2.5rem)`, `line-height: 1.02`, `letter-spacing: -.02em`, `font-weight: 500`)
 - **H2 Section Rule**: rule `h2` (`font-size: clamp(2rem, 4.4vw, 3.5rem)`, `line-height: 1`, `letter-spacing: .01em`, `font-weight: 900`)
 - **Body Copy Rule**: CSS variables `--type-body: 1rem`; rule `body` (`font-size: var(--type-body)`, `line-height: 1.5`)
 - **Metadata & Index Rule**: CSS variables `--mono: "Geist Mono", ui-monospace, monospace`, `--type-label: .875rem`, `--type-meta: .8125rem`; rule `small` (`font-size: .5625rem`, `letter-spacing: .14em`)
@@ -255,19 +255,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `book-sequel-co` (`The First Fifty`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hero-top> — `book-sequel-co`)**:
    - DOM & Selectors: Landmark `<header class="hero-top">` (`1440px`) hosting `The First Fifty` navigation (`Book · Cast · Posters`), DOM attributes (`data-page="home"`, `data-page="home"`, `data-page="home"`, `data-page="cast"`), and stylesheet rule `html { scroll-padding-top:env(safe-area-inset-top,0px) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hero-top> — `book-sequel-co`)` (`book-sequel-co`) adapts across `@media (max-width: 900px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 560px)`, `@media (max-width: 360px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.45,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Book · Cast · Posters`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hero-top> — book-sequel-co)** (`book-sequel-co`) adapts across `@media (max-width: 900px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 560px)`, `@media (max-width: 360px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.45,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Book · Cast · Posters`.
 2. **Hero Stage & Focal Lead (<section.chero> — `The First Fifty`)**:
    - DOM & Selectors: Landmark `<section class="chero">` presenting display lead `The First Fifty` and copy excerpt *"The film can't play in this viewer. Open on desktop"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×1744px` mobile) sets `#000000` background with `#ffffff` headline `The First Fifty`.
 3. **Primary Showcase & Content Grid (<section.hero> — `The film can't play in this viewer`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` rendering section `The film can't play in this viewer. Open on desk` with copy *"Limited edition book 01:11"*, asset references (`favicon.png`, `script.js`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero> — `The film can't play in this viewer`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero">` rendering section `The film can't play in this viewer. Open on desk` with copy *"Limited edition book 01:11"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `43.webp`), and grid rule `img { max-width:100% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero> — The film can't play in this viewer)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.page-home> — `Limited edition book 01:11`)**:
-   - DOM & Selectors: Landmark `<section class="page-home">` framing `Limited edition book 01:11` and `VOLUME I · LIMITED EDITION` (*"VOLUME I · LIMITED EDITION"*) with `#0d0d0d` surface cards, `#e6e6e6` accents, and `img { max-width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.page-home> — `Limited edition book 01:11`)` uses `6px`, `50%`, `999px`, `4px` radii, `#e6e6e6` highlights, and assets (favicon.png, script.js, fonts.googleapis.com).
+   - DOM & Selectors: Landmark `<section class="page-home">` framing `Limited edition book 01:11` and `VOLUME I · LIMITED EDITION` (*"VOLUME I · LIMITED EDITION"*) with `#0d0d0d` surface cards, `#e6e6e6` accents, and `body { font-family: var(--sans); font-size: var(--type-body); line-height: 1.5;... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.page-home> — Limited edition book 01:11)** uses `6px`, `50%`, `999px`, `4px` radii, `#e6e6e6` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.sf> — `https://book.sequel.co/`)**:
    - DOM & Selectors: Landmark `<footer class="sf js">` anchoring `The First Fifty` footer links (`Book · Cast · Posters`), copy *"Be first to hear when The First Fifty, the posters and the f"*, and `#333333` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sf> — `https://book.sequel.co/`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `var(--gutter)` lateral canvas padding with `8px` grid gap and attributes (data-page="home", data-page="home", data-page="home").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sf> — https://book.sequel.co/)** aligns to `1440px` (full-bleed `100%` viewport stage) with `var(--gutter)` lateral canvas padding with `8px` grid gap and attributes (data-page="home", data-page="home", data-page="home").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The film can't play in this viewer. Open on desktop"*
@@ -279,19 +279,21 @@ Scaffold `book-sequel-co` (`The First Fifty`) with these exact structural region
 - **Primary Easing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.45,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`book-sequel-co`)**:
 - `html { scroll-padding-top:env(safe-area-inset-top,0px) }`
-- `body { margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif... }`
 - `img { max-width:100% }`
-- `.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rec... }`
+- `body { font-family: var(--sans); font-size: var(--type-body); line-height: 1.5;... }`
 - `.stage { position: absolute; inset: 0; z-index: 0; cursor: grab; }`
+- `.stage canvas { display: block; width: 100% !important; height: 100% !important; outline... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.hero-foot`**: `transition: opacity 1.4s ease .2s` extracted from `book-sequel-co` stylesheet.
 - **Selector `.film-thumb img`**: `transition: transform .5s cubic-bezier(.2,.8,.2,1)` extracted from `book-sequel-co` stylesheet.
 - **Selector `.film-thumb .play`**: `transition: transform .2s ease-out` extracted from `book-sequel-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.hero-top>` and `<section.hero>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Viewport (0%).
+- **Dynamic Hero Entry Choreography (`book-sequel-co`)**: Orchestrate `<section.chero>` (`The First Fifty`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`book-sequel-co`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`book-sequel-co`)**: Viewport (0%).
+- **Hover & State Micro-Physics (`book-sequel-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.chero>` and `<section.hero>` with `cubic-bezier(.2,.8,.2,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `book-sequel-co`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: southandstonestudio-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "southandstonestudio-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff9900`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e59016`)"
 ---
 
 # UI Design System & Master Generation Blueprint: southandstonestudio-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **South & Stone Studio · Web Design & Brand Identity** (`http://southandstonestudio.com`). Websites written and built by Kelli Covey, a novelist and designer. Custom sites and brand identities for small businesses, with prices p...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff9900`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e59016`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff9900` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e59016` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`Every website has a better version.`) with `Geist`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1180px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.65,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1180px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.65,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ---
 
@@ -62,24 +62,21 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#673de6` | `.hostinger-reach-block-dialog__... { background: #673de6 }` |
-| **Interactive Accent / Highlight** | `#ff9900` | `.wp-social-link-amazon { color: #ff9900 }` |
-| **Secondary / Muted Copy** | `#7a7a7a` | `var(--e-global-color-text)` in `:root` |
+| **Interactive Accent / Highlight** | `#e59016` | `.edd-submit.button.orange:hover { background: #e59016 }` |
+| **Secondary / Muted Copy** | `#e8e1d3` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#252422` | `var(--sx-line-d)` in `:root` (`rgba(232,225,211,.16)`) |
 | **Variable Token (`--edd-blocks-light-grey`)** | `#eeeeee` | `var(--edd-blocks-light-grey)` in `:root` |
 | **Variable Token (`--sx-raise`)** | `#121212` | `var(--sx-raise)` in `:root` |
-| **Variable Token (`--sx-bone`)** | `#e8e1d3` | `var(--sx-bone)` in `:root` |
 | **Variable Token (`--sx-bone-2`)** | `#dcd3c1` | `var(--sx-bone-2)` in `:root` |
 | **Variable Token (`--sx-red`)** | `#e1251b` | `var(--sx-red)` in `:root` |
 | **Variable Token (`--sx-red-ink`)** | `#b3170f` | `var(--sx-red-ink)` in `:root` |
 | **Variable Token (`--sx-red-lit`)** | `#ff5146` | `var(--sx-red-lit)` in `:root` |
+| **Variable Token (`--sx-muted-l`)** | `#4b463e` | `var(--sx-muted-l)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--edd-blocks-light-grey` | `#eee` | Canvas / Surface Token |
-| `--wp--style--global--content-size` | `800px` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `1200px` | Layout / Spatial Grid Token |
-| `--wp--style--block-gap` | `24px` | Layout / Spatial Grid Token |
 | `--direction-multiplier` | `1` | Design System Custom Token |
 | `--page-title-display` | `block` | Design System Custom Token |
 | `--sx-serif` | `"Instrument Serif",Georgia,"Times New Roman",serif` | Typography / Scale Token |
@@ -92,6 +89,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--sx-red` | `#E1251B` | Color / Atmospheric Token |
 | `--sx-red-ink` | `#B3170F` | Typography Ink Token |
 | `--sx-red-lit` | `#FF5146` | Color / Atmospheric Token |
+| `--sx-muted-d` | `rgba(232,225,211,.72)` | Color / Atmospheric Token |
+| `--sx-muted-l` | `#4B463E` | Color / Atmospheric Token |
+| `--sx-line-d` | `rgba(232,225,211,.16)` | Color / Atmospheric Token |
 
 ---
 
@@ -103,10 +103,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 80.64px`, `line-height: 72.576px`, `font-weight: 780`, `letter-spacing: -2.8224px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: clamp(2.7rem,7.6vw,8.2rem)`, `line-height: .92`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 106.56px`, `line-height: 101.232px`, `font-weight: 780`, `letter-spacing: -3.7296px`); rule `h2` (`font-size: clamp(1.5rem,2.4vw,2rem)`, `line-height: 1.1`, `letter-spacing: -.02em`, `font-weight: 760`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 1em`, `line-height: 1.8`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: .85rem`, `font-weight: 650`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 80.64px`, `line-height: 72.576px`, `font-weight: 780`, `letter-spacing: -2.8224px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 106.56px`, `line-height: 101.232px`, `font-weight: 780`, `letter-spacing: -3.7296px`); rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,11 +116,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.65,0,.2,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,.6,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `stinger-reach-select-form-modal__...`**: `transition: border-color .2s ease` extracted from `southandstonestudio-com` stylesheet.
-- **Selector `a.edd-add-to-cart .edd-add-to-car...`**: `transition: opacity .1s!important` extracted from `southandstonestudio-com` stylesheet.
-- **Selector `textarea`**: `transition: all .3s` extracted from `southandstonestudio-com` stylesheet.
+- **Selector `a.edd-add-to-cart .edd-add-to-cart-label`**: `transition: opacity .1s` extracted from `southandstonestudio-com` stylesheet.
+- **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `southandstonestudio-com` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `southandstonestudio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.2,1)`)**: Governs interactive state transitions across `<header.sx-head>` and `<section.sx-sec>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `15190px`, deepest scrollY reached `14290px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -143,7 +143,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.sx-hero> (w=1440px)                           | │
 │ | H1: Every website has a better version.                            | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #ff9900                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #e59016                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.sx-sec>) max-w: 1180px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -178,13 +178,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.sx-head> — `southandstonestudio-com`)**:
-   - Landmark `<header class="sx-head">` (`1440x76px`) hosting `South & Stone Studio · Web Design & ` navigation (`Services · Portfolio · Industries · Estimate Desk · Shop`), DOM attributes (`data-domain="southandstonestudio.com"`, `data-elementor-device-mode="desktop"`, `data-sx-industry`, `data-trade="contractors"`), and stylesheet rule `.hostinger-reach-block-connect__t... { color:1d1e20;font-weight:700;margin-bottom:4px }`.
+   - Landmark `<header class="sx-head">` (`1440x76px`) hosting `South & Stone Studio · Web Design & ` navigation (`Services · Portfolio · Industries · Estimate Desk · Shop`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-sx-industry`, `data-trade="contractors"`, `data-trade="salons"`), and stylesheet rule `.hostinger-reach-block-connect__t... { color:1d1e20;font-weight:700;margin-bottom:4px }`.
 2. **Hero Stage & Focal Lead (<section.sx-hero> — `Every website has a better version`)**:
    - Landmark `<section class="sx-hero">` presenting display lead `Every website has a better version.` and copy excerpt *"Booking projects now Written & built by Kelli Covey Fort Myers, F"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.sx-sec> — `Booking projects now Written & bui`)**:
-   - Landmark `<section class="sx-sec sx-t-bone">` rendering section `Booking projects now Written & built by Kelli Co` with copy *"Try the live demo Holloway Home Repair"*, asset references (`cdn-reach.hostinger.com`, `js.stripe.com`, `embed`, `south-stone-favicon.png`), and grid rule `hostinger-reach-block-connect__su... { color:727586;margin-bottom:4px }`.
+   - Landmark `<section class="sx-sec sx-t-bone">` rendering section `Booking projects now Written & built by Kelli Co` with copy *"Try the live demo Holloway Home Repair"*, asset references (`cdn-reach.hostinger.com`, `js.stripe.com`, `embed`, `subscription.css`), and grid rule `.hostinger-reach-block-connect a { color:rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));text-dec... }`.
 4. **Interactive Detail & Feature Matrix (<section.sx-fst-band> — `Try the live demo Holloway Home Re`)**:
-   - Landmark `<section class="sx-fst-band">` framing `Try the live demo Holloway Home Repair` and `Websites for contractors from $1,250` (*"Websites for contractors from $1,250"*) with `#673de6` surface cards, `#ff9900` accents, and `.hostinger-reach-block-connect a { color:rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));text-dec... }`.
+   - Landmark `<section class="sx-fst-band">` framing `Try the live demo Holloway Home Repair` and `Websites for contractors from $1,250` (*"Websites for contractors from $1,250"*) with `#673de6` surface cards, `#e59016` accents, and `.hostinger-reach-block-dialog__ac... { display:flex;justify-content:flex-start;gap:10px }`.
 5. **Colophon & Global Directory Footer (<footer.sx-foot> — `http://southandstonestudio.com`)**:
    - Landmark `<footer class="sx-foot">` anchoring `South & Stone Studio · Web Desig` footer links (`Services · Portfolio · Industries · Estimate Desk · Shop`), copy *"Eight concept sites see Meridian Contracting"*, and `#252422` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -212,13 +212,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `southandstonestudio-com` (**South & Stone Studio · Web Design & Brand Identity** — `http://southandstonestudio.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff9900`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e59016`).
 - **Identity & Domain Context**: Websites written and built by Kelli Covey, a novelist and designer. Custom sites and brand identities for small businesses, with prices p...
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ff9900`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#e59016`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff9900` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e59016` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`Every website has a better version.`) with `Geist`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1180px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.65,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1180px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.65,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `southandstonestudio-com` in your global stylesheet:
@@ -226,9 +226,6 @@ Declare and consume these exact custom properties extracted from `southandstones
 :root {
   /* South & Stone Studio · Web Design & Brand Identity (southandstonestudio-com) — Live-Grounded CSS Variables */
   --edd-blocks-light-grey: #eee; /* Canvas / Surface Token (southandstonestudio-com) */
-  --wp--style--global--content-size: 800px; /* Layout / Spatial Grid Token (southandstonestudio-com) */
-  --wp--style--global--wide-size: 1200px; /* Layout / Spatial Grid Token (southandstonestudio-com) */
-  --wp--style--block-gap: 24px; /* Layout / Spatial Grid Token (southandstonestudio-com) */
   --direction-multiplier: 1; /* Design System Custom Token (southandstonestudio-com) */
   --page-title-display: block; /* Design System Custom Token (southandstonestudio-com) */
   --sx-serif: "Instrument Serif",Georgia,"Times New Roman",serif; /* Typography / Scale Token (southandstonestudio-com) */
@@ -241,6 +238,9 @@ Declare and consume these exact custom properties extracted from `southandstones
   --sx-red: #E1251B; /* Color / Atmospheric Token (southandstonestudio-com) */
   --sx-red-ink: #B3170F; /* Typography Ink Token (southandstonestudio-com) */
   --sx-red-lit: #FF5146; /* Color / Atmospheric Token (southandstonestudio-com) */
+  --sx-muted-d: rgba(232,225,211,.72); /* Color / Atmospheric Token (southandstonestudio-com) */
+  --sx-muted-l: #4B463E; /* Color / Atmospheric Token (southandstonestudio-com) */
+  --sx-line-d: rgba(232,225,211,.16); /* Color / Atmospheric Token (southandstonestudio-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -248,16 +248,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#673de6` — grounded in `.hostinger-reach-block-dialog__... { background: #673de6 }`
-- **Interactive Accent / Highlight**: `#ff9900` — grounded in `.wp-social-link-amazon { color: #ff9900 }`
-- **Secondary / Muted Copy**: `#7a7a7a` — grounded in `var(--e-global-color-text)` in `:root`
+- **Interactive Accent / Highlight**: `#e59016` — grounded in `.edd-submit.button.orange:hover { background: #e59016 }`
+- **Secondary / Muted Copy**: `#e8e1d3` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#252422` — grounded in `var(--sx-line-d)` in `:root` (`rgba(232,225,211,.16)`)
 - **Variable Token (`--edd-blocks-light-grey`)**: `#eeeeee` — grounded in `var(--edd-blocks-light-grey)` in `:root`
 - **Variable Token (`--sx-raise`)**: `#121212` — grounded in `var(--sx-raise)` in `:root`
-- **Variable Token (`--sx-bone`)**: `#e8e1d3` — grounded in `var(--sx-bone)` in `:root`
 - **Variable Token (`--sx-bone-2`)**: `#dcd3c1` — grounded in `var(--sx-bone-2)` in `:root`
 - **Variable Token (`--sx-red`)**: `#e1251b` — grounded in `var(--sx-red)` in `:root`
 - **Variable Token (`--sx-red-ink`)**: `#b3170f` — grounded in `var(--sx-red-ink)` in `:root`
 - **Variable Token (`--sx-red-lit`)**: `#ff5146` — grounded in `var(--sx-red-lit)` in `:root`
+- **Variable Token (`--sx-muted-l`)**: `#4b463e` — grounded in `var(--sx-muted-l)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -273,28 +273,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Archivo`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 80.64px`, `line-height: 72.576px`, `font-weight: 780`, `letter-spacing: -2.8224px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: clamp(2.7rem,7.6vw,8.2rem)`, `line-height: .92`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 106.56px`, `line-height: 101.232px`, `font-weight: 780`, `letter-spacing: -3.7296px`); rule `h2` (`font-size: clamp(1.5rem,2.4vw,2rem)`, `line-height: 1.1`, `letter-spacing: -.02em`, `font-weight: 760`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 1em`, `line-height: 1.8`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: .85rem`, `font-weight: 650`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 80.64px`, `line-height: 72.576px`, `font-weight: 780`, `letter-spacing: -2.8224px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 106.56px`, `line-height: 101.232px`, `font-weight: 780`, `letter-spacing: -3.7296px`); rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `southandstonestudio-com` (`South & Stone Studio · Web Design & Brand Identity`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.sx-head> — `southandstonestudio-com`)**:
-   - DOM & Selectors: Landmark `<header class="sx-head">` (`1440x76px`) hosting `South & Stone Studio · Web Design & ` navigation (`Services · Portfolio · Industries · Estimate Desk · Shop`), DOM attributes (`data-domain="southandstonestudio.com"`, `data-elementor-device-mode="desktop"`, `data-sx-industry`, `data-trade="contractors"`), and stylesheet rule `.hostinger-reach-block-connect__t... { color:1d1e20;font-weight:700;margin-bottom:4px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.sx-head> — `southandstonestudio-com`)` (`southandstonestudio-com`) adapts across `@media (max-width: 768px)`, `@media only screen and (min-width:768px)`, `@media (min-width:768px)`, `@media (min-width:1200px)` with `cubic-bezier(.65,0,.2,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,.6,.2,1)` transitions and links `Services · Portfolio · Industries · Estimate Desk · Shop`.
+   - DOM & Selectors: Landmark `<header class="sx-head">` (`1440x76px`) hosting `South & Stone Studio · Web Design & ` navigation (`Services · Portfolio · Industries · Estimate Desk · Shop`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-sx-industry`, `data-trade="contractors"`, `data-trade="salons"`), and stylesheet rule `.hostinger-reach-block-connect__t... { color:1d1e20;font-weight:700;margin-bottom:4px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.sx-head> — southandstonestudio-com)** (`southandstonestudio-com`) adapts across `@media (max-width: 768px)`, `@media only screen and (min-width:768px)`, `@media (min-width:768px)`, `@media (min-width:1200px)` with `cubic-bezier(.65,0,.2,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,.6,.2,1)` transitions and links `Services · Portfolio · Industries · Estimate Desk · Shop`.
 2. **Hero Stage & Focal Lead (<section.sx-hero> — `Every website has a better version`)**:
    - DOM & Selectors: Landmark `<section class="sx-hero">` presenting display lead `Every website has a better version.` and copy excerpt *"Booking projects now Written & built by Kelli Covey Fort Myers, F"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Every website has a better version.`.
 3. **Primary Showcase & Content Grid (<section.sx-sec> — `Booking projects now Written & bui`)**:
-   - DOM & Selectors: Landmark `<section class="sx-sec sx-t-bone">` rendering section `Booking projects now Written & built by Kelli Co` with copy *"Try the live demo Holloway Home Repair"*, asset references (`cdn-reach.hostinger.com`, `js.stripe.com`, `embed`, `south-stone-favicon.png`), and grid rule `hostinger-reach-block-connect__su... { color:727586;margin-bottom:4px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sx-sec> — `Booking projects now Written & bui`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1180px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="sx-sec sx-t-bone">` rendering section `Booking projects now Written & built by Kelli Co` with copy *"Try the live demo Holloway Home Repair"*, asset references (`cdn-reach.hostinger.com`, `js.stripe.com`, `embed`, `subscription.css`), and grid rule `.hostinger-reach-block-connect a { color:rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));text-dec... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.sx-sec> — Booking projects now Written & bui)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1180px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sx-fst-band> — `Try the live demo Holloway Home Re`)**:
-   - DOM & Selectors: Landmark `<section class="sx-fst-band">` framing `Try the live demo Holloway Home Repair` and `Websites for contractors from $1,250` (*"Websites for contractors from $1,250"*) with `#673de6` surface cards, `#ff9900` accents, and `.hostinger-reach-block-connect a { color:rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));text-dec... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sx-fst-band> — `Try the live demo Holloway Home Re`)` uses `3px`, `16px`, `8px`, `12px` radii, `#ff9900` highlights, and assets (cdn-reach.hostinger.com, js.stripe.com, embed).
+   - DOM & Selectors: Landmark `<section class="sx-fst-band">` framing `Try the live demo Holloway Home Repair` and `Websites for contractors from $1,250` (*"Websites for contractors from $1,250"*) with `#673de6` surface cards, `#e59016` accents, and `.hostinger-reach-block-dialog__ac... { display:flex;justify-content:flex-start;gap:10px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sx-fst-band> — Try the live demo Holloway Home Re)** uses `3px`, `16px`, `8px`, `12px` radii, `#e59016` highlights, and assets (cdn-reach.hostinger.com, js.stripe.com, embed).
 5. **Colophon & Global Directory Footer (<footer.sx-foot> — `http://southandstonestudio.com`)**:
    - DOM & Selectors: Landmark `<footer class="sx-foot">` anchoring `South & Stone Studio · Web Desig` footer links (`Services · Portfolio · Industries · Estimate Desk · Shop`), copy *"Eight concept sites see Meridian Contracting"*, and `#252422` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sx-foot> — `http://southandstonestudio.com`)` aligns to `1180px` (non-`@media` desktop container stylesheet rule) with `14px` lateral canvas padding with `2px` grid gap and attributes (data-domain="southandstonestudio.com", data-elementor-device-mode="desktop", data-sx-industry).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sx-foot> — http://southandstonestudio.com)** aligns to `1180px` (non-`@media` desktop container stylesheet rule) with `14px` lateral canvas padding with `2px` grid gap and attributes (data-elementor-device-mode="desktop", data-sx-industry, data-trade="contractors").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Booking projects now Written & built by Kelli Covey Fort Myers, FL"*
@@ -306,21 +306,22 @@ Scaffold `southandstonestudio-com` (`South & Stone Studio · Web Design & Brand 
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.2,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,.6,.2,1)`
 - **Extracted Stylesheet Rules (`southandstonestudio-com`)**:
 - `.hostinger-reach-block-connect__t... { color:1d1e20;font-weight:700;margin-bottom:4px }`
-- `hostinger-reach-block-connect__su... { color:727586;margin-bottom:4px }`
 - `.hostinger-reach-block-connect a { color:rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));text-dec... }`
 - `.hostinger-reach-block-dialog__ac... { display:flex;justify-content:flex-start;gap:10px }`
-- `er-reach-block-dialog__button_ind... { height:16px;width:16px }`
+- `.hostinger-reach-block-dialog__bu... { background:5029c2 }`
+- `.hostinger-reach-block-dialog__close { cursor:pointer }`
 - **Per-Selector Transition Rules**:
-- **Selector `stinger-reach-select-form-modal__...`**: `transition: border-color .2s ease` extracted from `southandstonestudio-com` stylesheet.
-- **Selector `a.edd-add-to-cart .edd-add-to-car...`**: `transition: opacity .1s!important` extracted from `southandstonestudio-com` stylesheet.
-- **Selector `textarea`**: `transition: all .3s` extracted from `southandstonestudio-com` stylesheet.
+- **Selector `a.edd-add-to-cart .edd-add-to-cart-label`**: `transition: opacity .1s` extracted from `southandstonestudio-com` stylesheet.
+- **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `southandstonestudio-com` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `southandstonestudio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.2,1)`)**: Governs interactive state transitions across `<header.sx-head>` and `<section.sx-sec>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `15190px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Every website has a better... (0%) -> Drag the red line. Watch a... (6%) -> Four ways in. Every one pri... (24%) -> A mark for your business, r... (42%) -> Five trades. Forty concept... (59%) -> Asked. Answered. No fine pr... (77%) -> You heard the pitch. Now se... (95%) -> Studio (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.2s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/services/` (listing, MPA), `/downloads/custom-logo/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`southandstonestudio-com`)**: Orchestrate `<section.sx-hero>` (`Every website has a better version.`, `80.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`southandstonestudio-com`)**: Implement `native` progression up to `15190px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`southandstonestudio-com`)**: Every website has a better... (0%) -> Drag the red line. Watch a... (6%) -> Four ways in. Every one pri... (24%) -> A mark for your business, r... (42%) -> Five trades. Forty concept... (59%) -> Asked. Answered. No fine pr... (77%) -> You heard the pitch. Now se... (95%) -> Studio (100%).
+- **Hover Micro-Interaction (`southandstonestudio-com` · `primary_cta`)**: Animate `color, borderColor` with `0.2s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`southandstonestudio-com`)**: Scaffold internal routes `/services/` (listing, MPA), `/downloads/custom-logo/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `southandstonestudio-com`.

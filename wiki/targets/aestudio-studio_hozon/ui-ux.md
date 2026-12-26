@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: aestudio-studio_hozon"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -68,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `aestudio-studio_hozon`)**:
-   - Landmark `<header class="header">` (`1440x98px`) hosting `Hozon — Pickle & Fermented Food Reci` navigation (`The app · The idea`), DOM attributes (`data-depth="-0.65"`, `data-depth="0.65"`, `data-depth="-0.3"`, `data-depth="0.4"`), and stylesheet rule `button { font:inherit;color:inherit }`.
+   - Landmark `<header class="header">` (`1440x98px`) hosting `Hozon — Pickle & Fermented Food Reci` navigation (`The app · The idea`), DOM attributes (`data-target="aestudio-studio_hozon"`), and stylesheet rule `button { font:inherit;color:inherit }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `HOZON`)**:
    - Landmark `<section class="hero">` presenting display lead `HOZON` and copy excerpt *"THE ART OF KEEPING."* over `#ffffff` canvas and `#20221c` ink.
 3. **Primary Showcase & Content Grid (<section.app-section> — `A little time. A lot of flavour.`)**:
-   - Landmark `<section class="app-section section-wrap">` rendering section `A little time. A lot of flavour.` with copy *"A pickling companion. A slower kind of good."*, asset references (`hozon`, `favicon.svg`, `jar-v1.webp`, `cucumber-v2.webp`), and grid rule `img { display:block;max-width:100%;height:auto }`.
+   - Landmark `<section class="app-section section-wrap">` rendering section `A little time. A lot of flavour.` with copy *"A pickling companion. A slower kind of good."*, asset references (`hozon`, `jar-v1.webp`, `cucumber-v2.webp`, `style-v4.css`), and grid rule `img { display:block;max-width:100%;height:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.idea-section> — `Pickle recipes. Fermented favourit`)**:
-   - Landmark `<section class="idea-section section-wrap">` framing `Pickle recipes. Fermented favourites.` and `Less waste. More wonder.` (*"FRESH TODAY. SAVOURED TOMORROW."*) with `#eef0e5` surface cards, `#008000` accents, and `focus-visible { outline:3px solid var(--green);outline-offset:6px }`.
+   - Landmark `<section class="idea-section section-wrap">` framing `Pickle recipes. Fermented favourites.` and `Less waste. More wonder.` (*"Turn everyday ingredients into something worth waiting for. Find "*) with `#eef0e5` surface cards, `#008000` accents, and `.skip { position:fixed;top:8px;left:8px;z-index:100;background:fff;padding:14px;... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://aestudio.studio/hozon`)**:
-   - Landmark `<footer class="footer">` anchoring `Hozon — Pickle & Fermented Food ` footer links (`The app · The idea`), copy *"Turn everyday ingredients into something worth waiting for. "*, and `#dedfd7` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Hozon — Pickle & Fermented Food ` footer links (`The app · The idea`), copy *"01 / THE COMPANION"*, and `#dedfd7` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-serko-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-serko-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Serko.ai · AI Travel Agent for Business Trips** (`https://www.serko.ai`). Serko.ai is an AI travel agent for work. Book personalized flights and hotels, follow company policy, manage disruptions and cancel with...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e8f3fe` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=11188px` / doc `12088px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `9px` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `3px`, `100%`, `50%`, `var(--radius--medium)`.
+- **Border Radius Scale**: `3px`, `100%`, `50%`, `1.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`).
@@ -61,14 +61,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0
 |---|---|---|
 | **Primary Canvas Substrate** | `#e8f3fe` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ebebeb` | `var(--osano-info-dialog-selected-background-color)` in `:root` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#058a5e` | `var(--osano-gpc-foreground-color)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#4b4f57` | `var(--aa-ink-soft)` in `:root` |
 | **Structural Hairline Border** | `#d8d8d8` | `var(--osano-info-dialog-border-color)` in `:root` |
 | **Variable Token (`--osano-info-dialog-border-subtle-color`)** | `#e9e9e9` | `var(--osano-info-dialog-border-subtle-color)` in `:root` |
 | **Variable Token (`--osano-info-dialog-inset-color`)** | `#f4f4f4` | `var(--osano-info-dialog-inset-color)` in `:root` |
+| **Variable Token (`--osano-info-dialog-selected-background-color`)** | `#ebebeb` | `var(--osano-info-dialog-selected-background-color)` in `:root` |
 | **Variable Token (`--osano-info-dialog-gpc-tint-color`)** | `#e7f9f0` | `var(--osano-info-dialog-gpc-tint-color)` in `:root` |
-| **Variable Token (`--osano-button-foreground-color`)** | `#ffffff` | `var(--osano-button-foreground-color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -100,10 +100,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 70.1985px`, `line-height: 70.1985px`, `font-weight: 500`, `letter-spacing: -2.10595px`); CSS variables `--osano-display-position: "bottom-left"`, `--library_typography---font-size--h1: 5.25rem`, `--library_typography---font-size--display: 6rem`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 62.3271px`, `line-height: 62.3271px`, `font-weight: 500`, `letter-spacing: -1.86981px`); CSS variables `--library_typography---font-size--h2: 4rem`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); CSS variables `--library_heading-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_text-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_spacing---section-space--small: 5rem`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 70.1985px`, `line-height: 70.1985px`, `font-weight: 500`, `letter-spacing: -2.10595px`); CSS variables `--osano-display-position: "bottom-left"`, `--library_typography---font-size--h1: 5.25rem`, `--library_typography---font-size--display: 6rem`; rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 62.3271px`, `line-height: 62.3271px`, `font-weight: 500`, `letter-spacing: -1.86981px`); CSS variables `--library_typography---font-size--h2: 4rem`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); CSS variables `--library_heading-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_text-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_spacing---section-space--small: 5rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,9 +113,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(0.525,0,0,1)`, `cubic-bezier(.22,1.15,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-serko-ai` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-serko-ai` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-serko-ai` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `www-serko-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.525,0,0,1)`)**: Governs interactive state transitions across `<header.nav1_header>` and `<section.col3_wrap>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -177,11 +177,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e8f3fe` / `#0
 2. **Hero Stage & Focal Lead (<section.hero1_wrap> — `The last travel agent you’ll ever `)**:
    - Landmark `<section class="hero1_wrap u-gradient-bg-1">` presenting display lead `The last travel agent you’ll ever need.` and copy excerpt *"Serko learns how you like to travel, finds the best flights and h"* over `#e8f3fe` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.col3_wrap> — `AI travel agent for business`)**:
-   - Landmark `<section class="col3_wrap">` rendering section `AI travel agent for business` with copy *"Venue, location, address..."*, asset references (`cdn.prod.website-files.com`, `serko-ai.webflow.shared.96cab25cb...`, `serko-ai.webflow.6aa12b65e6dd0b96...`, `clientParamBuilder.bundle.js`), and grid rule `summary { display:block }`.
+   - Landmark `<section class="col3_wrap">` rendering section `AI travel agent for business` with copy *"Venue, location, address..."*, asset references (`cdn.prod.website-files.com`, `serko-ai.webflow.shared.96cab25cb...`, `serko-ai.webflow.6aa12b65e6dd0b96...`, `6ac2cedae88ea428fe38bc41_web-app-...`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<section.feature1_wrap> — `How Serko.ai works`)**:
-   - Landmark `<section class="feature1_wrap u-background-3">` framing `How Serko.ai works` and `Business travel, booked in one chat.` (*"Trip details and preferences"*) with `#ebebeb` surface cards, `#0082f3` accents, and `video { vertical-align:baseline;display:inline-block }`.
-5. **Colophon & Global Directory Footer (<footer.osano-cm-window> — `https://www.serko.ai`)**:
-   - Landmark `<footer class="osano-cm-window">` anchoring `Serko.ai · AI Travel Agent for B` footer links (`Home · Platform · For companies · About · Sign up free`), copy *"Whether you’ve got a big client meeting in New York this Fri"*, and `#d8d8d8` structural dividers.
+   - Landmark `<section class="feature1_wrap u-background-3">` framing `How Serko.ai works` and `Business travel, booked in one chat.` (*"Trip details and preferences"*) with `#ffffff` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+5. **Colophon & Global Directory Footer (<footer.osano-cm-window--theme_modern> — `https://www.serko.ai`)**:
+   - Landmark `<footer class="osano-cm-window--theme_modern">` anchoring `Serko.ai · AI Travel Agent for B` footer links (`Home · Platform · For companies · About · Sign up free`), copy *"Whether you’ve got a big client meeting in New York this Fri"*, and `#d8d8d8` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The last travel agent you’ll ever need.` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `8%`): Active landmark `How Serko.ai works` · sticky/fixed elements: `2`
@@ -241,14 +241,14 @@ Declare and consume these exact custom properties extracted from `www-serko-ai` 
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e8f3fe` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ebebeb` — grounded in `var(--osano-info-dialog-selected-background-color)` in `:root`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
-- **Secondary / Muted Copy**: `#058a5e` — grounded in `var(--osano-gpc-foreground-color)` in `:root`
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#4b4f57` — grounded in `var(--aa-ink-soft)` in `:root`
 - **Structural Hairline Border**: `#d8d8d8` — grounded in `var(--osano-info-dialog-border-color)` in `:root`
 - **Variable Token (`--osano-info-dialog-border-subtle-color`)**: `#e9e9e9` — grounded in `var(--osano-info-dialog-border-subtle-color)` in `:root`
 - **Variable Token (`--osano-info-dialog-inset-color`)**: `#f4f4f4` — grounded in `var(--osano-info-dialog-inset-color)` in `:root`
+- **Variable Token (`--osano-info-dialog-selected-background-color`)**: `#ebebeb` — grounded in `var(--osano-info-dialog-selected-background-color)` in `:root`
 - **Variable Token (`--osano-info-dialog-gpc-tint-color`)**: `#e7f9f0` — grounded in `var(--osano-info-dialog-gpc-tint-color)` in `:root`
-- **Variable Token (`--osano-button-foreground-color`)**: `#ffffff` — grounded in `var(--osano-button-foreground-color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -258,34 +258,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `9px` horizontal padding
 - **Media Queries**: `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)`
-- **Corner Radii**: `3px`, `100%`, `50%`, `var(--radius--medium)`
+- **Corner Radii**: `3px`, `100%`, `50%`, `1.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Jokker`
 - **Body Font Stack**: `Jokker`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 70.1985px`, `line-height: 70.1985px`, `font-weight: 500`, `letter-spacing: -2.10595px`); CSS variables `--osano-display-position: "bottom-left"`, `--library_typography---font-size--h1: 5.25rem`, `--library_typography---font-size--display: 6rem`
-- **H2 Section Rule**: live computed `h2` (`font-size: 62.3271px`, `line-height: 62.3271px`, `font-weight: 500`, `letter-spacing: -1.86981px`); CSS variables `--library_typography---font-size--h2: 4rem`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); CSS variables `--library_heading-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_text-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_spacing---section-space--small: 5rem`
+- **H1 Display Rule**: live computed `h1` (`font-size: 70.1985px`, `line-height: 70.1985px`, `font-weight: 500`, `letter-spacing: -2.10595px`); CSS variables `--osano-display-position: "bottom-left"`, `--library_typography---font-size--h1: 5.25rem`, `--library_typography---font-size--display: 6rem`; rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 62.3271px`, `line-height: 62.3271px`, `font-weight: 500`, `letter-spacing: -1.86981px`); CSS variables `--library_typography---font-size--h2: 4rem`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); CSS variables `--library_heading-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_text-style---letter-spacing: var(--library_typography---letter-spacing--0em)`, `--library_spacing---section-space--small: 5rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-serko-ai` (`Serko.ai · AI Travel Agent for Business Trips`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav1_header> — `www-serko-ai`)**:
    - DOM & Selectors: Landmark `<header class="nav1_header">` (`1440x75px`) hosting `Serko.ai · AI Travel Agent for Busin` navigation (`Home · Platform · For companies · About · Sign up free`), DOM attributes (`data-wf-domain="www.serko.ai"`, `data-wf-page="6aa12b65e6dd0b96a2a83430"`, `data-wf-site="6aa12b65e6dd0b96a2a8345b"`, `data-wf-intellimize-customer-id="117114932"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav1_header> — `www-serko-ai`)` (`www-serko-ai`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(0.525,0,0,1)`, `cubic-bezier(.22,1.15,.36,1)` transitions and links `Home · Platform · For companies · About · Sign up free`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav1_header> — www-serko-ai)** (`www-serko-ai`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(0.525,0,0,1)`, `cubic-bezier(.22,1.15,.36,1)` transitions and links `Home · Platform · For companies · About · Sign up free`.
 2. **Hero Stage & Focal Lead (<section.hero1_wrap> — `The last travel agent you’ll ever `)**:
    - DOM & Selectors: Landmark `<section class="hero1_wrap u-gradient-bg-1">` presenting display lead `The last travel agent you’ll ever need.` and copy excerpt *"Serko learns how you like to travel, finds the best flights and h"* over `#e8f3fe` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#e8f3fe` background with `#000000` headline `The last travel agent you’ll ever need.`.
 3. **Primary Showcase & Content Grid (<section.col3_wrap> — `AI travel agent for business`)**:
-   - DOM & Selectors: Landmark `<section class="col3_wrap">` rendering section `AI travel agent for business` with copy *"Venue, location, address..."*, asset references (`cdn.prod.website-files.com`, `serko-ai.webflow.shared.96cab25cb...`, `serko-ai.webflow.6aa12b65e6dd0b96...`, `clientParamBuilder.bundle.js`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.col3_wrap> — `AI travel agent for business`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="col3_wrap">` rendering section `AI travel agent for business` with copy *"Venue, location, address..."*, asset references (`cdn.prod.website-files.com`, `serko-ai.webflow.shared.96cab25cb...`, `serko-ai.webflow.6aa12b65e6dd0b96...`, `6ac2cedae88ea428fe38bc41_web-app-...`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.col3_wrap> — AI travel agent for business)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.feature1_wrap> — `How Serko.ai works`)**:
-   - DOM & Selectors: Landmark `<section class="feature1_wrap u-background-3">` framing `How Serko.ai works` and `Business travel, booked in one chat.` (*"Trip details and preferences"*) with `#ebebeb` surface cards, `#0082f3` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.feature1_wrap> — `How Serko.ai works`)` uses `3px`, `100%`, `50%`, `var(--radius--medium)` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, serko-ai.webflow.shared.96cab25cb..., serko-ai.webflow.6aa12b65e6dd0b96...).
-5. **Colophon & Global Directory Footer (<footer.osano-cm-window> — `https://www.serko.ai`)**:
-   - DOM & Selectors: Landmark `<footer class="osano-cm-window">` anchoring `Serko.ai · AI Travel Agent for B` footer links (`Home · Platform · For companies · About · Sign up free`), copy *"Whether you’ve got a big client meeting in New York this Fri"*, and `#d8d8d8` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.osano-cm-window> — `https://www.serko.ai`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.serko.ai", data-wf-page="6aa12b65e6dd0b96a2a83430", data-wf-site="6aa12b65e6dd0b96a2a8345b").
+   - DOM & Selectors: Landmark `<section class="feature1_wrap u-background-3">` framing `How Serko.ai works` and `Business travel, booked in one chat.` (*"Trip details and preferences"*) with `#ffffff` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.feature1_wrap> — How Serko.ai works)** uses `3px`, `100%`, `50%`, `1.5rem` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, serko-ai.webflow.shared.96cab25cb..., serko-ai.webflow.6aa12b65e6dd0b96...).
+5. **Colophon & Global Directory Footer (<footer.osano-cm-window--theme_modern> — `https://www.serko.ai`)**:
+   - DOM & Selectors: Landmark `<footer class="osano-cm-window--theme_modern">` anchoring `Serko.ai · AI Travel Agent for B` footer links (`Home · Platform · For companies · About · Sign up free`), copy *"Whether you’ve got a big client meeting in New York this Fri"*, and `#d8d8d8` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.osano-cm-window--theme_modern> — https://www.serko.ai)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.serko.ai", data-wf-page="6aa12b65e6dd0b96a2a83430", data-wf-site="6aa12b65e6dd0b96a2a8345b").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Serko learns how you like to travel, finds the best flights and hotels for you to..."*
@@ -297,20 +297,22 @@ Scaffold `www-serko-ai` (`Serko.ai · AI Travel Agent for Business Trips`) with 
 - **Primary Easing Functions**: `cubic-bezier(0.525,0,0,1)`, `cubic-bezier(.22,1.15,.36,1)`
 - **Extracted Stylesheet Rules (`www-serko-ai`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-serko-ai` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-serko-ai` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-serko-ai` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `www-serko-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.525,0,0,1)`)**: Governs interactive state transitions across `<header.nav1_header>` and `<section.col3_wrap>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12088px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: The last travel agent you’l... (0%) -> How Serko.ai works (8%) -> Cancel free up to 3 hours b... (23%) -> from booking to back home. (46%) -> from booking to back home. (61%) -> Start booking (84%) -> How much does Serko.ai cost? (99%) -> How will I know if there's... (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/about` (about, direct), `/for-companies` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-serko-ai`)**: Orchestrate `<section.hero1_wrap>` (`The last travel agent you’ll ever...`, `70.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.525,0,0,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-serko-ai`)**: Implement `native` progression up to `12088px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-serko-ai`)**: The last travel agent you’l... (0%) -> How Serko.ai works (8%) -> Cancel free up to 3 hours b... (23%) -> from booking to back home. (46%) -> from booking to back home. (61%) -> Start booking (84%) -> How much does Serko.ai cost? (99%) -> How will I know if there's... (100%).
+- **Hover & State Micro-Physics (`www-serko-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero1_wrap>` and `<section.col3_wrap>` with `cubic-bezier(0.525,0,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-serko-ai`)**: Scaffold internal routes `/about` (about, direct), `/for-companies` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-serko-ai`.

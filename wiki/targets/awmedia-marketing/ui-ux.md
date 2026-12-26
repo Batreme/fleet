@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: awmedia-marketing"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Rethink Sans`
 - **Body Font Stack**: `Rethink Sans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 152.64px`, `line-height: 137.376px`, `font-weight: 700`, `letter-spacing: -8.3952px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 152.64px`, `line-height: 137.376px`, `font-weight: 700`, `letter-spacing: -8.3952px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `).hero-title` (`font-size: clamp(54px,10.6vw,176px)`, `line-height: .9`, `letter-spacing: -.055em`, `font-weight: 700`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 89.28px`, `line-height: 87.4944px`, `font-weight: 600`, `letter-spacing: -4.0176px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: clamp(38px,4.6vw,72px)`)
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: 16.5px`, `line-height: 1.62`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 17px`, `line-height: 1.5`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -69,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.nav> — `awmedia-marketing`)**:
-   - Landmark `<header class="nav">` (`1440x60px`) hosting `AW Media & Marketing · UK Web Design` navigation (`How We Work · Industries · About · Blog`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-liquid="cursor"`, `data-liquid="pill"`), and stylesheet rule `.cta.nf { min-height:100svh;padding:calc(var(--nav-h) + 9vh) 0 12vh;place-items:ce... }`.
+   - Landmark `<header class="nav">` (`1440x60px`) hosting `AW Media & Marketing · UK Web Design` navigation (`How We Work · Industries · About · Blog`), DOM attributes (`data-liquid="pill"`, `data-hero-media`, `data-src-webm="/glass/video/hero-cin..."`, `data-src-mp4="/glass/video/hero-cin..."`), and stylesheet rule `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Designed properly. Built faster.`)**:
    - Landmark `<section class="hero">` presenting display lead `Designed properly. Built faster.` and copy excerpt *"An award-⁠winning UK studio shipping bespoke websites at AI-⁠acce"* over `#000000` canvas and `#f5f5f7` ink.
 3. **Primary Showcase & Content Grid (<section.built> — `Built like this.`)**:
-   - Landmark `<section class="built">` rendering section `Built like this.` with copy *"UK Web Design Studio · Since 2016"*, asset references (`0dc02305a3505331-s.p.045lmq4bb63o...`, `aw-logo.png`, `04rv9lq_~p.97.css`, `0yrizplp3s9dt.css`), and grid rule `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`.
+   - Landmark `<section class="built">` rendering section `Built like this.` with copy *"UK Web Design Studio · Since 2016"*, asset references (`0dc02305a3505331-s.p.045lmq4bb63o...`, `aw-logo.png`, `04rv9lq_~p.97.css`, `0yrizplp3s9dt.css`), and grid rule `.nf-popular { margin-top:8vh }`.
 4. **Interactive Detail & Feature Matrix (<section.trusted> — `Award-winning design, AI-accelerat`)**:
-   - Landmark `<section class="trusted">` framing `Award-winning design, AI-accelerated where it cou...` and `From idea to live. Sites that ship.` (*"Designed properly."*) with `#111111` surface cards, `#ffffff` accents, and `.hero-sub.nf-sub { max-width:520px;margin-top:28px }`.
+   - Landmark `<section class="trusted">` framing `Award-winning design, AI-accelerated where it cou...` and `From idea to live. Sites that ship.` (*"Designed properly."*) with `#111111` surface cards, `#ffffff` accents, and `.nf-links { flex-wrap:wrap;justify-content:center;gap:10px;display:flex }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://awmedia.marketing/`)**:
    - Landmark `<footer class="footer">` anchoring `AW Media & Marketing · UK Web De` footer links (`How We Work · Industries · About · Blog`), copy *"An award-winning UK studio shipping bespoke websites at AI-a"*, and `#1a1a1a` structural dividers.

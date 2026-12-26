@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: actl-me"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "actl-me"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#000080`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#ffffff`)"
 ---
 
 # UI Design System & Master Generation Blueprint: actl-me
@@ -30,10 +30,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ACTL — Arabian Community Tennis League** (`https://actl.me/`). Find your next tennis match in Dubai. Discover the ACTL community, challenge players, follow your ranking and explore ACTL merchandise.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#000080`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#ffffff`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a2952` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ede6c4` primary typography and `#000080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a2952` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ede6c4` primary typography and `#ffffff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Georgia` for display copy (`Find your people.`) with `montreal`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28px`, padding `26px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -61,10 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a2952` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ede6c4` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000080` | `body { background: navy }` (`#000080`) |
-| **Interactive Accent / Highlight** | `#000080` | `.collection-colours button { color: navy }` (`#000080`) |
-| **Secondary / Muted Copy** | `#8d251a` | `.checkout-error { color: #8d251a }` |
-| **Structural Hairline Border** | `#6e7c84` | `.header-cta { border: #6e7c84 }` |
+| **Elevated Surface / Card Substrate** | `#000080` | `.skip:focus { background: navy }` (`#000080`) |
+| **Interactive Accent / Highlight** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#9a967f` | contrast-calibrated muted step derived from live computed `html` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#3f556c` | `footer { border-top: #3f556c }` |
 | **Variable Token (`--lime`)** | `#aaf136` | `var(--lime)` in `:root` |
 | **Variable Token (`--paper`)** | `#f4f4f2` | `var(--paper)` in `:root` |
 
@@ -79,9 +79,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 | `--actl-me-bg` | `#0a2952` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--actl-me-ink` | `#ede6c4` | Primary Typography Ink (computed-derived) |
 | `--actl-me-surface` | `#000080` | Surface Substrate (computed-derived) |
-| `--actl-me-accent` | `#000080` | Interactive Accent (computed-derived) |
-| `--actl-me-muted` | `#8d251a` | Secondary Ink (computed-derived) |
-| `--actl-me-border` | `#6e7c84` | Structural Border (computed-derived) |
+| `--actl-me-accent` | `#ffffff` | Interactive Accent (computed-derived) |
+| `--actl-me-muted` | `#9a967f` | Secondary Ink (computed-derived) |
+| `--actl-me-border` | `#3f556c` | Structural Border (computed-derived) |
 | `--actl-me-container` | `1440px` | Container Bound (computed-derived) |
 | `--actl-me-gap` | `28px` | Grid Gutter (computed-derived) |
 | `--actl-me-pad` | `26px` | Lateral Padding (computed-derived) |
@@ -98,9 +98,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 118.08px`, `line-height: 122.803px`, `font-weight: 700`, `letter-spacing: -4.1328px`); rule `h1` (`font-size: clamp(60px,14vw,90px)`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 93.6px`, `line-height: 97.344px`, `font-weight: 700`, `letter-spacing: -3.276px`); rule `,h2` (`line-height: 1.04`, `letter-spacing: -.035em`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "montreal", "montreal Fallback"`; rule `p` (`font-size: 15px`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 118.08px`, `line-height: 122.803px`, `font-weight: 700`, `letter-spacing: -4.1328px`); rule `)h1` (`font-size: clamp(70px,8.2vw,132px)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 93.6px`, `line-height: 97.344px`, `font-weight: 700`, `letter-spacing: -3.276px`); rule `h2` (`line-height: 1.04`, `letter-spacing: -.035em`, `font-weight: 700`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "montreal", "montreal Fallback"`; rule `)p` (`line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: normal`, `font-weight: 400`); rule `small` (`font-size: 16px`, `letter-spacing: 0`).
 
 ---
@@ -135,7 +135,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.league> (w=1440px)                            | │
 │ | H1: Find your people.                                              | │
-│ | Substrate: #0a2952 | Ink: #ede6c4 | Accent: #000080                | │
+│ | Substrate: #0a2952 | Ink: #ede6c4 | Accent: #ffffff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.app>) max-w: 1440px                        | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +170,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `actl-me`)**:
-   - Landmark `<header class="header">` (`1325x68px`) hosting `ACTL — Arabian Community Tennis Leag` navigation (`The league · The app · The shop · Contact`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r185"`, `data-reveal="true"`, `data-reveal="true"`), and stylesheet rule `real_ae148c7a-module__pSTb6W__cla... { font-family:montreal,montreal Fallback }`.
+   - Landmark `<header class="header">` (`1325x68px`) hosting `ACTL — Arabian Community Tennis Leag` navigation (`The league · The app · The shop · Contact`), DOM attributes (`data-reveal="true"`, `data-reveal="true"`, `data-reveal="true"`, `data-nimg="1"`), and stylesheet rule `.montreal_ae148c7a-module__pSTb6W... { --font-body:"montreal", "montreal Fallback" }`.
 2. **Hero Stage & Focal Lead (<section.league> — `Find your people.`)**:
    - Landmark `<section class="league section">` presenting display lead `Find your people.` and copy excerpt *"Arabian Community Tennis League · Dubai"* over `#0a2952` canvas and `#ede6c4` ink.
 3. **Primary Showcase & Content Grid (<section.app> — `Your kind of tennis.`)**:
-   - Landmark `<section class="app section">` rendering section `Your kind of tennis.` with copy *"A shared court. A new rival. A reason to play again. Welcome to A"*, asset references (`NeueMontreal_Bold-s.p.1cs3sgkx_vm...`, `NeueMontreal_Regular-s.p.3qaxr7gv...`, `actl-logo.png`, `0xt1j8hd4-iqd.css`), and grid rule `treal_ae148c7a-module__pSTb6W__va... { --font-body:"montreal", "montreal Fallback" }`.
+   - Landmark `<section class="app section">` rendering section `Your kind of tennis.` with copy *"A shared court. A new rival. A reason to play again. Welcome to A"*, asset references (`NeueMontreal_Bold-s.p.1cs3sgkx_vm...`, `NeueMontreal_Regular-s.p.3qaxr7gv...`, `actl-logo.png`, `0xt1j8hd4-iqd.css`), and grid rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
 4. **Interactive Detail & Feature Matrix (<section.match-section> — `Less organising. More playing.`)**:
-   - Landmark `<section class="match-section section">` framing `Less organising. More playing.` and `One more set? Always.` (*"More than the match"*) with `#000080` surface cards, `#000080` accents, and `root { --navy:0a2952;--lime:aaf136;--cream:ede6c4;--paper:f4f4f2 }`.
+   - Landmark `<section class="match-section section">` framing `Less organising. More playing.` and `One more set? Always.` (*"More than the match"*) with `#000080` surface cards, `#ffffff` accents, and `button { font:inherit }`.
 5. **Colophon & Global Directory Footer (<footer.header-cta> — `https://actl.me/`)**:
-   - Landmark `<footer class="header-cta">` anchoring `ACTL — Arabian Community Tennis ` footer links (`The league · The app · The shop · Contact`), copy *"A little competition. A lot of community."*, and `#6e7c84` structural dividers.
+   - Landmark `<footer class="header-cta">` anchoring `ACTL — Arabian Community Tennis ` footer links (`The league · The app · The shop · Contact`), copy *"A little competition. A lot of community."*, and `#3f556c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Find your people.` · sticky/fixed elements: `2`
 - **Step 02** (`y=1500px`, `16%`): Active landmark `Make your move.` · sticky/fixed elements: `2`
@@ -199,11 +199,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `actl-me` (**ACTL — Arabian Community Tennis League** — `https://actl.me/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#000080`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a2952` / `#ffffff`).
 - **Identity & Domain Context**: Find your next tennis match in Dubai. Discover the ACTL community, challenge players, follow your ranking and explore ACTL merchandise.
-- **Primary Substrate**: `#0a2952` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ede6c4`, **Accent / Highlight**: `#000080`.
+- **Primary Substrate**: `#0a2952` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ede6c4`, **Accent / Highlight**: `#ffffff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a2952` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ede6c4` primary typography and `#000080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a2952` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ede6c4` primary typography and `#ffffff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Georgia` for display copy (`Find your people.`) with `montreal`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28px`, padding `26px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -220,9 +220,9 @@ Declare and consume these exact custom properties extracted from `actl-me` in yo
   --actl-me-bg: #0a2952; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (actl-me) */
   --actl-me-ink: #ede6c4; /* Primary Typography Ink (computed-derived) (actl-me) */
   --actl-me-surface: #000080; /* Surface Substrate (computed-derived) (actl-me) */
-  --actl-me-accent: #000080; /* Interactive Accent (computed-derived) (actl-me) */
-  --actl-me-muted: #8d251a; /* Secondary Ink (computed-derived) (actl-me) */
-  --actl-me-border: #6e7c84; /* Structural Border (computed-derived) (actl-me) */
+  --actl-me-accent: #ffffff; /* Interactive Accent (computed-derived) (actl-me) */
+  --actl-me-muted: #9a967f; /* Secondary Ink (computed-derived) (actl-me) */
+  --actl-me-border: #3f556c; /* Structural Border (computed-derived) (actl-me) */
   --actl-me-container: 1440px; /* Container Bound (computed-derived) (actl-me) */
   --actl-me-gap: 28px; /* Grid Gutter (computed-derived) (actl-me) */
   --actl-me-pad: 26px; /* Lateral Padding (computed-derived) (actl-me) */
@@ -234,10 +234,10 @@ Declare and consume these exact custom properties extracted from `actl-me` in yo
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0a2952` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ede6c4` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000080` — grounded in `body { background: navy }` (`#000080`)
-- **Interactive Accent / Highlight**: `#000080` — grounded in `.collection-colours button { color: navy }` (`#000080`)
-- **Secondary / Muted Copy**: `#8d251a` — grounded in `.checkout-error { color: #8d251a }`
-- **Structural Hairline Border**: `#6e7c84` — grounded in `.header-cta { border: #6e7c84 }`
+- **Elevated Surface / Card Substrate**: `#000080` — grounded in `.skip:focus { background: navy }` (`#000080`)
+- **Interactive Accent / Highlight**: `#ffffff` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#9a967f` — grounded in contrast-calibrated muted step derived from live computed `html` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#3f556c` — grounded in `footer { border-top: #3f556c }`
 - **Variable Token (`--lime`)**: `#aaf136` — grounded in `var(--lime)` in `:root`
 - **Variable Token (`--paper`)**: `#f4f4f2` — grounded in `var(--paper)` in `:root`
 
@@ -255,28 +255,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Georgia`
 - **Body Font Stack**: `montreal`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 118.08px`, `line-height: 122.803px`, `font-weight: 700`, `letter-spacing: -4.1328px`); rule `h1` (`font-size: clamp(60px,14vw,90px)`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 93.6px`, `line-height: 97.344px`, `font-weight: 700`, `letter-spacing: -3.276px`); rule `,h2` (`line-height: 1.04`, `letter-spacing: -.035em`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "montreal", "montreal Fallback"`; rule `p` (`font-size: 15px`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 118.08px`, `line-height: 122.803px`, `font-weight: 700`, `letter-spacing: -4.1328px`); rule `)h1` (`font-size: clamp(70px,8.2vw,132px)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 93.6px`, `line-height: 97.344px`, `font-weight: 700`, `letter-spacing: -3.276px`); rule `h2` (`line-height: 1.04`, `letter-spacing: -.035em`, `font-weight: 700`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "montreal", "montreal Fallback"`; rule `)p` (`line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: normal`, `font-weight: 400`); rule `small` (`font-size: 16px`, `letter-spacing: 0`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `actl-me` (`ACTL — Arabian Community Tennis League`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `actl-me`)**:
-   - DOM & Selectors: Landmark `<header class="header">` (`1325x68px`) hosting `ACTL — Arabian Community Tennis Leag` navigation (`The league · The app · The shop · Contact`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r185"`, `data-reveal="true"`, `data-reveal="true"`), and stylesheet rule `real_ae148c7a-module__pSTb6W__cla... { font-family:montreal,montreal Fallback }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `actl-me`)` (`actl-me`) adapts across `@media (max-width:1000px)`, `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:600px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `The league · The app · The shop · Contact`.
+   - DOM & Selectors: Landmark `<header class="header">` (`1325x68px`) hosting `ACTL — Arabian Community Tennis Leag` navigation (`The league · The app · The shop · Contact`), DOM attributes (`data-reveal="true"`, `data-reveal="true"`, `data-reveal="true"`, `data-nimg="1"`), and stylesheet rule `.montreal_ae148c7a-module__pSTb6W... { --font-body:"montreal", "montreal Fallback" }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — actl-me)** (`actl-me`) adapts across `@media (max-width:1000px)`, `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:600px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `The league · The app · The shop · Contact`.
 2. **Hero Stage & Focal Lead (<section.league> — `Find your people.`)**:
    - DOM & Selectors: Landmark `<section class="league section">` presenting display lead `Find your people.` and copy excerpt *"Arabian Community Tennis League · Dubai"* over `#0a2952` canvas and `#ede6c4` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0a2952` background with `#ede6c4` headline `Find your people.`.
 3. **Primary Showcase & Content Grid (<section.app> — `Your kind of tennis.`)**:
-   - DOM & Selectors: Landmark `<section class="app section">` rendering section `Your kind of tennis.` with copy *"A shared court. A new rival. A reason to play again. Welcome to A"*, asset references (`NeueMontreal_Bold-s.p.1cs3sgkx_vm...`, `NeueMontreal_Regular-s.p.3qaxr7gv...`, `actl-logo.png`, `0xt1j8hd4-iqd.css`), and grid rule `treal_ae148c7a-module__pSTb6W__va... { --font-body:"montreal", "montreal Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.app> — `Your kind of tennis.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `26px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="app section">` rendering section `Your kind of tennis.` with copy *"A shared court. A new rival. A reason to play again. Welcome to A"*, asset references (`NeueMontreal_Bold-s.p.1cs3sgkx_vm...`, `NeueMontreal_Regular-s.p.3qaxr7gv...`, `actl-logo.png`, `0xt1j8hd4-iqd.css`), and grid rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.app> — Your kind of tennis.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `26px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.match-section> — `Less organising. More playing.`)**:
-   - DOM & Selectors: Landmark `<section class="match-section section">` framing `Less organising. More playing.` and `One more set? Always.` (*"More than the match"*) with `#000080` surface cards, `#000080` accents, and `root { --navy:0a2952;--lime:aaf136;--cream:ede6c4;--paper:f4f4f2 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.match-section> — `Less organising. More playing.`)` uses `30px`, `40px`, `32px`, `35px` radii, `#000080` highlights, and assets (NeueMontreal_Bold-s.p.1cs3sgkx_vm..., NeueMontreal_Regular-s.p.3qaxr7gv..., actl-logo.png).
+   - DOM & Selectors: Landmark `<section class="match-section section">` framing `Less organising. More playing.` and `One more set? Always.` (*"More than the match"*) with `#000080` surface cards, `#ffffff` accents, and `button { font:inherit }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.match-section> — Less organising. More playing.)** uses `30px`, `40px`, `32px`, `35px` radii, `#ffffff` highlights, and assets (NeueMontreal_Bold-s.p.1cs3sgkx_vm..., NeueMontreal_Regular-s.p.3qaxr7gv..., actl-logo.png).
 5. **Colophon & Global Directory Footer (<footer.header-cta> — `https://actl.me/`)**:
-   - DOM & Selectors: Landmark `<footer class="header-cta">` anchoring `ACTL — Arabian Community Tennis ` footer links (`The league · The app · The shop · Contact`), copy *"A little competition. A lot of community."*, and `#6e7c84` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.header-cta> — `https://actl.me/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `26px` lateral canvas padding with `28px` grid gap and attributes (data-precedence="next", data-engine="three.js r185", data-reveal="true").
+   - DOM & Selectors: Landmark `<footer class="header-cta">` anchoring `ACTL — Arabian Community Tennis ` footer links (`The league · The app · The shop · Contact`), copy *"A little competition. A lot of community."*, and `#3f556c` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.header-cta> — https://actl.me/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `26px` lateral canvas padding with `28px` grid gap and attributes (data-reveal="true", data-reveal="true", data-reveal="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Arabian Community Tennis League · Dubai"*
@@ -287,11 +287,11 @@ Scaffold `actl-me` (`ACTL — Arabian Community Tennis League`) with these exact
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`actl-me`)**:
-- `real_ae148c7a-module__pSTb6W__cla... { font-family:montreal,montreal Fallback }`
-- `treal_ae148c7a-module__pSTb6W__va... { --font-body:"montreal", "montreal Fallback" }`
-- `root { --navy:0a2952;--lime:aaf136;--cream:ede6c4;--paper:f4f4f2 }`
+- `.montreal_ae148c7a-module__pSTb6W... { --font-body:"montreal", "montreal Fallback" }`
 - `html { scroll-behavior:smooth;scroll-padding-top:100px }`
-- `body { background:var(--navy);color:var(--cream);font-family:var(--font-body),... }`
+- `button { font:inherit }`
+- `img { max-width:100%;height:auto;display:block }`
+- `.wordmark { flex-shrink:0;width:112px;display:block }`
 - **Per-Selector Transition Rules**:
 - **Selector `.button`**: `transition: transform .2s,background .2s` extracted from `actl-me` stylesheet.
 - **Selector `.collection-colours button`**: `transition: background .2s,border-color .2s` extracted from `actl-me` stylesheet.
@@ -299,9 +299,10 @@ Scaffold `actl-me` (`ACTL — Arabian Community Tennis League`) with these exact
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `10391px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Find your people. (0%) -> Make your move. (16%) -> Simply love to play. (23%) -> Simply love to play. (30%) -> Your kind of tennis. (36%) -> Your kind of tennis. (43%) -> Less organising. More playing. (50%) -> One more set? Always. (57%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.2s, 0.2s ease, ease`.
+- **Dynamic Hero Entry Choreography (`actl-me`)**: Orchestrate `<section.league>` (`Find your people.`, `118.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`actl-me`)**: Implement `wheel` progression up to `10391px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`actl-me`)**: Find your people. (0%) -> Make your move. (16%) -> Simply love to play. (23%) -> Simply love to play. (30%) -> Your kind of tennis. (36%) -> Your kind of tennis. (43%) -> Less organising. More playing. (50%) -> One more set? Always. (57%).
+- **Hover Micro-Interaction (`actl-me` · `primary_cta`)**: Animate `transform` with `0.2s, 0.2s ease, ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `actl-me`.

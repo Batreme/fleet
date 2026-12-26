@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: mont-rural-emblematica-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://mont-rural.emblematica.agency"
 final_url: "https://mont-rural.emblematica.agency/"
 status: analyzed

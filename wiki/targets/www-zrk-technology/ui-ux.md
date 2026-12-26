@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-zrk-technology"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Inter display`
 - **Body Font Stack**: `Inter display`
 - **Monospace / Technical Font Stack**: `Geist mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`)
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h1` (`font-size: 2em`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -36,9 +36,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#050505` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#dddddd` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#222222` | `.w-slider-nav-invert>div.w-active { background-color: #222222 }` |
+| **Elevated Surface / Card Substrate** | `#000000` | `.preloader._404 { background-color: #000000 }` |
 | **Interactive Accent / Highlight** | `#ffa500` | `.nav-link:hover { color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#333333` | live computed `footer` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#999999` | `.w-select::placeholder { color: #999999 }` |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--orange`)** | `#fc4f00` | `var(--orange)` in `:root` |
 
@@ -56,9 +56,9 @@ http_status: 200
 | `--char` | `1` | Design System Custom Token |
 | `--www-zrk-technolo-bg` | `#050505` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--www-zrk-technolo-ink` | `#dddddd` | Primary Typography Ink (computed-derived) |
-| `--www-zrk-technolo-surface` | `#222222` | Surface Substrate (computed-derived) |
+| `--www-zrk-technolo-surface` | `#000000` | Surface Substrate (computed-derived) |
 | `--www-zrk-technolo-accent` | `#ffa500` | Interactive Accent (computed-derived) |
-| `--www-zrk-technolo-muted` | `#333333` | Secondary Ink (computed-derived) |
+| `--www-zrk-technolo-muted` | `#999999` | Secondary Ink (computed-derived) |
 | `--www-zrk-technolo-border` | `#3898ec` | Structural Border (computed-derived) |
 | `--www-zrk-technolo-container` | `97.7778rem` | Container Bound (computed-derived) |
 | `--www-zrk-technolo-gap` | `16px` | Grid Gutter (computed-derived) |
@@ -72,8 +72,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<main.main> — `Zirka is a Shahed interceptor with`)**:
    - Landmark `<main class="main">` presenting display lead `Zirka is a Shahed interceptor with auto-guidance` and copy excerpt *"i n t e r c e p t o r"* over `#050505` canvas and `#dddddd` ink.
 3. **Primary Showcase & Content Grid (<main.main:nth(2)> — `Z i r k a i s a S h a h e d i n t `)**:
-   - Landmark `<main class="main">` rendering section `Z i r k a i s a S h a h e d i n t e r c e p t o r...` with copy *"a u t o - g u i d a n c e"*, asset references (`cdn.prod.website-files.com`, `zirka-awwwards.webflow.shared.2f0...`, `6a4281712b40a844defb5fdd_180x180.png`, `6a1573e5debd7fd87a125ab4_180x180.png`), and grid rule `summary { display:block }`.
+   - Landmark `<main class="main">` rendering section `Z i r k a i s a S h a h e d i n t e r c e p t o r...` with copy *"a u t o - g u i d a n c e"*, asset references (`cdn.prod.website-files.com`, `zirka-awwwards.webflow.shared.2f0...`, `6a4281712b40a844defb5fdd_180x180.png`, `6a1573e5debd7fd87a125ab4_180x180.png`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<main.main:nth(3)> — `A l l U k r a i n i a n i n t e r `)**:
-   - Landmark `<main class="main">` framing `A l l U k r a i n i a n i n t e r c e p t i o n e...` and `F i r s t s t r i k e s o n U k r a i n e` (*"i n t e r c e p t i o n"*) with `#222222` surface cards, `#ffa500` accents, and `video { vertical-align:baseline;display:inline-block }`.
+   - Landmark `<main class="main">` framing `A l l U k r a i n i a n i n t e r c e p t i o n e...` and `F i r s t s t r i k e s o n U k r a i n e` (*"i n t e r c e p t i o n"*) with `#000000` surface cards, `#ffa500` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer-2> — `https://www.zrk.technology/`)**:
    - Landmark `<footer class="footer-2">` anchoring `Shahed interceptor with auto-gui` footer links (`EN · ua · Threat · Features · Effectiveness`), copy *"e x p e r i e n c e"*, and `#3898ec` structural dividers.

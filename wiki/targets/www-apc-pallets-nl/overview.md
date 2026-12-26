@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-apc-pallets-nl"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://www.apc-pallets.nl/"
 final_url: "https://www.apc-pallets.nl/"
 status: analyzed

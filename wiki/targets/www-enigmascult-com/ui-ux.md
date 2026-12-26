@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-enigmascult-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,9 +14,9 @@ http_status: 200
 - **Target**: `www-enigmascult-com` (**Enigma – Sneaker Auctions, Mystery Boxes & Reborn Customs**)
 - **Production URL**: [https://www.enigmascult.com/](https://www.enigmascult.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff0000`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#1b8ceb`)
 - **Summary**: Enigma is the cult of authenticated streetwear: live sneaker auctions, style-coded mystery boxes and Reborn customs. Decode your style. J...
-- **Total Clean CSS Variables Extracted**: `102` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `74` (curated live-grounded set below)
 
 ---
 
@@ -37,18 +37,16 @@ http_status: 200
 | **Primary Canvas Substrate** | `#0a0a0a` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f9f9f9` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#000000` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.woocommerce a.remove { color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#767676` | `var(--wc-subtext)` in `:root` |
+| **Interactive Accent / Highlight** | `#1b8ceb` | `.rfc-btn.rfc-accept-all { background: #1b8ceb }` |
+| **Secondary / Muted Copy** | `#ffffff` | `var(--rfc-text)` in `:root` |
 | **Structural Hairline Border** | `#066aab` | `var(--wpforms-button-border-color)` in `:root` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
 | **Variable Token (`--wp-editor-canvas-background`)** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
 | **Variable Token (`--woocommerce`)** | `#720eec` | `var(--woocommerce)` in `:root` |
-| **Variable Token (`--wc-green`)** | `#007518` | `var(--wc-green)` in `:root` |
-| **Variable Token (`--wc-red`)** | `#aa0000` | `var(--wc-red)` in `:root` |
-| **Variable Token (`--wc-orange`)** | `#ffba00` | `var(--wc-orange)` in `:root` |
+| **Variable Token (`--rfc-bg`)** | `#111111` | `var(--rfc-bg)` in `:root` |
+| **Variable Token (`--rfc-acc-bg`)** | `#1cce31` | `var(--rfc-acc-bg)` in `:root` |
+| **Variable Token (`--rfc-rej-bg`)** | `#d11a1a` | `var(--rfc-rej-bg)` in `:root` |
+| **Variable Token (`--rfc-cus-bg`)** | `#2b2b2b` | `var(--rfc-cus-bg)` in `:root` |
 
 ---
 
@@ -59,29 +57,29 @@ http_status: 200
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
 | `--woocommerce` | `#720eec` | Color / Atmospheric Token |
-| `--wc-green` | `#007518` | Color / Atmospheric Token |
-| `--wc-red` | `#a00` | Color / Atmospheric Token |
-| `--wc-orange` | `#ffba00` | Color / Atmospheric Token |
+| `--container` | `1200px` | Layout / Spatial Grid Token |
+| `--gutter` | `clamp(1.25rem,4vw,2.5rem)` | Layout / Spatial Grid Token |
+| `--radius-pill` | `999px` | Elevation / Border Token |
+| `--rfc-bg` | `#111111` | Canvas / Surface Token |
+| `--rfc-text` | `#ffffff` | Typography Ink Token |
+| `--rfc-acc-bg` | `#1cce31` | Canvas / Surface Token |
+| `--rfc-acc-text` | `#0a0a0a` | Typography Ink Token |
+| `--rfc-rej-bg` | `#d11a1a` | Canvas / Surface Token |
+| `--rfc-rej-text` | `#ffffff` | Typography Ink Token |
+| `--rfc-cus-bg` | `#2b2b2b` | Canvas / Surface Token |
+| `--rfc-cus-text` | `#ffffff` | Typography Ink Token |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.wp-block-template-part> — `www-enigmascult-com`)**:
-   - Landmark `<header class="wp-block-template-part">` (`1440x0px`) hosting `Enigma – Sneaker Auctions, Mystery B` navigation (`My Account · Cart · Wishlist`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `.woocommerce-checkout main .wooco... { max-width:1000px }`.
+   - Landmark `<header class="wp-block-template-part">` (`1440x0px`) hosting `Enigma – Sneaker Auctions, Mystery B` navigation (`My Account · Cart · Wishlist`), DOM attributes (`data-logo-3d`, `data-3d-fit="0.535"`, `data-model="https://www.enigmascu..."`, `data-sound-toggle`), and stylesheet rule `.clear { clear:both }`.
 2. **Hero Stage & Focal Lead (<section.block-hero> — `DECODE YOUR STYLE`)**:
    - Landmark `<section class="block-hero alignfull">` presenting display lead `DECODE YOUR STYLE` and copy excerpt *"CREATED FROM STUNNERS, FOR STUNNERS."* over `#0a0a0a` canvas and `#f9f9f9` ink.
 3. **Primary Showcase & Content Grid (<section.manifesto> — `Decode Your Style`)**:
-   - Landmark `<section class="manifesto alignfull">` rendering section `Decode Your Style` with copy *"Created from stunners, for stunners."*, asset references (`embed`, `woocommerce-blocktheme.css`, `style-index.css`, `woocommerce-layout.css`), and grid rule `.clear { clear:both }`.
+   - Landmark `<section class="manifesto alignfull">` rendering section `Decode Your Style` with copy *"Created from stunners, for stunners."*, asset references (`embed`, `woocommerce-blocktheme.css`, `style-index.css`, `woocommerce-layout.css`), and grid rule `.woocommerce div.product::after { content:"";display:block;clear:both }`.
 4. **Interactive Detail & Feature Matrix (<section.mystery-box> — `Mini Manifesto`)**:
-   - Landmark `<section class="mystery-box alignfull">` framing `Mini Manifesto` and `Honor the Grind` (*"This isn’t fashion — it’s initiation. “we don’t revive fashion. w"*) with `#000000` surface cards, `#ff0000` accents, and `hover { opacity:.5 }`.
+   - Landmark `<section class="mystery-box alignfull">` framing `Mini Manifesto` and `Honor the Grind` (*"This isn’t fashion — it’s initiation. “we don’t revive fashion. w"*) with `#000000` surface cards, `#1b8ceb` accents, and `.woocommerce div.product .related... { margin-top:5em }`.
 5. **Colophon & Global Directory Footer (<footer.wp-block-template-part> — `https://www.enigmascult.com/`)**:
    - Landmark `<footer class="wp-block-template-part">` anchoring `Enigma – Sneaker Auctions, Myste` footer links (`My Account · Cart · Wishlist`), copy *"Enigma is a fashion cult that guards the flame of true hype."*, and `#066aab` structural dividers.

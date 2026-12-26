@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: citadelgroup-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://citadelgroup.org/"
 final_url: "https://citadelgroup.org/"
 status: analyzed

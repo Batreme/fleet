@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thecassandravale-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "thecassandravale-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Cassandra Vale · Fashion, Stories & Branded Content** (`https://thecassandravale.com/`). Cassandra Vale brings together fashion, short-form stories, editorial imagery and branded collaborations.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas, `#ffffff` ink, `#ff1053` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#131313` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff1053` accents.
@@ -63,8 +63,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#2c3338` | `#wpadminbar .shortlink-input { background: #2c3338 }` |
 | **Interactive Accent / Highlight** | `#ff1053` | `var(--nectar-extra-color-gradient-1)` in `:root` |
-| **Secondary / Muted Copy** | `#888888` | `gle #single-meta ul .meta-share... { color: #888888 }` |
-| **Structural Hairline Border** | `#2c353b` | `#wp-admin-bar-my-account.with-a... { border: #2c353b }` |
+| **Secondary / Muted Copy** | `#999999` | `.single .blog-title #single-met... { color: #999999 }` |
+| **Structural Hairline Border** | `#000000` | `.wp-caption .wp-caption-text { border-left: #000000 }` |
 | **Variable Token (`--nectar-extra-color-gradient-1`)** | `#3452ff` | `var(--nectar-extra-color-gradient-1)` in `:root` |
 | **Variable Token (`--nectar-extra-color-gradient-2`)** | `#32d6ff` | `var(--nectar-extra-color-gradient-2)` in `:root` |
 | **Variable Token (`--nectar-extra-color-gradient-2`)** | `#2ac4ea` | `var(--nectar-extra-color-gradient-2)` in `:root` |
@@ -74,9 +74,6 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--wp--style--global--content-size` | `1300px` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `1300px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--height` | `32px` | Layout / Spatial Grid Token |
 | `--scroll-bar-w` | `-2px` | Dimension / Scale Token |
 | `--nectar-font-light-color` | `#ffffff` | Canvas / Surface Token |
 | `--page-color-change-section-transition-time` | `0.8s` | Brand / Palette Token |
@@ -90,6 +87,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 | `--nectar-extra-color-1` | `#131313` | Brand / Palette Token |
 | `--nectar-extra-color-2` | `#bf7741` | Brand / Palette Token |
 | `--nectar-extra-color-3` | `#bb3a4e` | Brand / Palette Token |
+| `--nectar-bg-color` | `#131313` | Canvas / Surface Token |
+| `--nectar-font-color` | `#ffffff` | Brand / Palette Token |
+| `--header-nav-height` | `49px` | Layout / Spatial Grid Token |
 
 ---
 
@@ -101,9 +101,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 - **Technical / Metadata Stack**: `Andale Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 201.6px`, `line-height: 161.28px`, `font-weight: 700`, `letter-spacing: -10.08px`); rule `h1` (`font-size: 44px`, `line-height: 54px`, `font-weight: 600`).
-- **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 26px`, `line-height: 26px`, `font-weight: 700`, `letter-spacing: -0.26px`); rule `h2` (`font-weight: 600`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--nectar-body-line-height: 29px`, `--nectar-body-font-size: 16px`; rule `p` (`font-size: 1em`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 201.6px`, `line-height: 161.28px`, `font-weight: 700`, `letter-spacing: -10.08px`); rule `)h1` (`font-size: 54px`, `line-height: 62px`).
+- **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 26px`, `line-height: 26px`, `font-weight: 700`, `letter-spacing: -0.26px`); rule `)h2` (`font-size: 34px`, `line-height: 44px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--nectar-body-line-height: 29px`, `--nectar-body-font-size: 16px`; rule `)body` (`font-size: 14px`, `line-height: 26px`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 29px`, `font-weight: 400`); rule `.label` (`font-size: 14px`, `line-height: 1`).
 
 ---
@@ -115,8 +115,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.wpb_column.boxed>.vc_column-inner`**: `transition: transform .2s ease,box-shadow .2s ease` extracted from `thecassandravale-com` stylesheet.
-- **Selector `#wpadminbar *`**: `transition: none` extracted from `thecassandravale-com` stylesheet.
-- **Selector `#wpadminbar .ab-item:before`**: `transition: color .1s ease-in-out` extracted from `thecassandravale-com` stylesheet.
+- **Selector `.dashicons-before:before`**: `transition: color .1s ease-in` extracted from `thecassandravale-com` stylesheet.
+- **Selector `#top #logo.no-image`**: `transition: color .3s ease,margin .3s ease` extracted from `thecassandravale-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.15,.75,.4,1)`)**: Governs interactive state transitions across `<header.js>` and `<div.home>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -172,15 +172,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.js> — `thecassandravale-com`)**:
-   - Landmark `<header class="js">` (`1440x49px`) hosting `Cassandra Vale · Fashion, Stories & ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-pagespeed-no-defer`, `data-nowprocket`, `data-wpacu-skip`, `data-no-optimize`), and stylesheet rule `.col { position:relative;display:block;width:100% }`.
+   - Landmark `<header class="js">` (`1440x49px`) hosting `Cassandra Vale · Fashion, Stories & ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-footer-reveal="false"`, `data-footer-reveal-shadow="none"`, `data-header-format="default"`, `data-body-border="off"`), and stylesheet rule `.col { position:relative;display:block;width:100% }`.
 2. **Hero Stage & Focal Lead (<div.lenis> — `TOO LOUD`)**:
    - Landmark `<div class="lenis">` presenting display lead `TOO LOUD` and copy excerpt *"SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEVER MAKES A BETTER"* over `#131313` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<div.home> — `SHE TAKES THE LONG WAY, THE FAST L`)**:
-   - Landmark `<div class="home">` rendering section `SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEV` with copy *"TO MAKE IT WORTH SHOWING UP FOR."*, asset references (`embed`, `icomoon.woff`, `HERO5_OPT-1024x768.jpg`, `HERO5_OPT.jpg`), and grid rule `html body .vc_row-fluid>.span_12 { display:flex;display:-ms-flexbox;-ms-flex-wrap:wrap;flex-wrap:wrap;float... }`.
+   - Landmark `<div class="home">` rendering section `SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEV` with copy *"TO MAKE IT WORTH SHOWING UP FOR."*, asset references (`embed`, `icomoon.woff`, `HERO5_OPT-1024x768.jpg`, `HERO5_OPT.jpg`), and grid rule `.col:last-child { margin-right:0 }`.
 4. **Interactive Detail & Feature Matrix (<div.wp-singular> — `TO MAKE IT WORTH SHOWING UP FOR.`)**:
-   - Landmark `<div class="wp-singular">` framing `TO MAKE IT WORTH SHOWING UP FOR.` and `ARTEM MARKOVSKY / ARCR` (*"ARTEM MARKOVSKY / ARCR"*) with `#2c3338` surface cards, `#ff1053` accents, and `.col:last-child { margin-right:0 }`.
+   - Landmark `<div class="wp-singular">` framing `TO MAKE IT WORTH SHOWING UP FOR.` and `ARTEM MARKOVSKY / ARCR` (*"ARTEM MARKOVSKY / ARCR"*) with `#2c3338` surface cards, `#ff1053` accents, and `.wpb_column.boxed:hover>.vc_colum... { transform:translateY(-4px);box-shadow:0 17px 25px rgba(0,0,0,.13) }`.
 5. **Colophon & Global Directory Footer (<footer.page-template-default> — `https://thecassandravale.com/`)**:
-   - Landmark `<footer class="page-template-default">` anchoring `Cassandra Vale · Fashion, Storie` footer links (`Overview · Index · Archive · About · Contact`), copy *"TO MAKE IT WORTH SHOWING UP FOR."*, and `#2c353b` structural dividers.
+   - Landmark `<footer class="page-template-default">` anchoring `Cassandra Vale · Fashion, Storie` footer links (`Overview · Index · Archive · About · Contact`), copy *"TO MAKE IT WORTH SHOWING UP FOR."*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `6%`): Active landmark `INSTAGRAM` · sticky/fixed elements: `1`
@@ -214,9 +214,6 @@ Declare and consume these exact custom properties extracted from `thecassandrava
 
 :root {
   /* Cassandra Vale · Fashion, Stories & Branded Content (thecassandravale-com) — Live-Grounded CSS Variables */
-  --wp--style--global--content-size: 1300px; /* Layout / Spatial Grid Token (thecassandravale-com) */
-  --wp--style--global--wide-size: 1300px; /* Layout / Spatial Grid Token (thecassandravale-com) */
-  --wp-admin--admin-bar--height: 32px; /* Layout / Spatial Grid Token (thecassandravale-com) */
   --scroll-bar-w: -2px; /* Dimension / Scale Token (thecassandravale-com) */
   --nectar-font-light-color: #ffffff; /* Canvas / Surface Token (thecassandravale-com) */
   --page-color-change-section-transition-time: 0.8s; /* Brand / Palette Token (thecassandravale-com) */
@@ -230,6 +227,9 @@ Declare and consume these exact custom properties extracted from `thecassandrava
   --nectar-extra-color-1: #131313; /* Brand / Palette Token (thecassandravale-com) */
   --nectar-extra-color-2: #bf7741; /* Brand / Palette Token (thecassandravale-com) */
   --nectar-extra-color-3: #bb3a4e; /* Brand / Palette Token (thecassandravale-com) */
+  --nectar-bg-color: #131313; /* Canvas / Surface Token (thecassandravale-com) */
+  --nectar-font-color: #ffffff; /* Brand / Palette Token (thecassandravale-com) */
+  --header-nav-height: 49px; /* Layout / Spatial Grid Token (thecassandravale-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -238,8 +238,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#2c3338` — grounded in `#wpadminbar .shortlink-input { background: #2c3338 }`
 - **Interactive Accent / Highlight**: `#ff1053` — grounded in `var(--nectar-extra-color-gradient-1)` in `:root`
-- **Secondary / Muted Copy**: `#888888` — grounded in `gle #single-meta ul .meta-share... { color: #888888 }`
-- **Structural Hairline Border**: `#2c353b` — grounded in `#wp-admin-bar-my-account.with-a... { border: #2c353b }`
+- **Secondary / Muted Copy**: `#999999` — grounded in `.single .blog-title #single-met... { color: #999999 }`
+- **Structural Hairline Border**: `#000000` — grounded in `.wp-caption .wp-caption-text { border-left: #000000 }`
 - **Variable Token (`--nectar-extra-color-gradient-1`)**: `#3452ff` — grounded in `var(--nectar-extra-color-gradient-1)` in `:root`
 - **Variable Token (`--nectar-extra-color-gradient-2`)**: `#32d6ff` — grounded in `var(--nectar-extra-color-gradient-2)` in `:root`
 - **Variable Token (`--nectar-extra-color-gradient-2`)**: `#2ac4ea` — grounded in `var(--nectar-extra-color-gradient-2)` in `:root`
@@ -260,28 +260,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Monument`
 - **Body Font Stack**: `Monument`
 - **Monospace / Technical Font Stack**: `Andale Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 201.6px`, `line-height: 161.28px`, `font-weight: 700`, `letter-spacing: -10.08px`); rule `h1` (`font-size: 44px`, `line-height: 54px`, `font-weight: 600`)
-- **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 26px`, `line-height: 26px`, `font-weight: 700`, `letter-spacing: -0.26px`); rule `h2` (`font-weight: 600`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--nectar-body-line-height: 29px`, `--nectar-body-font-size: 16px`; rule `p` (`font-size: 1em`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 201.6px`, `line-height: 161.28px`, `font-weight: 700`, `letter-spacing: -10.08px`); rule `)h1` (`font-size: 54px`, `line-height: 62px`)
+- **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 26px`, `line-height: 26px`, `font-weight: 700`, `letter-spacing: -0.26px`); rule `)h2` (`font-size: 34px`, `line-height: 44px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--nectar-body-line-height: 29px`, `--nectar-body-font-size: 16px`; rule `)body` (`font-size: 14px`, `line-height: 26px`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 29px`, `font-weight: 400`); rule `.label` (`font-size: 14px`, `line-height: 1`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `thecassandravale-com` (`Cassandra Vale · Fashion, Stories & Branded Content`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.js> — `thecassandravale-com`)**:
-   - DOM & Selectors: Landmark `<header class="js">` (`1440x49px`) hosting `Cassandra Vale · Fashion, Stories & ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-pagespeed-no-defer`, `data-nowprocket`, `data-wpacu-skip`, `data-no-optimize`), and stylesheet rule `.col { position:relative;display:block;width:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.js> — `thecassandravale-com`)` (`thecassandravale-com`) adapts across `@media (min-width:691px)`, `@media only screen and (min-width:1000px)`, `@media only screen and (max-width:999px) and (min-width:691px)`, `@media only screen and (max-width:690px)` with `cubic-bezier(.15,.75,.4,1)`, `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(0.3,1,0.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="js">` (`1440x49px`) hosting `Cassandra Vale · Fashion, Stories & ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-footer-reveal="false"`, `data-footer-reveal-shadow="none"`, `data-header-format="default"`, `data-body-border="off"`), and stylesheet rule `.col { position:relative;display:block;width:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.js> — thecassandravale-com)** (`thecassandravale-com`) adapts across `@media (min-width:691px)`, `@media only screen and (min-width:1000px)`, `@media only screen and (max-width:999px) and (min-width:691px)`, `@media only screen and (max-width:690px)` with `cubic-bezier(.15,.75,.4,1)`, `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(0.3,1,0.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<div.lenis> — `TOO LOUD`)**:
    - DOM & Selectors: Landmark `<div class="lenis">` presenting display lead `TOO LOUD` and copy excerpt *"SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEVER MAKES A BETTER"* over `#131313` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#131313` background with `#ffffff` headline `TOO LOUD`.
 3. **Primary Showcase & Content Grid (<div.home> — `SHE TAKES THE LONG WAY, THE FAST L`)**:
-   - DOM & Selectors: Landmark `<div class="home">` rendering section `SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEV` with copy *"TO MAKE IT WORTH SHOWING UP FOR."*, asset references (`embed`, `icomoon.woff`, `HERO5_OPT-1024x768.jpg`, `HERO5_OPT.jpg`), and grid rule `html body .vc_row-fluid>.span_12 { display:flex;display:-ms-flexbox;-ms-flex-wrap:wrap;flex-wrap:wrap;float... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.home> — `SHE TAKES THE LONG WAY, THE FAST L`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 6px`) on desktop and Single-column vertical stack at `390px` viewport width with `25px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="home">` rendering section `SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEV` with copy *"TO MAKE IT WORTH SHOWING UP FOR."*, asset references (`embed`, `icomoon.woff`, `HERO5_OPT-1024x768.jpg`, `HERO5_OPT.jpg`), and grid rule `.col:last-child { margin-right:0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.home> — SHE TAKES THE LONG WAY, THE FAST L)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 6px`) on desktop and Single-column vertical stack at `390px` viewport width with `25px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.wp-singular> — `TO MAKE IT WORTH SHOWING UP FOR.`)**:
-   - DOM & Selectors: Landmark `<div class="wp-singular">` framing `TO MAKE IT WORTH SHOWING UP FOR.` and `ARTEM MARKOVSKY / ARCR` (*"ARTEM MARKOVSKY / ARCR"*) with `#2c3338` surface cards, `#ff1053` accents, and `.col:last-child { margin-right:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.wp-singular> — `TO MAKE IT WORTH SHOWING UP FOR.`)` uses `2px`, `10px`, `50%`, `4px` radii, `#ff1053` highlights, and assets (embed, icomoon.woff, HERO5_OPT-1024x768.jpg).
+   - DOM & Selectors: Landmark `<div class="wp-singular">` framing `TO MAKE IT WORTH SHOWING UP FOR.` and `ARTEM MARKOVSKY / ARCR` (*"ARTEM MARKOVSKY / ARCR"*) with `#2c3338` surface cards, `#ff1053` accents, and `.wpb_column.boxed:hover>.vc_colum... { transform:translateY(-4px);box-shadow:0 17px 25px rgba(0,0,0,.13) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.wp-singular> — TO MAKE IT WORTH SHOWING UP FOR.)** uses `2px`, `10px`, `50%`, `4px` radii, `#ff1053` highlights, and assets (embed, icomoon.woff, HERO5_OPT-1024x768.jpg).
 5. **Colophon & Global Directory Footer (<footer.page-template-default> — `https://thecassandravale.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="page-template-default">` anchoring `Cassandra Vale · Fashion, Storie` footer links (`Overview · Index · Archive · About · Contact`), copy *"TO MAKE IT WORTH SHOWING UP FOR."*, and `#2c353b` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.page-template-default> — `https://thecassandravale.com/`)` aligns to `1280px` (non-`@media` desktop container stylesheet rule) with `25px` lateral canvas padding with `6px` grid gap and attributes (data-pagespeed-no-defer, data-nowprocket, data-wpacu-skip).
+   - DOM & Selectors: Landmark `<footer class="page-template-default">` anchoring `Cassandra Vale · Fashion, Storie` footer links (`Overview · Index · Archive · About · Contact`), copy *"TO MAKE IT WORTH SHOWING UP FOR."*, and `#000000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.page-template-default> — https://thecassandravale.com/)** aligns to `1280px` (non-`@media` desktop container stylesheet rule) with `25px` lateral canvas padding with `6px` grid gap and attributes (data-footer-reveal="false", data-footer-reveal-shadow="none", data-header-format="default").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"SHE TAKES THE LONG WAY, THE FAST LANE, OR WHATEVER MAKES A BETTER STORY."*
@@ -292,19 +292,21 @@ Scaffold `thecassandravale-com` (`Cassandra Vale · Fashion, Stories & Branded C
 - **Primary Easing Functions**: `cubic-bezier(.15,.75,.4,1)`, `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(0.3,1,0.3,1)`
 - **Extracted Stylesheet Rules (`thecassandravale-com`)**:
 - `.col { position:relative;display:block;width:100% }`
-- `html body .vc_row-fluid>.span_12 { display:flex;display:-ms-flexbox;-ms-flex-wrap:wrap;flex-wrap:wrap;float... }`
 - `.col:last-child { margin-right:0 }`
-- `.col.col_last { margin-right:0 }`
-- `body .vc_row-fluid>.span_12>.wpb_... { float:none;margin-right:0 }`
+- `.wpb_column.boxed:hover>.vc_colum... { transform:translateY(-4px);box-shadow:0 17px 25px rgba(0,0,0,.13) }`
+- `.vc_col-xs-11 { width:91.66666667% }`
+- `.vc_col-xs-8 { width:66.66666667% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.wpb_column.boxed>.vc_column-inner`**: `transition: transform .2s ease,box-shadow .2s ease` extracted from `thecassandravale-com` stylesheet.
-- **Selector `#wpadminbar *`**: `transition: none` extracted from `thecassandravale-com` stylesheet.
-- **Selector `#wpadminbar .ab-item:before`**: `transition: color .1s ease-in-out` extracted from `thecassandravale-com` stylesheet.
+- **Selector `.dashicons-before:before`**: `transition: color .1s ease-in` extracted from `thecassandravale-com` stylesheet.
+- **Selector `#top #logo.no-image`**: `transition: color .3s ease,margin .3s ease` extracted from `thecassandravale-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.15,.75,.4,1)`)**: Governs interactive state transitions across `<header.js>` and `<div.home>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `14247px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Hero (0%) -> INSTAGRAM (6%) -> SHE MOVES FIRST (26%) -> SHE CUTS (45%) -> IRON WILL (57%) -> NOT EVERYTHING (76%) -> EMAIL (96%) -> EMAIL (98%).
+- **Dynamic Hero Entry Choreography (`thecassandravale-com`)**: Orchestrate `<div.lenis>` (`TOO LOUD`, `201.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.15,.75,.4,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`thecassandravale-com`)**: Implement `native` progression up to `14247px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`thecassandravale-com`)**: Hero (0%) -> INSTAGRAM (6%) -> SHE MOVES FIRST (26%) -> SHE CUTS (45%) -> IRON WILL (57%) -> NOT EVERYTHING (76%) -> EMAIL (96%) -> EMAIL (98%).
+- **Hover & State Micro-Physics (`thecassandravale-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.lenis>` and `<div.home>` with `cubic-bezier(.15,.75,.4,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `thecassandravale-com`.

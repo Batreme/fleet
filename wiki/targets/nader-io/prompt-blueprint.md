@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: nader-io"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "nader-io"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#0a0a0a` ink, `#ef4025` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#000000` ink, `#8a7bff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: nader-io
@@ -30,11 +30,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Nader Cserny** (`https://nader.io`). Product leader specializing in agentic AI systems and blockchain tools. Founder, builder, and advisor, from strategy to shipped code.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#0a0a0a` ink, `#ef4025` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#000000` ink, `#8a7bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0a0a0a` primary typography and `#ef4025` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Inter-1977dbd7896d9b1f` across display (`Hi, I’m Nader. Hi I’m Nader`) and body copy, paired with `JetBrains Mono-7037818b06159deb` for monospace/code.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#8a7bff` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`Hi, I’m Nader. Hi I’m Nader`) and body copy, paired with `JetBrains Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1104px` container bounds (`gap: 12px`, padding `.375rem`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
@@ -60,10 +60,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f6f6f6` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0a0a0a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `var(--menu-surface)` in `:root` |
-| **Interactive Accent / Highlight** | `#ef4025` | `.pc-face-buttons button { background: #ef4025 }` |
-| **Secondary / Muted Copy** | `#8a8a8a` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#8a7bff` | `.pc-topline a:last-child { color: #8a7bff }` |
+| **Secondary / Muted Copy** | `#666666` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e5e5e5` | `var(--color-rule)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -91,15 +91,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 ## 4. Typographic Scale & Editorial Hierarchy
 
 ### Font Family Stacks
-- **Display Typography**: `Inter-1977dbd7896d9b1f`.
-- **Primary Body Stack**: `Inter-1977dbd7896d9b1f`.
-- **Technical / Metadata Stack**: `JetBrains Mono-7037818b06159deb`.
+- **Display Typography**: `Inter`.
+- **Primary Body Stack**: `Inter`.
+- **Technical / Metadata Stack**: `JetBrains Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 52px`, `line-height: 54.6px`, `font-weight: 800`, `letter-spacing: -1.82px`); CSS variables `--text-display: clamp(3.25rem, 11vw, 6.5rem)`, `--text-display--line-height: .95`, `--text-display--letter-spacing: -.04em`; rule `h1` (`font-size: clamp(40px,5.5vw,70px)`, `line-height: 1.1`, `letter-spacing: -.04em`, `font-weight: 400`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 36px`, `font-weight: 800`, `letter-spacing: -1.6px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: .8125rem`, `line-height: 1.35`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 52px`, `line-height: 54.6px`, `font-weight: 800`, `letter-spacing: -1.82px`); CSS variables `--text-display: clamp(3.25rem, 11vw, 6.5rem)`, `--text-display--line-height: .95`, `--text-display--letter-spacing: -.04em`; rule `)h1` (`font-size: var(--text-title)`, `line-height: var(--text-title--lin...`, `letter-spacing: var(--text-title--let...`, `font-weight: 800`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 36px`, `font-weight: 800`, `letter-spacing: -1.6px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `)h2` (`font-size: 1.75rem`, `letter-spacing: -.02em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: .9375rem`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-jetbrains-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-jetbrains-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,9 +109,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `tion-menu__trigger[data-astro-cid...`**: `transition: color .15s,border-color .15s` extracted from `nader-io` stylesheet.
-- **Selector `tion-menu__chevron[data-astro-cid...`**: `transition: transform .2s` extracted from `nader-io` stylesheet.
-- **Selector `edition-menu__item[data-astro-cid...`**: `transition: background-color .15s,color .15s` extracted from `nader-io` stylesheet.
+- **Selector `.edition-menu__item[data-astro-cid-ylg3fdu2]`**: `transition: background-color .15s,color .15s` extracted from `nader-io` stylesheet.
+- **Selector `.edition-menu__all[data-astro-cid-ylg3fdu2]`**: `transition: color .15s` extracted from `nader-io` stylesheet.
+- **Selector `.btn`**: `transition: background-color .15s,border-color .15s,color .15s` extracted from `nader-io` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.home-section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.home-hero>` and `<section.home-section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -136,7 +136,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.home-hero> (w=1104px)                         | │
 │ | H1: Hi, I’m Nader. Hi I’m Nader                                    | │
-│ | Substrate: #f6f6f6 | Ink: #0a0a0a | Accent: #ef4025                | │
+│ | Substrate: #f6f6f6 | Ink: #000000 | Accent: #8a7bff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.home-section>) max-w: 1104px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,13 +171,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `nader-io`)**:
-   - Landmark `<header class="site-header mb-12">` (`1104x48px`) hosting `Nader Cserny` navigation (`Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`), DOM attributes (`data-site="nader.io"`, `data-edition-menu`, `data-astro-cid-ylg3fdu2`, `data-astro-cid-lcdefpme`), and stylesheet rule `focus-visible { background-color:color-mix(in srgb, var(--menu-ink,var(--color-ink)) 8%,... }`.
+   - Landmark `<header class="site-header mb-12">` (`1104x48px`) hosting `Nader Cserny` navigation (`Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`), DOM attributes (`data-edition-menu`, `data-astro-cid-ylg3fdu2`, `data-astro-cid-lcdefpme`, `data-edition-shelf`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `Hi, I’m Nader. Hi I’m Nader`)**:
-   - Landmark `<section class="home-hero">` presenting display lead `Hi, I’m Nader. Hi I’m Nader` and copy excerpt *"Product · Design · Code"* over `#f6f6f6` canvas and `#0a0a0a` ink.
+   - Landmark `<section class="home-hero">` presenting display lead `Hi, I’m Nader. Hi I’m Nader` and copy excerpt *"Product · Design · Code"* over `#f6f6f6` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home-section> — `Shipping AI workflows`)**:
-   - Landmark `<section class="home-section">` rendering section `Shipping AI workflows` with copy *"Analytical product guy. I help teams ship agentic AI products and"*, asset references (`favicon.svg`, `favicon.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `hover { color:var(--color-accent) }`.
+   - Landmark `<section class="home-section">` rendering section `Shipping AI workflows` with copy *"Analytical product guy. I help teams ship agentic AI products and"*, asset references (`site.webmanifest`, `sitemap-index.xml`, `rss.xml`, `manifest.json`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<article.home-cap> — `Scaling blockchain dApps`)**:
-   - Landmark `<article class="home-cap">` framing `Scaling blockchain dApps` and `Leading 0-to-1 products` (*"Quit talking. Start doing."*) with `#ffffff` surface cards, `#ef4025` accents, and `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<article class="home-cap">` framing `Scaling blockchain dApps` and `Leading 0-to-1 products` (*"Quit talking. Start doing."*) with `#ffffff` surface cards, `#8a7bff` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://nader.io`)**:
    - Landmark `<footer class="site-footer mt-20">` anchoring `Nader Cserny` footer links (`Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`), copy *"Agentic workflows, LLM integrations, skills and tools for AI"*, and `#e5e5e5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -202,12 +202,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `nader-io` (**Nader Cserny** — `https://nader.io`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#0a0a0a` ink, `#ef4025` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#000000` ink, `#8a7bff` accent).
 - **Identity & Domain Context**: Product leader specializing in agentic AI systems and blockchain tools. Founder, builder, and advisor, from strategy to shipped code.
-- **Primary Substrate**: `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0a0a0a`, **Accent / Highlight**: `#ef4025`.
+- **Primary Substrate**: `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#8a7bff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0a0a0a` primary typography and `#ef4025` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Inter-1977dbd7896d9b1f` across display (`Hi, I’m Nader. Hi I’m Nader`) and body copy, paired with `JetBrains Mono-7037818b06159deb` for monospace/code.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#8a7bff` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`Hi, I’m Nader. Hi I’m Nader`) and body copy, paired with `JetBrains Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1104px` container bounds (`gap: 12px`, padding `.375rem`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
@@ -236,10 +236,10 @@ Declare and consume these exact custom properties extracted from `nader-io` in y
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f6f6f6` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0a0a0a` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `var(--menu-surface)` in `:root`
-- **Interactive Accent / Highlight**: `#ef4025` — grounded in `.pc-face-buttons button { background: #ef4025 }`
-- **Secondary / Muted Copy**: `#8a8a8a` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#8a7bff` — grounded in `.pc-topline a:last-child { color: #8a7bff }`
+- **Secondary / Muted Copy**: `#666666` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e5e5e5` — grounded in `var(--color-rule)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -253,31 +253,31 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Corner Radii**: `3px`, `50%`, `16px`, `20px`
 
 ### 5. Typography & Editorial Scale Contract
-- **Display Font Stack**: `Inter-1977dbd7896d9b1f`
-- **Body Font Stack**: `Inter-1977dbd7896d9b1f`
-- **Monospace / Technical Font Stack**: `JetBrains Mono-7037818b06159deb`
-- **H1 Display Rule**: live computed `h1` (`font-size: 52px`, `line-height: 54.6px`, `font-weight: 800`, `letter-spacing: -1.82px`); CSS variables `--text-display: clamp(3.25rem, 11vw, 6.5rem)`, `--text-display--line-height: .95`, `--text-display--letter-spacing: -.04em`; rule `h1` (`font-size: clamp(40px,5.5vw,70px)`, `line-height: 1.1`, `letter-spacing: -.04em`, `font-weight: 400`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 36px`, `font-weight: 800`, `letter-spacing: -1.6px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: .8125rem`, `line-height: 1.35`)
+- **Display Font Stack**: `Inter`
+- **Body Font Stack**: `Inter`
+- **Monospace / Technical Font Stack**: `JetBrains Mono`
+- **H1 Display Rule**: live computed `h1` (`font-size: 52px`, `line-height: 54.6px`, `font-weight: 800`, `letter-spacing: -1.82px`); CSS variables `--text-display: clamp(3.25rem, 11vw, 6.5rem)`, `--text-display--line-height: .95`, `--text-display--letter-spacing: -.04em`; rule `)h1` (`font-size: var(--text-title)`, `line-height: var(--text-title--lin...`, `letter-spacing: var(--text-title--let...`, `font-weight: 800`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 36px`, `font-weight: 800`, `letter-spacing: -1.6px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `)h2` (`font-size: 1.75rem`, `letter-spacing: -.02em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: .9375rem`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-jetbrains-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-jetbrains-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `nader-io` (`Nader Cserny`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `nader-io`)**:
-   - DOM & Selectors: Landmark `<header class="site-header mb-12">` (`1104x48px`) hosting `Nader Cserny` navigation (`Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`), DOM attributes (`data-site="nader.io"`, `data-edition-menu`, `data-astro-cid-ylg3fdu2`, `data-astro-cid-lcdefpme`), and stylesheet rule `focus-visible { background-color:color-mix(in srgb, var(--menu-ink,var(--color-ink)) 8%,... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `nader-io`)` (`nader-io`) adapts across `@media (width<40rem)`, `@media (width>=48rem)`, `@media (prefers-reduced-motion:reduce)`, `@media (width<=767px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`.
+   - DOM & Selectors: Landmark `<header class="site-header mb-12">` (`1104x48px`) hosting `Nader Cserny` navigation (`Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`), DOM attributes (`data-edition-menu`, `data-astro-cid-ylg3fdu2`, `data-astro-cid-lcdefpme`, `data-edition-shelf`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — nader-io)** (`nader-io`) adapts across `@media (width<40rem)`, `@media (width>=48rem)`, `@media (prefers-reduced-motion:reduce)`, `@media (width<=767px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `Hi, I’m Nader. Hi I’m Nader`)**:
-   - DOM & Selectors: Landmark `<section class="home-hero">` presenting display lead `Hi, I’m Nader. Hi I’m Nader` and copy excerpt *"Product · Design · Code"* over `#f6f6f6` canvas and `#0a0a0a` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#f6f6f6` background with `#0a0a0a` headline `Hi, I’m Nader. Hi I’m Nader`.
+   - DOM & Selectors: Landmark `<section class="home-hero">` presenting display lead `Hi, I’m Nader. Hi I’m Nader` and copy excerpt *"Product · Design · Code"* over `#f6f6f6` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#f6f6f6` background with `#000000` headline `Hi, I’m Nader. Hi I’m Nader`.
 3. **Primary Showcase & Content Grid (<section.home-section> — `Shipping AI workflows`)**:
-   - DOM & Selectors: Landmark `<section class="home-section">` rendering section `Shipping AI workflows` with copy *"Analytical product guy. I help teams ship agentic AI products and"*, asset references (`favicon.svg`, `favicon.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `hover { color:var(--color-accent) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home-section> — `Shipping AI workflows`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1104px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `.375rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home-section">` rendering section `Shipping AI workflows` with copy *"Analytical product guy. I help teams ship agentic AI products and"*, asset references (`site.webmanifest`, `sitemap-index.xml`, `rss.xml`, `manifest.json`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home-section> — Shipping AI workflows)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1104px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `.375rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.home-cap> — `Scaling blockchain dApps`)**:
-   - DOM & Selectors: Landmark `<article class="home-cap">` framing `Scaling blockchain dApps` and `Leading 0-to-1 products` (*"Quit talking. Start doing."*) with `#ffffff` surface cards, `#ef4025` accents, and `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.home-cap> — `Scaling blockchain dApps`)` uses `3px`, `50%`, `16px`, `20px` radii, `#ef4025` highlights, and assets (favicon.svg, favicon.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<article class="home-cap">` framing `Scaling blockchain dApps` and `Leading 0-to-1 products` (*"Quit talking. Start doing."*) with `#ffffff` surface cards, `#8a7bff` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.home-cap> — Scaling blockchain dApps)** uses `3px`, `50%`, `16px`, `20px` radii, `#8a7bff` highlights, and assets (site.webmanifest, sitemap-index.xml, rss.xml).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://nader.io`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer mt-20">` anchoring `Nader Cserny` footer links (`Poster Live · Quiet Edition · Kunsthalle Edition · Chaos Edition · Cinquanta Edition`), copy *"Agentic workflows, LLM integrations, skills and tools for AI"*, and `#e5e5e5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://nader.io`)` aligns to `1104px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `.375rem` lateral canvas padding with `12px` grid gap and attributes (data-site="nader.io", data-edition-menu, data-astro-cid-ylg3fdu2).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://nader.io)** aligns to `1104px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `.375rem` lateral canvas padding with `12px` grid gap and attributes (data-edition-menu, data-astro-cid-ylg3fdu2, data-astro-cid-lcdefpme).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Product · Design · Code"*
@@ -288,22 +288,24 @@ Scaffold `nader-io` (`Nader Cserny`) with these exact structural regions, extrac
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`nader-io`)**:
-- `focus-visible { background-color:color-mix(in srgb, var(--menu-ink,var(--color-ink)) 8%,... }`
-- `hover { color:var(--color-accent) }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `tion-menu__trigger[data-astro-cid...`**: `transition: color .15s,border-color .15s` extracted from `nader-io` stylesheet.
-- **Selector `tion-menu__chevron[data-astro-cid...`**: `transition: transform .2s` extracted from `nader-io` stylesheet.
-- **Selector `edition-menu__item[data-astro-cid...`**: `transition: background-color .15s,color .15s` extracted from `nader-io` stylesheet.
+- **Selector `.edition-menu__item[data-astro-cid-ylg3fdu2]`**: `transition: background-color .15s,color .15s` extracted from `nader-io` stylesheet.
+- **Selector `.edition-menu__all[data-astro-cid-ylg3fdu2]`**: `transition: color .15s` extracted from `nader-io` stylesheet.
+- **Selector `.btn`**: `transition: background-color .15s,border-color .15s,color .15s` extracted from `nader-io` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.home-section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.home-hero>` and `<section.home-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4531px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Hi, I’m Nader. Hi I’m Nader (0%) -> EDITIONS (23%) -> Berghain in 3D: You're not... (47%) -> #playground (70%) -> Building something with AI... (94%) -> Building something with AI... (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`EDITIONS`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/shop/` (listing, MPA), `/editions/quiet/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`nader-io`)**: Orchestrate `<section.home-hero>` (`Hi, I’m Nader. Hi I’m Nader`, `52.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`nader-io`)**: Implement `native` progression up to `4531px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`nader-io`)**: Hi, I’m Nader. Hi I’m Nader (0%) -> EDITIONS (23%) -> Berghain in 3D: You're not... (47%) -> #playground (70%) -> Building something with AI... (94%) -> Building something with AI... (100%).
+- **Navigation Drawer / Menu State (`nader-io`)**: Replicate interactive menu toggle (`EDITIONS`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`nader-io`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-hero>` and `<section.home-section>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`nader-io`)**: Scaffold internal routes `/shop/` (listing, MPA), `/editions/quiet/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `nader-io`.

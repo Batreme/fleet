@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: sotz-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `sotz-org` (**Shout out to Zanzibar**)
 - **Production URL**: [https://sotz.org/](https://sotz.org/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×3312px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#0000ee` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#3e3a31` accent)
 - **Summary**: S h o u t o u t t o Z a n z i b a r :
 - **Total Clean CSS Variables Extracted**: `15` (curated live-grounded set below)
 
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#e9e2d3` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3eddd` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#3e3a31` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#4a4233` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#b9ae95` | `.site-footer { border-top: #b9ae95 }` |
 
@@ -71,8 +71,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<article.story-panel> — `SHOUT OUT TO ZANZIBAR:`)**:
    - Landmark `<article class="story-panel">` presenting display lead `SHOUT OUT TO ZANZIBAR:` and copy excerpt *"Where every small hand holds a big dream — beneath Kilimanjaro’s "* over `#e9e2d3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.story-panel:nth(2)> — `S h o u t o u t t o Z a n z i b a `)**:
-   - Landmark `<article class="story-panel">` rendering section `S h o u t o u t t o Z a n z i b a r :` with copy *"Shout out to Zanzibar"*, asset references (`sotz_logo.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.site-footer .flinks a:focus-visible { border-color: 8a6b47; color: 4a4233; }`.
+   - Landmark `<article class="story-panel">` rendering section `S h o u t o u t t o Z a n z i b a r :` with copy *"Shout out to Zanzibar"*, asset references (`sotz_logo.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.stage-art { position: absolute; inset: 0; }`.
 4. **Interactive Detail & Feature Matrix (<article.story-panel:nth(3)> — `No Pity but for the Future of Chil`)**:
-   - Landmark `<article class="story-panel">` framing `No Pity but for the Future of Children` and `SOTZ, Shout out to Zanzibar is the non-profit or` (*"SOTZ, Shout out to Zanzibar is the non-profit organization dedica"*) with `#f3eddd` surface cards, `#0000ee` accents, and `.stage-art { position: absolute; inset: 0; }`.
+   - Landmark `<article class="story-panel">` framing `No Pity but for the Future of Children` and `SOTZ, Shout out to Zanzibar is the non-profit or` (*"SOTZ, Shout out to Zanzibar is the non-profit organization dedica"*) with `#f3eddd` surface cards, `#3e3a31` accents, and `.layer { position: absolute; inset: 0; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://sotz.org/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Shout out to Zanzibar` footer links (`Home · About Us · Pictures · Writings · Projects`), copy *"We believe that charity should not originate from a sense of"*, and `#b9ae95` structural dividers.

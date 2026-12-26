@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tamasolajos-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "tamasolajos-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Tamás Olajos — AI Filmmaker & Director · London & Budapest** (`https://tamasolajos.com/`). Tamás Olajos is an award-winning AI filmmaker and director, Runway and Dreamina Creative Partner. Cinematic commercial campaigns and expe...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffffff`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffffff` accents.
@@ -61,10 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | `body` default contrast ink (`#ffffff`) |
-| **Elevated Surface / Card Substrate** | `#000000` | transparent/inherited card surface over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffffff` | `body` default contrast ink (`#ffffff`) |
-| **Secondary / Muted Copy** | `#ffffff` | secondary opacity step of `body` default contrast ink (`#ffffff`) |
-| **Structural Hairline Border** | `#ffffff` | hairline divider derived from secondary opacity step of `body` default contrast ink (`#ffffff`) |
+| **Secondary / Muted Copy** | `#a6a6a6` | contrast-calibrated secondary step of `body` default contrast ink (`#ffffff`) |
+| **Structural Hairline Border** | `#383838` | calibrated hairline divider step between `#000000` and `#ffffff` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -72,10 +72,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--inner-height` | `900px` | Layout / Spatial Grid Token |
 | `--tamasolajos-com-bg` | `#000000` | Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) |
 | `--tamasolajos-com-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
-| `--tamasolajos-com-surface` | `#000000` | Surface Substrate (computed-derived) |
+| `--tamasolajos-com-surface` | `#141414` | Surface Substrate (computed-derived) |
 | `--tamasolajos-com-accent` | `#ffffff` | Interactive Accent (computed-derived) |
-| `--tamasolajos-com-muted` | `#ffffff` | Secondary Ink (computed-derived) |
-| `--tamasolajos-com-border` | `#ffffff` | Structural Border (computed-derived) |
+| `--tamasolajos-com-muted` | `#a6a6a6` | Secondary Ink (computed-derived) |
+| `--tamasolajos-com-border` | `#383838` | Structural Border (computed-derived) |
 | `--tamasolajos-com-container` | `1440px` | Container Bound (computed-derived) |
 | `--tamasolajos-com-gap` | `0px` | Grid Gutter (computed-derived) |
 | `--tamasolajos-com-pad` | `1rem` | Lateral Padding (computed-derived) |
@@ -93,7 +93,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `10px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: observed font-size ladder: `10px`.
 - **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: observed font-size ladder: `10px`.
@@ -106,6 +106,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
+- **Selector `<header.webgl>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `tamasolajos-com`.
+- **Selector `<div.webgl>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `tamasolajos-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -160,15 +162,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.webgl> — `tamasolajos-com`)**:
-   - Landmark `<header class="webgl">` (`1440px`) hosting `Tamás Olajos — AI Filmmaker & Direct` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r181"`), and stylesheet rule `body { overscroll-behavior:none;touch-action:none;margin:0;padding:0;overflow:h... }`.
+   - Landmark `<header class="webgl">` (`1440px`) hosting `Tamás Olajos — AI Filmmaker & Direct` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r181"`), and stylesheet rule `html { background-color:000;font-size:10px }`.
 2. **Hero Stage & Focal Lead (<div.webgl> — `Tamás Olajos — AI Filmmaker & Dire`)**:
    - Landmark `<div class="webgl">` presenting display lead `Tamás Olajos — AI Filmmaker & Director · London ` and copy excerpt *"Tamás Olajos is an award-winning AI filmmaker and director, Runwa"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<div.webgl:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<div class="webgl">` rendering section `Featured Work & Interactive Showcase` with copy *"Tamás Olajos — AI Filmmaker & Director · London "*, asset references (`favicon.svg`, `index-BZCf80GG.js`, `index-DcXtDSRr.css`, `showreel_short.mp4`), and grid rule `html { background-color:000;font-size:10px }`.
+   - Landmark `<div class="webgl">` rendering section `Featured Work & Interactive Showcase` with copy *"Tamás Olajos — AI Filmmaker & Director · London "*, asset references (`index-DcXtDSRr.css`, `showreel_short.mp4`), and grid rule `.ui { justify-content:space-between;width:100%;padding:1rem;display:flex;posit... }`.
 4. **Interactive Detail & Feature Matrix (<div.webgl:nth(3)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<div class="webgl">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#000000` surface cards, `#ffffff` accents, and `.webgl { -webkit-user-select:none;user-select:none;width:100dvw;height:100dvh;pos... }`.
+   - Landmark `<div class="webgl">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#141414` surface cards, `#ffffff` accents, and `.ui .button img { opacity:.8;width:100%;height:100%;padding:1rem }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://tamasolajos.com/`)**:
-   - Landmark `<footer>` landmark anchoring `Tamás Olajos — AI Filmmaker & Di` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#ffffff` structural dividers.
+   - Landmark `<footer>` landmark anchoring `Tamás Olajos — AI Filmmaker & Di` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#383838` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 
@@ -198,10 +200,10 @@ Declare and consume these exact custom properties extracted from `tamasolajos-co
   --inner-height: 900px; /* Layout / Spatial Grid Token (tamasolajos-com) */
   --tamasolajos-com-bg: #000000; /* Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) (tamasolajos-com) */
   --tamasolajos-com-ink: #ffffff; /* Primary Typography Ink (computed-derived) (tamasolajos-com) */
-  --tamasolajos-com-surface: #000000; /* Surface Substrate (computed-derived) (tamasolajos-com) */
+  --tamasolajos-com-surface: #141414; /* Surface Substrate (computed-derived) (tamasolajos-com) */
   --tamasolajos-com-accent: #ffffff; /* Interactive Accent (computed-derived) (tamasolajos-com) */
-  --tamasolajos-com-muted: #ffffff; /* Secondary Ink (computed-derived) (tamasolajos-com) */
-  --tamasolajos-com-border: #ffffff; /* Structural Border (computed-derived) (tamasolajos-com) */
+  --tamasolajos-com-muted: #a6a6a6; /* Secondary Ink (computed-derived) (tamasolajos-com) */
+  --tamasolajos-com-border: #383838; /* Structural Border (computed-derived) (tamasolajos-com) */
   --tamasolajos-com-container: 1440px; /* Container Bound (computed-derived) (tamasolajos-com) */
   --tamasolajos-com-gap: 0px; /* Grid Gutter (computed-derived) (tamasolajos-com) */
   --tamasolajos-com-pad: 1rem; /* Lateral Padding (computed-derived) (tamasolajos-com) */
@@ -214,10 +216,10 @@ Declare and consume these exact custom properties extracted from `tamasolajos-co
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in `body` default contrast ink (`#ffffff`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in transparent/inherited card surface over live computed `html` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ffffff` — grounded in `body` default contrast ink (`#ffffff`)
-- **Secondary / Muted Copy**: `#ffffff` — grounded in secondary opacity step of `body` default contrast ink (`#ffffff`)
-- **Structural Hairline Border**: `#ffffff` — grounded in hairline divider derived from secondary opacity step of `body` default contrast ink (`#ffffff`)
+- **Secondary / Muted Copy**: `#a6a6a6` — grounded in contrast-calibrated secondary step of `body` default contrast ink (`#ffffff`)
+- **Structural Hairline Border**: `#383838` — grounded in calibrated hairline divider step between `#000000` and `#ffffff`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -233,7 +235,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `system-ui, -apple-system, sans-serif` (live computed system stack)
 - **Body Font Stack**: `system-ui, -apple-system, sans-serif` (live computed system stack)
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `10px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: observed font-size ladder: `10px`
 - **Body Copy Rule**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: observed font-size ladder: `10px`
@@ -241,20 +243,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tamasolajos-com` (`Tamás Olajos — AI Filmmaker & Director · London & Budapest`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.webgl> — `tamasolajos-com`)**:
-   - DOM & Selectors: Landmark `<header class="webgl">` (`1440px`) hosting `Tamás Olajos — AI Filmmaker & Direct` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r181"`), and stylesheet rule `body { overscroll-behavior:none;touch-action:none;margin:0;padding:0;overflow:h... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.webgl> — `tamasolajos-com`)` (`tamasolajos-com`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="webgl">` (`1440px`) hosting `Tamás Olajos — AI Filmmaker & Direct` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r181"`), and stylesheet rule `html { background-color:000;font-size:10px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.webgl> — tamasolajos-com)** (`tamasolajos-com`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<div.webgl> — `Tamás Olajos — AI Filmmaker & Dire`)**:
    - DOM & Selectors: Landmark `<div class="webgl">` presenting display lead `Tamás Olajos — AI Filmmaker & Director · London ` and copy excerpt *"Tamás Olajos is an award-winning AI filmmaker and director, Runwa"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Tamás Olajos — AI Filmmaker & Director · London `.
 3. **Primary Showcase & Content Grid (<div.webgl:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<div class="webgl">` rendering section `Featured Work & Interactive Showcase` with copy *"Tamás Olajos — AI Filmmaker & Director · London "*, asset references (`favicon.svg`, `index-BZCf80GG.js`, `index-DcXtDSRr.css`, `showreel_short.mp4`), and grid rule `html { background-color:000;font-size:10px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.webgl:nth(2)> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `1rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="webgl">` rendering section `Featured Work & Interactive Showcase` with copy *"Tamás Olajos — AI Filmmaker & Director · London "*, asset references (`index-DcXtDSRr.css`, `showreel_short.mp4`), and grid rule `.ui { justify-content:space-between;width:100%;padding:1rem;display:flex;posit... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.webgl:nth(2)> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `1rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.webgl:nth(3)> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<div class="webgl">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#000000` surface cards, `#ffffff` accents, and `.webgl { -webkit-user-select:none;user-select:none;width:100dvw;height:100dvh;pos... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.webgl:nth(3)> — `Technical Architecture & Narrative`)` uses `4rem` radii, `#ffffff` highlights, and assets (favicon.svg, index-BZCf80GG.js, index-DcXtDSRr.css).
+   - DOM & Selectors: Landmark `<div class="webgl">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#141414` surface cards, `#ffffff` accents, and `.ui .button img { opacity:.8;width:100%;height:100%;padding:1rem }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.webgl:nth(3)> — Technical Architecture & Narrative)** uses `4rem` radii, `#ffffff` highlights, and assets (index-DcXtDSRr.css, showreel_short.mp4).
 5. **Colophon & Global Directory Footer (<footer> — `https://tamasolajos.com/`)**:
-   - DOM & Selectors: Landmark `<footer>` landmark anchoring `Tamás Olajos — AI Filmmaker & Di` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer> — `https://tamasolajos.com/`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `1rem` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-engine="three.js r181").
+   - DOM & Selectors: Landmark `<footer>` landmark anchoring `Tamás Olajos — AI Filmmaker & Di` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#383838` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer> — https://tamasolajos.com/)** aligns to `1440px` (full-bleed `100%` viewport stage) with `1rem` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-engine="three.js r181").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Lead Copy: *"Tamás Olajos is an award-winning AI filmmaker and director, Runway and Dreamina Creative Partner. Cinematic commercial campaigns and expe..."*
@@ -262,17 +264,19 @@ Scaffold `tamasolajos-com` (`Tamás Olajos — AI Filmmaker & Director · London
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`tamasolajos-com`)**:
-- `body { overscroll-behavior:none;touch-action:none;margin:0;padding:0;overflow:h... }`
 - `html { background-color:000;font-size:10px }`
-- `.webgl { -webkit-user-select:none;user-select:none;width:100dvw;height:100dvh;pos... }`
 - `.ui { justify-content:space-between;width:100%;padding:1rem;display:flex;posit... }`
 - `.ui .button img { opacity:.8;width:100%;height:100%;padding:1rem }`
 - **Per-Selector Transition Rules**:
+- **Selector `<header.webgl>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `tamasolajos-com`.
+- **Selector `<div.webgl>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `tamasolajos-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `1082px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`tamasolajos-com`)**: Orchestrate `<div.webgl>` (`Tamás Olajos — AI Filmmaker & Dir...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`tamasolajos-com`)**: Implement `wheel` progression up to `1082px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tamasolajos-com`)**: Hero (0%).
+- **Hover & State Micro-Physics (`tamasolajos-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.webgl>` and `<div.webgl:nth(2)>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tamasolajos-com`.

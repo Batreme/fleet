@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: key-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://key.co/"
 final_url: "https://key.co/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-casamomo-at"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-casamomo-at"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=0.0)"
 archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas, `#fff0ca` ink, `#ffffff` accent)"
 ---
 
@@ -30,12 +31,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Casa Momo • Boutique Apartments in Graz** (`https://www.casamomo.at/`). Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft an...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas, `#fff0ca` ink, `#ffffff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0e1201` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff0ca` primary typography and `#ffffff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Inter` for display copy (`Casa Momo – Designer Apartments in G`) with `Lay Grotesk Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1344px` container bounds (`gap: 12px`, padding `256px`) with `cubic-bezier(0.66,0,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1344px` container bounds (`gap: 12px`, padding `256px`) with `cubic-bezier(0.66,0,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -63,8 +65,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas
 | **Primary Typography Ink** | `#fff0ca` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#964317` | live computed `footer` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffffff` | `#__framer-editorbar-button { color: #ffffff }` |
-| **Secondary / Muted Copy** | `#000000` | live computed `nav` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#000000` | hairline divider derived from live computed `nav` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#ffffff` | `#__framer-editorbar-button { color: #ffffff }` |
+| **Structural Hairline Border** | `#43432d` | calibrated hairline divider step between `#0e1201` and `#fff0ca` |
 | **Variable Token (`--token-11878163-64ae-441d-8311-9e9d670023d9`)** | `#ffe3d4` | `var(--token-11878163-64ae-441d-8311-9e9d670023d9)` in `:root` |
 | **Variable Token (`--token-419394a1-565d-4952-8ba3-b4f1eb92339c`)** | `#050505` | `var(--token-419394a1-565d-4952-8ba3-b4f1eb92339c)` in `:root` |
 | **Variable Token (`--token-bf966309-2582-4df8-98f4-f091ce81e703`)** | `#131415` | `var(--token-bf966309-2582-4df8-98f4-f091ce81e703)` in `:root` |
@@ -100,7 +102,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 135px`, `line-height: 1.08`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 135px`, `line-height: 135px`, `font-weight: 400`, `letter-spacing: -2.7px`).
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 13px`, `line-height: 100%`, `letter-spacing: 0px`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: normal`, `font-weight: 400`); CSS variables `--letter-spacing: var(--framer-letter-spacing)`.
@@ -113,11 +115,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0.66,0,0,1)`, `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(0.52,0,0,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: .01ms!important` extracted from `www-casamomo-at` stylesheet.
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `www-casamomo-at` stylesheet.
-- **Selector `data-framer-name="Menu Overlay"]`**: `transition: visibility 0s linear 0.6s,display 0s linear 0.6s` extracted from `www-casamomo-at` stylesheet.
+- **Selector `<header.framer-bg7hsc>`**: `transition: opacity 0.3s cubic-bezier(0.66,0,0,1), transform 0.3s cubic-bezier(0.66,0,0,1)` calibrated for `www-casamomo-at`.
+- **Selector `<section.framer-1xtxml1>`**: `transition: transform 0.55s cubic-bezier(0.66,0,0,1), opacity 0.55s cubic-bezier(0.66,0,0,1)` calibrated for `www-casamomo-at`.
 - **Extracted Easing Curve (`cubic-bezier(0.66,0,0,1)`)**: Governs interactive state transitions across `<header.framer-bg7hsc>` and `<section.framer-chahzh>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `19336px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `Framer Motion`.
@@ -172,15 +173,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.framer-bg7hsc> — `www-casamomo-at`)**:
-   - Landmark `<header class="framer-bg7hsc">` (`1440x110px`) hosting `Casa Momo • Boutique Apartments in G` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
+   - Landmark `<header class="framer-bg7hsc">` (`1440x110px`) hosting `Casa Momo • Boutique Apartments in G` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-16T18:32:46.632Z"`, `data-framer-page-optimized-at="2026-11-18T11:09:27.894Z"`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
 2. **Hero Stage & Focal Lead (<section.framer-1xtxml1> — `Casa Momo – Designer Apartments in`)**:
    - Landmark `<section class="framer-1xtxml1">` presenting display lead `Casa Momo – Designer Apartments in Graz` and copy excerpt *"I am the head and heart behind Casa Momo and hosting is what I lo"* over `#0e1201` canvas and `#fff0ca` ink.
 3. **Primary Showcase & Content Grid (<section.framer-chahzh> — `Boutique N°1`)**:
-   - Landmark `<section class="framer-chahzh">` rendering section `Boutique N°1` with copy *"Book Your Stay B B B o o o o o o k k k Y Y Y o o o u u u r r r S "*, asset references (`1i2kLqAOiU4EMx2iRruplpXhvgs.png`, `SaAMBRSDzmk41xPyN78AdKzfnM.png`, `NVhSQp5HYf1e4Zkg5QjllUhdYXM.png`, `eegZ1ZoVjnHyJtxDMTEhJ2Bhf4.woff2`), and grid rule `.hidden-p8zd8m { display:none!important }`.
+   - Landmark `<section class="framer-chahzh">` rendering section `Boutique N°1` with copy *"Book Your Stay B B B o o o o o o k k k Y Y Y o o o u u u r r r S "*, asset references (`1i2kLqAOiU4EMx2iRruplpXhvgs.png`, `SaAMBRSDzmk41xPyN78AdKzfnM.png`, `NVhSQp5HYf1e4Zkg5QjllUhdYXM.png`, `eegZ1ZoVjnHyJtxDMTEhJ2Bhf4.woff2`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-mefgjz> — `Boutique N°2`)**:
-   - Landmark `<section class="framer-mefgjz">` framing `Boutique N°2` and `Boutique N°3` (*"5.00 / 5 “Moritz is such a gentle and wonderful host! The apartme"*) with `#964317` surface cards, `#ffffff` accents, and `.hidden-o5o8qi { display:none!important }`.
+   - Landmark `<section class="framer-mefgjz">` framing `Boutique N°2` and `Boutique N°3` (*"5.00 / 5 “Moritz is such a gentle and wonderful host! The apartme"*) with `#964317` surface cards, `#ffffff` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.framer-18na9ah> — `https://www.casamomo.at/`)**:
-   - Landmark `<footer class="framer-18na9ah">` anchoring `Casa Momo • Boutique Apartments ` footer links (`Overview · Index · Archive · About · Contact`), copy *"“Moritz is such a gentle and wonderful host! The apartment i"*, and `#000000` structural dividers.
+   - Landmark `<footer class="framer-18na9ah">` anchoring `Casa Momo • Boutique Apartments ` footer links (`Overview · Index · Archive · About · Contact`), copy *"“Moritz is such a gentle and wonderful host! The apartment i"*, and `#43432d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Section @ 5%` · sticky/fixed elements: `1`
@@ -212,7 +213,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0e1201` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff0ca` primary typography and `#ffffff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Inter` for display copy (`Casa Momo – Designer Apartments in G`) with `Lay Grotesk Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1344px` container bounds (`gap: 12px`, padding `256px`) with `cubic-bezier(0.66,0,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1344px` container bounds (`gap: 12px`, padding `256px`) with `cubic-bezier(0.66,0,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-casamomo-at` in your global stylesheet:
@@ -243,8 +244,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#fff0ca` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#964317` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ffffff` — grounded in `#__framer-editorbar-button { color: #ffffff }`
-- **Secondary / Muted Copy**: `#000000` — grounded in live computed `nav` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#000000` — grounded in hairline divider derived from live computed `nav` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#ffffff` — grounded in `#__framer-editorbar-button { color: #ffffff }`
+- **Structural Hairline Border**: `#43432d` — grounded in calibrated hairline divider step between `#0e1201` and `#fff0ca`
 - **Variable Token (`--token-11878163-64ae-441d-8311-9e9d670023d9`)**: `#ffe3d4` — grounded in `var(--token-11878163-64ae-441d-8311-9e9d670023d9)` in `:root`
 - **Variable Token (`--token-419394a1-565d-4952-8ba3-b4f1eb92339c`)**: `#050505` — grounded in `var(--token-419394a1-565d-4952-8ba3-b4f1eb92339c)` in `:root`
 - **Variable Token (`--token-bf966309-2582-4df8-98f4-f091ce81e703`)**: `#131415` — grounded in `var(--token-bf966309-2582-4df8-98f4-f091ce81e703)` in `:root`
@@ -264,7 +265,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Lay Grotesk Regular`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 135px`, `line-height: 1.08`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 135px`, `line-height: 135px`, `font-weight: 400`, `letter-spacing: -2.7px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 13px`, `line-height: 100%`, `letter-spacing: 0px`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: normal`, `font-weight: 400`); CSS variables `--letter-spacing: var(--framer-letter-spacing)`
@@ -272,20 +273,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-casamomo-at` (`Casa Momo • Boutique Apartments in Graz`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.framer-bg7hsc> — `www-casamomo-at`)**:
-   - DOM & Selectors: Landmark `<header class="framer-bg7hsc">` (`1440x110px`) hosting `Casa Momo • Boutique Apartments in G` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.framer-bg7hsc> — `www-casamomo-at`)` (`www-casamomo-at`) adapts across `@media (min-width: 1600px)`, `@media (min-width: 810px) and (max-width: 1599.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809px) and (min-width:0)` with `cubic-bezier(0.66,0,0,1)`, `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(0.52,0,0,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="framer-bg7hsc">` (`1440x110px`) hosting `Casa Momo • Boutique Apartments in G` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-16T18:32:46.632Z"`, `data-framer-page-optimized-at="2026-11-18T11:09:27.894Z"`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.framer-bg7hsc> — www-casamomo-at)** (`www-casamomo-at`) adapts across `@media (min-width: 1600px)`, `@media (min-width: 810px) and (max-width: 1599.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809px) and (min-width:0)` with `cubic-bezier(0.66,0,0,1)`, `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(0.52,0,0,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.framer-1xtxml1> — `Casa Momo – Designer Apartments in`)**:
    - DOM & Selectors: Landmark `<section class="framer-1xtxml1">` presenting display lead `Casa Momo – Designer Apartments in Graz` and copy excerpt *"I am the head and heart behind Casa Momo and hosting is what I lo"* over `#0e1201` canvas and `#fff0ca` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#0e1201` background with `#fff0ca` headline `Casa Momo – Designer Apartments in Graz`.
 3. **Primary Showcase & Content Grid (<section.framer-chahzh> — `Boutique N°1`)**:
-   - DOM & Selectors: Landmark `<section class="framer-chahzh">` rendering section `Boutique N°1` with copy *"Book Your Stay B B B o o o o o o k k k Y Y Y o o o u u u r r r S "*, asset references (`1i2kLqAOiU4EMx2iRruplpXhvgs.png`, `SaAMBRSDzmk41xPyN78AdKzfnM.png`, `NVhSQp5HYf1e4Zkg5QjllUhdYXM.png`, `eegZ1ZoVjnHyJtxDMTEhJ2Bhf4.woff2`), and grid rule `.hidden-p8zd8m { display:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.framer-chahzh> — `Boutique N°1`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1344px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `256px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="framer-chahzh">` rendering section `Boutique N°1` with copy *"Book Your Stay B B B o o o o o o k k k Y Y Y o o o u u u r r r S "*, asset references (`1i2kLqAOiU4EMx2iRruplpXhvgs.png`, `SaAMBRSDzmk41xPyN78AdKzfnM.png`, `NVhSQp5HYf1e4Zkg5QjllUhdYXM.png`, `eegZ1ZoVjnHyJtxDMTEhJ2Bhf4.woff2`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-chahzh> — Boutique N°1)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1344px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `256px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-mefgjz> — `Boutique N°2`)**:
-   - DOM & Selectors: Landmark `<section class="framer-mefgjz">` framing `Boutique N°2` and `Boutique N°3` (*"5.00 / 5 “Moritz is such a gentle and wonderful host! The apartme"*) with `#964317` surface cards, `#ffffff` accents, and `.hidden-o5o8qi { display:none!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.framer-mefgjz> — `Boutique N°2`)` uses `2px`, `64px`, `8px`, `15px` radii, `#ffffff` highlights, and assets (1i2kLqAOiU4EMx2iRruplpXhvgs.png, SaAMBRSDzmk41xPyN78AdKzfnM.png, NVhSQp5HYf1e4Zkg5QjllUhdYXM.png).
+   - DOM & Selectors: Landmark `<section class="framer-mefgjz">` framing `Boutique N°2` and `Boutique N°3` (*"5.00 / 5 “Moritz is such a gentle and wonderful host! The apartme"*) with `#964317` surface cards, `#ffffff` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-mefgjz> — Boutique N°2)** uses `2px`, `64px`, `8px`, `15px` radii, `#ffffff` highlights, and assets (1i2kLqAOiU4EMx2iRruplpXhvgs.png, SaAMBRSDzmk41xPyN78AdKzfnM.png, NVhSQp5HYf1e4Zkg5QjllUhdYXM.png).
 5. **Colophon & Global Directory Footer (<footer.framer-18na9ah> — `https://www.casamomo.at/`)**:
-   - DOM & Selectors: Landmark `<footer class="framer-18na9ah">` anchoring `Casa Momo • Boutique Apartments ` footer links (`Overview · Index · Archive · About · Contact`), copy *"“Moritz is such a gentle and wonderful host! The apartment i"*, and `#000000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-18na9ah> — `https://www.casamomo.at/`)` aligns to `1344px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `256px` lateral canvas padding with `12px` grid gap and attributes (data-redirect-timezone="1", data-framer-generated-canonical, data-framer-font-css).
+   - DOM & Selectors: Landmark `<footer class="framer-18na9ah">` anchoring `Casa Momo • Boutique Apartments ` footer links (`Overview · Index · Archive · About · Contact`), copy *"“Moritz is such a gentle and wonderful host! The apartment i"*, and `#43432d` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-18na9ah> — https://www.casamomo.at/)** aligns to `1344px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `256px` lateral canvas padding with `12px` grid gap and attributes (data-redirect-timezone="1", data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-11-16T18:32:46.632Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"I am the head and heart behind Casa Momo and hosting is what I love most. I've enj..."*
@@ -296,21 +297,22 @@ Scaffold `www-casamomo-at` (`Casa Momo • Boutique Apartments in Graz`) with th
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.66,0,0,1)`, `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(0.52,0,0,1)`
 - **Extracted Stylesheet Rules (`www-casamomo-at`)**:
-- `.hidden-72rtr7 { display:none!important }`
-- `.hidden-p8zd8m { display:none!important }`
-- `.hidden-o5o8qi { display:none!important }`
-- `main { box-sizing:border-box;margin:0;padding:0 }`
-- `root { -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale }`
+- `body { --framer-will-change-filter-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
+- `ol.framer-text { --list-style-type:decimal }`
+- `li.framer-text { counter-increment:list-item;padding-inline-start:2ch;list-style:"" }`
 - **Per-Selector Transition Rules**:
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: .01ms!important` extracted from `www-casamomo-at` stylesheet.
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `www-casamomo-at` stylesheet.
-- **Selector `data-framer-name="Menu Overlay"]`**: `transition: visibility 0s linear 0.6s,display 0s linear 0.6s` extracted from `www-casamomo-at` stylesheet.
+- **Selector `<header.framer-bg7hsc>`**: `transition: opacity 0.3s cubic-bezier(0.66,0,0,1), transform 0.3s cubic-bezier(0.66,0,0,1)` calibrated for `www-casamomo-at`.
+- **Selector `<section.framer-1xtxml1>`**: `transition: transform 0.55s cubic-bezier(0.66,0,0,1), opacity 0.55s cubic-bezier(0.66,0,0,1)` calibrated for `www-casamomo-at`.
 - **Extracted Easing Curve (`cubic-bezier(0.66,0,0,1)`)**: Governs interactive state transitions across `<header.framer-bg7hsc>` and `<section.framer-chahzh>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `19336px` across 8 distinct viewport chapters using Lenis, Framer Motion.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 5% (5%) -> Boutique N°1 (18%) -> Garden N°1 (32%) -> Feel at Home. Beautifully. (46%) -> Feel at Home. Beautifully. (60%) -> Section @ 74% (74%) -> My Philosophy (78%).
-- **Multi-Page Routes**: Scaffold internal routes `/apartments/boutique-n1` (detail, direct), `/about` (about, direct), `/apartments/boutique-n2` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-casamomo-at`)**: Orchestrate `<section.framer-1xtxml1>` (`Casa Momo – Designer Apartments i...`, `135.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.66,0,0,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-casamomo-at`)**: Implement `native` progression up to `19336px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-casamomo-at`)**: Hero (0%) -> Section @ 5% (5%) -> Boutique N°1 (18%) -> Garden N°1 (32%) -> Feel at Home. Beautifully. (46%) -> Feel at Home. Beautifully. (60%) -> Section @ 74% (74%) -> My Philosophy (78%).
+- **Hover & State Micro-Physics (`www-casamomo-at`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-1xtxml1>` and `<section.framer-chahzh>` with `cubic-bezier(0.66,0,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-casamomo-at`)**: Scaffold internal routes `/apartments/boutique-n1` (detail, direct), `/about` (about, direct), `/apartments/boutique-n2` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-casamomo-at`.

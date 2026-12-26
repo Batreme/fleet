@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-3moons-it"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -77,8 +77,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.hero> — `Dal desiderio alla realizzazione`)**:
    - Landmark `<section class="hero">` presenting display lead `Dal desiderio alla realizzazione` and copy excerpt *"Creiamo soluzioni software su misura per aziende e startup tecnol"* over `#060a14` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.panel> — `Qualità senza compromessi`)**:
-   - Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `body::before { animation:none!important;transition:none!important }`.
+   - Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.wrap { max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter) }`.
 4. **Interactive Detail & Feature Matrix (<section.flip> — `Tecnologia allo stato dell’arte`)**:
-   - Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.mascot img { animation:float 6s ease-in-out infinite!important }`.
+   - Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.topbar .wrap { display:flex;align-items:center;gap:20px;min-height:60px }`.
 5. **Colophon & Global Directory Footer (<footer.topbar> — `https://www.3moons.it`)**:
    - Landmark `<footer class="topbar">` anchoring `3Moons Studio · App mobile, soft` footer links (`Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`), copy *"Social Communities"*, and `#1f222c` structural dividers.

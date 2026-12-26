@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lifetimepastapass-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "lifetimepastapass-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LIFETIME PASTA PASS · BRADEN'S INFINITE TOUR OF ITALY** (`https://lifetimepastapass.com`). Braden is an Olive Garden Lifetime Pasta Pass holder. Now the internet votes on what he eats next. Live results, vote history, and the fu...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ffff00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#ffff00` accents.
   - **Grounded Typographic Hierarchy**: Uses `VT323` across display (`Vote on what a LIFETIME PASTA PASS h`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 6.4px`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 6.4px`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ---
 
@@ -62,10 +62,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 | **Primary Canvas Substrate** | `#0a0a0a` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f5f5f5` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#141414` | live computed `nav` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffff00` | `.mp-btn:hover { background: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#ff2079` | live computed `footer` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffff00` | `.automate-vote-btn:hover { background: yellow }` (`#ffff00`) |
+| **Secondary / Muted Copy** | `#dde3ea` | `var(--chat-messenger-color--secondary)` in `:root` |
 | **Structural Hairline Border** | `#747775` | `var(--chat-messenger-color--outline-active)` in `:root` |
 | **Variable Token (`--neon-green`)** | `#39ff14` | `var(--neon-green)` in `:root` |
+| **Variable Token (`--neon-pink`)** | `#ff2079` | `var(--neon-pink)` in `:root` |
 | **Variable Token (`--neon-yellow`)** | `#ffe900` | `var(--neon-yellow)` in `:root` |
 | **Variable Token (`--neon-cyan`)** | `#00e5ff` | `var(--neon-cyan)` in `:root` |
 | **Variable Token (`--trophy-bronze`)** | `#d98a3d` | `var(--trophy-bronze)` in `:root` |
@@ -104,7 +105,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--header-logo-display: none`, `--header-logo-inverse-display: block`; rule `h1` (`line-height: var(--line-height--di...`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--header-logo-display: none`, `--header-logo-inverse-display: block`; rule `h1` (`line-height: var(--line-height--di...`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 20.8px`, `line-height: normal`, `font-weight: 700`, `letter-spacing: 1px`); rule `h2` (`font-size: 1.1rem`).
 - **Body Copy**: live computed `body` (`font-size: 19px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: 'VT323', monospace`, `--font-paragraph--line-height: 1`, `--body-text-font-weight: 400`; rule `body` (`font-size: 19px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 19px`, `line-height: normal`, `font-weight: 400`); CSS variables `--checkbox-label-padding: 8px`, `--image-height-small: calc(var(--image-height-basis) * 2)`, `--pill-label-padding-inline: var(--padding-xs)`; rule `small` (`font-size: calc(var(--kl-reviews-reviews...`, `font-weight: var(--kl-revi...`).
@@ -121,7 +122,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 - **Selector `.site-nav`**: `transition: right 0.2s steps(6)` extracted from `lifetimepastapass-com` stylesheet.
 - **Selector `.status-icon`**: `transition: filter 0.15s ease, opacity 0.15s ease` extracted from `lifetimepastapass-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.visits-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5316px`, deepest scrollY reached `4416px` across `2` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -177,13 +178,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `lifetimepastapass-com`)**:
-   - Landmark `<header class="site-header">` (`1440x66px`) hosting `LIFETIME PASTA PASS · BRADEN'S INFIN` navigation (`Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`), DOM attributes (`data-address="braden@lifetimepastap..."`, `data-track="mailapp"`, `data-category="Pasta"`, `data-category="Pasta"`), and stylesheet rule `h3 { font-family: var(--pixel-font); text-transform: uppercase; letter-spacin... }`.
+   - Landmark `<header class="site-header">` (`1440x66px`) hosting `LIFETIME PASTA PASS · BRADEN'S INFIN` navigation (`Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`), DOM attributes (`data-address="braden@lifetimepastap..."`, `data-track="mailapp"`, `data-category="Pasta"`, `data-category="Pasta"`), and stylesheet rule `.site-nav.open { right: 0; }`.
 2. **Hero Stage & Focal Lead (<section.poll-section> — `Vote on what a LIFETIME PASTA PASS`)**:
    - Landmark `<section class="poll-section">` presenting display lead `Vote on what a LIFETIME PASTA PASS holder eats next` and copy excerpt *"Use discount code PASTAPASS for 10% off Newks Hot Sauce!"* over `#0a0a0a` canvas and `#f5f5f5` ink.
 3. **Primary Showcase & Content Grid (<section.visits-section> — `Second Sauce`)**:
-   - Landmark `<section class="visits-section">` rendering section `Second Sauce` with copy *"LIFETIME PASTA PASS"*, asset references (`fonts.googleapis.com`, `css2`, `style.css`, `card.png (Lifetime Pasta Pass card)`), and grid rule `.site-header { position: sticky; top: 0; }`.
+   - Landmark `<section class="visits-section">` rendering section `Second Sauce` with copy *"LIFETIME PASTA PASS"*, asset references (`fonts.googleapis.com`, `css2`, `style.css`, `card.png (Lifetime Pasta Pass card)`), and grid rule `.nav-overlay { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.7)... }`.
 4. **Interactive Detail & Feature Matrix (<section.visits-section:nth(2)> — `Embed This Poll`)**:
-   - Landmark `<section class="visits-section">` framing `Embed This Poll` and `Things are heating up!` (*"33% (10) Continue your pasta adventure to unlock new roles, and u"*) with `#141414` surface cards, `#ffff00` accents, and `.site-nav.open { right: 0; }`.
+   - Landmark `<section class="visits-section">` framing `Embed This Poll` and `Things are heating up!` (*"33% (10) Continue your pasta adventure to unlock new roles, and u"*) with `#141414` surface cards, `#ffff00` accents, and `.site-main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; min-hei... }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://lifetimepastapass.com`)**:
    - Landmark `<footer class="site-footer">` anchoring `LIFETIME PASTA PASS · BRADEN'S I` footer links (`Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`), copy *"Continue your pasta adventure to unlock new roles, and use t"*, and `#747775` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -211,7 +212,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#ffff00` accents.
   - **Grounded Typographic Hierarchy**: Uses `VT323` across display (`Vote on what a LIFETIME PASTA PASS h`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 6.4px`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 6.4px`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `lifetimepastapass-com` in your global stylesheet:
@@ -241,10 +242,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0a0a0a` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f5f5f5` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#141414` — grounded in live computed `nav` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.mp-btn:hover { background: yellow }` (`#ffff00`)
-- **Secondary / Muted Copy**: `#ff2079` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.automate-vote-btn:hover { background: yellow }` (`#ffff00`)
+- **Secondary / Muted Copy**: `#dde3ea` — grounded in `var(--chat-messenger-color--secondary)` in `:root`
 - **Structural Hairline Border**: `#747775` — grounded in `var(--chat-messenger-color--outline-active)` in `:root`
 - **Variable Token (`--neon-green`)**: `#39ff14` — grounded in `var(--neon-green)` in `:root`
+- **Variable Token (`--neon-pink`)**: `#ff2079` — grounded in `var(--neon-pink)` in `:root`
 - **Variable Token (`--neon-yellow`)**: `#ffe900` — grounded in `var(--neon-yellow)` in `:root`
 - **Variable Token (`--neon-cyan`)**: `#00e5ff` — grounded in `var(--neon-cyan)` in `:root`
 - **Variable Token (`--trophy-bronze`)**: `#d98a3d` — grounded in `var(--trophy-bronze)` in `:root`
@@ -267,7 +269,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `VT323`
 - **Body Font Stack**: `VT323`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: CSS variables `--header-logo-display: none`, `--header-logo-inverse-display: block`; rule `h1` (`line-height: var(--line-height--di...`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--header-logo-display: none`, `--header-logo-inverse-display: block`; rule `h1` (`line-height: var(--line-height--di...`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 20.8px`, `line-height: normal`, `font-weight: 700`, `letter-spacing: 1px`); rule `h2` (`font-size: 1.1rem`)
 - **Body Copy Rule**: live computed `body` (`font-size: 19px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: 'VT323', monospace`, `--font-paragraph--line-height: 1`, `--body-text-font-weight: 400`; rule `body` (`font-size: 19px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 19px`, `line-height: normal`, `font-weight: 400`); CSS variables `--checkbox-label-padding: 8px`, `--image-height-small: calc(var(--image-height-basis) * 2)`, `--pill-label-padding-inline: var(--padding-xs)`; rule `small` (`font-size: calc(var(--kl-reviews-reviews...`, `font-weight: var(--kl-revi...`)
@@ -275,20 +277,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `lifetimepastapass-com` (`LIFETIME PASTA PASS · BRADEN'S INFINITE TOUR OF ITALY`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `lifetimepastapass-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x66px`) hosting `LIFETIME PASTA PASS · BRADEN'S INFIN` navigation (`Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`), DOM attributes (`data-address="braden@lifetimepastap..."`, `data-track="mailapp"`, `data-category="Pasta"`, `data-category="Pasta"`), and stylesheet rule `h3 { font-family: var(--pixel-font); text-transform: uppercase; letter-spacin... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `lifetimepastapass-com`)` (`lifetimepastapass-com`) adapts across `@media (min-width: 641px)`, `@media (max-width: 640px)`, `@media (max-width: 480px)`, `@media (min-width: 900px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.5,0,0.5,1)`, `cubic-bezier(0.4,0,0.2,1)` transitions and links `Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x66px`) hosting `LIFETIME PASTA PASS · BRADEN'S INFIN` navigation (`Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`), DOM attributes (`data-address="braden@lifetimepastap..."`, `data-track="mailapp"`, `data-category="Pasta"`, `data-category="Pasta"`), and stylesheet rule `.site-nav.open { right: 0; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — lifetimepastapass-com)** (`lifetimepastapass-com`) adapts across `@media (min-width: 641px)`, `@media (max-width: 640px)`, `@media (max-width: 480px)`, `@media (min-width: 900px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.5,0,0.5,1)`, `cubic-bezier(0.4,0,0.2,1)` transitions and links `Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`.
 2. **Hero Stage & Focal Lead (<section.poll-section> — `Vote on what a LIFETIME PASTA PASS`)**:
    - DOM & Selectors: Landmark `<section class="poll-section">` presenting display lead `Vote on what a LIFETIME PASTA PASS holder eats next` and copy excerpt *"Use discount code PASTAPASS for 10% off Newks Hot Sauce!"* over `#0a0a0a` canvas and `#f5f5f5` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×872px` mobile) sets `#0a0a0a` background with `#f5f5f5` headline `Vote on what a LIFETIME PASTA PASS holder eats next`.
 3. **Primary Showcase & Content Grid (<section.visits-section> — `Second Sauce`)**:
-   - DOM & Selectors: Landmark `<section class="visits-section">` rendering section `Second Sauce` with copy *"LIFETIME PASTA PASS"*, asset references (`fonts.googleapis.com`, `css2`, `style.css`, `card.png (Lifetime Pasta Pass card)`), and grid rule `.site-header { position: sticky; top: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.visits-section> — `Second Sauce`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 6.4px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="visits-section">` rendering section `Second Sauce` with copy *"LIFETIME PASTA PASS"*, asset references (`fonts.googleapis.com`, `css2`, `style.css`, `card.png (Lifetime Pasta Pass card)`), and grid rule `.nav-overlay { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.7)... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.visits-section> — Second Sauce)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 6.4px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.visits-section:nth(2)> — `Embed This Poll`)**:
-   - DOM & Selectors: Landmark `<section class="visits-section">` framing `Embed This Poll` and `Things are heating up!` (*"33% (10) Continue your pasta adventure to unlock new roles, and u"*) with `#141414` surface cards, `#ffff00` accents, and `.site-nav.open { right: 0; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.visits-section:nth(2)> — `Embed This Poll`)` uses `50%`, `2px`, `6px`, `4px` radii, `#ffff00` highlights, and assets (fonts.googleapis.com, css2, style.css).
+   - DOM & Selectors: Landmark `<section class="visits-section">` framing `Embed This Poll` and `Things are heating up!` (*"33% (10) Continue your pasta adventure to unlock new roles, and u"*) with `#141414` surface cards, `#ffff00` accents, and `.site-main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; min-hei... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.visits-section:nth(2)> — Embed This Poll)** uses `50%`, `2px`, `6px`, `4px` radii, `#ffff00` highlights, and assets (fonts.googleapis.com, css2, style.css).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://lifetimepastapass.com`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `LIFETIME PASTA PASS · BRADEN'S I` footer links (`Home · Trophy Case · OG Merch Gallery · Backstory · Get in Touch`), copy *"Continue your pasta adventure to unlock new roles, and use t"*, and `#747775` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://lifetimepastapass.com`)` aligns to `1200px` (live computed `main` `max-width`) with `20px` lateral canvas padding with `6.4px` grid gap and attributes (data-address="braden@lifetimepastap...", data-track="mailapp", data-category="Pasta").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://lifetimepastapass.com)** aligns to `1200px` (live computed `main` `max-width`) with `20px` lateral canvas padding with `6.4px` grid gap and attributes (data-address="braden@lifetimepastap...", data-track="mailapp", data-category="Pasta").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Use discount code PASTAPASS for 10% off Newks Hot Sauce!"*
@@ -299,23 +301,24 @@ Scaffold `lifetimepastapass-com` (`LIFETIME PASTA PASS · BRADEN'S INFINITE TOUR
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.5,0,0.5,1)`, `cubic-bezier(0.4,0,0.2,1)`
 - **Extracted Stylesheet Rules (`lifetimepastapass-com`)**:
-- `h3 { font-family: var(--pixel-font); text-transform: uppercase; letter-spacin... }`
-- `.site-header { position: sticky; top: 0; }`
 - `.site-nav.open { right: 0; }`
-- `.site-nav a.active { border-color: var(--neon-green); background: rgba(57, 255, 20, 0.1); col... }`
 - `.nav-overlay { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.7)... }`
+- `.site-main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; min-hei... }`
+- `.mp-btn:hover { background: var(--neon-yellow); }`
+- `.status-row .live-badge { margin-bottom: 0; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.hamburger span`**: `transition: transform 0.15s steps(3)` extracted from `lifetimepastapass-com` stylesheet.
 - **Selector `.site-nav`**: `transition: right 0.2s steps(6)` extracted from `lifetimepastapass-com` stylesheet.
 - **Selector `.status-icon`**: `transition: filter 0.15s ease, opacity 0.15s ease` extracted from `lifetimepastapass-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.visits-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5316px` across 2 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: THINGS ARE HEATING UP! (0%) -> THINGS ARE HEATING UP! (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Menu`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, boxShadow` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/out/newks-sauce` (detail, direct), `/out/newks-bing` (detail, direct), `/out/newks-boom` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`lifetimepastapass-com`)**: Orchestrate `<section.poll-section>` (`Vote on what a LIFETIME PASTA PAS...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`lifetimepastapass-com`)**: Implement `native` progression up to `5316px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`lifetimepastapass-com`)**: THINGS ARE HEATING UP! (0%) -> THINGS ARE HEATING UP! (100%).
+- **Navigation Drawer / Menu State (`lifetimepastapass-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`lifetimepastapass-com` · `primary_cta`)**: Animate `transform, boxShadow` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`lifetimepastapass-com`)**: Scaffold internal routes `/out/newks-sauce` (detail, direct), `/out/newks-bing` (detail, direct), `/out/newks-boom` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `lifetimepastapass-com`.

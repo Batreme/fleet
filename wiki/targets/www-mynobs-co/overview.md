@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-mynobs-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://www.mynobs.co"
 final_url: "https://www.mynobs.co/pages/login"
 status: analyzed

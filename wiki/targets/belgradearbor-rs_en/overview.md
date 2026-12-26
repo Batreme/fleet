@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: belgradearbor-rs_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://belgradearbor.rs/en"
 final_url: "https://belgradearbor.rs/en"
 status: analyzed

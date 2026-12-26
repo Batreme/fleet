@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-allerstudio-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-allerstudio-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#787878`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-allerstudio-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ALLER Studio — Product design and development studio** (`https://www.allerstudio.com/`). Product design and development studio for Web3, AI, fintech, and gaming.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#787878`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#121212` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#787878` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Rajdhani` for display copy (`Product design and development studi`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--btn-gap)`, padding `var(--btn-px)`) with `cubic-bezier(0,0,.2,1)` easing and Framer Motion Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--btn-gap)`, padding `var(--btn-px)`) with `cubic-bezier(0,0,.2,1)` easing and Framer Motion (`motion/react`) Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=11050px` / doc `13857px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (live computed `main` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `var(--btn-px)` lateral canvas padding with `var(--btn-gap)` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `999px`, `.25rem`, `var(--radius-2xl)`.
+- **Border Radius Scale**: `9999px`, `999px`, `0.25rem`, `1rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--btn-gap)`).
@@ -60,12 +60,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f9fafb` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#121212` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f7f8` | `var(--color-surface-bg-2)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `:text-blue-600 a:hover { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#787878` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#787878` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#6b7280` | `var(--cal-text-subtle)` in `:root` |
 | **Structural Hairline Border** | `#dadee2` | `var(--color-border)` in `:root` |
-| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 | **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -101,7 +100,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 56px`, `font-weight: 600`); CSS variables `--text-5xl: 3rem`, `--text-5xl--line-height: 1`, `--font-display: var(--font-rajdhani), "Arial Narrow", sans-serif`; rule `h1` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`).
 - **Section Heading (`H2`)**: live computed `h2 (largest visible desktop heading)` (`font-size: 64px`, `line-height: 1.2`, `font-weight: 600`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,14 +110,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-allerstudio-com` stylesheet.
-- **Selector `layer components`**: `transition: padding .35s var(--ease-out-expo), gap .35s var(--ease-out-exp...` extracted from `www-allerstudio-com` stylesheet.
 - **Selector `.btn-dark:before`**: `transition: opacity .35s` extracted from `www-allerstudio-com` stylesheet.
+- **Selector `.btn-shader-glow`**: `transition: opacity .4s cubic-bezier(0,0,.2,1)` extracted from `www-allerstudio-com` stylesheet.
+- **Selector `._3N0scq_progress`**: `transition: stroke-dashoffset var(--travel) var(--ease-in-out)` extracted from `www-allerstudio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.header-in>` and `<section.relative>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `13857px`, deepest scrollY reached `11050px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
+- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`, `Framer Motion`.
 - **Hover Physics (`primary_cta` · `Book a call with Bruno`)**: `boxShadow`: `none` -> `rgba(0, 0, 0, 0) 0px 0p...` (`transition-duration: 0.35s, 0.35s, 0.35s, 0.25s`, `timing: cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease`).
 - **Interactive Control Probe (`accordion`)**: Tested `Are you more expensive than freel...` (diff `3.509`).
 - **Route Transition Architecture**: First internal navigation (`/case-studies`) measured as `direct` in `1923ms`.
@@ -136,7 +135,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.pt-40> (w=1440px)                             | │
 │ | H1: Product design and development studio for Web3, A...           | │
-│ | Substrate: #f9fafb | Ink: #121212 | Accent: #0000ff                | │
+│ | Substrate: #f9fafb | Ink: #000000 | Accent: #787878                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.relative>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,13 +170,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header-in> — `www-allerstudio-com`)**:
-   - Landmark `<header class="header-in top-4">` (`954x64px`) hosting `ALLER Studio — Product design and de` navigation (`Services · Case Studies · Studio · Insights · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.jjo8ZG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Landmark `<header class="header-in top-4">` (`954x64px`) hosting `ALLER Studio — Product design and de` navigation (`Services · Case Studies · Studio · Insights · Contact`), DOM attributes (`data-cursor-skip="true"`, `data-sound-control="true"`, `data-nimg="1"`, `data-reveal="fade"`), and stylesheet rule `.jjo8ZG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.pt-40> — `Product design and development stu`)**:
-   - Landmark `<section class="pt-40 relative">` presenting display lead `Product design and development studio for Web3, A...` and copy excerpt *"Lima · 12:17 PM UTC-5"* over `#f9fafb` canvas and `#121212` ink.
+   - Landmark `<section class="pt-40 relative">` presenting display lead `Product design and development studio for Web3, A...` and copy excerpt *"Lima · 12:17 PM UTC-5"* over `#f9fafb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.relative> — `Technology can be complex. The exp`)**:
-   - Landmark `<section class="relative px-4">` rendering section `Technology can be complex. The experience should...` with copy *"Not made for the moment."*, asset references (`3206eb66b875a5b3-s.p.3gjg6tthudz5...`, `83afe278b6a6bb3c-s.p.45535valc9rz...`, `a079e02bba5bf7ab-s.p.2yv0x3fl1lx-...`, `a10c617c9026098c-s.p.1a-q6cj6za4e...`), and grid rule `.jjo8ZG_variable { --font-inter:"Inter", "Inter Fallback" }`.
+   - Landmark `<section class="relative px-4">` rendering section `Technology can be complex. The experience should...` with copy *"Not made for the moment."*, asset references (`3206eb66b875a5b3-s.p.3gjg6tthudz5...`, `83afe278b6a6bb3c-s.p.45535valc9rz...`, `a079e02bba5bf7ab-s.p.2yv0x3fl1lx-...`, `a10c617c9026098c-s.p.1a-q6cj6za4e...`), and grid rule `.U4jUma_className { font-family:Rajdhani,Rajdhani Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.pt-20> — `Complex flows`)**:
-   - Landmark `<section class="pt-20 pb-4">` framing `Complex flows` and `Low user trust` (*"Built for what follows."*) with `#f6f7f8` surface cards, `#0000ff` accents, and `.U4jUma_className { font-family:Rajdhani,Rajdhani Fallback;font-style:normal }`.
+   - Landmark `<section class="pt-20 pb-4">` framing `Complex flows` and `Low user trust` (*"Built for what follows."*) with `#f6f7f8` surface cards, `#787878` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.z-42> — `https://www.allerstudio.com/`)**:
    - Landmark `<footer class="z-42 bg-dark-950">` anchoring `ALLER Studio — Product design an` footer links (`Services · Case Studies · Studio · Insights · Contact`), copy *"Product strategy · UX/UI · Branding · Development"*, and `#dadee2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,13 +204,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-allerstudio-com` (**ALLER Studio — Product design and development studio** — `https://www.allerstudio.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f9fafb` / `#787878`).
 - **Identity & Domain Context**: Product design and development studio for Web3, AI, fintech, and gaming.
-- **Primary Substrate**: `#f9fafb` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#121212`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#f9fafb` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#787878`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#121212` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#787878` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Rajdhani` for display copy (`Product design and development studi`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--btn-gap)`, padding `var(--btn-px)`) with `cubic-bezier(0,0,.2,1)` easing and Framer Motion Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--btn-gap)`, padding `var(--btn-px)`) with `cubic-bezier(0,0,.2,1)` easing and Framer Motion (`motion/react`) Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-allerstudio-com` in your global stylesheet:
@@ -239,12 +238,11 @@ Declare and consume these exact custom properties extracted from `www-allerstudi
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f9fafb` — grounded in live computed `html` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#121212` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f7f8` — grounded in `var(--color-surface-bg-2)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `:text-blue-600 a:hover { color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#787878` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#787878` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#6b7280` — grounded in `var(--cal-text-subtle)` in `:root`
 - **Structural Hairline Border**: `#dadee2` — grounded in `var(--color-border)` in `:root`
-- **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
 - **Variable Token (`--color-white`)**: `#ffffff` — grounded in `var(--color-white)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -255,7 +253,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--btn-gap)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--btn-px)` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `3.35544e+07px`, `999px`, `.25rem`, `var(--radius-2xl)`
+- **Corner Radii**: `9999px`, `999px`, `0.25rem`, `1rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Rajdhani`
@@ -264,25 +262,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 56px`, `font-weight: 600`); CSS variables `--text-5xl: 3rem`, `--text-5xl--line-height: 1`, `--font-display: var(--font-rajdhani), "Arial Narrow", sans-serif`; rule `h1` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`)
 - **H2 Section Rule**: live computed `h2 (largest visible desktop heading)` (`font-size: 64px`, `line-height: 1.2`, `font-weight: 600`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-allerstudio-com` (`ALLER Studio — Product design and development studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header-in> — `www-allerstudio-com`)**:
-   - DOM & Selectors: Landmark `<header class="header-in top-4">` (`954x64px`) hosting `ALLER Studio — Product design and de` navigation (`Services · Case Studies · Studio · Insights · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.jjo8ZG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header-in> — `www-allerstudio-com`)` (`www-allerstudio-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Services · Case Studies · Studio · Insights · Contact`.
+   - DOM & Selectors: Landmark `<header class="header-in top-4">` (`954x64px`) hosting `ALLER Studio — Product design and de` navigation (`Services · Case Studies · Studio · Insights · Contact`), DOM attributes (`data-cursor-skip="true"`, `data-sound-control="true"`, `data-nimg="1"`, `data-reveal="fade"`), and stylesheet rule `.jjo8ZG_className { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header-in> — www-allerstudio-com)** (`www-allerstudio-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Services · Case Studies · Studio · Insights · Contact`.
 2. **Hero Stage & Focal Lead (<section.pt-40> — `Product design and development stu`)**:
-   - DOM & Selectors: Landmark `<section class="pt-40 relative">` presenting display lead `Product design and development studio for Web3, A...` and copy excerpt *"Lima · 12:17 PM UTC-5"* over `#f9fafb` canvas and `#121212` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f9fafb` background with `#121212` headline `Product design and development studio for Web3, A...`.
+   - DOM & Selectors: Landmark `<section class="pt-40 relative">` presenting display lead `Product design and development studio for Web3, A...` and copy excerpt *"Lima · 12:17 PM UTC-5"* over `#f9fafb` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f9fafb` background with `#000000` headline `Product design and development studio for Web3, A...`.
 3. **Primary Showcase & Content Grid (<section.relative> — `Technology can be complex. The exp`)**:
-   - DOM & Selectors: Landmark `<section class="relative px-4">` rendering section `Technology can be complex. The experience should...` with copy *"Not made for the moment."*, asset references (`3206eb66b875a5b3-s.p.3gjg6tthudz5...`, `83afe278b6a6bb3c-s.p.45535valc9rz...`, `a079e02bba5bf7ab-s.p.2yv0x3fl1lx-...`, `a10c617c9026098c-s.p.1a-q6cj6za4e...`), and grid rule `.jjo8ZG_variable { --font-inter:"Inter", "Inter Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.relative> — `Technology can be complex. The exp`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--btn-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--btn-px)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="relative px-4">` rendering section `Technology can be complex. The experience should...` with copy *"Not made for the moment."*, asset references (`3206eb66b875a5b3-s.p.3gjg6tthudz5...`, `83afe278b6a6bb3c-s.p.45535valc9rz...`, `a079e02bba5bf7ab-s.p.2yv0x3fl1lx-...`, `a10c617c9026098c-s.p.1a-q6cj6za4e...`), and grid rule `.U4jUma_className { font-family:Rajdhani,Rajdhani Fallback;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.relative> — Technology can be complex. The exp)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--btn-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--btn-px)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.pt-20> — `Complex flows`)**:
-   - DOM & Selectors: Landmark `<section class="pt-20 pb-4">` framing `Complex flows` and `Low user trust` (*"Built for what follows."*) with `#f6f7f8` surface cards, `#0000ff` accents, and `.U4jUma_className { font-family:Rajdhani,Rajdhani Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.pt-20> — `Complex flows`)` uses `3.35544e+07px`, `999px`, `.25rem`, `var(--radius-2xl)` radii, `#0000ff` highlights, and assets (3206eb66b875a5b3-s.p.3gjg6tthudz5..., 83afe278b6a6bb3c-s.p.45535valc9rz..., a079e02bba5bf7ab-s.p.2yv0x3fl1lx-...).
+   - DOM & Selectors: Landmark `<section class="pt-20 pb-4">` framing `Complex flows` and `Low user trust` (*"Built for what follows."*) with `#f6f7f8` surface cards, `#787878` accents, and `small { font-size:80% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.pt-20> — Complex flows)** uses `9999px`, `999px`, `0.25rem`, `1rem` radii, `#787878` highlights, and assets (3206eb66b875a5b3-s.p.3gjg6tthudz5..., 83afe278b6a6bb3c-s.p.45535valc9rz..., a079e02bba5bf7ab-s.p.2yv0x3fl1lx-...).
 5. **Colophon & Global Directory Footer (<footer.z-42> — `https://www.allerstudio.com/`)**:
    - DOM & Selectors: Landmark `<footer class="z-42 bg-dark-950">` anchoring `ALLER Studio — Product design an` footer links (`Services · Case Studies · Studio · Insights · Contact`), copy *"Product strategy · UX/UI · Branding · Development"*, and `#dadee2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.z-42> — `https://www.allerstudio.com/`)` aligns to `1440px` (live computed `main` `max-width`) with `var(--btn-px)` lateral canvas padding with `var(--btn-gap)` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.z-42> — https://www.allerstudio.com/)** aligns to `1440px` (live computed `main` `max-width`) with `var(--btn-px)` lateral canvas padding with `var(--btn-gap)` grid gap and attributes (data-cursor-skip="true", data-sound-control="true", data-nimg="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Lima · 12:17 PM UTC-5"*
@@ -294,21 +292,22 @@ Scaffold `www-allerstudio-com` (`ALLER Studio — Product design and development
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`
 - **Extracted Stylesheet Rules (`www-allerstudio-com`)**:
 - `.jjo8ZG_className { font-family:Inter,Inter Fallback;font-style:normal }`
-- `.jjo8ZG_variable { --font-inter:"Inter", "Inter Fallback" }`
 - `.U4jUma_className { font-family:Rajdhani,Rajdhani Fallback;font-style:normal }`
-- `.U4jUma_variable { --font-rajdhani:"Rajdhani", "Rajdhani Fallback" }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-allerstudio-com` stylesheet.
-- **Selector `layer components`**: `transition: padding .35s var(--ease-out-expo), gap .35s var(--ease-out-exp...` extracted from `www-allerstudio-com` stylesheet.
 - **Selector `.btn-dark:before`**: `transition: opacity .35s` extracted from `www-allerstudio-com` stylesheet.
+- **Selector `.btn-shader-glow`**: `transition: opacity .4s cubic-bezier(0,0,.2,1)` extracted from `www-allerstudio-com` stylesheet.
+- **Selector `._3N0scq_progress`**: `transition: stroke-dashoffset var(--travel) var(--ease-in-out)` extracted from `www-allerstudio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.header-in>` and `<section.relative>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13857px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Product design and developm... (0%) -> Technology can be complex.... (7%) -> Web3 Product Design (20%) -> Turning complex agricultura... (33%) -> More than a visual layer (52%) -> Choose the right way to mov... (66%) -> Build and scale (79%) -> Read the FAQs Read the FAQs... (85%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `boxShadow` with `0.35s, 0.35s, 0.35s, 0.25s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/case-studies` (listing, direct), `/services/product-design` (detail, direct), `/studio` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-allerstudio-com`)**: Orchestrate `<section.pt-40>` (`Product design and development st...`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-allerstudio-com`)**: Implement `native` progression up to `13857px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-allerstudio-com`)**: Product design and developm... (0%) -> Technology can be complex.... (7%) -> Web3 Product Design (20%) -> Turning complex agricultura... (33%) -> More than a visual layer (52%) -> Choose the right way to mov... (66%) -> Build and scale (79%) -> Read the FAQs Read the FAQs... (85%).
+- **Hover Micro-Interaction (`www-allerstudio-com` · `primary_cta`)**: Animate `boxShadow` with `0.35s, 0.35s, 0.35s, 0.25s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-allerstudio-com`)**: Scaffold internal routes `/case-studies` (listing, direct), `/services/product-design` (detail, direct), `/studio` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-allerstudio-com`.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: manifesto-blandina-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://manifesto.blandina.org/"
 final_url: "https://manifesto.blandina.org/"
 status: analyzed

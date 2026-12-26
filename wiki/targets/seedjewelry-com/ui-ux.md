@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: seedjewelry-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `Aire Pro`
 - **Body Font Stack**: `Poppins`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 400`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 77.23px`, `line-height: 94px`, `font-weight: 400`); rule `h2` (`font-size: 120%`, `font-weight: bold`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--text-base: 1.0rem`, `--modal-body-padding-block: 1.25rem`, `--modal-body-padding-inline: 1.25rem`; rule `,body` (`line-height: 1.5rem`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 400`); rule `)h1` (`font-size: 24px`, `line-height: 26px`, `letter-spacing: -1px`, `font-weight: 600`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 77.23px`, `line-height: 94px`, `font-weight: 400`); rule `)h2` (`font-size: 18px`, `line-height: 20px`, `letter-spacing: -1px`, `font-weight: 500`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--text-base: 1.0rem`, `--modal-body-padding-block: 1.25rem`, `--modal-body-padding-inline: 1.25rem`; rule `)body` (`letter-spacing: var(--text-letter-spa...`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.0em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.0em`; rule `.label` (`font-size: 14px`)
 
 ---
@@ -38,7 +38,7 @@ http_status: 200
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f0eb` | `var(--seed-pdp-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
-| **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#6b716e` | `var(--seed-pdp-ink-muted)` in `:root` |
 | **Structural Hairline Border** | `#e3e0d8` | `var(--seed-pdp-border)` in `:root` |
 
 ---
@@ -66,13 +66,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.analytics> — `seedjewelry-com`)**:
-   - Landmark `<header class="analytics">` (`1440x91px`) hosting `Seed Jewelry · Lab-Grown Diamond Hig` navigation (`Search Search`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`.
+1. **Brand Header & Navigation Bar (<header.features--button-transition> — `seedjewelry-com`)**:
+   - Landmark `<header class="features--button-transition">` (`1440x91px`) hosting `Seed Jewelry · Lab-Grown Diamond Hig` navigation (`Search Search`), DOM attributes (`data-seed-region-open`, `data-no-instant`, `data-video-playing="true"`, `data-seed-hero-video`), and stylesheet rule `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Born from the earth, refined by ar`)**:
    - Landmark `<section class="shopify-section seed-hero-section">` presenting display lead `Born from the earth, refined by art` and copy excerpt *"Celebrating our launch: 20% off every piece until 30 November."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.seed-hero> — `Best Sellers`)**:
-   - Landmark `<section class="seed-hero">` rendering section `Best Sellers` with copy *"Lab-grown diamonds, transformable designs, and sustainable luxury"*, asset references (`2113812439524310`, `fbevents.js`, `clarity.js`, `zcz4nln3tx`), and grid rule `.page-width-lg { max-width:var(--container-lg-max-width);margin:0 auto;padding:0 25px }`.
+   - Landmark `<section class="seed-hero">` rendering section `Best Sellers` with copy *"Lab-grown diamonds, transformable designs, and sustainable luxury"*, asset references (`fonts.shopifycdn.com`, `plusjakartasans_n4.d80b0f18566978...`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `shop.app`), and grid rule `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 4. **Interactive Detail & Feature Matrix (<section.seed-product-grid-section> — `Kohana Ring , Big Size, Reverse`)**:
-   - Landmark `<section class="shopify-section seed-product-grid-section">` framing `Kohana Ring , Big Size, Reverse` and `Always Be Round Cut Earrings with Removable Halo` (*"Kohana Ring , Big Size, Reverse 18K (750) White Gold · 1 total ca"*) with `#f3f0eb` surface cards, `#1990c6` accents, and `strong { font-weight:bolder }`.
-5. **Colophon & Global Directory Footer (<footer.color-scheme--scheme-1> — `https://seedjewelry.com/`)**:
-   - Landmark `<footer class="color-scheme--scheme-1">` anchoring `Seed Jewelry · Lab-Grown Diamond` footer links (`Search Search`), copy *"18K (750) White Gold · 1 total carat weight ·..."*, and `#e3e0d8` structural dividers.
+   - Landmark `<section class="shopify-section seed-product-grid-section">` framing `Kohana Ring , Big Size, Reverse` and `Always Be Round Cut Earrings with Removable Halo` (*"Kohana Ring , Big Size, Reverse 18K (750) White Gold · 1 total ca"*) with `#f3f0eb` surface cards, `#1990c6` accents, and `facets-form .label { font-size:14px }`.
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — `https://seedjewelry.com/`)**:
+   - Landmark `<footer class="shopify-pc__banner__dialog">` anchoring `Seed Jewelry · Lab-Grown Diamond` footer links (`Search Search`), copy *"18K (750) White Gold · 1 total carat weight ·..."*, and `#e3e0d8` structural dividers.

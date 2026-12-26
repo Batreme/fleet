@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: oliviaarents-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -38,8 +38,8 @@ http_status: 200
 | **Primary Typography Ink** | `#fffde5` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#163e2e` | live computed `main` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#9e9eff` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#9e9eff` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#548b59` | `.boot-screen__progress { border: #548b59 }` |
+| **Secondary / Muted Copy** | `#99b79a` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#7a935f` | `.calculator__key--operator { border-color: #7a935f }` |
 
 ---
 
@@ -57,8 +57,8 @@ http_status: 200
 | `--oliviaarents-com-ink` | `#fffde5` | Primary Typography Ink (computed-derived) |
 | `--oliviaarents-com-surface` | `#163e2e` | Surface Substrate (computed-derived) |
 | `--oliviaarents-com-accent` | `#9e9eff` | Interactive Accent (computed-derived) |
-| `--oliviaarents-com-muted` | `#9e9eff` | Secondary Ink (computed-derived) |
-| `--oliviaarents-com-border` | `#548b59` | Structural Border (computed-derived) |
+| `--oliviaarents-com-muted` | `#99b79a` | Secondary Ink (computed-derived) |
+| `--oliviaarents-com-border` | `#7a935f` | Structural Border (computed-derived) |
 | `--oliviaarents-com-container` | `1440px` | Container Bound (computed-derived) |
 | `--oliviaarents-com-gap` | `8px` | Grid Gutter (computed-derived) |
 | `--oliviaarents-com-pad` | `8px` | Lateral Padding (computed-derived) |
@@ -66,13 +66,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.desktop> — `oliviaarents-com`)**:
-   - Landmark `<header class="desktop">` (`1440px`) hosting `OliviaOS 96 — Personal Edition` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`, `data-dragging="false"`, `data-dragging="false"`), and stylesheet rule `after { box-sizing:border-box }`.
-2. **Hero Stage & Focal Lead (<main.desktop> — `OLIVIAOS 96`)**:
-   - Landmark `<main class="desktop">` presenting display lead `OLIVIAOS 96` and copy excerpt *"Drag an icon or use arrow keys to move it. Hold Shift for smaller"* over `#000000` canvas and `#fffde5` ink.
-3. **Primary Showcase & Content Grid (<main.desktop:nth(2)> — `Drag an icon or use arrow keys to `)**:
-   - Landmark `<main class="desktop">` rendering section `Drag an icon or use arrow keys to move it. Hold ` with copy *"Click anywhere to boot _"*, asset references (`favicon.svg`, `index-DfR-XKA5.js`, `index-BnFyCq9P.css`, `script.js`), and grid rule `body { overscroll-behavior:none;width:100%;height:100%;overflow:hidden }`.
-4. **Interactive Detail & Feature Matrix (<main.desktop:nth(3)> — `Click anywhere to boot _`)**:
-   - Landmark `<main class="desktop">` framing `Click anywhere to boot _` and `oliviaarents-com Archive & Directory` (*"Drag an icon or use arrow keys to move it. Hold "*) with `#163e2e` surface cards, `#9e9eff` accents, and `root { height:100dvh;overflow:hidden }`.
-5. **Colophon & Global Directory Footer (<footer.taskbar> — `https://oliviaarents.com/`)**:
-   - Landmark `<footer class="taskbar">` anchoring `OliviaOS 96 — Personal Edition` footer links (`Overview · Index · Archive · About · Contact`), copy *"Click anywhere to boot _"*, and `#548b59` structural dividers.
+1. **Brand Header & Navigation Bar (<header.boot-screen> — `oliviaarents-com`)**:
+   - Landmark `<header class="boot-screen">` (`1440px`) hosting `OliviaOS 96 — Personal Edition` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-stage="waiting"`), and stylesheet rule `root { height:100dvh;overflow:hidden }`.
+2. **Hero Stage & Focal Lead (<main.boot-screen> — `OLIVIAOS 96`)**:
+   - Landmark `<main class="boot-screen">` presenting display lead `OLIVIAOS 96` and copy excerpt *"Drag an icon or use arrow keys to move it. Hold Shift for smaller"* over `#000000` canvas and `#fffde5` ink.
+3. **Primary Showcase & Content Grid (<main.boot-screen:nth(2)> — `OliviaOS 96`)**:
+   - Landmark `<main class="boot-screen">` rendering section `OliviaOS 96` with copy *"Click anywhere to boot _"*, asset references (`index-BnFyCq9P.css`), and grid rule `.boot-screen__content { text-align:center;width:100%;max-width:48rem }`.
+4. **Interactive Detail & Feature Matrix (<main.boot-screen:nth(3)> — `Click anywhere to boot _`)**:
+   - Landmark `<main class="boot-screen">` framing `Click anywhere to boot _` and `oliviaarents-com Archive & Directory` (*"OliviaOS 96"*) with `#163e2e` surface cards, `#9e9eff` accents, and `.boot-screen__edition { color:a1afa0;letter-spacing:.12em;margin:.375rem 0 2rem;font-size:1.125rem }`.
+5. **Colophon & Global Directory Footer (<footer.boot-screen__prompt> — `https://oliviaarents.com/`)**:
+   - Landmark `<footer class="boot-screen__prompt">` anchoring `OliviaOS 96 — Personal Edition` footer links (`Overview · Index · Archive · About · Contact`), copy *"Click anywhere to boot _"*, and `#7a935f` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: infinitytechstack-uk_pulsebridge"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "infinitytechstack-uk_pulsebridge"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#06060c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **PulseBridge [2026] · AI IDE Mobile Companion (Free)** (`https://infinitytechstack.uk/pulsebridge`). Free AI IDE mobile companion for Antigravity, Cursor & VS Code: stream live Win32 GDI screens, scroll code & inject prompts over Wi-Fi/4G...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#06060c` canvas, `#f4f1ea` ink, `#00f0ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#06060c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f4f1ea` primary typography and `#00f0ff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Space Grotesk` for display copy (`Universal AI IDE Companion & Mobile `) with `Inter` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1192px` container bounds (`gap: .5rem`, padding `2rem`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1192px` container bounds (`gap: .5rem`, padding `2rem`) with `cubic-bezier(.16,1,.3,1)` easing.
 
 ---
 
@@ -62,7 +62,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#06060c` canvas
 | **Primary Canvas Substrate** | `#06060c` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f4f1ea` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0a0a10` | live computed `nav` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#00f0ff` | `.lp-secnav-btn--active { color: #00f0ff }` |
+| **Interactive Accent / Highlight** | `#00f0ff` | `.cp-email-copy-btn:hover { color: #00f0ff }` |
 | **Secondary / Muted Copy** | `#7a7a9e` | `var(--text-secondary)` in `:root` |
 | **Structural Hairline Border** | `#1e1e3a` | `var(--border)` in `:root` |
 | **Variable Token (`--bg-secondary`)** | `#0c0c18` | `var(--bg-secondary)` in `:root` |
@@ -122,9 +122,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#06060c` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `.pb-breadcrumb a`**: `transition: color .2s ease` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
 - **Selector `.pb-btn`**: `transition: all .25s cubic-bezier(.16,1,.3,1)` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
-- **Selector `.pb-phone-mockup`**: `transition: transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s cubic-be...` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
+- **Selector `.pb-phone-tab`**: `transition: all .2s` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.pb-hero>` and `<section.pb-captures-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.pb-simulator-section>` and `<section.pb-captures-section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10821px`, deepest scrollY reached `9921px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -181,13 +181,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#06060c` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.pb-hero> — `infinitytechstack-uk_pulsebridge`)**:
-   - Landmark `<header class="pb-hero">` (`1192x947px`) hosting `PulseBridge [2026] · AI IDE Mobile C` navigation (`INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.pb-page:before { position:absolute;pointer-events:none;z-index:0 }`.
+   - Landmark `<header class="pb-hero">` (`1192x947px`) hosting `PulseBridge [2026] · AI IDE Mobile C` navigation (`INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`), DOM attributes (`data-target="infinitytechstack-uk_pulsebridge"`), and stylesheet rule `.pb-breadcrumb a { color:94a3b8;text-decoration:none;transition:color .2s ease }`.
 2. **Hero Stage & Focal Lead (<section.pb-simulator-section> — `Universal AI IDE Companion & Mobil`)**:
    - Landmark `<section class="pb-simulator-section">` presenting display lead `Universal AI IDE Companion & Mobile Telemetry Bridge` and copy excerpt *"Real-time Win32 GDI screen streaming, touch-drag remote mouse-whe"* over `#06060c` canvas and `#f4f1ea` ink.
 3. **Primary Showcase & Content Grid (<section.pb-captures-section> — `Experience the Live Mobile Compani`)**:
-   - Landmark `<section class="pb-captures-section">` rendering section `Experience the Live Mobile Companion` with copy *"PULSEBRIDGE v2.0.0 · RUST AXUM 0.8 + REACT 19 + WIN32 GDI"*, asset references (`e4af272ccee01ff0-s.p.woff2`, `pulsebridge-live-preview.png`, `5f5eb15872b9862c.css`, `5770cea5f2af1200.css`), and grid rule `.pb-container { max-width:1240px;margin:0 auto;padding:0 1.5rem;position:relative;z-index:1 }`.
+   - Landmark `<section class="pb-captures-section">` rendering section `Experience the Live Mobile Companion` with copy *"PULSEBRIDGE v2.0.0 · RUST AXUM 0.8 + REACT 19 + WIN32 GDI"*, asset references (`e4af272ccee01ff0-s.p.woff2`, `pulsebridge-live-preview.png`, `5f5eb15872b9862c.css`, `5770cea5f2af1200.css`), and grid rule `.pb-hero { text-align:center;padding:2rem 0 4rem }`.
 4. **Interactive Detail & Feature Matrix (<section.pb-architecture-section> — `Authentic Live Host Captures & Zer`)**:
-   - Landmark `<section class="pb-architecture-section">` framing `Authentic Live Host Captures & Zero-Trust PWA` and `Engineered for Precision & Zero Latency` (*"Mobile Telemetry Bridge"*) with `#0a0a10` surface cards, `#00f0ff` accents, and `.pb-breadcrumb a { color:94a3b8;text-decoration:none;transition:color .2s ease }`.
+   - Landmark `<section class="pb-architecture-section">` framing `Authentic Live Host Captures & Zero-Trust PWA` and `Engineered for Precision & Zero Latency` (*"Mobile Telemetry Bridge"*) with `#0a0a10` surface cards, `#00f0ff` accents, and `.pb-title { font-size:clamp(2.4rem,5vw,4rem);font-weight:800;line-height:1.12;letter... }`.
 5. **Colophon & Global Directory Footer (<footer.gnav-inner> — `https://infinitytechstack.uk/pulsebridge`)**:
    - Landmark `<footer class="gnav-inner">` anchoring `PulseBridge [2026] · AI IDE Mobi` footer links (`INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`), copy *"Live Mobile Companion"*, and `#1e1e3a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -221,7 +221,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#06060c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f4f1ea` primary typography and `#00f0ff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Space Grotesk` for display copy (`Universal AI IDE Companion & Mobile `) with `Inter` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1192px` container bounds (`gap: .5rem`, padding `2rem`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1192px` container bounds (`gap: .5rem`, padding `2rem`) with `cubic-bezier(.16,1,.3,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `infinitytechstack-uk_pulsebridge` in your global stylesheet:
@@ -251,7 +251,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#06060c` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f4f1ea` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#0a0a10` — grounded in live computed `nav` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#00f0ff` — grounded in `.lp-secnav-btn--active { color: #00f0ff }`
+- **Interactive Accent / Highlight**: `#00f0ff` — grounded in `.cp-email-copy-btn:hover { color: #00f0ff }`
 - **Secondary / Muted Copy**: `#7a7a9e` — grounded in `var(--text-secondary)` in `:root`
 - **Structural Hairline Border**: `#1e1e3a` — grounded in `var(--border)` in `:root`
 - **Variable Token (`--bg-secondary`)**: `#0c0c18` — grounded in `var(--bg-secondary)` in `:root`
@@ -288,20 +288,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `infinitytechstack-uk_pulsebridge` (`PulseBridge [2026] · AI IDE Mobile Companion (Free)`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.pb-hero> — `infinitytechstack-uk_pulsebridge`)**:
-   - DOM & Selectors: Landmark `<header class="pb-hero">` (`1192x947px`) hosting `PulseBridge [2026] · AI IDE Mobile C` navigation (`INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.pb-page:before { position:absolute;pointer-events:none;z-index:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.pb-hero> — `infinitytechstack-uk_pulsebridge`)` (`infinitytechstack-uk_pulsebridge`) adapts across `@media (max-width:1024px)`, `@media (max-width:900px)`, `@media (max-width:600px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`.
+   - DOM & Selectors: Landmark `<header class="pb-hero">` (`1192x947px`) hosting `PulseBridge [2026] · AI IDE Mobile C` navigation (`INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`), DOM attributes (`data-target="infinitytechstack-uk_pulsebridge"`), and stylesheet rule `.pb-breadcrumb a { color:94a3b8;text-decoration:none;transition:color .2s ease }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.pb-hero> — infinitytechstack-uk_pulsebridge)** (`infinitytechstack-uk_pulsebridge`) adapts across `@media (max-width:1024px)`, `@media (max-width:900px)`, `@media (max-width:600px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`.
 2. **Hero Stage & Focal Lead (<section.pb-simulator-section> — `Universal AI IDE Companion & Mobil`)**:
    - DOM & Selectors: Landmark `<section class="pb-simulator-section">` presenting display lead `Universal AI IDE Companion & Mobile Telemetry Bridge` and copy excerpt *"Real-time Win32 GDI screen streaming, touch-drag remote mouse-whe"* over `#06060c` canvas and `#f4f1ea` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#06060c` background with `#f4f1ea` headline `Universal AI IDE Companion & Mobile Telemetry Bridge`.
 3. **Primary Showcase & Content Grid (<section.pb-captures-section> — `Experience the Live Mobile Compani`)**:
-   - DOM & Selectors: Landmark `<section class="pb-captures-section">` rendering section `Experience the Live Mobile Companion` with copy *"PULSEBRIDGE v2.0.0 · RUST AXUM 0.8 + REACT 19 + WIN32 GDI"*, asset references (`e4af272ccee01ff0-s.p.woff2`, `pulsebridge-live-preview.png`, `5f5eb15872b9862c.css`, `5770cea5f2af1200.css`), and grid rule `.pb-container { max-width:1240px;margin:0 auto;padding:0 1.5rem;position:relative;z-index:1 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.pb-captures-section> — `Experience the Live Mobile Compani`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1192px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="pb-captures-section">` rendering section `Experience the Live Mobile Companion` with copy *"PULSEBRIDGE v2.0.0 · RUST AXUM 0.8 + REACT 19 + WIN32 GDI"*, asset references (`e4af272ccee01ff0-s.p.woff2`, `pulsebridge-live-preview.png`, `5f5eb15872b9862c.css`, `5770cea5f2af1200.css`), and grid rule `.pb-hero { text-align:center;padding:2rem 0 4rem }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.pb-captures-section> — Experience the Live Mobile Compani)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1192px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.pb-architecture-section> — `Authentic Live Host Captures & Zer`)**:
-   - DOM & Selectors: Landmark `<section class="pb-architecture-section">` framing `Authentic Live Host Captures & Zero-Trust PWA` and `Engineered for Precision & Zero Latency` (*"Mobile Telemetry Bridge"*) with `#0a0a10` surface cards, `#00f0ff` accents, and `.pb-breadcrumb a { color:94a3b8;text-decoration:none;transition:color .2s ease }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.pb-architecture-section> — `Authentic Live Host Captures & Zer`)` uses `100px`, `999px`, `50%`, `10px` radii, `#00f0ff` highlights, and assets (e4af272ccee01ff0-s.p.woff2, pulsebridge-live-preview.png, 5f5eb15872b9862c.css).
+   - DOM & Selectors: Landmark `<section class="pb-architecture-section">` framing `Authentic Live Host Captures & Zero-Trust PWA` and `Engineered for Precision & Zero Latency` (*"Mobile Telemetry Bridge"*) with `#0a0a10` surface cards, `#00f0ff` accents, and `.pb-title { font-size:clamp(2.4rem,5vw,4rem);font-weight:800;line-height:1.12;letter... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.pb-architecture-section> — Authentic Live Host Captures & Zer)** uses `100px`, `999px`, `50%`, `10px` radii, `#00f0ff` highlights, and assets (e4af272ccee01ff0-s.p.woff2, pulsebridge-live-preview.png, 5f5eb15872b9862c.css).
 5. **Colophon & Global Directory Footer (<footer.gnav-inner> — `https://infinitytechstack.uk/pulsebridge`)**:
    - DOM & Selectors: Landmark `<footer class="gnav-inner">` anchoring `PulseBridge [2026] · AI IDE Mobi` footer links (`INFINITY · PropValuer Pro · Project SPINE · ChronoFact · About & Projects`), copy *"Live Mobile Companion"*, and `#1e1e3a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.gnav-inner> — `https://infinitytechstack.uk/pulsebridge`)` aligns to `1192px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `2rem` lateral canvas padding with `.5rem` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.gnav-inner> — https://infinitytechstack.uk/pulsebridge)** aligns to `1192px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `2rem` lateral canvas padding with `.5rem` grid gap and attributes (infinitytechstack-uk_pulsebridge).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Real-time Win32 GDI screen streaming, touch-drag remote mouse-wheel scrolling, hum..."*
@@ -312,23 +312,24 @@ Scaffold `infinitytechstack-uk_pulsebridge` (`PulseBridge [2026] · AI IDE Mobil
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(.2,.8,.2,1)`
 - **Extracted Stylesheet Rules (`infinitytechstack-uk_pulsebridge`)**:
-- `.pb-page:before { position:absolute;pointer-events:none;z-index:0 }`
-- `.pb-container { max-width:1240px;margin:0 auto;padding:0 1.5rem;position:relative;z-index:1 }`
 - `.pb-breadcrumb a { color:94a3b8;text-decoration:none;transition:color .2s ease }`
-- `.pb-breadcrumb a:hover { color:eab308 }`
 - `.pb-hero { text-align:center;padding:2rem 0 4rem }`
+- `.pb-title { font-size:clamp(2.4rem,5vw,4rem);font-weight:800;line-height:1.12;letter... }`
+- `.pb-subtitle { font-size:clamp(1rem,2vw,1.2rem);color:94a3b8;max-width:820px;margin:0 a... }`
+- `.pb-btn-primary { background:linear-gradient(135deg,eab308,ca8a04);color:0b0f19;box-shadow... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.pb-breadcrumb a`**: `transition: color .2s ease` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
 - **Selector `.pb-btn`**: `transition: all .25s cubic-bezier(.16,1,.3,1)` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
-- **Selector `.pb-phone-mockup`**: `transition: transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s cubic-be...` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
+- **Selector `.pb-phone-tab`**: `transition: all .2s` extracted from `infinitytechstack-uk_pulsebridge` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.pb-hero>` and `<section.pb-captures-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.pb-simulator-section>` and `<section.pb-captures-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10821px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Universal AI IDE Companion... (0%) -> Experience the Live Mobile... (9%) -> #captures (26%) -> Zero-Trust Cryptographic Go... (43%) -> Stress-Suite Verified Results (60%) -> 🧠 Executive Architecture Do... (77%) -> #faq (94%) -> Part of the Infinity Tech S... (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Learn`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, color, borderColor, boxShadow` with `0.4s, 0.4s, 0.3s, 0.3s, 0.3s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease, ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/` (other, MPA), `/propvaluer` (other, direct), `/spine` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`infinitytechstack-uk_pulsebridge`)**: Orchestrate `<section.pb-simulator-section>` (`Universal AI IDE Companion & Mobi...`, `83.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`infinitytechstack-uk_pulsebridge`)**: Implement `native` progression up to `10821px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`infinitytechstack-uk_pulsebridge`)**: Universal AI IDE Companion... (0%) -> Experience the Live Mobile... (9%) -> #captures (26%) -> Zero-Trust Cryptographic Go... (43%) -> Stress-Suite Verified Results (60%) -> 🧠 Executive Architecture Do... (77%) -> #faq (94%) -> Part of the Infinity Tech S... (100%).
+- **Navigation Drawer / Menu State (`infinitytechstack-uk_pulsebridge`)**: Replicate interactive menu toggle (`Learn`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`infinitytechstack-uk_pulsebridge` · `primary_cta`)**: Animate `transform, color, borderColor, boxShadow` with `0.4s, 0.4s, 0.3s, 0.3s, 0.3s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease, ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`infinitytechstack-uk_pulsebridge`)**: Scaffold internal routes `/` (other, MPA), `/propvaluer` (other, direct), `/spine` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `infinitytechstack-uk_pulsebridge`.

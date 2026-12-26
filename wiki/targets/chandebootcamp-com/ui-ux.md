@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: chandebootcamp-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -15,7 +15,7 @@ http_status: 200
 - **Production URL**: [http://chandebootcamp.com/](http://chandebootcamp.com/)
 - **Final Redirected URL**: [https://www.chandebootcamp.com/](https://www.chandebootcamp.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#236c3c`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2c3a38`)
 - **Summary**: Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Ha...
 - **Total Clean CSS Variables Extracted**: `77` (curated live-grounded set below)
 
@@ -38,14 +38,15 @@ http_status: 200
 | **Primary Canvas Substrate** | `#f4f3eb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f5f0e3` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#236c3c` | `.hs-foot__cta1 { background: #236c3c }` |
-| **Secondary / Muted Copy** | `#838b89` | live computed `footer` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#2c3a38` | `.hs-foot__cta2 { background: #2c3a38 }` |
+| **Secondary / Muted Copy** | `#0e1813` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#cbcbc4` | `var(--line)` in `:root` (`rgba(15,21,19,.18)`) |
 | **Variable Token (`--panel`)** | `#1b2625` | `var(--panel)` in `:root` |
 | **Variable Token (`--green`)** | `#245535` | `var(--green)` in `:root` |
 | **Variable Token (`--lime`)** | `#68f12b` | `var(--lime)` in `:root` |
 | **Variable Token (`--ink`)** | `#0f1513` | `var(--ink)` in `:root` |
 | **Variable Token (`--g3-floor`)** | `#f7f3ed` | `var(--g3-floor)` in `:root` |
+| **Variable Token (`--g3-green`)** | `#236c3c` | `var(--g3-green)` in `:root` |
 | **Variable Token (`--g3-danger`)** | `#c4372b` | `var(--g3-danger)` in `:root` |
 
 ---
@@ -74,12 +75,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.abs> — `chandebootcamp-com`)**:
-   - Landmark `<nav class="abs pills">` (`320x56px`) hosting `Chande Bootcamp 2026 by Mingg Patreo` navigation (`Explore Gallery · About us`), DOM attributes (`data-chande-loading`, `data-chande-transition`, `data-barba="wrapper"`, `data-transition-wrap`), and stylesheet rule `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`.
+   - Landmark `<nav class="abs pills">` (`320x56px`) hosting `Chande Bootcamp 2026 by Mingg Patreo` navigation (`Explore Gallery · About us`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-hero`), and stylesheet rule `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `CHANDE BOOTCAMP BY. MINGG`)**:
    - Landmark `<section class="hero">` presenting display lead `CHANDE BOOTCAMP BY. MINGG` and copy excerpt *"Special event organized by Mingg Patreon - Design community"* over `#f4f3eb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hs> — `Chande Bootcamp By. Mingg`)**:
-   - Landmark `<section class="hs hs-intro">` rendering section `Chande Bootcamp By. Mingg` with copy *"2-4 October Ke Retreat - Hanoi, VN"*, asset references (`favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `html.g3-on body { overflow:hidden; overscroll-behavior:none }`.
+   - Landmark `<section class="hs hs-intro">` rendering section `Chande Bootcamp By. Mingg` with copy *"2-4 October Ke Retreat - Hanoi, VN"*, asset references (`lenis.css`, `Phudu-Bold-latin.woff2`, `Phudu-Medium-latin.woff2`, `Phudu-SemiBold-latin.woff2`), and grid rule `.g3-stage canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab }`.
 4. **Interactive Detail & Feature Matrix (<section.hs-story> — `An event for all designers to conn`)**:
-   - Landmark `<section class="hs hs-story">` framing `An event for all designers to connect. Listen & s...` and `(12) Events at bootcamp` (*"A community connecting event for Vietnamese designers. In the mos"*) with `#f5f0e3` surface cards, `#236c3c` accents, and `after { box-sizing:border-box }`.
+   - Landmark `<section class="hs hs-story">` framing `An event for all designers to connect. Listen & s...` and `(12) Events at bootcamp` (*"A community connecting event for Vietnamese designers. In the mos"*) with `#f5f0e3` surface cards, `#2c3a38` accents, and `.g3-card { position:absolute; inset:0; transform-style:preserve-3d }`.
 5. **Colophon & Global Directory Footer (<footer.hs> — `http://chandebootcamp.com/`)**:
    - Landmark `<footer class="hs hs-foot">` anchoring `Chande Bootcamp 2026 by Mingg Pa` footer links (`Explore Gallery · About us`), copy *"[ UIUX design community ]"*, and `#cbcbc4` structural dividers.

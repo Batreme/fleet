@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-vibr-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-vibr-studio"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6ec` / `#5
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Vibr — Figma to code for designers who ship** (`https://www.vibr.studio/`). Your design is the code. Vibr compiles your Figma file into a responsive Next.js site you own, edit with Claude Code or Codex and ship. J...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#faf6ec` / `#586aea`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf6ec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#586aea` accents.
@@ -109,8 +109,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6ec` / `#5
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 80px`, `line-height: 72px`, `font-weight: 900`); CSS variables `--m-h1: 32px`, `--m-h1-lh: 1.1`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60.048px`, `line-height: 60.048px`, `font-weight: 600`, `letter-spacing: -1.5012px`); CSS variables `--m-h2: 24px`, `--m-h2-lh: 1.2`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--m-body: 16px`, `--m-body-lh: 1.4`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--m-body: 16px`, `--m-body-lh: 1.4`; rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -120,14 +120,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6ec` / `#5
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.6,.64,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.transition`**: `transition: .15s` extracted from `www-vibr-studio` stylesheet.
-- **Selector `.transition-colors`**: `transition: .15s` extracted from `www-vibr-studio` stylesheet.
 - **Selector `input:-webkit-autofill`**: `transition: background-color 5000s ease-in-out` extracted from `www-vibr-studio` stylesheet.
+- **Selector `input:-webkit-autofill:focus`**: `transition: background-color 5000s ease-in-out` extracted from `www-vibr-studio` stylesheet.
+- **Selector `.clock-section-module__aYA5Ra__ring`**: `transition: opacity .25s` extracted from `www-vibr-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.hero-module__sup1Jq__hero>` and `<main.landing-page-module__p_mWBW__page:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `15631px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 
 ---
 
@@ -177,15 +177,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6ec` / `#5
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.hero-module__sup1Jq__hero> — `www-vibr-studio`)**:
-   - Landmark `<header class="hero-module__sup1Jq__hero">` (`1440x900px`) hosting `Vibr — Figma to code for designers w` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-landing-section="hero"`, `data-tone="dark"`), and stylesheet rule `nter_5901b7c6-module__ec5Qua__cla... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Landmark `<header class="hero-module__sup1Jq__hero">` (`1440x900px`) hosting `Vibr — Figma to code for designers w` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landing-section="hero"`, `data-tone="dark"`, `data-on-dark="true"`, `data-landing-section="intro"`), and stylesheet rule `.inter_5901b7c6-module__ec5Qua__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<main.landing-page-module__p_mWBW__page> — `VIBR : FIGMA TO CODE FOR DESIGNERS`)**:
    - Landmark `<main class="landing-page-module__p_mWBW__page">` presenting display lead `VIBR : FIGMA TO CODE FOR DESIGNERS WHO SHIP` and copy excerpt *"Your design is the code - Your design is the code - Your design i"* over `#faf6ec` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.landing-page-module__p_mWBW__page:nth(2)> — `Vibr : Figma to code for designers`)**:
-   - Landmark `<main class="landing-page-module__p_mWBW__page">` rendering section `Vibr : Figma to code for designers who ship` with copy *"Your design is the code -"*, asset references (`83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8780dfd0812b997c-s.p.5704523e.woff2`, `8800dfc60902df36-s.p.d48c4d68.woff2`, `Grain_Variable_Trial-s.p.2731fd70...`), and grid rule `inter_5901b7c6-module__ec5Qua__va... { --font-inter:"Inter","Inter Fallback" }`.
+   - Landmark `<main class="landing-page-module__p_mWBW__page">` rendering section `Vibr : Figma to code for designers who ship` with copy *"Your design is the code -"*, asset references (`83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8780dfd0812b997c-s.p.5704523e.woff2`, `8800dfc60902df36-s.p.d48c4d68.woff2`, `Grain_Variable_Trial-s.p.2731fd70...`), and grid rule `.onest_8464cd69-module__qhJtvG__c... { font-family:Onest,Onest Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<main.landing-page-module__p_mWBW__page:nth(3)> — `Vibr starts with your actual desig`)**:
-   - Landmark `<main class="landing-page-module__p_mWBW__page">` framing `Vibr starts with your actual design.` and `Figma Build your sections` (*": Figma to code for designers who ship"*) with `#f5f5f7` surface cards, `#586aea` accents, and `nest_8464cd69-module__qhJtvG__cla... { font-family:Onest,Onest Fallback;font-style:normal }`.
+   - Landmark `<main class="landing-page-module__p_mWBW__page">` framing `Vibr starts with your actual design.` and `Figma Build your sections` (*"Vibr Studio came out of years of handoff frustration. I got tired"*) with `#f5f5f7` surface cards, `#586aea` accents, and `.grain_7e95eb87-module__nOsixG__c... { font-family:grain,grain Fallback }`.
 5. **Colophon & Global Directory Footer (<footer.landing-footer-module__8-2yDa__root> — `https://www.vibr.studio/`)**:
-   - Landmark `<footer class="landing-footer-module__8-2yDa__root">` anchoring `Vibr — Figma to code for designe` footer links (`Overview · Index · Archive · About · Contact`), copy *"Vibr Studio came out of years of handoff frustration. I got "*, and `#e6e3d9` structural dividers.
+   - Landmark `<footer class="landing-footer-module__8-2yDa__root">` anchoring `Vibr — Figma to code for designe` footer links (`Overview · Index · Archive · About · Contact`), copy *"Watch me build this website!"*, and `#e6e3d9` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `VIBR : FIGMA TO CODE FOR DESIGNERS WHO SHIP` · sticky/fixed elements: `2`
 
@@ -266,50 +266,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SF Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 80px`, `line-height: 72px`, `font-weight: 900`); CSS variables `--m-h1: 32px`, `--m-h1-lh: 1.1`
 - **H2 Section Rule**: live computed `h2` (`font-size: 60.048px`, `line-height: 60.048px`, `font-weight: 600`, `letter-spacing: -1.5012px`); CSS variables `--m-h2: 24px`, `--m-h2-lh: 1.2`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--m-body: 16px`, `--m-body-lh: 1.4`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--m-body: 16px`, `--m-body-lh: 1.4`; rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-vibr-studio` (`Vibr — Figma to code for designers who ship`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hero-module__sup1Jq__hero> — `www-vibr-studio`)**:
-   - DOM & Selectors: Landmark `<header class="hero-module__sup1Jq__hero">` (`1440x900px`) hosting `Vibr — Figma to code for designers w` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-landing-section="hero"`, `data-tone="dark"`), and stylesheet rule `nter_5901b7c6-module__ec5Qua__cla... { font-family:Inter,Inter Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hero-module__sup1Jq__hero> — `www-vibr-studio`)` (`www-vibr-studio`) adapts across `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (max-width:1024px)`, `@media (max-width:480px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.6,.64,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="hero-module__sup1Jq__hero">` (`1440x900px`) hosting `Vibr — Figma to code for designers w` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landing-section="hero"`, `data-tone="dark"`, `data-on-dark="true"`, `data-landing-section="intro"`), and stylesheet rule `.inter_5901b7c6-module__ec5Qua__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hero-module__sup1Jq__hero> — www-vibr-studio)** (`www-vibr-studio`) adapts across `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (max-width:1024px)`, `@media (max-width:480px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.6,.64,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<main.landing-page-module__p_mWBW__page> — `VIBR : FIGMA TO CODE FOR DESIGNERS`)**:
    - DOM & Selectors: Landmark `<main class="landing-page-module__p_mWBW__page">` presenting display lead `VIBR : FIGMA TO CODE FOR DESIGNERS WHO SHIP` and copy excerpt *"Your design is the code - Your design is the code - Your design i"* over `#faf6ec` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#faf6ec` background with `#000000` headline `VIBR : FIGMA TO CODE FOR DESIGNERS WHO SHIP`.
 3. **Primary Showcase & Content Grid (<main.landing-page-module__p_mWBW__page:nth(2)> — `Vibr : Figma to code for designers`)**:
-   - DOM & Selectors: Landmark `<main class="landing-page-module__p_mWBW__page">` rendering section `Vibr : Figma to code for designers who ship` with copy *"Your design is the code -"*, asset references (`83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8780dfd0812b997c-s.p.5704523e.woff2`, `8800dfc60902df36-s.p.d48c4d68.woff2`, `Grain_Variable_Trial-s.p.2731fd70...`), and grid rule `inter_5901b7c6-module__ec5Qua__va... { --font-inter:"Inter","Inter Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.landing-page-module__p_mWBW__page:nth(2)> — `Vibr : Figma to code for designers`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1822px`, `gap: 52.56px`) on desktop and Single-column vertical stack at `390px` viewport width with `37.44px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="landing-page-module__p_mWBW__page">` rendering section `Vibr : Figma to code for designers who ship` with copy *"Your design is the code -"*, asset references (`83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8780dfd0812b997c-s.p.5704523e.woff2`, `8800dfc60902df36-s.p.d48c4d68.woff2`, `Grain_Variable_Trial-s.p.2731fd70...`), and grid rule `.onest_8464cd69-module__qhJtvG__c... { font-family:Onest,Onest Fallback;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.landing-page-module__p_mWBW__page:nth(2)> — Vibr : Figma to code for designers)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1822px`, `gap: 52.56px`) on desktop and Single-column vertical stack at `390px` viewport width with `37.44px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.landing-page-module__p_mWBW__page:nth(3)> — `Vibr starts with your actual desig`)**:
-   - DOM & Selectors: Landmark `<main class="landing-page-module__p_mWBW__page">` framing `Vibr starts with your actual design.` and `Figma Build your sections` (*": Figma to code for designers who ship"*) with `#f5f5f7` surface cards, `#586aea` accents, and `nest_8464cd69-module__qhJtvG__cla... { font-family:Onest,Onest Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.landing-page-module__p_mWBW__page:nth(3)> — `Vibr starts with your actual desig`)` uses `4px`, `6px`, `1rem`, `9999px` radii, `#586aea` highlights, and assets (83afe278b6a6bb3c-s.p.3a6ba036.woff2, 8780dfd0812b997c-s.p.5704523e.woff2, 8800dfc60902df36-s.p.d48c4d68.woff2).
+   - DOM & Selectors: Landmark `<main class="landing-page-module__p_mWBW__page">` framing `Vibr starts with your actual design.` and `Figma Build your sections` (*"Vibr Studio came out of years of handoff frustration. I got tired"*) with `#f5f5f7` surface cards, `#586aea` accents, and `.grain_7e95eb87-module__nOsixG__c... { font-family:grain,grain Fallback }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.landing-page-module__p_mWBW__page:nth(3)> — Vibr starts with your actual desig)** uses `4px`, `6px`, `1rem`, `9999px` radii, `#586aea` highlights, and assets (83afe278b6a6bb3c-s.p.3a6ba036.woff2, 8780dfd0812b997c-s.p.5704523e.woff2, 8800dfc60902df36-s.p.d48c4d68.woff2).
 5. **Colophon & Global Directory Footer (<footer.landing-footer-module__8-2yDa__root> — `https://www.vibr.studio/`)**:
-   - DOM & Selectors: Landmark `<footer class="landing-footer-module__8-2yDa__root">` anchoring `Vibr — Figma to code for designe` footer links (`Overview · Index · Archive · About · Contact`), copy *"Vibr Studio came out of years of handoff frustration. I got "*, and `#e6e3d9` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.landing-footer-module__8-2yDa__root> — `https://www.vibr.studio/`)` aligns to `1822px` (non-`@media` desktop container stylesheet rule) with `37.44px` lateral canvas padding with `52.56px` grid gap and attributes (data-precedence="next", data-precedence="next", data-landing-section="hero").
+   - DOM & Selectors: Landmark `<footer class="landing-footer-module__8-2yDa__root">` anchoring `Vibr — Figma to code for designe` footer links (`Overview · Index · Archive · About · Contact`), copy *"Watch me build this website!"*, and `#e6e3d9` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.landing-footer-module__8-2yDa__root> — https://www.vibr.studio/)** aligns to `1822px` (non-`@media` desktop container stylesheet rule) with `37.44px` lateral canvas padding with `52.56px` grid gap and attributes (data-landing-section="hero", data-tone="dark", data-on-dark="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Your design is the code - Your design is the code - Your design is the code - Your..."*
 - Copy Excerpt 2: *"Your design is the code -"*
-- Copy Excerpt 3: *": Figma to code for designers who ship"*
-- Copy Excerpt 4: *"Vibr Studio came out of years of handoff frustration. I got tired of watching my d..."*
+- Copy Excerpt 3: *"Vibr Studio came out of years of handoff frustration. I got tired of watching my d..."*
+- Copy Excerpt 4: *"Watch me build this website!"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.6,.64,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`www-vibr-studio`)**:
-- `nter_5901b7c6-module__ec5Qua__cla... { font-family:Inter,Inter Fallback;font-style:normal }`
-- `inter_5901b7c6-module__ec5Qua__va... { --font-inter:"Inter","Inter Fallback" }`
-- `nest_8464cd69-module__qhJtvG__cla... { font-family:Onest,Onest Fallback;font-style:normal }`
-- `onest_8464cd69-module__qhJtvG__va... { --font-onest:"Onest","Onest Fallback" }`
-- `play_6de68854-module__IpnfGG__cla... { font-family:Red Hat Display,Red Hat Display Fallback;font-style:normal }`
+- `.inter_5901b7c6-module__ec5Qua__c... { font-family:Inter,Inter Fallback;font-style:normal }`
+- `.onest_8464cd69-module__qhJtvG__c... { font-family:Onest,Onest Fallback;font-style:normal }`
+- `.grain_7e95eb87-module__nOsixG__c... { font-family:grain,grain Fallback }`
+- `body { line-height:inherit;margin:0 }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
-- **Selector `.transition`**: `transition: .15s` extracted from `www-vibr-studio` stylesheet.
-- **Selector `.transition-colors`**: `transition: .15s` extracted from `www-vibr-studio` stylesheet.
 - **Selector `input:-webkit-autofill`**: `transition: background-color 5000s ease-in-out` extracted from `www-vibr-studio` stylesheet.
+- **Selector `input:-webkit-autofill:focus`**: `transition: background-color 5000s ease-in-out` extracted from `www-vibr-studio` stylesheet.
+- **Selector `.clock-section-module__aYA5Ra__ring`**: `transition: opacity .25s` extracted from `www-vibr-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.hero-module__sup1Jq__hero>` and `<main.landing-page-module__p_mWBW__page:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `15631px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: VIBR : FIGMA TO CODE FOR DE... (0%).
+- **Dynamic Hero Entry Choreography (`www-vibr-studio`)**: Orchestrate `<main.landing-page-module__p_mWBW__page>` (`VIBR : FIGMA TO CODE FOR DESIGNER...`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-vibr-studio`)**: Implement `wheel` progression up to `15631px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-vibr-studio`)**: VIBR : FIGMA TO CODE FOR DE... (0%).
+- **Hover & State Micro-Physics (`www-vibr-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.landing-page-module__p_mWBW__page>` and `<main.landing-page-module__p_mWBW__page:nth(2)>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-vibr-studio`.

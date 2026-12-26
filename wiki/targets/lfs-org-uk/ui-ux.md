@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: lfs-org-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `lfs-org-uk` (**London Film School**)
 - **Production URL**: [https://lfs.org.uk/](https://lfs.org.uk/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ff` accent)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#e24a4a` accent)
 - **Summary**: The oldest film school in the UK, dedicated to the education of filmmakers.
 - **Total Clean CSS Variables Extracted**: `100` (curated live-grounded set below)
 
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 160px`, `line-height: 144px`, `font-weight: 400`, `letter-spacing: -3.2px`); rule `h1` (`font-size: 2rem`, `line-height: 1`, `letter-spacing: -.02em`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 160px`, `line-height: 144px`, `font-weight: 400`, `letter-spacing: -3.2px`); rule `h2` (`font-size: 1.375rem`, `line-height: 1`, `letter-spacing: -.01em`, `font-weight: 400`)
-- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 22px`, `font-weight: 400`); rule `p` (`line-height: 1.2`)
+- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 22px`, `font-weight: 400`); rule `)body` (`line-height: 1.5`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 22px`, `font-weight: 400`); CSS variables `--spacing-xsmall: 1rem`, `--spacing-small: 2rem`
 
 ---
@@ -36,11 +36,12 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#23282d` | `.wpcf7-spinner { background-color: #23282d }` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.page--short-courses .pill-btn { background-color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#5e6266` | `var(--cc-secondary-color)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#222222` | `.rc-anchor-dark { background: #222222 }` |
+| **Interactive Accent / Highlight** | `#e24a4a` | `.rc-button-red { background: #e24a4a }` |
+| **Secondary / Muted Copy** | `#d4dae0` | `var(--cc-btn-secondary-hover-bg)` in `:root` |
 | **Structural Hairline Border** | `#d4dae0` | `var(--cc-btn-secondary-hover-border-color)` in `:root` |
 | **Variable Token (`--cc-primary-color`)** | `#2c2f31` | `var(--cc-primary-color)` in `:root` |
+| **Variable Token (`--cc-secondary-color`)** | `#5e6266` | `var(--cc-secondary-color)` in `:root` |
 | **Variable Token (`--cc-btn-primary-bg`)** | `#30363c` | `var(--cc-btn-primary-bg)` in `:root` |
 | **Variable Token (`--cc-btn-secondary-bg`)** | `#eaeff2` | `var(--cc-btn-secondary-bg)` in `:root` |
 
@@ -70,12 +71,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `lfs-org-uk`)**:
-   - Landmark `<header class="header js-header">` (`1440x40px`) hosting `London Film School` navigation (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), DOM attributes (`data-category="analytics"`, `data-service="Google Analytics"`, `data-category="analytics"`, `data-service="Google Analytics"`), and stylesheet rule `.wpcf7 .hidden-fields-container { display: none; }`.
-2. **Hero Stage & Focal Lead (<section.homepage-hero> — `Find your voice in film`)**:
-   - Landmark `<section class="homepage-hero homepage-hero--announcement">` presenting display lead `Find your voice in film` and copy excerpt *"A 17-year-old Ada spends the school vacation helping her father s"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.homepage-courses> — `Training the world’s next great fi`)**:
-   - Landmark `<section class="homepage-courses background-grey">` rendering section `Training the world’s next great filmmakers and st...` with copy *"Explore London Film School from anywhere"*, asset references (`recaptcha__en.js`, `favicon-96x96.png`, `favicon.svg`, `favicon.ico`), and grid rule `.wpcf7 form .wpcf7-response-output { margin: 2em 0.5em 1em; padding: 0.2em 1em; border: 2px solid 00a0d2; }`.
-4. **Interactive Detail & Feature Matrix (<section.featured-film> — `MA Filmmaking`)**:
-   - Landmark `<section class="featured-film js-featured-film">` framing `MA Filmmaking` and `MA Screenwriting` (*"Elísabet Ronaldsdóttir"*) with `#23282d` surface cards, `#0000ff` accents, and `form.submitting .wpcf7-response-o... { display: none; }`.
+   - Landmark `<header class="header js-header">` (`1440x40px`) hosting `London Film School` navigation (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), DOM attributes (`data-page="home"`, `data-device="desktop"`, `data-site="https://lfs.org.uk"`, `data-index="0"`), and stylesheet rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+2. **Hero Stage & Focal Lead (<section.homepage-courses> — `Find your voice in film`)**:
+   - Landmark `<section class="homepage-courses background-grey">` presenting display lead `Find your voice in film` and copy excerpt *"A 17-year-old Ada spends the school vacation helping her father s"* over `#000000` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<section.featured-film> — `Training the world’s next great fi`)**:
+   - Landmark `<section class="featured-film js-featured-film">` rendering section `Training the world’s next great filmmakers and st...` with copy *"Explore London Film School from anywhere"*, asset references (`site.webmanifest`, `i0.wp.com`, `c0.wp.com`, `styles.css`), and grid rule `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+4. **Interactive Detail & Feature Matrix (<section.latest-news> — `MA Filmmaking`)**:
+   - Landmark `<section class="latest-news grid-container">` framing `MA Filmmaking` and `Film spotlight` (*"Elísabet Ronaldsdóttir"*) with `#222222` surface cards, `#e24a4a` accents, and `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://lfs.org.uk/`)**:
    - Landmark `<footer class="footer grid-container">` anchoring `London Film School` footer links (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), copy *"LFS is the UK's oldest dedicated film school. Based in the c"*, and `#d4dae0` structural dividers.

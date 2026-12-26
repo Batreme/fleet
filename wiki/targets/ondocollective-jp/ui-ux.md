@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: ondocollective-jp"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -21,13 +21,13 @@ http_status: 200
 ---
 
 ## Typography & Hierarchy
-- **Display Font Stack**: `Ondo-96e094e12386a431`
-- **Body Font Stack**: `Gen Interface JP-aa1df9adf44a6d02`
+- **Display Font Stack**: `Ondo`
+- **Body Font Stack**: `Gen Interface JP`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`, `letter-spacing: -0.96px`); rule `.title` (`font-size: var(--title-font-size)`, `line-height: 1.2`, `letter-spacing: -.02em`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 59.6572px`, `line-height: 71.5886px`, `font-weight: 400`, `letter-spacing: -1.19314px`)
-- **Body Copy**: live computed `body` (`font-size: 14.4px`, `line-height: 16.56px`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 14.4px`, `line-height: 16.56px`, `font-weight: 400`); CSS variables `--letter-spacing-base: .03em`; rule `.label` (`font-size: 14rem`, `line-height: 1.2`)
+- **Body Copy**: live computed `body` (`font-size: 14.4px`, `line-height: 16.56px`, `font-weight: 400`); rule `)body` (`font-size: 14rem`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 14.4px`, `line-height: 16.56px`, `font-weight: 400`); CSS variables `--letter-spacing-base: .03em`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -35,10 +35,10 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f3e5de` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#003c26` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.l-footer { background: white }` (`#ffffff`) |
 | **Interactive Accent / Highlight** | `#008000` | `.c-copy-button__label { background: green }` (`#008000`) |
-| **Secondary / Muted Copy** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#003c26` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d5cac4` | `var(--color-border-gray)` in `:root` |
 | **Variable Token (`--color-deep-green`)** | `#002c1c` | `var(--color-deep-green)` in `:root` |
 | **Variable Token (`--color-error`)** | `#a3402c` | `var(--color-error)` in `:root` |
@@ -70,12 +70,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.l-header> — `ondocollective-jp`)**:
-   - Landmark `<header class="l-header">` (`1440x131px`) hosting `Ondo Collective` navigation (`Home Home · Projects Projects · Visuals Visuals · Contact Contact`), DOM attributes (`data-color="white"`, `data-visible="false"`, `data-menu="closed"`, `data-hover="fade"`), and stylesheet rule `after { box-sizing:inherit }`.
+   - Landmark `<header class="l-header">` (`1440x131px`) hosting `Ondo Collective` navigation (`Home Home · Projects Projects · Visuals Visuals · Contact Contact`), DOM attributes (`data-color="white"`, `data-visible="false"`, `data-menu="closed"`, `data-hover="fade"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;li... }`.
 2. **Hero Stage & Focal Lead (<section.p-home-mv> — `We weave context`)**:
-   - Landmark `<section class="p-home-mv">` presenting display lead `We weave context` and copy excerpt *"Before it becomes words, there are traces — unseen, unnamed, yet "* over `#f3e5de` canvas and `#003c26` ink.
+   - Landmark `<section class="p-home-mv">` presenting display lead `We weave context` and copy excerpt *"Before it becomes words, there are traces — unseen, unnamed, yet "* over `#f3e5de` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.p-home-philosophy> — `Before it becomes words`)**:
-   - Landmark `<section class="p-home-philosophy">` rendering section `Before it becomes words` with copy *"事業の背景、歴史、温度。 まだ言葉になっていない違和感や、 静かに漂う気配。 私たちは、そのかけらを拾い集め、 ひとつの文脈へと編"*, asset references (`gtm.js`, `favicon.ico`, `icon-96x96.png`, `icon-32x32.png`), and grid rule `html { -webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;li... }`.
+   - Landmark `<section class="p-home-philosophy">` rendering section `Before it becomes words` with copy *"事業の背景、歴史、温度。 まだ言葉になっていない違和感や、 静かに漂う気配。 私たちは、そのかけらを拾い集め、 ひとつの文脈へと編"*, asset references (`sitemap-index.xml`, `a14d1900bfe74992.woff2`, `4f0b2c279482965c.woff2`, `ae6437875e76fe72.woff2`), and grid rule `main { display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.p-home-introduction> — `Introduction`)**:
-   - Landmark `<section class="p-home-introduction">` framing `Introduction` and `About Ondo Collective` (*"文脈から、ブランドの世界観を立ち上げる クリエイティブ・コレクティブ"*) with `#ffffff` surface cards, `#008000` accents, and `main { display:block }`.
+   - Landmark `<section class="p-home-introduction">` framing `Introduction` and `About Ondo Collective` (*"文脈から、ブランドの世界観を立ち上げる クリエイティブ・コレクティブ"*) with `#ffffff` surface cards, `#008000` accents, and `pre { font-family:monospace;font-size:inherit }`.
 5. **Colophon & Global Directory Footer (<footer.l-footer> — `https://ondocollective.jp/`)**:
    - Landmark `<footer class="l-footer">` anchoring `Ondo Collective` footer links (`Home Home · Projects Projects · Visuals Visuals · Contact Contact`), copy *"想いや価値観、これまでの歩み、関わってきた人たちとのつながり。 そうしたひとつひとつの積み重ねが、ブランドらしさを形づく"*, and `#d5cac4` structural dividers.

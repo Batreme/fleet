@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bb-b-net"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "bb-b-net"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 - **Brand Essence & Persona**: **Agence de Communication b2b et Marketing Industriel- bb&b** (`https://bb-b.net`). bb&b agence conseil en marketing industriel et communication B2B, basée à Paris. Contactez-nous pour tous vos projets !
 - **Final Redirected URL**: [https://www.bb-b.net/](https://www.bb-b.net/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fa4500` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fa4500` accents.
@@ -46,7 +46,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9322px` / doc `10222px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `14px` lateral canvas padding with `.25rem` grid gap.
-- **Border Radius Scale**: `var(--toastify-toast-bd-radius)`, `100%`, `var(--radius-lg)`, `var(--radius-md)`.
+- **Border Radius Scale**: `100%`, `9999px`, `0.5rem`, `0.375rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .25rem`).
@@ -64,8 +64,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f0efeb` | `.bg-gray-light { background-color: #f0efeb }` |
 | **Interactive Accent / Highlight** | `#fa4500` | `var(--bbb-link-color-hover)` in `:root` |
-| **Secondary / Muted Copy** | `#808080` | `.text-gray-400 { color: gray }` (`#808080`) |
-| **Structural Hairline Border** | `#f0efeb` | `.border-border-light { border-color: #f0efeb }` |
+| **Secondary / Muted Copy** | `#008000` | `.text-green-600 { color: green }` (`#008000`) |
+| **Structural Hairline Border** | `#808080` | `.border-gray-300 { border-color: #808080 }` |
 | **Variable Token (`--bbb-link-color-active`)** | `#8b0000` | `var(--bbb-link-color-active)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -98,10 +98,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`, `letter-spacing: 0.4px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`.
 - **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 40px`, `line-height: 50px`, `font-weight: 400`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,9 +111,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.Toastify__toast--stacked`**: `transition: transform .3s` extracted from `bb-b-net` stylesheet.
-- **Selector `ked[data-collapsed] .Toastify__cl...`**: `transition: opacity .1s` extracted from `bb-b-net` stylesheet.
-- **Selector `.Toastify__close-button`**: `transition: .3s ease` extracted from `bb-b-net` stylesheet.
+- **Selector `.cky-modal.cky-modal-open`**: `transition: all 1s ease` extracted from `bb-b-net` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<nav.inset-x-0>` and `<section.w-full>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.relative>` and `<section.w-full>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -170,15 +168,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.inset-x-0> — `bb-b-net`)**:
-   - Landmark `<nav class="inset-x-0 top-0">` (`1440x64px`) hosting `Agence de Communication b2b et Marke` navigation (`Accueil · Agence · Compétences · Références · Blog`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/css/653..."`, `data-ueto="ueto_d354e50f6e"`, `data-cky-tag="revisit-consent"`), and stylesheet rule `font-face { font-family: 'Söhne Kraftig'; src: url('/fonts/soehne-kraftig.woff2') fo... }`.
+   - Landmark `<nav class="inset-x-0 top-0">` (`1440x64px`) hosting `Agence de Communication b2b et Marke` navigation (`Accueil · Agence · Compétences · Références · Blog`), DOM attributes (`data-cky-tag="revisit-consent"`, `data-tooltip="Choix de consentement"`, `data-cky-tag="detail"`, `data-cky-tag="detail-title"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `MARKETING ET COMMUNICATION POUR LE`)**:
    - Landmark `<section class="relative flex">` presenting display lead `MARKETING ET COMMUNICATION POUR LE MONDE INDUSTRI...` and copy excerpt *"bb&b est une agence conseil en marketing et communication B2B, sp"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.w-full> — `Marketing et communication pour le`)**:
-   - Landmark `<section class="relative w-full">` rendering section `Marketing et communication pour le monde industri...` with copy *"faire rayonner les entreprises industrielles et technologiques en"*, asset references (`webpack-4e4475af75d05841.js`, `813956296145205`, `fbevents.js`, `lftracker_v1_YEgkB8lB6dx4ep3Z.js`), and grid rule `.Toastify__toast-container--top-left { top:var(--toastify-toast-top);left:var(--toastify-toast-left) }`.
+   - Landmark `<section class="relative w-full">` rendering section `Marketing et communication pour le monde industri...` with copy *"faire rayonner les entreprises industrielles et technologiques en"*, asset references (`sohne-extended.css`, `revisit.svg (Revisit consent button)`, `close.svg`, `poweredbtcky.svg`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.pt-6> — `Industries, technologies et b2b`)**:
-   - Landmark `<section class="pt-6 bg-white">` framing `Industries, technologies et b2b` and `Une agence singulière` (*"la compréhension des enjeux techniques, la solide expérience des "*) with `#f0efeb` surface cards, `#fa4500` accents, and `.Toastify__toast-container--top-c... { top:var(--toastify-toast-top);left:50%;transform:translate(-50%);align-i... }`.
+   - Landmark `<section class="pt-6 bg-white">` framing `Industries, technologies et b2b` and `Une agence singulière` (*"la compréhension des enjeux techniques, la solide expérience des "*) with `#f0efeb` surface cards, `#fa4500` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.w-full> — `https://bb-b.net`)**:
-   - Landmark `<footer class="w-full flex">` anchoring `Agence de Communication b2b et M` footer links (`Accueil · Agence · Compétences · Références · Blog`), copy *"structurer, créer, déployer."*, and `#f0efeb` structural dividers.
+   - Landmark `<footer class="w-full flex">` anchoring `Agence de Communication b2b et M` footer links (`Accueil · Agence · Compétences · Références · Blog`), copy *"structurer, créer, déployer."*, and `#808080` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `MARKETING ET COMMUNICATION POUR LE MONDE INDUSTRI...` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `9%`): Active landmark `INDUSTRIES, TECHNOLOGIES ET B2B` · sticky/fixed elements: `1`
@@ -241,8 +239,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f0efeb` — grounded in `.bg-gray-light { background-color: #f0efeb }`
 - **Interactive Accent / Highlight**: `#fa4500` — grounded in `var(--bbb-link-color-hover)` in `:root`
-- **Secondary / Muted Copy**: `#808080` — grounded in `.text-gray-400 { color: gray }` (`#808080`)
-- **Structural Hairline Border**: `#f0efeb` — grounded in `.border-border-light { border-color: #f0efeb }`
+- **Secondary / Muted Copy**: `#008000` — grounded in `.text-green-600 { color: green }` (`#008000`)
+- **Structural Hairline Border**: `#808080` — grounded in `.border-gray-300 { border-color: #808080 }`
 - **Variable Token (`--bbb-link-color-active`)**: `#8b0000` — grounded in `var(--bbb-link-color-active)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -253,34 +251,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .25rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `14px` horizontal padding
 - **Media Queries**: `@media only screen and (max-width: 480px)`, `@media (min-width:640px)`, `@media (min-width:968px)`, `@media (min-width:1024px)`
-- **Corner Radii**: `var(--toastify-toast-bd-radius)`, `100%`, `var(--radius-lg)`, `var(--radius-md)`
+- **Corner Radii**: `100%`, `9999px`, `0.5rem`, `0.375rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Söhne Kraftig`
 - **Body Font Stack**: `Söhne`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`, `letter-spacing: 0.4px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`
 - **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 40px`, `line-height: 50px`, `font-weight: 400`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `bb-b-net` (`Agence de Communication b2b et Marketing Industriel- bb&b`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.inset-x-0> — `bb-b-net`)**:
-   - DOM & Selectors: Landmark `<nav class="inset-x-0 top-0">` (`1440x64px`) hosting `Agence de Communication b2b et Marke` navigation (`Accueil · Agence · Compétences · Références · Blog`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/css/653..."`, `data-ueto="ueto_d354e50f6e"`, `data-cky-tag="revisit-consent"`), and stylesheet rule `font-face { font-family: 'Söhne Kraftig'; src: url('/fonts/soehne-kraftig.woff2') fo... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.inset-x-0> — `bb-b-net`)` (`bb-b-net`) adapts across `@media only screen and (max-width: 480px)`, `@media (min-width:640px)`, `@media (min-width:968px)`, `@media (min-width:1024px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Accueil · Agence · Compétences · Références · Blog`.
+   - DOM & Selectors: Landmark `<nav class="inset-x-0 top-0">` (`1440x64px`) hosting `Agence de Communication b2b et Marke` navigation (`Accueil · Agence · Compétences · Références · Blog`), DOM attributes (`data-cky-tag="revisit-consent"`, `data-tooltip="Choix de consentement"`, `data-cky-tag="detail"`, `data-cky-tag="detail-title"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.inset-x-0> — bb-b-net)** (`bb-b-net`) adapts across `@media only screen and (max-width: 480px)`, `@media (min-width:640px)`, `@media (min-width:968px)`, `@media (min-width:1024px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Accueil · Agence · Compétences · Références · Blog`.
 2. **Hero Stage & Focal Lead (<section.relative> — `MARKETING ET COMMUNICATION POUR LE`)**:
    - DOM & Selectors: Landmark `<section class="relative flex">` presenting display lead `MARKETING ET COMMUNICATION POUR LE MONDE INDUSTRI...` and copy excerpt *"bb&b est une agence conseil en marketing et communication B2B, sp"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `MARKETING ET COMMUNICATION POUR LE MONDE INDUSTRI...`.
 3. **Primary Showcase & Content Grid (<section.w-full> — `Marketing et communication pour le`)**:
-   - DOM & Selectors: Landmark `<section class="relative w-full">` rendering section `Marketing et communication pour le monde industri...` with copy *"faire rayonner les entreprises industrielles et technologiques en"*, asset references (`webpack-4e4475af75d05841.js`, `813956296145205`, `fbevents.js`, `lftracker_v1_YEgkB8lB6dx4ep3Z.js`), and grid rule `.Toastify__toast-container--top-left { top:var(--toastify-toast-top);left:var(--toastify-toast-left) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.w-full> — `Marketing et communication pour le`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .25rem`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="relative w-full">` rendering section `Marketing et communication pour le monde industri...` with copy *"faire rayonner les entreprises industrielles et technologiques en"*, asset references (`sohne-extended.css`, `revisit.svg (Revisit consent button)`, `close.svg`, `poweredbtcky.svg`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.w-full> — Marketing et communication pour le)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .25rem`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.pt-6> — `Industries, technologies et b2b`)**:
-   - DOM & Selectors: Landmark `<section class="pt-6 bg-white">` framing `Industries, technologies et b2b` and `Une agence singulière` (*"la compréhension des enjeux techniques, la solide expérience des "*) with `#f0efeb` surface cards, `#fa4500` accents, and `.Toastify__toast-container--top-c... { top:var(--toastify-toast-top);left:50%;transform:translate(-50%);align-i... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.pt-6> — `Industries, technologies et b2b`)` uses `var(--toastify-toast-bd-radius)`, `100%`, `var(--radius-lg)`, `var(--radius-md)` radii, `#fa4500` highlights, and assets (webpack-4e4475af75d05841.js, 813956296145205, fbevents.js).
+   - DOM & Selectors: Landmark `<section class="pt-6 bg-white">` framing `Industries, technologies et b2b` and `Une agence singulière` (*"la compréhension des enjeux techniques, la solide expérience des "*) with `#f0efeb` surface cards, `#fa4500` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.pt-6> — Industries, technologies et b2b)** uses `100%`, `9999px`, `0.5rem`, `0.375rem` radii, `#fa4500` highlights, and assets (sohne-extended.css, revisit.svg (Revisit consent button), close.svg).
 5. **Colophon & Global Directory Footer (<footer.w-full> — `https://bb-b.net`)**:
-   - DOM & Selectors: Landmark `<footer class="w-full flex">` anchoring `Agence de Communication b2b et M` footer links (`Accueil · Agence · Compétences · Références · Blog`), copy *"structurer, créer, déployer."*, and `#f0efeb` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.w-full> — `https://bb-b.net`)` aligns to `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `14px` lateral canvas padding with `.25rem` grid gap and attributes (data-precedence="next", data-href="/_next/static/css/653...", data-ueto="ueto_d354e50f6e").
+   - DOM & Selectors: Landmark `<footer class="w-full flex">` anchoring `Agence de Communication b2b et M` footer links (`Accueil · Agence · Compétences · Références · Blog`), copy *"structurer, créer, déployer."*, and `#808080` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.w-full> — https://bb-b.net)** aligns to `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `14px` lateral canvas padding with `.25rem` grid gap and attributes (data-cky-tag="revisit-consent", data-tooltip="Choix de consentement", data-cky-tag="detail").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"bb&b est une agence conseil en marketing et communication B2B, spécialisée dans le..."*
@@ -291,21 +289,21 @@ Scaffold `bb-b-net` (`Agence de Communication b2b et Marketing Industriel- bb&b`
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`bb-b-net`)**:
-- `font-face { font-family: 'Söhne Kraftig'; src: url('/fonts/soehne-kraftig.woff2') fo... }`
-- `.Toastify__toast-container--top-left { top:var(--toastify-toast-top);left:var(--toastify-toast-left) }`
-- `.Toastify__toast-container--top-c... { top:var(--toastify-toast-top);left:50%;transform:translate(-50%);align-i... }`
-- `.Toastify__toast-container--top-r... { top:var(--toastify-toast-top);right:var(--toastify-toast-right);align-it... }`
-- `.Toastify__toast-container--botto... { bottom:var(--toastify-toast-bottom);left:var(--toastify-toast-left) }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `.Toastify__toast--stacked`**: `transition: transform .3s` extracted from `bb-b-net` stylesheet.
-- **Selector `ked[data-collapsed] .Toastify__cl...`**: `transition: opacity .1s` extracted from `bb-b-net` stylesheet.
-- **Selector `.Toastify__close-button`**: `transition: .3s ease` extracted from `bb-b-net` stylesheet.
+- **Selector `.cky-modal.cky-modal-open`**: `transition: all 1s ease` extracted from `bb-b-net` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<nav.inset-x-0>` and `<section.w-full>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.relative>` and `<section.w-full>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10222px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: MARKETING ET COMMUNICATION... (0%) -> INDUSTRIES, TECHNOLOGIES ET... (9%) -> CE QUI NOUS DIFFÉRENCIE (27%) -> CAMPAGNE MARKETING INTÉGRÉE (46%) -> DÉVELOPPEMENT WEB & MARKETI... (55%) -> NOS ACTUALITÉS (73%) -> PARLONS-EN (91%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, SPA), `/references/zonegreen` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`bb-b-net`)**: Orchestrate `<section.relative>` (`MARKETING ET COMMUNICATION POUR L...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`bb-b-net`)**: Implement `native` progression up to `10222px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`bb-b-net`)**: MARKETING ET COMMUNICATION... (0%) -> INDUSTRIES, TECHNOLOGIES ET... (9%) -> CE QUI NOUS DIFFÉRENCIE (27%) -> CAMPAGNE MARKETING INTÉGRÉE (46%) -> DÉVELOPPEMENT WEB & MARKETI... (55%) -> NOS ACTUALITÉS (73%) -> PARLONS-EN (91%) -> Footer (100%).
+- **Hover & State Micro-Physics (`bb-b-net`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.w-full>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`bb-b-net`)**: Scaffold internal routes `/blog` (listing, SPA), `/references/zonegreen` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `bb-b-net`.

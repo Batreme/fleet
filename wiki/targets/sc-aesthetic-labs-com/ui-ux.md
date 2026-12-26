@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: sc-aesthetic-labs-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -74,8 +74,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.what-grid> — `S/C LABSTM`)**:
    - Landmark `<section class="what-grid tone-graphite">` presenting display lead `S/C LABSTM` and copy excerpt *"S/C Aesthetic Labs designs identities, websites and digital exper"* over `#151616` canvas and `#f2f4f4` ink.
 3. **Primary Showcase & Content Grid (<article.what-col> — `S/C Labs TM`)**:
-   - Landmark `<article class="what-col">` rendering section `S/C Labs TM` with copy *"Public Image Digital Systems"*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.css`), and grid rule `textarea { font-weight: 400; }`.
+   - Landmark `<article class="what-col">` rendering section `S/C Labs TM` with copy *"Public Image Digital Systems"*, asset references (`site.css`, `hero-scroll-scrub.mp4`, `freez_profi.jpg`, `audi.svg (Audi Gießen)`), and grid rule `img { display: block; width: 100%; height: 100%; object-fit: cover; }`.
 4. **Interactive Detail & Feature Matrix (<article.what-col:nth(2)> — `Public Image`)**:
-   - Landmark `<article class="what-col">` framing `Public Image` and `Digital Form` (*"Visible Trust Surface Logic"*) with `#696967` surface cards, `#ff4d00` accents, and `img { display: block; width: 100%; height: 100%; object-fit: cover; }`.
+   - Landmark `<article class="what-col">` framing `Public Image` and `Digital Form` (*"Visible Trust Surface Logic"*) with `#696967` surface cards, `#ff4d00` accents, and `.body { margin: 0; font-size: 19px; line-height: 1.22; font-weight: 400; letter-... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://sc-aesthetic-labs.com/`)**:
    - Landmark `<footer class="footer">` anchoring `Digital Systems for Visible Trus` footer links (`S/C Aesthetic Labs · Approach · Practice · Notes · Contact`), copy *"Each project takes the shape the brand needs. Discuss a proj"*, and `#3e3f3f` structural dividers.

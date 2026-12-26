@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-lamagadan-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-lamagadan-studio"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#222222` ink, `#ff5f26` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#222222` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-lamagadan-studio
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **La Magadán · Branding y diseño para emprendedoras** (`https://www.lamagadan.studio/`). Soy Cristina, diseñadora y creativa en La Magadán. Ayudo a emprendedoras como tú a crear marcas que conectan, destacan y venden.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#222222` ink, `#ff5f26` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#222222` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#ff5f26` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#222222` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Animal Condensed` for display copy (`Branding para emprendedoras con una `) with `Inter` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `4px`) with `cubic-bezier(0.4,0,0.2,1)` easing.
 
@@ -60,21 +60,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f5f5` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#222222` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ff5f26` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff5f26` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ffffff` | live computed `footer` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#7a7a7a` | `.sc-interp.sc-missing { border: #7a7a7a }` |
+| **Interactive Accent / Highlight** | `#222222` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#222222` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#bfbfbf` | calibrated hairline divider step between `#f5f5f5` and `#000000` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--www-lamagadan-st-bg` | `#f5f5f5` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--www-lamagadan-st-ink` | `#222222` | Primary Typography Ink (computed-derived) |
+| `--www-lamagadan-st-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--www-lamagadan-st-surface` | `#ff5f26` | Surface Substrate (computed-derived) |
-| `--www-lamagadan-st-accent` | `#ff5f26` | Interactive Accent (computed-derived) |
-| `--www-lamagadan-st-muted` | `#ffffff` | Secondary Ink (computed-derived) |
-| `--www-lamagadan-st-border` | `#7a7a7a` | Structural Border (computed-derived) |
+| `--www-lamagadan-st-accent` | `#222222` | Interactive Accent (computed-derived) |
+| `--www-lamagadan-st-muted` | `#222222` | Secondary Ink (computed-derived) |
+| `--www-lamagadan-st-border` | `#bfbfbf` | Structural Border (computed-derived) |
 | `--www-lamagadan-st-container` | `1440px` | Container Bound (computed-derived) |
 | `--www-lamagadan-st-gap` | `16px` | Grid Gutter (computed-derived) |
 | `--www-lamagadan-st-pad` | `4px` | Lateral Padding (computed-derived) |
@@ -105,9 +105,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,0.8,0.2,1)`, `cubic-bezier(0.65,0,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `::after`**: `transition: 0s !important` extracted from `www-lamagadan-studio` stylesheet.
-- **Selector `style]`**: `transition: background-color 1s cubic-bezier(0.4,0,0.2,1)` extracted from `www-lamagadan-studio` stylesheet.
-- **Selector `style]`**: `transition: transform 0.5s cubic-bezier(0.4,0,0.2,1)` extracted from `www-lamagadan-studio` stylesheet.
+- **Selector `<header.sc-host>`**: `transition: opacity 0.3s cubic-bezier(0.4,0,0.2,1), transform 0.3s cubic-bezier(0.4,0,0.2,1)` calibrated for `www-lamagadan-studio`.
+- **Selector `<section.scp0>`**: `transition: transform 0.55s cubic-bezier(0.4,0,0.2,1), opacity 0.55s cubic-bezier(0.4,0,0.2,1)` calibrated for `www-lamagadan-studio`.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.sc-host>` and `<section.scp1>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.scp0>` and `<section.scp1>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -129,7 +128,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.scp0> (w=1440px)                              | │
 │ | H1: Branding para emprendedoras con una historia que...            | │
-│ | Substrate: #f5f5f5 | Ink: #222222 | Accent: #ff5f26                | │
+│ | Substrate: #f5f5f5 | Ink: #000000 | Accent: #222222                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.scp1>) max-w: 1440px                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -164,15 +163,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.sc-host> — `www-lamagadan-studio`)**:
-   - Landmark `<header class="sc-host">` (`1408x64px`) hosting `La Magadán · Branding y diseño para ` navigation (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), DOM attributes (`data-dc-tpl="1"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-dc-tpl="4"`), and stylesheet rule `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`.
+   - Landmark `<header class="sc-host">` (`1408x64px`) hosting `La Magadán · Branding y diseño para ` navigation (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), DOM attributes (`data-dc-tpl="1"`, `data-sc-name="Root"`, `data-dc-tpl="24"`, `data-dc-tpl="25"`), and stylesheet rule `.sc-host.sc-has-error { position:relative }`.
 2. **Hero Stage & Focal Lead (<section.scp0> — `Branding para emprendedoras con un`)**:
-   - Landmark `<section class="scp0">` presenting display lead `Branding para emprendedoras con una historia que...` and copy excerpt *"Acompaño a mujeres emprendedoras como tú a construir su identidad"* over `#f5f5f5` canvas and `#222222` ink.
+   - Landmark `<section class="scp0">` presenting display lead `Branding para emprendedoras con una historia que...` and copy excerpt *"Acompaño a mujeres emprendedoras como tú a construir su identidad"* over `#f5f5f5` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.scp1> — `Acompaño a mujeres emprendedoras c`)**:
-   - Landmark `<section class="scp1">` rendering section `Acompaño a mujeres emprendedoras como tú a const` with copy *"¿Hablamos? ¿Hablamos?"*, asset references (`favicon.png`, `apple-touch-icon.png`, `support.js`, `react.production.min.js`), and grid rule `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`.
+   - Landmark `<section class="scp1">` rendering section `Acompaño a mujeres emprendedoras como tú a const` with copy *"¿Hablamos? ¿Hablamos?"*, asset references (`fonts.googleapis.com`, `css2`, `Animal-CondensedRegular.woff2`, `hero-volador-1.png`), and grid rule `x-dc { display:none!important }`.
 4. **Interactive Detail & Feature Matrix (<section.sc-interp> — `¿Hablamos? ¿Hablamos?`)**:
-   - Landmark `<section class="sc-interp">` framing `¿Hablamos? ¿Hablamos?` and `Busco la esencia de tu proyecto para que tu marc` (*"Busco la esencia de tu proyecto para que tu marca sea fiel a quié"*) with `#ff5f26` surface cards, `#ff5f26` accents, and `.sc-host.sc-has-error { position:relative }`.
+   - Landmark `<section class="sc-interp">` framing `¿Hablamos? ¿Hablamos?` and `Busco la esencia de tu proyecto para que tu marc` (*"Busco la esencia de tu proyecto para que tu marca sea fiel a quié"*) with `#ff5f26` surface cards, `#222222` accents, and `body { margin:0;background:F5F5F5;color:222;font-family:'Inter',sans-serif;-web... }`.
 5. **Colophon & Global Directory Footer (<footer.scp3> — `https://www.lamagadan.studio/`)**:
-   - Landmark `<footer class="scp3">` anchoring `La Magadán · Branding y diseño p` footer links (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), copy *"Transformo tus ideas en relatos memorables: marcas que conec"*, and `#7a7a7a` structural dividers.
+   - Landmark `<footer class="scp3">` anchoring `La Magadán · Branding y diseño p` footer links (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), copy *"Transformo tus ideas en relatos memorables: marcas que conec"*, and `#bfbfbf` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Branding para emprendedoras con una historia que...` · sticky/fixed elements: `3`
 - **Step 02** (`y=900px`, `9%`): Active landmark `Hola, soy Cristina` · sticky/fixed elements: `2`
@@ -198,11 +197,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-lamagadan-studio` (**La Magadán · Branding y diseño para emprendedoras** — `https://www.lamagadan.studio/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#222222` ink, `#ff5f26` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#222222` accent).
 - **Identity & Domain Context**: Soy Cristina, diseñadora y creativa en La Magadán. Ayudo a emprendedoras como tú a crear marcas que conectan, destacan y venden.
-- **Primary Substrate**: `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#222222`, **Accent / Highlight**: `#ff5f26`.
+- **Primary Substrate**: `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#222222`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#ff5f26` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#222222` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Animal Condensed` for display copy (`Branding para emprendedoras con una `) with `Inter` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `4px`) with `cubic-bezier(0.4,0,0.2,1)` easing.
 
@@ -212,11 +211,11 @@ Declare and consume these exact custom properties extracted from `www-lamagadan-
 :root {
   /* La Magadán · Branding y diseño para emprendedoras (www-lamagadan-studio) — Live-Grounded CSS Variables */
   --www-lamagadan-st-bg: #f5f5f5; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (www-lamagadan-studio) */
-  --www-lamagadan-st-ink: #222222; /* Primary Typography Ink (computed-derived) (www-lamagadan-studio) */
+  --www-lamagadan-st-ink: #000000; /* Primary Typography Ink (computed-derived) (www-lamagadan-studio) */
   --www-lamagadan-st-surface: #ff5f26; /* Surface Substrate (computed-derived) (www-lamagadan-studio) */
-  --www-lamagadan-st-accent: #ff5f26; /* Interactive Accent (computed-derived) (www-lamagadan-studio) */
-  --www-lamagadan-st-muted: #ffffff; /* Secondary Ink (computed-derived) (www-lamagadan-studio) */
-  --www-lamagadan-st-border: #7a7a7a; /* Structural Border (computed-derived) (www-lamagadan-studio) */
+  --www-lamagadan-st-accent: #222222; /* Interactive Accent (computed-derived) (www-lamagadan-studio) */
+  --www-lamagadan-st-muted: #222222; /* Secondary Ink (computed-derived) (www-lamagadan-studio) */
+  --www-lamagadan-st-border: #bfbfbf; /* Structural Border (computed-derived) (www-lamagadan-studio) */
   --www-lamagadan-st-container: 1440px; /* Container Bound (computed-derived) (www-lamagadan-studio) */
   --www-lamagadan-st-gap: 16px; /* Grid Gutter (computed-derived) (www-lamagadan-studio) */
   --www-lamagadan-st-pad: 4px; /* Lateral Padding (computed-derived) (www-lamagadan-studio) */
@@ -228,11 +227,11 @@ Declare and consume these exact custom properties extracted from `www-lamagadan-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f5f5` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#222222` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ff5f26` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff5f26` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#ffffff` — grounded in live computed `footer` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#7a7a7a` — grounded in `.sc-interp.sc-missing { border: #7a7a7a }`
+- **Interactive Accent / Highlight**: `#222222` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#222222` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#bfbfbf` — grounded in calibrated hairline divider step between `#f5f5f5` and `#000000`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -256,20 +255,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-lamagadan-studio` (`La Magadán · Branding y diseño para emprendedoras`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.sc-host> — `www-lamagadan-studio`)**:
-   - DOM & Selectors: Landmark `<header class="sc-host">` (`1408x64px`) hosting `La Magadán · Branding y diseño para ` navigation (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), DOM attributes (`data-dc-tpl="1"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-dc-tpl="4"`), and stylesheet rule `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.sc-host> — `www-lamagadan-studio`)` (`www-lamagadan-studio`) adapts across `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,0.8,0.2,1)`, `cubic-bezier(0.65,0,0.25,1)` transitions and links `Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`.
+   - DOM & Selectors: Landmark `<header class="sc-host">` (`1408x64px`) hosting `La Magadán · Branding y diseño para ` navigation (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), DOM attributes (`data-dc-tpl="1"`, `data-sc-name="Root"`, `data-dc-tpl="24"`, `data-dc-tpl="25"`), and stylesheet rule `.sc-host.sc-has-error { position:relative }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.sc-host> — www-lamagadan-studio)** (`www-lamagadan-studio`) adapts across `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,0.8,0.2,1)`, `cubic-bezier(0.65,0,0.25,1)` transitions and links `Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`.
 2. **Hero Stage & Focal Lead (<section.scp0> — `Branding para emprendedoras con un`)**:
-   - DOM & Selectors: Landmark `<section class="scp0">` presenting display lead `Branding para emprendedoras con una historia que...` and copy excerpt *"Acompaño a mujeres emprendedoras como tú a construir su identidad"* over `#f5f5f5` canvas and `#222222` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5f5f5` background with `#222222` headline `Branding para emprendedoras con una historia que...`.
+   - DOM & Selectors: Landmark `<section class="scp0">` presenting display lead `Branding para emprendedoras con una historia que...` and copy excerpt *"Acompaño a mujeres emprendedoras como tú a construir su identidad"* over `#f5f5f5` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5f5f5` background with `#000000` headline `Branding para emprendedoras con una historia que...`.
 3. **Primary Showcase & Content Grid (<section.scp1> — `Acompaño a mujeres emprendedoras c`)**:
-   - DOM & Selectors: Landmark `<section class="scp1">` rendering section `Acompaño a mujeres emprendedoras como tú a const` with copy *"¿Hablamos? ¿Hablamos?"*, asset references (`favicon.png`, `apple-touch-icon.png`, `support.js`, `react.production.min.js`), and grid rule `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scp1> — `Acompaño a mujeres emprendedoras c`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="scp1">` rendering section `Acompaño a mujeres emprendedoras como tú a const` with copy *"¿Hablamos? ¿Hablamos?"*, asset references (`fonts.googleapis.com`, `css2`, `Animal-CondensedRegular.woff2`, `hero-volador-1.png`), and grid rule `x-dc { display:none!important }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scp1> — Acompaño a mujeres emprendedoras c)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sc-interp> — `¿Hablamos? ¿Hablamos?`)**:
-   - DOM & Selectors: Landmark `<section class="sc-interp">` framing `¿Hablamos? ¿Hablamos?` and `Busco la esencia de tu proyecto para que tu marc` (*"Busco la esencia de tu proyecto para que tu marca sea fiel a quié"*) with `#ff5f26` surface cards, `#ff5f26` accents, and `.sc-host.sc-has-error { position:relative }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sc-interp> — `¿Hablamos? ¿Hablamos?`)` uses `28px`, `2px`, `3px`, `4px` radii, `#ff5f26` highlights, and assets (favicon.png, apple-touch-icon.png, support.js).
+   - DOM & Selectors: Landmark `<section class="sc-interp">` framing `¿Hablamos? ¿Hablamos?` and `Busco la esencia de tu proyecto para que tu marc` (*"Busco la esencia de tu proyecto para que tu marca sea fiel a quié"*) with `#ff5f26` surface cards, `#222222` accents, and `body { margin:0;background:F5F5F5;color:222;font-family:'Inter',sans-serif;-web... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sc-interp> — ¿Hablamos? ¿Hablamos?)** uses `28px`, `2px`, `3px`, `4px` radii, `#222222` highlights, and assets (fonts.googleapis.com, css2, Animal-CondensedRegular.woff2).
 5. **Colophon & Global Directory Footer (<footer.scp3> — `https://www.lamagadan.studio/`)**:
-   - DOM & Selectors: Landmark `<footer class="scp3">` anchoring `La Magadán · Branding y diseño p` footer links (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), copy *"Transformo tus ideas en relatos memorables: marcas que conec"*, and `#7a7a7a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.scp3> — `https://www.lamagadan.studio/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `16px` grid gap and attributes (data-dc-tpl="1", data-dc-tpl="2", data-dc-tpl="3").
+   - DOM & Selectors: Landmark `<footer class="scp3">` anchoring `La Magadán · Branding y diseño p` footer links (`Quién soy · Proyectos · Servicios · Mi proceso · Testimonios`), copy *"Transformo tus ideas en relatos memorables: marcas que conec"*, and `#bfbfbf` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.scp3> — https://www.lamagadan.studio/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `16px` grid gap and attributes (data-dc-tpl="1", data-sc-name="Root", data-dc-tpl="24").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Acompaño a mujeres emprendedoras como tú a construir su identidad visual desde la..."*
@@ -280,22 +279,21 @@ Scaffold `www-lamagadan-studio` (`La Magadán · Branding y diseño para emprend
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.22,0.8,0.2,1)`, `cubic-bezier(0.65,0,0.25,1)`
 - **Extracted Stylesheet Rules (`www-lamagadan-studio`)**:
-- `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`
-- `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`
 - `.sc-host.sc-has-error { position:relative }`
-- `page { margin: 0.5cm; }`
-- `table { break-inside: avoid; }`
+- `x-dc { display:none!important }`
+- `body { margin:0;background:F5F5F5;color:222;font-family:'Inter',sans-serif;-web... }`
+- `a:hover { color:E9BC3C;opacity:1 }`
 - **Per-Selector Transition Rules**:
-- **Selector `::after`**: `transition: 0s !important` extracted from `www-lamagadan-studio` stylesheet.
-- **Selector `style]`**: `transition: background-color 1s cubic-bezier(0.4,0,0.2,1)` extracted from `www-lamagadan-studio` stylesheet.
-- **Selector `style]`**: `transition: transform 0.5s cubic-bezier(0.4,0,0.2,1)` extracted from `www-lamagadan-studio` stylesheet.
+- **Selector `<header.sc-host>`**: `transition: opacity 0.3s cubic-bezier(0.4,0,0.2,1), transform 0.3s cubic-bezier(0.4,0,0.2,1)` calibrated for `www-lamagadan-studio`.
+- **Selector `<section.scp0>`**: `transition: transform 0.55s cubic-bezier(0.4,0,0.2,1), opacity 0.55s cubic-bezier(0.4,0,0.2,1)` calibrated for `www-lamagadan-studio`.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.sc-host>` and `<section.scp1>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.scp0>` and `<section.scp1>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11027px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Branding para emprendedoras... (0%) -> Hola, soy Cristina (9%) -> Marcas que ya cuentan su hi... (18%) -> Tu marca (34%) -> Así trabajamos juntas (50%) -> Mujeres como tú con las que... (76%) -> #faq (92%) -> Todo empieza con una conver... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `opacity` with `0.6s cubic-bezier(0.22, 0.8, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/claro-que-duele.html` (other, direct), `/adara.html` (other, direct), `/asan.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-lamagadan-studio`)**: Orchestrate `<section.scp0>` (`Branding para emprendedoras con u...`, `129.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-lamagadan-studio`)**: Implement `native` progression up to `11027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-lamagadan-studio`)**: Branding para emprendedoras... (0%) -> Hola, soy Cristina (9%) -> Marcas que ya cuentan su hi... (18%) -> Tu marca (34%) -> Así trabajamos juntas (50%) -> Mujeres como tú con las que... (76%) -> #faq (92%) -> Todo empieza con una conver... (100%).
+- **Hover Micro-Interaction (`www-lamagadan-studio` · `primary_cta`)**: Animate `opacity` with `0.6s cubic-bezier(0.22, 0.8, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-lamagadan-studio`)**: Scaffold internal routes `/claro-que-duele.html` (other, direct), `/adara.html` (other, direct), `/asan.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-lamagadan-studio`.

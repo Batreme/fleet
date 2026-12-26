@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: fabiantjoeaon-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "fabiantjoeaon-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 1
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#f3f3ef` ink, `#99ff99` accent)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#f3f3ef`)"
 ---
 
 # UI Design System & Master Generation Blueprint: fabiantjoeaon-com
@@ -30,10 +30,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Fabian Tjoe-A-On — Creative technologist** (`https://fabiantjoeaon.com`). Creative and technical direction, analog heart with exceptional digitalism.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#f3f3ef` ink, `#99ff99` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#f3f3ef`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f3f3ef` primary typography and `#99ff99` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f3f3ef` accents.
   - **Grounded Typographic Hierarchy**: Uses `Suisse Intl` across display (`This portfolio is a real-time WebGPU`) and body copy, paired with `Space Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -60,9 +60,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#f3f3ef` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#a2e2e1` | `::selection { background: #a2e2e1 }` |
-| **Interactive Accent / Highlight** | `#99ff99` | `.touch-debug { color: #99ff99 }` |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f3f3ef` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#a3a6a7` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#353939` | `var(--rule)` in `:root` (`rgba(220, 237, 239, 0.24)`) |
 
@@ -116,7 +116,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 - **Route Transition Architecture**: First internal navigation (`/about`) measured as `MPA` in `1577ms`.
 
 ---
@@ -132,7 +132,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.no-webgpu-body> (w=1440px)                    | │
 │ | H1: This portfolio is a real-time WebGPU experience.               | │
-│ | Substrate: #000000 | Ink: #f3f3ef | Accent: #99ff99                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #f3f3ef                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.no-webgpu-body:nt) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,11 +169,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 1. **Brand Header & Navigation Bar (<header.no-webgpu-header> — `fabiantjoeaon-com`)**:
    - Landmark `<header class="no-webgpu-header">` (`1354x41px`) hosting `Fabian Tjoe-A-On — Creative technolo` navigation (`About`), DOM attributes (`data-mono`), and stylesheet rule `.loader-grid { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }`.
 2. **Hero Stage & Focal Lead (<section.no-webgpu-body> — `This portfolio is a real-time WebG`)**:
-   - Landmark `<section class="no-webgpu-body">` presenting display lead `This portfolio is a real-time WebGPU experience.` and copy excerpt *"Creative technologist"* over `#000000` canvas and `#f3f3ef` ink.
+   - Landmark `<section class="no-webgpu-body">` presenting display lead `This portfolio is a real-time WebGPU experience.` and copy excerpt *"Creative technologist"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.no-webgpu-body:nth(2)> — `Creative technologist`)**:
-   - Landmark `<section class="no-webgpu-body">` rendering section `Creative technologist` with copy *"Creative and technical direction, analog heart with exceptional d"*, asset references (`SuisseIntl-Regular.otf`, `SpaceMono-Regular.ttf`, `favicon.ico`, `favicon.svg`), and grid rule `.loader-mask { display: block; overflow: hidden; }`.
+   - Landmark `<section class="no-webgpu-body">` rendering section `Creative technologist` with copy *"Creative and technical direction, analog heart with exceptional d"*, asset references (`SuisseIntl-Regular.otf`, `SpaceMono-Regular.ttf`, `site.webmanifest`, `index-_YxWVSMM.css`), and grid rule `.loader-mask > span { display: block; will-change: transform; }`.
 4. **Interactive Detail & Feature Matrix (<section.no-webgpu-body:nth(3)> — `Creative and technical direction, `)**:
-   - Landmark `<section class="no-webgpu-body">` framing `Creative and technical direction, analog heart w` and `WebGPU is available, but no compatible graphics ` (*"WebGPU is available, but no compatible graphics adapter was found"*) with `#a2e2e1` surface cards, `#99ff99` accents, and `.loader-mask > span { display: block; will-change: transform; }`.
+   - Landmark `<section class="no-webgpu-body">` framing `Creative and technical direction, analog heart w` and `WebGPU is available, but no compatible graphics ` (*"WebGPU is available, but no compatible graphics adapter was found"*) with `#141414` surface cards, `#f3f3ef` accents, and `.entry-loader > .loader-identity { position: absolute; top: var(--nav-inset); left: var(--page-gutter); }`.
 5. **Colophon & Global Directory Footer (<footer.no-webgpu-footer> — `https://fabiantjoeaon.com`)**:
    - Landmark `<footer class="no-webgpu-footer">` anchoring `Fabian Tjoe-A-On — Creative tech` footer links (`About`), copy *"WSJ Iconic Mints The Wall Street Journal, 2022"*, and `#353939` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -192,11 +192,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `fabiantjoeaon-com` (**Fabian Tjoe-A-On — Creative technologist** — `https://fabiantjoeaon.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#f3f3ef` ink, `#99ff99` accent).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#f3f3ef`).
 - **Identity & Domain Context**: Creative and technical direction, analog heart with exceptional digitalism.
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f3f3ef`, **Accent / Highlight**: `#99ff99`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#f3f3ef`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f3f3ef` primary typography and `#99ff99` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f3f3ef` accents.
   - **Grounded Typographic Hierarchy**: Uses `Suisse Intl` across display (`This portfolio is a real-time WebGPU`) and body copy, paired with `Space Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -226,9 +226,9 @@ Declare and consume these exact custom properties extracted from `fabiantjoeaon-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#f3f3ef` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#a2e2e1` — grounded in `::selection { background: #a2e2e1 }`
-- **Interactive Accent / Highlight**: `#99ff99` — grounded in `.touch-debug { color: #99ff99 }`
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#f3f3ef` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#a3a6a7` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#353939` — grounded in `var(--rule)` in `:root` (`rgba(220, 237, 239, 0.24)`)
 
@@ -255,19 +255,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `fabiantjoeaon-com` (`Fabian Tjoe-A-On — Creative technologist`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.no-webgpu-header> — `fabiantjoeaon-com`)**:
    - DOM & Selectors: Landmark `<header class="no-webgpu-header">` (`1354x41px`) hosting `Fabian Tjoe-A-On — Creative technolo` navigation (`About`), DOM attributes (`data-mono`), and stylesheet rule `.loader-grid { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.no-webgpu-header> — `fabiantjoeaon-com`)` (`fabiantjoeaon-com`) adapts across `@media (max-width: 700px)`, `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 1800px)`, `@media (max-width: 1000px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.19,1,0.22,1)`, `cubic-bezier(0.65,0,0.35,1)` transitions and links `About`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.no-webgpu-header> — fabiantjoeaon-com)** (`fabiantjoeaon-com`) adapts across `@media (max-width: 700px)`, `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 1800px)`, `@media (max-width: 1000px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.19,1,0.22,1)`, `cubic-bezier(0.65,0,0.35,1)` transitions and links `About`.
 2. **Hero Stage & Focal Lead (<section.no-webgpu-body> — `This portfolio is a real-time WebG`)**:
-   - DOM & Selectors: Landmark `<section class="no-webgpu-body">` presenting display lead `This portfolio is a real-time WebGPU experience.` and copy excerpt *"Creative technologist"* over `#000000` canvas and `#f3f3ef` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#000000` background with `#f3f3ef` headline `This portfolio is a real-time WebGPU experience.`.
+   - DOM & Selectors: Landmark `<section class="no-webgpu-body">` presenting display lead `This portfolio is a real-time WebGPU experience.` and copy excerpt *"Creative technologist"* over `#000000` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#000000` background with `#ffffff` headline `This portfolio is a real-time WebGPU experience.`.
 3. **Primary Showcase & Content Grid (<section.no-webgpu-body:nth(2)> — `Creative technologist`)**:
-   - DOM & Selectors: Landmark `<section class="no-webgpu-body">` rendering section `Creative technologist` with copy *"Creative and technical direction, analog heart with exceptional d"*, asset references (`SuisseIntl-Regular.otf`, `SpaceMono-Regular.ttf`, `favicon.ico`, `favicon.svg`), and grid rule `.loader-mask { display: block; overflow: hidden; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.no-webgpu-body:nth(2)> — `Creative technologist`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="no-webgpu-body">` rendering section `Creative technologist` with copy *"Creative and technical direction, analog heart with exceptional d"*, asset references (`SuisseIntl-Regular.otf`, `SpaceMono-Regular.ttf`, `site.webmanifest`, `index-_YxWVSMM.css`), and grid rule `.loader-mask > span { display: block; will-change: transform; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.no-webgpu-body:nth(2)> — Creative technologist)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.no-webgpu-body:nth(3)> — `Creative and technical direction, `)**:
-   - DOM & Selectors: Landmark `<section class="no-webgpu-body">` framing `Creative and technical direction, analog heart w` and `WebGPU is available, but no compatible graphics ` (*"WebGPU is available, but no compatible graphics adapter was found"*) with `#a2e2e1` surface cards, `#99ff99` accents, and `.loader-mask > span { display: block; will-change: transform; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.no-webgpu-body:nth(3)> — `Creative and technical direction, `)` uses `50%` radii, `#99ff99` highlights, and assets (SuisseIntl-Regular.otf, SpaceMono-Regular.ttf, favicon.ico).
+   - DOM & Selectors: Landmark `<section class="no-webgpu-body">` framing `Creative and technical direction, analog heart w` and `WebGPU is available, but no compatible graphics ` (*"WebGPU is available, but no compatible graphics adapter was found"*) with `#141414` surface cards, `#f3f3ef` accents, and `.entry-loader > .loader-identity { position: absolute; top: var(--nav-inset); left: var(--page-gutter); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.no-webgpu-body:nth(3)> — Creative and technical direction, )** uses `50%` radii, `#f3f3ef` highlights, and assets (SuisseIntl-Regular.otf, SpaceMono-Regular.ttf, site.webmanifest).
 5. **Colophon & Global Directory Footer (<footer.no-webgpu-footer> — `https://fabiantjoeaon.com`)**:
    - DOM & Selectors: Landmark `<footer class="no-webgpu-footer">` anchoring `Fabian Tjoe-A-On — Creative tech` footer links (`About`), copy *"WSJ Iconic Mints The Wall Street Journal, 2022"*, and `#353939` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.no-webgpu-footer> — `https://fabiantjoeaon.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `12px` grid gap and attributes (data-mono).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.no-webgpu-footer> — https://fabiantjoeaon.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `12px` grid gap and attributes (data-mono).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Creative technologist"*
@@ -279,10 +279,10 @@ Scaffold `fabiantjoeaon-com` (`Fabian Tjoe-A-On — Creative technologist`) with
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.19,1,0.22,1)`, `cubic-bezier(0.65,0,0.35,1)`
 - **Extracted Stylesheet Rules (`fabiantjoeaon-com`)**:
 - `.loader-grid { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }`
-- `.loader-mask { display: block; overflow: hidden; }`
 - `.loader-mask > span { display: block; will-change: transform; }`
 - `.entry-loader > .loader-identity { position: absolute; top: var(--nav-inset); left: var(--page-gutter); }`
 - `.loader-digits { display: flex; }`
+- `.loader-digit-roll { display: block; will-change: transform; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.loader-enter`**: `transition: color 450ms cubic-bezier(.22,1,.36,1)` extracted from `fabiantjoeaon-com` stylesheet.
 - **Selector `.loader-enter::after`**: `transition: transform 650ms cubic-bezier(.22,1,.36,1)` extracted from `fabiantjoeaon-com` stylesheet.
@@ -290,9 +290,11 @@ Scaffold `fabiantjoeaon-com` (`Fabian Tjoe-A-On — Creative technologist`) with
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.no-webgpu-header>` and `<section.no-webgpu-body:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: This portfolio is a real-ti... (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/about` (about, MPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`fabiantjoeaon-com`)**: Orchestrate `<section.no-webgpu-body>` (`This portfolio is a real-time Web...`, `30.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`fabiantjoeaon-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`fabiantjoeaon-com`)**: This portfolio is a real-ti... (0%).
+- **Hover & State Micro-Physics (`fabiantjoeaon-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.no-webgpu-body>` and `<section.no-webgpu-body:nth(2)>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`fabiantjoeaon-com`)**: Scaffold internal routes `/about` (about, MPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `fabiantjoeaon-com`.

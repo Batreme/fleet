@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: dark-moon-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://dark-moon.org/"
 final_url: "https://dark-moon.org/"
 status: analyzed

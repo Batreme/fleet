@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seedance3-si"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "seedance3-si"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Seedance 3.0 AI Video Generator: Make Videos from References** (`https://seedance3.si/`). Try Seedance 3.0 free online. Turn text, images, video clips, and audio into videos with sound. Keep faces the same and edit any part wit...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas, `#ffffff` ink, `#d3ff02` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#09090b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#d3ff02` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Georgia` for display copy (`Seedance 3.0 AI Video Generator`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 32px`, padding `100px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 32px`, padding `100px`) with `cubic-bezier(.34,1.56,.64,1)` easing.
 
 ---
 
@@ -63,8 +63,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#101718` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#d3ff02` | `var(--theme-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#777970` | `var(--menu-muted)` in `:root` |
-| **Structural Hairline Border** | `#0a0a0c` | `var(--gem-line-strong)` in `:root` (`0f0f0f24`) |
+| **Secondary / Muted Copy** | `#a1a1aa` | live computed `button` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#e5e5e5` | `var(--border)` in `:root` |
 | **Variable Token (`--foreground`)** | `#0a0a0a` | `var(--foreground)` in `:root` |
 | **Variable Token (`--primary`)** | `#171717` | `var(--primary)` in `:root` |
 | **Variable Token (`--primary-foreground`)** | `#fafafa` | `var(--primary-foreground)` in `:root` |
@@ -105,7 +105,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 82.08px`, `line-height: 88.6464px`, `font-weight: 500`, `letter-spacing: -3.6936px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-weight: 800`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 64px`, `line-height: 70.4px`, `font-weight: 500`, `letter-spacing: -2.56px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: "Geist","Geist Fallback"`; rule `p` (`line-height: var(--leading-relaxed)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -115,11 +115,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.landing-video-hero-module__su8PL...`**: `transition: background .15s` extracted from `seedance3-si` stylesheet.
-- **Selector `.scenario-showcase-module__pQSraG...`**: `transition: transform .3s ease-out,border-color .3s ease-out,background-co...` extracted from `seedance3-si` stylesheet.
-- **Selector `enario-showcase-module__pQSraG__c...`**: `transition: opacity .5s ease-out` extracted from `seedance3-si` stylesheet.
+- **Selector `.landing-video-hero-module__su8PLW__cta`**: `transition: background .15s` extracted from `seedance3-si` stylesheet.
+- **Selector `.hp-magnet`**: `transition: letter-spacing .35s,transform .35s` extracted from `seedance3-si` stylesheet.
+- **Selector `.hp-rise`**: `transition: opacity .6s ease-out,transform .6s ease-out` extracted from `seedance3-si` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.tool-header>` and `<section.jsx-b8e54b4bef176a21>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.theme-gold>` and `<section.jsx-b8e54b4bef176a21>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11219px`, deepest scrollY reached `10319px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -177,15 +177,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.tool-header> — `seedance3-si`)**:
-   - Landmark `<header class="tool-header inset-x-0">` (`1440x57px`) hosting `Seedance 3.0 AI Video Generator: Mak` navigation (`Pricing`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `anding-video-hero-module__su8PLW_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`.
+   - Landmark `<header class="tool-header inset-x-0">` (`1440x57px`) hosting `Seedance 3.0 AI Video Generator: Mak` navigation (`Pricing`), DOM attributes (`data-state="closed"`, `data-slot="dropdown-menu-trigger"`, `data-state="closed"`, `data-slot="dropdown-menu-trigger"`), and stylesheet rule `.landing-video-hero-module__su8PL... { object-fit:cover }`.
 2. **Hero Stage & Focal Lead (<section.theme-gold> — `Seedance 3.0 AI Video Generator`)**:
    - Landmark `<section class="theme-gold">` presenting display lead `Seedance 3.0 AI Video Generator` and copy excerpt *"Create on Seedance 3.0 with an idea or a picture. Make a characte"* over `#09090b` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.jsx-b8e54b4bef176a21> — `Seedance 3.0 Features`)**:
-   - Landmark `<section class="jsx-b8e54b4bef176a21 generation-panel">` rendering section `Seedance 3.0 Features` with copy *"Click or drag to upload images, videos, or audio"*, asset references (`logo.png`, `712b6ac0fe98f484.css`, `7697b7c0cef68411.css`, `41592914de078ed4.css`), and grid rule `ding-video-hero-module__su8PLW__c... { width:100%;max-width:1200px;padding:100px 32px;position:relative }`.
+   - Landmark `<section class="jsx-b8e54b4bef176a21 generation-panel">` rendering section `Seedance 3.0 Features` with copy *"Click or drag to upload images, videos, or audio"*, asset references (`logo.png`, `712b6ac0fe98f484.css`, `7697b7c0cef68411.css`, `41592914de078ed4.css`), and grid rule `.showcase-module__4DH6dW__section { color:fff;background:09090b;padding:clamp(64px,7vw,112px) clamp(20px,4vw... }`.
 4. **Interactive Detail & Feature Matrix (<section.py-14> — `Multi-Material Input`)**:
-   - Landmark `<section class="py-14 text-white">` framing `Multi-Material Input` and `Precise Editing` (*"— remaining today / 10"*) with `#101718` surface cards, `#d3ff02` accents, and `video-hero-module__su8PLW__descri... { color:ffffffe6;text-wrap:pretty;max-width:720px;margin:28px auto 0;font-... }`.
+   - Landmark `<section class="py-14 text-white">` framing `Multi-Material Input` and `Precise Editing` (*"— remaining today / 10"*) with `#101718` surface cards, `#d3ff02` accents, and `.showcase-module__4DH6dW__indexLine { background:ffffff26;flex:1;height:1px }`.
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://seedance3.si/`)**:
-   - Landmark `<footer class="flex">` anchoring `Seedance 3.0 AI Video Generator:` footer links (`Pricing`), copy *"Two core capabilities: multi-material input and precise edit"*, and `#0a0a0c` structural dividers.
+   - Landmark `<footer class="flex">` anchoring `Seedance 3.0 AI Video Generator:` footer links (`Pricing`), copy *"Two core capabilities: multi-material input and precise edit"*, and `#e5e5e5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Seedance 3.0 AI Video Generator` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `8%`): Active landmark `Section @ 8%` · sticky/fixed elements: `3`
@@ -217,7 +217,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#09090b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#d3ff02` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Georgia` for display copy (`Seedance 3.0 AI Video Generator`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 32px`, padding `100px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1352px` container bounds (`gap: 32px`, padding `100px`) with `cubic-bezier(.34,1.56,.64,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `seedance3-si` in your global stylesheet:
@@ -248,8 +248,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#101718` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#d3ff02` — grounded in `var(--theme-primary)` in `:root`
-- **Secondary / Muted Copy**: `#777970` — grounded in `var(--menu-muted)` in `:root`
-- **Structural Hairline Border**: `#0a0a0c` — grounded in `var(--gem-line-strong)` in `:root` (`0f0f0f24`)
+- **Secondary / Muted Copy**: `#a1a1aa` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#e5e5e5` — grounded in `var(--border)` in `:root`
 - **Variable Token (`--foreground`)**: `#0a0a0a` — grounded in `var(--foreground)` in `:root`
 - **Variable Token (`--primary`)**: `#171717` — grounded in `var(--primary)` in `:root`
 - **Variable Token (`--primary-foreground`)**: `#fafafa` — grounded in `var(--primary-foreground)` in `:root`
@@ -274,25 +274,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 82.08px`, `line-height: 88.6464px`, `font-weight: 500`, `letter-spacing: -3.6936px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-weight: 800`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 64px`, `line-height: 70.4px`, `font-weight: 500`, `letter-spacing: -2.56px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: "Geist","Geist Fallback"`; rule `p` (`line-height: var(--leading-relaxed)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `seedance3-si` (`Seedance 3.0 AI Video Generator: Make Videos from References`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.tool-header> — `seedance3-si`)**:
-   - DOM & Selectors: Landmark `<header class="tool-header inset-x-0">` (`1440x57px`) hosting `Seedance 3.0 AI Video Generator: Mak` navigation (`Pricing`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `anding-video-hero-module__su8PLW_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.tool-header> — `seedance3-si`)` (`seedance3-si`) adapts across `@media (max-width:640px)`, `@media (max-width:900px)`, `@media (max-width:480px)`, `@media (max-width:767px)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Pricing`.
+   - DOM & Selectors: Landmark `<header class="tool-header inset-x-0">` (`1440x57px`) hosting `Seedance 3.0 AI Video Generator: Mak` navigation (`Pricing`), DOM attributes (`data-state="closed"`, `data-slot="dropdown-menu-trigger"`, `data-state="closed"`, `data-slot="dropdown-menu-trigger"`), and stylesheet rule `.landing-video-hero-module__su8PL... { object-fit:cover }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.tool-header> — seedance3-si)** (`seedance3-si`) adapts across `@media (max-width:640px)`, `@media (max-width:900px)`, `@media (max-width:480px)`, `@media (max-width:767px)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Pricing`.
 2. **Hero Stage & Focal Lead (<section.theme-gold> — `Seedance 3.0 AI Video Generator`)**:
    - DOM & Selectors: Landmark `<section class="theme-gold">` presenting display lead `Seedance 3.0 AI Video Generator` and copy excerpt *"Create on Seedance 3.0 with an idea or a picture. Make a characte"* over `#09090b` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#09090b` background with `#ffffff` headline `Seedance 3.0 AI Video Generator`.
 3. **Primary Showcase & Content Grid (<section.jsx-b8e54b4bef176a21> — `Seedance 3.0 Features`)**:
-   - DOM & Selectors: Landmark `<section class="jsx-b8e54b4bef176a21 generation-panel">` rendering section `Seedance 3.0 Features` with copy *"Click or drag to upload images, videos, or audio"*, asset references (`logo.png`, `712b6ac0fe98f484.css`, `7697b7c0cef68411.css`, `41592914de078ed4.css`), and grid rule `ding-video-hero-module__su8PLW__c... { width:100%;max-width:1200px;padding:100px 32px;position:relative }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.jsx-b8e54b4bef176a21> — `Seedance 3.0 Features`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1352px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `100px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="jsx-b8e54b4bef176a21 generation-panel">` rendering section `Seedance 3.0 Features` with copy *"Click or drag to upload images, videos, or audio"*, asset references (`logo.png`, `712b6ac0fe98f484.css`, `7697b7c0cef68411.css`, `41592914de078ed4.css`), and grid rule `.showcase-module__4DH6dW__section { color:fff;background:09090b;padding:clamp(64px,7vw,112px) clamp(20px,4vw... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.jsx-b8e54b4bef176a21> — Seedance 3.0 Features)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1352px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `100px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.py-14> — `Multi-Material Input`)**:
-   - DOM & Selectors: Landmark `<section class="py-14 text-white">` framing `Multi-Material Input` and `Precise Editing` (*"— remaining today / 10"*) with `#101718` surface cards, `#d3ff02` accents, and `video-hero-module__su8PLW__descri... { color:ffffffe6;text-wrap:pretty;max-width:720px;margin:28px auto 0;font-... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.py-14> — `Multi-Material Input`)` uses `999px`, `50%`, `12px`, `6px` radii, `#d3ff02` highlights, and assets (logo.png, 712b6ac0fe98f484.css, 7697b7c0cef68411.css).
+   - DOM & Selectors: Landmark `<section class="py-14 text-white">` framing `Multi-Material Input` and `Precise Editing` (*"— remaining today / 10"*) with `#101718` surface cards, `#d3ff02` accents, and `.showcase-module__4DH6dW__indexLine { background:ffffff26;flex:1;height:1px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.py-14> — Multi-Material Input)** uses `999px`, `50%`, `12px`, `6px` radii, `#d3ff02` highlights, and assets (logo.png, 712b6ac0fe98f484.css, 7697b7c0cef68411.css).
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://seedance3.si/`)**:
-   - DOM & Selectors: Landmark `<footer class="flex">` anchoring `Seedance 3.0 AI Video Generator:` footer links (`Pricing`), copy *"Two core capabilities: multi-material input and precise edit"*, and `#0a0a0c` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.flex> — `https://seedance3.si/`)` aligns to `1352px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `100px` lateral canvas padding with `32px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="flex">` anchoring `Seedance 3.0 AI Video Generator:` footer links (`Pricing`), copy *"Two core capabilities: multi-material input and precise edit"*, and `#e5e5e5` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.flex> — https://seedance3.si/)** aligns to `1352px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `100px` lateral canvas padding with `32px` grid gap and attributes (data-state="closed", data-slot="dropdown-menu-trigger", data-state="closed").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Create on Seedance 3.0 with an idea or a picture. Make a character animation, a pr..."*
@@ -303,23 +303,24 @@ Scaffold `seedance3-si` (`Seedance 3.0 AI Video Generator: Make Videos from Refe
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`seedance3-si`)**:
-- `anding-video-hero-module__su8PLW_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`
-- `ding-video-hero-module__su8PLW__c... { width:100%;max-width:1200px;padding:100px 32px;position:relative }`
-- `video-hero-module__su8PLW__descri... { color:ffffffe6;text-wrap:pretty;max-width:720px;margin:28px auto 0;font-... }`
-- `ng-video-hero-module__su8PLW__cta... { background:e9e9e9 }`
-- `hero-module__su8PLW__cta:focus-vi... { outline-offset:5px;outline:3px solid fff }`
+- `.landing-video-hero-module__su8PL... { object-fit:cover }`
+- `.showcase-module__4DH6dW__section { color:fff;background:09090b;padding:clamp(64px,7vw,112px) clamp(20px,4vw... }`
+- `.showcase-module__4DH6dW__indexLine { background:ffffff26;flex:1;height:1px }`
+- `.showcase-module__4DH6dW__descrip... { color:a6a6ad;text-wrap:pretty;max-width:38em;margin:0;font-size:14px;lin... }`
+- `.showcase-module__4DH6dW__storyCopy { position:sticky;top:100px }`
 - **Per-Selector Transition Rules**:
-- **Selector `.landing-video-hero-module__su8PL...`**: `transition: background .15s` extracted from `seedance3-si` stylesheet.
-- **Selector `.scenario-showcase-module__pQSraG...`**: `transition: transform .3s ease-out,border-color .3s ease-out,background-co...` extracted from `seedance3-si` stylesheet.
-- **Selector `enario-showcase-module__pQSraG__c...`**: `transition: opacity .5s ease-out` extracted from `seedance3-si` stylesheet.
+- **Selector `.landing-video-hero-module__su8PLW__cta`**: `transition: background .15s` extracted from `seedance3-si` stylesheet.
+- **Selector `.hp-magnet`**: `transition: letter-spacing .35s,transform .35s` extracted from `seedance3-si` stylesheet.
+- **Selector `.hp-rise`**: `transition: opacity .6s ease-out,transform .6s ease-out` extracted from `seedance3-si` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.tool-header>` and `<section.jsx-b8e54b4bef176a21>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.theme-gold>` and `<section.jsx-b8e54b4bef176a21>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11219px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Seedance 3.0 AI Video Gener... (0%) -> Section @ 8% (8%) -> Turn your ideas into videos... (25%) -> Content creators (41%) -> Seedance 3.0 Pricing: Plans... (66%) -> Seedance 3.0 questions and... (82%) -> Bring your idea to life on... (99%) -> Bring your idea to life on... (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`AI Video`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.15s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/pricing` (listing, SPA), `/about-us` (about, direct), `/ja` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`seedance3-si`)**: Orchestrate `<section.theme-gold>` (`Seedance 3.0 AI Video Generator`, `82.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`seedance3-si`)**: Implement `native` progression up to `11219px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`seedance3-si`)**: Seedance 3.0 AI Video Gener... (0%) -> Section @ 8% (8%) -> Turn your ideas into videos... (25%) -> Content creators (41%) -> Seedance 3.0 Pricing: Plans... (66%) -> Seedance 3.0 questions and... (82%) -> Bring your idea to life on... (99%) -> Bring your idea to life on... (100%).
+- **Navigation Drawer / Menu State (`seedance3-si`)**: Replicate interactive menu toggle (`AI Video`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`seedance3-si` · `primary_cta`)**: Animate `backgroundColor` with `0.15s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`seedance3-si`)**: Scaffold internal routes `/pricing` (listing, SPA), `/about-us` (about, direct), `/ja` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `seedance3-si`.

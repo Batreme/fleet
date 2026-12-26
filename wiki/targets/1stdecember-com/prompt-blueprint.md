@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: 1stdecember-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "1stdecember-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `#20201e` ink, `#ffff00` accent)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0082f3`)"
 ---
 
 # UI Design System & Master Generation Blueprint: 1stdecember-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **First December Films · Ad Film Production House in India** (`https://1stdecember.com`). Mumbai advertising film production house with 150+ international awards. TVCs, brand films and digital campaigns for brands across India...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `#20201e` ink, `#ffff00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efece7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#20201e` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efece7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Tartuffo Trial Regular` for display copy (`1st December Films`) with `Pp neue montreal Medium` and `DM Mono Medium`.
   - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 96px`, padding `40px`) with `cubic-bezier(1,0,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,9 +60,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#efece7` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#20201e` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e5e7eb` | `var(--cal-bg-emphasis)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffff00` | `.cta_blog_post { background-color: yellow }` (`#ffff00`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#6b7280` | `var(--cal-text-subtle)` in `:root` |
 | **Structural Hairline Border** | `#9ca3b0` | `var(--cal-border-emphasis)` in `:root` |
 
@@ -96,10 +96,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 - **Technical / Metadata Stack**: `DM Mono Medium`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 120px`, `line-height: 120px`, `font-weight: 400`, `letter-spacing: -2.4px`); CSS variables `--_typography---h1--h1-font-size: 7.5rem`, `--_typography---h1--h1-line-height: var(--font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--normal)`; rule `h1` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 299.52px`, `line-height: 254.592px`, `font-weight: 400`, `letter-spacing: -5.9904px`); CSS variables `--_typography---h2--h2-font-size: 5rem`, `--_typography---h2--h2-line-height: var(--font-height--tiny)`, `--_typography---h2--h2-font-weight: var(--font-weight--normal)`; rule `h2` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium",Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `p` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--letter-spacing--tighter)`, `--_typography---h2--h2-letter-spacing: var(--letter-spacing--tighter)`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 120px`, `line-height: 120px`, `font-weight: 400`, `letter-spacing: -2.4px`); CSS variables `--_typography---h1--h1-font-size: 7.5rem`, `--_typography---h1--h1-line-height: var(--font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--normal)`; rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 299.52px`, `line-height: 254.592px`, `font-weight: 400`, `letter-spacing: -5.9904px`); CSS variables `--_typography---h2--h2-font-size: 5rem`, `--_typography---h2--h2-line-height: var(--font-height--tiny)`, `--_typography---h2--h2-font-weight: var(--font-weight--normal)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium",Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--letter-spacing--tighter)`, `--_typography---h2--h2-letter-spacing: var(--letter-spacing--tighter)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(1,0,0,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.4,0,1,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `1stdecember-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `1stdecember-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `1stdecember-com` stylesheet.
+- **Selector `.button`**: `transition: all .2s` extracted from `1stdecember-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(1,0,0,1)`)**: Governs interactive state transitions across `<header.underlay-nav__header>` and `<section.section_work>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `19767px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -133,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.section_about> (w=1440px)                     | │
 │ | H1: 1st December Films                                             | │
-│ | Substrate: #efece7 | Ink: #20201e | Accent: #ffff00                | │
+│ | Substrate: #efece7 | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section_work>) max-w: 1600px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -168,13 +168,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.underlay-nav__header> — `1stdecember-com`)**:
-   - Landmark `<header class="underlay-nav__header">` (`1440x98px`) hosting `First December Films · Ad Film Produ` navigation (`Home · Work · Directors · About · AI Ad Films`), DOM attributes (`data-wf-domain="1stdecember.com"`, `data-wf-page="6a530ef9dd045382387c1080"`, `data-wf-site="6a530ef3dd045382387c1010"`, `data-key="CANq2ndVhhRcE6Gj1ydbwg"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
+   - Landmark `<header class="underlay-nav__header">` (`1440x98px`) hosting `First December Films · Ad Film Produ` navigation (`Home · Work · Directors · About · AI Ad Films`), DOM attributes (`data-wf-domain="1stdecember.com"`, `data-wf-page="6a530ef9dd045382387c1080"`, `data-wf-site="6a530ef3dd045382387c1010"`, `data-menu-status`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
 2. **Hero Stage & Focal Lead (<section.section_about> — `1st December Films`)**:
-   - Landmark `<section class="section_about">` presenting display lead `1st December Films` and copy excerpt *"First December Films is a Mumbai based advertising film house, an"* over `#efece7` canvas and `#20201e` ink.
+   - Landmark `<section class="section_about">` presenting display lead `1st December Films` and copy excerpt *"First December Films is a Mumbai based advertising film house, an"* over `#efece7` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section_work> — `India's most awarded ad film house`)**:
-   - Landmark `<section class="section_work">` rendering section `India's most awarded ad film house` with copy *"E x p l o r e A l l W o r k"*, asset references (`cdn.prod.website-files.com`, `first-december-films.webflow.shar...`, `6acdf9b670164716e898eb2d_fav%20we...`, `6acdf9b6d5ee9f500bdfb333_fav%20we...`), and grid rule `summary { display:block }`.
+   - Landmark `<section class="section_work">` rendering section `India's most awarded ad film house` with copy *"E x p l o r e A l l W o r k"*, asset references (`cdn.prod.website-files.com`, `first-december-films.webflow.shar...`, `6acdf9b670164716e898eb2d_fav%20we...`, `6acdf9b6d5ee9f500bdfb333_fav%20we...`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<section.section_team-home> — `The one film a brand builds its ye`)**:
-   - Landmark `<section class="section_team-home">` framing `The one film a brand builds its year around` and `what we are proud of` (*"Cannes Gold and Glass Lion winning producer, counted among the wo"*) with `#e5e7eb` surface cards, `#ffff00` accents, and `video { vertical-align:baseline;display:inline-block }`.
+   - Landmark `<section class="section_team-home">` framing `The one film a brand builds its year around` and `what we are proud of` (*"Cannes Gold and Glass Lion winning producer, counted among the wo"*) with `#e5e7eb` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.demo-footer> — `https://1stdecember.com`)**:
    - Landmark `<footer class="demo-footer">` anchoring `First December Films · Ad Film P` footer links (`Home · Work · Directors · About · AI Ad Films`), copy *"Cannes Lions winning director (2014, 2016, 2017) and the onl"*, and `#9ca3b0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -202,11 +202,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `1stdecember-com` (**First December Films · Ad Film Production House in India** — `https://1stdecember.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#efece7` canvas, `#20201e` ink, `#ffff00` accent).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0082f3`).
 - **Identity & Domain Context**: Mumbai advertising film production house with 150+ international awards. TVCs, brand films and digital campaigns for brands across India...
-- **Primary Substrate**: `#efece7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#20201e`, **Accent / Highlight**: `#ffff00`.
+- **Primary Substrate**: `#efece7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efece7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#20201e` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efece7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Tartuffo Trial Regular` for display copy (`1st December Films`) with `Pp neue montreal Medium` and `DM Mono Medium`.
   - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 96px`, padding `40px`) with `cubic-bezier(1,0,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -236,9 +236,9 @@ Declare and consume these exact custom properties extracted from `1stdecember-co
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#efece7` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#20201e` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e5e7eb` — grounded in `var(--cal-bg-emphasis)` in `:root`
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.cta_blog_post { background-color: yellow }` (`#ffff00`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
 - **Secondary / Muted Copy**: `#6b7280` — grounded in `var(--cal-text-subtle)` in `:root`
 - **Structural Hairline Border**: `#9ca3b0` — grounded in `var(--cal-border-emphasis)` in `:root`
 
@@ -256,28 +256,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Tartuffo Trial Regular`
 - **Body Font Stack**: `Pp neue montreal Medium`
 - **Monospace / Technical Font Stack**: `DM Mono Medium`
-- **H1 Display Rule**: live computed `h1` (`font-size: 120px`, `line-height: 120px`, `font-weight: 400`, `letter-spacing: -2.4px`); CSS variables `--_typography---h1--h1-font-size: 7.5rem`, `--_typography---h1--h1-line-height: var(--font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--normal)`; rule `h1` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 299.52px`, `line-height: 254.592px`, `font-weight: 400`, `letter-spacing: -5.9904px`); CSS variables `--_typography---h2--h2-font-size: 5rem`, `--_typography---h2--h2-line-height: var(--font-height--tiny)`, `--_typography---h2--h2-font-weight: var(--font-weight--normal)`; rule `h2` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium",Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `p` (`font-size: var(--text-sm)`, `line-height: var(--tw-leading,var(...`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--letter-spacing--tighter)`, `--_typography---h2--h2-letter-spacing: var(--letter-spacing--tighter)`
+- **H1 Display Rule**: live computed `h1` (`font-size: 120px`, `line-height: 120px`, `font-weight: 400`, `letter-spacing: -2.4px`); CSS variables `--_typography---h1--h1-font-size: 7.5rem`, `--_typography---h1--h1-line-height: var(--font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--normal)`; rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 299.52px`, `line-height: 254.592px`, `font-weight: 400`, `letter-spacing: -5.9904px`); CSS variables `--_typography---h2--h2-font-size: 5rem`, `--_typography---h2--h2-line-height: var(--font-height--tiny)`, `--_typography---h2--h2-font-weight: var(--font-weight--normal)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium",Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--letter-spacing--tighter)`, `--_typography---h2--h2-letter-spacing: var(--letter-spacing--tighter)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `1stdecember-com` (`First December Films · Ad Film Production House in India`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.underlay-nav__header> — `1stdecember-com`)**:
-   - DOM & Selectors: Landmark `<header class="underlay-nav__header">` (`1440x98px`) hosting `First December Films · Ad Film Produ` navigation (`Home · Work · Directors · About · AI Ad Films`), DOM attributes (`data-wf-domain="1stdecember.com"`, `data-wf-page="6a530ef9dd045382387c1080"`, `data-wf-site="6a530ef3dd045382387c1010"`, `data-key="CANq2ndVhhRcE6Gj1ydbwg"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.underlay-nav__header> — `1stdecember-com`)` (`1stdecember-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(1,0,0,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.4,0,1,1)` transitions and links `Home · Work · Directors · About · AI Ad Films`.
+   - DOM & Selectors: Landmark `<header class="underlay-nav__header">` (`1440x98px`) hosting `First December Films · Ad Film Produ` navigation (`Home · Work · Directors · About · AI Ad Films`), DOM attributes (`data-wf-domain="1stdecember.com"`, `data-wf-page="6a530ef9dd045382387c1080"`, `data-wf-site="6a530ef3dd045382387c1010"`, `data-menu-status`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.underlay-nav__header> — 1stdecember-com)** (`1stdecember-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(1,0,0,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.4,0,1,1)` transitions and links `Home · Work · Directors · About · AI Ad Films`.
 2. **Hero Stage & Focal Lead (<section.section_about> — `1st December Films`)**:
-   - DOM & Selectors: Landmark `<section class="section_about">` presenting display lead `1st December Films` and copy excerpt *"First December Films is a Mumbai based advertising film house, an"* over `#efece7` canvas and `#20201e` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#efece7` background with `#20201e` headline `1st December Films`.
+   - DOM & Selectors: Landmark `<section class="section_about">` presenting display lead `1st December Films` and copy excerpt *"First December Films is a Mumbai based advertising film house, an"* over `#efece7` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#efece7` background with `#000000` headline `1st December Films`.
 3. **Primary Showcase & Content Grid (<section.section_work> — `India's most awarded ad film house`)**:
-   - DOM & Selectors: Landmark `<section class="section_work">` rendering section `India's most awarded ad film house` with copy *"E x p l o r e A l l W o r k"*, asset references (`cdn.prod.website-files.com`, `first-december-films.webflow.shar...`, `6acdf9b670164716e898eb2d_fav%20we...`, `6acdf9b6d5ee9f500bdfb333_fav%20we...`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section_work> — `India's most awarded ad film house`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 96px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section_work">` rendering section `India's most awarded ad film house` with copy *"E x p l o r e A l l W o r k"*, asset references (`cdn.prod.website-files.com`, `first-december-films.webflow.shar...`, `6acdf9b670164716e898eb2d_fav%20we...`, `6acdf9b6d5ee9f500bdfb333_fav%20we...`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section_work> — India's most awarded ad film house)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 96px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section_team-home> — `The one film a brand builds its ye`)**:
-   - DOM & Selectors: Landmark `<section class="section_team-home">` framing `The one film a brand builds its year around` and `what we are proud of` (*"Cannes Gold and Glass Lion winning producer, counted among the wo"*) with `#e5e7eb` surface cards, `#ffff00` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section_team-home> — `The one film a brand builds its ye`)` uses `3px`, `100%`, `50%`, `2px` radii, `#ffff00` highlights, and assets (cdn.prod.website-files.com, first-december-films.webflow.shar..., 6acdf9b670164716e898eb2d_fav%20we...).
+   - DOM & Selectors: Landmark `<section class="section_team-home">` framing `The one film a brand builds its year around` and `what we are proud of` (*"Cannes Gold and Glass Lion winning producer, counted among the wo"*) with `#e5e7eb` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section_team-home> — The one film a brand builds its ye)** uses `3px`, `100%`, `50%`, `2px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, first-december-films.webflow.shar..., 6acdf9b670164716e898eb2d_fav%20we...).
 5. **Colophon & Global Directory Footer (<footer.demo-footer> — `https://1stdecember.com`)**:
    - DOM & Selectors: Landmark `<footer class="demo-footer">` anchoring `First December Films · Ad Film P` footer links (`Home · Work · Directors · About · AI Ad Films`), copy *"Cannes Lions winning director (2014, 2016, 2017) and the onl"*, and `#9ca3b0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.demo-footer> — `https://1stdecember.com`)` aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `96px` grid gap and attributes (data-wf-domain="1stdecember.com", data-wf-page="6a530ef9dd045382387c1080", data-wf-site="6a530ef3dd045382387c1010").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.demo-footer> — https://1stdecember.com)** aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `96px` grid gap and attributes (data-wf-domain="1stdecember.com", data-wf-page="6a530ef9dd045382387c1080", data-wf-site="6a530ef3dd045382387c1010").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"First December Films is a Mumbai based advertising film house, and one of the most..."*
@@ -289,20 +289,22 @@ Scaffold `1stdecember-com` (`First December Films · Ad Film Production House in
 - **Primary Easing Functions**: `cubic-bezier(1,0,0,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.4,0,1,1)`
 - **Extracted Stylesheet Rules (`1stdecember-com`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `1stdecember-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `1stdecember-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `1stdecember-com` stylesheet.
+- **Selector `.button`**: `transition: all .2s` extracted from `1stdecember-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(1,0,0,1)`)**: Governs interactive state transitions across `<header.underlay-nav__header>` and `<section.section_work>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `19767px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: 1st December Films (0%) -> INDIA'S MOST AWARDED AD FIL... (5%) -> #Work (18%) -> #Work (32%) -> INDIA'S MOST AWARDED DIRECT... (45%) -> IGP: Amazing Gifts, Samay P... (59%) -> Manu (72%) -> Manu (76%).
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, direct), `/work/malaysia-airlines` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`1stdecember-com`)**: Orchestrate `<section.section_about>` (`1st December Films`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(1,0,0,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`1stdecember-com`)**: Implement `native` progression up to `19767px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`1stdecember-com`)**: 1st December Films (0%) -> INDIA'S MOST AWARDED AD FIL... (5%) -> #Work (18%) -> #Work (32%) -> INDIA'S MOST AWARDED DIRECT... (45%) -> IGP: Amazing Gifts, Samay P... (59%) -> Manu (72%) -> Manu (76%).
+- **Hover & State Micro-Physics (`1stdecember-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section_about>` and `<section.section_work>` with `cubic-bezier(1,0,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`1stdecember-com`)**: Scaffold internal routes `/work` (listing, direct), `/work/malaysia-airlines` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `1stdecember-com`.

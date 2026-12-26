@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: duda-works"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -25,7 +25,7 @@ http_status: 200
 - **Display Font Stack**: `Aeonik Pro`
 - **Body Font Stack**: `Aeonik Pro`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `11px`, `13.3333px`, `15px`, `12px`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `11px`, `13.3333px`, `15px`, `12px`
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
@@ -37,9 +37,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#060403` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.custom-cursor.is-dot { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#ffffff` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ffffff` | secondary opacity step of live computed `main` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#1a1817` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffffff` | live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#797979` | contrast-calibrated muted step derived from live computed `html` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#1f1d1c` | `var(--border)` in `:root` (`rgba(255, 255, 255, 0.1)`) |
 
 ---
@@ -54,9 +54,9 @@ http_status: 200
 | `--border-strong` | `rgba(255, 255, 255, 0.28)` | Elevation / Border Token |
 | `--duda-works-bg` | `#060403` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--duda-works-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
-| `--duda-works-surface` | `#ffffff` | Surface Substrate (computed-derived) |
+| `--duda-works-surface` | `#1a1817` | Surface Substrate (computed-derived) |
 | `--duda-works-accent` | `#ffffff` | Interactive Accent (computed-derived) |
-| `--duda-works-muted` | `#ffffff` | Secondary Ink (computed-derived) |
+| `--duda-works-muted` | `#797979` | Secondary Ink (computed-derived) |
 | `--duda-works-border` | `#1f1d1c` | Structural Border (computed-derived) |
 | `--duda-works-container` | `1440px` | Container Bound (computed-derived) |
 | `--duda-works-gap` | `normal` | Grid Gutter (computed-derived) |
@@ -68,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.site-header> — `duda-works`)**:
-   - Landmark `<header class="site-header">` (`1440x78px`) hosting `Duda Lima` navigation (`P r o j e c t s · A b o u t`), DOM attributes (`data-char="P"`, `data-char="r"`, `data-char="o"`, `data-char="j"`), and stylesheet rule `view-transition { navigation: auto; }`.
+   - Landmark `<header class="site-header">` (`1440x78px`) hosting `Duda Lima` navigation (`P r o j e c t s · A b o u t`), DOM attributes (`data-project-url="liora-dashboard/"`, `data-project-url="creditas/"`, `data-project-url="liora-landing/"`, `data-photo-id="24"`), and stylesheet rule `html { background: var(--bg); }`.
 2. **Hero Stage & Focal Lead (<section.mwg_effect107> — `Duda Lima`)**:
    - Landmark `<section class="mwg_effect107">` presenting display lead `Duda Lima` and copy excerpt *"Production web application and digital experience at http://duda."* over `#060403` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.mwg_effect107:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="mwg_effect107">` rendering section `Featured Work & Interactive Showcase` with copy *"Duda Lima"*, asset references (`hotjar-6782564.js`, `modules.07f6e16cfaafa9e41bab.js`, `02.png`, `24.png`), and grid rule `html { background: var(--bg); }`.
+   - Landmark `<section class="mwg_effect107">` rendering section `Featured Work & Interactive Showcase` with copy *"Duda Lima"*, asset references (`02.png`, `24.png`, `liora-sphere-cover.mp4`, `15.png`), and grid rule `.wordmark svg { display: block; filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.75)) drop-... }`.
 4. **Interactive Detail & Feature Matrix (<section.mwg_effect107:nth(3)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="mwg_effect107">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#ffffff` surface cards, `#ffffff` accents, and `.wordmark svg { display: block; filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.75)) drop-... }`.
-5. **Colophon & Global Directory Footer (<footer.icon-menu> — `http://duda.works`)**:
-   - Landmark `<footer class="icon-menu">` anchoring `Duda Lima` footer links (`P r o j e c t s · A b o u t`), copy *"Technical Architecture & Narrative"*, and `#1f1d1c` structural dividers.
+   - Landmark `<section class="mwg_effect107">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#1a1817` surface cards, `#ffffff` accents, and `.mobile-menu-toggle:focus-visible { outline: 1px solid var(--border-strong); outline-offset: 3px; }`.
+5. **Colophon & Global Directory Footer (<footer.nav-links> — `http://duda.works`)**:
+   - Landmark `<footer class="nav-links">` anchoring `Duda Lima` footer links (`P r o j e c t s · A b o u t`), copy *"Technical Architecture & Narrative"*, and `#1f1d1c` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: levigav-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `JetBrains Mono Variable`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 216px`, `line-height: 172.8px`, `font-weight: 400`, `letter-spacing: -5.4px`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 244.8px`, `line-height: 190.944px`, `font-weight: 400`, `letter-spacing: -9.792px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(16px,1.25vw,21px)`, `line-height: 1.2`, `letter-spacing: -.03em`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 16px`, `line-height: 1.5`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: 9px`, `letter-spacing: .1em`)
 
 ---
@@ -38,7 +38,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#121110` | `var(--panel)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffff00` | `.btn--give:hover { background: yellow }` (`#ffff00`) |
+| **Interactive Accent / Highlight** | `#ffff00` | `.footer__cols nav button:hover { color: yellow }` (`#ffff00`) |
 | **Secondary / Muted Copy** | `#8f8a82` | `var(--fg-3)` in `:root` |
 | **Structural Hairline Border** | `#141414` | `var(--line)` in `:root` (`ffffff14`) |
 | **Variable Token (`--panel-2`)** | `#191816` | `var(--panel-2)` in `:root` |
@@ -76,12 +76,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.nav> — `levigav-com`)**:
-   - Landmark `<header class="nav">` (`1440x346px`) hosting `Levi Gavrilut · I build what I want ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-edition="gold"`, `data-welcome="out"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="nav">` (`1440x346px`) hosting `Levi Gavrilut · I build what I want ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-edition="gold"`, `data-welcome="out"`, `data-l="en"`, `data-l="ro"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.prologue> — `Levi Gavrilut`)**:
    - Landmark `<section class="prologue is-quiet">` presenting display lead `Levi Gavrilut` and copy excerpt *"G picks Gold, S picks Street. You can switch any time. · G alege "* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.pro-verse> — `07 Gethsemane`)**:
-   - Landmark `<article class="pro-verse">` rendering section `07 Gethsemane` with copy *"Prologue · best with sound"*, asset references (`1sm_p255ynpf-.css`, `2fu8m418vo0kb.css`, `2fo6lh-lqntob.css`, `2w31v64880cal.css`), and grid rule `html { overflow-x:hidden }`.
+   - Landmark `<article class="pro-verse">` rendering section `07 Gethsemane` with copy *"Prologue · best with sound"*, asset references (`1sm_p255ynpf-.css`, `2fu8m418vo0kb.css`, `2fo6lh-lqntob.css`, `2w31v64880cal.css`), and grid rule `img { height:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.hero> — `08 The Cross`)**:
-   - Landmark `<section class="hero shell">` framing `08 The Cross` and `10 The Burial` (*"Faith. Code. A story."*) with `#121110` surface cards, `#ffff00` accents, and `html.lenis body { height:auto }`.
+   - Landmark `<section class="hero shell">` framing `08 The Cross` and `10 The Burial` (*"Faith. Code. A story."*) with `#121110` surface cards, `#ffff00` accents, and `button { cursor:pointer;background:0 0;border:0;padding:0 }`.
 5. **Colophon & Global Directory Footer (<footer.in-prologue> — `https://levigav.com`)**:
    - Landmark `<footer class="in-prologue">` anchoring `Levi Gavrilut · I build what I w` footer links (`Overview · Index · Archive · About · Contact`), copy *"or scroll at your own pace"*, and `#141414` structural dividers.

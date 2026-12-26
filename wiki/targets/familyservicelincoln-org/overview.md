@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: familyservicelincoln-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://familyservicelincoln.org"
 final_url: "https://familyservicelincoln.org/"
 status: analyzed

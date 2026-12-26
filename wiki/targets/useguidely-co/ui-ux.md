@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: useguidely-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia,"Times New Roman",serif`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 55.2px`, `font-weight: 600`, `letter-spacing: -2.1px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif`
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace,SFMono-Regular,Menlo,monospace`
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif`; rule `)body` (`line-height: inherit`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace,SFMono-Regular,Menlo,monospace`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#14110d` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f4d5c2` | `.flood-cover { background: #f4d5c2 }` |
+| **Elevated Surface / Card Substrate** | `#fff747` | `.b-liquid { background: #fff747 }` |
 | **Interactive Accent / Highlight** | `#9b7b4d` | `var(--accent)` in `:root` |
 | **Secondary / Muted Copy** | `#6f6f6f` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#ebebeb` | `var(--line)` in `:root` (`rgba(0,0,0,.08)`) |
@@ -69,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.max-w-6xl> — `useguidely-co`)**:
-   - Landmark `<header class="max-w-6xl py-5">` (`1152x80px`) hosting `guidely - the hospitality of the fut` navigation (`Home · About · Hotels & lodges · Features · Pricing`), DOM attributes (`data-precedence="next"`, `data-foldout-prefetch`, `data-spark="true"`, `data-reveal="stagger"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid e5e7eb }`.
+   - Landmark `<header class="max-w-6xl py-5">` (`1152x80px`) hosting `guidely - the hospitality of the fut` navigation (`Home · About · Hotels & lodges · Features · Pricing`), DOM attributes (`data-spark="true"`, `data-reveal="stagger"`, `data-shown="true"`, `data-reveal="rise"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
 2. **Hero Stage & Focal Lead (<section.hero-sec> — `The smart app for your guests.`)**:
    - Landmark `<section class="hero-sec pt-3">` presenting display lead `The smart app for your guests.` and copy excerpt *"Check-in, Wi-Fi, house details, local recommendations, guest ques"* over `#ffffff` canvas and `#14110d` ink.
 3. **Primary Showcase & Content Grid (<section.mt-12> — `Check-in, Wi-Fi, house details, lo`)**:
-   - Landmark `<section class="mt-12">` rendering section `Check-in, Wi-Fi, house details, local recommenda` with copy *"Smart picks for right now"*, asset references (`logo.png`, `hero-cover-19.jpg`, `001c094435c96c6a.css`, `webpack-61e7ac9f112b97ad.js`), and grid rule `body { margin:0;line-height:inherit }`.
+   - Landmark `<section class="mt-12">` rendering section `Check-in, Wi-Fi, house details, local recommenda` with copy *"Smart picks for right now"*, asset references (`logo.png`, `hero-cover-19.jpg`, `001c094435c96c6a.css`, `fonts.googleapis.com`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.mx-auto> — `Smart picks for right now`)**:
-   - Landmark `<section class="mx-auto px-6">` framing `Smart picks for right now` and `Experiences & activities` (*"Experiences & activities"*) with `#f4d5c2` surface cards, `#9b7b4d` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="mx-auto px-6">` framing `Smart picks for right now` and `Experiences & activities` (*"Experiences & activities"*) with `#fff747` surface cards, `#9b7b4d` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.mt-16> — `https://useguidely.co/`)**:
    - Landmark `<footer class="mt-16">` anchoring `guidely - the hospitality of the` footer links (`Home · About · Hotels & lodges · Features · Pricing`), copy *"Room service ordering"*, and `#ebebeb` structural dividers.

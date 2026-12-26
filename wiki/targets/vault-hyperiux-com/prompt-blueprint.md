@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vault-hyperiux-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "vault-hyperiux-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hyperiux Vault - React & Next.js Interaction Effects.** (`https://vault.hyperiux.com`). Start with 70+ free source-first effects. Upgrade to Pro for 180+ effects.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#ff5f00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#111111` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff5f00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `aeonikPro` for display copy (`The Interaction Layer Your Website I`) with `avenirNext` and `IBM Plex Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1310px` container bounds (`gap: 17.28px`, padding `64.8px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1310px` container bounds (`gap: 17.28px`, padding `64.8px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `13140px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1310px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `64.8px` lateral canvas padding with `17.28px` grid gap.
-- **Border Radius Scale**: `50%`, `9999px`, `.25rem`, `9px`.
+- **Border Radius Scale**: `50%`, `9999px`, `0.25rem`, `9px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1310px`, `gap: 17.28px`).
@@ -63,12 +63,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#161616` | `var(--dark-card)` in `:root` |
 | **Interactive Accent / Highlight** | `#ff5f00` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ff5f00` | live computed `button` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#d2d2d2` | `var(--muted-on-dark)` in `:root` |
 | **Structural Hairline Border** | `#272727` | `var(--blog-border-color)` in `:root` |
 | **Variable Token (`--secondary`)** | `#d9d9d9` | `var(--secondary)` in `:root` |
 | **Variable Token (`--primary-hover`)** | `#ff9253` | `var(--primary-hover)` in `:root` |
 | **Variable Token (`--border`)** | `#bcbcbc` | `var(--border)` in `:root` |
-| **Variable Token (`--muted-on-dark`)** | `#d2d2d2` | `var(--muted-on-dark)` in `:root` |
 | **Variable Token (`--light-grey`)** | `#939393` | `var(--light-grey)` in `:root` |
 | **Variable Token (`--light`)** | `#f4f4f4` | `var(--light)` in `:root` |
 | **Variable Token (`--ink`)** | `#1d1d1d` | `var(--ink)` in `:root` |
@@ -105,8 +104,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 92.16px`, `line-height: 103.219px`, `font-weight: 400`, `letter-spacing: -3.2256px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-size: 2.5rem`, `line-height: 1.2`, `letter-spacing: -.025em`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 66.24px`, `line-height: 76.176px`, `font-weight: 400`, `letter-spacing: -2.3184px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.75rem`, `line-height: 1.3`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-plex-mono: "IBM Plex Mono","IBM Plex Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 16px`, `line-height: 1.5`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-plex-mono: "IBM Plex Mono","IBM Plex Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,14 +115,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `vault-hyperiux-com` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `vault-hyperiux-com` stylesheet.
-- **Selector `.codeblock) *)`**: `transition: opacity .15s` extracted from `vault-hyperiux-com` stylesheet.
+- **Selector `.blog-tag`**: `transition: background-color .15s` extracted from `vault-hyperiux-com` stylesheet.
+- **Selector `.blog-share-btn`**: `transition: color .15s,border-color .15s` extracted from `vault-hyperiux-com` stylesheet.
+- **Selector `.hyperiux-clerk .cl-input`**: `transition: border-color .2s,background-color .2s` extracted from `vault-hyperiux-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.z-900>` and `<section.section-x>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `13140px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 
 ---
 
@@ -173,15 +172,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.z-900> — `vault-hyperiux-com`)**:
-   - Landmark `<nav class="z-900 top-0">` (`427x164px`) hosting `Hyperiux Vault - React & Next.js Int` navigation (`Docs D o c s Docs · Blog B l o g Blog`), DOM attributes (`data-sidebar="expanded"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.__className_644730 { font-family:aeonikPro,aeonikPro Fallback }`.
+   - Landmark `<nav class="z-900 top-0">` (`427x164px`) hosting `Hyperiux Vault - React & Next.js Int` navigation (`Docs D o c s Docs · Blog B l o g Blog`), DOM attributes (`data-sidebar="expanded"`, `data-site-header="true"`, `data-nav-logo="true"`, `data-sound-kind="primary"`), and stylesheet rule `.__className_644730 { font-family:aeonikPro,aeonikPro Fallback }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `The Interaction Layer Your Website`)**:
    - Landmark `<section class="relative z-10">` presenting display lead `The Interaction Layer Your Website Is Missing.` and copy excerpt *"Source-first scroll systems, cursor effects, text reveals, page t"* over `#111111` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.section-x> — `The Interaction Layer Your Website`)**:
-   - Landmark `<section class="section-x text-ink">` rendering section `The Interaction Layer Your Website Is Missing .` with copy *"Read Docs R e a d D o c s Read Docs"*, asset references (`homepage-hero.webp`, `45c5b69ac3104145.css`, `b68a34d2a9030372.css`, `ee41bfcc83e4e14b.css`), and grid rule `.__variable_644730 { --font-aeonik:"aeonikPro","aeonikPro Fallback" }`.
+   - Landmark `<section class="section-x text-ink">` rendering section `The Interaction Layer Your Website Is Missing .` with copy *"Read Docs R e a d D o c s Read Docs"*, asset references (`homepage-hero.webp`, `45c5b69ac3104145.css`, `b68a34d2a9030372.css`, `ee41bfcc83e4e14b.css`), and grid rule `.__className_617731 { font-family:avenirNext,avenirNext Fallback }`.
 4. **Interactive Detail & Feature Matrix (<article.flex> — `Read Docs R e a d D o c s Read Doc`)**:
-   - Landmark `<article class="flex flex-col">` framing `Read Docs R e a d D o c s Read Docs` and `Browse All Effects B r o w s e A l l E f f e c t` (*"Browse All Effects B r o w s e A l l E f f e c t s Browse All Eff"*) with `#161616` surface cards, `#ff5f00` accents, and `.__className_617731 { font-family:avenirNext,avenirNext Fallback }`.
+   - Landmark `<article class="flex flex-col">` framing `Read Docs R e a d D o c s Read Docs` and `Browse All Effects B r o w s e A l l E f f e c t` (*"Browse All Effects B r o w s e A l l E f f e c t s Browse All Eff"*) with `#161616` surface cards, `#ff5f00` accents, and `.__className_542b9b { font-family:IBM Plex Mono,IBM Plex Mono Fallback;font-style:normal }`.
 5. **Colophon & Global Directory Footer (<footer.z-200> — `https://vault.hyperiux.com`)**:
-   - Landmark `<footer class="z-200 overflow-x-clip">` anchoring `Hyperiux Vault - React & Next.js` footer links (`Docs D o c s Docs · Blog B l o g Blog`), copy *"Browse All Effects"*, and `#272727` structural dividers.
+   - Landmark `<footer class="z-200 overflow-x-clip">` anchoring `Hyperiux Vault - React & Next.js` footer links (`Docs D o c s Docs · Blog B l o g Blog`), copy *"Built on the tools your team already trusts"*, and `#272727` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The Interaction Layer Your Website Is Missing.` · sticky/fixed elements: `1`
 
@@ -201,7 +200,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#111111` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff5f00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `aeonikPro` for display copy (`The Interaction Layer Your Website I`) with `avenirNext` and `IBM Plex Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1310px` container bounds (`gap: 17.28px`, padding `64.8px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1310px` container bounds (`gap: 17.28px`, padding `64.8px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `vault-hyperiux-com` in your global stylesheet:
@@ -232,12 +231,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#161616` — grounded in `var(--dark-card)` in `:root`
 - **Interactive Accent / Highlight**: `#ff5f00` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#ff5f00` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#d2d2d2` — grounded in `var(--muted-on-dark)` in `:root`
 - **Structural Hairline Border**: `#272727` — grounded in `var(--blog-border-color)` in `:root`
 - **Variable Token (`--secondary`)**: `#d9d9d9` — grounded in `var(--secondary)` in `:root`
 - **Variable Token (`--primary-hover`)**: `#ff9253` — grounded in `var(--primary-hover)` in `:root`
 - **Variable Token (`--border`)**: `#bcbcbc` — grounded in `var(--border)` in `:root`
-- **Variable Token (`--muted-on-dark`)**: `#d2d2d2` — grounded in `var(--muted-on-dark)` in `:root`
 - **Variable Token (`--light-grey`)**: `#939393` — grounded in `var(--light-grey)` in `:root`
 - **Variable Token (`--light`)**: `#f4f4f4` — grounded in `var(--light)` in `:root`
 - **Variable Token (`--ink`)**: `#1d1d1d` — grounded in `var(--ink)` in `:root`
@@ -250,7 +248,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1310px`, `gap: 17.28px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `64.8px` horizontal padding
 - **Media Queries**: `@media (min-width:640px)`, `@media (max-width:960px)`, `@media (max-width:720px)`, `@media (max-width:767px)`
-- **Corner Radii**: `50%`, `9999px`, `.25rem`, `9px`
+- **Corner Radii**: `50%`, `9999px`, `0.25rem`, `9px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `aeonikPro`
@@ -258,50 +256,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 92.16px`, `line-height: 103.219px`, `font-weight: 400`, `letter-spacing: -3.2256px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-size: 2.5rem`, `line-height: 1.2`, `letter-spacing: -.025em`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 66.24px`, `line-height: 76.176px`, `font-weight: 400`, `letter-spacing: -2.3184px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.75rem`, `line-height: 1.3`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-plex-mono: "IBM Plex Mono","IBM Plex Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 16px`, `line-height: 1.5`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-plex-mono: "IBM Plex Mono","IBM Plex Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `vault-hyperiux-com` (`Hyperiux Vault - React & Next.js Interaction Effects.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.z-900> — `vault-hyperiux-com`)**:
-   - DOM & Selectors: Landmark `<nav class="z-900 top-0">` (`427x164px`) hosting `Hyperiux Vault - React & Next.js Int` navigation (`Docs D o c s Docs · Blog B l o g Blog`), DOM attributes (`data-sidebar="expanded"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.__className_644730 { font-family:aeonikPro,aeonikPro Fallback }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.z-900> — `vault-hyperiux-com`)` (`vault-hyperiux-com`) adapts across `@media (min-width:640px)`, `@media (max-width:960px)`, `@media (max-width:720px)`, `@media (max-width:767px)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Docs D o c s Docs · Blog B l o g Blog`.
+   - DOM & Selectors: Landmark `<nav class="z-900 top-0">` (`427x164px`) hosting `Hyperiux Vault - React & Next.js Int` navigation (`Docs D o c s Docs · Blog B l o g Blog`), DOM attributes (`data-sidebar="expanded"`, `data-site-header="true"`, `data-nav-logo="true"`, `data-sound-kind="primary"`), and stylesheet rule `.__className_644730 { font-family:aeonikPro,aeonikPro Fallback }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.z-900> — vault-hyperiux-com)** (`vault-hyperiux-com`) adapts across `@media (min-width:640px)`, `@media (max-width:960px)`, `@media (max-width:720px)`, `@media (max-width:767px)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Docs D o c s Docs · Blog B l o g Blog`.
 2. **Hero Stage & Focal Lead (<section.relative> — `The Interaction Layer Your Website`)**:
    - DOM & Selectors: Landmark `<section class="relative z-10">` presenting display lead `The Interaction Layer Your Website Is Missing.` and copy excerpt *"Source-first scroll systems, cursor effects, text reveals, page t"* over `#111111` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#111111` background with `#ffffff` headline `The Interaction Layer Your Website Is Missing.`.
 3. **Primary Showcase & Content Grid (<section.section-x> — `The Interaction Layer Your Website`)**:
-   - DOM & Selectors: Landmark `<section class="section-x text-ink">` rendering section `The Interaction Layer Your Website Is Missing .` with copy *"Read Docs R e a d D o c s Read Docs"*, asset references (`homepage-hero.webp`, `45c5b69ac3104145.css`, `b68a34d2a9030372.css`, `ee41bfcc83e4e14b.css`), and grid rule `.__variable_644730 { --font-aeonik:"aeonikPro","aeonikPro Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section-x> — `The Interaction Layer Your Website`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1310px`, `gap: 17.28px`) on desktop and Single-column vertical stack at `390px` viewport width with `64.8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section-x text-ink">` rendering section `The Interaction Layer Your Website Is Missing .` with copy *"Read Docs R e a d D o c s Read Docs"*, asset references (`homepage-hero.webp`, `45c5b69ac3104145.css`, `b68a34d2a9030372.css`, `ee41bfcc83e4e14b.css`), and grid rule `.__className_617731 { font-family:avenirNext,avenirNext Fallback }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section-x> — The Interaction Layer Your Website)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1310px`, `gap: 17.28px`) on desktop and Single-column vertical stack at `390px` viewport width with `64.8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.flex> — `Read Docs R e a d D o c s Read Doc`)**:
-   - DOM & Selectors: Landmark `<article class="flex flex-col">` framing `Read Docs R e a d D o c s Read Docs` and `Browse All Effects B r o w s e A l l E f f e c t` (*"Browse All Effects B r o w s e A l l E f f e c t s Browse All Eff"*) with `#161616` surface cards, `#ff5f00` accents, and `.__className_617731 { font-family:avenirNext,avenirNext Fallback }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.flex> — `Read Docs R e a d D o c s Read Doc`)` uses `50%`, `9999px`, `.25rem`, `9px` radii, `#ff5f00` highlights, and assets (homepage-hero.webp, 45c5b69ac3104145.css, b68a34d2a9030372.css).
+   - DOM & Selectors: Landmark `<article class="flex flex-col">` framing `Read Docs R e a d D o c s Read Docs` and `Browse All Effects B r o w s e A l l E f f e c t` (*"Browse All Effects B r o w s e A l l E f f e c t s Browse All Eff"*) with `#161616` surface cards, `#ff5f00` accents, and `.__className_542b9b { font-family:IBM Plex Mono,IBM Plex Mono Fallback;font-style:normal }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.flex> — Read Docs R e a d D o c s Read Doc)** uses `50%`, `9999px`, `0.25rem`, `9px` radii, `#ff5f00` highlights, and assets (homepage-hero.webp, 45c5b69ac3104145.css, b68a34d2a9030372.css).
 5. **Colophon & Global Directory Footer (<footer.z-200> — `https://vault.hyperiux.com`)**:
-   - DOM & Selectors: Landmark `<footer class="z-200 overflow-x-clip">` anchoring `Hyperiux Vault - React & Next.js` footer links (`Docs D o c s Docs · Blog B l o g Blog`), copy *"Browse All Effects"*, and `#272727` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.z-200> — `https://vault.hyperiux.com`)` aligns to `1310px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `64.8px` lateral canvas padding with `17.28px` grid gap and attributes (data-sidebar="expanded", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="z-200 overflow-x-clip">` anchoring `Hyperiux Vault - React & Next.js` footer links (`Docs D o c s Docs · Blog B l o g Blog`), copy *"Built on the tools your team already trusts"*, and `#272727` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.z-200> — https://vault.hyperiux.com)** aligns to `1310px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `64.8px` lateral canvas padding with `17.28px` grid gap and attributes (data-sidebar="expanded", data-site-header="true", data-nav-logo="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Source-first scroll systems, cursor effects, text reveals, page transitions, loade..."*
 - Copy Excerpt 2: *"Read Docs R e a d D o c s Read Docs"*
 - Copy Excerpt 3: *"Browse All Effects B r o w s e A l l E f f e c t s Browse All Effects"*
-- Copy Excerpt 4: *"Browse All Effects"*
+- Copy Excerpt 4: *"Built on the tools your team already trusts"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`vault-hyperiux-com`)**:
 - `.__className_644730 { font-family:aeonikPro,aeonikPro Fallback }`
-- `.__variable_644730 { --font-aeonik:"aeonikPro","aeonikPro Fallback" }`
 - `.__className_617731 { font-family:avenirNext,avenirNext Fallback }`
-- `.__variable_617731 { --font-avenir:"avenirNext","avenirNext Fallback" }`
 - `.__className_542b9b { font-family:IBM Plex Mono,IBM Plex Mono Fallback;font-style:normal }`
+- `.lenis.lenis-smooth iframe { pointer-events:none }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `vault-hyperiux-com` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `vault-hyperiux-com` stylesheet.
-- **Selector `.codeblock) *)`**: `transition: opacity .15s` extracted from `vault-hyperiux-com` stylesheet.
+- **Selector `.blog-tag`**: `transition: background-color .15s` extracted from `vault-hyperiux-com` stylesheet.
+- **Selector `.blog-share-btn`**: `transition: color .15s,border-color .15s` extracted from `vault-hyperiux-com` stylesheet.
+- **Selector `.hyperiux-clerk .cl-input`**: `transition: border-color .2s,background-color .2s` extracted from `vault-hyperiux-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.z-900>` and `<section.section-x>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13140px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: The Interaction Layer Your... (0%).
+- **Dynamic Hero Entry Choreography (`vault-hyperiux-com`)**: Orchestrate `<section.relative>` (`The Interaction Layer Your Websit...`, `92.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`vault-hyperiux-com`)**: Implement `native` progression up to `13140px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`vault-hyperiux-com`)**: The Interaction Layer Your... (0%).
+- **Hover & State Micro-Physics (`vault-hyperiux-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.section-x>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `vault-hyperiux-com`.

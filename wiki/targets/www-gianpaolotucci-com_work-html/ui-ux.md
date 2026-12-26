@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-gianpaolotucci-com_work-html"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -35,11 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f1e7` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0d0d0c` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fbf9f4` | `.tcard { background: #fbf9f4 }` |
 | **Interactive Accent / Highlight** | `#1f2bd6` | `var(--accent)` in `:root` |
-| **Secondary / Muted Copy** | `#ffffff` | `.cbar button { color: #ffffff }` |
-| **Structural Hairline Border** | `#d5d1c8` | `.pst::before { border: #d5d1c8 }` |
+| **Secondary / Muted Copy** | `#0d0d0c` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#d5d1c8` | `.tcard { border: #d5d1c8 }` |
 | **Variable Token (`--mute`)** | `#6f6b62` | `var(--mute)` in `:root` |
 | **Variable Token (`--faint`)** | `#beb9ac` | `var(--faint)` in `:root` |
 | **Variable Token (`--sheet`)** | `#f8f5ee` | `var(--sheet)` in `:root` |
@@ -70,13 +70,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.idx-head> — `www-gianpaolotucci-com_work-html`)**:
-   - Landmark `<header class="idx-head">` (`1376x150px`) hosting `Gianpaolo Tucci — Creative Director,` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="work"`, `data-go="index"`, `data-go="about"`, `data-go="contact"`), and stylesheet rule `body { height:100% }`.
-2. **Hero Stage & Focal Lead (<section.sr-only> — `Gianpaolo Tucci — Creative Directo`)**:
-   - Landmark `<section class="sr-only">` presenting display lead `Gianpaolo Tucci — Creative Director, Berlin` and copy excerpt *"Gianpaolo Tucci is a Berlin-based creative director and experienc"* over `#f5f1e7` canvas and `#0d0d0c` ink.
-3. **Primary Showcase & Content Grid (<section.boot> — `Selected work`)**:
-   - Landmark `<section class="boot">` rendering section `Selected work` with copy *"This is not a portfolio. This is a timeline of a shift."*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`.
-4. **Interactive Detail & Feature Matrix (<section.col> — `Versace Biggies`)**:
-   - Landmark `<section class="col">` framing `Versace Biggies` and `Moncler City of Genius` (*"Versace Biggies 2024 · Creative direction · Global campaign. One "*) with `#fbf9f4` surface cards, `#1f2bd6` accents, and `img { max-width:100% }`.
-5. **Colophon & Global Directory Footer (<footer.lcol> — `https://www.gianpaolotucci.com/work.html`)**:
-   - Landmark `<footer class="lcol">` anchoring `Gianpaolo Tucci — Creative Direc` footer links (`Overview · Index · Archive · About · Contact`), copy *"2024 · Creative direction · Global campaign. One campaign ac"*, and `#d5d1c8` structural dividers.
+1. **Brand Header & Navigation Bar (<nav.ui> — `www-gianpaolotucci-com_work-html`)**:
+   - Landmark `<nav class="ui tr-ui">` (`1376x150px`) hosting `Gianpaolo Tucci — Creative Director,` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="work"`, `data-go="index"`, `data-go="about"`, `data-go="contact"`), and stylesheet rule `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`.
+2. **Hero Stage & Focal Lead (<article.case> — `Gianpaolo Tucci — Creative Directo`)**:
+   - Landmark `<article class="case">` presenting display lead `Gianpaolo Tucci — Creative Director, Berlin` and copy excerpt *"Gianpaolo Tucci is a Berlin-based creative director and experienc"* over `#f5f1e7` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<article.case:nth(2)> — `Gianpaolo Tucci is a Berlin-based `)**:
+   - Landmark `<article class="case">` rendering section `Gianpaolo Tucci is a Berlin-based creative direc` with copy *"This site needs JavaScript for its interactive timeline. Contact:"*, asset references (`site.webmanifest`, `portrait.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `img { max-width:100% }`.
+4. **Interactive Detail & Feature Matrix (<article.case:nth(3)> — `This site needs JavaScript for its`)**:
+   - Landmark `<article class="case">` framing `This site needs JavaScript for its interactive t` and `I’m Gianpaolo Tucci, a creative director and exp` (*"I’m Gianpaolo Tucci, a creative director and experience design di"*) with `#fbf9f4` surface cards, `#1f2bd6` accents, and `.mono { font-family:var(--f-mono);font-size:11px;letter-spacing:.02em;text-trans... }`.
+5. **Colophon & Global Directory Footer (<footer.mono> — `https://www.gianpaolotucci.com/work.html`)**:
+   - Landmark `<footer class="mono">` anchoring `Gianpaolo Tucci — Creative Direc` footer links (`Overview · Index · Archive · About · Contact`), copy *"I was a principal designer at Nokia and HERE, shaping locati"*, and `#d5d1c8` structural dividers.

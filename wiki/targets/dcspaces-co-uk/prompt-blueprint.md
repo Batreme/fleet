@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dcspaces-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "dcspaces-co-uk"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#343631` ink, `#6c8f6c` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#000000` ink, `#6c8f6c` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: dcspaces-co-uk
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Chorley Builders · Extensions & Renovations · DC Carpentry** (`https://dcspaces.co.uk/`). Family-run builders in Chorley. House extensions, wall and chimney breast removals, kitchens and bespoke staircases across Lancashire. Fr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#343631` ink, `#6c8f6c` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#000000` ink, `#6c8f6c` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#343631` primary typography and `#6c8f6c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#6c8f6c` accents.
   - **Grounded Typographic Hierarchy**: Uses `Satoshi` across display (`Building & Renovation Specialists Ac`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.22,.61,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.22,.61,.36,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10193px` / doc `11093px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `14px` lateral canvas padding with `2px` grid gap.
-- **Border Radius Scale**: `999px`, `50%`, `8px`, `var(--r)`.
+- **Border Radius Scale**: `999px`, `16px`, `50%`, `8px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`).
@@ -60,7 +60,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4f1e9` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#343631` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f2f1ed` | `var(--cc-paper)` in `:root` |
 | **Interactive Accent / Highlight** | `#6c8f6c` | `var(--brand-2)` in `:root` |
 | **Secondary / Muted Copy** | `#767d86` | `var(--ink-3)` in `:root` |
@@ -119,9 +119,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.ck-bar`**: `transition: transform .28s ease` extracted from `dcspaces-co-uk` stylesheet.
 - **Selector `.ck-btn`**: `transition: background-color .25s, color .25s` extracted from `dcspaces-co-uk` stylesheet.
-- **Selector `.btn`**: `transition: background .25s var(--ease), color .25s var(--ease), border-co...` extracted from `dcspaces-co-uk` stylesheet.
+- **Selector `.btn__ico`**: `transition: background .25s var(--ease), transform .3s var(--ease)` extracted from `dcspaces-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.61,.36,1)`)**: Governs interactive state transitions across `<header.hdr>` and `<section.opening>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.opening>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11093px`, deepest scrollY reached `10193px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -143,7 +143,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Building & Renovation Specialists Across Chorley...            | │
-│ | Substrate: #f4f1e9 | Ink: #343631 | Accent: #6c8f6c                | │
+│ | Substrate: #f4f1e9 | Ink: #000000 | Accent: #6c8f6c                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.opening>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -180,11 +180,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 1. **Brand Header & Navigation Bar (<header.hdr> — `dcspaces-co-uk`)**:
    - Landmark `<header class="hdr">` (`1440x86px`) hosting `Chorley Builders · Extensions & Reno` navigation (`Home · About · All services · Extensions · Projects`), DOM attributes (`data-carousel`, `data-dir="prev"`, `data-dir="next"`, `data-dir="prev"`), and stylesheet rule `.dcc-hp { position: absolute !important; left: -9999px !important; width: 1px; hei... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Building & Renovation Specialists `)**:
-   - Landmark `<section class="hero is-ready">` presenting display lead `Building & Renovation Specialists Across Chorley...` and copy excerpt *"CRAFTING UNIQUE SPACES"* over `#f4f1e9` canvas and `#343631` ink.
+   - Landmark `<section class="hero is-ready">` presenting display lead `Building & Renovation Specialists Across Chorley...` and copy excerpt *"CRAFTING UNIQUE SPACES"* over `#f4f1e9` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.opening> — `Everything your house needs, from `)**:
-   - Landmark `<section class="opening">` rendering section `Everything your house needs, from one team` with copy *"Crafting unique spaces"*, asset references (`favicon.png`, `apple-touch-icon.png`, `satoshi-900.woff2`, `satoshi-400.woff2`), and grid rule `.dcc-msg--ok { background: e6ebe3; color: 2e432f; border: 1px solid rgba(52,76,58,.25); }`.
+   - Landmark `<section class="opening">` rendering section `Everything your house needs, from one team` with copy *"Crafting unique spaces"*, asset references (`satoshi-900.woff2`, `satoshi-400.woff2`, `site.css`, `dcc.css`), and grid rule `.dcc-msg--ok { background: e6ebe3; color: 2e432f; border: 1px solid rgba(52,76,58,.25); }`.
 4. **Interactive Detail & Feature Matrix (<section.section> — `Home Extensions`)**:
-   - Landmark `<section class="section">` framing `Home Extensions` and `Loft Conversions` (*"Whether you’re planning a home extension, full renovation, loft c"*) with `#f2f1ed` surface cards, `#6c8f6c` accents, and `.dcc-msg--err { background: f6e8e4; color: 7a2e1f; border: 1px solid rgba(122,46,31,.22); }`.
+   - Landmark `<section class="section">` framing `Home Extensions` and `Loft Conversions` (*"Whether you’re planning a home extension, full renovation, loft c"*) with `#f2f1ed` surface cards, `#6c8f6c` accents, and `.dcc-404 { min-height: clamp(420px, 60vh, 560px); background: 344c3a; }`.
 5. **Colophon & Global Directory Footer (<footer.ftr> — `https://dcspaces.co.uk/`)**:
    - Landmark `<footer class="ftr">` anchoring `Chorley Builders · Extensions & ` footer links (`Home · About · All services · Extensions · Projects`), copy *"As a family-run business, we combine skilled craftsmanship w"*, and `#e0ddd6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -212,13 +212,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `dcspaces-co-uk` (**Chorley Builders · Extensions & Renovations · DC Carpentry** — `https://dcspaces.co.uk/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#343631` ink, `#6c8f6c` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#000000` ink, `#6c8f6c` accent).
 - **Identity & Domain Context**: Family-run builders in Chorley. House extensions, wall and chimney breast removals, kitchens and bespoke staircases across Lancashire. Fr...
-- **Primary Substrate**: `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#343631`, **Accent / Highlight**: `#6c8f6c`.
+- **Primary Substrate**: `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#6c8f6c`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#343631` primary typography and `#6c8f6c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#6c8f6c` accents.
   - **Grounded Typographic Hierarchy**: Uses `Satoshi` across display (`Building & Renovation Specialists Ac`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.22,.61,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `14px`) with `cubic-bezier(.22,.61,.36,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `dcspaces-co-uk` in your global stylesheet:
@@ -246,7 +246,7 @@ Declare and consume these exact custom properties extracted from `dcspaces-co-uk
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f1e9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#343631` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f2f1ed` — grounded in `var(--cc-paper)` in `:root`
 - **Interactive Accent / Highlight**: `#6c8f6c` — grounded in `var(--brand-2)` in `:root`
 - **Secondary / Muted Copy**: `#767d86` — grounded in `var(--ink-3)` in `:root`
@@ -268,7 +268,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `14px` horizontal padding
 - **Media Queries**: `@media (max-width: 760px)`, `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1140px)`
-- **Corner Radii**: `999px`, `50%`, `8px`, `var(--r)`
+- **Corner Radii**: `999px`, `16px`, `50%`, `8px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Satoshi`
@@ -283,19 +283,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `dcspaces-co-uk` (`Chorley Builders · Extensions & Renovations · DC Carpentry`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hdr> — `dcspaces-co-uk`)**:
    - DOM & Selectors: Landmark `<header class="hdr">` (`1440x86px`) hosting `Chorley Builders · Extensions & Reno` navigation (`Home · About · All services · Extensions · Projects`), DOM attributes (`data-carousel`, `data-dir="prev"`, `data-dir="next"`, `data-dir="prev"`), and stylesheet rule `.dcc-hp { position: absolute !important; left: -9999px !important; width: 1px; hei... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hdr> — `dcspaces-co-uk`)` (`dcspaces-co-uk`) adapts across `@media (max-width: 760px)`, `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1140px)` with `cubic-bezier(.22,.61,.36,1)` transitions and links `Home · About · All services · Extensions · Projects`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hdr> — dcspaces-co-uk)** (`dcspaces-co-uk`) adapts across `@media (max-width: 760px)`, `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1140px)` with `cubic-bezier(.22,.61,.36,1)` transitions and links `Home · About · All services · Extensions · Projects`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Building & Renovation Specialists `)**:
-   - DOM & Selectors: Landmark `<section class="hero is-ready">` presenting display lead `Building & Renovation Specialists Across Chorley...` and copy excerpt *"CRAFTING UNIQUE SPACES"* over `#f4f1e9` canvas and `#343631` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f1e9` background with `#343631` headline `Building & Renovation Specialists Across Chorley...`.
+   - DOM & Selectors: Landmark `<section class="hero is-ready">` presenting display lead `Building & Renovation Specialists Across Chorley...` and copy excerpt *"CRAFTING UNIQUE SPACES"* over `#f4f1e9` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f1e9` background with `#000000` headline `Building & Renovation Specialists Across Chorley...`.
 3. **Primary Showcase & Content Grid (<section.opening> — `Everything your house needs, from `)**:
-   - DOM & Selectors: Landmark `<section class="opening">` rendering section `Everything your house needs, from one team` with copy *"Crafting unique spaces"*, asset references (`favicon.png`, `apple-touch-icon.png`, `satoshi-900.woff2`, `satoshi-400.woff2`), and grid rule `.dcc-msg--ok { background: e6ebe3; color: 2e432f; border: 1px solid rgba(52,76,58,.25); }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.opening> — `Everything your house needs, from `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="opening">` rendering section `Everything your house needs, from one team` with copy *"Crafting unique spaces"*, asset references (`satoshi-900.woff2`, `satoshi-400.woff2`, `site.css`, `dcc.css`), and grid rule `.dcc-msg--ok { background: e6ebe3; color: 2e432f; border: 1px solid rgba(52,76,58,.25); }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.opening> — Everything your house needs, from )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section> — `Home Extensions`)**:
-   - DOM & Selectors: Landmark `<section class="section">` framing `Home Extensions` and `Loft Conversions` (*"Whether you’re planning a home extension, full renovation, loft c"*) with `#f2f1ed` surface cards, `#6c8f6c` accents, and `.dcc-msg--err { background: f6e8e4; color: 7a2e1f; border: 1px solid rgba(122,46,31,.22); }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section> — `Home Extensions`)` uses `999px`, `50%`, `8px`, `var(--r)` radii, `#6c8f6c` highlights, and assets (favicon.png, apple-touch-icon.png, satoshi-900.woff2).
+   - DOM & Selectors: Landmark `<section class="section">` framing `Home Extensions` and `Loft Conversions` (*"Whether you’re planning a home extension, full renovation, loft c"*) with `#f2f1ed` surface cards, `#6c8f6c` accents, and `.dcc-404 { min-height: clamp(420px, 60vh, 560px); background: 344c3a; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section> — Home Extensions)** uses `999px`, `16px`, `50%`, `8px` radii, `#6c8f6c` highlights, and assets (satoshi-900.woff2, satoshi-400.woff2, site.css).
 5. **Colophon & Global Directory Footer (<footer.ftr> — `https://dcspaces.co.uk/`)**:
    - DOM & Selectors: Landmark `<footer class="ftr">` anchoring `Chorley Builders · Extensions & ` footer links (`Home · About · All services · Extensions · Projects`), copy *"As a family-run business, we combine skilled craftsmanship w"*, and `#e0ddd6` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.ftr> — `https://dcspaces.co.uk/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `14px` lateral canvas padding with `2px` grid gap and attributes (data-carousel, data-dir="prev", data-dir="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ftr> — https://dcspaces.co.uk/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `14px` lateral canvas padding with `2px` grid gap and attributes (data-carousel, data-dir="prev", data-dir="next").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CRAFTING UNIQUE SPACES"*
@@ -308,21 +308,22 @@ Scaffold `dcspaces-co-uk` (`Chorley Builders · Extensions & Renovations · DC C
 - **Extracted Stylesheet Rules (`dcspaces-co-uk`)**:
 - `.dcc-hp { position: absolute !important; left: -9999px !important; width: 1px; hei... }`
 - `.dcc-msg--ok { background: e6ebe3; color: 2e432f; border: 1px solid rgba(52,76,58,.25); }`
-- `.dcc-msg--err { background: f6e8e4; color: 7a2e1f; border: 1px solid rgba(122,46,31,.22); }`
 - `.dcc-404 { min-height: clamp(420px, 60vh, 560px); background: 344c3a; }`
-- `.dcc-404 .phero__cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }`
+- `.ck-bar.ck-in { transform: none; }`
+- `.ck-txt { flex: 1 1 30rem; max-width: 64ch; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.ck-bar`**: `transition: transform .28s ease` extracted from `dcspaces-co-uk` stylesheet.
 - **Selector `.ck-btn`**: `transition: background-color .25s, color .25s` extracted from `dcspaces-co-uk` stylesheet.
-- **Selector `.btn`**: `transition: background .25s var(--ease), color .25s var(--ease), border-co...` extracted from `dcspaces-co-uk` stylesheet.
+- **Selector `.btn__ico`**: `transition: background .25s var(--ease), transform .3s var(--ease)` extracted from `dcspaces-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.61,.36,1)`)**: Governs interactive state transitions across `<header.hdr>` and `<section.opening>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.opening>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11093px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Building & Renovation Speci... (0%) -> Everything your house needs... (8%) -> Structural Wall Removal (25%) -> Love where you live, but ru... (42%) -> Why Choose Us? (58%) -> Exceptional Craftsmanship &... (75%) -> Discover who we are, how we... (92%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Services`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, backgroundColor` with `0.25s, 0.25s, 0.25s, 0.25s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/our-services/extensions/` (detail, direct), `/about-us/` (about, direct), `/our-services/structural-wall-chimney-breast-removals/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`dcspaces-co-uk`)**: Orchestrate `<section.hero>` (`Building & Renovation Specialists...`, `73.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.61,.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`dcspaces-co-uk`)**: Implement `native` progression up to `11093px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`dcspaces-co-uk`)**: Building & Renovation Speci... (0%) -> Everything your house needs... (8%) -> Structural Wall Removal (25%) -> Love where you live, but ru... (42%) -> Why Choose Us? (58%) -> Exceptional Craftsmanship &... (75%) -> Discover who we are, how we... (92%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`dcspaces-co-uk`)**: Replicate interactive menu toggle (`Services`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`dcspaces-co-uk` · `primary_cta`)**: Animate `transform, backgroundColor` with `0.25s, 0.25s, 0.25s, 0.25s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`dcspaces-co-uk`)**: Scaffold internal routes `/our-services/extensions/` (detail, direct), `/about-us/` (about, direct), `/our-services/structural-wall-chimney-breast-removals/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `dcspaces-co-uk`.

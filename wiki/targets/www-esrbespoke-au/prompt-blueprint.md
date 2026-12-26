@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-esrbespoke-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-esrbespoke-au"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9ca3af`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-esrbespoke-au
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ESR** (`https://www.esrbespoke.au/`). Three decades of restoring excellence and reigniting the joy of the drive.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9ca3af`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9ca3af` accents.
-  - **Grounded Typographic Hierarchy**: Uses `__bodyFont_0f148b` across display (`Exceptional is our standard`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1376px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
+  - **Grounded Typographic Hierarchy**: Uses `bodyFont` across display (`Exceptional is our standard`) and body copy, paired with `SFMono-Regular` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1376px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -61,9 +61,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#2299dd` | `#nprogress .bar { background: #2299dd }` |
-| **Interactive Accent / Highlight** | `#9ca3af` | `textarea::placeholder { color: #9ca3af }` |
-| **Secondary / Muted Copy** | `#9ca3af` | `textarea::placeholder { color: #9ca3af }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#71767f` | contrast-calibrated muted step derived from `textarea::placeholder { color: #9ca3af }` |
 | **Structural Hairline Border** | `#e6e6e6` | `var(--border)` in `:root` (`rgba(0,0,0,0.1)`) |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -77,29 +77,29 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 | `--foreground` | `#fff` | Typography Ink Token |
 | `--background` | `#ffffff` | Canvas / Surface Token |
 | `--border` | `rgba(0,0,0,0.1)` | Elevation / Border Token |
-| `--tw-content` | `""` | Design System Custom Token |
-| `--tw-border-spacing-x` | `0` | Layout / Spatial Grid Token |
-| `--tw-border-spacing-y` | `0` | Layout / Spatial Grid Token |
-| `--tw-translate-x` | `0` | Design System Custom Token |
-| `--tw-translate-y` | `0` | Design System Custom Token |
-| `--tw-rotate` | `0` | Design System Custom Token |
 | `--www-esrbespoke-a-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--www-esrbespoke-a-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--www-esrbespoke-a-surface` | `#f2f2f2` | Surface Substrate (computed-derived) |
+| `--www-esrbespoke-a-accent` | `#000000` | Interactive Accent (computed-derived) |
+| `--www-esrbespoke-a-muted` | `#71767f` | Secondary Ink (computed-derived) |
+| `--www-esrbespoke-a-border` | `#e6e6e6` | Structural Border (computed-derived) |
+| `--www-esrbespoke-a-container` | `1376px` | Container Bound (computed-derived) |
+| `--www-esrbespoke-a-gap` | `16px` | Grid Gutter (computed-derived) |
 
 ---
 
 ## 4. Typographic Scale & Editorial Hierarchy
 
 ### Font Family Stacks
-- **Display Typography**: `__bodyFont_0f148b`.
-- **Primary Body Stack**: `__bodyFont_0f148b`.
+- **Display Typography**: `bodyFont`.
+- **Primary Body Stack**: `bodyFont`.
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`); rule `)h1` (`font-size: 2.375rem`, `line-height: 1.1`, `letter-spacing: -.01em`, `font-weight: 500`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`); rule `)h2` (`font-size: 1.375rem`, `line-height: 1.3`, `font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`; rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `www-esrbespoke-au` stylesheet.
-- **Selector `ansition-\[margin\2c transform\2c...`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `www-esrbespoke-au` stylesheet.
-- **Selector `.transition-colors`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `www-esrbespoke-au` stylesheet.
+- **Selector `<header.w-auto>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-esrbespoke-au`.
+- **Selector `<section.w-auto>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-esrbespoke-au`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.w-auto>` and `<section.items-end>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6870px`, deepest scrollY reached `5970px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -134,7 +133,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.w-auto> (w=1440px)                            | │
 │ | H1: Exceptional is our standard                                    | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #9ca3af                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.items-end>) max-w: 1376px                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +168,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.w-auto> — `www-esrbespoke-au`)**:
-   - Landmark `<header class="w-auto grid-layout">` (`1440x85px`) hosting `ESR` navigation (`Services · Partners · About · Contact · Careers`), DOM attributes (`data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`), and stylesheet rule `.keen-slider__slide { min-height:100%;overflow:hidden;position:relative;width:100% }`.
+   - Landmark `<header class="w-auto grid-layout">` (`1440x85px`) hosting `ESR` navigation (`Services · Partners · About · Contact · Careers`), DOM attributes (`data-svg-origin="0 0"`, `data-svg-origin="117.1760025024414 0"`, `data-svg-origin="234.35400390625 0"`, `data-svg-origin="0 0"`), and stylesheet rule `nprogress { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<section.w-auto> — `Exceptional is our standard`)**:
    - Landmark `<section class="w-auto grid-layout">` presenting display lead `Exceptional is our standard` and copy excerpt *"A u t o m o t i v e G r o u p since 1989"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.items-end> — `E x c e p t i o n a l i s o u r s `)**:
-   - Landmark `<section class="w-auto items-end">` rendering section `E x c e p t i o n a l i s o u r s t a n d a r d` with copy *"( 0 2 ) 9 7 3 5 1 1 1 1 e n q u i r i e s @ e s r b e s p o k e ."*, asset references (`apple-touch-icon.png`, `favicon-32x32.png`, `favicon-16x16.png`, `favicon.ico`), and grid rule `nprogress { pointer-events:none }`.
+   - Landmark `<section class="w-auto items-end">` rendering section `E x c e p t i o n a l i s o u r s t a n d a r d` with copy *"( 0 2 ) 9 7 3 5 1 1 1 1 e n q u i r i e s @ e s r b e s p o k e ."*, asset references (`site.webmanifest`, `8502d5c4d62e96aa-s.p.woff2`, `5ff020520c816464-s.p.woff2`, `e18653aa310c4642-s.p.woff2`), and grid rule `nprogress .spinner { display:block;position:fixed;z-index:1031;top:15px;right:15px }`.
 4. **Interactive Detail & Feature Matrix (<section.mb-8> — `ESR is recognised as an official P`)**:
-   - Landmark `<section class="w-auto mb-8">` framing `ESR is recognised as an official Porsche Certifie...` and `At ESR, we offer a complete end-to-end service ex...` (*"4 1 9 - 4 3 1 C a n t e r b u r y R o a d , C a m p s i e N S W 2"*) with `#2299dd` surface cards, `#9ca3af` accents, and `nprogress .bar { background:29d;position:fixed;z-index:1031;top:0;left:0;width:100%;heigh... }`.
+   - Landmark `<section class="w-auto mb-8">` framing `ESR is recognised as an official Porsche Certifie...` and `At ESR, we offer a complete end-to-end service ex...` (*"4 1 9 - 4 3 1 C a n t e r b u r y R o a d , C a m p s i e N S W 2"*) with `#f2f2f2` surface cards, `#000000` accents, and `.nprogress-custom-parent { overflow:hidden;position:relative }`.
 5. **Colophon & Global Directory Footer (<footer.clip> — `https://www.esrbespoke.au/`)**:
    - Landmark `<footer class="clip mono">` anchoring `ESR` footer links (`Services · Partners · About · Contact · Careers`), copy *"E S R B e s p o k e S t u d i o"*, and `#e6e6e6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,13 +202,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-esrbespoke-au` (**ESR** — `https://www.esrbespoke.au/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9ca3af`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`).
 - **Identity & Domain Context**: Three decades of restoring excellence and reigniting the joy of the drive.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#9ca3af`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9ca3af` accents.
-  - **Grounded Typographic Hierarchy**: Uses `__bodyFont_0f148b` across display (`Exceptional is our standard`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1376px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
+  - **Grounded Typographic Hierarchy**: Uses `bodyFont` across display (`Exceptional is our standard`) and body copy, paired with `SFMono-Regular` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1376px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-esrbespoke-au` in your global stylesheet:
@@ -224,23 +223,23 @@ Declare and consume these exact custom properties extracted from `www-esrbespoke
   --foreground: #fff; /* Typography Ink Token (www-esrbespoke-au) */
   --background: #ffffff; /* Canvas / Surface Token (www-esrbespoke-au) */
   --border: rgba(0,0,0,0.1); /* Elevation / Border Token (www-esrbespoke-au) */
-  --tw-content: ""; /* Design System Custom Token (www-esrbespoke-au) */
-  --tw-border-spacing-x: 0; /* Layout / Spatial Grid Token (www-esrbespoke-au) */
-  --tw-border-spacing-y: 0; /* Layout / Spatial Grid Token (www-esrbespoke-au) */
-  --tw-translate-x: 0; /* Design System Custom Token (www-esrbespoke-au) */
-  --tw-translate-y: 0; /* Design System Custom Token (www-esrbespoke-au) */
-  --tw-rotate: 0; /* Design System Custom Token (www-esrbespoke-au) */
   --www-esrbespoke-a-bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (www-esrbespoke-au) */
   --www-esrbespoke-a-ink: #000000; /* Primary Typography Ink (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-surface: #f2f2f2; /* Surface Substrate (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-accent: #000000; /* Interactive Accent (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-muted: #71767f; /* Secondary Ink (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-border: #e6e6e6; /* Structural Border (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-container: 1376px; /* Container Bound (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-gap: 16px; /* Grid Gutter (computed-derived) (www-esrbespoke-au) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#2299dd` — grounded in `#nprogress .bar { background: #2299dd }`
-- **Interactive Accent / Highlight**: `#9ca3af` — grounded in `textarea::placeholder { color: #9ca3af }`
-- **Secondary / Muted Copy**: `#9ca3af` — grounded in `textarea::placeholder { color: #9ca3af }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#71767f` — grounded in contrast-calibrated muted step derived from `textarea::placeholder { color: #9ca3af }`
 - **Structural Hairline Border**: `#e6e6e6` — grounded in `var(--border)` in `:root` (`rgba(0,0,0,0.1)`)
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -254,31 +253,31 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Corner Radii**: `2px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
-- **Display Font Stack**: `__bodyFont_0f148b`
-- **Body Font Stack**: `__bodyFont_0f148b`
+- **Display Font Stack**: `bodyFont`
+- **Body Font Stack**: `bodyFont`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`); rule `)h1` (`font-size: 2.375rem`, `line-height: 1.1`, `letter-spacing: -.01em`, `font-weight: 500`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`); rule `)h2` (`font-size: 1.375rem`, `line-height: 1.3`, `font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`; rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-esrbespoke-au` (`ESR`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.w-auto> — `www-esrbespoke-au`)**:
-   - DOM & Selectors: Landmark `<header class="w-auto grid-layout">` (`1440x85px`) hosting `ESR` navigation (`Services · Partners · About · Contact · Careers`), DOM attributes (`data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`), and stylesheet rule `.keen-slider__slide { min-height:100%;overflow:hidden;position:relative;width:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.w-auto> — `www-esrbespoke-au`)` (`www-esrbespoke-au`) adapts across `@media (min-width:1024px)`, `@media (max-width:1023px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Services · Partners · About · Contact · Careers`.
+   - DOM & Selectors: Landmark `<header class="w-auto grid-layout">` (`1440x85px`) hosting `ESR` navigation (`Services · Partners · About · Contact · Careers`), DOM attributes (`data-svg-origin="0 0"`, `data-svg-origin="117.1760025024414 0"`, `data-svg-origin="234.35400390625 0"`, `data-svg-origin="0 0"`), and stylesheet rule `nprogress { pointer-events:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.w-auto> — www-esrbespoke-au)** (`www-esrbespoke-au`) adapts across `@media (min-width:1024px)`, `@media (max-width:1023px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Services · Partners · About · Contact · Careers`.
 2. **Hero Stage & Focal Lead (<section.w-auto> — `Exceptional is our standard`)**:
    - DOM & Selectors: Landmark `<section class="w-auto grid-layout">` presenting display lead `Exceptional is our standard` and copy excerpt *"A u t o m o t i v e G r o u p since 1989"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Exceptional is our standard`.
 3. **Primary Showcase & Content Grid (<section.items-end> — `E x c e p t i o n a l i s o u r s `)**:
-   - DOM & Selectors: Landmark `<section class="w-auto items-end">` rendering section `E x c e p t i o n a l i s o u r s t a n d a r d` with copy *"( 0 2 ) 9 7 3 5 1 1 1 1 e n q u i r i e s @ e s r b e s p o k e ."*, asset references (`apple-touch-icon.png`, `favicon-32x32.png`, `favicon-16x16.png`, `favicon.ico`), and grid rule `nprogress { pointer-events:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.items-end> — `E x c e p t i o n a l i s o u r s `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="w-auto items-end">` rendering section `E x c e p t i o n a l i s o u r s t a n d a r d` with copy *"( 0 2 ) 9 7 3 5 1 1 1 1 e n q u i r i e s @ e s r b e s p o k e ."*, asset references (`site.webmanifest`, `8502d5c4d62e96aa-s.p.woff2`, `5ff020520c816464-s.p.woff2`, `e18653aa310c4642-s.p.woff2`), and grid rule `nprogress .spinner { display:block;position:fixed;z-index:1031;top:15px;right:15px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.items-end> — E x c e p t i o n a l i s o u r s )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.mb-8> — `ESR is recognised as an official P`)**:
-   - DOM & Selectors: Landmark `<section class="w-auto mb-8">` framing `ESR is recognised as an official Porsche Certifie...` and `At ESR, we offer a complete end-to-end service ex...` (*"4 1 9 - 4 3 1 C a n t e r b u r y R o a d , C a m p s i e N S W 2"*) with `#2299dd` surface cards, `#9ca3af` accents, and `nprogress .bar { background:29d;position:fixed;z-index:1031;top:0;left:0;width:100%;heigh... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.mb-8> — `ESR is recognised as an official P`)` uses `2px`, `50%` radii, `#9ca3af` highlights, and assets (apple-touch-icon.png, favicon-32x32.png, favicon-16x16.png).
+   - DOM & Selectors: Landmark `<section class="w-auto mb-8">` framing `ESR is recognised as an official Porsche Certifie...` and `At ESR, we offer a complete end-to-end service ex...` (*"4 1 9 - 4 3 1 C a n t e r b u r y R o a d , C a m p s i e N S W 2"*) with `#f2f2f2` surface cards, `#000000` accents, and `.nprogress-custom-parent { overflow:hidden;position:relative }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.mb-8> — ESR is recognised as an official P)** uses `2px`, `50%` radii, `#000000` highlights, and assets (site.webmanifest, 8502d5c4d62e96aa-s.p.woff2, 5ff020520c816464-s.p.woff2).
 5. **Colophon & Global Directory Footer (<footer.clip> — `https://www.esrbespoke.au/`)**:
    - DOM & Selectors: Landmark `<footer class="clip mono">` anchoring `ESR` footer links (`Services · Partners · About · Contact · Careers`), copy *"E S R B e s p o k e S t u d i o"*, and `#e6e6e6` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.clip> — `https://www.esrbespoke.au/`)` aligns to `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `16px` grid gap and attributes (data-next-font="size-adjust", data-next-font="size-adjust", data-next-font="size-adjust").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.clip> — https://www.esrbespoke.au/)** aligns to `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `16px` grid gap and attributes (data-svg-origin="0 0", data-svg-origin="117.1760025024414 0", data-svg-origin="234.35400390625 0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A u t o m o t i v e G r o u p since 1989"*
@@ -289,22 +288,23 @@ Scaffold `www-esrbespoke-au` (`ESR`) with these exact structural regions, extrac
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`www-esrbespoke-au`)**:
-- `.keen-slider__slide { min-height:100%;overflow:hidden;position:relative;width:100% }`
 - `nprogress { pointer-events:none }`
-- `nprogress .bar { background:29d;position:fixed;z-index:1031;top:0;left:0;width:100%;heigh... }`
 - `nprogress .spinner { display:block;position:fixed;z-index:1031;top:15px;right:15px }`
 - `.nprogress-custom-parent { overflow:hidden;position:relative }`
+- `body { margin:0;line-height:inherit }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `www-esrbespoke-au` stylesheet.
-- **Selector `ansition-\[margin\2c transform\2c...`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `www-esrbespoke-au` stylesheet.
-- **Selector `.transition-colors`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `www-esrbespoke-au` stylesheet.
+- **Selector `<header.w-auto>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-esrbespoke-au`.
+- **Selector `<section.w-auto>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-esrbespoke-au`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.w-auto>` and `<section.items-end>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6870px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Exceptional is our standard (0%) -> ESR is recognised as an off... (14%) -> Section @ 28% (28%) -> Section @ 43% (43%) -> At ESR, we offer a complete... (71%) -> Section @ 85% (85%) -> Footer (100%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/services` (listing, direct), `/about` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-esrbespoke-au`)**: Orchestrate `<section.w-auto>` (`Exceptional is our standard`, `62.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-esrbespoke-au`)**: Implement `native` progression up to `6870px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-esrbespoke-au`)**: Exceptional is our standard (0%) -> ESR is recognised as an off... (14%) -> Section @ 28% (28%) -> Section @ 43% (43%) -> At ESR, we offer a complete... (71%) -> Section @ 85% (85%) -> Footer (100%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-esrbespoke-au`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-esrbespoke-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.w-auto>` and `<section.items-end>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-esrbespoke-au`)**: Scaffold internal routes `/services` (listing, direct), `/about` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-esrbespoke-au`.

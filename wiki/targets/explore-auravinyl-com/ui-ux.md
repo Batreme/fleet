@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: explore-auravinyl-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -38,14 +38,14 @@ http_status: 200
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0a0a0a` | `var(--bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#e3fc02` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#808080` | `var(--text-3)` in `:root` |
+| **Secondary / Muted Copy** | `#a3a3a3` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#262626` | `var(--line)` in `:root` |
 | **Variable Token (`--bg-sunken`)** | `#050505` | `var(--bg-sunken)` in `:root` |
 | **Variable Token (`--raised`)** | `#1e1e1e` | `var(--raised)` in `:root` |
 | **Variable Token (`--line-steel`)** | `#404040` | `var(--line-steel)` in `:root` |
 | **Variable Token (`--line-strong`)** | `#6b6b6b` | `var(--line-strong)` in `:root` |
 | **Variable Token (`--text`)** | `#f5f5f5` | `var(--text)` in `:root` |
-| **Variable Token (`--text-2`)** | `#a3a3a3` | `var(--text-2)` in `:root` |
+| **Variable Token (`--text-3`)** | `#808080` | `var(--text-3)` in `:root` |
 | **Variable Token (`--signal-hover`)** | `#efff5c` | `var(--signal-hover)` in `:root` |
 | **Variable Token (`--danger`)** | `#ff5a4f` | `var(--danger)` in `:root` |
 
@@ -79,8 +79,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.mbar> — `Arctic Fire`)**:
    - Landmark `<section class="mbar">` presenting display lead `Arctic Fire` and copy excerpt *"No colors match. Clear the hue or collection, or try another word"* over `#161616` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.card> — `No colors match. Clear the hue or `)**:
-   - Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`favicon.svg`, `180.png`, `152.png`, `167.png`), and grid rule `.FormDialog { padding:10px }`.
+   - Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`180.png`, `152.png`, `167.png`, `manifest.json`), and grid rule `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
 4. **Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)**:
-   - Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
-5. **Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)**:
-   - Landmark `<footer class="shell">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
+   - Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog.on .panel { transform:none }`.
+5. **Colophon & Global Directory Footer (<footer.intro> — `https://explore.auravinyl.com`)**:
+   - Landmark `<footer class="intro">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.

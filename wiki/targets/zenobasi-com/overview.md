@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: zenobasi-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://zenobasi.com"
 final_url: "https://zenobasi.com/"
 status: analyzed

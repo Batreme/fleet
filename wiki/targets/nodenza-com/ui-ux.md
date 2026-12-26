@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: nodenza-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `nodenza-com` (**Home · Nodenza**)
 - **Production URL**: [https://nodenza.com/](https://nodenza.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×3312px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#ffffff` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#32373c` accent)
 - **Summary**: Nosenza invests globally in early-stage biotech, medtech, and healthcare companies advancing life sciences and improving patient outcomes.
 - **Total Clean CSS Variables Extracted**: `30` (curated live-grounded set below)
 
@@ -37,9 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#e6efff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#32373c` | `.wp-block-button__link { background-color: #32373c }` |
 | **Secondary / Muted Copy** | `#32006f` | live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#00a0d2` | `.wpcf7 form .wpcf7-response-output { border: #00a0d2 }` |
+| **Structural Hairline Border** | `#ffffff` | `.has-white-border-color { border-color: #ffffff }` |
 | **Variable Token (`--c5`)** | `#ee0000` | `var(--c5)` in `:root` |
 | **Variable Token (`--c7`)** | `#bfbfbf` | `var(--c7)` in `:root` |
 | **Variable Token (`--c8`)** | `#5e5e5e` | `var(--c8)` in `:root` |
@@ -70,12 +70,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.hide-scrollbar> — `nodenza-com`)**:
-   - Landmark `<header class="hide-scrollbar">` (`1440px`) hosting `Home · Nodenza` navigation (`Home · Our Team · Portfolio · News · Webinars`), DOM attributes (`data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`, `data-acsb-force-visible="true"`, `data-acsb`), and stylesheet rule `html { font-size: 0.0625vw; background-color: var(--c3); }`.
+   - Landmark `<header class="hide-scrollbar">` (`1440px`) hosting `Home · Nodenza` navigation (`Home · Our Team · Portfolio · News · Webinars`), DOM attributes (`data-acsb`, `data-popup="#popup-nav"`, `data-acsb-custom-trigger="true"`, `data-yt-container`), and stylesheet rule `html { font-size: 0.0625vw; background-color: var(--c3); }`.
 2. **Hero Stage & Focal Lead (<section.hero-snap__slide> — `Experience the explosive power of `)**:
    - Landmark `<section class="hero-snap__slide">` presenting display lead `Experience the explosive power of when science me...` and copy excerpt *"Enabling disruptive life sciences technology."* over `#e6efff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hero-snap__slide:nth(2)> — `Enabling disruptive life sciences `)**:
-   - Landmark `<section class="hero-snap__slide">` rendering section `Enabling disruptive life sciences technology.` with copy *"Press Option+1 for screen-reader mode, Option+0 to cancel"*, asset references (`embed`, `styles.css`, `style.css`, `main.css`), and grid rule `body { overflow-x: hidden; }`.
-4. **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Press Option+1 for screen-reader m`)**:
-   - Landmark `<section class="hero-snap__slide">` framing `Press Option+1 for screen-reader mode, Option+0 ` and `Established by a team of experienced life scienc` (*"Established by a team of experienced life sciences entrepreneurs,"*) with `#ffffff` surface cards, `#ffffff` accents, and `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`.
-5. **Colophon & Global Directory Footer (<footer.acsb-sr-alert> — `https://nodenza.com/`)**:
-   - Landmark `<footer class="acsb-sr-alert">` anchoring `Home · Nodenza` footer links (`Home · Our Team · Portfolio · News · Webinars`), copy *"We leverage our team’s 100+ years experience in the creation"*, and `#00a0d2` structural dividers.
+   - Landmark `<section class="hero-snap__slide">` rendering section `Enabling disruptive life sciences technology.` with copy *"Established by a team of experienced life sciences entrepreneurs,"*, asset references (`embed`, `styles.css`, `style.css`, `main.css`), and grid rule `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`.
+4. **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Established by a team of experienc`)**:
+   - Landmark `<section class="hero-snap__slide">` framing `Established by a team of experienced life scienc` and `We leverage our team’s 100+ years experience in ` (*"We leverage our team’s 100+ years experience in the creation & de"*) with `#ffffff` surface cards, `#32373c` accents, and `.loading { pointer-events: none; }`.
+5. **Colophon & Global Directory Footer (<footer.preloader> — `https://nodenza.com/`)**:
+   - Landmark `<footer class="preloader">` anchoring `Home · Nodenza` footer links (`Home · Our Team · Portfolio · News · Webinars`), copy *"I’m an Investor - Seeking Life Sciences opportunities to del"*, and `#ffffff` structural dividers.

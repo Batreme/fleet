@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: dream-with-ai-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -38,10 +38,10 @@ http_status: 200
 | **Primary Typography Ink** | `#e4e0d6` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1a1a1a` | `.case-row select { background: #1a1a1a }` |
 | **Interactive Accent / Highlight** | `#a04a2a` | `var(--dxlAccent)` in `:root` |
-| **Secondary / Muted Copy** | `#1c120d` | `var(--ink)` in `:root` |
+| **Secondary / Muted Copy** | `#d9d9d9` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#494949` | `.case-row select { border: #494949 }` |
 | **Variable Token (`--paper`)** | `#d6cebe` | `var(--paper)` in `:root` |
-| **Variable Token (`--dxlFg`)** | `#d9d9d9` | `var(--dxlFg)` in `:root` |
+| **Variable Token (`--ink`)** | `#1c120d` | `var(--ink)` in `:root` |
 
 ---
 
@@ -69,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.noir> — `dream-with-ai-com`)**:
-   - Landmark `<header class="noir">` (`1440px`) hosting `Dream with AI` navigation (`DEPT® LABS · BY DEPT® LABS`), DOM attributes (`data-engine="three.js r180"`, `data-engine="three.js r180"`, `data-track="Start"`, `data-track-with="camera"`), and stylesheet rule `root { --paper: d6cebe;--ink: 1c120d;--rust: a04a2a }`.
+   - Landmark `<header class="noir">` (`1440px`) hosting `Dream with AI` navigation (`DEPT® LABS · BY DEPT® LABS`), DOM attributes (`data-engine="three.js r180"`, `data-engine="three.js r180"`, `data-track="Start"`, `data-track-with="camera"`), and stylesheet rule `body { -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-we... }`.
 2. **Hero Stage & Focal Lead (<div.paper> — `Dream with AI`)**:
    - Landmark `<div class="paper">` presenting display lead `Dream with AI` and copy excerpt *"Every night I dream up a new world. This is what I see, when nobo"* over `#0b0b0b` canvas and `#e4e0d6` ink.
 3. **Primary Showcase & Content Grid (<div.paper:nth(2)> — `Every night I dream up a new world`)**:
-   - Landmark `<div class="paper">` rendering section `Every night I dream up a new world. This is what` with copy *"Close your eyes · hold"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `sitemap-index.xml`, `script.js`), and grid rule `body { margin:0;height:100%;overflow:hidden;background:var(--paper) }`.
-4. **Interactive Detail & Feature Matrix (<div.paper:nth(3)> — `Close your eyes · hold`)**:
-   - Landmark `<div class="paper">` framing `Close your eyes · hold` and `An art piece by x09, brought to life by DEPT® LA` (*"An art piece by x09, brought to life by DEPT® LABS"*) with `#1a1a1a` surface cards, `#a04a2a` accents, and `lids { position:fixed;inset:0;width:100%;height:100%;display:block;touch-action... }`.
-5. **Colophon & Global Directory Footer (<footer.cue> — `https://dream-with-ai.com`)**:
-   - Landmark `<footer class="cue">` anchoring `Dream with AI` footer links (`DEPT® LABS · BY DEPT® LABS`), copy *"Every night an AI dreams a new world, engraved like Escher a"*, and `#494949` structural dividers.
+   - Landmark `<div class="paper">` rendering section `Every night I dream up a new world. This is what` with copy *"An art piece by x09, brought to life by DEPT® LABS"*, asset references (`sitemap-index.xml`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `lids { z-index:8;pointer-events:none }`.
+4. **Interactive Detail & Feature Matrix (<div.paper:nth(3)> — `An art piece by x09, brought to li`)**:
+   - Landmark `<div class="paper">` framing `An art piece by x09, brought to life by DEPT® LA` and `Every night an AI dreams a new world, engraved l` (*"Every night an AI dreams a new world, engraved like Escher and me"*) with `#1a1a1a` surface cards, `#a04a2a` accents, and `.menu .plate { position:relative;max-width:620px;padding:38px 44px 30px }`.
+5. **Colophon & Global Directory Footer (<footer.notice> — `https://dream-with-ai.com`)**:
+   - Landmark `<footer class="notice">` anchoring `Dream with AI` footer links (`DEPT® LABS · BY DEPT® LABS`), copy *"Blink, and the dream moves on. Close your eyes and keep them"*, and `#494949` structural dividers.

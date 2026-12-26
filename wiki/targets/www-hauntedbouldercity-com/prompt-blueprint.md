@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-hauntedbouldercity-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-hauntedbouldercity-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Boulder City Ghost & UFO Walking Tour · Haunted Boulder City** (`https://www.hauntedbouldercity.com/`). Meet the stranger side of Boulder City. Discover local ghost stories, desert mysteries and UFO folklore on a one-hour walking tour with B...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas, `#e7e9d8` ink, `#b9cbb7` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#090f0e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#e7e9d8` primary typography and `#b9cbb7` accents.
@@ -100,7 +100,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 29.44px`, `font-weight: 400`); CSS variables `--display: Display,Impact,'Arial Narrow',sans-serif`; rule `h1` (`line-height: .92`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 125.28px`, `line-height: 127.786px`, `font-weight: 400`, `letter-spacing: -1.2528px`); rule `h2` (`font-size: clamp(58px,8.7vw,162px)`, `line-height: 1.02`, `letter-spacing: -.01em`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 18px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)p` (`font-size: clamp(16px,1.35vw,20px)`, `line-height: 1.65`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 
 ---
@@ -145,7 +145,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.stories-scroll>) — THE PAST DOESN’T STAY   | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.skip-link>  ) | https://www.hauntedbouldercity.com/  │
+│ [ FOOTER (<footer.brand>      ) | https://www.hauntedbouldercity.com/  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -165,21 +165,21 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.stories-scroll>) — 1-Col (THE PAST DOESN’T S) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.skip-link>  ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.brand>      ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-hauntedbouldercity-com`)**:
-   - Landmark `<header class="site-header">` (`1425x110px`) hosting `Boulder City Ghost & UFO Walking Tou` navigation (`Get tickets · Directions`), DOM attributes (`data-src="/assets/ufo-night.mp4"`, `data-src-small="/assets/ufo-night-960..."`, `data-story="0"`, `data-story="1"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:88px }`.
+   - Landmark `<header class="site-header">` (`1425x110px`) hosting `Boulder City Ghost & UFO Walking Tou` navigation (`Get tickets · Directions`), DOM attributes (`data-story="0"`, `data-story="1"`, `data-story="2"`, `data-topic="dam"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:88px }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `HAUNTED BOULDER CITY`)**:
    - Landmark `<section class="hero">` presenting display lead `HAUNTED BOULDER CITY` and copy excerpt *"A one-hour guided walking tour through Boulder City’s ghost stori"* over `#090f0e` canvas and `#e7e9d8` ink.
 3. **Primary Showcase & Content Grid (<section.intro> — `NICE LITTLE TOWN. STRANGE LITTLE S`)**:
-   - Landmark `<section class="intro section-pad">` rendering section `NICE LITTLE TOWN. STRANGE LITTLE SECRETS.` with copy *"Starting at Beer Zombies."*, asset references (`fog.webp`, `manticore.woff2`, `display.ttf`, `favicon-32.png`), and grid rule `selection { background:var(--accent);color:var(--ink) }`.
+   - Landmark `<section class="intro section-pad">` rendering section `NICE LITTLE TOWN. STRANGE LITTLE SECRETS.` with copy *"Starting at Beer Zombies."*, asset references (`fog.webp`, `manticore.woff2`, `display.ttf`, `styles.css`), and grid rule `button { font:inherit;cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<section.stories-scroll> — `NOT EVERY LOCAL IS LIVING.`)**:
-   - Landmark `<section class="stories-scroll">` framing `NOT EVERY LOCAL IS LIVING.` and `THE PAST DOESN’T STAY BURIED.` (*"Quiet streets. Restless spirits."*) with `#192a23` surface cards, `#b9cbb7` accents, and `button { font:inherit;cursor:pointer }`.
-5. **Colophon & Global Directory Footer (<footer.skip-link> — `https://www.hauntedbouldercity.com/`)**:
-   - Landmark `<footer class="skip-link">` anchoring `Boulder City Ghost & UFO Walking` footer links (`Get tickets · Directions`), copy *"Keep an eye on the sky."*, and `#35463d` structural dividers.
+   - Landmark `<section class="stories-scroll">` framing `NOT EVERY LOCAL IS LIVING.` and `THE PAST DOESN’T STAY BURIED.` (*"01 / Welcome to the weird"*) with `#192a23` surface cards, `#b9cbb7` accents, and `.zombies a:focus-visible { outline-color:var(--ink) }`.
+5. **Colophon & Global Directory Footer (<footer.brand> — `https://www.hauntedbouldercity.com/`)**:
+   - Landmark `<footer class="brand">` anchoring `Boulder City Ghost & UFO Walking` footer links (`Get tickets · Directions`), copy *"Just 30 minutes from Las Vegas"*, and `#35463d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `HAUNTED BOULDER CITY` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `7%`): Active landmark `NICE LITTLE TOWN. STRANGE LITTLE SECRETS.` · sticky/fixed elements: `1`
@@ -258,41 +258,41 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SpaceMono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 29.44px`, `font-weight: 400`); CSS variables `--display: Display,Impact,'Arial Narrow',sans-serif`; rule `h1` (`line-height: .92`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 125.28px`, `line-height: 127.786px`, `font-weight: 400`, `letter-spacing: -1.2528px`); rule `h2` (`font-size: clamp(58px,8.7vw,162px)`, `line-height: 1.02`, `letter-spacing: -.01em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 18px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)p` (`font-size: clamp(16px,1.35vw,20px)`, `line-height: 1.65`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-hauntedbouldercity-com` (`Boulder City Ghost & UFO Walking Tour · Haunted Boulder City`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-hauntedbouldercity-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1425x110px`) hosting `Boulder City Ghost & UFO Walking Tou` navigation (`Get tickets · Directions`), DOM attributes (`data-src="/assets/ufo-night.mp4"`, `data-src-small="/assets/ufo-night-960..."`, `data-story="0"`, `data-story="1"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:88px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `www-hauntedbouldercity-com`)` (`www-hauntedbouldercity-com`) adapts across `@media (min-width:1800px)`, `@media (max-width:1100px)`, `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.2,.75,.25,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `Get tickets · Directions`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1425x110px`) hosting `Boulder City Ghost & UFO Walking Tou` navigation (`Get tickets · Directions`), DOM attributes (`data-story="0"`, `data-story="1"`, `data-story="2"`, `data-topic="dam"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:88px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — www-hauntedbouldercity-com)** (`www-hauntedbouldercity-com`) adapts across `@media (min-width:1800px)`, `@media (max-width:1100px)`, `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.2,.75,.25,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `Get tickets · Directions`.
 2. **Hero Stage & Focal Lead (<section.hero> — `HAUNTED BOULDER CITY`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `HAUNTED BOULDER CITY` and copy excerpt *"A one-hour guided walking tour through Boulder City’s ghost stori"* over `#090f0e` canvas and `#e7e9d8` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#090f0e` background with `#e7e9d8` headline `HAUNTED BOULDER CITY`.
 3. **Primary Showcase & Content Grid (<section.intro> — `NICE LITTLE TOWN. STRANGE LITTLE S`)**:
-   - DOM & Selectors: Landmark `<section class="intro section-pad">` rendering section `NICE LITTLE TOWN. STRANGE LITTLE SECRETS.` with copy *"Starting at Beer Zombies."*, asset references (`fog.webp`, `manticore.woff2`, `display.ttf`, `favicon-32.png`), and grid rule `selection { background:var(--accent);color:var(--ink) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.intro> — `NICE LITTLE TOWN. STRANGE LITTLE S`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1100px`, `gap: 25px`) on desktop and Single-column vertical stack at `390px` viewport width with `66.24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="intro section-pad">` rendering section `NICE LITTLE TOWN. STRANGE LITTLE SECRETS.` with copy *"Starting at Beer Zombies."*, asset references (`fog.webp`, `manticore.woff2`, `display.ttf`, `styles.css`), and grid rule `button { font:inherit;cursor:pointer }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.intro> — NICE LITTLE TOWN. STRANGE LITTLE S)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1100px`, `gap: 25px`) on desktop and Single-column vertical stack at `390px` viewport width with `66.24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.stories-scroll> — `NOT EVERY LOCAL IS LIVING.`)**:
-   - DOM & Selectors: Landmark `<section class="stories-scroll">` framing `NOT EVERY LOCAL IS LIVING.` and `THE PAST DOESN’T STAY BURIED.` (*"Quiet streets. Restless spirits."*) with `#192a23` surface cards, `#b9cbb7` accents, and `button { font:inherit;cursor:pointer }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.stories-scroll> — `NOT EVERY LOCAL IS LIVING.`)` uses `50%` radii, `#b9cbb7` highlights, and assets (fog.webp, manticore.woff2, display.ttf).
-5. **Colophon & Global Directory Footer (<footer.skip-link> — `https://www.hauntedbouldercity.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="skip-link">` anchoring `Boulder City Ghost & UFO Walking` footer links (`Get tickets · Directions`), copy *"Keep an eye on the sky."*, and `#35463d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.skip-link> — `https://www.hauntedbouldercity.com/`)` aligns to `1100px` (non-`@media` desktop container stylesheet rule) with `66.24px` lateral canvas padding with `25px` grid gap and attributes (data-src="/assets/ufo-night.mp4", data-src-small="/assets/ufo-night-960...", data-story="0").
+   - DOM & Selectors: Landmark `<section class="stories-scroll">` framing `NOT EVERY LOCAL IS LIVING.` and `THE PAST DOESN’T STAY BURIED.` (*"01 / Welcome to the weird"*) with `#192a23` surface cards, `#b9cbb7` accents, and `.zombies a:focus-visible { outline-color:var(--ink) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.stories-scroll> — NOT EVERY LOCAL IS LIVING.)** uses `50%` radii, `#b9cbb7` highlights, and assets (fog.webp, manticore.woff2, display.ttf).
+5. **Colophon & Global Directory Footer (<footer.brand> — `https://www.hauntedbouldercity.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="brand">` anchoring `Boulder City Ghost & UFO Walking` footer links (`Get tickets · Directions`), copy *"Just 30 minutes from Las Vegas"*, and `#35463d` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.brand> — https://www.hauntedbouldercity.com/)** aligns to `1100px` (non-`@media` desktop container stylesheet rule) with `66.24px` lateral canvas padding with `25px` grid gap and attributes (data-story="0", data-story="1", data-story="2").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A one-hour guided walking tour through Boulder City’s ghost stories, unusual histo..."*
 - Copy Excerpt 2: *"Starting at Beer Zombies."*
-- Copy Excerpt 3: *"Quiet streets. Restless spirits."*
-- Copy Excerpt 4: *"Keep an eye on the sky."*
+- Copy Excerpt 3: *"01 / Welcome to the weird"*
+- Copy Excerpt 4: *"Just 30 minutes from Las Vegas"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.75,.25,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.8,.2,1)`
 - **Extracted Stylesheet Rules (`www-hauntedbouldercity-com`)**:
 - `html { scroll-behavior:smooth;scroll-padding-top:88px }`
-- `selection { background:var(--accent);color:var(--ink) }`
 - `button { font:inherit;cursor:pointer }`
-- `summary { -webkit-tap-highlight-color:transparent }`
-- `summary:focus-visible { outline:2px solid var(--accent);outline-offset:7px }`
+- `.zombies a:focus-visible { outline-color:var(--ink) }`
+- `section { position:relative;isolation:isolate }`
+- `.section-pad { padding:45px var(--pad) 95px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.button`**: `transition: background .25s,transform .25s,color .25s` extracted from `www-hauntedbouldercity-com` stylesheet.
 - **Selector `.round-arrow`**: `transition: background .3s,color .3s,transform .3s` extracted from `www-hauntedbouldercity-com` stylesheet.
@@ -300,9 +300,11 @@ Scaffold `www-hauntedbouldercity-com` (`Boulder City Ghost & UFO Walking Tour ·
 - **Extracted Easing Curve (`cubic-bezier(.2,.75,.25,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.intro>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.intro>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12505px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: HAUNTED BOULDER CITY (0%) -> NICE LITTLE TOWN. STRANGE L... (7%) -> SOMETHING IS OUT THERE. (22%) -> SOMETHING IS OUT THERE. (44%) -> BURIED BODIES (59%) -> BEFORE YOU HEAD OUT. (81%) -> LET’S GET STRANGE. (95%) -> JOSHUA P. WARREN (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`MENU`) with Escape-to-close keyboard handling.
+- **Dynamic Hero Entry Choreography (`www-hauntedbouldercity-com`)**: Orchestrate `<section.hero>` (`HAUNTED BOULDER CITY`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.75,.25,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-hauntedbouldercity-com`)**: Implement `native` progression up to `12505px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-hauntedbouldercity-com`)**: HAUNTED BOULDER CITY (0%) -> NICE LITTLE TOWN. STRANGE L... (7%) -> SOMETHING IS OUT THERE. (22%) -> SOMETHING IS OUT THERE. (44%) -> BURIED BODIES (59%) -> BEFORE YOU HEAD OUT. (81%) -> LET’S GET STRANGE. (95%) -> JOSHUA P. WARREN (100%).
+- **Navigation Drawer / Menu State (`www-hauntedbouldercity-com`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-hauntedbouldercity-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.intro>` with `cubic-bezier(.2,.75,.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-hauntedbouldercity-com`.

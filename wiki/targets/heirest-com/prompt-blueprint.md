@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: heirest-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "heirest-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc700` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d57ef` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: heirest-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **HEIREST · Fine Jewellery, Authored By You** (`https://heirest.com/`). Fine jewellery for those who choose to author what others inherit. Configured by you and crafted to last.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc700` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d57ef` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffc700` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Moderat-Regular` across display (`Author what others inherit.`) and body copy, paired with `ModeratMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1075px` container bounds (`gap: var(--gap)`, padding `var(--page-margin)`) with `cubic-bezier(.25,.1,.25,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0d57ef` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Moderat-Regular` across display (`HEIREST · Fine Jewellery, Authored B`) and body copy, paired with `ModeratMono-Regular` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1075px` container bounds (`gap: var(--gap)`, padding `var(--page-margin)`) with `cubic-bezier(.25,.1,.25,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6100px` / doc `11750px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1075px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `var(--page-margin)` lateral canvas padding with `var(--gap)` grid gap.
-- **Border Radius Scale**: `var(--style-border-radius-inputs)`, `var(--border-radius)`, `var(--style-border-radius-popover)`, `var(--style-border-radius-buttons-primary)`.
+- **Border Radius Scale**: `3px`, `30px`, `50%`, `8px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1075px`, `gap: var(--gap)`).
@@ -62,9 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fefdfc` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffc700` | `oduct-review .question-form .ra... { color: #ffc700 }` |
-| **Secondary / Muted Copy** | `#606775` | `var(--cs-secondary-text)` in `:root` |
-| **Structural Hairline Border** | `#fefdfc` | `var(--color-border-secondary)` in `:root` |
+| **Interactive Accent / Highlight** | `#0d57ef` | `var(--color-accent-tertiary)` in `:root` |
+| **Secondary / Muted Copy** | `#737373` | `var(--color-text-tertiary)` in `:root` |
+| **Structural Hairline Border** | `#dfdfdf` | `var(--color-border-tertiary)` in `:root` |
 | **Variable Token (`--product-image-tint`)** | `#f9f8f6` | `var(--product-image-tint)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -97,10 +97,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `ModeratMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--loyalty-shimmer-display: none`, `--font-h1--spacing: var(--font-heading--spacing)`, `--max-width--display-normal: 13em`; rule `h1` (`line-height: var(--line-height--di...`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 62px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--loyalty-shimmer-display: none`, `--font-h1--spacing: var(--font-heading--spacing)`, `--max-width--display-normal: 13em`; rule `h1` (`line-height: var(--line-height--di...`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 62px`, `line-height: 71.3px`, `font-weight: 400`, `letter-spacing: -2.79px`); CSS variables `--loyalty-banner-subtitle-size: 14px`, `--font-h2--spacing: var(--font-heading--spacing)`, `--font-h2--weight: 400`; rule `h2` (`font-size: var(--heading-font-size)`, `font-weight: var(--heading...`).
 - **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 21.45px`, `font-weight: 400`, `letter-spacing: -0.195px`); CSS variables `--paragraph-font-size: 16px`, `--paragraph-font-weight: 400`, `--form-paragraph-font-weight: var(--paragraph-font-weight)`; rule `p` (`line-height: var(--line-height--bo...`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 21.45px`, `font-weight: 400`, `letter-spacing: -0.195px`); CSS variables `--section-height-small: 15rem`, `--default-mono-font-family: var(--font-mono)`, `--image-height-small: calc(var(--image-height-basis) * 2)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 21.45px`, `font-weight: 400`, `letter-spacing: -0.195px`); CSS variables `--section-height-small: 15rem`, `--default-mono-font-family: var(--font-mono)`, `--image-height-small: calc(var(--image-height-basis) * 2)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.25,.1,.25,1)`, `cubic-bezier(.7,-5,.98,.5)`, `cubic-bezier(.15,.57,.9,1.05)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `:root`**: `transition: var(--global-transition-duration)` extracted from `heirest-com` stylesheet.
-- **Selector `.predictive-search-results__card`**: `transition: transform var(--hover-transition-duration) var(--hover-transit...` extracted from `heirest-com` stylesheet.
-- **Selector `ver-effect-subtle-zoom .product-c...`**: `transition: transform var(--hover-transition-duration) var(--hover-transit...` extracted from `heirest-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.25,.1,.25,1)`)**: Governs interactive state transitions across `<header.shopify-section>` and `<section.template-index>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.primary-button`**: `transition: var(--button-primary-transition)` extracted from `heirest-com` stylesheet.
+- **Selector `.secondary-button`**: `transition: var(--button-secondary-transition)` extracted from `heirest-com` stylesheet.
+- **Selector `.tertiary-button`**: `transition: var(--button-tertiary-transition)` extracted from `heirest-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.25,.1,.25,1)`)**: Governs interactive state transitions across `<nav.mobile-menu__default-nav>` and `<section.navbar-main--mobile-left>`.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `11750px`, deepest scrollY reached `6100px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -129,20 +129,20 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — HEIREST · Fine Jewellery, Authored By You  │
 │ ====================================================================== │
-│ [ <header.shopify-sectio (1440x0px)   | Bespoke · Engagement · Our S ] │
+│ [ <nav.mobile-menu__defa (1440x0px)   | Bespoke · Engagement · Our S ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.shopify-section> (w=1440px)                   | │
-│ | H1: Author what others inherit.                                    | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ffc700                | │
+│ | HERO STAGE: <section.search__recommendations> (w=1440px)           | │
+│ | H1: HEIREST · Fine Jewellery, Authored By You                      | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0d57ef                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.template-index>) max-w: 1075px             | │
+│ | SHOWCASE GRID (<section.navbar-main--mobi) max-w: 1075px           | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Time-honoured finery, author |  | Our Standards                | | │
+│ | | Featured Work & Interactive  |  | Technical Architecture & Nar | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.navbar--always-sh) — Start with a category | │
+│ | DETAIL MODULE (<section.navbar-main__logo) — Global Directory & Co | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.announcement) | https://heirest.com/                 │
+│ [ FOOTER (<footer.navbar-main_) | https://heirest.com/                 │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -151,32 +151,32 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: var(--ga)   │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.shopify-section>) | Compact Menu (390px)         │
+│ [ HEADER BAR (<nav.mobile-menu__defaul) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.shopify-section) — 390px Vertical Lead        | │
-│ | H1: Author what others inherit.                                    | │
+│ | HERO STAGE (<section.search__recomme) — 390px Vertical Lead        | │
+│ | H1: HEIREST · Fine Jewellery, Authored By You                      | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.template-inde) — 1-Col Stack              | │
-│ | [ Item 1: Time-honoured finery, authored by you.                 ] | │
-│ | [ Item 2: Our Standards                                          ] | │
+│ | SHOWCASE STACK (<section.navbar-main--) — 1-Col Stack              | │
+│ | [ Item 1: Featured Work & Interactive Showcase                   ] | │
+│ | [ Item 2: Technical Architecture & Narrative                     ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.navbar--always-) — 1-Col (Start with a categ) │
+│ | DETAIL STACK (<section.navbar-main__lo) — 1-Col (Global Directory &) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.announcement) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.navbar-main_) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.shopify-section> — `heirest-com`)**:
-   - Landmark `<header class="shopify-section shopify-section-group-header-group">` (`1440x0px`) hosting `HEIREST · Fine Jewellery, Authored B` navigation (`Bespoke · Engagement · Our Standards`), DOM attributes (`data-swym-guest-login-bound="1"`, `data-swym-drawer-close-bound="1"`, `data-swym-evt-bound="1"`, `data-swym-save-click-bound="1"`), and stylesheet rule `body { scrollbar-width:none;-ms-overflow-style:none }`.
-2. **Hero Stage & Focal Lead (<section.shopify-section> — `Author what others inherit.`)**:
-   - Landmark `<section class="shopify-section featured-blog-posts">` presenting display lead `Author what others inherit.` and copy excerpt *"cookies are used on this site. Privacy Policy"* over `#ffffff` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<section.template-index> — `Time-honoured finery, authored by `)**:
-   - Landmark `<section class="template-index">` rendering section `Time-honoured finery, authored by you.` with copy *"Every decision yours. Every step visible."*, asset references (`swym-ext-shopify.js`, `1297080862623390`, `fbevents.js`, `clarity.js`), and grid rule `body::-webkit-scrollbar { width:0;height:0;display:none }`.
-4. **Interactive Detail & Feature Matrix (<section.navbar--always-show> — `Our Standards`)**:
-   - Landmark `<section class="navbar--always-show">` framing `Our Standards` and `Start with a category` (*"Clarity and transparency at every step"*) with `#fefdfc` surface cards, `#ffc700` accents, and `svg { display:block;max-width:100% }`.
-5. **Colophon & Global Directory Footer (<footer.announcement-bar--show> — `https://heirest.com/`)**:
-   - Landmark `<footer class="announcement-bar--show">` anchoring `HEIREST · Fine Jewellery, Author` footer links (`Bespoke · Engagement · Our Standards`), copy *"Complimentary worldwide shipping"*, and `#fefdfc` structural dividers.
+1. **Brand Header & Navigation Bar (<nav.mobile-menu__default-nav> — `heirest-com`)**:
+   - Landmark `<nav class="mobile-menu__default-nav">` (`1440x0px`) hosting `HEIREST · Fine Jewellery, Authored B` navigation (`Bespoke · Engagement · Our Standards`), DOM attributes (`data-swym-guest-login-bound="1"`, `data-swym-drawer-close-bound="1"`, `data-swym-evt-bound="1"`, `data-swym-save-click-bound="1"`), and stylesheet rule `img { width:100%;height:auto }`.
+2. **Hero Stage & Focal Lead (<section.search__recommendations> — `HEIREST · Fine Jewellery, Authored`)**:
+   - Landmark `<section class="search__recommendations">` presenting display lead `HEIREST · Fine Jewellery, Authored By You` and copy excerpt *"cookies are used on this site. Privacy Policy"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.navbar-main--mobile-left> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="navbar-main--mobile-left">` rendering section `Featured Work & Interactive Showcase` with copy *"Every decision yours. Every step visible."*, asset references (`cdn.shopify.com`, `heirest-fav-burg.png`, `overflow-list.css`, `base.css`), and grid rule `select { background-color:var(--color-background);color:currentcolor }`.
+4. **Interactive Detail & Feature Matrix (<section.navbar-main__logo> — `Technical Architecture & Narrative`)**:
+   - Landmark `<section class="navbar-main__logo">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Clarity and transparency at every step"*) with `#fefdfc` surface cards, `#0d57ef` accents, and `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`.
+5. **Colophon & Global Directory Footer (<footer.navbar-main__grid> — `https://heirest.com/`)**:
+   - Landmark `<footer class="navbar-main__grid">` anchoring `HEIREST · Fine Jewellery, Author` footer links (`Bespoke · Engagement · Our Standards`), copy *"Complimentary worldwide shipping"*, and `#dfdfdf` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Author what others inherit.` · sticky/fixed elements: `2`
 - **Step 02** (`y=1600px`, `16%`): Active landmark `Section @ 16%` · sticky/fixed elements: `2`
@@ -197,13 +197,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `heirest-com` (**HEIREST · Fine Jewellery, Authored By You** — `https://heirest.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc700` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d57ef` accent).
 - **Identity & Domain Context**: Fine jewellery for those who choose to author what others inherit. Configured by you and crafted to last.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffc700`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0d57ef`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffc700` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Moderat-Regular` across display (`Author what others inherit.`) and body copy, paired with `ModeratMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1075px` container bounds (`gap: var(--gap)`, padding `var(--page-margin)`) with `cubic-bezier(.25,.1,.25,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0d57ef` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Moderat-Regular` across display (`HEIREST · Fine Jewellery, Authored B`) and body copy, paired with `ModeratMono-Regular` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1075px` container bounds (`gap: var(--gap)`, padding `var(--page-margin)`) with `cubic-bezier(.25,.1,.25,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `heirest-com` in your global stylesheet:
@@ -233,9 +233,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fefdfc` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffc700` — grounded in `oduct-review .question-form .ra... { color: #ffc700 }`
-- **Secondary / Muted Copy**: `#606775` — grounded in `var(--cs-secondary-text)` in `:root`
-- **Structural Hairline Border**: `#fefdfc` — grounded in `var(--color-border-secondary)` in `:root`
+- **Interactive Accent / Highlight**: `#0d57ef` — grounded in `var(--color-accent-tertiary)` in `:root`
+- **Secondary / Muted Copy**: `#737373` — grounded in `var(--color-text-tertiary)` in `:root`
+- **Structural Hairline Border**: `#dfdfdf` — grounded in `var(--color-border-tertiary)` in `:root`
 - **Variable Token (`--product-image-tint`)**: `#f9f8f6` — grounded in `var(--product-image-tint)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -246,34 +246,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1075px`, `gap: var(--gap)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--page-margin)` horizontal padding
 - **Media Queries**: `@media (max-width:767.98px)`, `@media (any-pointer:fine)and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (min-width:768px)`
-- **Corner Radii**: `var(--style-border-radius-inputs)`, `var(--border-radius)`, `var(--style-border-radius-popover)`, `var(--style-border-radius-buttons-primary)`
+- **Corner Radii**: `3px`, `30px`, `50%`, `8px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Moderat-Regular`
 - **Body Font Stack**: `Moderat-Regular`
 - **Monospace / Technical Font Stack**: `ModeratMono-Regular`
-- **H1 Display Rule**: CSS variables `--loyalty-shimmer-display: none`, `--font-h1--spacing: var(--font-heading--spacing)`, `--max-width--display-normal: 13em`; rule `h1` (`line-height: var(--line-height--di...`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 62px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--loyalty-shimmer-display: none`, `--font-h1--spacing: var(--font-heading--spacing)`, `--max-width--display-normal: 13em`; rule `h1` (`line-height: var(--line-height--di...`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 62px`, `line-height: 71.3px`, `font-weight: 400`, `letter-spacing: -2.79px`); CSS variables `--loyalty-banner-subtitle-size: 14px`, `--font-h2--spacing: var(--font-heading--spacing)`, `--font-h2--weight: 400`; rule `h2` (`font-size: var(--heading-font-size)`, `font-weight: var(--heading...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 15px`, `line-height: 21.45px`, `font-weight: 400`, `letter-spacing: -0.195px`); CSS variables `--paragraph-font-size: 16px`, `--paragraph-font-weight: 400`, `--form-paragraph-font-weight: var(--paragraph-font-weight)`; rule `p` (`line-height: var(--line-height--bo...`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 21.45px`, `font-weight: 400`, `letter-spacing: -0.195px`); CSS variables `--section-height-small: 15rem`, `--default-mono-font-family: var(--font-mono)`, `--image-height-small: calc(var(--image-height-basis) * 2)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 21.45px`, `font-weight: 400`, `letter-spacing: -0.195px`); CSS variables `--section-height-small: 15rem`, `--default-mono-font-family: var(--font-mono)`, `--image-height-small: calc(var(--image-height-basis) * 2)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `heirest-com` (`HEIREST · Fine Jewellery, Authored By You`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.shopify-section> — `heirest-com`)**:
-   - DOM & Selectors: Landmark `<header class="shopify-section shopify-section-group-header-group">` (`1440x0px`) hosting `HEIREST · Fine Jewellery, Authored B` navigation (`Bespoke · Engagement · Our Standards`), DOM attributes (`data-swym-guest-login-bound="1"`, `data-swym-drawer-close-bound="1"`, `data-swym-evt-bound="1"`, `data-swym-save-click-bound="1"`), and stylesheet rule `body { scrollbar-width:none;-ms-overflow-style:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.shopify-section> — `heirest-com`)` (`heirest-com`) adapts across `@media (max-width:767.98px)`, `@media (any-pointer:fine)and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (min-width:768px)` with `cubic-bezier(.25,.1,.25,1)`, `cubic-bezier(.7,-5,.98,.5)`, `cubic-bezier(.15,.57,.9,1.05)` transitions and links `Bespoke · Engagement · Our Standards`.
-2. **Hero Stage & Focal Lead (<section.shopify-section> — `Author what others inherit.`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section featured-blog-posts">` presenting display lead `Author what others inherit.` and copy excerpt *"cookies are used on this site. Privacy Policy"* over `#ffffff` canvas and `#000000` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `Author what others inherit.`.
-3. **Primary Showcase & Content Grid (<section.template-index> — `Time-honoured finery, authored by `)**:
-   - DOM & Selectors: Landmark `<section class="template-index">` rendering section `Time-honoured finery, authored by you.` with copy *"Every decision yours. Every step visible."*, asset references (`swym-ext-shopify.js`, `1297080862623390`, `fbevents.js`, `clarity.js`), and grid rule `body::-webkit-scrollbar { width:0;height:0;display:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.template-index> — `Time-honoured finery, authored by `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1075px`, `gap: var(--gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--page-margin)` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.navbar--always-show> — `Our Standards`)**:
-   - DOM & Selectors: Landmark `<section class="navbar--always-show">` framing `Our Standards` and `Start with a category` (*"Clarity and transparency at every step"*) with `#fefdfc` surface cards, `#ffc700` accents, and `svg { display:block;max-width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.navbar--always-show> — `Our Standards`)` uses `var(--style-border-radius-inputs)`, `var(--border-radius)`, `var(--style-border-radius-popover)`, `var(--style-border-radius-buttons-primary)` radii, `#ffc700` highlights, and assets (swym-ext-shopify.js, 1297080862623390, fbevents.js).
-5. **Colophon & Global Directory Footer (<footer.announcement-bar--show> — `https://heirest.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="announcement-bar--show">` anchoring `HEIREST · Fine Jewellery, Author` footer links (`Bespoke · Engagement · Our Standards`), copy *"Complimentary worldwide shipping"*, and `#fefdfc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.announcement-bar--show> — `https://heirest.com/`)` aligns to `1075px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `var(--page-margin)` lateral canvas padding with `var(--gap)` grid gap and attributes (data-swym-guest-login-bound="1", data-swym-drawer-close-bound="1", data-swym-evt-bound="1").
+1. **Brand Header & Navigation Bar (<nav.mobile-menu__default-nav> — `heirest-com`)**:
+   - DOM & Selectors: Landmark `<nav class="mobile-menu__default-nav">` (`1440x0px`) hosting `HEIREST · Fine Jewellery, Authored B` navigation (`Bespoke · Engagement · Our Standards`), DOM attributes (`data-swym-guest-login-bound="1"`, `data-swym-drawer-close-bound="1"`, `data-swym-evt-bound="1"`, `data-swym-save-click-bound="1"`), and stylesheet rule `img { width:100%;height:auto }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.mobile-menu__default-nav> — heirest-com)** (`heirest-com`) adapts across `@media (max-width:767.98px)`, `@media (any-pointer:fine)and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (min-width:768px)` with `cubic-bezier(.25,.1,.25,1)`, `cubic-bezier(.7,-5,.98,.5)`, `cubic-bezier(.15,.57,.9,1.05)` transitions and links `Bespoke · Engagement · Our Standards`.
+2. **Hero Stage & Focal Lead (<section.search__recommendations> — `HEIREST · Fine Jewellery, Authored`)**:
+   - DOM & Selectors: Landmark `<section class="search__recommendations">` presenting display lead `HEIREST · Fine Jewellery, Authored By You` and copy excerpt *"cookies are used on this site. Privacy Policy"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `HEIREST · Fine Jewellery, Authored By You`.
+3. **Primary Showcase & Content Grid (<section.navbar-main--mobile-left> — `Featured Work & Interactive Showca`)**:
+   - DOM & Selectors: Landmark `<section class="navbar-main--mobile-left">` rendering section `Featured Work & Interactive Showcase` with copy *"Every decision yours. Every step visible."*, asset references (`cdn.shopify.com`, `heirest-fav-burg.png`, `overflow-list.css`, `base.css`), and grid rule `select { background-color:var(--color-background);color:currentcolor }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.navbar-main--mobile-left> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1075px`, `gap: var(--gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--page-margin)` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.navbar-main__logo> — `Technical Architecture & Narrative`)**:
+   - DOM & Selectors: Landmark `<section class="navbar-main__logo">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Clarity and transparency at every step"*) with `#fefdfc` surface cards, `#0d57ef` accents, and `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.navbar-main__logo> — Technical Architecture & Narrative)** uses `3px`, `30px`, `50%`, `8px` radii, `#0d57ef` highlights, and assets (cdn.shopify.com, heirest-fav-burg.png, overflow-list.css).
+5. **Colophon & Global Directory Footer (<footer.navbar-main__grid> — `https://heirest.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="navbar-main__grid">` anchoring `HEIREST · Fine Jewellery, Author` footer links (`Bespoke · Engagement · Our Standards`), copy *"Complimentary worldwide shipping"*, and `#dfdfdf` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.navbar-main__grid> — https://heirest.com/)** aligns to `1075px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `var(--page-margin)` lateral canvas padding with `var(--gap)` grid gap and attributes (data-swym-guest-login-bound="1", data-swym-drawer-close-bound="1", data-swym-evt-bound="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"cookies are used on this site. Privacy Policy"*
@@ -284,20 +284,22 @@ Scaffold `heirest-com` (`HEIREST · Fine Jewellery, Authored By You`) with these
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.25,.1,.25,1)`, `cubic-bezier(.7,-5,.98,.5)`, `cubic-bezier(.15,.57,.9,1.05)`
 - **Extracted Stylesheet Rules (`heirest-com`)**:
-- `body { scrollbar-width:none;-ms-overflow-style:none }`
-- `body::-webkit-scrollbar { width:0;height:0;display:none }`
-- `svg { display:block;max-width:100% }`
 - `img { width:100%;height:auto }`
-- `select { font:inherit;border-radius:var(--style-border-radius-inputs) }`
+- `select { background-color:var(--color-background);color:currentcolor }`
+- `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`
+- `.product-card__content { cursor:pointer }`
+- `dialog { --backdrop-color-rgb: var(--color-shadow-rgb);background-color:var(--col... }`
 - **Per-Selector Transition Rules**:
-- **Selector `:root`**: `transition: var(--global-transition-duration)` extracted from `heirest-com` stylesheet.
-- **Selector `.predictive-search-results__card`**: `transition: transform var(--hover-transition-duration) var(--hover-transit...` extracted from `heirest-com` stylesheet.
-- **Selector `ver-effect-subtle-zoom .product-c...`**: `transition: transform var(--hover-transition-duration) var(--hover-transit...` extracted from `heirest-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.25,.1,.25,1)`)**: Governs interactive state transitions across `<header.shopify-section>` and `<section.template-index>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.primary-button`**: `transition: var(--button-primary-transition)` extracted from `heirest-com` stylesheet.
+- **Selector `.secondary-button`**: `transition: var(--button-secondary-transition)` extracted from `heirest-com` stylesheet.
+- **Selector `.tertiary-button`**: `transition: var(--button-tertiary-transition)` extracted from `heirest-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.25,.1,.25,1)`)**: Governs interactive state transitions across `<nav.mobile-menu__default-nav>` and `<section.navbar-main--mobile-left>`.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `11750px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Author what others inherit. (0%) -> Section @ 16% (16%) -> OUR STANDARDS (23%) -> Start with a category (30%) -> Studs (35%) -> Section @ 42% (42%) -> Our most loved configurations (49%) -> Raised Bezel Pinky Ring - 9... (56%).
+- **Dynamic Hero Entry Choreography (`heirest-com`)**: Orchestrate `<section.search__recommendations>` (`HEIREST · Fine Jewellery, Authore...`, `62.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.25,.1,.25,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`heirest-com`)**: Implement `wheel` progression up to `11750px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`heirest-com`)**: Author what others inherit. (0%) -> Section @ 16% (16%) -> OUR STANDARDS (23%) -> Start with a category (30%) -> Studs (35%) -> Section @ 42% (42%) -> Our most loved configurations (49%) -> Raised Bezel Pinky Ring - 9... (56%).
+- **Hover & State Micro-Physics (`heirest-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.search__recommendations>` and `<section.navbar-main--mobile-left>` with `cubic-bezier(.25,.1,.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `heirest-com`.

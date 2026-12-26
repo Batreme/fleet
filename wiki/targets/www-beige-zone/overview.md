@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-beige-zone"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://www.beige.zone"
 final_url: "https://www.beige.zone/"
 status: analyzed

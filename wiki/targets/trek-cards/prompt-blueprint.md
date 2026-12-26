@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: trek-cards"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "trek-cards"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#18001a` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Trek Cards - The AI-Powered TCG Where Every Card Has a Story** (`https://trek.cards/`). Trek Cards is the AI-powered trading card game (TCG). Craft UNIQUE character cards, battle players worldwide and track your cards around...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#18001a` / `#ff00ee`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#18001a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff00ee` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Rubik One` for display copy (`EVERY CARD HAS A STORY.`) with `Rubik`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 30px`, padding `12px`) with `cubic-bezier(.2,.8,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 30px`, padding `12px`) with `cubic-bezier(.2,.8,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -120,7 +120,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#18001a` / `#
 - **Selector `.btn`**: `transition: transform .25s var(--ease), box-shadow .3s` extracted from `trek-cards` stylesheet.
 - **Selector `.btn--glass::after`**: `transition: opacity .4s` extracted from `trek-cards` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.prologue>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `16713px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -177,13 +177,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#18001a` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `trek-cards`)**:
-   - Landmark `<header class="nav">` (`1120x68px`) hosting `Trek Cards - The AI-Powered TCG Wher` navigation (`Craft · Battle · Journey · Legacy · Collect`), DOM attributes (`data-notify`, `data-when="prelaunch"`, `data-when="launch"`, `data-key="kravix"`), and stylesheet rule `font-face { font-family: 'Rubik One'; src: url('../fonts/rubik-one.woff') format('wo... }`.
+   - Landmark `<header class="nav">` (`1120x68px`) hosting `Trek Cards - The AI-Powered TCG Wher` navigation (`Craft · Battle · Journey · Legacy · Collect`), DOM attributes (`data-notify`, `data-when="prelaunch"`, `data-when="launch"`, `data-reveal`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; overflow-x: hidden; overflow-x: clip; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `EVERY CARD HAS A STORY.`)**:
    - Landmark `<section class="hero">` presenting display lead `EVERY CARD HAS A STORY.` and copy excerpt *"Trek Cards™ is the AI-powered TCG where you craft UNIQUE cards to"* over `#18001a` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.prologue> — `Every card has a story.`)**:
-   - Landmark `<section class="prologue">` rendering section `Every card has a story.` with copy *"Where losing is only the beginning"*, asset references (`favicon-32x32.png`, `apple-touch-icon.png`, `site.css`, `trek-logo.webp (Trek Cards)`), and grid rule `after { box-sizing: border-box; margin: 0; padding: 0; }`.
+   - Landmark `<section class="prologue">` rendering section `Every card has a story.` with copy *"Where losing is only the beginning"*, asset references (`site.css`, `trek-logo.webp (Trek Cards)`, `app-store-badge-wide.svg (Download on the App Store (coming soon))`, `google-play-badge.svg (Get it on Google Play (coming soon))`), and grid rule `img { max-width: 100%; height: auto; display: block; }`.
 4. **Interactive Detail & Feature Matrix (<section.chapter> — `Craft your Unique`)**:
-   - Landmark `<section class="chapter ch-craft">` framing `Craft your Unique` and `1 Describe your character` (*"Trek Cards™ is the AI-powered TCG where you craft Unique cards to"*) with `#1a0a2e` surface cards, `#ff00ee` accents, and `html { -webkit-text-size-adjust: 100%; overflow-x: hidden; overflow-x: clip; }`.
+   - Landmark `<section class="chapter ch-craft">` framing `Craft your Unique` and `1 Describe your character` (*"Trek Cards™ is the AI-powered TCG where you craft Unique cards to"*) with `#1a0a2e` surface cards, `#ff00ee` accents, and `button { font: inherit; color: inherit; background: none; border: 0; cursor: poin... }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://trek.cards/`)**:
    - Landmark `<footer class="foot">` anchoring `Trek Cards - The AI-Powered TCG ` footer links (`Craft · Battle · Journey · Legacy · Collect`), copy *"Download on the App Store"*, and `#2a142c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -216,7 +216,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#18001a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff00ee` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Rubik One` for display copy (`EVERY CARD HAS A STORY.`) with `Rubik`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 30px`, padding `12px`) with `cubic-bezier(.2,.8,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 30px`, padding `12px`) with `cubic-bezier(.2,.8,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `trek-cards` in your global stylesheet:
@@ -279,20 +279,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `trek-cards` (`Trek Cards - The AI-Powered TCG Where Every Card Has a Story`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `trek-cards`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1120x68px`) hosting `Trek Cards - The AI-Powered TCG Wher` navigation (`Craft · Battle · Journey · Legacy · Collect`), DOM attributes (`data-notify`, `data-when="prelaunch"`, `data-when="launch"`, `data-key="kravix"`), and stylesheet rule `font-face { font-family: 'Rubik One'; src: url('../fonts/rubik-one.woff') format('wo... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `trek-cards`)` (`trek-cards`) adapts across `@media (max-width: 860px)`, `@media (max-width: 900px)`, `@media (max-width: 1000px)`, `@media (min-width: 821px) and (max-width: 1100px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.2,.6,.35,1)`, `cubic-bezier(.37,0,.63,1)` transitions and links `Craft · Battle · Journey · Legacy · Collect`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`1120x68px`) hosting `Trek Cards - The AI-Powered TCG Wher` navigation (`Craft · Battle · Journey · Legacy · Collect`), DOM attributes (`data-notify`, `data-when="prelaunch"`, `data-when="launch"`, `data-reveal`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; overflow-x: hidden; overflow-x: clip; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — trek-cards)** (`trek-cards`) adapts across `@media (max-width: 860px)`, `@media (max-width: 900px)`, `@media (max-width: 1000px)`, `@media (min-width: 821px) and (max-width: 1100px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.2,.6,.35,1)`, `cubic-bezier(.37,0,.63,1)` transitions and links `Craft · Battle · Journey · Legacy · Collect`.
 2. **Hero Stage & Focal Lead (<section.hero> — `EVERY CARD HAS A STORY.`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `EVERY CARD HAS A STORY.` and copy excerpt *"Trek Cards™ is the AI-powered TCG where you craft UNIQUE cards to"* over `#18001a` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#18001a` background with `#ffffff` headline `EVERY CARD HAS A STORY.`.
 3. **Primary Showcase & Content Grid (<section.prologue> — `Every card has a story.`)**:
-   - DOM & Selectors: Landmark `<section class="prologue">` rendering section `Every card has a story.` with copy *"Where losing is only the beginning"*, asset references (`favicon-32x32.png`, `apple-touch-icon.png`, `site.css`, `trek-logo.webp (Trek Cards)`), and grid rule `after { box-sizing: border-box; margin: 0; padding: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.prologue> — `Every card has a story.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 30px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="prologue">` rendering section `Every card has a story.` with copy *"Where losing is only the beginning"*, asset references (`site.css`, `trek-logo.webp (Trek Cards)`, `app-store-badge-wide.svg (Download on the App Store (coming soon))`, `google-play-badge.svg (Get it on Google Play (coming soon))`), and grid rule `img { max-width: 100%; height: auto; display: block; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.prologue> — Every card has a story.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 30px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.chapter> — `Craft your Unique`)**:
-   - DOM & Selectors: Landmark `<section class="chapter ch-craft">` framing `Craft your Unique` and `1 Describe your character` (*"Trek Cards™ is the AI-powered TCG where you craft Unique cards to"*) with `#1a0a2e` surface cards, `#ff00ee` accents, and `html { -webkit-text-size-adjust: 100%; overflow-x: hidden; overflow-x: clip; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.chapter> — `Craft your Unique`)` uses `50%`, `100px`, `6px`, `24px` radii, `#ff00ee` highlights, and assets (favicon-32x32.png, apple-touch-icon.png, site.css).
+   - DOM & Selectors: Landmark `<section class="chapter ch-craft">` framing `Craft your Unique` and `1 Describe your character` (*"Trek Cards™ is the AI-powered TCG where you craft Unique cards to"*) with `#1a0a2e` surface cards, `#ff00ee` accents, and `button { font: inherit; color: inherit; background: none; border: 0; cursor: poin... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.chapter> — Craft your Unique)** uses `50%`, `100px`, `6px`, `24px` radii, `#ff00ee` highlights, and assets (site.css, trek-logo.webp (Trek Cards), app-store-badge-wide.svg (Download on the App Store (coming soon))).
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://trek.cards/`)**:
    - DOM & Selectors: Landmark `<footer class="foot">` anchoring `Trek Cards - The AI-Powered TCG ` footer links (`Craft · Battle · Journey · Legacy · Collect`), copy *"Download on the App Store"*, and `#2a142c` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://trek.cards/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `30px` grid gap and attributes (data-notify, data-when="prelaunch", data-when="launch").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — https://trek.cards/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `30px` grid gap and attributes (data-notify, data-when="prelaunch", data-when="launch").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Trek Cards™ is the AI-powered TCG where you craft UNIQUE cards to battle against p..."*
@@ -303,22 +303,23 @@ Scaffold `trek-cards` (`Trek Cards - The AI-Powered TCG Where Every Card Has a S
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.2,.6,.35,1)`, `cubic-bezier(.37,0,.63,1)`
 - **Extracted Stylesheet Rules (`trek-cards`)**:
-- `font-face { font-family: 'Rubik One'; src: url('../fonts/rubik-one.woff') format('wo... }`
-- `after { box-sizing: border-box; margin: 0; padding: 0; }`
 - `html { -webkit-text-size-adjust: 100%; overflow-x: hidden; overflow-x: clip; }`
 - `img { max-width: 100%; height: auto; display: block; }`
 - `button { font: inherit; color: inherit; background: none; border: 0; cursor: poin... }`
+- `.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rec... }`
+- `.bg__glow { position: absolute; inset: -20%; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.cursor-glow`**: `transition: opacity .6s` extracted from `trek-cards` stylesheet.
 - **Selector `.btn`**: `transition: transform .25s var(--ease), box-shadow .3s` extracted from `trek-cards` stylesheet.
 - **Selector `.btn--glass::after`**: `transition: opacity .4s` extracted from `trek-cards` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.prologue>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `16713px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: EVERY CARD HAS A STORY. (0%) -> #prologue (5%) -> CARDS ARE CHOSEN (22%) -> YOUR CARDS LIVE ON (38%) -> YOUR CARDS LIVE ON (54%) -> LEVEL THROUGH LEGACY (70%) -> A LOOK INSIDE (86%) -> #world (91%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, boxShadow` with `0.25s, 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/terms.html` (other, direct), `/privacy.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`trek-cards`)**: Orchestrate `<section.hero>` (`EVERY CARD HAS A STORY.`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`trek-cards`)**: Implement `native` progression up to `16713px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`trek-cards`)**: EVERY CARD HAS A STORY. (0%) -> #prologue (5%) -> CARDS ARE CHOSEN (22%) -> YOUR CARDS LIVE ON (38%) -> YOUR CARDS LIVE ON (54%) -> LEVEL THROUGH LEGACY (70%) -> A LOOK INSIDE (86%) -> #world (91%).
+- **Hover Micro-Interaction (`trek-cards` · `primary_cta`)**: Animate `transform, boxShadow` with `0.25s, 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`trek-cards`)**: Scaffold internal routes `/terms.html` (other, direct), `/privacy.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `trek-cards`.

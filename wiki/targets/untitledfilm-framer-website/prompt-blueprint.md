@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: untitledfilm-framer-website"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "untitledfilm-framer-website"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ee` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0099ff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: untitledfilm-framer-website
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **“Untitled.”** (`https://untitledfilm.framer.website/`). Discover our premium Framer template built for filmmakers and filmmaking agencies specializing in narrative and commercial production. Ci...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0099ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Inter Display` for display copy (`Golden Static`) with `Inter Display Placeholder` and `Spline Sans Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `20px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0099ff` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Inter Display` for display copy (`Golden Static`) with `Spline Sans Mono` and `Spline Sans Mono`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `20px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -61,10 +61,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `::selection { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#0000ee` | hairline divider derived from live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0099ff` | `.framer-ehjIB .framer-ro5cxb { color: #0099ff }` |
+| **Secondary / Muted Copy** | `#0099ff` | `.framer-ehjIB .framer-ro5cxb { color: #0099ff }` |
+| **Structural Hairline Border** | `#383838` | calibrated hairline divider step between `#000000` and `#ffffff` |
 | **Variable Token (`--token-728d667e-192a-43c3-9c63-5896e9b6b9a2`)** | `#aeaca8` | `var(--token-728d667e-192a-43c3-9c63-5896e9b6b9a2)` in `:root` |
 | **Variable Token (`--token-e53dc5d9-c7b0-4885-9cc3-75b0357dc9f7`)** | `#0a0a0a` | `var(--token-e53dc5d9-c7b0-4885-9cc3-75b0357dc9f7)` in `:root` |
 | **Variable Token (`--token-caf9a657-a30e-4472-b3ca-0fba92ef6291`)** | `#363636` | `var(--token-caf9a657-a30e-4472-b3ca-0fba92ef6291)` in `:root` |
@@ -96,7 +96,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Font Family Stacks
 - **Display Typography**: `Inter Display`.
-- **Primary Body Stack**: `Inter Display Placeholder`.
+- **Primary Body Stack**: `Spline Sans Mono`.
 - **Technical / Metadata Stack**: `Spline Sans Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
@@ -113,10 +113,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `untitledfilm-framer-website` stylesheet.
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `untitledfilm-framer-website` stylesheet.
+- **Selector `<nav.framer-yk3ex1>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `untitledfilm-framer-website`.
+- **Selector `<section.framer-1czbuyf>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `untitledfilm-framer-website`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8820px`, deepest scrollY reached `7920px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `Framer Motion`.
@@ -135,7 +135,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.framer-1czbuyf> (w=1440px)                    | │
 │ | H1: Golden Static                                                  | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #0000ee                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #0099ff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.framer-qdz5y>) max-w: 1440px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +170,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — `untitledfilm-framer-website`)**:
-   - Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-font-css`, `data-framer-breakpoint-css`, `data-framer-css-ssr-minified`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
+   - Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
 2. **Hero Stage & Focal Lead (<section.framer-1czbuyf> — `Golden Static`)**:
    - Landmark `<section class="framer-1czbuyf">` presenting display lead `Golden Static` and copy excerpt *"New York, Brooklyn"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.framer-qdz5y> — `Aurelia Studios`)**:
-   - Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `hls.min.js`), and grid rule `.hidden-1rctbgp { display:none!important }`.
+   - Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — `Ultraviolet Bloom`)**:
-   - Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#ffffff` surface cards, `#0000ee` accents, and `.hidden-19ueyzm { display:none!important }`.
+   - Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `body { --framer-will-change-filter-override:none }`.
 5. **Colophon & Global Directory Footer (<footer.framer-yk3ex1> — `https://untitledfilm.framer.website/`)**:
-   - Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#0000ee` structural dividers.
+   - Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#383838` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Golden Static` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `11%`): Active landmark `Golden Static` · sticky/fixed elements: `4`
@@ -204,13 +204,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `untitledfilm-framer-website` (**“Untitled.”** — `https://untitledfilm.framer.website/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ee` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0099ff` accent).
 - **Identity & Domain Context**: Discover our premium Framer template built for filmmakers and filmmaking agencies specializing in narrative and commercial production. Ci...
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0099ff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Inter Display` for display copy (`Golden Static`) with `Inter Display Placeholder` and `Spline Sans Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `20px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0099ff` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Inter Display` for display copy (`Golden Static`) with `Spline Sans Mono` and `Spline Sans Mono`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `20px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `untitledfilm-framer-website` in your global stylesheet:
@@ -239,10 +239,10 @@ Declare and consume these exact custom properties extracted from `untitledfilm-f
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `::selection { background: #ffffff }`
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#0000ee` — grounded in hairline divider derived from live computed `a` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#0099ff` — grounded in `.framer-ehjIB .framer-ro5cxb { color: #0099ff }`
+- **Secondary / Muted Copy**: `#0099ff` — grounded in `.framer-ehjIB .framer-ro5cxb { color: #0099ff }`
+- **Structural Hairline Border**: `#383838` — grounded in calibrated hairline divider step between `#000000` and `#ffffff`
 - **Variable Token (`--token-728d667e-192a-43c3-9c63-5896e9b6b9a2`)**: `#aeaca8` — grounded in `var(--token-728d667e-192a-43c3-9c63-5896e9b6b9a2)` in `:root`
 - **Variable Token (`--token-e53dc5d9-c7b0-4885-9cc3-75b0357dc9f7`)**: `#0a0a0a` — grounded in `var(--token-e53dc5d9-c7b0-4885-9cc3-75b0357dc9f7)` in `:root`
 - **Variable Token (`--token-caf9a657-a30e-4472-b3ca-0fba92ef6291`)**: `#363636` — grounded in `var(--token-caf9a657-a30e-4472-b3ca-0fba92ef6291)` in `:root`
@@ -260,7 +260,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter Display`
-- **Body Font Stack**: `Inter Display Placeholder`
+- **Body Font Stack**: `Spline Sans Mono`
 - **Monospace / Technical Font Stack**: `Spline Sans Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `h1` (`font-size: 32px`, `line-height: 115%`, `letter-spacing: -.04em`, `font-weight: 500`)
 - **H2 Section Rule**: observed font-size ladder: `40px`, `12px`, `16px`, `var(--font-size)`, `var(--framer-font-size)`
@@ -270,20 +270,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `untitledfilm-framer-website` (`“Untitled.”`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — `untitledfilm-framer-website`)**:
-   - DOM & Selectors: Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-font-css`, `data-framer-breakpoint-css`, `data-framer-css-ssr-minified`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.framer-yk3ex1> — `untitledfilm-framer-website`)` (`untitledfilm-framer-website`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `“Untitled.” · [view work]`.
+   - DOM & Selectors: Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — untitledfilm-framer-website)** (`untitledfilm-framer-website`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `“Untitled.” · [view work]`.
 2. **Hero Stage & Focal Lead (<section.framer-1czbuyf> — `Golden Static`)**:
    - DOM & Selectors: Landmark `<section class="framer-1czbuyf">` presenting display lead `Golden Static` and copy excerpt *"New York, Brooklyn"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Golden Static`.
 3. **Primary Showcase & Content Grid (<section.framer-qdz5y> — `Aurelia Studios`)**:
-   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `hls.min.js`), and grid rule `.hidden-1rctbgp { display:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.framer-qdz5y> — `Aurelia Studios`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-qdz5y> — Aurelia Studios)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — `Ultraviolet Bloom`)**:
-   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#ffffff` surface cards, `#0000ee` accents, and `.hidden-19ueyzm { display:none!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.framer-qt7BG> — `Ultraviolet Bloom`)` uses `10px`, `8px`, `15px` radii, `#0000ee` highlights, and assets (fvHWptZ6qmlvCKfCMpUD3xRGR0.png, e3TdWqBmA0UQeUI4Q2TUBUkHWw.png, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `body { --framer-will-change-filter-override:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — Ultraviolet Bloom)** uses `10px`, `8px`, `15px` radii, `#0099ff` highlights, and assets (fvHWptZ6qmlvCKfCMpUD3xRGR0.png, e3TdWqBmA0UQeUI4Q2TUBUkHWw.png, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.framer-yk3ex1> — `https://untitledfilm.framer.website/`)**:
-   - DOM & Selectors: Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#0000ee` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-yk3ex1> — `https://untitledfilm.framer.website/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `20px` lateral canvas padding with `10px` grid gap and attributes (data-redirect-timezone="1", data-framer-font-css, data-framer-breakpoint-css).
+   - DOM & Selectors: Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#383838` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-yk3ex1> — https://untitledfilm.framer.website/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `20px` lateral canvas padding with `10px` grid gap and attributes (data-redirect-timezone="1", data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-10-13T12:53:01.993Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"New York, Brooklyn"*
@@ -294,20 +294,22 @@ Scaffold `untitledfilm-framer-website` (`“Untitled.”`) with these exact stru
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`untitledfilm-framer-website`)**:
-- `.hidden-72rtr7 { display:none!important }`
-- `.hidden-1rctbgp { display:none!important }`
-- `.hidden-19ueyzm { display:none!important }`
-- `.hidden-18zo6ov { display:none!important }`
-- `.hidden-p0hw1h { display:none!important }`
+- `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`
+- `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`
+- `body { --framer-will-change-filter-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
 - **Per-Selector Transition Rules**:
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `untitledfilm-framer-website` stylesheet.
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `untitledfilm-framer-website` stylesheet.
+- **Selector `<nav.framer-yk3ex1>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `untitledfilm-framer-website`.
+- **Selector `<section.framer-1czbuyf>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `untitledfilm-framer-website`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8820px` across 8 distinct viewport chapters using Lenis, Framer Motion.
-- **Vertical Chapter Sequence**: Golden Static (0%) -> Golden Static (11%) -> The Quiet Parade (32%) -> Cobalt Season (43%) -> Marble Echoes (64%) -> Saltwind Motel (75%) -> Director & (97%) -> Cinematographer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/works-main/square` (detail, SPA), `/about` (about, direct), `/works-main/ultraviolet-bloom` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`untitledfilm-framer-website`)**: Orchestrate `<section.framer-1czbuyf>` (`Golden Static`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`untitledfilm-framer-website`)**: Implement `native` progression up to `8820px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`untitledfilm-framer-website`)**: Golden Static (0%) -> Golden Static (11%) -> The Quiet Parade (32%) -> Cobalt Season (43%) -> Marble Echoes (64%) -> Saltwind Motel (75%) -> Director & (97%) -> Cinematographer (100%).
+- **Hover & State Micro-Physics (`untitledfilm-framer-website`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-1czbuyf>` and `<section.framer-qdz5y>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`untitledfilm-framer-website`)**: Scaffold internal routes `/works-main/square` (detail, SPA), `/about` (about, direct), `/works-main/ultraviolet-bloom` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `untitledfilm-framer-website`.

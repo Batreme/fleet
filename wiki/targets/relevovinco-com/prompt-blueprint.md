@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: relevovinco-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "relevovinco-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `#36261a` ink, `#6b4c34` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `#000000` ink, `#36261a` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: relevovinco-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Relevo & Vinco — inkless packaging, pressed into the board** (`https://relevovinco.com/`). Relevo & Vinco is an inkless packaging workshop in Porto. We emboss, deboss, die-cut and fold raw board so a brand is something people fe...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `#36261a` ink, `#6b4c34` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `#000000` ink, `#36261a` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#d4b08f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#36261a` primary typography and `#6b4c34` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#d4b08f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#36261a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Instrument Sans` across display (`STAND OUT. PRESS IN.`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `4px`) with `cubic-bezier(.3,.7,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `17763px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `4px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `6px`, `var(--radius-1)`, `var(--radius-2)`, `var(--radius-3)`.
+- **Border Radius Scale**: `6px`, `50%`, `999px`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`).
@@ -60,12 +60,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#d4b08f` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#36261a` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#47331f` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#6b4c34` | live computed `h2` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#6b4c34` | live computed `h2` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#6b4c34` | hairline divider derived from live computed `h2` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#c9a788` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#36261a` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#36261a` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#a58970` | calibrated hairline divider step between `#d4b08f` and `#000000` |
 | **Variable Token (`--color-3`)** | `#f7e8d2` | `var(--color-3)` in `:root` |
+| **Variable Token (`--color-4`)** | `#6b4c34` | `var(--color-4)` in `:root` |
+| **Variable Token (`--color-5`)** | `#47331f` | `var(--color-5)` in `:root` |
 | **Variable Token (`--color-6`)** | `#1f140b` | `var(--color-6)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -100,7 +102,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 34px`, `line-height: 52.7px`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 86.4px`, `line-height: 79.488px`, `font-weight: 700`, `letter-spacing: 0.864px`).
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 26.35px`, `font-weight: 400`); rule `p` (`font-size: clamp(26px,2.8vw,42px)`, `line-height: 1.12`).
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 26.35px`, `font-weight: 400`); rule `)body` (`font-size: 17px`, `line-height: 1.55`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 26.35px`, `font-weight: 400`).
 
 ---
@@ -111,11 +113,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.3,.7,.2,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.75,.15,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `relevovinco-com` stylesheet.
-- **Selector `.m-btn`**: `transition: box-shadow .22s cubic-bezier(.3,.7,.2,1),transform .22s cubic-...` extracted from `relevovinco-com` stylesheet.
-- **Selector `.m-btn::after`**: `transition: opacity .22s` extracted from `relevovinco-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.3,.7,.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.relief-defs__shade>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.m-link`**: `transition: background-size .25s` extracted from `relevovinco-com` stylesheet.
+- **Selector `.m-link-2`**: `transition: background-size .25s` extracted from `relevovinco-com` stylesheet.
+- **Selector `.m-icon-btn`**: `transition: box-shadow .22s` extracted from `relevovinco-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.3,.7,.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.m-board>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17763px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -134,16 +136,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 │ ====================================================================== │
 │ [ <header.lenis> (1440x68px)          | Finishes · Process · Work ·  ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.relief-defs> (w=1440px)                       | │
+│ | HERO STAGE: <section.nav__bar> (w=1440px)                          | │
 │ | H1: STAND OUT. PRESS IN.                                           | │
-│ | Substrate: #d4b08f | Ink: #36261a | Accent: #6b4c34                | │
+│ | Substrate: #d4b08f | Ink: #000000 | Accent: #36261a                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.relief-defs__shad) max-w: 1440px           | │
+│ | SHOWCASE GRID (<section.m-board>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Stand out. Press in.         |  | Ink fades. Foil peels. Press | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.nav__bar>) — Six ways to say it wi         | │
+│ | DETAIL MODULE (<section.nav__brand>) — Six ways to say it wi       | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.m-text-3>   ) | https://relevovinco.com/             │
 └────────────────────────────────────────────────────────────────────────┘
@@ -156,14 +158,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 │ ====================================================================== │
 │ [ HEADER BAR (<header.lenis>          ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.relief-defs>) — 390px Vertical Lead           | │
+│ | HERO STAGE (<section.nav__bar>) — 390px Vertical Lead              | │
 │ | H1: STAND OUT. PRESS IN.                                           | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.relief-defs__) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<section.m-board>) — 1-Col Stack                   | │
 │ | [ Item 1: Stand out. Press in.                                   ] | │
 │ | [ Item 2: Ink fades. Foil peels. Pressure stays.                 ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.nav__bar>) — 1-Col (Six ways to say it)     | │
+│ | DETAIL STACK (<section.nav__brand>) — 1-Col (Six ways to say it)   | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.m-text-3>   ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -171,15 +173,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `relevovinco-com`)**:
-   - Landmark `<header class="lenis">` (`1440x68px`) hosting `Relevo & Vinco — inkless packaging, ` navigation (`Finishes · Process · Work · Boards · Contact`), DOM attributes (`data-fonts`, `data-part="layers"`, `data-part="tokens"`, `data-part="base"`), and stylesheet rule `after { box-sizing:border-box }`.
-2. **Hero Stage & Focal Lead (<section.relief-defs> — `STAND OUT. PRESS IN.`)**:
-   - Landmark `<section class="relief-defs">` presenting display lead `STAND OUT. PRESS IN.` and copy excerpt *"Relevo & Vinco is an inkless packaging workshop in Porto. We embo"* over `#d4b08f` canvas and `#36261a` ink.
-3. **Primary Showcase & Content Grid (<section.relief-defs__shade> — `Stand out. Press in.`)**:
-   - Landmark `<section class="relief-defs__shade">` rendering section `Stand out. Press in.` with copy *"Order a sample kit"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `gabarito-a94f9001.woff2`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
-4. **Interactive Detail & Feature Matrix (<section.nav__bar> — `Ink fades. Foil peels. Pressure st`)**:
-   - Landmark `<section class="nav__bar">` framing `Ink fades. Foil peels. Pressure stays.` and `Six ways to say it without ink` (*"Every box we make carries its brand in the board itself: raised w"*) with `#47331f` surface cards, `#6b4c34` accents, and `img { display:block;max-width:100%;height:auto }`.
+   - Landmark `<header class="lenis">` (`1440x68px`) hosting `Relevo & Vinco — inkless packaging, ` navigation (`Finishes · Process · Work · Boards · Contact`), DOM attributes (`data-section="navigation"`, `data-page-overlay`, `data-lenis-prevent`, `data-section="hero"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+2. **Hero Stage & Focal Lead (<section.nav__bar> — `STAND OUT. PRESS IN.`)**:
+   - Landmark `<section class="nav__bar">` presenting display lead `STAND OUT. PRESS IN.` and copy excerpt *"Relevo & Vinco is an inkless packaging workshop in Porto. We embo"* over `#d4b08f` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.m-board> — `Stand out. Press in.`)**:
+   - Landmark `<section class="m-board">` rendering section `Stand out. Press in.` with copy *"Order a sample kit"*, asset references (`gabarito-a94f9001.woff2`, `instrumentsans-f587e727.woff2`, `a-kraft-takeaway-box-beside-two.webp (A kraft takeaway box beside two cups...)`, `a-greyboard-box-with-its-lid.webp (A greyboard box with its lid half ope...)`), and grid rule `img { display:block;max-width:100%;height:auto }`.
+4. **Interactive Detail & Feature Matrix (<section.nav__brand> — `Ink fades. Foil peels. Pressure st`)**:
+   - Landmark `<section class="nav__brand">` framing `Ink fades. Foil peels. Pressure stays.` and `Six ways to say it without ink` (*"Every box we make carries its brand in the board itself: raised w"*) with `#c9a788` surface cards, `#36261a` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
 5. **Colophon & Global Directory Footer (<footer.m-text-3> — `https://relevovinco.com/`)**:
-   - Landmark `<footer class="m-text-3">` anchoring `Relevo & Vinco — inkless packagi` footer links (`Finishes · Process · Work · Boards · Contact`), copy *"Nothing to scuff off in transit and nothing to separate at t"*, and `#6b4c34` structural dividers.
+   - Landmark `<footer class="m-text-3">` anchoring `Relevo & Vinco — inkless packagi` footer links (`Finishes · Process · Work · Boards · Contact`), copy *"Nothing to scuff off in transit and nothing to separate at t"*, and `#a58970` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `STAND OUT. PRESS IN.` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `5%`): Active landmark `STAND OUT. PRESS IN.` · sticky/fixed elements: `2`
@@ -203,11 +205,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `relevovinco-com` (**Relevo & Vinco — inkless packaging, pressed into the board** — `https://relevovinco.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `#36261a` ink, `#6b4c34` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#d4b08f` canvas, `#000000` ink, `#36261a` accent).
 - **Identity & Domain Context**: Relevo & Vinco is an inkless packaging workshop in Porto. We emboss, deboss, die-cut and fold raw board so a brand is something people fe...
-- **Primary Substrate**: `#d4b08f` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#36261a`, **Accent / Highlight**: `#6b4c34`.
+- **Primary Substrate**: `#d4b08f` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#36261a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#d4b08f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#36261a` primary typography and `#6b4c34` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#d4b08f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#36261a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Instrument Sans` across display (`STAND OUT. PRESS IN.`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `4px`) with `cubic-bezier(.3,.7,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -237,12 +239,14 @@ Declare and consume these exact custom properties extracted from `relevovinco-co
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#d4b08f` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#36261a` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#47331f` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#6b4c34` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#6b4c34` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#6b4c34` — grounded in hairline divider derived from live computed `h2` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#c9a788` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#36261a` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#36261a` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#a58970` — grounded in calibrated hairline divider step between `#d4b08f` and `#000000`
 - **Variable Token (`--color-3`)**: `#f7e8d2` — grounded in `var(--color-3)` in `:root`
+- **Variable Token (`--color-4`)**: `#6b4c34` — grounded in `var(--color-4)` in `:root`
+- **Variable Token (`--color-5`)**: `#47331f` — grounded in `var(--color-5)` in `:root`
 - **Variable Token (`--color-6`)**: `#1f140b` — grounded in `var(--color-6)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -253,7 +257,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `4px` horizontal padding
 - **Media Queries**: `@media (max-width:900px)`, `@media (prefers-reduced-motion:no-preference)`, `@media (max-width:767px)`, `@media (prefers-reduced-motion:no-preference)and (max-width:767px)`
-- **Corner Radii**: `6px`, `var(--radius-1)`, `var(--radius-2)`, `var(--radius-3)`
+- **Corner Radii**: `6px`, `50%`, `999px`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Instrument Sans`
@@ -261,26 +265,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 34px`, `line-height: 52.7px`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 86.4px`, `line-height: 79.488px`, `font-weight: 700`, `letter-spacing: 0.864px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 26.35px`, `font-weight: 400`); rule `p` (`font-size: clamp(26px,2.8vw,42px)`, `line-height: 1.12`)
+- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 26.35px`, `font-weight: 400`); rule `)body` (`font-size: 17px`, `line-height: 1.55`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 26.35px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `relevovinco-com` (`Relevo & Vinco — inkless packaging, pressed into the board`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `relevovinco-com`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x68px`) hosting `Relevo & Vinco — inkless packaging, ` navigation (`Finishes · Process · Work · Boards · Contact`), DOM attributes (`data-fonts`, `data-part="layers"`, `data-part="tokens"`, `data-part="base"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `relevovinco-com`)` (`relevovinco-com`) adapts across `@media (max-width:900px)`, `@media (prefers-reduced-motion:no-preference)`, `@media (max-width:767px)`, `@media (prefers-reduced-motion:no-preference)and (max-width:767px)` with `cubic-bezier(.3,.7,.2,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.75,.15,1)` transitions and links `Finishes · Process · Work · Boards · Contact`.
-2. **Hero Stage & Focal Lead (<section.relief-defs> — `STAND OUT. PRESS IN.`)**:
-   - DOM & Selectors: Landmark `<section class="relief-defs">` presenting display lead `STAND OUT. PRESS IN.` and copy excerpt *"Relevo & Vinco is an inkless packaging workshop in Porto. We embo"* over `#d4b08f` canvas and `#36261a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#d4b08f` background with `#36261a` headline `STAND OUT. PRESS IN.`.
-3. **Primary Showcase & Content Grid (<section.relief-defs__shade> — `Stand out. Press in.`)**:
-   - DOM & Selectors: Landmark `<section class="relief-defs__shade">` rendering section `Stand out. Press in.` with copy *"Order a sample kit"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `gabarito-a94f9001.woff2`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.relief-defs__shade> — `Stand out. Press in.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.nav__bar> — `Ink fades. Foil peels. Pressure st`)**:
-   - DOM & Selectors: Landmark `<section class="nav__bar">` framing `Ink fades. Foil peels. Pressure stays.` and `Six ways to say it without ink` (*"Every box we make carries its brand in the board itself: raised w"*) with `#47331f` surface cards, `#6b4c34` accents, and `img { display:block;max-width:100%;height:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.nav__bar> — `Ink fades. Foil peels. Pressure st`)` uses `6px`, `var(--radius-1)`, `var(--radius-2)`, `var(--radius-3)` radii, `#6b4c34` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x68px`) hosting `Relevo & Vinco — inkless packaging, ` navigation (`Finishes · Process · Work · Boards · Contact`), DOM attributes (`data-section="navigation"`, `data-page-overlay`, `data-lenis-prevent`, `data-section="hero"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — relevovinco-com)** (`relevovinco-com`) adapts across `@media (max-width:900px)`, `@media (prefers-reduced-motion:no-preference)`, `@media (max-width:767px)`, `@media (prefers-reduced-motion:no-preference)and (max-width:767px)` with `cubic-bezier(.3,.7,.2,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.75,.15,1)` transitions and links `Finishes · Process · Work · Boards · Contact`.
+2. **Hero Stage & Focal Lead (<section.nav__bar> — `STAND OUT. PRESS IN.`)**:
+   - DOM & Selectors: Landmark `<section class="nav__bar">` presenting display lead `STAND OUT. PRESS IN.` and copy excerpt *"Relevo & Vinco is an inkless packaging workshop in Porto. We embo"* over `#d4b08f` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#d4b08f` background with `#000000` headline `STAND OUT. PRESS IN.`.
+3. **Primary Showcase & Content Grid (<section.m-board> — `Stand out. Press in.`)**:
+   - DOM & Selectors: Landmark `<section class="m-board">` rendering section `Stand out. Press in.` with copy *"Order a sample kit"*, asset references (`gabarito-a94f9001.woff2`, `instrumentsans-f587e727.woff2`, `a-kraft-takeaway-box-beside-two.webp (A kraft takeaway box beside two cups...)`, `a-greyboard-box-with-its-lid.webp (A greyboard box with its lid half ope...)`), and grid rule `img { display:block;max-width:100%;height:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.m-board> — Stand out. Press in.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.nav__brand> — `Ink fades. Foil peels. Pressure st`)**:
+   - DOM & Selectors: Landmark `<section class="nav__brand">` framing `Ink fades. Foil peels. Pressure stays.` and `Six ways to say it without ink` (*"Every box we make carries its brand in the board itself: raised w"*) with `#c9a788` surface cards, `#36261a` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.nav__brand> — Ink fades. Foil peels. Pressure st)** uses `6px`, `50%`, `999px`, `2px` radii, `#36261a` highlights, and assets (gabarito-a94f9001.woff2, instrumentsans-f587e727.woff2, a-kraft-takeaway-box-beside-two.webp (A kraft takeaway box beside two cups...)).
 5. **Colophon & Global Directory Footer (<footer.m-text-3> — `https://relevovinco.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="m-text-3">` anchoring `Relevo & Vinco — inkless packagi` footer links (`Finishes · Process · Work · Boards · Contact`), copy *"Nothing to scuff off in transit and nothing to separate at t"*, and `#6b4c34` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.m-text-3> — `https://relevovinco.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `8px` grid gap and attributes (data-fonts, data-part="layers", data-part="tokens").
+   - DOM & Selectors: Landmark `<footer class="m-text-3">` anchoring `Relevo & Vinco — inkless packagi` footer links (`Finishes · Process · Work · Boards · Contact`), copy *"Nothing to scuff off in transit and nothing to separate at t"*, and `#a58970` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.m-text-3> — https://relevovinco.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `8px` grid gap and attributes (data-section="navigation", data-page-overlay, data-lenis-prevent).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Relevo & Vinco is an inkless packaging workshop in Porto. We emboss, deboss, cut a..."*
@@ -291,22 +295,23 @@ Scaffold `relevovinco-com` (`Relevo & Vinco — inkless packaging, pressed into 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.3,.7,.2,1)`, `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.2,.75,.15,1)`
 - **Extracted Stylesheet Rules (`relevovinco-com`)**:
-- `after { box-sizing:border-box }`
 - `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`
 - `img { display:block;max-width:100%;height:auto }`
-- `select { font:inherit;color:inherit }`
-- `focus-visible { outline:3px solid var(--color-2);outline-offset:3px }`
+- `.lenis.lenis-smooth iframe { pointer-events:none }`
+- `.relief-defs { position:absolute;width:0;height:0;overflow:hidden }`
+- `.m-well { border-radius:var(--radius-1);box-shadow:var(--shadow-2) }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `relevovinco-com` stylesheet.
-- **Selector `.m-btn`**: `transition: box-shadow .22s cubic-bezier(.3,.7,.2,1),transform .22s cubic-...` extracted from `relevovinco-com` stylesheet.
-- **Selector `.m-btn::after`**: `transition: opacity .22s` extracted from `relevovinco-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.3,.7,.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.relief-defs__shade>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.m-link`**: `transition: background-size .25s` extracted from `relevovinco-com` stylesheet.
+- **Selector `.m-link-2`**: `transition: background-size .25s` extracted from `relevovinco-com` stylesheet.
+- **Selector `.m-icon-btn`**: `transition: box-shadow .22s` extracted from `relevovinco-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.3,.7,.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.m-board>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17763px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: STAND OUT. PRESS IN. (0%) -> STAND OUT. PRESS IN. (5%) -> SIX WAYS TO SAY IT WITHOUT INK (20%) -> FLAT TO FINISHED IN FOUR MOVES (35%) -> HALDE CANDLES (50%) -> #navigation (66%) -> A DISC OF EACH, PUNCHED FOR... (81%) -> PILOT RUN (85%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, boxShadow` with `0.22s, 0.22s cubic-bezier(0.3, 0.7, 0.2, 1), cubic-bezier(0.3, 0.7, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/pt/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`relevovinco-com`)**: Orchestrate `<section.nav__bar>` (`STAND OUT. PRESS IN.`, `34.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.3,.7,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`relevovinco-com`)**: Implement `native` progression up to `17763px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`relevovinco-com`)**: STAND OUT. PRESS IN. (0%) -> STAND OUT. PRESS IN. (5%) -> SIX WAYS TO SAY IT WITHOUT INK (20%) -> FLAT TO FINISHED IN FOUR MOVES (35%) -> HALDE CANDLES (50%) -> #navigation (66%) -> A DISC OF EACH, PUNCHED FOR... (81%) -> PILOT RUN (85%).
+- **Hover Micro-Interaction (`relevovinco-com` · `primary_cta`)**: Animate `transform, boxShadow` with `0.22s, 0.22s cubic-bezier(0.3, 0.7, 0.2, 1), cubic-bezier(0.3, 0.7, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`relevovinco-com`)**: Scaffold internal routes `/pt/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `relevovinco-com`.

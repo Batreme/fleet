@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: christoph-nagel-dev"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://christoph-nagel.dev/"
 final_url: "https://christoph-nagel.dev/"
 status: analyzed

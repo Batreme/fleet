@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: monument-tv"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `monument-tv` (**Homepage - Monument**)
 - **Production URL**: [https://monument.tv/](https://monument.tv/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#760000` / `#3b758b`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#760000` / `#ffffff`)
 - **Summary**: Monument is an independent creative production company specializing in unscripted television, documentary, and reality tv. We deliver inn...
 - **Total Clean CSS Variables Extracted**: `83` (curated live-grounded set below)
 
@@ -37,9 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#760000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#eee3d1` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#3b758b` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#3b758b` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffffff` | `.wp-block-button__link { color: #ffffff }` |
 | **Secondary / Muted Copy** | `#f85e34` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#6d0303` | `.cookieconsent ul li { border: #6d0303 }` |
+| **Structural Hairline Border** | `#90322e` | calibrated hairline divider step between `#760000` and `#eee3d1` |
 | **Variable Token (`--black`)** | `#020202` | `var(--black)` in `:root` |
 | **Variable Token (`--thunderbird`)** | `#ce1f1a` | `var(--thunderbird)` in `:root` |
 | **Variable Token (`--tan-hide`)** | `#f8a351` | `var(--tan-hide)` in `:root` |
@@ -70,13 +70,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.no-scrollbar> — `monument-tv`)**:
-   - Landmark `<header class="no-scrollbar">` (`1440px`) hosting `Homepage - Monument` navigation (`Work · About · Team · Casting · Press`), DOM attributes (`data-parent`, `data-template="homepage"`, `data-component="navbar"`, `data-component="vector-grid"`), and stylesheet rule `before { box-sizing:inherit;-webkit-tap-highlight-color:rgba(0,0,0,0) }`.
+1. **Brand Header & Navigation Bar (<nav.navbar__main> — `monument-tv`)**:
+   - Landmark `<nav class="navbar__main">` (`1440px`) hosting `Homepage - Monument` navigation (`Work · About · Team · Casting · Press`), DOM attributes (`data-parent`, `data-template="homepage"`, `data-component="navbar"`, `data-component="vector-grid"`), and stylesheet rule `.disable { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `READY FOR MONUMENTAL TV?`)**:
    - Landmark `<section class="hero sticky-root">` presenting display lead `READY FOR MONUMENTAL TV?` and copy excerpt *"From first spark to final cut, we craft unforgettable television."* over `#760000` canvas and `#eee3d1` ink.
 3. **Primary Showcase & Content Grid (<article.hero__content__texts> — `Ready for monumental tv?`)**:
-   - Landmark `<article class="hero__content__texts">` rendering section `Ready for monumental tv?` with copy *"From script to screen, we believe storytelling isn’t just an art—"*, asset references (`essential.css`, `breeze-prefetch-links.min.js`, `common.js`, `vendors-common.js`), and grid rule `video { height:auto;max-width:100% }`.
+   - Landmark `<article class="hero__content__texts">` rendering section `Ready for monumental tv?` with copy *"From script to screen, we believe storytelling isn’t just an art—"*, asset references (`essential.css`, `xmlrpc.php`, `IMG_0216-scaled-e1778796461264-14...`, `Monument-Sizzle_15s-Loop-2.mp4`), and grid rule `.enable { pointer-events:all }`.
 4. **Interactive Detail & Feature Matrix (<section.clients> — `Monument is where great stories me`)**:
-   - Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#3b758b` surface cards, `#3b758b` accents, and `.main-preloader { font-size:1.375rem;font-size:var(--font-size,1.375rem);padding:var(--box... }`.
+   - Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#3b758b` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://monument.tv/`)**:
-   - Landmark `<footer class="footer sticky-root">` anchoring `Homepage - Monument` footer links (`Work · About · Team · Casting · Press`), copy *"1 Marty Patch President"*, and `#6d0303` structural dividers.
+   - Landmark `<footer class="footer sticky-root">` anchoring `Homepage - Monument` footer links (`Work · About · Team · Casting · Press`), copy *"1 Marty Patch President"*, and `#90322e` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: jimo-ai_product-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "jimo-ai_product-ai"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#2b7fff`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#7ab1fe`)"
 ---
 
 # UI Design System & Master Generation Blueprint: jimo-ai_product-ai
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI Agent for User Onboarding in SaaS · Jimo** (`https://jimo.ai/product/ai`). Jimo's Adoption Agent lives inside your SaaS. It guides users step by step, answers questions from your docs, and takes actions for them....
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#2b7fff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#7ab1fe`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#2b7fff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#7ab1fe` accents.
   - **Grounded Typographic Hierarchy**: Pairs `DM Sans` for display copy (`An agent in your SaaS that makes ado`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 16px`, padding `46px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 16px`, padding `46px`) with `cubic-bezier(.22,1,.36,1)` easing and Framer Motion (`motion/react`) Layout Physics, Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -62,7 +62,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0f0f0f` | `var(--pbg)` in `:root` |
-| **Interactive Accent / Highlight** | `#2b7fff` | `.jlp-root .jlp-launcher-btn--start { background: #2b7fff }` |
+| **Interactive Accent / Highlight** | `#7ab1fe` | `var(--jlp-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#9aa3b5` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#141414` | `var(--line)` in `:root` (`ffffff14`) |
 | **Variable Token (`--pm-fg`)** | `#071331` | `var(--pm-fg)` in `:root` |
@@ -113,14 +113,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.5,.64,1)`, `cubic-bezier(.55,0,.75,.2)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.customer-stories-module__rJ0bIq_...`**: `transition: transform .5s cubic-bezier(.22,1,.36,1),box-shadow .3s` extracted from `jimo-ai_product-ai` stylesheet.
-- **Selector `.customer-stories-module__rJ0bIq_...`**: `transition: opacity .6s` extracted from `jimo-ai_product-ai` stylesheet.
-- **Selector `ustomer-stories-module__rJ0bIq__a...`**: `transition: transform 1.2s cubic-bezier(.22,1,.36,1)` extracted from `jimo-ai_product-ai` stylesheet.
+- **Selector `.customer-stories-module__rJ0bIq__card`**: `transition: transform .5s cubic-bezier(.22,1,.36,1),box-shadow .3s` extracted from `jimo-ai_product-ai` stylesheet.
+- **Selector `.customer-stories-module__rJ0bIq__ambient`**: `transition: opacity .6s` extracted from `jimo-ai_product-ai` stylesheet.
+- **Selector `.customer-stories-module__rJ0bIq__light`**: `transition: opacity .35s` extracted from `jimo-ai_product-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.jlp-fnav>` and `<section.relative>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `23805px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
+- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`, `Framer Motion`.
 - **Hover Physics (`primary_cta` · `Book a demo`)**: `backgroundColor`: `rgb(255, 255, 255)` -> `rgb(230, 233, 241)` (`transition-duration: 0.18s, 0.18s`, `timing: ease, ease`).
 - **Interactive Control Probe (`tab`)**: Tested `02 Answers` (diff `0.228`).
 - **Route Transition Architecture**: First internal navigation (`/pricing`) measured as `MPA` in `1446ms`.
@@ -138,14 +138,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.text-center> (w=1440px)                       | │
 │ | H1: An agent in your SaaS that makes adoption skyrock...           | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #2b7fff                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #7ab1fe                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.relative>) max-w: 1400px                   | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | One agent. Three modes .     |  | Guides users on the fly      | | │
+│ | | One agent. Three modes .     |  | The only in-app agent with I | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.relative:nth(2)>) — Answers contextual qu  | │
+│ | DETAIL MODULE (<section.relative:nth(2)>) — Trusted by the 1000+   | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer-modul) | https://jimo.ai/product/ai           │
 └────────────────────────────────────────────────────────────────────────┘
@@ -163,9 +163,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.relative>) — 1-Col Stack                  | │
 │ | [ Item 1: One agent. Three modes .                               ] | │
-│ | [ Item 2: Guides users on the fly                                ] | │
+│ | [ Item 2: The only in-app agent with Interface Context ™         ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.relative:nth(2)) — 1-Col (Answers contextual) │
+│ | DETAIL STACK (<section.relative:nth(2)) — 1-Col (Trusted by the 100) │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer-modul) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -173,13 +173,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.jlp-fnav> — `jimo-ai_product-ai`)**:
-   - Landmark `<header class="jlp-fnav jlp-btn-dark">` (`1440x88px`) hosting `AI Agent for User Onboarding in SaaS` navigation (`Products · Use Case · Pricing · Customers · Resources`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `module__rJ0bIq__row::-webkit-scro... { display:none }`.
+   - Landmark `<header class="jlp-fnav jlp-btn-dark">` (`1440x88px`) hosting `AI Agent for User Onboarding in SaaS` navigation (`Products · Use Case · Pricing · Customers · Resources`), DOM attributes (`data-jlp-fnav-variant="desktop"`, `data-framer-name="Desktop • AI"`, `data-hide-scrollbars="true"`, `data-framer-name="wrapper"`), and stylesheet rule `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`.
 2. **Hero Stage & Focal Lead (<section.text-center> — `An agent in your SaaS that makes a`)**:
    - Landmark `<section class="text-center relative">` presenting display lead `An agent in your SaaS that makes adoption skyrock...` and copy excerpt *"Jimo Agent sees your interface, and becomes a tutor for your user"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.relative> — `One agent. Three modes .`)**:
-   - Landmark `<section class="relative">` rendering section `One agent. Three modes .` with copy *"Every user gets a guide"*, asset references (`5c285b27cdda1fe8-s.p.0yo6-5yoeeud...`, `83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `gt-walsheim-medium.ttf`, `gt-walsheim-regular.ttf`), and grid rule `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`.
-4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `Guides users on the fly`)**:
-   - Landmark `<section class="relative">` framing `Guides users on the fly` and `Answers contextual questions` (*"Help your users convert with a personal guide."*) with `#0f0f0f` surface cards, `#2b7fff` accents, and `ries-module__rJ0bIq__card:focus-v... { transform:translateY(-4px);box-shadow:inset 0 0 0 1px fff3,0 24px 60px 0... }`.
+   - Landmark `<section class="relative">` rendering section `One agent. Three modes .` with copy *"Every user gets a guide"*, asset references (`5c285b27cdda1fe8-s.p.0yo6-5yoeeud...`, `83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `gt-walsheim-medium.ttf`, `gt-walsheim-regular.ttf`), and grid rule `.pricing-module__g3fRWG__root { place-items:center;min-height:92vh;padding:18vh 24px;display:grid;positi... }`.
+4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `The only in-app agent with Interfa`)**:
+   - Landmark `<section class="relative">` framing `The only in-app agent with Interface Context ™` and `Trusted by the 1000+ best product-driven folks` (*"Help your users convert with a personal guide."*) with `#0f0f0f` surface cards, `#7ab1fe` accents, and `.pricing-module__g3fRWG__inner { text-align:center;flex-direction:column;align-items:center;width:100%;ma... }`.
 5. **Colophon & Global Directory Footer (<footer.footer-module__d_pQKq__root> — `https://jimo.ai/product/ai`)**:
    - Landmark `<footer class="footer-module__d_pQKq__root">` anchoring `AI Agent for User Onboarding in ` footer links (`Products · Use Case · Pricing · Customers · Resources`), copy *"Help your users convert"*, and `#141414` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,13 +207,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `jimo-ai_product-ai` (**AI Agent for User Onboarding in SaaS · Jimo** — `https://jimo.ai/product/ai`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#2b7fff`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#7ab1fe`).
 - **Identity & Domain Context**: Jimo's Adoption Agent lives inside your SaaS. It guides users step by step, answers questions from your docs, and takes actions for them....
-- **Primary Substrate**: `#000000` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#2b7fff`.
+- **Primary Substrate**: `#000000` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#7ab1fe`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#2b7fff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#7ab1fe` accents.
   - **Grounded Typographic Hierarchy**: Pairs `DM Sans` for display copy (`An agent in your SaaS that makes ado`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 16px`, padding `46px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 16px`, padding `46px`) with `cubic-bezier(.22,1,.36,1)` easing and Framer Motion (`motion/react`) Layout Physics, Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `jimo-ai_product-ai` in your global stylesheet:
@@ -243,7 +243,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#0f0f0f` — grounded in `var(--pbg)` in `:root`
-- **Interactive Accent / Highlight**: `#2b7fff` — grounded in `.jlp-root .jlp-launcher-btn--start { background: #2b7fff }`
+- **Interactive Accent / Highlight**: `#7ab1fe` — grounded in `var(--jlp-accent)` in `:root`
 - **Secondary / Muted Copy**: `#9aa3b5` — grounded in `var(--muted-foreground)` in `:root`
 - **Structural Hairline Border**: `#141414` — grounded in `var(--line)` in `:root` (`ffffff14`)
 - **Variable Token (`--pm-fg`)**: `#071331` — grounded in `var(--pm-fg)` in `:root`
@@ -273,20 +273,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `jimo-ai_product-ai` (`AI Agent for User Onboarding in SaaS · Jimo`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.jlp-fnav> — `jimo-ai_product-ai`)**:
-   - DOM & Selectors: Landmark `<header class="jlp-fnav jlp-btn-dark">` (`1440x88px`) hosting `AI Agent for User Onboarding in SaaS` navigation (`Products · Use Case · Pricing · Customers · Resources`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `module__rJ0bIq__row::-webkit-scro... { display:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.jlp-fnav> — `jimo-ai_product-ai`)` (`jimo-ai_product-ai`) adapts across `@media (max-width:640px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:767.98px)`, `@media (min-width:480px) and (max-width:1023px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.5,.64,1)`, `cubic-bezier(.55,0,.75,.2)` transitions and links `Products · Use Case · Pricing · Customers · Resources`.
+   - DOM & Selectors: Landmark `<header class="jlp-fnav jlp-btn-dark">` (`1440x88px`) hosting `AI Agent for User Onboarding in SaaS` navigation (`Products · Use Case · Pricing · Customers · Resources`), DOM attributes (`data-jlp-fnav-variant="desktop"`, `data-framer-name="Desktop • AI"`, `data-hide-scrollbars="true"`, `data-framer-name="wrapper"`), and stylesheet rule `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.jlp-fnav> — jimo-ai_product-ai)** (`jimo-ai_product-ai`) adapts across `@media (max-width:640px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:767.98px)`, `@media (min-width:480px) and (max-width:1023px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.5,.64,1)`, `cubic-bezier(.55,0,.75,.2)` transitions and links `Products · Use Case · Pricing · Customers · Resources`.
 2. **Hero Stage & Focal Lead (<section.text-center> — `An agent in your SaaS that makes a`)**:
    - DOM & Selectors: Landmark `<section class="text-center relative">` presenting display lead `An agent in your SaaS that makes adoption skyrock...` and copy excerpt *"Jimo Agent sees your interface, and becomes a tutor for your user"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `An agent in your SaaS that makes adoption skyrock...`.
 3. **Primary Showcase & Content Grid (<section.relative> — `One agent. Three modes .`)**:
-   - DOM & Selectors: Landmark `<section class="relative">` rendering section `One agent. Three modes .` with copy *"Every user gets a guide"*, asset references (`5c285b27cdda1fe8-s.p.0yo6-5yoeeud...`, `83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `gt-walsheim-medium.ttf`, `gt-walsheim-regular.ttf`), and grid rule `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.relative> — `One agent. Three modes .`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `46px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `Guides users on the fly`)**:
-   - DOM & Selectors: Landmark `<section class="relative">` framing `Guides users on the fly` and `Answers contextual questions` (*"Help your users convert with a personal guide."*) with `#0f0f0f` surface cards, `#2b7fff` accents, and `ries-module__rJ0bIq__card:focus-v... { transform:translateY(-4px);box-shadow:inset 0 0 0 1px fff3,0 24px 60px 0... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `Guides users on the fly`)` uses `8px`, `24px`, `6px`, `999px` radii, `#2b7fff` highlights, and assets (5c285b27cdda1fe8-s.p.0yo6-5yoeeud..., 83afe278b6a6bb3c-s.p.0q-301v4kxxn..., gt-walsheim-medium.ttf).
+   - DOM & Selectors: Landmark `<section class="relative">` rendering section `One agent. Three modes .` with copy *"Every user gets a guide"*, asset references (`5c285b27cdda1fe8-s.p.0yo6-5yoeeud...`, `83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `gt-walsheim-medium.ttf`, `gt-walsheim-regular.ttf`), and grid rule `.pricing-module__g3fRWG__root { place-items:center;min-height:92vh;padding:18vh 24px;display:grid;positi... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.relative> — One agent. Three modes .)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `46px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `The only in-app agent with Interfa`)**:
+   - DOM & Selectors: Landmark `<section class="relative">` framing `The only in-app agent with Interface Context ™` and `Trusted by the 1000+ best product-driven folks` (*"Help your users convert with a personal guide."*) with `#0f0f0f` surface cards, `#7ab1fe` accents, and `.pricing-module__g3fRWG__inner { text-align:center;flex-direction:column;align-items:center;width:100%;ma... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — The only in-app agent with Interfa)** uses `8px`, `24px`, `6px`, `999px` radii, `#7ab1fe` highlights, and assets (5c285b27cdda1fe8-s.p.0yo6-5yoeeud..., 83afe278b6a6bb3c-s.p.0q-301v4kxxn..., gt-walsheim-medium.ttf).
 5. **Colophon & Global Directory Footer (<footer.footer-module__d_pQKq__root> — `https://jimo.ai/product/ai`)**:
    - DOM & Selectors: Landmark `<footer class="footer-module__d_pQKq__root">` anchoring `AI Agent for User Onboarding in ` footer links (`Products · Use Case · Pricing · Customers · Resources`), copy *"Help your users convert"*, and `#141414` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer-module__d_pQKq__root> — `https://jimo.ai/product/ai`)` aligns to `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `46px` lateral canvas padding with `16px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer-module__d_pQKq__root> — https://jimo.ai/product/ai)** aligns to `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `46px` lateral canvas padding with `16px` grid gap and attributes (data-jlp-fnav-variant="desktop", data-framer-name="Desktop • AI", data-hide-scrollbars="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Jimo Agent sees your interface, and becomes a tutor for your users."*
@@ -297,22 +297,23 @@ Scaffold `jimo-ai_product-ai` (`AI Agent for User Onboarding in SaaS · Jimo`) w
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.5,.64,1)`, `cubic-bezier(.55,0,.75,.2)`
 - **Extracted Stylesheet Rules (`jimo-ai_product-ai`)**:
-- `module__rJ0bIq__row::-webkit-scro... { display:none }`
 - `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`
-- `ries-module__rJ0bIq__card:focus-v... { transform:translateY(-4px);box-shadow:inset 0 0 0 1px fff3,0 24px 60px 0... }`
-- `ustomer-stories-module__rJ0bIq__a... { z-index:-1;border-radius:inherit;opacity:0;transition:opacity .6s;positi... }`
-- `r-stories-module__rJ0bIq__ambient... { content:"";background:linear-gradient(0000001a,0000008c);position:absolu... }`
+- `.pricing-module__g3fRWG__root { place-items:center;min-height:92vh;padding:18vh 24px;display:grid;positi... }`
+- `.pricing-module__g3fRWG__inner { text-align:center;flex-direction:column;align-items:center;width:100%;ma... }`
+- `.pricing-module__g3fRWG__currency { color:f4f6fbb3;font-size:clamp(2rem,4vw,3.4rem);font-weight:300;transfor... }`
+- `.pricing-module__g3fRWG__per { color:f4f6fb80;margin-left:6px;font-size:clamp(1.1rem,1.8vw,1.5rem) }`
 - **Per-Selector Transition Rules**:
-- **Selector `.customer-stories-module__rJ0bIq_...`**: `transition: transform .5s cubic-bezier(.22,1,.36,1),box-shadow .3s` extracted from `jimo-ai_product-ai` stylesheet.
-- **Selector `.customer-stories-module__rJ0bIq_...`**: `transition: opacity .6s` extracted from `jimo-ai_product-ai` stylesheet.
-- **Selector `ustomer-stories-module__rJ0bIq__a...`**: `transition: transform 1.2s cubic-bezier(.22,1,.36,1)` extracted from `jimo-ai_product-ai` stylesheet.
+- **Selector `.customer-stories-module__rJ0bIq__card`**: `transition: transform .5s cubic-bezier(.22,1,.36,1),box-shadow .3s` extracted from `jimo-ai_product-ai` stylesheet.
+- **Selector `.customer-stories-module__rJ0bIq__ambient`**: `transition: opacity .6s` extracted from `jimo-ai_product-ai` stylesheet.
+- **Selector `.customer-stories-module__rJ0bIq__light`**: `transition: opacity .35s` extracted from `jimo-ai_product-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.jlp-fnav>` and `<section.relative>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `23805px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: An agent in your SaaS that... (0%) -> Every user gets a guide (4%) -> One agent. Three modes. (19%) -> Answers contextual questions (26%) -> Interface Context (37%) -> Interface Context (45%) -> Call Jimo Agent from anywhere. (59%) -> Call Jimo Agent from anywhere. (63%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.18s, 0.18s ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/pricing` (listing, MPA), `/solutions/user-onboarding` (detail, direct), `/blog` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`jimo-ai_product-ai`)**: Orchestrate `<section.text-center>` (`An agent in your SaaS that makes...`, `86.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`jimo-ai_product-ai`)**: Implement `native` progression up to `23805px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`jimo-ai_product-ai`)**: An agent in your SaaS that... (0%) -> Every user gets a guide (4%) -> One agent. Three modes. (19%) -> Answers contextual questions (26%) -> Interface Context (37%) -> Interface Context (45%) -> Call Jimo Agent from anywhere. (59%) -> Call Jimo Agent from anywhere. (63%).
+- **Hover Micro-Interaction (`jimo-ai_product-ai` · `primary_cta`)**: Animate `backgroundColor` with `0.18s, 0.18s ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`jimo-ai_product-ai`)**: Scaffold internal routes `/pricing` (listing, MPA), `/solutions/user-onboarding` (detail, direct), `/blog` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `jimo-ai_product-ai`.

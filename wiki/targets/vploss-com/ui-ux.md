@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: vploss-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,14 +36,14 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#030303` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ed3833` | `._fill_iqn1v_19 { background: #ed3833 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2a2a` | `._backToTopBtn_np885_286:hover { background-color: #ff2a2a }` |
-| **Secondary / Muted Copy** | `#ed3833` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#171717` | live computed `h2` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d4d4d4` | `._buttonPrimary_1cyng_93:hover { border-color: #d4d4d4 }` |
 | **Variable Token (`--color-corridor-bg`)** | `#0a0a0a` | `var(--color-corridor-bg)` in `:root` |
-| **Variable Token (`--color-grey-9`)** | `#171717` | `var(--color-grey-9)` in `:root` |
 | **Variable Token (`--color-grey-96`)** | `#f5f5f5` | `var(--color-grey-96)` in `:root` |
 | **Variable Token (`--color-pfw`)** | `#ff5100` | `var(--color-pfw)` in `:root` |
+| **Variable Token (`--color-accent-red`)** | `#ed3833` | `var(--color-accent-red)` in `:root` |
 | **Variable Token (`--color-paris-night`)** | `#0b0908` | `var(--color-paris-night)` in `:root` |
 | **Variable Token (`--color-paris-chalk`)** | `#efe9e2` | `var(--color-paris-chalk)` in `:root` |
 | **Variable Token (`--paris-ember`)** | `#a02707` | `var(--paris-ember)` in `:root` |
@@ -79,12 +79,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.lenis> — `vploss-com`)**:
-   - Landmark `<header class="lenis">` (`1440x117px`) hosting `VPLOSS` navigation (`LOOKS L O O K S · RENT R E N T`), DOM attributes (`data-cover-scroll`, `data-astro-exec`, `data-header-panel`, `data-header-fade`), and stylesheet rule `._mobileFade_a9xy0_50 { display:block }`.
+   - Landmark `<header class="lenis">` (`1440x117px`) hosting `VPLOSS` navigation (`LOOKS L O O K S · RENT R E N T`), DOM attributes (`data-cover-scroll`, `data-site-header`, `data-scrolled="false"`, `data-campaign-open="false"`), and stylesheet rule `._header_a9xy0_24._dissolving_a9x... { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<section.heroPin> — `VPLOSS`)**:
    - Landmark `<section class="heroPin">` presenting display lead `VPLOSS` and copy excerpt *"LOOKS FROM THE SHOW"* over `#ffffff` canvas and `#030303` ink.
 3. **Primary Showcase & Content Grid (<section#film> — `NYFW '26`)**:
-   - Landmark `<section id="film">` rendering section `NYFW '26` with copy *"Looks from the Show"*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `gnExpanded_a9xy0_95 ._navLink_a9x... { color:030303 }`.
+   - Landmark `<section id="film">` rendering section `NYFW '26` with copy *"Looks from the Show"*, asset references (`site.webmanifest`, `cms.vploss.com`, `PPMonumentExtended-Black.woff2`, `PPMonumentExtended-Regular.woff2`), and grid rule `._navCol_a9xy0_200 { flex-direction:column;gap:8px;display:flex;position:relative }`.
 4. **Interactive Detail & Feature Matrix (<section#looks> — `Campaigns`)**:
-   - Landmark `<section id="looks">` framing `Campaigns` and `My Partners` (*"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal"*) with `#ed3833` surface cards, `#ff2a2a` accents, and `nded_a9xy0_95 ._navLink_a9xy0_108... { opacity:.85 }`.
+   - Landmark `<section id="looks">` framing `Campaigns` and `My Partners` (*"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal"*) with `#f2f2f2` surface cards, `#ff2a2a` accents, and `._navColRight_a9xy0_211 { align-items:flex-end }`.
 5. **Colophon & Global Directory Footer (<footer#footer> — `https://vploss.com`)**:
-   - Landmark `<footer id="footer">` anchoring `VPLOSS` footer links (`LOOKS L O O K S · RENT R E N T`), copy *"The Hourglass, Pinned, Confined, Ideal, The Thread, Armour /"*, and `#d4d4d4` structural dividers.
+   - Landmark `<footer id="footer">` anchoring `VPLOSS` footer links (`LOOKS L O O K S · RENT R E N T`), copy *"Paris Fashion Week 2026 Exposure - PFW, Collapse - PFW, Char"*, and `#d4d4d4` structural dividers.

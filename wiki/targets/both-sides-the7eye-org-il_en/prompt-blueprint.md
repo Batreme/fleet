@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: both-sides-the7eye-org-il_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "both-sides-the7eye-org-il_en"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 4
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#25d366`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#393239`)"
 ---
 
 # UI Design System & Master Generation Blueprint: both-sides-the7eye-org-il_en
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Extremists on Both Sides** (`https://both-sides.the7eye.org.il/en/`). We collected thousands of political actions carried out in public space over the past four years. Decide for yourself — who are the extre...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#25d366`)**.
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#393239`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdfcff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#25d366` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdfcff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#393239` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Discordia` for display copy (`Extremists on Both Sides`) with `Assistant`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `2px`) with `cubic-bezier(0.22,1,0.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `2px`) with `cubic-bezier(0.22,1,0.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -61,8 +61,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 |---|---|---|
 | **Primary Canvas Substrate** | `#fdfcff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `age9-layout-v2 #page9ZoneAbove... { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#25d366` | `var(--brand)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#ffffff` | `.page9-cat-tooltip-arrow { background: #ffffff }` |
+| **Interactive Accent / Highlight** | `#393239` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#767676` | `var(--muted-ui)` in `:root` |
 | **Structural Hairline Border** | `#e1e1e1` | `var(--line-light)` in `:root` |
 | **Variable Token (`--ink`)** | `#111111` | `var(--ink)` in `:root` |
@@ -110,11 +110,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 - **Extracted Timing Functions**: `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.37,0,0.63,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.page9-title-row .page9-header-su...`**: `transition: opacity var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
-- **Selector `-title-row .text-card .text-card-...`**: `transition: opacity var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
-- **Selector `page9-title-row .text-card .text-...`**: `transition: background var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
+- **Selector `.page9-title-row .page9-header-subtitle`**: `transition: opacity var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
+- **Selector `.page9-header`**: `transition: opacity 0.7s ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
+- **Selector `.page9-zone-wrap-extreme`**: `transition: opacity 0.7s ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<nav.lang-wrap>` and `<section.text-section:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `21770px`, deepest scrollY reached `10200px` across `4` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -132,7 +132,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.text-section> (w=1440px)                      | │
 │ | H1: Extremists on Both Sides                                       | │
-│ | Substrate: #fdfcff | Ink: #000000 | Accent: #25d366                | │
+│ | Substrate: #fdfcff | Ink: #000000 | Accent: #393239                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.text-section:nth() max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -141,7 +141,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.text-section:nth() — Because of their on-t | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.page0-dots-o) | https://both-sides.the7eye.org.il/e  │
+│ [ FOOTER (<footer.lang-wrap>  ) | https://both-sides.the7eye.org.il/e  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -161,7 +161,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.text-section:nt) — 1-Col (Because of their o) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.page0-dots-o) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.lang-wrap>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -171,11 +171,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 2. **Hero Stage & Focal Lead (<section.text-section> — `Extremists on Both Sides`)**:
    - Landmark `<section class="text-section">` presenting display lead `Extremists on Both Sides` and copy excerpt *"The project shows 14,877 documented political actions that took p"* over `#fdfcff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.text-section:nth(2)> — `In recent years, Israeli citizens `)**:
-   - Landmark `<section class="text-section">` rendering section `In recent years, Israeli citizens have become div...` with copy *"An analysis of political activity across Israel’s political camps"*, asset references (`favicon.svg`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png`), and grid rule `body { background: var(--bg); }`.
+   - Landmark `<section class="text-section">` rendering section `In recent years, Israeli citizens have become div...` with copy *"An analysis of political activity across Israel’s political camps"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `style.css`), and grid rule `body { background: var(--bg); }`.
 4. **Interactive Detail & Feature Matrix (<section.text-section:nth(3)> — `Both camps include groups that bri`)**:
-   - Landmark `<section class="text-section">` framing `Both camps include groups that bring their politi...` and `Because of their on-the-ground activity, these gr...` (*"Hover over a square to view the event description and scale."*) with `#ffffff` surface cards, `#25d366` accents, and `after { -webkit-user-select: none !important; user-select: none !important; -web... }`.
-5. **Colophon & Global Directory Footer (<footer.page0-dots-overlay> — `https://both-sides.the7eye.org.il/en/`)**:
-   - Landmark `<footer class="page0-dots-overlay">` anchoring `Extremists on Both Sides` footer links (`עברית · English · العربية`), copy *"Press and hold a square to view the event description and sc"*, and `#e1e1e1` structural dividers.
+   - Landmark `<section class="text-section">` framing `Both camps include groups that bring their politi...` and `Because of their on-the-ground activity, these gr...` (*"Hover over a square to view the event description and scale."*) with `#ffffff` surface cards, `#393239` accents, and `.fold-number-badge.is-visible { display: block; }`.
+5. **Colophon & Global Directory Footer (<footer.lang-wrap> — `https://both-sides.the7eye.org.il/en/`)**:
+   - Landmark `<footer class="lang-wrap">` anchoring `Extremists on Both Sides` footer links (`עברית · English · العربية`), copy *"Press and hold a square to view the event description and sc"*, and `#e1e1e1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Extremists on Both Sides` · sticky/fixed elements: `8`
 - **Step 02** (`y=5100px`, `24%`): Active landmark `The events shown took place from the beginning of...` · sticky/fixed elements: `11`
@@ -192,13 +192,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#2
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `both-sides-the7eye-org-il_en` (**Extremists on Both Sides** — `https://both-sides.the7eye.org.il/en/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#25d366`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fdfcff` / `#393239`).
 - **Identity & Domain Context**: We collected thousands of political actions carried out in public space over the past four years. Decide for yourself — who are the extre...
-- **Primary Substrate**: `#fdfcff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#25d366`.
+- **Primary Substrate**: `#fdfcff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#393239`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdfcff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#25d366` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdfcff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#393239` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Discordia` for display copy (`Extremists on Both Sides`) with `Assistant`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `2px`) with `cubic-bezier(0.22,1,0.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `2px`) with `cubic-bezier(0.22,1,0.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `both-sides-the7eye-org-il_en` in your global stylesheet:
@@ -227,8 +227,8 @@ Declare and consume these exact custom properties extracted from `both-sides-the
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fdfcff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `age9-layout-v2 #page9ZoneAbove... { background: #ffffff }`
-- **Interactive Accent / Highlight**: `#25d366` — grounded in `var(--brand)` in `:root`
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.page9-cat-tooltip-arrow { background: #ffffff }`
+- **Interactive Accent / Highlight**: `#393239` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#767676` — grounded in `var(--muted-ui)` in `:root`
 - **Structural Hairline Border**: `#e1e1e1` — grounded in `var(--line-light)` in `:root`
 - **Variable Token (`--ink`)**: `#111111` — grounded in `var(--ink)` in `:root`
@@ -256,19 +256,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `both-sides-the7eye-org-il_en` (`Extremists on Both Sides`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.lang-wrap> — `both-sides-the7eye-org-il_en`)**:
    - DOM & Selectors: Landmark `<nav class="lang-wrap">` (`57x28px`) hosting `Extremists on Both Sides` navigation (`עברית · English · العربية`), DOM attributes (`data-page="0"`, `data-page="1"`, `data-page="2"`, `data-page="3"`), and stylesheet rule `html { touch-action: pan-x pan-y; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.lang-wrap> — `both-sides-the7eye-org-il_en`)` (`both-sides-the7eye-org-il_en`) adapts across `@media (max-width: 600px)`, `@media (max-width: 600px) and (hover: hover) and (pointer: fine)`, `@media (min-width: 601px)`, `@media (min-width: 640px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.37,0,0.63,1)` transitions and links `עברית · English · العربية`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.lang-wrap> — both-sides-the7eye-org-il_en)** (`both-sides-the7eye-org-il_en`) adapts across `@media (max-width: 600px)`, `@media (max-width: 600px) and (hover: hover) and (pointer: fine)`, `@media (min-width: 601px)`, `@media (min-width: 640px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.37,0,0.63,1)` transitions and links `עברית · English · العربية`.
 2. **Hero Stage & Focal Lead (<section.text-section> — `Extremists on Both Sides`)**:
    - DOM & Selectors: Landmark `<section class="text-section">` presenting display lead `Extremists on Both Sides` and copy excerpt *"The project shows 14,877 documented political actions that took p"* over `#fdfcff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×2616px` mobile) sets `#fdfcff` background with `#000000` headline `Extremists on Both Sides`.
 3. **Primary Showcase & Content Grid (<section.text-section:nth(2)> — `In recent years, Israeli citizens `)**:
-   - DOM & Selectors: Landmark `<section class="text-section">` rendering section `In recent years, Israeli citizens have become div...` with copy *"An analysis of political activity across Israel’s political camps"*, asset references (`favicon.svg`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png`), and grid rule `body { background: var(--bg); }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.text-section:nth(2)> — `In recent years, Israeli citizens `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `2px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="text-section">` rendering section `In recent years, Israeli citizens have become div...` with copy *"An analysis of political activity across Israel’s political camps"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `style.css`), and grid rule `body { background: var(--bg); }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.text-section:nth(2)> — In recent years, Israeli citizens )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `2px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.text-section:nth(3)> — `Both camps include groups that bri`)**:
-   - DOM & Selectors: Landmark `<section class="text-section">` framing `Both camps include groups that bring their politi...` and `Because of their on-the-ground activity, these gr...` (*"Hover over a square to view the event description and scale."*) with `#ffffff` surface cards, `#25d366` accents, and `after { -webkit-user-select: none !important; user-select: none !important; -web... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.text-section:nth(3)> — `Both camps include groups that bri`)` uses `16px`, `4px`, `6px`, `8px` radii, `#25d366` highlights, and assets (favicon.svg, favicon-32.png, favicon-192.png).
-5. **Colophon & Global Directory Footer (<footer.page0-dots-overlay> — `https://both-sides.the7eye.org.il/en/`)**:
-   - DOM & Selectors: Landmark `<footer class="page0-dots-overlay">` anchoring `Extremists on Both Sides` footer links (`עברית · English · العربية`), copy *"Press and hold a square to view the event description and sc"*, and `#e1e1e1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.page0-dots-overlay> — `https://both-sides.the7eye.org.il/en/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2px` lateral canvas padding with `8px` grid gap and attributes (data-page="0", data-page="1", data-page="2").
+   - DOM & Selectors: Landmark `<section class="text-section">` framing `Both camps include groups that bring their politi...` and `Because of their on-the-ground activity, these gr...` (*"Hover over a square to view the event description and scale."*) with `#ffffff` surface cards, `#393239` accents, and `.fold-number-badge.is-visible { display: block; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.text-section:nth(3)> — Both camps include groups that bri)** uses `16px`, `4px`, `6px`, `8px` radii, `#393239` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
+5. **Colophon & Global Directory Footer (<footer.lang-wrap> — `https://both-sides.the7eye.org.il/en/`)**:
+   - DOM & Selectors: Landmark `<footer class="lang-wrap">` anchoring `Extremists on Both Sides` footer links (`עברית · English · العربية`), copy *"Press and hold a square to view the event description and sc"*, and `#e1e1e1` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.lang-wrap> — https://both-sides.the7eye.org.il/en/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2px` lateral canvas padding with `8px` grid gap and attributes (data-page="0", data-page="1", data-page="2").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The project shows 14,877 documented political actions that took place in public sp..."*
@@ -281,18 +281,20 @@ Scaffold `both-sides-the7eye-org-il_en` (`Extremists on Both Sides`) with these 
 - **Extracted Stylesheet Rules (`both-sides-the7eye-org-il_en`)**:
 - `html { touch-action: pan-x pan-y; }`
 - `body { background: var(--bg); }`
-- `after { -webkit-user-select: none !important; user-select: none !important; -web... }`
 - `.fold-number-badge.is-visible { display: block; }`
-- `.fold-number-badge.is-dot { display: none; }`
+- `.fold-picker.is-open { display: block; }`
+- `.fold-picker-row:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.page9-title-row .page9-header-su...`**: `transition: opacity var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
-- **Selector `-title-row .text-card .text-card-...`**: `transition: opacity var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
-- **Selector `page9-title-row .text-card .text-...`**: `transition: background var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
+- **Selector `.page9-title-row .page9-header-subtitle`**: `transition: opacity var(--fade-ms) ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
+- **Selector `.page9-header`**: `transition: opacity 0.7s ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
+- **Selector `.page9-zone-wrap-extreme`**: `transition: opacity 0.7s ease-out` extracted from `both-sides-the7eye-org-il_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<nav.lang-wrap>` and `<section.text-section:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `21770px` across 4 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Extremists on Both Sides (0%) -> The events shown took place... (24%) -> #page-9 (29%) -> #page-10 (49%).
+- **Dynamic Hero Entry Choreography (`both-sides-the7eye-org-il_en`)**: Orchestrate `<section.text-section>` (`Extremists on Both Sides`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`both-sides-the7eye-org-il_en`)**: Implement `native` progression up to `21770px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`both-sides-the7eye-org-il_en`)**: Extremists on Both Sides (0%) -> The events shown took place... (24%) -> #page-9 (29%) -> #page-10 (49%).
+- **Hover & State Micro-Physics (`both-sides-the7eye-org-il_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.text-section>` and `<section.text-section:nth(2)>` with `cubic-bezier(0.22,1,0.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `both-sides-the7eye-org-il_en`.

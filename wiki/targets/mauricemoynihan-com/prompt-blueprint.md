@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mauricemoynihan-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "mauricemoynihan-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#ff0000`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#161511`)"
 ---
 
 # UI Design System & Master Generation Blueprint: mauricemoynihan-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Maurice Moynihan** (`https://mauricemoynihan.com`). Advertising creative director, Melbourne. A portfolio. Some of it won things. It also has an album, which hasn’t.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#ff0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#161511`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efede6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#161511` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efede6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#161511` accents.
   - **Grounded Typographic Hierarchy**: Uses `Archivo` across display (`MAURICE MOYNIHAN`) and body copy, paired with `Space Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.35,.05,.4,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.35,.05,.4,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -60,9 +60,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#efede6` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#161511` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `var(--paper)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff0000` | `.nav a:hover { color: red }` (`#ff0000`) |
+| **Interactive Accent / Highlight** | `#161511` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#4c4a43` | `var(--ink-soft)` in `:root` |
 | **Structural Hairline Border** | `#a3a19b` | `.about-hero h1 a { border-bottom: #a3a19b }` |
 | **Variable Token (`--bone-deep`)** | `#e6e3d9` | `var(--bone-deep)` in `:root` |
@@ -112,9 +112,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#f
 ### Per-Element Transition & Choreography Rules
 - **Selector `.skip`**: `transition: top .15s` extracted from `mauricemoynihan-com` stylesheet.
 - **Selector `.nav--home`**: `transition: background .18s ease` extracted from `mauricemoynihan-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `mauricemoynihan-com` stylesheet.
+- **Selector `.nav-icon`**: `transition: transform .16s ease` extracted from `mauricemoynihan-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.35,.05,.4,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.hero:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7938px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -132,7 +132,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: MAURICE MOYNIHAN                                               | │
-│ | Substrate: #efede6 | Ink: #161511 | Accent: #ff0000                | │
+│ | Substrate: #efede6 | Ink: #000000 | Accent: #161511                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hero:nth(2)>) max-w: 1440px                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -167,13 +167,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `mauricemoynihan-com`)**:
-   - Landmark `<header class="nav nav--home">` (`1440x49px`) hosting `Maurice Moynihan` navigation (`Advertising · adnauseum.ai · Music · About`), DOM attributes (`data-src="assets/koi/koi_a.webp"`, `data-src2="assets/koi/koi_b.webp"`, `data-panel`, `data-ink-top="0.7539"`), and stylesheet rule `html { scroll-behavior:smooth; }`.
+   - Landmark `<header class="nav nav--home">` (`1440x49px`) hosting `Maurice Moynihan` navigation (`Advertising · adnauseum.ai · Music · About`), DOM attributes (`data-panel`, `data-cards="8"`, `data-nosnippet`, `data-cards="8"`), and stylesheet rule `html { scroll-behavior:smooth; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `MAURICE MOYNIHAN`)**:
-   - Landmark `<section class="hero">` presenting display lead `MAURICE MOYNIHAN` and copy excerpt *"is a Creative Director, Songwriter and Governor of the Central Ba"* over `#efede6` canvas and `#161511` ink.
+   - Landmark `<section class="hero">` presenting display lead `MAURICE MOYNIHAN` and copy excerpt *"is a Creative Director, Songwriter and Governor of the Central Ba"* over `#efede6` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hero:nth(2)> — `Maurice Moynihan`)**:
-   - Landmark `<section class="hero">` rendering section `Maurice Moynihan` with copy *"is a Creative Director, Songwriter and Governor of the Central Ba"*, asset references (`apple-touch-icon.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `video { max-width:100%;display:block; }`.
+   - Landmark `<section class="hero">` rendering section `Maurice Moynihan` with copy *"is a Creative Director, Songwriter and Governor of the Central Ba"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `style.css`), and grid rule `.skip:focus { top:.8rem; }`.
 4. **Interactive Detail & Feature Matrix (<section.hero:nth(3)> — `is a Creative Director, Songwriter`)**:
-   - Landmark `<section class="hero">` framing `is a Creative Director, Songwriter and Governor ` and `Things that made people buy other things.` (*"Things that made people buy other things."*) with `#ffffff` surface cards, `#ff0000` accents, and `selection { background:var(--red);color:var(--bone); }`.
+   - Landmark `<section class="hero">` framing `is a Creative Director, Songwriter and Governor ` and `Things that made people buy other things.` (*"Things that made people buy other things."*) with `#ffffff` surface cards, `#161511` accents, and `.m--soft { color:var(--ink-soft); }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://mauricemoynihan.com`)**:
    - Landmark `<footer class="footer">` anchoring `Maurice Moynihan` footer links (`Advertising · adnauseum.ai · Music · About`), copy *"It's not stealing if they put it in an award annual."*, and `#a3a19b` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -189,13 +189,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `mauricemoynihan-com` (**Maurice Moynihan** — `https://mauricemoynihan.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#ff0000`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#efede6` / `#161511`).
 - **Identity & Domain Context**: Advertising creative director, Melbourne. A portfolio. Some of it won things. It also has an album, which hasn’t.
-- **Primary Substrate**: `#efede6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#161511`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#efede6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#161511`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efede6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#161511` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efede6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#161511` accents.
   - **Grounded Typographic Hierarchy**: Uses `Archivo` across display (`MAURICE MOYNIHAN`) and body copy, paired with `Space Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.35,.05,.4,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.35,.05,.4,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `mauricemoynihan-com` in your global stylesheet:
@@ -223,9 +223,9 @@ Declare and consume these exact custom properties extracted from `mauricemoyniha
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#efede6` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#161511` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `var(--paper)` in `:root`
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.nav a:hover { color: red }` (`#ff0000`)
+- **Interactive Accent / Highlight**: `#161511` — grounded in live computed `a` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#4c4a43` — grounded in `var(--ink-soft)` in `:root`
 - **Structural Hairline Border**: `#a3a19b` — grounded in `.about-hero h1 a { border-bottom: #a3a19b }`
 - **Variable Token (`--bone-deep`)**: `#e6e3d9` — grounded in `var(--bone-deep)` in `:root`
@@ -252,20 +252,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `mauricemoynihan-com` (`Maurice Moynihan`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `mauricemoynihan-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav nav--home">` (`1440x49px`) hosting `Maurice Moynihan` navigation (`Advertising · adnauseum.ai · Music · About`), DOM attributes (`data-src="assets/koi/koi_a.webp"`, `data-src2="assets/koi/koi_b.webp"`, `data-panel`, `data-ink-top="0.7539"`), and stylesheet rule `html { scroll-behavior:smooth; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `mauricemoynihan-com`)` (`mauricemoynihan-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-height:800px) and (min-width:769px)`, `@media (min-width:769px)`, `@media (max-width:768px)` with `cubic-bezier(.35,.05,.4,1)`, `cubic-bezier(.45,0,.25,1)`, `cubic-bezier(.2,.8,.3,1)` transitions and links `Advertising · adnauseum.ai · Music · About`.
+   - DOM & Selectors: Landmark `<header class="nav nav--home">` (`1440x49px`) hosting `Maurice Moynihan` navigation (`Advertising · adnauseum.ai · Music · About`), DOM attributes (`data-panel`, `data-cards="8"`, `data-nosnippet`, `data-cards="8"`), and stylesheet rule `html { scroll-behavior:smooth; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — mauricemoynihan-com)** (`mauricemoynihan-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-height:800px) and (min-width:769px)`, `@media (min-width:769px)`, `@media (max-width:768px)` with `cubic-bezier(.35,.05,.4,1)`, `cubic-bezier(.45,0,.25,1)`, `cubic-bezier(.2,.8,.3,1)` transitions and links `Advertising · adnauseum.ai · Music · About`.
 2. **Hero Stage & Focal Lead (<section.hero> — `MAURICE MOYNIHAN`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `MAURICE MOYNIHAN` and copy excerpt *"is a Creative Director, Songwriter and Governor of the Central Ba"* over `#efede6` canvas and `#161511` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#efede6` background with `#161511` headline `MAURICE MOYNIHAN`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `MAURICE MOYNIHAN` and copy excerpt *"is a Creative Director, Songwriter and Governor of the Central Ba"* over `#efede6` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#efede6` background with `#000000` headline `MAURICE MOYNIHAN`.
 3. **Primary Showcase & Content Grid (<section.hero:nth(2)> — `Maurice Moynihan`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` rendering section `Maurice Moynihan` with copy *"is a Creative Director, Songwriter and Governor of the Central Ba"*, asset references (`apple-touch-icon.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `video { max-width:100%;display:block; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero:nth(2)> — `Maurice Moynihan`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero">` rendering section `Maurice Moynihan` with copy *"is a Creative Director, Songwriter and Governor of the Central Ba"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `style.css`), and grid rule `.skip:focus { top:.8rem; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero:nth(2)> — Maurice Moynihan)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.hero:nth(3)> — `is a Creative Director, Songwriter`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` framing `is a Creative Director, Songwriter and Governor ` and `Things that made people buy other things.` (*"Things that made people buy other things."*) with `#ffffff` surface cards, `#ff0000` accents, and `selection { background:var(--red);color:var(--bone); }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hero:nth(3)> — `is a Creative Director, Songwriter`)` uses `2px`, `1px`, `50%`, `42px` radii, `#ff0000` highlights, and assets (apple-touch-icon.png, fonts.googleapis.com, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<section class="hero">` framing `is a Creative Director, Songwriter and Governor ` and `Things that made people buy other things.` (*"Things that made people buy other things."*) with `#ffffff` surface cards, `#161511` accents, and `.m--soft { color:var(--ink-soft); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hero:nth(3)> — is a Creative Director, Songwriter)** uses `2px`, `1px`, `50%`, `42px` radii, `#161511` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://mauricemoynihan.com`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Maurice Moynihan` footer links (`Advertising · adnauseum.ai · Music · About`), copy *"It's not stealing if they put it in an award annual."*, and `#a3a19b` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://mauricemoynihan.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `48px` lateral canvas padding with `16px` grid gap and attributes (data-src="assets/koi/koi_a.webp", data-src2="assets/koi/koi_b.webp", data-panel).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://mauricemoynihan.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `48px` lateral canvas padding with `16px` grid gap and attributes (data-panel, data-cards="8", data-nosnippet).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"is a Creative Director, Songwriter and Governor of the Central Bank of Ireland."*
@@ -277,19 +277,21 @@ Scaffold `mauricemoynihan-com` (`Maurice Moynihan`) with these exact structural 
 - **Primary Easing Functions**: `cubic-bezier(.35,.05,.4,1)`, `cubic-bezier(.45,0,.25,1)`, `cubic-bezier(.2,.8,.3,1)`
 - **Extracted Stylesheet Rules (`mauricemoynihan-com`)**:
 - `html { scroll-behavior:smooth; }`
-- `video { max-width:100%;display:block; }`
-- `selection { background:var(--red);color:var(--bone); }`
-- `focus-visible { outline:3px solid var(--red);outline-offset:3px;border-radius:1px; }`
 - `.skip:focus { top:.8rem; }`
+- `.m--soft { color:var(--ink-soft); }`
+- `.nav__name:hover { color:var(--red-deep); }`
+- `.mark { height:5.96rem;width:10.26rem;margin:-.48rem;display:block; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.skip`**: `transition: top .15s` extracted from `mauricemoynihan-com` stylesheet.
 - **Selector `.nav--home`**: `transition: background .18s ease` extracted from `mauricemoynihan-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `mauricemoynihan-com` stylesheet.
+- **Selector `.nav-icon`**: `transition: transform .16s ease` extracted from `mauricemoynihan-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.35,.05,.4,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.hero:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7938px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: MAURICE MOYNIHAN (0%).
+- **Dynamic Hero Entry Choreography (`mauricemoynihan-com`)**: Orchestrate `<section.hero>` (`MAURICE MOYNIHAN`, `117.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.35,.05,.4,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`mauricemoynihan-com`)**: Implement `native` progression up to `7938px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`mauricemoynihan-com`)**: MAURICE MOYNIHAN (0%).
+- **Hover & State Micro-Physics (`mauricemoynihan-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.hero:nth(2)>` with `cubic-bezier(.35,.05,.4,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `mauricemoynihan-com`.

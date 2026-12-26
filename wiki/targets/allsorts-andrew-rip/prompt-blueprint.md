@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: allsorts-andrew-rip"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "allsorts-andrew-rip"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Allsorts · Andrew Robinson** (`https://allsorts.andrew.rip`). Liquorice allsorts to throw, pile and frame, rendered in your browser. Save one as a wallpaper. By Andrew Robinson.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#dddddd`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#dddddd` accents.
@@ -61,9 +61,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#111111` | `.lens.svelte-11id0ew { background: #111111 }` |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#dddddd` | `.panel.svelte-1yxt74e button { color: #dddddd }` |
-| **Secondary / Muted Copy** | `#777777` | `.dim.svelte-1tmptad { color: #777777 }` |
+| **Secondary / Muted Copy** | `#999999` | `.quiet.svelte-1yxt74e { color: #999999 }` |
 | **Structural Hairline Border** | `#262626` | `.total.svelte-qxof8p { border-top: #262626 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -72,9 +72,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--size` | `48px` | Layout / Spatial Grid Token |
 | `--allsorts-andrew--bg` | `#000000` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--allsorts-andrew--ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
-| `--allsorts-andrew--surface` | `#111111` | Surface Substrate (computed-derived) |
+| `--allsorts-andrew--surface` | `#141414` | Surface Substrate (computed-derived) |
 | `--allsorts-andrew--accent` | `#dddddd` | Interactive Accent (computed-derived) |
-| `--allsorts-andrew--muted` | `#777777` | Secondary Ink (computed-derived) |
+| `--allsorts-andrew--muted` | `#999999` | Secondary Ink (computed-derived) |
 | `--allsorts-andrew--border` | `#262626` | Structural Border (computed-derived) |
 | `--allsorts-andrew--container` | `1440px` | Container Bound (computed-derived) |
 | `--allsorts-andrew--gap` | `12px` | Grid Gutter (computed-derived) |
@@ -93,7 +93,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `15px`, `13px`, `12px`, `14px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 28px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `15px`, `13px`, `12px`, `14px`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 21.75px`, `font-weight: 300`).
@@ -108,7 +108,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Per-Element Transition & Choreography Rules
 - **Selector `button.svelte-hg5siv`**: `transition: opacity .2s` extracted from `allsorts-andrew-rip` stylesheet.
 - **Selector `.lens.svelte-11id0ew`**: `transition: left .25s,top .25s` extracted from `allsorts-andrew-rip` stylesheet.
-- **Selector `.close.svelte-11id0ew`**: `transition: left .25s,top .25s` extracted from `allsorts-andrew-rip` stylesheet.
+- **Selector `header.svelte-11fl5y6`**: `transition: opacity .6s` extracted from `allsorts-andrew-rip` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -163,13 +163,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.stage> — `allsorts-andrew-rip`)**:
-   - Landmark `<header class="stage">` (`1440px`) hosting `Allsorts · Andrew Robinson` navigation (`Andrew Robinson`), DOM attributes (`data-website-id="ffd157e7-cca9-4ad9-ad..."`, `data-domains="allsorts.andrew.rip"`, `data-auto-track="true"`, `data-auto-pageview="false"`), and stylesheet rule `font-face { font-family:Soehne;src:url(../../../fonts/soehne-leicht.woff2)format("wo... }`.
+   - Landmark `<header class="stage">` (`1440px`) hosting `Allsorts · Andrew Robinson` navigation (`Andrew Robinson`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-status="unsupported"`, `data-render`, `data-fallback`), and stylesheet rule `.row.svelte-qxof8p { justify-content:space-between;gap:12px;display:flex }`.
 2. **Hero Stage & Focal Lead (<div.svelte-1pzb9eq> — `Allsorts · Andrew Robinson`)**:
    - Landmark `<div class="svelte-1pzb9eq">` presenting display lead `Allsorts · Andrew Robinson` and copy excerpt *"Allsorts Andrew Robinson"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<div.light> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<div class="light">` rendering section `Featured Work & Interactive Showcase` with copy *"Liquorice allsorts to throw, pile and frame, rendered on your gra"*, asset references (`start.ChVgNEA1.js`, `payload.DSmR2FwN.js`, `CRzLMJPS.js`, `CKKoTArS.js`), and grid rule `body { overscroll-behavior:none;background:000;margin:0 }`.
+   - Landmark `<div class="light">` rendering section `Featured Work & Interactive Showcase` with copy *"Liquorice allsorts to throw, pile and frame, rendered on your gra"*, asset references (`soehne-leicht.woff2`, `soehne-kraftig.woff2`, `loading.webp`, `studio_small_08_1k.rgbe.bin`), and grid rule `.total.svelte-qxof8p { border-top:1px solid ffffff26;margin-top:2px;padding-top:2px }`.
 4. **Interactive Detail & Feature Matrix (<div.fallback> — `Technical Architecture & Narrative`)**:
-   - Landmark `<div class="fallback">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Open it in the latest Chrome, Edge or Safari. In an app? Open it "*) with `#111111` surface cards, `#dddddd` accents, and `.row.svelte-qxof8p { justify-content:space-between;gap:12px;display:flex }`.
+   - Landmark `<div class="fallback">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Open it in the latest Chrome, Edge or Safari. In an app? Open it "*) with `#141414` surface cards, `#dddddd` accents, and `.sweet.svelte-esktno { pointer-events:none;display:block;overflow:hidden }`.
 5. **Colophon & Global Directory Footer (<footer.words> — `https://allsorts.andrew.rip`)**:
    - Landmark `<footer class="words">` anchoring `Allsorts · Andrew Robinson` footer links (`Andrew Robinson`), copy *"Technical Architecture & Narrative"*, and `#262626` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -201,9 +201,9 @@ Declare and consume these exact custom properties extracted from `allsorts-andre
   --size: 48px; /* Layout / Spatial Grid Token (allsorts-andrew-rip) */
   --allsorts-andrew--bg: #000000; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (allsorts-andrew-rip) */
   --allsorts-andrew--ink: #ffffff; /* Primary Typography Ink (computed-derived) (allsorts-andrew-rip) */
-  --allsorts-andrew--surface: #111111; /* Surface Substrate (computed-derived) (allsorts-andrew-rip) */
+  --allsorts-andrew--surface: #141414; /* Surface Substrate (computed-derived) (allsorts-andrew-rip) */
   --allsorts-andrew--accent: #dddddd; /* Interactive Accent (computed-derived) (allsorts-andrew-rip) */
-  --allsorts-andrew--muted: #777777; /* Secondary Ink (computed-derived) (allsorts-andrew-rip) */
+  --allsorts-andrew--muted: #999999; /* Secondary Ink (computed-derived) (allsorts-andrew-rip) */
   --allsorts-andrew--border: #262626; /* Structural Border (computed-derived) (allsorts-andrew-rip) */
   --allsorts-andrew--container: 1440px; /* Container Bound (computed-derived) (allsorts-andrew-rip) */
   --allsorts-andrew--gap: 12px; /* Grid Gutter (computed-derived) (allsorts-andrew-rip) */
@@ -217,9 +217,9 @@ Declare and consume these exact custom properties extracted from `allsorts-andre
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#111111` — grounded in `.lens.svelte-11id0ew { background: #111111 }`
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#dddddd` — grounded in `.panel.svelte-1yxt74e button { color: #dddddd }`
-- **Secondary / Muted Copy**: `#777777` — grounded in `.dim.svelte-1tmptad { color: #777777 }`
+- **Secondary / Muted Copy**: `#999999` — grounded in `.quiet.svelte-1yxt74e { color: #999999 }`
 - **Structural Hairline Border**: `#262626` — grounded in `.total.svelte-qxof8p { border-top: #262626 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -236,7 +236,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Soehne`
 - **Body Font Stack**: `Tiempos Fine`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `16px`, `15px`, `13px`, `12px`, `14px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 28px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: observed font-size ladder: `16px`, `15px`, `13px`, `12px`, `14px`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 21.75px`, `font-weight: 300`)
@@ -244,20 +244,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `allsorts-andrew-rip` (`Allsorts · Andrew Robinson`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.stage> — `allsorts-andrew-rip`)**:
-   - DOM & Selectors: Landmark `<header class="stage">` (`1440px`) hosting `Allsorts · Andrew Robinson` navigation (`Andrew Robinson`), DOM attributes (`data-website-id="ffd157e7-cca9-4ad9-ad..."`, `data-domains="allsorts.andrew.rip"`, `data-auto-track="true"`, `data-auto-pageview="false"`), and stylesheet rule `font-face { font-family:Soehne;src:url(../../../fonts/soehne-leicht.woff2)format("wo... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.stage> — `allsorts-andrew-rip`)` (`allsorts-andrew-rip`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width<=480px)`, `@media (width<=640px),(pointer:coarse) and (height<=500px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Andrew Robinson`.
+   - DOM & Selectors: Landmark `<header class="stage">` (`1440px`) hosting `Allsorts · Andrew Robinson` navigation (`Andrew Robinson`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-status="unsupported"`, `data-render`, `data-fallback`), and stylesheet rule `.row.svelte-qxof8p { justify-content:space-between;gap:12px;display:flex }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.stage> — allsorts-andrew-rip)** (`allsorts-andrew-rip`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width<=480px)`, `@media (width<=640px),(pointer:coarse) and (height<=500px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Andrew Robinson`.
 2. **Hero Stage & Focal Lead (<div.svelte-1pzb9eq> — `Allsorts · Andrew Robinson`)**:
    - DOM & Selectors: Landmark `<div class="svelte-1pzb9eq">` presenting display lead `Allsorts · Andrew Robinson` and copy excerpt *"Allsorts Andrew Robinson"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#000000` background with `#ffffff` headline `Allsorts · Andrew Robinson`.
 3. **Primary Showcase & Content Grid (<div.light> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<div class="light">` rendering section `Featured Work & Interactive Showcase` with copy *"Liquorice allsorts to throw, pile and frame, rendered on your gra"*, asset references (`start.ChVgNEA1.js`, `payload.DSmR2FwN.js`, `CRzLMJPS.js`, `CKKoTArS.js`), and grid rule `body { overscroll-behavior:none;background:000;margin:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.light> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="light">` rendering section `Featured Work & Interactive Showcase` with copy *"Liquorice allsorts to throw, pile and frame, rendered on your gra"*, asset references (`soehne-leicht.woff2`, `soehne-kraftig.woff2`, `loading.webp`, `studio_small_08_1k.rgbe.bin`), and grid rule `.total.svelte-qxof8p { border-top:1px solid ffffff26;margin-top:2px;padding-top:2px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.light> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.fallback> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<div class="fallback">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Open it in the latest Chrome, Edge or Safari. In an app? Open it "*) with `#111111` surface cards, `#dddddd` accents, and `.row.svelte-qxof8p { justify-content:space-between;gap:12px;display:flex }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.fallback> — `Technical Architecture & Narrative`)` uses `999px`, `6px`, `4px`, `1px` radii, `#dddddd` highlights, and assets (start.ChVgNEA1.js, payload.DSmR2FwN.js, CRzLMJPS.js).
+   - DOM & Selectors: Landmark `<div class="fallback">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Open it in the latest Chrome, Edge or Safari. In an app? Open it "*) with `#141414` surface cards, `#dddddd` accents, and `.sweet.svelte-esktno { pointer-events:none;display:block;overflow:hidden }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.fallback> — Technical Architecture & Narrative)** uses `999px`, `6px`, `4px`, `1px` radii, `#dddddd` highlights, and assets (soehne-leicht.woff2, soehne-kraftig.woff2, loading.webp).
 5. **Colophon & Global Directory Footer (<footer.words> — `https://allsorts.andrew.rip`)**:
    - DOM & Selectors: Landmark `<footer class="words">` anchoring `Allsorts · Andrew Robinson` footer links (`Andrew Robinson`), copy *"Technical Architecture & Narrative"*, and `#262626` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.words> — `https://allsorts.andrew.rip`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `8px` lateral canvas padding with `12px` grid gap and attributes (data-website-id="ffd157e7-cca9-4ad9-ad...", data-domains="allsorts.andrew.rip", data-auto-track="true").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.words> — https://allsorts.andrew.rip)** aligns to `1440px` (full-bleed `100%` viewport stage) with `8px` lateral canvas padding with `12px` grid gap and attributes (data-sveltekit-preload-data="hover", data-status="unsupported", data-render).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Allsorts Andrew Robinson"*
@@ -267,20 +267,22 @@ Scaffold `allsorts-andrew-rip` (`Allsorts · Andrew Robinson`) with these exact 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`allsorts-andrew-rip`)**:
-- `font-face { font-family:Soehne;src:url(../../../fonts/soehne-leicht.woff2)format("wo... }`
-- `body { overscroll-behavior:none;background:000;margin:0 }`
 - `.row.svelte-qxof8p { justify-content:space-between;gap:12px;display:flex }`
-- `.big.svelte-qxof8p { color:fff;font-size:13px }`
 - `.total.svelte-qxof8p { border-top:1px solid ffffff26;margin-top:2px;padding-top:2px }`
+- `.sweet.svelte-esktno { pointer-events:none;display:block;overflow:hidden }`
+- `svg.svelte-1eqehiz { fill:none;stroke:currentColor;stroke-width:1.5px;stroke-linecap:round;st... }`
+- `.soft.svelte-1eqehiz { opacity:.6 }`
 - **Per-Selector Transition Rules**:
 - **Selector `button.svelte-hg5siv`**: `transition: opacity .2s` extracted from `allsorts-andrew-rip` stylesheet.
 - **Selector `.lens.svelte-11id0ew`**: `transition: left .25s,top .25s` extracted from `allsorts-andrew-rip` stylesheet.
-- **Selector `.close.svelte-11id0ew`**: `transition: left .25s,top .25s` extracted from `allsorts-andrew-rip` stylesheet.
+- **Selector `header.svelte-11fl5y6`**: `transition: opacity .6s` extracted from `allsorts-andrew-rip` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`allsorts-andrew-rip`)**: Orchestrate `<div.svelte-1pzb9eq>` (`Allsorts · Andrew Robinson`, `28.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`allsorts-andrew-rip`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`allsorts-andrew-rip`)**: Hero (0%).
+- **Hover & State Micro-Physics (`allsorts-andrew-rip`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.svelte-1pzb9eq>` and `<div.light>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `allsorts-andrew-rip`.

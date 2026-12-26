@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: morphowater-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "morphowater-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 2
 subpages_crawled: 0
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#0000ff` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#d0edff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: morphowater-com
@@ -30,10 +30,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MORPHO · Natural Spring Water from Costa Rica** (`https://morphowater.com`). Discover MORPHO natural spring water from Costa Rica. Explore our source, still water in 12 oz aluminum cans, and our upcoming sparkling...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#d0edff` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#101820` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#101820` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#d0edff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Gotham` across display (`A world within.`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 20px`, padding `69.1094px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
@@ -61,15 +61,14 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#101820` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000080` | `::selection { background: navy }` (`#000080`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.flow-page button:focus-visible { color: blue }` (`#0000ff`) |
+| **Elevated Surface / Card Substrate** | `#000080` | `.nav-left a:after { background: navy }` (`#000080`) |
+| **Interactive Accent / Highlight** | `#d0edff` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#6b7080` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#2b363f` | `var(--menu-rule)` in `:root` (`d0edff24`) |
 | **Variable Token (`--navy`)** | `#0a127b` | `var(--navy)` in `:root` |
 | **Variable Token (`--ink`)** | `#20274a` | `var(--ink)` in `:root` |
 | **Variable Token (`--paper`)** | `#faf9f6` | `var(--paper)` in `:root` |
 | **Variable Token (`--line`)** | `#dbdddf` | `var(--line)` in `:root` |
-| **Variable Token (`--brand-flight`)** | `#d0edff` | `var(--brand-flight)` in `:root` |
 | **Variable Token (`--brand-blue`)** | `#0056d4` | `var(--brand-blue)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -103,8 +102,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 97.92px`, `line-height: 88.128px`, `font-weight: 300`, `letter-spacing: -6.3648px`); rule `h1` (`font-size: clamp(68px,7.6vw,120px)`, `line-height: 1.015`, `letter-spacing: -5px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 133.92px`, `line-height: 124.546px`, `font-weight: 400`, `letter-spacing: -7.3656px`); rule `h2` (`font-size: clamp(43px,4vw,62px)`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-reveal: 1`; rule `p` (`font-size: 11px`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 133.92px`, `line-height: 124.546px`, `font-weight: 400`, `letter-spacing: -7.3656px`); rule `)h2` (`font-size: clamp(43px,4.45vw,70px)`, `line-height: 1.1`, `letter-spacing: -2.5px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-reveal: 1`; rule `)body` (`font-size: 16px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `nav` (`font-size: 11px`).
 
 ---
@@ -138,14 +137,14 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.flow-journey> (w=1440px)                      | │
 │ | H1: A world within.                                                | │
-│ | Substrate: #101820 | Ink: #ffffff | Accent: #0000ff                | │
+│ | Substrate: #101820 | Ink: #ffffff | Accent: #d0edff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.territory-journey) max-w: 1000px           | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | A small click. A world opens |  | Let the outside in.          | | │
+│ | | NATURAL COSTA RICAN SPRING W |  | Natural spring water from Co | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<article.territory-panel>) — Back to what matters.  | │
+│ | DETAIL MODULE (<article.territory-panel>) — Still and sparkling.   | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.flow-footer>) | https://morphowater.com              │
 └────────────────────────────────────────────────────────────────────────┘
@@ -162,10 +161,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 │ | H1: A world within.                                                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.territory-jou) — 1-Col Stack              | │
-│ | [ Item 1: A small click. A world opens.                          ] | │
-│ | [ Item 2: Let the outside in.                                    ] | │
+│ | [ Item 1: NATURAL COSTA RICAN SPRING WATER                       ] | │
+│ | [ Item 2: Natural spring water from Costa Rica.                  ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<article.territory-panel) — 1-Col (Back to what matte) │
+│ | DETAIL STACK (<article.territory-panel) — 1-Col (Still and sparklin) │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.flow-footer>) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -173,13 +172,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.morpho-header> — `morphowater-com`)**:
-   - Landmark `<header class="morpho-header">` (`1440x94px`) hosting `MORPHO · Natural Spring Water from C` navigation (`The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`), DOM attributes (`data-journey-critical`, `data-journey-styles`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `root { --navy:0a127b;--ink:20274a;--paper:faf9f6;--muted:6b7080;--line:dbdddF;-... }`.
+   - Landmark `<header class="morpho-header">` (`1440x94px`) hosting `MORPHO · Natural Spring Water from C` navigation (`The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`), DOM attributes (`data-footer="false"`, `data-nature-player="true"`, `data-state="idle"`, `data-context="none"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
 2. **Hero Stage & Focal Lead (<section.flow-journey> — `A world within.`)**:
    - Landmark `<section class="flow-journey">` presenting display lead `A world within.` and copy excerpt *"NATURAL COSTA RICAN SPRING WATER"* over `#101820` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.territory-journey> — `A small click. A world opens.`)**:
-   - Landmark `<section class="territory-journey coastal-story">` rendering section `A small click. A world opens.` with copy *"Natural spring water from Costa Rica."*, asset references (`gotham-light-common.woff2`, `gotham-book-common.woff2`, `publico-headline-light-italic-com...`, `wordmark-white.webp`), and grid rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
-4. **Interactive Detail & Feature Matrix (<article.territory-panel> — `Let the outside in.`)**:
-   - Landmark `<article class="territory-panel">` framing `Let the outside in.` and `Back to what matters.` (*"Still and sparkling. In aluminum cans."*) with `#000080` surface cards, `#0000ff` accents, and `button { color:inherit }`.
+3. **Primary Showcase & Content Grid (<section.territory-journey> — `NATURAL COSTA RICAN SPRING WATER`)**:
+   - Landmark `<section class="territory-journey coastal-story">` rendering section `NATURAL COSTA RICAN SPRING WATER` with copy *"Natural spring water from Costa Rica."*, asset references (`gotham-light-common.woff2`, `gotham-book-common.woff2`, `publico-headline-light-italic-com...`, `wordmark-white.webp`), and grid rule `button { font:inherit;cursor:pointer }`.
+4. **Interactive Detail & Feature Matrix (<article.territory-panel> — `Natural spring water from Costa Ri`)**:
+   - Landmark `<article class="territory-panel">` framing `Natural spring water from Costa Rica.` and `Still and sparkling. In aluminum cans.` (*"Still and sparkling. In aluminum cans."*) with `#000080` surface cards, `#d0edff` accents, and `.site { overflow:clip;--scroll:0px }`.
 5. **Colophon & Global Directory Footer (<footer.flow-footer> — `https://morphowater.com`)**:
    - Landmark `<footer class="flow-footer morpho-footer">` anchoring `MORPHO · Natural Spring Water fr` footer links (`The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`), copy *"FROM COSTA RICA. INTO YOUR ELEMENT."*, and `#2b363f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -196,11 +195,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `morphowater-com` (**MORPHO · Natural Spring Water from Costa Rica** — `https://morphowater.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#0000ff` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#d0edff` accent).
 - **Identity & Domain Context**: Discover MORPHO natural spring water from Costa Rica. Explore our source, still water in 12 oz aluminum cans, and our upcoming sparkling...
-- **Primary Substrate**: `#101820` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#101820` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#d0edff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#101820` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#101820` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#d0edff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Gotham` across display (`A world within.`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 20px`, padding `69.1094px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
@@ -231,15 +230,14 @@ Declare and consume these exact custom properties extracted from `morphowater-co
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#101820` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000080` — grounded in `::selection { background: navy }` (`#000080`)
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.flow-page button:focus-visible { color: blue }` (`#0000ff`)
+- **Elevated Surface / Card Substrate**: `#000080` — grounded in `.nav-left a:after { background: navy }` (`#000080`)
+- **Interactive Accent / Highlight**: `#d0edff` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#6b7080` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#2b363f` — grounded in `var(--menu-rule)` in `:root` (`d0edff24`)
 - **Variable Token (`--navy`)**: `#0a127b` — grounded in `var(--navy)` in `:root`
 - **Variable Token (`--ink`)**: `#20274a` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--paper`)**: `#faf9f6` — grounded in `var(--paper)` in `:root`
 - **Variable Token (`--line`)**: `#dbdddf` — grounded in `var(--line)` in `:root`
-- **Variable Token (`--brand-flight`)**: `#d0edff` — grounded in `var(--brand-flight)` in `:root`
 - **Variable Token (`--brand-blue`)**: `#0056d4` — grounded in `var(--brand-blue)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -257,27 +255,27 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Body Font Stack**: `Gotham`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 97.92px`, `line-height: 88.128px`, `font-weight: 300`, `letter-spacing: -6.3648px`); rule `h1` (`font-size: clamp(68px,7.6vw,120px)`, `line-height: 1.015`, `letter-spacing: -5px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 133.92px`, `line-height: 124.546px`, `font-weight: 400`, `letter-spacing: -7.3656px`); rule `h2` (`font-size: clamp(43px,4vw,62px)`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-reveal: 1`; rule `p` (`font-size: 11px`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 133.92px`, `line-height: 124.546px`, `font-weight: 400`, `letter-spacing: -7.3656px`); rule `)h2` (`font-size: clamp(43px,4.45vw,70px)`, `line-height: 1.1`, `letter-spacing: -2.5px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-reveal: 1`; rule `)body` (`font-size: 16px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `nav` (`font-size: 11px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `morphowater-com` (`MORPHO · Natural Spring Water from Costa Rica`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.morpho-header> — `morphowater-com`)**:
-   - DOM & Selectors: Landmark `<header class="morpho-header">` (`1440x94px`) hosting `MORPHO · Natural Spring Water from C` navigation (`The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`), DOM attributes (`data-journey-critical`, `data-journey-styles`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `root { --navy:0a127b;--ink:20274a;--paper:faf9f6;--muted:6b7080;--line:dbdddF;-... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.morpho-header> — `morphowater-com`)` (`morphowater-com`) adapts across `@media (prefers-reduced-motion:no-preference)`, `@media (min-width:1600px)`, `@media (max-width:1100px)`, `@media (max-width:760px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.12,.55,.25,1)` transitions and links `The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`.
+   - DOM & Selectors: Landmark `<header class="morpho-header">` (`1440x94px`) hosting `MORPHO · Natural Spring Water from C` navigation (`The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`), DOM attributes (`data-footer="false"`, `data-nature-player="true"`, `data-state="idle"`, `data-context="none"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.morpho-header> — morphowater-com)** (`morphowater-com`) adapts across `@media (prefers-reduced-motion:no-preference)`, `@media (min-width:1600px)`, `@media (max-width:1100px)`, `@media (max-width:760px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.12,.55,.25,1)` transitions and links `The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`.
 2. **Hero Stage & Focal Lead (<section.flow-journey> — `A world within.`)**:
    - DOM & Selectors: Landmark `<section class="flow-journey">` presenting display lead `A world within.` and copy excerpt *"NATURAL COSTA RICAN SPRING WATER"* over `#101820` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#101820` background with `#ffffff` headline `A world within.`.
-3. **Primary Showcase & Content Grid (<section.territory-journey> — `A small click. A world opens.`)**:
-   - DOM & Selectors: Landmark `<section class="territory-journey coastal-story">` rendering section `A small click. A world opens.` with copy *"Natural spring water from Costa Rica."*, asset references (`gotham-light-common.woff2`, `gotham-book-common.woff2`, `publico-headline-light-italic-com...`, `wordmark-white.webp`), and grid rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.territory-journey> — `A small click. A world opens.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1000px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `69.1094px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<article.territory-panel> — `Let the outside in.`)**:
-   - DOM & Selectors: Landmark `<article class="territory-panel">` framing `Let the outside in.` and `Back to what matters.` (*"Still and sparkling. In aluminum cans."*) with `#000080` surface cards, `#0000ff` accents, and `button { color:inherit }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.territory-panel> — `Let the outside in.`)` uses `999px`, `30px`, `50%`, `40px` radii, `#0000ff` highlights, and assets (gotham-light-common.woff2, gotham-book-common.woff2, publico-headline-light-italic-com...).
+3. **Primary Showcase & Content Grid (<section.territory-journey> — `NATURAL COSTA RICAN SPRING WATER`)**:
+   - DOM & Selectors: Landmark `<section class="territory-journey coastal-story">` rendering section `NATURAL COSTA RICAN SPRING WATER` with copy *"Natural spring water from Costa Rica."*, asset references (`gotham-light-common.woff2`, `gotham-book-common.woff2`, `publico-headline-light-italic-com...`, `wordmark-white.webp`), and grid rule `button { font:inherit;cursor:pointer }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.territory-journey> — NATURAL COSTA RICAN SPRING WATER)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1000px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `69.1094px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.territory-panel> — `Natural spring water from Costa Ri`)**:
+   - DOM & Selectors: Landmark `<article class="territory-panel">` framing `Natural spring water from Costa Rica.` and `Still and sparkling. In aluminum cans.` (*"Still and sparkling. In aluminum cans."*) with `#000080` surface cards, `#d0edff` accents, and `.site { overflow:clip;--scroll:0px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.territory-panel> — Natural spring water from Costa Ri)** uses `999px`, `30px`, `50%`, `40px` radii, `#d0edff` highlights, and assets (gotham-light-common.woff2, gotham-book-common.woff2, publico-headline-light-italic-com...).
 5. **Colophon & Global Directory Footer (<footer.flow-footer> — `https://morphowater.com`)**:
    - DOM & Selectors: Landmark `<footer class="flow-footer morpho-footer">` anchoring `MORPHO · Natural Spring Water fr` footer links (`The beginning · The MORPHO life · Location · The Nicoya way · Inside MORPHO`), copy *"FROM COSTA RICA. INTO YOUR ELEMENT."*, and `#2b363f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.flow-footer> — `https://morphowater.com`)` aligns to `1000px` (non-`@media` desktop container stylesheet rule) with `69.1094px` lateral canvas padding with `20px` grid gap and attributes (data-journey-critical, data-journey-styles, data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.flow-footer> — https://morphowater.com)** aligns to `1000px` (non-`@media` desktop container stylesheet rule) with `69.1094px` lateral canvas padding with `20px` grid gap and attributes (data-footer="false", data-nature-player="true", data-state="idle").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"NATURAL COSTA RICAN SPRING WATER"*
@@ -288,11 +286,11 @@ Scaffold `morphowater-com` (`MORPHO · Natural Spring Water from Costa Rica`) wi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.12,.55,.25,1)`
 - **Extracted Stylesheet Rules (`morphowater-com`)**:
-- `root { --navy:0a127b;--ink:20274a;--paper:faf9f6;--muted:6b7080;--line:dbdddF;-... }`
 - `html { scroll-behavior:smooth;scroll-padding-top:100px }`
-- `button { color:inherit }`
-- `img { display:block;max-width:100% }`
-- `button:focus-visible { outline:2px solid 3278fa;outline-offset:6px }`
+- `button { font:inherit;cursor:pointer }`
+- `.site { overflow:clip;--scroll:0px }`
+- `.header.is-scrolled { box-shadow:0 2px 14px 07132a0d }`
+- `.nav-left { display:flex;gap:28px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.header`**: `transition: box-shadow .3s` extracted from `morphowater-com` stylesheet.
 - **Selector `.nav-left a:after`**: `transition: transform .25s` extracted from `morphowater-com` stylesheet.
@@ -300,8 +298,10 @@ Scaffold `morphowater-com` (`MORPHO · Natural Spring Water from Costa Rica`) wi
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.morpho-header>` and `<section.territory-journey>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.flow-journey>` and `<section.territory-journey>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `24479px` across 2 distinct viewport chapters.
-- **Vertical Chapter Sequence**: A world within. (0%) -> A world within. (4%).
+- **Dynamic Hero Entry Choreography (`morphowater-com`)**: Orchestrate `<section.flow-journey>` (`A world within.`, `97.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`morphowater-com`)**: Implement `native` progression up to `24479px` across `2` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`morphowater-com`)**: A world within. (0%) -> A world within. (4%).
+- **Hover & State Micro-Physics (`morphowater-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.flow-journey>` and `<section.territory-journey>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `morphowater-com`.

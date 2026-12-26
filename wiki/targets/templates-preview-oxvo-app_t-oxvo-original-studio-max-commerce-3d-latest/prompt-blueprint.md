@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
+capture_quality_note: "desktop hero step-01 frame low-signal/fade-in (std=2.33)"
 archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas, `#f9f6ef` ink, `#b29af3` accent)"
 ---
 
@@ -30,12 +31,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **SOLARA HALO S1 · Sound with presence.** (`https://templates-preview.oxvo.app/t/oxvo-original-studio-max-commerce-3d/latest/#/`). Explore SOLARA HALO S1: a portable spatial speaker with a tactile acoustic shell. Choose a finish and try the local reservation preview.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=2.33)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas, `#f9f6ef` ink, `#b29af3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0b0c0f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f6ef` primary typography and `#b29af3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist Variable` across display (`SOUND THAT HOLDS THE ROOM.`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 20px`, padding `22px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 20px`, padding `22px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +47,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=7934px` / doc `8834px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1392px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `22px` lateral canvas padding with `20px` grid gap.
-- **Border Radius Scale**: `8px`, `12px`, `.25rem`, `50%`.
+- **Border Radius Scale**: `8px`, `12px`, `0.25rem`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 20px`).
@@ -99,7 +101,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 69.12px`, `line-height: 67.7376px`, `font-weight: 750`, `letter-spacing: -3.8016px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 66.24px`, `line-height: 65.5776px`, `font-weight: 600`, `letter-spacing: -4.3056px`); rule `h2` (`font-size: 23px`, `letter-spacing: -.04em`, `font-weight: 800`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 11px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--materials-caption-h: 57px`, `--materials-caption-gap: 12px`; rule `small` (`font-size: 10px`, `letter-spacing: .12em`, `font-weight: 600`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--materials-caption-h: 57px`, `--materials-caption-gap: 12px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +111,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
-- **Selector `.commerce-button`**: `transition: transform .22s var(--ease-out),background-color .18s,border-co...` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
+- **Selector `.icon-button`**: `transition: background-color .16s,border-color .16s` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
+- **Selector `.desktop-nav a`**: `transition: color .16s` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
+- **Selector `.drawer-backdrop`**: `transition: opacity .24s var(--ease-smooth)` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.content-band>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.immersive-hero>` and `<section.content-band>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8834px`, deepest scrollY reached `7934px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -137,10 +139,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.content-band>) max-w: 1392px               | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | WRAPPED AROUND AIR.          |  | TACTILE BY DESIGN.           | | │
+│ | | WIDE. TACTILE. SEALED.       |  | Wide listening field         | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<article.is-shown>) — BUILT FOR THE SECOND          | │
+│ | DETAIL MODULE (<article.is-shown>) — Controlled low end            | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.site-footer>) | https://templates-preview.oxvo.app/  │
 └────────────────────────────────────────────────────────────────────────┘
@@ -157,10 +159,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 │ | H1: SOUND THAT HOLDS THE ROOM.                                     | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.content-band>) — 1-Col Stack              | │
-│ | [ Item 1: WRAPPED AROUND AIR.                                    ] | │
-│ | [ Item 2: TACTILE BY DESIGN.                                     ] | │
+│ | [ Item 1: WIDE. TACTILE. SEALED.                                 ] | │
+│ | [ Item 2: Wide listening field                                   ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<article.is-shown>) — 1-Col (BUILT FOR THE SECO)     | │
+│ | DETAIL STACK (<article.is-shown>) — 1-Col (Controlled low end)     | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.site-footer>) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -168,15 +170,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**:
-   - Landmark `<header class="site-header">` (`1280x62px`) hosting `SOLARA HALO S1 · Sound with presence` navigation (`The idea · Design · Finishes · Specifications`), DOM attributes (`data-first-load="loading"`, `data-first-load-path="cold@2964"`, `data-oxvo-mounted-static-preview-router`, `data-product-runtime-ready="false"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="site-header">` (`1280x62px`) hosting `SOLARA HALO S1 · Sound with presence` navigation (`The idea · Design · Finishes · Specifications`), DOM attributes (`data-first-load="loading"`, `data-first-load-path="cold@2964"`, `data-testid="open-cart"`, `data-cart-trigger`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.immersive-hero> — `SOUND THAT HOLDS THE ROOM.`)**:
-   - Landmark `<section class="immersive-hero">` presenting display lead `SOUND THAT HOLDS THE ROOM.` and copy excerpt *"Portable spatial speaker"* over `#0b0c0f` canvas and `#f9f6ef` ink.
-3. **Primary Showcase & Content Grid (<section.content-band> — `WRAPPED AROUND AIR.`)**:
-   - Landmark `<section class="content-band promise-band">` rendering section `WRAPPED AROUND AIR.` with copy *"Preparing your experience"*, asset references (`index-B571lmvU.js`, `index-CiVtvupN.css`, `geist-latin-wght-normal-Dm3htQBi....`, `PersistentProductCanvas-m78oPoe0.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-4. **Interactive Detail & Feature Matrix (<article.is-shown> — `TACTILE BY DESIGN.`)**:
-   - Landmark `<article class="is-shown">` framing `TACTILE BY DESIGN.` and `BUILT FOR THE SECOND ROOM.` (*"Use the left and right arrow keys to turn the product, up and dow"*) with `#101114` surface cards, `#b29af3` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="immersive-hero">` presenting display lead `SOUND THAT HOLDS THE ROOM.` and copy excerpt *"A portable spatial speaker tuned for wide projection and daily mo"* over `#0b0c0f` canvas and `#f9f6ef` ink.
+3. **Primary Showcase & Content Grid (<section.content-band> — `WIDE. TACTILE. SEALED.`)**:
+   - Landmark `<section class="content-band promise-band">` rendering section `WIDE. TACTILE. SEALED.` with copy *"$429 USD Launch price · Lab preview"*, asset references (`index-CiVtvupN.css`, `geist-latin-wght-normal-Dm3htQBi....`, `control-face-editorial.webp (Control face. The control plane remai...)`, `cabinet-profile-editorial.webp (Cabinet profile. The complete shell,...)`), and grid rule `sub { bottom:-.25em }`.
+4. **Interactive Detail & Feature Matrix (<article.is-shown> — `Wide listening field`)**:
+   - Landmark `<article class="is-shown">` framing `Wide listening field` and `Controlled low end` (*"Launch price · Lab preview"*) with `#101114` surface cards, `#b29af3` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://templates-preview.oxvo.app/t/oxvo-original-studio-max-commerce-3d/latest/#/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `SOLARA HALO S1 · Sound with pres` footer links (`The idea · Design · Finishes · Specifications`), copy *"A portable spatial speaker tuned for wide projection and dai"*, and `#48434e` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `SOLARA HALO S1 · Sound with pres` footer links (`The idea · Design · Finishes · Specifications`), copy *"Explore the object"*, and `#48434e` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `#top` · sticky/fixed elements: `4`
 - **Step 02** (`y=2550px`, `32%`): Active landmark `HALO S1. CARRIED SOUND.` · sticky/fixed elements: `3`
@@ -203,7 +205,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0b0c0f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f6ef` primary typography and `#b29af3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist Variable` across display (`SOUND THAT HOLDS THE ROOM.`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 20px`, padding `22px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 20px`, padding `22px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` in your global stylesheet:
@@ -245,7 +247,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 20px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `22px` horizontal padding
 - **Media Queries**: `@media (min-width:1600px)`, `@media (max-width:1100px)`, `@media (max-width:700px)`, `@media (max-width:390px)`
-- **Corner Radii**: `8px`, `12px`, `.25rem`, `50%`
+- **Corner Radii**: `8px`, `12px`, `0.25rem`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist Variable`
@@ -254,50 +256,51 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 69.12px`, `line-height: 67.7376px`, `font-weight: 750`, `letter-spacing: -3.8016px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 66.24px`, `line-height: 65.5776px`, `font-weight: 600`, `letter-spacing: -4.3056px`); rule `h2` (`font-size: 23px`, `letter-spacing: -.04em`, `font-weight: 800`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 11px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--materials-caption-h: 57px`, `--materials-caption-gap: 12px`; rule `small` (`font-size: 10px`, `letter-spacing: .12em`, `font-weight: 600`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--materials-caption-h: 57px`, `--materials-caption-gap: 12px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` (`SOLARA HALO S1 · Sound with presence.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1280x62px`) hosting `SOLARA HALO S1 · Sound with presence` navigation (`The idea · Design · Finishes · Specifications`), DOM attributes (`data-first-load="loading"`, `data-first-load-path="cold@2964"`, `data-oxvo-mounted-static-preview-router`, `data-product-runtime-ready="false"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)` (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`) adapts across `@media (min-width:1600px)`, `@media (max-width:1100px)`, `@media (max-width:700px)`, `@media (max-width:390px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `The idea · Design · Finishes · Specifications`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1280x62px`) hosting `SOLARA HALO S1 · Sound with presence` navigation (`The idea · Design · Finishes · Specifications`), DOM attributes (`data-first-load="loading"`, `data-first-load-path="cold@2964"`, `data-testid="open-cart"`, `data-cart-trigger`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest)** (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`) adapts across `@media (min-width:1600px)`, `@media (max-width:1100px)`, `@media (max-width:700px)`, `@media (max-width:390px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `The idea · Design · Finishes · Specifications`.
 2. **Hero Stage & Focal Lead (<section.immersive-hero> — `SOUND THAT HOLDS THE ROOM.`)**:
-   - DOM & Selectors: Landmark `<section class="immersive-hero">` presenting display lead `SOUND THAT HOLDS THE ROOM.` and copy excerpt *"Portable spatial speaker"* over `#0b0c0f` canvas and `#f9f6ef` ink.
+   - DOM & Selectors: Landmark `<section class="immersive-hero">` presenting display lead `SOUND THAT HOLDS THE ROOM.` and copy excerpt *"A portable spatial speaker tuned for wide projection and daily mo"* over `#0b0c0f` canvas and `#f9f6ef` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0b0c0f` background with `#f9f6ef` headline `SOUND THAT HOLDS THE ROOM.`.
-3. **Primary Showcase & Content Grid (<section.content-band> — `WRAPPED AROUND AIR.`)**:
-   - DOM & Selectors: Landmark `<section class="content-band promise-band">` rendering section `WRAPPED AROUND AIR.` with copy *"Preparing your experience"*, asset references (`index-B571lmvU.js`, `index-CiVtvupN.css`, `geist-latin-wght-normal-Dm3htQBi....`, `PersistentProductCanvas-m78oPoe0.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.content-band> — `WRAPPED AROUND AIR.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `22px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<article.is-shown> — `TACTILE BY DESIGN.`)**:
-   - DOM & Selectors: Landmark `<article class="is-shown">` framing `TACTILE BY DESIGN.` and `BUILT FOR THE SECOND ROOM.` (*"Use the left and right arrow keys to turn the product, up and dow"*) with `#101114` surface cards, `#b29af3` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.is-shown> — `TACTILE BY DESIGN.`)` uses `8px`, `12px`, `.25rem`, `50%` radii, `#b29af3` highlights, and assets (index-B571lmvU.js, index-CiVtvupN.css, geist-latin-wght-normal-Dm3htQBi....).
+3. **Primary Showcase & Content Grid (<section.content-band> — `WIDE. TACTILE. SEALED.`)**:
+   - DOM & Selectors: Landmark `<section class="content-band promise-band">` rendering section `WIDE. TACTILE. SEALED.` with copy *"$429 USD Launch price · Lab preview"*, asset references (`index-CiVtvupN.css`, `geist-latin-wght-normal-Dm3htQBi....`, `control-face-editorial.webp (Control face. The control plane remai...)`, `cabinet-profile-editorial.webp (Cabinet profile. The complete shell,...)`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.content-band> — WIDE. TACTILE. SEALED.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `22px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.is-shown> — `Wide listening field`)**:
+   - DOM & Selectors: Landmark `<article class="is-shown">` framing `Wide listening field` and `Controlled low end` (*"Launch price · Lab preview"*) with `#101114` surface cards, `#b29af3` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.is-shown> — Wide listening field)** uses `8px`, `12px`, `0.25rem`, `50%` radii, `#b29af3` highlights, and assets (index-CiVtvupN.css, geist-latin-wght-normal-Dm3htQBi...., control-face-editorial.webp (Control face. The control plane remai...)).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://templates-preview.oxvo.app/t/oxvo-original-studio-max-commerce-3d/latest/#/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `SOLARA HALO S1 · Sound with pres` footer links (`The idea · Design · Finishes · Specifications`), copy *"A portable spatial speaker tuned for wide projection and dai"*, and `#48434e` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://templates-preview.oxvo.app/t/oxvo-original-studio-max-commerce-3d/latest/#/`)` aligns to `1392px` (non-`@media` desktop container stylesheet rule) with `22px` lateral canvas padding with `20px` grid gap and attributes (data-first-load="loading", data-first-load-path="cold@2964", data-oxvo-mounted-static-preview-router).
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `SOLARA HALO S1 · Sound with pres` footer links (`The idea · Design · Finishes · Specifications`), copy *"Explore the object"*, and `#48434e` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://templates-preview.oxvo.app/t/oxvo-original-studio-max-commerce-3d/latest/#/)** aligns to `1392px` (non-`@media` desktop container stylesheet rule) with `22px` lateral canvas padding with `20px` grid gap and attributes (data-first-load="loading", data-first-load-path="cold@2964", data-testid="open-cart").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"Portable spatial speaker"*
-- Copy Excerpt 2: *"Preparing your experience"*
-- Copy Excerpt 3: *"Use the left and right arrow keys to turn the product, up and down to tilt it, and..."*
-- Copy Excerpt 4: *"A portable spatial speaker tuned for wide projection and daily movement."*
+- Copy Excerpt 1: *"A portable spatial speaker tuned for wide projection and daily movement."*
+- Copy Excerpt 2: *"$429 USD Launch price · Lab preview"*
+- Copy Excerpt 3: *"Launch price · Lab preview"*
+- Copy Excerpt 4: *"Explore the object"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
-- **Selector `.commerce-button`**: `transition: transform .22s var(--ease-out),background-color .18s,border-co...` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
+- **Selector `.icon-button`**: `transition: background-color .16s,border-color .16s` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
+- **Selector `.desktop-nav a`**: `transition: color .16s` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
+- **Selector `.drawer-backdrop`**: `transition: opacity .24s var(--ease-smooth)` extracted from `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.content-band>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.immersive-hero>` and `<section.content-band>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8834px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: #top (0%) -> HALO S1. CARRIED SOUND. (32%) -> The shell, controls, and se... (43%) -> Three finishes. One acousti... (54%) -> Made to belong. Built to move. (75%) -> Construction (86%) -> READY TO CARRY SOUND? (96%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.22s, 0.18s, 0.18s, 0.22s cubic-bezier(0.22, 1, 0.36, 1), ease, ease, ease`.
+- **Dynamic Hero Entry Choreography (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: Orchestrate `<section.immersive-hero>` (`SOUND THAT HOLDS THE ROOM.`, `69.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: Implement `native` progression up to `8834px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: #top (0%) -> HALO S1. CARRIED SOUND. (32%) -> The shell, controls, and se... (43%) -> Three finishes. One acousti... (54%) -> Made to belong. Built to move. (75%) -> Construction (86%) -> READY TO CARRY SOUND? (96%) -> Footer (100%).
+- **Hover Micro-Interaction (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` · `primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.22s, 0.18s, 0.18s, 0.22s cubic-bezier(0.22, 1, 0.36, 1), ease, ease, ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`.

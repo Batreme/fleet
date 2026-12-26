@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: wild-ag-ch"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `wild-ag-ch` (**Wild AG – Entwicklung von Liegenschaften & Immobilien**)
 - **Production URL**: [https://wild-ag.ch/](https://wild-ag.ch/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf9f4` canvas, `#0000ee` ink, `#0082f3` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf9f4` canvas, `#000000` ink, `#0082f3` accent)
 - **Summary**: Die Wild AG analysiert und entwickelt Grundstücke mit Potenzial. Wir bewerten Areale strategisch und mit dem Ziel, Eigentümer eine nachha...
 - **Total Clean CSS Variables Extracted**: `40` (curated live-grounded set below)
 
@@ -35,9 +35,9 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#faf9f4` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#6b6561` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 | **Variable Token (`--black`)** | `#2b221c` | `var(--black)` in `:root` |
@@ -72,10 +72,10 @@ http_status: 200
 1. **Brand Header & Navigation Bar (<header.w-mod-js> — `wild-ag-ch`)**:
    - Landmark `<header class="w-mod-js">` (`1440px`) hosting `Wild AG – Entwicklung von Liegenscha` navigation (`Kontakt · Über uns · Team · Kompetenzen · Projekte`), DOM attributes (`data-wf-domain="wild-ag.ch"`, `data-wf-page="68ffa3d7dcafaaf81d62a851"`, `data-wf-site="68ffa3d5dcafaaf81d62a778"`, `data-w-id="e44b81a6-fdee-2457-52..."`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `EXKLUSIVE BAUPROJEKTE, VON DER ERS`)**:
-   - Landmark `<section class="hero">` presenting display lead `EXKLUSIVE BAUPROJEKTE, VON DER ERSTEN IDEE BIS ZU...` and copy excerpt *"Wir realisieren Bauvorhaben von der Vision bis zur Baureife, mit "* over `#faf9f4` canvas and `#0000ee` ink.
+   - Landmark `<section class="hero">` presenting display lead `EXKLUSIVE BAUPROJEKTE, VON DER ERSTEN IDEE BIS ZU...` and copy excerpt *"Wir realisieren Bauvorhaben von der Vision bis zur Baureife, mit "* over `#faf9f4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.about> — `Exklusive Bauprojekte, von der ers`)**:
-   - Landmark `<section class="about">` rendering section `Exklusive Bauprojekte, von der ersten Idee bis zu...` with copy *"Wir entwickeln, planen und realisieren anspruchsvolle Hochbau-Pro"*, asset references (`cdn.prod.website-files.com`, `wild-ag.webflow.shared.2b6b1ba80.css`, `693bea2fa812933b3861e659_favicon.png`, `693bea2af69043311afaf385_webclip.png`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="about">` rendering section `Exklusive Bauprojekte, von der ersten Idee bis zu...` with copy *"Wir entwickeln, planen und realisieren anspruchsvolle Hochbau-Pro"*, asset references (`cdn.prod.website-files.com`, `wild-ag.webflow.shared.2b6b1ba80.css`, `693bea2af69043311afaf385_webclip.png`, `691f7d730b1e0790dcc2755f_logo-gra... (Wild AG – Gradient logo)`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.team> — `Zuverlässigkeit`)**:
-   - Landmark `<section class="team">` framing `Zuverlässigkeit` and `Individualität` (*"Unser Fokus liegt auf Grundstücken mit ungenutztem Entwicklungspo"*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<section class="team">` framing `Zuverlässigkeit` and `Individualität` (*"Unser Fokus liegt auf Grundstücken mit ungenutztem Entwicklungspo"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://wild-ag.ch/`)**:
    - Landmark `<footer class="footer">` anchoring `Wild AG – Entwicklung von Liegen` footer links (`Kontakt · Über uns · Team · Kompetenzen · Projekte`), copy *"Viele Eigentümerinnen und Eigentümer besitzen Liegenschaften"*, and `#e2e2e2` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-thedesignsociety-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-thedesignsociety-fr` (**The Design Society Lyon — la communauté des designers**)
 - **Production URL**: [https://www.thedesignsociety.fr/](https://www.thedesignsociety.fr/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
-- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#350aff` canvas, `#ffffff` ink, `#0082f3` accent)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#350aff` canvas, `#ffffff` ink, `#bcf015` accent)
 - **Summary**: L'association qui réunit les designers de Lyon autour de talks et d'apéros. Une société secrète si mal gardée qu'on a fait un site. Proch...
 - **Total Clean CSS Variables Extracted**: `60` (curated live-grounded set below)
 
@@ -37,13 +37,12 @@ http_status: 200
 | **Primary Canvas Substrate** | `#350aff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0b0e01` | `var(--green--background)` in `:root` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#999999` | `var(--green--content-subtle)` in `:root` |
-| **Structural Hairline Border** | `#310ddd` | `var(--border)` in `:root` (`1d1d1d26`) |
+| **Interactive Accent / Highlight** | `#bcf015` | `var(--brand-color-1)` in `:root` |
+| **Secondary / Muted Copy** | `#f7f7f7` | `var(--background-subtle)` in `:root` |
+| **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--background`)** | `#ebedf5` | `var(--background)` in `:root` |
 | **Variable Token (`--border`)** | `#1d1d1d` | `var(--border)` in `:root` |
 | **Variable Token (`--blue--content`)** | `#f0f0f0` | `var(--blue--content)` in `:root` |
-| **Variable Token (`--brand-color-1`)** | `#bcf015` | `var(--brand-color-1)` in `:root` |
 
 ---
 
@@ -75,8 +74,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.mwg020> — `The Design Society — La société se`)**:
    - Landmark `<section class="mwg020">` presenting display lead `The Design Society — La société secrète la moins...` and copy excerpt *"Née de l'envie de 5 designers, The Design Society organise des év"* over `#350aff` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.mwg005> — `Née de l'envie de 5 designers, The`)**:
-   - Landmark `<section class="mwg005">` rendering section `Née de l'envie de 5 designers, The Design Societ` with copy *"THE DESIGN SOCIETY EST UNE SOCIÉTÉ SECRÈTE QUI COMMUNIQUE SUR LIN"*, asset references (`cdn.prod.website-files.com`, `the-design-society-22535e.webflow...`, `6a96a56caf2dbc50ad13753b_webclip.png`, `6a96a56c5cc7207fcb2e955c_webclip.png`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="mwg005">` rendering section `Née de l'envie de 5 designers, The Design Societ` with copy *"THE DESIGN SOCIETY EST UNE SOCIÉTÉ SECRÈTE QUI COMMUNIQUE SUR LIN"*, asset references (`cdn.prod.website-files.com`, `the-design-society-22535e.webflow...`, `6a96a56caf2dbc50ad13753b_webclip.png`, `6a96a56c5cc7207fcb2e955c_webclip.png`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.section-6> — `THE DESIGN SOCIETY EST UNE SOCIÉTÉ`)**:
-   - Landmark `<section class="section-6">` framing `THE DESIGN SOCIETY EST UNE SOCIÉTÉ SECRÈTE QUI C` and `É v è n e m e n t s` (*"É v è n e m e n t s"*) with `#0b0e01` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<section class="section-6">` framing `THE DESIGN SOCIETY EST UNE SOCIÉTÉ SECRÈTE QUI C` and `É v è n e m e n t s` (*"É v è n e m e n t s"*) with `#0b0e01` surface cards, `#bcf015` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://www.thedesignsociety.fr/`)**:
-   - Landmark `<footer class="footer">` anchoring `The Design Society Lyon — la com` footer links (`A c c u e i l · É v è n e m e n t s · A p r o p o s · C o n t a c t · I n s t a g r a m`), copy *"E v e n t b r i t e"*, and `#310ddd` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `The Design Society Lyon — la com` footer links (`A c c u e i l · É v è n e m e n t s · A p r o p o s · C o n t a c t · I n s t a g r a m`), copy *"E v e n t b r i t e"*, and `#3898ec` structural dividers.

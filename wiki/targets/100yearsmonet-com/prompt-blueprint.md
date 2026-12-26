@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: 100yearsmonet-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "100yearsmonet-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Monet 100 — A century without Claude Monet · 3D gallery** (`https://100yearsmonet.com`). A hundred years after Claude Monet’s death: walk on water through his paintings into the room of Water Lilies. An immersive 3D tribute wi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#fbf3c6`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fbf3c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Manrope` for display copy (`100 years without Monet`) with `Quelia`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(.3,.6,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(.3,.6,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -65,9 +65,6 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Interactive Accent / Highlight** | `#fbf3c6` | `.mui .mui-gslot .btn--solid { background: #fbf3c6 }` |
 | **Secondary / Muted Copy** | `#e5dce9` | live computed `body` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#8c8c8c` | `.mui .mui-go:active { border-color: #8c8c8c }` |
-| **Variable Token (`--mui-cream`)** | `#fcf4e9` | `var(--mui-cream)` in stylesheet |
-| **Variable Token (`--mui-ink`)** | `#282b36` | `var(--mui-ink)` in stylesheet |
-| **Variable Token (`--mui-night`)** | `#15141f` | `var(--mui-night)` in stylesheet |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -79,15 +76,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--bx` | `50%` | Dimension / Scale Token |
 | `--by` | `46%` | Dimension / Scale Token |
 | `--ch` | `150px` | Dimension / Scale Token |
-| `--mui-cream` | `#FCF4E9` | Color / Atmospheric Token |
-| `--mui-cream-rgb` | `252 244 233` | Design System Custom Token |
-| `--mui-ink` | `#282B36` | Typography Ink Token |
-| `--mui-night` | `#15141f` | Color / Atmospheric Token |
-| `--mui-serif` | `"Quelia","Iowan Old Style",Georgia,serif` | Typography / Scale Token |
-| `--mui-sans` | `"Manrope","Helvetica Neue",Arial,system-ui,sans-serif` | Typography / Scale Token |
-| `--mui-ui` | `"Manrope","Helvetica Neue",Arial,system-ui,sans-serif` | Dimension / Scale Token |
 | `--100yearsmonet-co-bg` | `#000000` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--100yearsmonet-co-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
+| `--100yearsmonet-co-surface` | `#141006` | Surface Substrate (computed-derived) |
+| `--100yearsmonet-co-accent` | `#fbf3c6` | Interactive Accent (computed-derived) |
+| `--100yearsmonet-co-muted` | `#e5dce9` | Secondary Ink (computed-derived) |
+| `--100yearsmonet-co-border` | `#8c8c8c` | Structural Border (computed-derived) |
+| `--100yearsmonet-co-container` | `1440px` | Container Bound (computed-derived) |
+| `--100yearsmonet-co-gap` | `16px` | Grid Gutter (computed-derived) |
+| `--100yearsmonet-co-pad` | `40px` | Lateral Padding (computed-derived) |
 
 ---
 
@@ -116,7 +113,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Selector `.mui-hero`**: `transition: opacity .9s ease,transform 1.4s cubic-bezier(.3,.6,.2,1),filter 1s` extracted from `100yearsmonet-com` stylesheet.
 - **Selector `.mui .btn`**: `transition: background .25s,color .25s,border-color .25s` extracted from `100yearsmonet-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.3,.6,.2,1)`)**: Governs interactive state transitions across `<header.mui-hud>` and `<article.mui-card>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `18000px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -169,15 +166,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.mui-hud> — `100yearsmonet-com`)**:
-   - Landmark `<header class="mui-hud mui-hud--top">` (`1360x0px`) hosting `Monet 100 — A century without Claude` navigation (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), DOM attributes (`data-title-stay`, `data-enter="sound"`, `data-v="Dawn"`, `data-card="impression"`), and stylesheet rule `body { background:000 }`.
+   - Landmark `<header class="mui-hud mui-hud--top">` (`1360x0px`) hosting `Monet 100 — A century without Claude` navigation (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), DOM attributes (`data-title-stay`, `data-enter="sound"`, `data-v="Dawn"`, `data-card="impression"`), and stylesheet rule `body { margin:0;background:000;color:e5dce9;font:12px Arial,sans-serif }`.
 2. **Hero Stage & Focal Lead (<section.mui-hero> — `100 years without Monet`)**:
    - Landmark `<section class="mui-hero">` presenting display lead `100 years without Monet` and copy excerpt *"He died at Giverny on 5 December 1926. A century later, walk on t"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.mui-card> — `100 Years without Monet`)**:
-   - Landmark `<article class="mui-card">` rendering section `100 Years without Monet` with copy *"Claude Monet died at Giverny on 5 December 1926. A hundred years "*, asset references (`favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`, `quelia.woff2`), and grid rule `canvas { position:fixed;inset:0;width:100%;height:100% }`.
+   - Landmark `<article class="mui-card">` rendering section `100 Years without Monet` with copy *"Claude Monet died at Giverny on 5 December 1926. A hundred years "*, asset references (`site.webmanifest`, `quelia.woff2`, `manrope.woff2`), and grid rule `journey { height:2000vh;pointer-events:none }`.
 4. **Interactive Detail & Feature Matrix (<article.mui-card:nth(2)> — `Claude Monet died at Giverny on 5 `)**:
-   - Landmark `<article class="mui-card">` framing `Claude Monet died at Giverny on 5 December 1926.` and `This experience needs JavaScript and WebGL.` (*"This experience needs JavaScript and WebGL."*) with `#141006` surface cards, `#fbf3c6` accents, and `journey { height:2000vh;pointer-events:none }`.
+   - Landmark `<article class="mui-card">` framing `Claude Monet died at Giverny on 5 December 1926.` and `This experience needs JavaScript and WebGL.` (*"This experience needs JavaScript and WebGL."*) with `#141006` surface cards, `#fbf3c6` accents, and `footer { position:fixed;bottom:28px;left:30px;right:30px;display:flex;justify-con... }`.
 5. **Colophon & Global Directory Footer (<footer.mui> — `https://100yearsmonet.com`)**:
-   - Landmark `<footer class="mui">` anchoring `Monet 100 — A century without Cl` footer links (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), copy *"Claude Monet 1926 — 2026"*, and `#8c8c8c` structural dividers.
+   - Landmark `<footer class="mui">` anchoring `Monet 100 — A century without Cl` footer links (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), copy *"or click & hold anywhere"*, and `#8c8c8c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `“I perhaps owe having become a painter to flowers.”` · sticky/fixed elements: `7`
 
@@ -197,7 +194,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fbf3c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Manrope` for display copy (`100 years without Monet`) with `Quelia`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(.3,.6,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(.3,.6,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `100yearsmonet-com` in your global stylesheet:
@@ -211,15 +208,15 @@ Declare and consume these exact custom properties extracted from `100yearsmonet-
   --bx: 50%; /* Dimension / Scale Token (100yearsmonet-com) */
   --by: 46%; /* Dimension / Scale Token (100yearsmonet-com) */
   --ch: 150px; /* Dimension / Scale Token (100yearsmonet-com) */
-  --mui-cream: #FCF4E9; /* Color / Atmospheric Token (100yearsmonet-com) */
-  --mui-cream-rgb: 252 244 233; /* Design System Custom Token (100yearsmonet-com) */
-  --mui-ink: #282B36; /* Typography Ink Token (100yearsmonet-com) */
-  --mui-night: #15141f; /* Color / Atmospheric Token (100yearsmonet-com) */
-  --mui-serif: "Quelia","Iowan Old Style",Georgia,serif; /* Typography / Scale Token (100yearsmonet-com) */
-  --mui-sans: "Manrope","Helvetica Neue",Arial,system-ui,sans-serif; /* Typography / Scale Token (100yearsmonet-com) */
-  --mui-ui: "Manrope","Helvetica Neue",Arial,system-ui,sans-serif; /* Dimension / Scale Token (100yearsmonet-com) */
   --100yearsmonet-co-bg: #000000; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (100yearsmonet-com) */
   --100yearsmonet-co-ink: #ffffff; /* Primary Typography Ink (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-surface: #141006; /* Surface Substrate (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-accent: #fbf3c6; /* Interactive Accent (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-muted: #e5dce9; /* Secondary Ink (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-border: #8c8c8c; /* Structural Border (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-container: 1440px; /* Container Bound (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-gap: 16px; /* Grid Gutter (computed-derived) (100yearsmonet-com) */
+  --100yearsmonet-co-pad: 40px; /* Lateral Padding (computed-derived) (100yearsmonet-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -230,9 +227,6 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Interactive Accent / Highlight**: `#fbf3c6` — grounded in `.mui .mui-gslot .btn--solid { background: #fbf3c6 }`
 - **Secondary / Muted Copy**: `#e5dce9` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#8c8c8c` — grounded in `.mui .mui-go:active { border-color: #8c8c8c }`
-- **Variable Token (`--mui-cream`)**: `#fcf4e9` — grounded in `var(--mui-cream)` in stylesheet
-- **Variable Token (`--mui-ink`)**: `#282b36` — grounded in `var(--mui-ink)` in stylesheet
-- **Variable Token (`--mui-night`)**: `#15141f` — grounded in `var(--mui-night)` in stylesheet
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -256,44 +250,46 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `100yearsmonet-com` (`Monet 100 — A century without Claude Monet · 3D gallery`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.mui-hud> — `100yearsmonet-com`)**:
-   - DOM & Selectors: Landmark `<header class="mui-hud mui-hud--top">` (`1360x0px`) hosting `Monet 100 — A century without Claude` navigation (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), DOM attributes (`data-title-stay`, `data-enter="sound"`, `data-v="Dawn"`, `data-card="impression"`), and stylesheet rule `body { background:000 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.mui-hud> — `100yearsmonet-com`)` (`100yearsmonet-com`) adapts across `@media (max-width:600px)`, `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:700px)` with `cubic-bezier(.3,.6,.2,1)`, `cubic-bezier(.5,0,.2,1)`, `cubic-bezier(.2,.7,.2,1)` transitions and links `Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`.
+   - DOM & Selectors: Landmark `<header class="mui-hud mui-hud--top">` (`1360x0px`) hosting `Monet 100 — A century without Claude` navigation (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), DOM attributes (`data-title-stay`, `data-enter="sound"`, `data-v="Dawn"`, `data-card="impression"`), and stylesheet rule `body { margin:0;background:000;color:e5dce9;font:12px Arial,sans-serif }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.mui-hud> — 100yearsmonet-com)** (`100yearsmonet-com`) adapts across `@media (max-width:600px)`, `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:700px)` with `cubic-bezier(.3,.6,.2,1)`, `cubic-bezier(.5,0,.2,1)`, `cubic-bezier(.2,.7,.2,1)` transitions and links `Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`.
 2. **Hero Stage & Focal Lead (<section.mui-hero> — `100 years without Monet`)**:
    - DOM & Selectors: Landmark `<section class="mui-hero">` presenting display lead `100 years without Monet` and copy excerpt *"He died at Giverny on 5 December 1926. A century later, walk on t"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `100 years without Monet`.
 3. **Primary Showcase & Content Grid (<article.mui-card> — `100 Years without Monet`)**:
-   - DOM & Selectors: Landmark `<article class="mui-card">` rendering section `100 Years without Monet` with copy *"Claude Monet died at Giverny on 5 December 1926. A hundred years "*, asset references (`favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`, `quelia.woff2`), and grid rule `canvas { position:fixed;inset:0;width:100%;height:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.mui-card> — `100 Years without Monet`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="mui-card">` rendering section `100 Years without Monet` with copy *"Claude Monet died at Giverny on 5 December 1926. A hundred years "*, asset references (`site.webmanifest`, `quelia.woff2`, `manrope.woff2`), and grid rule `journey { height:2000vh;pointer-events:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.mui-card> — 100 Years without Monet)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.mui-card:nth(2)> — `Claude Monet died at Giverny on 5 `)**:
-   - DOM & Selectors: Landmark `<article class="mui-card">` framing `Claude Monet died at Giverny on 5 December 1926.` and `This experience needs JavaScript and WebGL.` (*"This experience needs JavaScript and WebGL."*) with `#141006` surface cards, `#fbf3c6` accents, and `journey { height:2000vh;pointer-events:none }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.mui-card:nth(2)> — `Claude Monet died at Giverny on 5 `)` uses `50%`, `2px`, `3px`, `1px` radii, `#fbf3c6` highlights, and assets (favicon-32.png, apple-touch-icon.png, site.webmanifest).
+   - DOM & Selectors: Landmark `<article class="mui-card">` framing `Claude Monet died at Giverny on 5 December 1926.` and `This experience needs JavaScript and WebGL.` (*"This experience needs JavaScript and WebGL."*) with `#141006` surface cards, `#fbf3c6` accents, and `footer { position:fixed;bottom:28px;left:30px;right:30px;display:flex;justify-con... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.mui-card:nth(2)> — Claude Monet died at Giverny on 5 )** uses `50%`, `2px`, `3px`, `1px` radii, `#fbf3c6` highlights, and assets (site.webmanifest, quelia.woff2, manrope.woff2).
 5. **Colophon & Global Directory Footer (<footer.mui> — `https://100yearsmonet.com`)**:
-   - DOM & Selectors: Landmark `<footer class="mui">` anchoring `Monet 100 — A century without Cl` footer links (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), copy *"Claude Monet 1926 — 2026"*, and `#8c8c8c` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.mui> — `https://100yearsmonet.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `40px` lateral canvas padding with `16px` grid gap and attributes (data-title-stay, data-enter="sound", data-v="Dawn").
+   - DOM & Selectors: Landmark `<footer class="mui">` anchoring `Monet 100 — A century without Cl` footer links (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), copy *"or click & hold anywhere"*, and `#8c8c8c` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.mui> — https://100yearsmonet.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `40px` lateral canvas padding with `16px` grid gap and attributes (data-title-stay, data-enter="sound", data-v="Dawn").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"He died at Giverny on 5 December 1926. A century later, walk on the water through..."*
 - Copy Excerpt 2: *"Claude Monet died at Giverny on 5 December 1926. A hundred years later, walk on th..."*
 - Copy Excerpt 3: *"This experience needs JavaScript and WebGL."*
-- Copy Excerpt 4: *"Claude Monet 1926 — 2026"*
+- Copy Excerpt 4: *"or click & hold anywhere"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.3,.6,.2,1)`, `cubic-bezier(.5,0,.2,1)`, `cubic-bezier(.2,.7,.2,1)`
 - **Extracted Stylesheet Rules (`100yearsmonet-com`)**:
-- `body { background:000 }`
-- `canvas { position:fixed;inset:0;width:100%;height:100% }`
+- `body { margin:0;background:000;color:e5dce9;font:12px Arial,sans-serif }`
 - `journey { height:2000vh;pointer-events:none }`
-- `header { position:fixed;top:28px;left:30px;letter-spacing:.2em;pointer-events:none }`
 - `footer { position:fixed;bottom:28px;left:30px;right:30px;display:flex;justify-con... }`
+- `caption small { display:block;font:11px Arial;margin-top:9px;letter-spacing:.12em }`
+- `button { width:28px;height:32px;border:0;background:transparent;color:777;cursor:... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.mui-pre`**: `transition: opacity 1.4s ease .1s,visibility 1.6s` extracted from `100yearsmonet-com` stylesheet.
 - **Selector `.mui-hero`**: `transition: opacity .9s ease,transform 1.4s cubic-bezier(.3,.6,.2,1),filter 1s` extracted from `100yearsmonet-com` stylesheet.
 - **Selector `.mui .btn`**: `transition: background .25s,color .25s,border-color .25s` extracted from `100yearsmonet-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.3,.6,.2,1)`)**: Governs interactive state transitions across `<header.mui-hud>` and `<article.mui-card>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `18000px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: “I perhaps owe having becom... (0%).
+- **Dynamic Hero Entry Choreography (`100yearsmonet-com`)**: Orchestrate `<section.mui-hero>` (`100 years without Monet`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.3,.6,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`100yearsmonet-com`)**: Implement `wheel` progression up to `18000px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`100yearsmonet-com`)**: “I perhaps owe having becom... (0%).
+- **Hover & State Micro-Physics (`100yearsmonet-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mui-hero>` and `<article.mui-card>` with `cubic-bezier(.3,.6,.2,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `100yearsmonet-com`.

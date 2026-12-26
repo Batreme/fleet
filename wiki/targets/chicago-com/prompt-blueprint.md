@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: chicago-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "chicago-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#080808` ink, `#0000ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#000000` ink, `#0552ea` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: chicago-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **chicago.com** (`https://chicago.com/`). Local guides, community conversation, and news from every Chicago newsroom, gathered in one place.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#080808` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#000000` ink, `#0552ea` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#080808` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0552ea` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Tempo` for display copy (`Join the conversation on your block`) with `Tenon`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--cdc--spacing--12)`, padding `8px`) with `cubic-bezier(.4,0,1,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×5796px` (`assets/desktop-journey.webp`, `7` keyframes up to `y=4354px` / doc `5254px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `8px` lateral canvas padding with `var(--cdc--spacing--12)` grid gap.
-- **Border Radius Scale**: `var(--cdc--radius--8)`, `50%`, `6.25rem`, `100%`.
+- **Border Radius Scale**: `0.5rem`, `50%`, `6.25rem`, `100%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--cdc--spacing--12)`).
@@ -60,14 +60,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#faf0eb` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#080808` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#a5c4ff` | `var(--osano-dialog-background-color)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `nButton-module-scss-module__mqy... { background-color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#058a5e` | `var(--osano-gpc-foreground-color)` in `:root` |
+| **Interactive Accent / Highlight** | `#0552ea` | `var(--cdc--color--blue-brand)` in `:root` |
+| **Secondary / Muted Copy** | `#333843` | `var(--color-ink)` in `:root` |
 | **Structural Hairline Border** | `#058a5e` | `var(--osano-gpc-border-color)` in `:root` |
 | **Variable Token (`--osano-button-border-color`)** | `#be189e` | `var(--osano-button-border-color)` in `:root` |
 | **Variable Token (`--osano-button-foreground-color`)** | `#ffffff` | `var(--osano-button-foreground-color)` in `:root` |
-| **Variable Token (`--osano-dialog-foreground-color`)** | `#000000` | `var(--osano-dialog-foreground-color)` in `:root` |
 | **Variable Token (`--osano-toggle-off-track-color`)** | `#a8a7a7` | `var(--osano-toggle-off-track-color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -103,7 +102,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--osano-display-position: bottom`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 42.012px`, `font-weight: 700`, `letter-spacing: -0.72px`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--loginForm--state-body--font-size: var(--cdc--font-size--14)`, `--guide-body-gutter: 0px`, `--guide-body-pull: 0px`; rule `p` (`font-size: 16px`, `line-height: 22px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-dm-mono), ui-monospace, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-dm-mono), ui-monospace, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,9 +112,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `edia (prefers-reduced-motion:no-p...`**: `transition: background-color .2s ease-in-out,color .2s ease-in-out` extracted from `chicago-com` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `chicago-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `chicago-com` stylesheet.
+- **Selector `.osano-cm-opt-out-honored-wrapper__tooltip`**: `transition: opacity .2s linear 0s,visibility .2s linear .2s` extracted from `chicago-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.screen-reader-text>` and `<section.left-5>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.fixed>` and `<section.left-5>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.fixed> (w=1440px)                             | │
 │ | H1: Join the conversation on your block                            | │
-│ | Substrate: #faf0eb | Ink: #080808 | Accent: #0000ff                | │
+│ | Substrate: #faf0eb | Ink: #000000 | Accent: #0552ea                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.left-5>) max-w: 96rem                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,13 +170,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.screen-reader-text> — `chicago-com`)**:
-   - Landmark `<header class="screen-reader-text">` (`1440x95px`) hosting `chicago.com` navigation (`Guides and how-tos · Communities · Partners · News · Donate`), DOM attributes (`data-headlessui-focus-visible`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `h-module-scss-module__kr7T1a__hom... { padding-block:var(--cdc--spacing--32) }`.
+   - Landmark `<header class="screen-reader-text">` (`1440x95px`) hosting `chicago.com` navigation (`Guides and how-tos · Communities · Partners · News · Donate`), DOM attributes (`data-headlessui-focus-visible`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="fill"`), and stylesheet rule `.HomeMerch-module-scss-module__kr... { gap:var(--cdc--spacing--16);flex-direction:column;display:flex }`.
 2. **Hero Stage & Focal Lead (<section.fixed> — `Join the conversation on your bloc`)**:
-   - Landmark `<section class="fixed">` presenting display lead `Join the conversation on your block` and copy excerpt *"Local guides, community conversation and news from across the Chi"* over `#faf0eb` canvas and `#080808` ink.
+   - Landmark `<section class="fixed">` presenting display lead `Join the conversation on your block` and copy excerpt *"Local guides, community conversation and news from across the Chi"* over `#faf0eb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.left-5> — `Birthday Freebies in Edgewater & A`)**:
-   - Landmark `<section class="left-5">` rendering section `Birthday Freebies in Edgewater & Andersonville` with copy *"Communities Join the chat."*, asset references (`1k8qyjc-fu7el.css`, `18fnj9qumctti.css`, `1u4ghj5w6l3co.css`, `2u54wdv5bbzks.css`), and grid rule `erch-module-scss-module__kr7T1a__... { margin-block-end:0;padding-block-end:var(--cdc--spacing--8) }`.
+   - Landmark `<section class="left-5">` rendering section `Birthday Freebies in Edgewater & Andersonville` with copy *"Communities Join the chat."*, asset references (`1k8qyjc-fu7el.css`, `18fnj9qumctti.css`, `1u4ghj5w6l3co.css`, `2u54wdv5bbzks.css`), and grid rule `.layout-module-scss-module__iZ4gN... { background-color:var(--cdc--color--surface-primary);flex-direction:colum... }`.
 4. **Interactive Detail & Feature Matrix (<article.z-50> — `The Out of Towner's guide to Edgew`)**:
-   - Landmark `<article class="z-50">` framing `The Out of Towner's guide to Edgewater/Andersonville` and `Logan Square Lunches!` (*"Guides Discover the best spots across town."*) with `#a5c4ff` surface cards, `#0000ff` accents, and `rch-module-scss-module__kr7T1a__c... { gap:var(--cdc--spacing--32);display:grid }`.
+   - Landmark `<article class="z-50">` framing `The Out of Towner's guide to Edgewater/Andersonville` and `Logan Square Lunches!` (*"Guides Discover the best spots across town."*) with `#a5c4ff` surface cards, `#0552ea` accents, and `.tempo_67670ff0-module__FoiOvG__c... { font-family:tempo,tempo Fallback }`.
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://chicago.com/`)**:
    - Landmark `<footer class="flex">` anchoring `chicago.com` footer links (`Guides and how-tos · Communities · Partners · News · Donate`), copy *"Discover the best spots across town."*, and `#058a5e` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -206,11 +203,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `chicago-com` (**chicago.com** — `https://chicago.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#080808` ink, `#0000ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#000000` ink, `#0552ea` accent).
 - **Identity & Domain Context**: Local guides, community conversation, and news from every Chicago newsroom, gathered in one place.
-- **Primary Substrate**: `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#080808`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0552ea`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#080808` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0552ea` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Tempo` for display copy (`Join the conversation on your block`) with `Tenon`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--cdc--spacing--12)`, padding `8px`) with `cubic-bezier(.4,0,1,1)` easing.
 
@@ -240,14 +237,13 @@ Declare and consume these exact custom properties extracted from `chicago-com` i
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#faf0eb` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#080808` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#a5c4ff` — grounded in `var(--osano-dialog-background-color)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `nButton-module-scss-module__mqy... { background-color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#058a5e` — grounded in `var(--osano-gpc-foreground-color)` in `:root`
+- **Interactive Accent / Highlight**: `#0552ea` — grounded in `var(--cdc--color--blue-brand)` in `:root`
+- **Secondary / Muted Copy**: `#333843` — grounded in `var(--color-ink)` in `:root`
 - **Structural Hairline Border**: `#058a5e` — grounded in `var(--osano-gpc-border-color)` in `:root`
 - **Variable Token (`--osano-button-border-color`)**: `#be189e` — grounded in `var(--osano-button-border-color)` in `:root`
 - **Variable Token (`--osano-button-foreground-color`)**: `#ffffff` — grounded in `var(--osano-button-foreground-color)` in `:root`
-- **Variable Token (`--osano-dialog-foreground-color`)**: `#000000` — grounded in `var(--osano-dialog-foreground-color)` in `:root`
 - **Variable Token (`--osano-toggle-off-track-color`)**: `#a8a7a7` — grounded in `var(--osano-toggle-off-track-color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -258,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--cdc--spacing--12)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `8px` horizontal padding
 - **Media Queries**: `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (max-width:47.9375rem)`, `@media (prefers-reduced-motion:no-preference)`
-- **Corner Radii**: `var(--cdc--radius--8)`, `50%`, `6.25rem`, `100%`
+- **Corner Radii**: `0.5rem`, `50%`, `6.25rem`, `100%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Tempo`
@@ -267,25 +263,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--osano-display-position: bottom`
 - **H2 Section Rule**: live computed `h2` (`font-size: 36px`, `line-height: 42.012px`, `font-weight: 700`, `letter-spacing: -0.72px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--loginForm--state-body--font-size: var(--cdc--font-size--14)`, `--guide-body-gutter: 0px`, `--guide-body-pull: 0px`; rule `p` (`font-size: 16px`, `line-height: 22px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-dm-mono), ui-monospace, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-dm-mono), ui-monospace, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `chicago-com` (`chicago.com`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.screen-reader-text> — `chicago-com`)**:
-   - DOM & Selectors: Landmark `<header class="screen-reader-text">` (`1440x95px`) hosting `chicago.com` navigation (`Guides and how-tos · Communities · Partners · News · Donate`), DOM attributes (`data-headlessui-focus-visible`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `h-module-scss-module__kr7T1a__hom... { padding-block:var(--cdc--spacing--32) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.screen-reader-text> — `chicago-com`)` (`chicago-com`) adapts across `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (max-width:47.9375rem)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Guides and how-tos · Communities · Partners · News · Donate`.
+   - DOM & Selectors: Landmark `<header class="screen-reader-text">` (`1440x95px`) hosting `chicago.com` navigation (`Guides and how-tos · Communities · Partners · News · Donate`), DOM attributes (`data-headlessui-focus-visible`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="fill"`), and stylesheet rule `.HomeMerch-module-scss-module__kr... { gap:var(--cdc--spacing--16);flex-direction:column;display:flex }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.screen-reader-text> — chicago-com)** (`chicago-com`) adapts across `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (max-width:47.9375rem)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Guides and how-tos · Communities · Partners · News · Donate`.
 2. **Hero Stage & Focal Lead (<section.fixed> — `Join the conversation on your bloc`)**:
-   - DOM & Selectors: Landmark `<section class="fixed">` presenting display lead `Join the conversation on your block` and copy excerpt *"Local guides, community conversation and news from across the Chi"* over `#faf0eb` canvas and `#080808` ink.
-   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#faf0eb` background with `#080808` headline `Join the conversation on your block`.
+   - DOM & Selectors: Landmark `<section class="fixed">` presenting display lead `Join the conversation on your block` and copy excerpt *"Local guides, community conversation and news from across the Chi"* over `#faf0eb` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#faf0eb` background with `#000000` headline `Join the conversation on your block`.
 3. **Primary Showcase & Content Grid (<section.left-5> — `Birthday Freebies in Edgewater & A`)**:
-   - DOM & Selectors: Landmark `<section class="left-5">` rendering section `Birthday Freebies in Edgewater & Andersonville` with copy *"Communities Join the chat."*, asset references (`1k8qyjc-fu7el.css`, `18fnj9qumctti.css`, `1u4ghj5w6l3co.css`, `2u54wdv5bbzks.css`), and grid rule `erch-module-scss-module__kr7T1a__... { margin-block-end:0;padding-block-end:var(--cdc--spacing--8) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.left-5> — `Birthday Freebies in Edgewater & A`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--cdc--spacing--12)`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="left-5">` rendering section `Birthday Freebies in Edgewater & Andersonville` with copy *"Communities Join the chat."*, asset references (`1k8qyjc-fu7el.css`, `18fnj9qumctti.css`, `1u4ghj5w6l3co.css`, `2u54wdv5bbzks.css`), and grid rule `.layout-module-scss-module__iZ4gN... { background-color:var(--cdc--color--surface-primary);flex-direction:colum... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.left-5> — Birthday Freebies in Edgewater & A)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--cdc--spacing--12)`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.z-50> — `The Out of Towner's guide to Edgew`)**:
-   - DOM & Selectors: Landmark `<article class="z-50">` framing `The Out of Towner's guide to Edgewater/Andersonville` and `Logan Square Lunches!` (*"Guides Discover the best spots across town."*) with `#a5c4ff` surface cards, `#0000ff` accents, and `rch-module-scss-module__kr7T1a__c... { gap:var(--cdc--spacing--32);display:grid }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.z-50> — `The Out of Towner's guide to Edgew`)` uses `var(--cdc--radius--8)`, `50%`, `6.25rem`, `100%` radii, `#0000ff` highlights, and assets (1k8qyjc-fu7el.css, 18fnj9qumctti.css, 1u4ghj5w6l3co.css).
+   - DOM & Selectors: Landmark `<article class="z-50">` framing `The Out of Towner's guide to Edgewater/Andersonville` and `Logan Square Lunches!` (*"Guides Discover the best spots across town."*) with `#a5c4ff` surface cards, `#0552ea` accents, and `.tempo_67670ff0-module__FoiOvG__c... { font-family:tempo,tempo Fallback }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.z-50> — The Out of Towner's guide to Edgew)** uses `0.5rem`, `50%`, `6.25rem`, `100%` radii, `#0552ea` highlights, and assets (1k8qyjc-fu7el.css, 18fnj9qumctti.css, 1u4ghj5w6l3co.css).
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://chicago.com/`)**:
    - DOM & Selectors: Landmark `<footer class="flex">` anchoring `chicago.com` footer links (`Guides and how-tos · Communities · Partners · News · Donate`), copy *"Discover the best spots across town."*, and `#058a5e` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.flex> — `https://chicago.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `8px` lateral canvas padding with `var(--cdc--spacing--12)` grid gap and attributes (data-headlessui-focus-visible, data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.flex> — https://chicago.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `8px` lateral canvas padding with `var(--cdc--spacing--12)` grid gap and attributes (data-headlessui-focus-visible, data-nimg="1", data-nimg="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Local guides, community conversation and news from across the Chicago area to help..."*
@@ -296,22 +292,21 @@ Scaffold `chicago-com` (`chicago.com`) with these exact structural regions, extr
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`chicago-com`)**:
-- `h-module-scss-module__kr7T1a__hom... { padding-block:var(--cdc--spacing--32) }`
-- `erch-module-scss-module__kr7T1a__... { margin-block-end:0;padding-block-end:var(--cdc--spacing--8) }`
-- `rch-module-scss-module__kr7T1a__c... { gap:var(--cdc--spacing--32);display:grid }`
-- `rch-module-scss-module__kr7T1a__f... { grid-template-columns:minmax(0,3fr) minmax(0,4fr) }`
-- `Merch-module-scss-module__kr7T1a_... { aspect-ratio:4/5;position:relative }`
+- `.HomeMerch-module-scss-module__kr... { gap:var(--cdc--spacing--16);flex-direction:column;display:flex }`
+- `.layout-module-scss-module__iZ4gN... { background-color:var(--cdc--color--surface-primary);flex-direction:colum... }`
+- `.tempo_67670ff0-module__FoiOvG__c... { font-family:tempo,tempo Fallback }`
+- `.tenon_c0bad38f-module__pLJ9aq__c... { font-family:tenon,tenon Fallback }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
-- **Selector `edia (prefers-reduced-motion:no-p...`**: `transition: background-color .2s ease-in-out,color .2s ease-in-out` extracted from `chicago-com` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `chicago-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `chicago-com` stylesheet.
+- **Selector `.osano-cm-opt-out-honored-wrapper__tooltip`**: `transition: opacity .2s linear 0s,visibility .2s linear .2s` extracted from `chicago-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.screen-reader-text>` and `<section.left-5>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.fixed>` and `<section.left-5>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5254px` across 7 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Join the conversation on yo... (0%) -> Birthday Freebies in Edgewa... (20%) -> How-tos (39%) -> Latest news (59%) -> Coach Tiago Splitter making... (78%) -> Got a few favorite spots? (98%) -> Got a few favorite spots? (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.2s, 0.2s ease-in-out, ease-in-out`.
-- **Multi-Page Routes**: Scaffold internal routes `/news` (listing, SPA), `/guides/search` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`chicago-com`)**: Orchestrate `<section.fixed>` (`Join the conversation on your block`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`chicago-com`)**: Implement `native` progression up to `5254px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`chicago-com`)**: Join the conversation on yo... (0%) -> Birthday Freebies in Edgewa... (20%) -> How-tos (39%) -> Latest news (59%) -> Coach Tiago Splitter making... (78%) -> Got a few favorite spots? (98%) -> Got a few favorite spots? (100%).
+- **Hover Micro-Interaction (`chicago-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.2s, 0.2s ease-in-out, ease-in-out` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`chicago-com`)**: Scaffold internal routes `/news` (listing, SPA), `/guides/search` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `chicago-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: oblikworks-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "oblikworks-com"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: native
 desktop_keyframes: 5
 subpages_crawled: 0
 http_status: 200
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=7.3)"
 archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)"
 ---
 
@@ -30,7 +31,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **oblikworks · Architectural Visualization & 3D Rendering Studio** (`https://oblikworks.com/`). oblikworks is an architectural visualization studio creating photorealistic 3D renderings, architectural imagery, and visual storytelling...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=7.3)
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -61,9 +63,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#333333` | `.w-select { color: #333333 }` |
 | **Structural Hairline Border** | `#eeeeee` | `var(--_colors---line-color)` in `:root` |
 | **Variable Token (`--_colors---button-grey`)** | `#f0f0f0` | `var(--_colors---button-grey)` in `:root` |
 
@@ -77,9 +79,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--w-backdrop-animation` | `initial` | Motion / Easing Token |
 | `--oblikworks-com-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--oblikworks-com-ink` | `#000000` | Primary Typography Ink (computed-derived) |
-| `--oblikworks-com-surface` | `#ffff00` | Surface Substrate (computed-derived) |
+| `--oblikworks-com-surface` | `#ffdede` | Surface Substrate (computed-derived) |
 | `--oblikworks-com-accent` | `#0082f3` | Interactive Accent (computed-derived) |
-| `--oblikworks-com-muted` | `#0000ee` | Secondary Ink (computed-derived) |
+| `--oblikworks-com-muted` | `#333333` | Secondary Ink (computed-derived) |
 | `--oblikworks-com-border` | `#eeeeee` | Structural Border (computed-derived) |
 | `--oblikworks-com-container` | `1900px` | Container Bound (computed-derived) |
 | `--oblikworks-com-gap` | `16px` | Grid Gutter (computed-derived) |
@@ -110,11 +112,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.625,.05,0,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `oblikworks-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `oblikworks-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `oblikworks-com` stylesheet.
+- **Selector `.img-slider__thumb`**: `transition: border-color .2s` extracted from `oblikworks-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.625,.05,0,1)`)**: Governs interactive state transitions across `<header.w-mod-js>` and `<div.preloader:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `3719px`, deepest scrollY reached `2819px` across `5` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -171,9 +173,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 2. **Hero Stage & Focal Lead (<div.preloader> — `Oblik is an Architectural 3D Visua`)**:
    - Landmark `<div class="preloader">` presenting display lead `Oblik is an Architectural 3D Visualization Studio...` and copy excerpt *"info@oblikworks.com"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `info@oblikworks.com`)**:
-   - Landmark `<div class="preloader">` rendering section `info@oblikworks.com` with copy *"New work: Faculty of Philology is now published on our website."*, asset references (`cdn.prod.website-files.com`, `oblik-studio.webflow.shared.30697...`, `1135743295497216`, `fbevents.js`), and grid rule `body { margin: 0; }`.
+   - Landmark `<div class="preloader">` rendering section `info@oblikworks.com` with copy *"New work: Faculty of Philology is now published on our website."*, asset references (`cdn.prod.website-files.com`, `oblik-studio.webflow.shared.30697...`, `6ad753d13949ac85c1b5c184_Frame%20...`, `6ad753d11e365ce795582f79_Frame%20...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `New work: Faculty of Philology is `)**:
-   - Landmark `<div class="preloader">` framing `New work: Faculty of Philology is now published ` and `In the Press: Our Visualizations of The Alfred f` (*"In the Press: Our Visualizations of The Alfred featured in Urban "*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<div class="preloader">` framing `New work: Faculty of Philology is now published ` and `In the Press: Our Visualizations of The Alfred f` (*"In the Press: Our Visualizations of The Alfred featured in Urban "*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.body> — `https://oblikworks.com/`)**:
    - Landmark `<footer class="body">` anchoring `oblikworks · Architectural Visua` footer links (`Studio · Projects · News 3 · Contact · Archive`), copy *"We're integrating AI into our 3D Design pipeline."*, and `#eeeeee` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -213,9 +215,9 @@ Declare and consume these exact custom properties extracted from `oblikworks-com
   --w-backdrop-animation: initial; /* Motion / Easing Token (oblikworks-com) */
   --oblikworks-com-bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (oblikworks-com) */
   --oblikworks-com-ink: #000000; /* Primary Typography Ink (computed-derived) (oblikworks-com) */
-  --oblikworks-com-surface: #ffff00; /* Surface Substrate (computed-derived) (oblikworks-com) */
+  --oblikworks-com-surface: #ffdede; /* Surface Substrate (computed-derived) (oblikworks-com) */
   --oblikworks-com-accent: #0082f3; /* Interactive Accent (computed-derived) (oblikworks-com) */
-  --oblikworks-com-muted: #0000ee; /* Secondary Ink (computed-derived) (oblikworks-com) */
+  --oblikworks-com-muted: #333333; /* Secondary Ink (computed-derived) (oblikworks-com) */
   --oblikworks-com-border: #eeeeee; /* Structural Border (computed-derived) (oblikworks-com) */
   --oblikworks-com-container: 1900px; /* Container Bound (computed-derived) (oblikworks-com) */
   --oblikworks-com-gap: 16px; /* Grid Gutter (computed-derived) (oblikworks-com) */
@@ -228,9 +230,9 @@ Declare and consume these exact custom properties extracted from `oblikworks-com
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffff00` — grounded in `mark { background: #ffff00 }`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
-- **Secondary / Muted Copy**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffdede` — grounded in `.w-form-fail { background-color: #ffdede }`
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#333333` — grounded in `.w-select { color: #333333 }`
 - **Structural Hairline Border**: `#eeeeee` — grounded in `var(--_colors---line-color)` in `:root`
 - **Variable Token (`--_colors---button-grey`)**: `#f0f0f0` — grounded in `var(--_colors---button-grey)` in `:root`
 
@@ -257,19 +259,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `oblikworks-com` (`oblikworks · Architectural Visualization & 3D Rendering Studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.w-mod-js> — `oblikworks-com`)**:
    - DOM & Selectors: Landmark `<header class="w-mod-js">` (`1440px`) hosting `oblikworks · Architectural Visualiza` navigation (`Studio · Projects · News 3 · Contact · Archive`), DOM attributes (`data-wf-domain="oblikworks.com"`, `data-wf-page="69c2caad0ee663f0795cd0bb"`, `data-wf-site="69c2caab0ee663f0795ccce3"`, `data-wf-ignore`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.w-mod-js> — `oblikworks-com`)` (`oblikworks-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.625,.05,0,1)` transitions and links `Studio · Projects · News 3 · Contact · Archive`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.w-mod-js> — oblikworks-com)** (`oblikworks-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.625,.05,0,1)` transitions and links `Studio · Projects · News 3 · Contact · Archive`.
 2. **Hero Stage & Focal Lead (<div.preloader> — `Oblik is an Architectural 3D Visua`)**:
    - DOM & Selectors: Landmark `<div class="preloader">` presenting display lead `Oblik is an Architectural 3D Visualization Studio...` and copy excerpt *"info@oblikworks.com"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#000000` headline `Oblik is an Architectural 3D Visualization Studio...`.
 3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `info@oblikworks.com`)**:
-   - DOM & Selectors: Landmark `<div class="preloader">` rendering section `info@oblikworks.com` with copy *"New work: Faculty of Philology is now published on our website."*, asset references (`cdn.prod.website-files.com`, `oblik-studio.webflow.shared.30697...`, `1135743295497216`, `fbevents.js`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.preloader:nth(2)> — `info@oblikworks.com`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1900px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="preloader">` rendering section `info@oblikworks.com` with copy *"New work: Faculty of Philology is now published on our website."*, asset references (`cdn.prod.website-files.com`, `oblik-studio.webflow.shared.30697...`, `6ad753d13949ac85c1b5c184_Frame%20...`, `6ad753d11e365ce795582f79_Frame%20...`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.preloader:nth(2)> — info@oblikworks.com)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1900px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `New work: Faculty of Philology is `)**:
-   - DOM & Selectors: Landmark `<div class="preloader">` framing `New work: Faculty of Philology is now published ` and `In the Press: Our Visualizations of The Alfred f` (*"In the Press: Our Visualizations of The Alfred featured in Urban "*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `New work: Faculty of Philology is `)` uses `3px`, `100%`, `50%`, `555px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, oblik-studio.webflow.shared.30697..., 1135743295497216).
+   - DOM & Selectors: Landmark `<div class="preloader">` framing `New work: Faculty of Philology is now published ` and `In the Press: Our Visualizations of The Alfred f` (*"In the Press: Our Visualizations of The Alfred featured in Urban "*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — New work: Faculty of Philology is )** uses `3px`, `100%`, `50%`, `555px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, oblik-studio.webflow.shared.30697..., 6ad753d13949ac85c1b5c184_Frame%20...).
 5. **Colophon & Global Directory Footer (<footer.body> — `https://oblikworks.com/`)**:
    - DOM & Selectors: Landmark `<footer class="body">` anchoring `oblikworks · Architectural Visua` footer links (`Studio · Projects · News 3 · Contact · Archive`), copy *"We're integrating AI into our 3D Design pipeline."*, and `#eeeeee` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.body> — `https://oblikworks.com/`)` aligns to `1900px` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="oblikworks.com", data-wf-page="69c2caad0ee663f0795cd0bb", data-wf-site="69c2caab0ee663f0795ccce3").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.body> — https://oblikworks.com/)** aligns to `1900px` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="oblikworks.com", data-wf-page="69c2caad0ee663f0795cd0bb", data-wf-site="69c2caab0ee663f0795ccce3").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"info@oblikworks.com"*
@@ -281,19 +283,21 @@ Scaffold `oblikworks-com` (`oblikworks · Architectural Visualization & 3D Rende
 - **Primary Easing Functions**: `cubic-bezier(.625,.05,0,1)`
 - **Extracted Stylesheet Rules (`oblikworks-com`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `oblikworks-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `oblikworks-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `oblikworks-com` stylesheet.
+- **Selector `.img-slider__thumb`**: `transition: border-color .2s` extracted from `oblikworks-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.625,.05,0,1)`)**: Governs interactive state transitions across `<header.w-mod-js>` and `<div.preloader:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `3719px` across 5 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Oblik is an Architectural 3... (0%) -> Section @ 30% (30%) -> Section @ 60% (60%) -> Let’s start a conversation... (90%) -> Let’s start a conversation... (100%).
+- **Dynamic Hero Entry Choreography (`oblikworks-com`)**: Orchestrate `<div.preloader>` (`Oblik is an Architectural 3D Visu...`, `44.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.625,.05,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`oblikworks-com`)**: Implement `native` progression up to `3719px` across `5` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`oblikworks-com`)**: Oblik is an Architectural 3... (0%) -> Section @ 30% (30%) -> Section @ 60% (60%) -> Let’s start a conversation... (90%) -> Let’s start a conversation... (100%).
+- **Hover & State Micro-Physics (`oblikworks-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.preloader>` and `<div.preloader:nth(2)>` with `cubic-bezier(.625,.05,0,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `oblikworks-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: zeropact-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "zeropact-co"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4d67fc`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9f884a`)"
 ---
 
 # UI Design System & Master Generation Blueprint: zeropact-co
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ZeroPact · LCA, Product Carbon Footprint, DPP, GLEC & EmpCo** (`https://zeropact.co`). LCA, Product Carbon Footprint, Digital Product Passport (DPP), GLEC and EmpCo intelligence and solutions for PIM and PXM companies servin...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4d67fc`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9f884a`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#0000ff` primary typography and `#4d67fc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9f884a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Zalando Sans Expanded` for display copy (`ZeroPact.`) with `DM Sans` and `DM Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: var(--spacing)`, padding `var(--spacing)`) with `cubic-bezier(0,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10892px` / doc `11792px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `2px`, `.25rem`, `var(--radius-2xl)`.
+- **Border Radius Scale**: `9999px`, `2px`, `0.25rem`, `1rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: var(--spacing)`).
@@ -60,10 +60,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0000ff` | `#company .text-signal { color: blue }` (`#0000ff`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `80 { background-color: black }` (`#000000`) |
-| **Interactive Accent / Highlight** | `#4d67fc` | `.tf-tower-comet-b { stroke: #4d67fc }` |
-| **Secondary / Muted Copy** | `#800080` | `.text-violet-2 { color: purple }` (`#800080`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `browser-default` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#9f884a` | WCAG 3.0:1+ calibrated accent derived from `.mi-method-chain li:last-child { border-color: #ffda76 }` |
+| **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of live computed `html` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ffda76` | `.mi-method-chain li:last-child { border-color: #ffda76 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -99,7 +99,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 112px`, `line-height: 112px`, `font-weight: 600`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 52px`, `line-height: 56.16px`, `font-weight: 600`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.25rem`, `letter-spacing: -.01em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`line-height: var(--leading-relaxed)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `small` (`font-size: 10px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,9 +109,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `zeropact-co` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `zeropact-co` stylesheet.
-- **Selector `box-shadow\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `zeropact-co` stylesheet.
+- **Selector `.audience-panel`**: `transition: opacity .16s ease-out` extracted from `zeropact-co` stylesheet.
+- **Selector `.solution-directory-link svg`**: `transition: transform .2s` extracted from `zeropact-co` stylesheet.
+- **Selector `.reveal`**: `transition: opacity .9s var(--ease-out), transform .9s var(--ease-out)` extracted from `zeropact-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.border-line>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -135,7 +135,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.climate-hero> (w=1440px)                      | │
 │ | H1: ZeroPact.                                                      | │
-│ | Substrate: #ffffff | Ink: #0000ff | Accent: #4d67fc                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #9f884a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.border-line>) max-w: 1320px                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,13 +170,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `zeropact-co`)**:
-   - Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `ZeroPact · LCA, Product Carbon Footp` navigation (`Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`), DOM attributes (`data-precedence="default"`, `data-precedence="default"`, `data-artifact-kind="dwl_content_hash"`, `data-artifact-id="ab2d1433faa58eadc83ca..."`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `ZeroPact · LCA, Product Carbon Footp` navigation (`Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`), DOM attributes (`data-accent="cobalt"`, `data-accent="cobalt"`, `data-running="false"`, `data-running="false"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.climate-hero> — `ZeroPact.`)**:
-   - Landmark `<section class="climate-hero bg-paper">` presenting display lead `ZeroPact.` and copy excerpt *"DEEPTECH / CLIMATE DATA INTELLIGENCE"* over `#ffffff` canvas and `#0000ff` ink.
+   - Landmark `<section class="climate-hero bg-paper">` presenting display lead `ZeroPact.` and copy excerpt *"DEEPTECH / CLIMATE DATA INTELLIGENCE"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.border-line> — `ZeroPact .`)**:
-   - Landmark `<section class="border-line py-24">` rendering section `ZeroPact .` with copy *"Deeptech / Climate data intelligence"*, asset references (`zeropact-logotype.png`, `climate-data-landscape-light-CJil...`, `climate-data-landscape-digital-B-...`, `wired_logo.png`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="border-line py-24">` rendering section `ZeroPact .` with copy *"Deeptech / Climate data intelligence"*, asset references (`zeropact-logotype.png`, `climate-data-landscape-light-CJil...`, `climate-data-landscape-digital-B-...`, `wired_logo.png`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-paper> — `Product footprints, green claims a`)**:
-   - Landmark `<section class="bg-paper py-24">` framing `Product footprints, green claims and transport em...` and `Environmental intelligence, built into your platf...` (*"From climate data to decisions."*) with `#000000` surface cards, `#4d67fc` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="bg-paper py-24">` framing `Product footprints, green claims and transport em...` and `Environmental intelligence, built into your platf...` (*"From climate data to decisions."*) with `#f2f2f2` surface cards, `#9f884a` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.border-line> — `https://zeropact.co`)**:
    - Landmark `<footer class="border-line bg-ink">` anchoring `ZeroPact · LCA, Product Carbon F` footer links (`Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`), copy *"Audit-grade AI intelligence that transforms complex environm"*, and `#ffda76` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,11 +204,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `zeropact-co` (**ZeroPact · LCA, Product Carbon Footprint, DPP, GLEC & EmpCo** — `https://zeropact.co`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#4d67fc`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9f884a`).
 - **Identity & Domain Context**: LCA, Product Carbon Footprint, Digital Product Passport (DPP), GLEC and EmpCo intelligence and solutions for PIM and PXM companies servin...
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0000ff`, **Accent / Highlight**: `#4d67fc`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#9f884a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#0000ff` primary typography and `#4d67fc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9f884a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Zalando Sans Expanded` for display copy (`ZeroPact.`) with `DM Sans` and `DM Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: var(--spacing)`, padding `var(--spacing)`) with `cubic-bezier(0,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -238,10 +238,10 @@ Declare and consume these exact custom properties extracted from `zeropact-co` i
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0000ff` — grounded in `#company .text-signal { color: blue }` (`#0000ff`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `80 { background-color: black }` (`#000000`)
-- **Interactive Accent / Highlight**: `#4d67fc` — grounded in `.tf-tower-comet-b { stroke: #4d67fc }`
-- **Secondary / Muted Copy**: `#800080` — grounded in `.text-violet-2 { color: purple }` (`#800080`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `browser-default` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#9f884a` — grounded in WCAG 3.0:1+ calibrated accent derived from `.mi-method-chain li:last-child { border-color: #ffda76 }`
+- **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of live computed `html` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#ffda76` — grounded in `.mi-method-chain li:last-child { border-color: #ffda76 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -252,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: var(--spacing)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding
 - **Media Queries**: `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)`
-- **Corner Radii**: `3.35544e+07px`, `2px`, `.25rem`, `var(--radius-2xl)`
+- **Corner Radii**: `9999px`, `2px`, `0.25rem`, `1rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Zalando Sans Expanded`
@@ -261,25 +261,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 112px`, `line-height: 112px`, `font-weight: 600`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 52px`, `line-height: 56.16px`, `font-weight: 600`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.25rem`, `letter-spacing: -.01em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`line-height: var(--leading-relaxed)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `small` (`font-size: 10px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `zeropact-co` (`ZeroPact · LCA, Product Carbon Footprint, DPP, GLEC & EmpCo`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `zeropact-co`)**:
-   - DOM & Selectors: Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `ZeroPact · LCA, Product Carbon Footp` navigation (`Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`), DOM attributes (`data-precedence="default"`, `data-precedence="default"`, `data-artifact-kind="dwl_content_hash"`, `data-artifact-id="ab2d1433faa58eadc83ca..."`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.inset-x-0> — `zeropact-co`)` (`zeropact-co`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`.
+   - DOM & Selectors: Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `ZeroPact · LCA, Product Carbon Footp` navigation (`Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`), DOM attributes (`data-accent="cobalt"`, `data-accent="cobalt"`, `data-running="false"`, `data-running="false"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.inset-x-0> — zeropact-co)** (`zeropact-co`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`.
 2. **Hero Stage & Focal Lead (<section.climate-hero> — `ZeroPact.`)**:
-   - DOM & Selectors: Landmark `<section class="climate-hero bg-paper">` presenting display lead `ZeroPact.` and copy excerpt *"DEEPTECH / CLIMATE DATA INTELLIGENCE"* over `#ffffff` canvas and `#0000ff` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#0000ff` headline `ZeroPact.`.
+   - DOM & Selectors: Landmark `<section class="climate-hero bg-paper">` presenting display lead `ZeroPact.` and copy excerpt *"DEEPTECH / CLIMATE DATA INTELLIGENCE"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `ZeroPact.`.
 3. **Primary Showcase & Content Grid (<section.border-line> — `ZeroPact .`)**:
-   - DOM & Selectors: Landmark `<section class="border-line py-24">` rendering section `ZeroPact .` with copy *"Deeptech / Climate data intelligence"*, asset references (`zeropact-logotype.png`, `climate-data-landscape-light-CJil...`, `climate-data-landscape-digital-B-...`, `wired_logo.png`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.border-line> — `ZeroPact .`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="border-line py-24">` rendering section `ZeroPact .` with copy *"Deeptech / Climate data intelligence"*, asset references (`zeropact-logotype.png`, `climate-data-landscape-light-CJil...`, `climate-data-landscape-digital-B-...`, `wired_logo.png`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.border-line> — ZeroPact .)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.bg-paper> — `Product footprints, green claims a`)**:
-   - DOM & Selectors: Landmark `<section class="bg-paper py-24">` framing `Product footprints, green claims and transport em...` and `Environmental intelligence, built into your platf...` (*"From climate data to decisions."*) with `#000000` surface cards, `#4d67fc` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.bg-paper> — `Product footprints, green claims a`)` uses `3.35544e+07px`, `2px`, `.25rem`, `var(--radius-2xl)` radii, `#4d67fc` highlights, and assets (zeropact-logotype.png, climate-data-landscape-light-CJil..., climate-data-landscape-digital-B-...).
+   - DOM & Selectors: Landmark `<section class="bg-paper py-24">` framing `Product footprints, green claims and transport em...` and `Environmental intelligence, built into your platf...` (*"From climate data to decisions."*) with `#f2f2f2` surface cards, `#9f884a` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-paper> — Product footprints, green claims a)** uses `9999px`, `2px`, `0.25rem`, `1rem` radii, `#9f884a` highlights, and assets (zeropact-logotype.png, climate-data-landscape-light-CJil..., climate-data-landscape-digital-B-...).
 5. **Colophon & Global Directory Footer (<footer.border-line> — `https://zeropact.co`)**:
    - DOM & Selectors: Landmark `<footer class="border-line bg-ink">` anchoring `ZeroPact · LCA, Product Carbon F` footer links (`Explore · Intelligence ▾ · Product · Mobility · Platform & APIs`), copy *"Audit-grade AI intelligence that transforms complex environm"*, and `#ffda76` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.border-line> — `https://zeropact.co`)` aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-precedence="default", data-precedence="default", data-artifact-kind="dwl_content_hash").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.border-line> — https://zeropact.co)** aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-accent="cobalt", data-accent="cobalt", data-running="false").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"DEEPTECH / CLIMATE DATA INTELLIGENCE"*
@@ -290,23 +290,24 @@ Scaffold `zeropact-co` (`ZeroPact · LCA, Product Carbon Footprint, DPP, GLEC & 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`
 - **Extracted Stylesheet Rules (`zeropact-co`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `zeropact-co` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `zeropact-co` stylesheet.
-- **Selector `box-shadow\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `zeropact-co` stylesheet.
+- **Selector `.audience-panel`**: `transition: opacity .16s ease-out` extracted from `zeropact-co` stylesheet.
+- **Selector `.solution-directory-link svg`**: `transition: transform .2s` extracted from `zeropact-co` stylesheet.
+- **Selector `.reveal`**: `transition: opacity .9s var(--ease-out), transform .9s var(--ease-out)` extracted from `zeropact-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.border-line>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11792px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: ZeroPact. (0%) -> Product footprints, green c... (8%) -> From fragmented environment... (23%) -> Automated LCA and product c... (39%) -> LCA and CO₂e emissions APIs... (62%) -> Built by people who've buil... (78%) -> Interactive presentations (94%) -> Let's make climate intellig... (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Language`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/solutions/product-intelligence` (detail, direct), `/solutions/mobility-intelligence` (detail, direct), `/solutions/trace` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`zeropact-co`)**: Orchestrate `<section.climate-hero>` (`ZeroPact.`, `112.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`zeropact-co`)**: Implement `native` progression up to `11792px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`zeropact-co`)**: ZeroPact. (0%) -> Product footprints, green c... (8%) -> From fragmented environment... (23%) -> Automated LCA and product c... (39%) -> LCA and CO₂e emissions APIs... (62%) -> Built by people who've buil... (78%) -> Interactive presentations (94%) -> Let's make climate intellig... (100%).
+- **Navigation Drawer / Menu State (`zeropact-co`)**: Replicate interactive menu toggle (`Language`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`zeropact-co` · `primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`zeropact-co`)**: Scaffold internal routes `/solutions/product-intelligence` (detail, direct), `/solutions/mobility-intelligence` (detail, direct), `/solutions/trace` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `zeropact-co`.

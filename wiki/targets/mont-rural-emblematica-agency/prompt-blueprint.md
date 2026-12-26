@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mont-rural-emblematica-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "mont-rural-emblematica-agency"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas, `#f8e8c5` ink, `#cfa65a` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#37482f` canvas, `#f8e8c5` ink, `#f95d51` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: mont-rural-emblematica-agency
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MontRural — Private Masia Among the Vineyards of Penedès** (`https://mont-rural.emblematica.agency`). Rent a masia for a peaceful and cozy getaway just an hour's drive from Barcelona. Perfect for nature retreats, family gatherings, and int...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas, `#f8e8c5` ink, `#cfa65a` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#37482f` canvas, `#f8e8c5` ink, `#f95d51` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#37482f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f8e8c5` primary typography and `#cfa65a` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#37482f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f8e8c5` primary typography and `#f95d51` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Playfair` for display copy (`MontRural — Private Masia Among the `) with `Arial)`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: var(--button-content-gap)`, padding `18px`) with `cubic-bezier(.5,0,.75,0)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: var(--button-content-gap)`, padding `18px`) with `cubic-bezier(.5,0,.75,0)` easing and GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=12177px` / doc `13077px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1240px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `18px` lateral canvas padding with `var(--button-content-gap)` grid gap.
-- **Border Radius Scale**: `4px`, `6px`, `50%`, `var(--border-radius)`.
+- **Border Radius Scale**: `4px`, `6px`, `50%`, `10px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: var(--button-content-gap)`).
@@ -62,8 +62,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 | **Primary Canvas Substrate** | `#37482f` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f8e8c5` | live computed `a` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#293b21` | `.t_datepicker__day-cell:hover { background: #293b21 }` |
-| **Interactive Accent / Highlight** | `#cfa65a` | `.tn-atom .tn-atom__button-text { color: #cfa65a }` |
-| **Secondary / Muted Copy** | `#000000` | live computed `nav` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f95d51` | `.t-store__card__sold-out-msg { color: #f95d51 }` |
+| **Secondary / Muted Copy** | `#a1a1a1` | `.t-store__scroll-icon-wrapper { color: #a1a1a1 }` |
 | **Structural Hairline Border** | `#5f6d59` | `.t_datepicker__header { border-bottom: #5f6d59 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -96,7 +96,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `13.3333px`, `100%`, `26px`, `14px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `13.3333px`, `100%`, `26px`, `14px`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
@@ -109,11 +109,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.5,0,.75,0)`, `cubic-bezier(.45,0,.55,1)`, `cubic-bezier(.445,.05,.55,.95)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.t_datepicker__day-cell`**: `transition: 0.2s` extracted from `mont-rural-emblematica-agency` stylesheet.
-- **Selector `numbers .t-rate__control .t-rate_...`**: `transition: all .2s` extracted from `mont-rural-emblematica-agency` stylesheet.
-- **Selector `s .t-rate__control .t-rate__indic...`**: `transition: all .2s` extracted from `mont-rural-emblematica-agency` stylesheet.
+- **Selector `.t396 .t-submit__text`**: `transition: color .3s ease` extracted from `mont-rural-emblematica-agency` stylesheet.
+- **Selector `.t-input__vis-ph`**: `transition: -webkit-transform .2s linear` extracted from `mont-rural-emblematica-agency` stylesheet.
+- **Selector `.t-checkbox__indicator`**: `transition: all .2s` extracted from `mont-rural-emblematica-agency` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.5,0,.75,0)`)**: Governs interactive state transitions across `<nav.t450__menu>` and `<div.t-records_animated>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `13077px`, deepest scrollY reached `12177px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -132,7 +132,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.t-records> (w=1440px)                             | │
 │ | H1: MontRural — Private Masia Among the Vineyards of               | │
-│ | Substrate: #37482f | Ink: #f8e8c5 | Accent: #cfa65a                | │
+│ | Substrate: #37482f | Ink: #f8e8c5 | Accent: #f95d51                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.t-records_animated>) max-w: 1240px             | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -141,7 +141,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<div.t-records_visible>) — Global Directory & Co    | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.t-records_vi) | https://mont-rural.emblematica.agen  │
+│ [ FOOTER (<footer.t-records__o) | https://mont-rural.emblematica.agen  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -161,21 +161,21 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<div.t-records_visible>) — 1-Col (Global Directory &)  │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.t-records_vi) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.t-records__o) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.t450__menu> — `mont-rural-emblematica-agency`)**:
-   - Landmark `<nav class="t450__menu">` (`180x151px`) hosting `MontRural — Private Masia Among the ` navigation (`About · location · What's Inside · SERVICES · Contacts`), DOM attributes (`data-hook="blocks-collection-con..."`, `data-tilda-project-id="25144176"`, `data-tilda-page-id="139030856"`, `data-tilda-page-alias="en"`), and stylesheet rule `.t_datepicker__selected-day::after { display: none !important; content: none !important; }`.
+   - Landmark `<nav class="t450__menu">` (`180x151px`) hosting `MontRural — Private Masia Among the ` navigation (`About · location · What's Inside · SERVICES · Contacts`), DOM attributes (`data-hook="blocks-collection-con..."`, `data-tilda-project-id="25144176"`, `data-tilda-page-id="139030856"`, `data-tilda-page-alias="en"`), and stylesheet rule `.t_datepicker__header { background: transparent; border-bottom: 1px solid rgba(255,255,255,0.2); }`.
 2. **Hero Stage & Focal Lead (<div.t-records> — `MontRural — Private Masia Among th`)**:
    - Landmark `<div class="t-records t-records_animated">` presenting display lead `MontRural — Private Masia Among the Vineyards of` and copy excerpt *"CHECK AVAILABILITY"* over `#37482f` canvas and `#f8e8c5` ink.
 3. **Primary Showcase & Content Grid (<div.t-records_animated> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<div class="t-records t-records_animated">` rendering section `Featured Work & Interactive Showcase` with copy *"R e n t a m a s i a f o r a p e a c e f u l a n d c o z y g e t a"*, asset references (`mont-rural.emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_1948756319.png`), and grid rule `.t_datepicker__header { background: transparent; border-bottom: 1px solid rgba(255,255,255,0.2); }`.
+   - Landmark `<div class="t-records t-records_animated">` rendering section `Featured Work & Interactive Showcase` with copy *"R e n t a m a s i a f o r a p e a c e f u l a n d c o z y g e t a"*, asset references (`mont-rural.emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_1948756319.png`), and grid rule `.t_datepicker__arrow { filter: brightness(0) saturate(100%) invert(53%) sepia(20%) saturate(400... }`.
 4. **Interactive Detail & Feature Matrix (<div.t-records_visible> — `Technical Architecture & Narrative`)**:
-   - Landmark `<div class="t-records t-records_animated">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"a n h o u r ' s d r i v e f r o m B a r c e l o n a . P e r f e c"*) with `#293b21` surface cards, `#cfa65a` accents, and `.t_datepicker__label span { color: 8F8637; font-weight: 500; }`.
-5. **Colophon & Global Directory Footer (<footer.t-records_visible> — `https://mont-rural.emblematica.agency`)**:
-   - Landmark `<footer class="t-records_visible">` anchoring `MontRural — Private Masia Among ` footer links (`About · location · What's Inside · SERVICES · Contacts`), copy *"B a r c e l o n a ."*, and `#5f6d59` structural dividers.
+   - Landmark `<div class="t-records t-records_animated">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"a n h o u r ' s d r i v e f r o m B a r c e l o n a . P e r f e c"*) with `#293b21` surface cards, `#f95d51` accents, and `.t_datepicker__week-day { color: F8E8C5; opacity: 0.7; }`.
+5. **Colophon & Global Directory Footer (<footer.t-records__overflow-hidden> — `https://mont-rural.emblematica.agency`)**:
+   - Landmark `<footer class="t-records__overflow-hidden">` anchoring `MontRural — Private Masia Among ` footer links (`About · location · What's Inside · SERVICES · Contacts`), copy *"B a r c e l o n a ."*, and `#5f6d59` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `7%`): Active landmark `Section @ 7%` · sticky/fixed elements: `2`
@@ -196,13 +196,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `mont-rural-emblematica-agency` (**MontRural — Private Masia Among the Vineyards of Penedès** — `https://mont-rural.emblematica.agency`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#37482f` canvas, `#f8e8c5` ink, `#cfa65a` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#37482f` canvas, `#f8e8c5` ink, `#f95d51` accent).
 - **Identity & Domain Context**: Rent a masia for a peaceful and cozy getaway just an hour's drive from Barcelona. Perfect for nature retreats, family gatherings, and int...
-- **Primary Substrate**: `#37482f` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f8e8c5`, **Accent / Highlight**: `#cfa65a`.
+- **Primary Substrate**: `#37482f` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f8e8c5`, **Accent / Highlight**: `#f95d51`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#37482f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f8e8c5` primary typography and `#cfa65a` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#37482f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f8e8c5` primary typography and `#f95d51` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Playfair` for display copy (`MontRural — Private Masia Among the `) with `Arial)`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: var(--button-content-gap)`, padding `18px`) with `cubic-bezier(.5,0,.75,0)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: var(--button-content-gap)`, padding `18px`) with `cubic-bezier(.5,0,.75,0)` easing and GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `mont-rural-emblematica-agency` in your global stylesheet:
@@ -232,8 +232,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#37482f` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f8e8c5` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#293b21` — grounded in `.t_datepicker__day-cell:hover { background: #293b21 }`
-- **Interactive Accent / Highlight**: `#cfa65a` — grounded in `.tn-atom .tn-atom__button-text { color: #cfa65a }`
-- **Secondary / Muted Copy**: `#000000` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#f95d51` — grounded in `.t-store__card__sold-out-msg { color: #f95d51 }`
+- **Secondary / Muted Copy**: `#a1a1a1` — grounded in `.t-store__scroll-icon-wrapper { color: #a1a1a1 }`
 - **Structural Hairline Border**: `#5f6d59` — grounded in `.t_datepicker__header { border-bottom: #5f6d59 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -244,13 +244,13 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: var(--button-content-gap)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `18px` horizontal padding
 - **Media Queries**: `@media screen and (max-width:640px)`, `@media screen and (min-width:1024px)`, `@media screen and (max-width:479px)`, `@media screen and (max-width:480px)`
-- **Corner Radii**: `4px`, `6px`, `50%`, `var(--border-radius)`
+- **Corner Radii**: `4px`, `6px`, `50%`, `10px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Playfair`
 - **Body Font Stack**: `Arial)`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `16px`, `13.3333px`, `100%`, `26px`, `14px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: observed font-size ladder: `16px`, `13.3333px`, `100%`, `26px`, `14px`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
@@ -258,20 +258,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `mont-rural-emblematica-agency` (`MontRural — Private Masia Among the Vineyards of Penedès`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.t450__menu> — `mont-rural-emblematica-agency`)**:
-   - DOM & Selectors: Landmark `<nav class="t450__menu">` (`180x151px`) hosting `MontRural — Private Masia Among the ` navigation (`About · location · What's Inside · SERVICES · Contacts`), DOM attributes (`data-hook="blocks-collection-con..."`, `data-tilda-project-id="25144176"`, `data-tilda-page-id="139030856"`, `data-tilda-page-alias="en"`), and stylesheet rule `.t_datepicker__selected-day::after { display: none !important; content: none !important; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.t450__menu> — `mont-rural-emblematica-agency`)` (`mont-rural-emblematica-agency`) adapts across `@media screen and (max-width:640px)`, `@media screen and (min-width:1024px)`, `@media screen and (max-width:479px)`, `@media screen and (max-width:480px)` with `cubic-bezier(.5,0,.75,0)`, `cubic-bezier(.45,0,.55,1)`, `cubic-bezier(.445,.05,.55,.95)` transitions and links `About · location · What's Inside · SERVICES · Contacts`.
+   - DOM & Selectors: Landmark `<nav class="t450__menu">` (`180x151px`) hosting `MontRural — Private Masia Among the ` navigation (`About · location · What's Inside · SERVICES · Contacts`), DOM attributes (`data-hook="blocks-collection-con..."`, `data-tilda-project-id="25144176"`, `data-tilda-page-id="139030856"`, `data-tilda-page-alias="en"`), and stylesheet rule `.t_datepicker__header { background: transparent; border-bottom: 1px solid rgba(255,255,255,0.2); }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.t450__menu> — mont-rural-emblematica-agency)** (`mont-rural-emblematica-agency`) adapts across `@media screen and (max-width:640px)`, `@media screen and (min-width:1024px)`, `@media screen and (max-width:479px)`, `@media screen and (max-width:480px)` with `cubic-bezier(.5,0,.75,0)`, `cubic-bezier(.45,0,.55,1)`, `cubic-bezier(.445,.05,.55,.95)` transitions and links `About · location · What's Inside · SERVICES · Contacts`.
 2. **Hero Stage & Focal Lead (<div.t-records> — `MontRural — Private Masia Among th`)**:
    - DOM & Selectors: Landmark `<div class="t-records t-records_animated">` presenting display lead `MontRural — Private Masia Among the Vineyards of` and copy excerpt *"CHECK AVAILABILITY"* over `#37482f` canvas and `#f8e8c5` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#37482f` background with `#f8e8c5` headline `MontRural — Private Masia Among the Vineyards of`.
 3. **Primary Showcase & Content Grid (<div.t-records_animated> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<div class="t-records t-records_animated">` rendering section `Featured Work & Interactive Showcase` with copy *"R e n t a m a s i a f o r a p e a c e f u l a n d c o z y g e t a"*, asset references (`mont-rural.emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_1948756319.png`), and grid rule `.t_datepicker__header { background: transparent; border-bottom: 1px solid rgba(255,255,255,0.2); }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.t-records_animated> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: var(--button-content-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="t-records t-records_animated">` rendering section `Featured Work & Interactive Showcase` with copy *"R e n t a m a s i a f o r a p e a c e f u l a n d c o z y g e t a"*, asset references (`mont-rural.emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_1948756319.png`), and grid rule `.t_datepicker__arrow { filter: brightness(0) saturate(100%) invert(53%) sepia(20%) saturate(400... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.t-records_animated> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: var(--button-content-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.t-records_visible> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<div class="t-records t-records_animated">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"a n h o u r ' s d r i v e f r o m B a r c e l o n a . P e r f e c"*) with `#293b21` surface cards, `#cfa65a` accents, and `.t_datepicker__label span { color: 8F8637; font-weight: 500; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.t-records_visible> — `Technical Architecture & Narrative`)` uses `4px`, `6px`, `50%`, `var(--border-radius)` radii, `#cfa65a` highlights, and assets (mont-rural.emblematica.agency, ws.tildacdn.com, static.tildacdn.com).
-5. **Colophon & Global Directory Footer (<footer.t-records_visible> — `https://mont-rural.emblematica.agency`)**:
-   - DOM & Selectors: Landmark `<footer class="t-records_visible">` anchoring `MontRural — Private Masia Among ` footer links (`About · location · What's Inside · SERVICES · Contacts`), copy *"B a r c e l o n a ."*, and `#5f6d59` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.t-records_visible> — `https://mont-rural.emblematica.agency`)` aligns to `1240px` (non-`@media` desktop container stylesheet rule) with `18px` lateral canvas padding with `var(--button-content-gap)` grid gap and attributes (data-hook="blocks-collection-con...", data-tilda-project-id="25144176", data-tilda-page-id="139030856").
+   - DOM & Selectors: Landmark `<div class="t-records t-records_animated">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"a n h o u r ' s d r i v e f r o m B a r c e l o n a . P e r f e c"*) with `#293b21` surface cards, `#f95d51` accents, and `.t_datepicker__week-day { color: F8E8C5; opacity: 0.7; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.t-records_visible> — Technical Architecture & Narrative)** uses `4px`, `6px`, `50%`, `10px` radii, `#f95d51` highlights, and assets (mont-rural.emblematica.agency, ws.tildacdn.com, static.tildacdn.com).
+5. **Colophon & Global Directory Footer (<footer.t-records__overflow-hidden> — `https://mont-rural.emblematica.agency`)**:
+   - DOM & Selectors: Landmark `<footer class="t-records__overflow-hidden">` anchoring `MontRural — Private Masia Among ` footer links (`About · location · What's Inside · SERVICES · Contacts`), copy *"B a r c e l o n a ."*, and `#5f6d59` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.t-records__overflow-hidden> — https://mont-rural.emblematica.agency)** aligns to `1240px` (non-`@media` desktop container stylesheet rule) with `18px` lateral canvas padding with `var(--button-content-gap)` grid gap and attributes (data-hook="blocks-collection-con...", data-tilda-project-id="25144176", data-tilda-page-id="139030856").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CHECK AVAILABILITY"*
@@ -282,20 +282,22 @@ Scaffold `mont-rural-emblematica-agency` (`MontRural — Private Masia Among the
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.5,0,.75,0)`, `cubic-bezier(.45,0,.55,1)`, `cubic-bezier(.445,.05,.55,.95)`
 - **Extracted Stylesheet Rules (`mont-rural-emblematica-agency`)**:
-- `.t_datepicker__selected-day::after { display: none !important; content: none !important; }`
 - `.t_datepicker__header { background: transparent; border-bottom: 1px solid rgba(255,255,255,0.2); }`
-- `.t_datepicker__label span { color: 8F8637; font-weight: 500; }`
 - `.t_datepicker__arrow { filter: brightness(0) saturate(100%) invert(53%) sepia(20%) saturate(400... }`
-- `.t_datepicker__arrow:hover { opacity: 1; }`
+- `.t_datepicker__week-day { color: F8E8C5; opacity: 0.7; }`
+- `.t_datepicker__past { color: 817A3C; }`
+- `.t_datepicker__today { background: 8F8637; color: 000; border-radius: 4px; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.t_datepicker__day-cell`**: `transition: 0.2s` extracted from `mont-rural-emblematica-agency` stylesheet.
-- **Selector `numbers .t-rate__control .t-rate_...`**: `transition: all .2s` extracted from `mont-rural-emblematica-agency` stylesheet.
-- **Selector `s .t-rate__control .t-rate__indic...`**: `transition: all .2s` extracted from `mont-rural-emblematica-agency` stylesheet.
+- **Selector `.t396 .t-submit__text`**: `transition: color .3s ease` extracted from `mont-rural-emblematica-agency` stylesheet.
+- **Selector `.t-input__vis-ph`**: `transition: -webkit-transform .2s linear` extracted from `mont-rural-emblematica-agency` stylesheet.
+- **Selector `.t-checkbox__indicator`**: `transition: all .2s` extracted from `mont-rural-emblematica-agency` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.5,0,.75,0)`)**: Governs interactive state transitions across `<nav.t450__menu>` and `<div.t-records_animated>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13077px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 7% (7%) -> Section @ 28% (28%) -> Section @ 42% (42%) -> Section @ 63% (63%) -> Section @ 77% (77%) -> Footer / Bottom (98%) -> Footer / Bottom (100%).
+- **Dynamic Hero Entry Choreography (`mont-rural-emblematica-agency`)**: Orchestrate `<div.t-records>` (`MontRural — Private Masia Among t...`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5,0,.75,0)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`mont-rural-emblematica-agency`)**: Implement `native` progression up to `13077px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`mont-rural-emblematica-agency`)**: Hero (0%) -> Section @ 7% (7%) -> Section @ 28% (28%) -> Section @ 42% (42%) -> Section @ 63% (63%) -> Section @ 77% (77%) -> Footer / Bottom (98%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`mont-rural-emblematica-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.t-records>` and `<div.t-records_animated>` with `cubic-bezier(.5,0,.75,0)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `mont-rural-emblematica-agency`.

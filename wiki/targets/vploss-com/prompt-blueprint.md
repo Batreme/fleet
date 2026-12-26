@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vploss-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "vploss-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **VPLOSS** (`https://vploss.com`). VPLOSS, the fashion label of designer Vincent Ploss: the New York and Paris Fashion Week 2026 collections, with every runway look to rent.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ff2a2a`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#030303` primary typography and `#ff2a2a` accents.
@@ -61,14 +61,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#030303` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ed3833` | `._fill_iqn1v_19 { background: #ed3833 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2a2a` | `._backToTopBtn_np885_286:hover { background-color: #ff2a2a }` |
-| **Secondary / Muted Copy** | `#ed3833` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#171717` | live computed `h2` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d4d4d4` | `._buttonPrimary_1cyng_93:hover { border-color: #d4d4d4 }` |
 | **Variable Token (`--color-corridor-bg`)** | `#0a0a0a` | `var(--color-corridor-bg)` in `:root` |
-| **Variable Token (`--color-grey-9`)** | `#171717` | `var(--color-grey-9)` in `:root` |
 | **Variable Token (`--color-grey-96`)** | `#f5f5f5` | `var(--color-grey-96)` in `:root` |
 | **Variable Token (`--color-pfw`)** | `#ff5100` | `var(--color-pfw)` in `:root` |
+| **Variable Token (`--color-accent-red`)** | `#ed3833` | `var(--color-accent-red)` in `:root` |
 | **Variable Token (`--color-paris-night`)** | `#0b0908` | `var(--color-paris-night)` in `:root` |
 | **Variable Token (`--color-paris-chalk`)** | `#efe9e2` | `var(--color-paris-chalk)` in `:root` |
 | **Variable Token (`--paris-ember`)** | `#a02707` | `var(--paris-ember)` in `:root` |
@@ -128,7 +128,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9095px`, deepest scrollY reached `8195px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 - **Route Transition Architecture**: First internal navigation (`/news`) measured as `SPA` in `1946ms`.
 
 ---
@@ -179,15 +179,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `vploss-com`)**:
-   - Landmark `<header class="lenis">` (`1440x117px`) hosting `VPLOSS` navigation (`LOOKS L O O K S · RENT R E N T`), DOM attributes (`data-cover-scroll`, `data-astro-exec`, `data-header-panel`, `data-header-fade`), and stylesheet rule `._mobileFade_a9xy0_50 { display:block }`.
+   - Landmark `<header class="lenis">` (`1440x117px`) hosting `VPLOSS` navigation (`LOOKS L O O K S · RENT R E N T`), DOM attributes (`data-cover-scroll`, `data-site-header`, `data-scrolled="false"`, `data-campaign-open="false"`), and stylesheet rule `._header_a9xy0_24._dissolving_a9x... { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<section.heroPin> — `VPLOSS`)**:
    - Landmark `<section class="heroPin">` presenting display lead `VPLOSS` and copy excerpt *"LOOKS FROM THE SHOW"* over `#ffffff` canvas and `#030303` ink.
 3. **Primary Showcase & Content Grid (<section#film> — `NYFW '26`)**:
-   - Landmark `<section id="film">` rendering section `NYFW '26` with copy *"Looks from the Show"*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `gnExpanded_a9xy0_95 ._navLink_a9x... { color:030303 }`.
+   - Landmark `<section id="film">` rendering section `NYFW '26` with copy *"Looks from the Show"*, asset references (`site.webmanifest`, `cms.vploss.com`, `PPMonumentExtended-Black.woff2`, `PPMonumentExtended-Regular.woff2`), and grid rule `._navCol_a9xy0_200 { flex-direction:column;gap:8px;display:flex;position:relative }`.
 4. **Interactive Detail & Feature Matrix (<section#looks> — `Campaigns`)**:
-   - Landmark `<section id="looks">` framing `Campaigns` and `My Partners` (*"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal"*) with `#ed3833` surface cards, `#ff2a2a` accents, and `nded_a9xy0_95 ._navLink_a9xy0_108... { opacity:.85 }`.
+   - Landmark `<section id="looks">` framing `Campaigns` and `My Partners` (*"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal"*) with `#f2f2f2` surface cards, `#ff2a2a` accents, and `._navColRight_a9xy0_211 { align-items:flex-end }`.
 5. **Colophon & Global Directory Footer (<footer#footer> — `https://vploss.com`)**:
-   - Landmark `<footer id="footer">` anchoring `VPLOSS` footer links (`LOOKS L O O K S · RENT R E N T`), copy *"The Hourglass, Pinned, Confined, Ideal, The Thread, Armour /"*, and `#d4d4d4` structural dividers.
+   - Landmark `<footer id="footer">` anchoring `VPLOSS` footer links (`LOOKS L O O K S · RENT R E N T`), copy *"Paris Fashion Week 2026 Exposure - PFW, Collapse - PFW, Char"*, and `#d4d4d4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Cookie Settings` · sticky/fixed elements: `4`
 - **Step 02** (`y=850px`, `10%`): Active landmark `Cookie Settings` · sticky/fixed elements: `5`
@@ -248,14 +248,14 @@ Declare and consume these exact custom properties extracted from `vploss-com` in
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#030303` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ed3833` — grounded in `._fill_iqn1v_19 { background: #ed3833 }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff2a2a` — grounded in `._backToTopBtn_np885_286:hover { background-color: #ff2a2a }`
-- **Secondary / Muted Copy**: `#ed3833` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#171717` — grounded in live computed `h2` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#d4d4d4` — grounded in `._buttonPrimary_1cyng_93:hover { border-color: #d4d4d4 }`
 - **Variable Token (`--color-corridor-bg`)**: `#0a0a0a` — grounded in `var(--color-corridor-bg)` in `:root`
-- **Variable Token (`--color-grey-9`)**: `#171717` — grounded in `var(--color-grey-9)` in `:root`
 - **Variable Token (`--color-grey-96`)**: `#f5f5f5` — grounded in `var(--color-grey-96)` in `:root`
 - **Variable Token (`--color-pfw`)**: `#ff5100` — grounded in `var(--color-pfw)` in `:root`
+- **Variable Token (`--color-accent-red`)**: `#ed3833` — grounded in `var(--color-accent-red)` in `:root`
 - **Variable Token (`--color-paris-night`)**: `#0b0908` — grounded in `var(--color-paris-night)` in `:root`
 - **Variable Token (`--color-paris-chalk`)**: `#efe9e2` — grounded in `var(--color-paris-chalk)` in `:root`
 - **Variable Token (`--paris-ember`)**: `#a02707` — grounded in `var(--paris-ember)` in `:root`
@@ -287,35 +287,35 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `vploss-com` (`VPLOSS`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `vploss-com`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x117px`) hosting `VPLOSS` navigation (`LOOKS L O O K S · RENT R E N T`), DOM attributes (`data-cover-scroll`, `data-astro-exec`, `data-header-panel`, `data-header-fade`), and stylesheet rule `._mobileFade_a9xy0_50 { display:block }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `vploss-com`)` (`vploss-com`) adapts across `@media (width<=767px)`, `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference) and (hover:hover)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(.33,1,.68,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `LOOKS L O O K S · RENT R E N T`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x117px`) hosting `VPLOSS` navigation (`LOOKS L O O K S · RENT R E N T`), DOM attributes (`data-cover-scroll`, `data-site-header`, `data-scrolled="false"`, `data-campaign-open="false"`), and stylesheet rule `._header_a9xy0_24._dissolving_a9x... { pointer-events:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — vploss-com)** (`vploss-com`) adapts across `@media (width<=767px)`, `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference) and (hover:hover)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(.33,1,.68,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `LOOKS L O O K S · RENT R E N T`.
 2. **Hero Stage & Focal Lead (<section.heroPin> — `VPLOSS`)**:
    - DOM & Selectors: Landmark `<section class="heroPin">` presenting display lead `VPLOSS` and copy excerpt *"LOOKS FROM THE SHOW"* over `#ffffff` canvas and `#030303` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#030303` headline `VPLOSS`.
 3. **Primary Showcase & Content Grid (<section#film> — `NYFW '26`)**:
-   - DOM & Selectors: Landmark `<section id="film">` rendering section `NYFW '26` with copy *"Looks from the Show"*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `gnExpanded_a9xy0_95 ._navLink_a9x... { color:030303 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section#film> — `NYFW '26`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 980px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `21px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section id="film">` rendering section `NYFW '26` with copy *"Looks from the Show"*, asset references (`site.webmanifest`, `cms.vploss.com`, `PPMonumentExtended-Black.woff2`, `PPMonumentExtended-Regular.woff2`), and grid rule `._navCol_a9xy0_200 { flex-direction:column;gap:8px;display:flex;position:relative }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section#film> — NYFW '26)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 980px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `21px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section#looks> — `Campaigns`)**:
-   - DOM & Selectors: Landmark `<section id="looks">` framing `Campaigns` and `My Partners` (*"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal"*) with `#ed3833` surface cards, `#ff2a2a` accents, and `nded_a9xy0_95 ._navLink_a9xy0_108... { opacity:.85 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section#looks> — `Campaigns`)` uses `50%`, `4px`, `3px`, `8px` radii, `#ff2a2a` highlights, and assets (favicon.svg, favicon.ico, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section id="looks">` framing `Campaigns` and `My Partners` (*"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal"*) with `#f2f2f2` surface cards, `#ff2a2a` accents, and `._navColRight_a9xy0_211 { align-items:flex-end }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section#looks> — Campaigns)** uses `50%`, `4px`, `3px`, `8px` radii, `#ff2a2a` highlights, and assets (site.webmanifest, cms.vploss.com, PPMonumentExtended-Black.woff2).
 5. **Colophon & Global Directory Footer (<footer#footer> — `https://vploss.com`)**:
-   - DOM & Selectors: Landmark `<footer id="footer">` anchoring `VPLOSS` footer links (`LOOKS L O O K S · RENT R E N T`), copy *"The Hourglass, Pinned, Confined, Ideal, The Thread, Armour /"*, and `#d4d4d4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer#footer> — `https://vploss.com`)` aligns to `980px` (non-`@media` desktop container stylesheet rule) with `21px` lateral canvas padding with `8px` grid gap and attributes (data-cover-scroll, data-astro-exec, data-header-panel).
+   - DOM & Selectors: Landmark `<footer id="footer">` anchoring `VPLOSS` footer links (`LOOKS L O O K S · RENT R E N T`), copy *"Paris Fashion Week 2026 Exposure - PFW, Collapse - PFW, Char"*, and `#d4d4d4` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer#footer> — https://vploss.com)** aligns to `980px` (non-`@media` desktop container stylesheet rule) with `21px` lateral canvas padding with `8px` grid gap and attributes (data-cover-scroll, data-site-header, data-scrolled="false").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"LOOKS FROM THE SHOW"*
 - Copy Excerpt 2: *"Looks from the Show"*
 - Copy Excerpt 3: *"New York Fashion Week 2026 The Hourglass, Pinned, Confined, Ideal, The Thread, Arm..."*
-- Copy Excerpt 4: *"The Hourglass, Pinned, Confined, Ideal, The Thread, Armour / Ghost, Enclosure, Rem..."*
+- Copy Excerpt 4: *"Paris Fashion Week 2026 Exposure - PFW, Collapse - PFW, Char - PFW, Burn Line - PF..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.33,1,.68,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`vploss-com`)**:
-- `._mobileFade_a9xy0_50 { display:block }`
-- `gnExpanded_a9xy0_95 ._navLink_a9x... { color:030303 }`
-- `nded_a9xy0_95 ._navLink_a9xy0_108... { opacity:.85 }`
-- `nExpanded_a9xy0_95 ._plusIcon_a9x... { color:030303 }`
-- `nExpanded_a9xy0_95 ._brandSvg_a9x... { filter:none }`
+- `._header_a9xy0_24._dissolving_a9x... { pointer-events:none }`
+- `._navCol_a9xy0_200 { flex-direction:column;gap:8px;display:flex;position:relative }`
+- `._navColRight_a9xy0_211 { align-items:flex-end }`
+- `._navItemY_a9xy0_229 { transition:transform .45s cubic-bezier(.33,1,.68,1);transform:translate(... }`
+- `._navLink_a9xy0_108:before { content:"";position:absolute;inset:-4px -6px }`
 - **Per-Selector Transition Rules**:
 - **Selector `._headerPanel_a9xy0_24`**: `transition: opacity .45s cubic-bezier(.33,1,.68,1)` extracted from `vploss-com` stylesheet.
 - **Selector `._mobileFade_a9xy0_50`**: `transition: opacity .3s cubic-bezier(.33,1,.68,1)` extracted from `vploss-com` stylesheet.
@@ -323,9 +323,11 @@ Scaffold `vploss-com` (`VPLOSS`) with these exact structural regions, extracted 
 - **Extracted Easing Curve (`cubic-bezier(.33,1,.68,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section#film>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9095px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Cookie Settings (0%) -> Cookie Settings (10%) -> CAMPAIGNS (31%) -> Cookie Settings (41%) -> #partners (62%) -> Viewport (0%) -> Cookie Settings (93%) -> SKULLS AND NEEDLES EVERYWHERE (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/news` (listing, SPA), `/campaigns/world-on-fire` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`vploss-com`)**: Orchestrate `<section.heroPin>` (`VPLOSS`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.33,1,.68,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`vploss-com`)**: Implement `native` progression up to `9095px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`vploss-com`)**: Cookie Settings (0%) -> Cookie Settings (10%) -> CAMPAIGNS (31%) -> Cookie Settings (41%) -> #partners (62%) -> Viewport (0%) -> Cookie Settings (93%) -> SKULLS AND NEEDLES EVERYWHERE (100%).
+- **Hover & State Micro-Physics (`vploss-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.heroPin>` and `<section#film>` with `cubic-bezier(.33,1,.68,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`vploss-com`)**: Scaffold internal routes `/news` (listing, SPA), `/campaigns/world-on-fire` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `vploss-com`.

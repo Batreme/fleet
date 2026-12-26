@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: noravale-framer-website"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `noravale-framer-website` (**Blankit – Ultimate Portfolio System for Framer**)
 - **Production URL**: [https://noravale.framer.website/](https://noravale.framer.website/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×1656px`, Mobile `390×872px`)
-- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ee` accent)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0099ff` accent)
 - **Summary**: The ultimate portfolio system for Framer. Build premium portfolio websites with components, templates and design foundations.
 - **Total Clean CSS Variables Extracted**: `151` (curated live-grounded set below)
 
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Geist Variable`
 - **Body Font Stack**: `Hedvig Letters Serif`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: observed font-size ladder: `12px`, `14px`, `var(--font-size)`, `var(--framer-font-size)`, `16px`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 80px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: observed font-size ladder: `12px`, `14px`, `var(--font-size)`, `var(--framer-font-size)`, `16px`
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 14px`, `line-height: 17px`, `letter-spacing: -.02em`, `font-weight: 400`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: normal`, `font-weight: 400`); CSS variables `--letter-spacing: var(--framer-letter-spacing)`
@@ -36,9 +36,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#999999` | `var(--selection-background-color)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0099ff` | `.framer-RrLH2 .framer-upxis6 { color: #0099ff }` |
+| **Secondary / Muted Copy** | `#0099ff` | `.framer-RrLH2 .framer-upxis6 { color: #0099ff }` |
 | **Structural Hairline Border** | `#181818` | `var(--border-color)` in `:root` (`var(--token-41c38424-a6db-4bde-b2...`) |
 | **Variable Token (`--token-658e57be-7dc2-47f6-a641-0a3d91f5f0a7`)** | `#292929` | `var(--token-658e57be-7dc2-47f6-a641-0a3d91f5f0a7)` in `:root` |
 | **Variable Token (`--token-7454ffba-6ef4-4d38-9965-d502f06ebc49`)** | `#0000` | `var(--token-7454ffba-6ef4-4d38-9965-d502f06ebc49)` in `:root` |
@@ -74,12 +74,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.framer-ssi77> — `noravale-framer-website`)**:
-   - Landmark `<header class="framer-ssi77">` (`1440px`) hosting `Blankit – Ultimate Portfolio System ` navigation (`Purchase`), DOM attributes (`data-framer-font-css`, `data-framer-breakpoint-css`, `data-framer-css-ssr-minified`, `data-framer-components="framer-lib-cursors-ho..."`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
+   - Landmark `<header class="framer-ssi77">` (`1440px`) hosting `Blankit – Ultimate Portfolio System ` navigation (`Purchase`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-28T17:59:09.324Z"`, `data-framer-page-optimized-at="2026-10-30T13:23:20.641Z"`, `data-framer-generated-page`), and stylesheet rule `body { --framer-will-change-override:none }`.
 2. **Hero Stage & Focal Lead (<main.framer-17y96vw> — `Blankit – Ultimate Portfolio Syste`)**:
    - Landmark `<main class="framer-17y96vw">` presenting display lead `Blankit – Ultimate Portfolio System for Framer` and copy excerpt *"B u i l d i n g a l i f e s t y l e b r a n d r o o t e d i n c o"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<main.framer-17y96vw:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<main class="framer-17y96vw">` rendering section `Featured Work & Interactive Showcase` with copy *"A d i g i t a l - f i r s t i d e n t i t y f o r a f a s t - g r"*, asset references (`default-favicon-light.v1.png`, `default-favicon-dark.v1.png`, `default-touch-icon.v3.png`, `fonts.gstatic.com`), and grid rule `.hidden-1pgop7x { display:none!important }`.
+   - Landmark `<main class="framer-17y96vw">` rendering section `Featured Work & Interactive Showcase` with copy *"A d i g i t a l - f i r s t i d e n t i t y f o r a f a s t - g r"*, asset references (`default-touch-icon.v3.png`, `fonts.gstatic.com`, `K1z8mV8TAFVjZBpOYWvGpV130Kw.jpg`, `4YRBCPlg5XRd9JNVEthezMkdmQ.mp4`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 4. **Interactive Detail & Feature Matrix (<main.framer-17y96vw:nth(3)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<main class="framer-17y96vw">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"d i g i t a l - f i r s t"*) with `#999999` surface cards, `#0000ee` accents, and `.hidden-ghtek5 { display:none!important }`.
+   - Landmark `<main class="framer-17y96vw">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"d i g i t a l - f i r s t"*) with `#141414` surface cards, `#0099ff` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.framer-mbz2V> — `https://noravale.framer.website/`)**:
    - Landmark `<footer class="framer-mbz2V">` anchoring `Blankit – Ultimate Portfolio Sys` footer links (`Purchase`), copy *"f a s t - g r o w i n g"*, and `#181818` structural dividers.

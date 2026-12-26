@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-lucaslima-design"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-lucaslima-design"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Lucas Lima · Product designer and design engineer** (`https://www.lucaslima.design/`). Brazilian product designer working across SaaS, finance and AI. I work directly in code, exploring live interfaces and bridging design an...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1570ef`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#121211` primary typography and `#1570ef` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1570ef` accents.
   - **Grounded Typographic Hierarchy**: Pairs `General Sans` for display copy (`SENIOR PRODUCT DESIGNER`) with `Inter Variable` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 8px`, padding `32px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 8px`, padding `32px`) with `cubic-bezier(0,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 - **Captured Journey Filmstrips**: Desktop `1280×4140px` (`assets/desktop-journey.webp`, `5` keyframes up to `y=3450px` / doc `5891px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `32px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `99px`, `8px`, `.25rem`, `50%`.
+- **Border Radius Scale**: `99px`, `8px`, `0.25rem`, `9999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`).
@@ -60,10 +60,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4f4f2` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#121211` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f2f3f5` | `var(--color-card-surface)` in `:root` |
 | **Interactive Accent / Highlight** | `#1570ef` | `var(--brand)` in `:root` |
-| **Secondary / Muted Copy** | `#8a8983` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#667085` | `var(--sc-fg-tertiary)` in `:root` |
 | **Structural Hairline Border** | `#d7d7d0` | `var(--brand-divider)` in `:root` |
 | **Variable Token (`--color-gray-50`)** | `#fafafb` | `var(--color-gray-50)` in `:root` |
 | **Variable Token (`--color-gray-200`)** | `#e9ebee` | `var(--color-gray-200)` in `:root` |
@@ -111,7 +111,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 102.237px`, `line-height: 92.0131px`, `font-weight: 500`, `letter-spacing: -4.60066px`); CSS variables `--brand-display: 4rem`; rule `h1` (`font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 14px`, `line-height: 20.3px`, `font-weight: 500`); rule `h2` (`letter-spacing: inherit`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--brand-body: 1rem`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 24.65px`, `font-weight: 400`, `letter-spacing: -0.17px`); CSS variables `--font-mono: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`, `--brand-caption: .8125rem`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 12px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 24.65px`, `font-weight: 400`, `letter-spacing: -0.17px`); CSS variables `--font-mono: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`, `--brand-caption: .8125rem`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -121,11 +121,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.23,1,.32,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-lucaslima-design` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-lucaslima-design` stylesheet.
-- **Selector `.ease-out`**: `transition: var(--ease-out)` extracted from `www-lucaslima-design` stylesheet.
+- **Selector `body`**: `transition: background .3s,color .3s` extracted from `www-lucaslima-design` stylesheet.
+- **Selector `.simple-row`**: `transition: color .2s` extracted from `www-lucaslima-design` stylesheet.
+- **Selector `.simple-industry`**: `transition: color .2s` extracted from `www-lucaslima-design` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.st-header>` and `<section.st-pad:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `5891px`, deepest scrollY reached `3450px` across `5` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -145,7 +145,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.st-pad> (w=1425px)                            | │
 │ | H1: SENIOR PRODUCT DESIGNER                                        | │
-│ | Substrate: #f4f4f2 | Ink: #121211 | Accent: #1570ef                | │
+│ | Substrate: #f4f4f2 | Ink: #000000 | Accent: #1570ef                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.st-pad:nth(2)>) max-w: 96rem               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -180,13 +180,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.st-header> — `www-lucaslima-design`)**:
-   - Landmark `<header class="st-header">` (`1361x44px`) hosting `Lucas Lima · Product designer and de` navigation (`Lucas Lima · Projects · Writing · About · Photography`), DOM attributes (`data-theme="light"`, `data-prerendered="true"`, `data-js="live"`, `data-app`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="st-header">` (`1361x44px`) hosting `Lucas Lima · Product designer and de` navigation (`Lucas Lima · Projects · Writing · About · Photography`), DOM attributes (`data-theme="light"`, `data-prerendered="true"`, `data-js="live"`, `data-app`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.st-pad> — `SENIOR PRODUCT DESIGNER`)**:
-   - Landmark `<section class="st-pad">` presenting display lead `SENIOR PRODUCT DESIGNER` and copy excerpt *"Lucas Lima is a Brazilian designer and psychologist with a soft s"* over `#f4f4f2` canvas and `#121211` ink.
+   - Landmark `<section class="st-pad">` presenting display lead `SENIOR PRODUCT DESIGNER` and copy excerpt *"Lucas Lima is a Brazilian designer and psychologist with a soft s"* over `#f4f4f2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.st-pad:nth(2)> — `Senior Product Designer`)**:
-   - Landmark `<section class="st-pad">` rendering section `Senior Product Designer` with copy *"hello@lucaslima.design Copied"*, asset references (`general-sans-500.woff2`, `general-sans-400.woff2`, `favicon.ico`, `favicon.svg`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="st-pad">` rendering section `Senior Product Designer` with copy *"hello@lucaslima.design Copied"*, asset references (`general-sans-500.woff2`, `general-sans-400.woff2`, `App-P8c2dZEs.css`, `main-BQRE184R.css`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.st-pad:nth(3)> — `Selected work`)**:
-   - Landmark `<section class="st-pad">` framing `Selected work` and `Things I make on the side` (*"hello@lucaslima.design"*) with `#f2f3f5` surface cards, `#1570ef` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="st-pad">` framing `Selected work` and `Things I make on the side` (*"hello@lucaslima.design"*) with `#f2f3f5` surface cards, `#1570ef` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.st-footer> — `https://www.lucaslima.design/`)**:
    - Landmark `<footer class="st-footer">` anchoring `Lucas Lima · Product designer an` footer links (`Lucas Lima · Projects · Writing · About · Photography`), copy *"Internal tools & ops"*, and `#d7d7d0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -211,11 +211,11 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f2` / `#1570ef`).
 - **Identity & Domain Context**: Brazilian product designer working across SaaS, finance and AI. I work directly in code, exploring live interfaces and bridging design an...
-- **Primary Substrate**: `#f4f4f2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#121211`, **Accent / Highlight**: `#1570ef`.
+- **Primary Substrate**: `#f4f4f2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1570ef`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#121211` primary typography and `#1570ef` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1570ef` accents.
   - **Grounded Typographic Hierarchy**: Pairs `General Sans` for display copy (`SENIOR PRODUCT DESIGNER`) with `Inter Variable` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 8px`, padding `32px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 8px`, padding `32px`) with `cubic-bezier(0,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-lucaslima-design` in your global stylesheet:
@@ -243,10 +243,10 @@ Declare and consume these exact custom properties extracted from `www-lucaslima-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f4f2` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#121211` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f2f3f5` — grounded in `var(--color-card-surface)` in `:root`
 - **Interactive Accent / Highlight**: `#1570ef` — grounded in `var(--brand)` in `:root`
-- **Secondary / Muted Copy**: `#8a8983` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#667085` — grounded in `var(--sc-fg-tertiary)` in `:root`
 - **Structural Hairline Border**: `#d7d7d0` — grounded in `var(--brand-divider)` in `:root`
 - **Variable Token (`--color-gray-50`)**: `#fafafb` — grounded in `var(--color-gray-50)` in `:root`
 - **Variable Token (`--color-gray-200`)**: `#e9ebee` — grounded in `var(--color-gray-200)` in `:root`
@@ -269,7 +269,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `32px` horizontal padding
 - **Media Queries**: `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)`
-- **Corner Radii**: `99px`, `8px`, `.25rem`, `50%`
+- **Corner Radii**: `99px`, `8px`, `0.25rem`, `9999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `General Sans`
@@ -278,25 +278,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 102.237px`, `line-height: 92.0131px`, `font-weight: 500`, `letter-spacing: -4.60066px`); CSS variables `--brand-display: 4rem`; rule `h1` (`font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 14px`, `line-height: 20.3px`, `font-weight: 500`); rule `h2` (`letter-spacing: inherit`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--brand-body: 1rem`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 24.65px`, `font-weight: 400`, `letter-spacing: -0.17px`); CSS variables `--font-mono: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`, `--brand-caption: .8125rem`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 12px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 24.65px`, `font-weight: 400`, `letter-spacing: -0.17px`); CSS variables `--font-mono: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`, `--brand-caption: .8125rem`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-lucaslima-design` (`Lucas Lima · Product designer and design engineer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.st-header> — `www-lucaslima-design`)**:
-   - DOM & Selectors: Landmark `<header class="st-header">` (`1361x44px`) hosting `Lucas Lima · Product designer and de` navigation (`Lucas Lima · Projects · Writing · About · Photography`), DOM attributes (`data-theme="light"`, `data-prerendered="true"`, `data-js="live"`, `data-app`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.st-header> — `www-lucaslima-design`)` (`www-lucaslima-design`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.23,1,.32,1)` transitions and links `Lucas Lima · Projects · Writing · About · Photography`.
+   - DOM & Selectors: Landmark `<header class="st-header">` (`1361x44px`) hosting `Lucas Lima · Product designer and de` navigation (`Lucas Lima · Projects · Writing · About · Photography`), DOM attributes (`data-theme="light"`, `data-prerendered="true"`, `data-js="live"`, `data-app`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.st-header> — www-lucaslima-design)** (`www-lucaslima-design`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.23,1,.32,1)` transitions and links `Lucas Lima · Projects · Writing · About · Photography`.
 2. **Hero Stage & Focal Lead (<section.st-pad> — `SENIOR PRODUCT DESIGNER`)**:
-   - DOM & Selectors: Landmark `<section class="st-pad">` presenting display lead `SENIOR PRODUCT DESIGNER` and copy excerpt *"Lucas Lima is a Brazilian designer and psychologist with a soft s"* over `#f4f4f2` canvas and `#121211` ink.
-   - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#f4f4f2` background with `#121211` headline `SENIOR PRODUCT DESIGNER`.
+   - DOM & Selectors: Landmark `<section class="st-pad">` presenting display lead `SENIOR PRODUCT DESIGNER` and copy excerpt *"Lucas Lima is a Brazilian designer and psychologist with a soft s"* over `#f4f4f2` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#f4f4f2` background with `#000000` headline `SENIOR PRODUCT DESIGNER`.
 3. **Primary Showcase & Content Grid (<section.st-pad:nth(2)> — `Senior Product Designer`)**:
-   - DOM & Selectors: Landmark `<section class="st-pad">` rendering section `Senior Product Designer` with copy *"hello@lucaslima.design Copied"*, asset references (`general-sans-500.woff2`, `general-sans-400.woff2`, `favicon.ico`, `favicon.svg`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.st-pad:nth(2)> — `Senior Product Designer`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="st-pad">` rendering section `Senior Product Designer` with copy *"hello@lucaslima.design Copied"*, asset references (`general-sans-500.woff2`, `general-sans-400.woff2`, `App-P8c2dZEs.css`, `main-BQRE184R.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.st-pad:nth(2)> — Senior Product Designer)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.st-pad:nth(3)> — `Selected work`)**:
-   - DOM & Selectors: Landmark `<section class="st-pad">` framing `Selected work` and `Things I make on the side` (*"hello@lucaslima.design"*) with `#f2f3f5` surface cards, `#1570ef` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.st-pad:nth(3)> — `Selected work`)` uses `99px`, `8px`, `.25rem`, `50%` radii, `#1570ef` highlights, and assets (general-sans-500.woff2, general-sans-400.woff2, favicon.ico).
+   - DOM & Selectors: Landmark `<section class="st-pad">` framing `Selected work` and `Things I make on the side` (*"hello@lucaslima.design"*) with `#f2f3f5` surface cards, `#1570ef` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.st-pad:nth(3)> — Selected work)** uses `99px`, `8px`, `0.25rem`, `9999px` radii, `#1570ef` highlights, and assets (general-sans-500.woff2, general-sans-400.woff2, App-P8c2dZEs.css).
 5. **Colophon & Global Directory Footer (<footer.st-footer> — `https://www.lucaslima.design/`)**:
    - DOM & Selectors: Landmark `<footer class="st-footer">` anchoring `Lucas Lima · Product designer an` footer links (`Lucas Lima · Projects · Writing · About · Photography`), copy *"Internal tools & ops"*, and `#d7d7d0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.st-footer> — `https://www.lucaslima.design/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `8px` grid gap and attributes (data-theme="light", data-prerendered="true", data-js="live").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.st-footer> — https://www.lucaslima.design/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `8px` grid gap and attributes (data-theme="light", data-prerendered="true", data-js="live").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Lucas Lima is a Brazilian designer and psychologist with a soft spot for complex p..."*
@@ -307,21 +307,23 @@ Scaffold `www-lucaslima-design` (`Lucas Lima · Product designer and design engi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.23,1,.32,1)`
 - **Extracted Stylesheet Rules (`www-lucaslima-design`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-lucaslima-design` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-lucaslima-design` stylesheet.
-- **Selector `.ease-out`**: `transition: var(--ease-out)` extracted from `www-lucaslima-design` stylesheet.
+- **Selector `body`**: `transition: background .3s,color .3s` extracted from `www-lucaslima-design` stylesheet.
+- **Selector `.simple-row`**: `transition: color .2s` extracted from `www-lucaslima-design` stylesheet.
+- **Selector `.simple-industry`**: `transition: color .2s` extracted from `www-lucaslima-design` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.st-header>` and `<section.st-pad:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `5891px` across 5 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: SENIOR PRODUCT DESIGNER (0%) -> Section @ 30% (30%) -> Section @ 43% (43%) -> Section @ 56% (56%) -> Section @ 69% (69%).
-- **Multi-Page Routes**: Scaffold internal routes `/writing/on-the-design-process` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-lucaslima-design`)**: Orchestrate `<section.st-pad>` (`SENIOR PRODUCT DESIGNER`, `102.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-lucaslima-design`)**: Implement `wheel` progression up to `5891px` across `5` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-lucaslima-design`)**: SENIOR PRODUCT DESIGNER (0%) -> Section @ 30% (30%) -> Section @ 43% (43%) -> Section @ 56% (56%) -> Section @ 69% (69%).
+- **Hover & State Micro-Physics (`www-lucaslima-design`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.st-pad>` and `<section.st-pad:nth(2)>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-lucaslima-design`)**: Scaffold internal routes `/writing/on-the-design-process` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-lucaslima-design`.

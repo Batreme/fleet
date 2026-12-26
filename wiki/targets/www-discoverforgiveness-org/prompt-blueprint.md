@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-discoverforgiveness-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-discoverforgiveness-org"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#433f35` ink, `#0082f3` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#000000` ink, `#0082f3` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-discoverforgiveness-org
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Discover Forgiveness · Templeton World Charity Foundation** (`https://www.discoverforgiveness.org/`). Explore the transformative power of forgiveness at Discover Forgiveness. Our experts, from psychologists to spiritual leaders, offer insi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#433f35` ink, `#0082f3` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#433f35` primary typography and `#0082f3` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Queens` for display copy (`Discover Forgiveness`) with `Area Normal` and `IBM Plex Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.445,.05,.55,.95)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
 
@@ -60,11 +60,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fefefb` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#433f35` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f0f0e5` | live computed `header` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#6251d2` | live computed `h1` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#433f35` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
+| **Variable Token (`--purple3`)** | `#6251d2` | `var(--purple3)` in `:root` |
 | **Variable Token (`--tan5`)** | `#abaa9c` | `var(--tan5)` in `:root` |
 | **Variable Token (`--tan`)** | `#fbfaf4` | `var(--tan)` in `:root` |
 | **Variable Token (`--purple_transp`)** | `#8170f0` | `var(--purple_transp)` in `:root` |
@@ -119,9 +120,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.445,.05,.55,.95)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `www-discoverforgiveness-org` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `www-discoverforgiveness-org` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-discoverforgiveness-org` stylesheet.
+- **Selector `.button.is-outline`**: `transition: border-color .25s` extracted from `www-discoverforgiveness-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.445,.05,.55,.95)`)**: Governs interactive state transitions across `<header.section_header37>` and `<section.section_layout349>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -143,7 +144,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.section_layout134> (w=1440px)                 | │
 │ | H1: Discover Forgiveness                                           | │
-│ | Substrate: #fefefb | Ink: #433f35 | Accent: #0082f3                | │
+│ | Substrate: #fefefb | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section_layout349) max-w: 1320px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -180,11 +181,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 1. **Brand Header & Navigation Bar (<header.section_header37> — `www-discoverforgiveness-org`)**:
    - Landmark `<header class="section_header37">` (`1320x900px`) hosting `Discover Forgiveness · Templeton Wor` navigation (`Educators · Faith Leaders · Anthropology · Art · Digital Landscape`), DOM attributes (`data-wf-domain="www.discoverforgivene..."`, `data-wf-page="64b81f977202559487efb8c0"`, `data-wf-site="64b81f977202559487efb843"`, `data-animation="default"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<section.section_layout134> — `Discover Forgiveness`)**:
-   - Landmark `<section class="section_layout134">` presenting display lead `Discover Forgiveness` and copy excerpt *"Frontline workers include mental health professionals, faith lead"* over `#fefefb` canvas and `#433f35` ink.
+   - Landmark `<section class="section_layout134">` presenting display lead `Discover Forgiveness` and copy excerpt *"Frontline workers include mental health professionals, faith lead"* over `#fefefb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section_layout349> — `What is Discover forgiveness?`)**:
-   - Landmark `<section class="section_layout349">` rendering section `What is Discover forgiveness?` with copy *"In this section, you will find videos from past Forgiveness Forum"*, asset references (`cdn.prod.website-files.com`, `discover-forgiveness.webflow.shar...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="section_layout349">` rendering section `What is Discover forgiveness?` with copy *"In this section, you will find videos from past Forgiveness Forum"*, asset references (`cdn.prod.website-files.com`, `discover-forgiveness.webflow.shar...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.section_blog41> — `In this section, you will find vid`)**:
-   - Landmark `<section class="section_blog41">` framing `In this section, you will find videos from past ` and `Forgiveness is a powerful tool for personal grow` (*"Forgiveness is a powerful tool for personal growth and community "*) with `#f0f0e5` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<section class="section_blog41">` framing `In this section, you will find videos from past ` and `Forgiveness is a powerful tool for personal grow` (*"Forgiveness is a powerful tool for personal growth and community "*) with `#f0f0e5` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer3_component> — `https://www.discoverforgiveness.org/`)**:
    - Landmark `<footer class="footer3_component">` anchoring `Discover Forgiveness · Templeton` footer links (`Educators · Faith Leaders · Anthropology · Art · Digital Landscape`), copy *"What makes forgiveness possible? Why is it so important? Is "*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -211,11 +212,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-discoverforgiveness-org` (**Discover Forgiveness · Templeton World Charity Foundation** — `https://www.discoverforgiveness.org/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#433f35` ink, `#0082f3` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#000000` ink, `#0082f3` accent).
 - **Identity & Domain Context**: Explore the transformative power of forgiveness at Discover Forgiveness. Our experts, from psychologists to spiritual leaders, offer insi...
-- **Primary Substrate**: `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#433f35`, **Accent / Highlight**: `#0082f3`.
+- **Primary Substrate**: `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#433f35` primary typography and `#0082f3` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Queens` for display copy (`Discover Forgiveness`) with `Area Normal` and `IBM Plex Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.445,.05,.55,.95)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
 
@@ -245,11 +246,12 @@ Declare and consume these exact custom properties extracted from `www-discoverfo
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fefefb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#433f35` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f0f0e5` — grounded in live computed `header` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
-- **Secondary / Muted Copy**: `#6251d2` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#433f35` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
+- **Variable Token (`--purple3`)**: `#6251d2` — grounded in `var(--purple3)` in `:root`
 - **Variable Token (`--tan5`)**: `#abaa9c` — grounded in `var(--tan5)` in `:root`
 - **Variable Token (`--tan`)**: `#fbfaf4` — grounded in `var(--tan)` in `:root`
 - **Variable Token (`--purple_transp`)**: `#8170f0` — grounded in `var(--purple_transp)` in `:root`
@@ -284,19 +286,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `www-discoverforgiveness-org` (`Discover Forgiveness · Templeton World Charity Foundation`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.section_header37> — `www-discoverforgiveness-org`)**:
    - DOM & Selectors: Landmark `<header class="section_header37">` (`1320x900px`) hosting `Discover Forgiveness · Templeton Wor` navigation (`Educators · Faith Leaders · Anthropology · Art · Digital Landscape`), DOM attributes (`data-wf-domain="www.discoverforgivene..."`, `data-wf-page="64b81f977202559487efb8c0"`, `data-wf-site="64b81f977202559487efb843"`, `data-animation="default"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.section_header37> — `www-discoverforgiveness-org`)` (`www-discoverforgiveness-org`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.445,.05,.55,.95)` transitions and links `Educators · Faith Leaders · Anthropology · Art · Digital Landscape`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.section_header37> — www-discoverforgiveness-org)** (`www-discoverforgiveness-org`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.445,.05,.55,.95)` transitions and links `Educators · Faith Leaders · Anthropology · Art · Digital Landscape`.
 2. **Hero Stage & Focal Lead (<section.section_layout134> — `Discover Forgiveness`)**:
-   - DOM & Selectors: Landmark `<section class="section_layout134">` presenting display lead `Discover Forgiveness` and copy excerpt *"Frontline workers include mental health professionals, faith lead"* over `#fefefb` canvas and `#433f35` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fefefb` background with `#433f35` headline `Discover Forgiveness`.
+   - DOM & Selectors: Landmark `<section class="section_layout134">` presenting display lead `Discover Forgiveness` and copy excerpt *"Frontline workers include mental health professionals, faith lead"* over `#fefefb` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fefefb` background with `#000000` headline `Discover Forgiveness`.
 3. **Primary Showcase & Content Grid (<section.section_layout349> — `What is Discover forgiveness?`)**:
-   - DOM & Selectors: Landmark `<section class="section_layout349">` rendering section `What is Discover forgiveness?` with copy *"In this section, you will find videos from past Forgiveness Forum"*, asset references (`cdn.prod.website-files.com`, `discover-forgiveness.webflow.shar...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section_layout349> — `What is Discover forgiveness?`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section_layout349">` rendering section `What is Discover forgiveness?` with copy *"In this section, you will find videos from past Forgiveness Forum"*, asset references (`cdn.prod.website-files.com`, `discover-forgiveness.webflow.shar...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section_layout349> — What is Discover forgiveness?)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section_blog41> — `In this section, you will find vid`)**:
-   - DOM & Selectors: Landmark `<section class="section_blog41">` framing `In this section, you will find videos from past ` and `Forgiveness is a powerful tool for personal grow` (*"Forgiveness is a powerful tool for personal growth and community "*) with `#f0f0e5` surface cards, `#0082f3` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section_blog41> — `In this section, you will find vid`)` uses `3px`, `100%`, `50%`, `2px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, discover-forgiveness.webflow.shar..., fonts.googleapis.com).
+   - DOM & Selectors: Landmark `<section class="section_blog41">` framing `In this section, you will find videos from past ` and `Forgiveness is a powerful tool for personal grow` (*"Forgiveness is a powerful tool for personal growth and community "*) with `#f0f0e5` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section_blog41> — In this section, you will find vid)** uses `3px`, `100%`, `50%`, `2px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, discover-forgiveness.webflow.shar..., fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.footer3_component> — `https://www.discoverforgiveness.org/`)**:
    - DOM & Selectors: Landmark `<footer class="footer3_component">` anchoring `Discover Forgiveness · Templeton` footer links (`Educators · Faith Leaders · Anthropology · Art · Digital Landscape`), copy *"What makes forgiveness possible? Why is it so important? Is "*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer3_component> — `https://www.discoverforgiveness.org/`)` aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.discoverforgivene...", data-wf-page="64b81f977202559487efb8c0", data-wf-site="64b81f977202559487efb843").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer3_component> — https://www.discoverforgiveness.org/)** aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.discoverforgivene...", data-wf-page="64b81f977202559487efb8c0", data-wf-site="64b81f977202559487efb843").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Frontline workers include mental health professionals, faith leaders, and educator..."*
@@ -308,21 +310,22 @@ Scaffold `www-discoverforgiveness-org` (`Discover Forgiveness · Templeton World
 - **Primary Easing Functions**: `cubic-bezier(.445,.05,.55,.95)`
 - **Extracted Stylesheet Rules (`www-discoverforgiveness-org`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `www-discoverforgiveness-org` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `www-discoverforgiveness-org` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-discoverforgiveness-org` stylesheet.
+- **Selector `.button.is-outline`**: `transition: border-color .25s` extracted from `www-discoverforgiveness-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.445,.05,.55,.95)`)**: Governs interactive state transitions across `<header.section_header37>` and `<section.section_layout349>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6243px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Discover Forgiveness (0%) -> WHAT IS DISCOVER FORGIVENESS? (16%) -> Forgiveness Tools (32%) -> Research (48%) -> Dialogues (64%) -> Templeton World Charity Fou... (80%) -> Featured Resources for Gett... (95%) -> Hope After Hurt: The Healin... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `borderColor` with `0.25s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/resources/hope-after-hurt-the-healing-power-of-forgiveness` (detail, direct), `/resources/forgiveness-updates-interpersonal-memories-to-be-less-negative` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-discoverforgiveness-org`)**: Orchestrate `<section.section_layout134>` (`Discover Forgiveness`, `89.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.445,.05,.55,.95)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-discoverforgiveness-org`)**: Implement `native` progression up to `6243px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-discoverforgiveness-org`)**: Discover Forgiveness (0%) -> WHAT IS DISCOVER FORGIVENESS? (16%) -> Forgiveness Tools (32%) -> Research (48%) -> Dialogues (64%) -> Templeton World Charity Fou... (80%) -> Featured Resources for Gett... (95%) -> Hope After Hurt: The Healin... (100%).
+- **Hover Micro-Interaction (`www-discoverforgiveness-org` · `primary_cta`)**: Animate `borderColor` with `0.25s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-discoverforgiveness-org`)**: Scaffold internal routes `/resources/hope-after-hurt-the-healing-power-of-forgiveness` (detail, direct), `/resources/forgiveness-updates-interpersonal-memories-to-be-less-negative` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-discoverforgiveness-org`.

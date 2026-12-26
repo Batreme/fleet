@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bright-avenue-jp"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "bright-avenue-jp"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#333333`)"
 ---
 
 # UI Design System & Master Generation Blueprint: bright-avenue-jp
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **株式会社ブライトアベニュー · 不動産買取再販事業・リノベーション事業** (`https://bright-avenue.jp/`). 株式会社ブライトアベニューは、関東エリアを中心に不動産買取再販サービスを展開しています。
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#333333`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#609aae` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#609aae` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
   - **Grounded Typographic Hierarchy**: Uses `YakuHanJP` across display (`断熱リノベーションで 中古マンションの価値を塗り替える`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `80rem` container bounds (`gap: 4rem`, padding `4rem`) with `cubic-bezier(.55,.05,.22,.99)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -60,15 +60,16 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#609aae` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#ffffff` | live computed `h2` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.c-btn._bgBlue { background: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#afa3a3` | live computed `p` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#333333` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#333333` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#4e4d4d` | `var(--top-line-reveal-color)` in `:root` |
-| **Variable Token (`--color-text`)** | `#333333` | `var(--color-text)` in `:root` |
 | **Variable Token (`--color-background`)** | `#f6f6f6` | `var(--color-background)` in `:root` |
+| **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 | **Variable Token (`--color-beige-1`)** | `#d9d4d4` | `var(--color-beige-1)` in `:root` |
 | **Variable Token (`--color-beige-2`)** | `#e3d3d3` | `var(--color-beige-2)` in `:root` |
+| **Variable Token (`--color-beige-3`)** | `#afa3a3` | `var(--color-beige-3)` in `:root` |
 | **Variable Token (`--color-gray-1`)** | `#ededed` | `var(--color-gray-1)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -101,9 +102,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `24px`, `18px`, `14px`, `210px`, `10px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 38.4px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 32.4px`, `font-weight: 400`); rule `h2` (`font-size: 3rem`, `line-height: 1.4`).
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `p` (`font-size: 1.4rem`, `line-height: 1.75`).
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `)body` (`font-size: 1.4rem`, `line-height: 1`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`).
 
 ---
@@ -115,13 +116,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.l-header`**: `transition: opacity .3s cubic-bezier(.55,.05,.22,.99)` extracted from `bright-avenue-jp` stylesheet.
-- **Selector `.l-header.is-hidden .l-header__me...`**: `transition: opacity .5s cubic-bezier(.55,.05,.22,.99),visibility 0s .5s` extracted from `bright-avenue-jp` stylesheet.
 - **Selector `.l-header__logo`**: `transition: opacity .3s cubic-bezier(.55,.05,.22,.99)` extracted from `bright-avenue-jp` stylesheet.
+- **Selector `.l-header__nav`**: `transition: opacity .3s cubic-bezier(.55,.05,.22,.99)` extracted from `bright-avenue-jp` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.55,.05,.22,.99)`)**: Governs interactive state transitions across `<header.l-header>` and `<section.p-top-message>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 - **Hover Physics (`primary_cta` · `会 会 社 社 情 情 報 報`)**: Computed transition `0s` / `ease` (no static color/transform shift captured at rest).
 - **Route Transition Architecture**: First internal navigation (`/news/`) measured as `MPA` in `5136ms`.
 
@@ -139,7 +140,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 │ | - 会 会 社 社 情 情 報 報     | ------------------------------------------ | │
 │ | - 販 販 売 売 実 実 績 績     | HERO STAGE: <section.p-top-fv>             | │
 │ | - 事 事 業 業 内 内 容 容     | H1: 断熱リノベーションで 中古マンションの価値を塗り替える            | │
-│ | - お お 知 知 ら ら せ せ     | Bg:#609aae Ink:#ffffff Acc:#0000ff         | │
+│ | - お お 知 知 ら ら せ せ     | Bg:#609aae Ink:#000000 Acc:#333333         | │
 │ | x=40 h=846px rail     | ------------------------------------------ | │
 │ |                       | SHOWCASE: <section.p-top-messa max:80rem   | │
 │ |                       | [断熱リノベーションで 中古マンション] [2. リノベーション事業      ]  | │
@@ -173,11 +174,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 1. **Persistent Left Sidebar Navigation (<aside.p-top-case__filter> — `306×846px` at `x=40`)**:
    - Fixed/sticky left rail `<aside class="p-top-case__filter u-scrollBar-hidden">` (`306px` wide) paired with top bar `<header class="l-header is-nav-white">` hosting `株式会社ブライトアベニュー · 不動産買取再販事業・リノベー` navigation (`会 会 社 社 情 情 報 報 · 販 販 売 売 実 実 績 績 · 事 事 業 業 内 内 容 容 · お お 知 知 ら ら せ せ · 採 採 用 用 情 情 報 報`), DOM attributes (`data-nav="company"`, `data-header-hover-rotate-bound="true"`, `data-nav="feature"`, `data-header-hover-rotate-bound="true"`), and rule `body { margin:0;padding:0;border:none }`.
 2. **Hero Stage & Focal Lead (<section.p-top-fv> — `断熱リノベーションで 中古マンションの価値を塗り替える`)**:
-   - Landmark `<section class="p-top-fv">` inside `1425px` main stage presenting display lead `断熱リノベーションで 中古マンションの価値を塗り替える` and copy excerpt *"B R I G H T A V E N U E F O R W A R D W I D T H H O P E ."* over `#609aae` canvas and `#ffffff` ink.
+   - Landmark `<section class="p-top-fv">` inside `1425px` main stage presenting display lead `断熱リノベーションで 中古マンションの価値を塗り替える` and copy excerpt *"B R I G H T A V E N U E F O R W A R D W I D T H H O P E ."* over `#609aae` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.p-top-message> — `断熱リノベーションで 中古マンションの 価値を塗り替える`)**:
-   - Landmark `<section class="p-top-message">` rendering section `断熱リノベーションで 中古マンションの 価値を塗り替える` with copy *"B r i g h t A v e n u e F o r w a r d W i d t h H o p e ."*, asset references (`favicon.png`, `top_fv-poster-sp.avif`, `top_fv-poster-blur-frame.webp`, `fonts.googleapis.com`), and grid rule `section { margin:0;padding:0;border:0;list-style-type:none }`.
+   - Landmark `<section class="p-top-message">` rendering section `断熱リノベーションで 中古マンションの 価値を塗り替える` with copy *"B r i g h t A v e n u e F o r w a r d W i d t h H o p e ."*, asset references (`top_fv-poster-sp.avif`, `top_fv-poster-blur-frame.webp`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `table { border:none;border-collapse:collapse;border-spacing:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.p-top-service> — `2. リノベーション事業`)**:
-   - Landmark `<section class="p-top-service">` framing `2. リノベーション事業` and `私たちの特徴 私たちの特徴` (*"都内マンションの仕入れ・高断熱リノベーション・再販を通じて、 取引に関わるすべての方の期待に応えてきました。 どんな物件にも誠実に"*) with `#dddddd` surface cards, `#0000ff` accents, and `table { border:none;border-collapse:collapse;border-spacing:0 }`.
+   - Landmark `<section class="p-top-service">` framing `2. リノベーション事業` and `私たちの特徴 私たちの特徴` (*"都内マンションの仕入れ・高断熱リノベーション・再販を通じて、 取引に関わるすべての方の期待に応えてきました。 どんな物件にも誠実に"*) with `#dddddd` surface cards, `#333333` accents, and `img { vertical-align:top;display:inline-block }`.
 5. **Colophon & Global Directory Footer (<footer.l-footer> — `https://bright-avenue.jp/`)**:
    - Landmark `<footer class="l-footer">` anchoring `株式会社ブライトアベニュー · 不動産買取再販事業・リノベーショ` footer links (`会 会 社 社 情 情 報 報 · 販 販 売 売 実 実 績 績 · 事 事 業 業 内 内 容 容 · お お 知 知 ら ら せ せ · 採 採 用 用 情 情 報 報`), copy *"都内マンションの仕入れ・高断熱リノベーション・再販を通じて、"*, and `#4e4d4d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -196,11 +197,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `bright-avenue-jp` (**株式会社ブライトアベニュー · 不動産買取再販事業・リノベーション事業** — `https://bright-avenue.jp/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#333333`).
 - **Identity & Domain Context**: 株式会社ブライトアベニューは、関東エリアを中心に不動産買取再販サービスを展開しています。
-- **Primary Substrate**: `#609aae` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#609aae` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#333333`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#609aae` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#609aae` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
   - **Grounded Typographic Hierarchy**: Uses `YakuHanJP` across display (`断熱リノベーションで 中古マンションの価値を塗り替える`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `80rem` container bounds (`gap: 4rem`, padding `4rem`) with `cubic-bezier(.55,.05,.22,.99)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -230,15 +231,16 @@ Declare and consume these exact custom properties extracted from `bright-avenue-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#609aae` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#ffffff` — grounded in live computed `h2` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.c-btn._bgBlue { background: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#afa3a3` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#333333` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#333333` — grounded in live computed `footer` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#4e4d4d` — grounded in `var(--top-line-reveal-color)` in `:root`
-- **Variable Token (`--color-text`)**: `#333333` — grounded in `var(--color-text)` in `:root`
 - **Variable Token (`--color-background`)**: `#f6f6f6` — grounded in `var(--color-background)` in `:root`
+- **Variable Token (`--color-white`)**: `#ffffff` — grounded in `var(--color-white)` in `:root`
 - **Variable Token (`--color-beige-1`)**: `#d9d4d4` — grounded in `var(--color-beige-1)` in `:root`
 - **Variable Token (`--color-beige-2`)**: `#e3d3d3` — grounded in `var(--color-beige-2)` in `:root`
+- **Variable Token (`--color-beige-3`)**: `#afa3a3` — grounded in `var(--color-beige-3)` in `:root`
 - **Variable Token (`--color-gray-1`)**: `#ededed` — grounded in `var(--color-gray-1)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -255,28 +257,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `YakuHanJP`
 - **Body Font Stack**: `YakuHanJP`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `24px`, `18px`, `14px`, `210px`, `10px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 38.4px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: 32.4px`, `font-weight: 400`); rule `h2` (`font-size: 3rem`, `line-height: 1.4`)
-- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `p` (`font-size: 1.4rem`, `line-height: 1.75`)
+- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `)body` (`font-size: 1.4rem`, `line-height: 1`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `bright-avenue-jp` (`株式会社ブライトアベニュー · 不動産買取再販事業・リノベーション事業`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Persistent Left Sidebar Navigation (<aside.p-top-case__filter> — `306×846px` at `x=40`)**:
    - DOM & Selectors: Fixed/sticky left rail `<aside class="p-top-case__filter u-scrollBar-hidden">` (`306px` wide) paired with top bar `<header class="l-header is-nav-white">` hosting `株式会社ブライトアベニュー · 不動産買取再販事業・リノベー` navigation (`会 会 社 社 情 情 報 報 · 販 販 売 売 実 実 績 績 · 事 事 業 業 内 内 容 容 · お お 知 知 ら ら せ せ · 採 採 用 用 情 情 報 報`), DOM attributes (`data-nav="company"`, `data-header-hover-rotate-bound="true"`, `data-nav="feature"`, `data-header-hover-rotate-bound="true"`), and rule `body { margin:0;padding:0;border:none }`.
-   - Responsive Contract: Header `Persistent Left Sidebar Navigation (<aside.p-top-case__filter> — `306×846px` at `x=40`)` (`bright-avenue-jp`) adapts across `@media (max-width: 1023px)`, `@media only screen and (min-width: 1600px)`, `@media only screen and (max-width: 1023px)`, `@media (min-width: 1024px)` with `cubic-bezier(.55,.05,.22,.99)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `会 会 社 社 情 情 報 報 · 販 販 売 売 実 実 績 績 · 事 事 業 業 内 内 容 容 · お お 知 知 ら ら せ せ · 採 採 用 用 情 情 報 報`.
+   - Responsive Contract: Header **Persistent Left Sidebar Navigation (<aside.p-top-case__filter> — 306×846px at x=40)** (`bright-avenue-jp`) adapts across `@media (max-width: 1023px)`, `@media only screen and (min-width: 1600px)`, `@media only screen and (max-width: 1023px)`, `@media (min-width: 1024px)` with `cubic-bezier(.55,.05,.22,.99)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `会 会 社 社 情 情 報 報 · 販 販 売 売 実 実 績 績 · 事 事 業 業 内 内 容 容 · お お 知 知 ら ら せ せ · 採 採 用 用 情 情 報 報`.
 2. **Hero Stage & Focal Lead (<section.p-top-fv> — `断熱リノベーションで 中古マンションの価値を塗り替える`)**:
-   - DOM & Selectors: Landmark `<section class="p-top-fv">` inside `1425px` main stage presenting display lead `断熱リノベーションで 中古マンションの価値を塗り替える` and copy excerpt *"B R I G H T A V E N U E F O R W A R D W I D T H H O P E ."* over `#609aae` canvas and `#ffffff` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#609aae` background with `#ffffff` headline `断熱リノベーションで 中古マンションの価値を塗り替える`.
+   - DOM & Selectors: Landmark `<section class="p-top-fv">` inside `1425px` main stage presenting display lead `断熱リノベーションで 中古マンションの価値を塗り替える` and copy excerpt *"B R I G H T A V E N U E F O R W A R D W I D T H H O P E ."* over `#609aae` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#609aae` background with `#000000` headline `断熱リノベーションで 中古マンションの価値を塗り替える`.
 3. **Primary Showcase & Content Grid (<section.p-top-message> — `断熱リノベーションで 中古マンションの 価値を塗り替える`)**:
-   - DOM & Selectors: Landmark `<section class="p-top-message">` rendering section `断熱リノベーションで 中古マンションの 価値を塗り替える` with copy *"B r i g h t A v e n u e F o r w a r d W i d t h H o p e ."*, asset references (`favicon.png`, `top_fv-poster-sp.avif`, `top_fv-poster-blur-frame.webp`, `fonts.googleapis.com`), and grid rule `section { margin:0;padding:0;border:0;list-style-type:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.p-top-message> — `断熱リノベーションで 中古マンションの 価値を塗り替える`)` applies 2-column persistent left sidebar (`306px`, <aside.p-top-case__filter>) + `1425px` main content stage at `1440px` (`max-width: 80rem`, `gap: 4rem`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<aside.p-top-case__filter>` drawer navigation and `4rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="p-top-message">` rendering section `断熱リノベーションで 中古マンションの 価値を塗り替える` with copy *"B r i g h t A v e n u e F o r w a r d W i d t h H o p e ."*, asset references (`top_fv-poster-sp.avif`, `top_fv-poster-blur-frame.webp`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `table { border:none;border-collapse:collapse;border-spacing:0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.p-top-message> — 断熱リノベーションで 中古マンションの 価値を塗り替える)** applies 2-column persistent left sidebar (`306px`, <aside.p-top-case__filter>) + `1425px` main content stage at `1440px` (`max-width: 80rem`, `gap: 4rem`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<aside.p-top-case__filter>` drawer navigation and `4rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.p-top-service> — `2. リノベーション事業`)**:
-   - DOM & Selectors: Landmark `<section class="p-top-service">` framing `2. リノベーション事業` and `私たちの特徴 私たちの特徴` (*"都内マンションの仕入れ・高断熱リノベーション・再販を通じて、 取引に関わるすべての方の期待に応えてきました。 どんな物件にも誠実に"*) with `#dddddd` surface cards, `#0000ff` accents, and `table { border:none;border-collapse:collapse;border-spacing:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.p-top-service> — `2. リノベーション事業`)` uses `5px`, `50%`, `3px`, `18px` radii, `#0000ff` highlights, and assets (favicon.png, top_fv-poster-sp.avif, top_fv-poster-blur-frame.webp).
+   - DOM & Selectors: Landmark `<section class="p-top-service">` framing `2. リノベーション事業` and `私たちの特徴 私たちの特徴` (*"都内マンションの仕入れ・高断熱リノベーション・再販を通じて、 取引に関わるすべての方の期待に応えてきました。 どんな物件にも誠実に"*) with `#dddddd` surface cards, `#333333` accents, and `img { vertical-align:top;display:inline-block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.p-top-service> — 2. リノベーション事業)** uses `5px`, `50%`, `3px`, `18px` radii, `#333333` highlights, and assets (top_fv-poster-sp.avif, top_fv-poster-blur-frame.webp, fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.l-footer> — `https://bright-avenue.jp/`)**:
    - DOM & Selectors: Landmark `<footer class="l-footer">` anchoring `株式会社ブライトアベニュー · 不動産買取再販事業・リノベーショ` footer links (`会 会 社 社 情 情 報 報 · 販 販 売 売 実 実 績 績 · 事 事 業 業 内 内 容 容 · お お 知 知 ら ら せ せ · 採 採 用 用 情 情 報 報`), copy *"都内マンションの仕入れ・高断熱リノベーション・再販を通じて、"*, and `#4e4d4d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.l-footer> — `https://bright-avenue.jp/`)` aligns to `80rem` (non-`@media` desktop container stylesheet rule) with `4rem` lateral canvas padding with `4rem` grid gap and attributes (data-nav="company", data-header-hover-rotate-bound="true", data-nav="feature").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.l-footer> — https://bright-avenue.jp/)** aligns to `80rem` (non-`@media` desktop container stylesheet rule) with `4rem` lateral canvas padding with `4rem` grid gap and attributes (data-nav="company", data-header-hover-rotate-bound="true", data-nav="feature").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"B R I G H T A V E N U E F O R W A R D W I D T H H O P E ."*
@@ -288,20 +290,22 @@ Scaffold `bright-avenue-jp` (`株式会社ブライトアベニュー · 不動�
 - **Primary Easing Functions**: `cubic-bezier(.55,.05,.22,.99)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`bright-avenue-jp`)**:
 - `body { margin:0;padding:0;border:none }`
-- `section { margin:0;padding:0;border:0;list-style-type:none }`
 - `table { border:none;border-collapse:collapse;border-spacing:0 }`
 - `img { vertical-align:top;display:inline-block }`
-- `picture { display:block;overflow:clip }`
+- `video { filter:drop-shadow(0px 0px rgba(0,0,0,0));outline:none;border:none }`
+- `html.is-localhost { --font-ttl: YakuHanJP, TBGoStdB, Local Noto Sans JP, Noto Sans JP, sans-... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.l-header`**: `transition: opacity .3s cubic-bezier(.55,.05,.22,.99)` extracted from `bright-avenue-jp` stylesheet.
-- **Selector `.l-header.is-hidden .l-header__me...`**: `transition: opacity .5s cubic-bezier(.55,.05,.22,.99),visibility 0s .5s` extracted from `bright-avenue-jp` stylesheet.
 - **Selector `.l-header__logo`**: `transition: opacity .3s cubic-bezier(.55,.05,.22,.99)` extracted from `bright-avenue-jp` stylesheet.
+- **Selector `.l-header__nav`**: `transition: opacity .3s cubic-bezier(.55,.05,.22,.99)` extracted from `bright-avenue-jp` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.55,.05,.22,.99)`)**: Governs interactive state transitions across `<header.l-header>` and `<section.p-top-message>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Viewport (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/news/` (listing, MPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`bright-avenue-jp`)**: Orchestrate `<section.p-top-fv>` (`断熱リノベーションで 中古マンションの価値を塗り替える`, `38.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.55,.05,.22,.99)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`bright-avenue-jp`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`bright-avenue-jp`)**: Viewport (0%).
+- **Hover & State Micro-Physics (`bright-avenue-jp`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.p-top-fv>` and `<section.p-top-message>` with `cubic-bezier(.55,.05,.22,.99)` and `layoutId` active indicators.
+- **Multi-Page Routes (`bright-avenue-jp`)**: Scaffold internal routes `/news/` (listing, MPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `bright-avenue-jp`.

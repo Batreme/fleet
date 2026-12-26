@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: newminds-studio_concept-elune"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "newminds-studio_concept-elune"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#4b303a` ink, `#d8ff65` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#000000` ink, `#2e48bf` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: newminds-studio_concept-elune
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ELUNE — A Private Symptom Diary · New Minds Product Case** (`https://newminds.studio/concept-elune`). Inside ELUNE by New Minds: a calm daily check-in, a searchable symptom diary and privacy by design. Explore the iOS and Android product i...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#4b303a` ink, `#d8ff65` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#000000` ink, `#2e48bf` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#4b303a` primary typography and `#d8ff65` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e48bf` accents.
   - **Grounded Typographic Hierarchy**: Pairs `EluneSerif` for display copy (`A little space to understand yoursel`) with `EluneSans` and `DM Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `72px`) with `cubic-bezier(.2,.65,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `72px`) with `cubic-bezier(.2,.65,.2,1)` easing.
 
 ---
 
@@ -60,17 +60,19 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#faf7f3` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#4b303a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e6e0ef` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#d8ff65` | `.button-primary { background: #d8ff65 }` |
-| **Secondary / Muted Copy** | `#a3a4ad` | `var(--muted)` in `:root` |
+| **Interactive Accent / Highlight** | `#2e48bf` | `.hearthos-demo-button:hover { background: #2e48bf }` |
+| **Secondary / Muted Copy** | `#6d707b` | `var(--muted-2)` in `:root` |
 | **Structural Hairline Border** | `#e6ddd7` | `var(--ec-line)` in `:root` |
+| **Variable Token (`--ec-ink`)** | `#4b303a` | `var(--ec-ink)` in `:root` |
 | **Variable Token (`--ec-muted`)** | `#74666b` | `var(--ec-muted)` in `:root` |
 | **Variable Token (`--bg`)** | `#07080b` | `var(--bg)` in `:root` |
 | **Variable Token (`--bg-soft`)** | `#0d0f14` | `var(--bg-soft)` in `:root` |
 | **Variable Token (`--panel-solid`)** | `#11131a` | `var(--panel-solid)` in `:root` |
 | **Variable Token (`--text`)** | `#f5f3ef` | `var(--text)` in `:root` |
-| **Variable Token (`--muted-2`)** | `#6d707b` | `var(--muted-2)` in `:root` |
+| **Variable Token (`--muted`)** | `#a3a4ad` | `var(--muted)` in `:root` |
+| **Variable Token (`--acid`)** | `#d8ff65` | `var(--acid)` in `:root` |
 | **Variable Token (`--violet`)** | `#a88cff` | `var(--violet)` in `:root` |
 | **Variable Token (`--cyan`)** | `#78e7ff` | `var(--cyan)` in `:root` |
 
@@ -118,10 +120,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.ec-button`**: `transition: background .15s` extracted from `newminds-studio_concept-elune` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none` extracted from `newminds-studio_concept-elune` stylesheet.
 - **Selector `.skip-link`**: `transition: top 0.2s ease` extracted from `newminds-studio_concept-elune` stylesheet.
+- **Selector `.cursor-glow`**: `transition: opacity 0.4s ease` extracted from `newminds-studio_concept-elune` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.65,.2,1)`)**: Governs interactive state transitions across `<header.ec-header>` and `<section.ec-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.ec-hero>` and `<section.ec-section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5063px`, deepest scrollY reached `4163px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -141,7 +143,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.ec-hero> (w=1440px)                           | │
 │ | H1: A little space to understand yourself.                         | │
-│ | Substrate: #faf7f3 | Ink: #4b303a | Accent: #d8ff65                | │
+│ | Substrate: #faf7f3 | Ink: #000000 | Accent: #2e48bf                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.ec-section>) max-w: 1440px                 | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,13 +178,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.ec-header> — `newminds-studio_concept-elune`)**:
-   - Landmark `<header class="ec-header">` (`1440x96px`) hosting `ELUNE — A Private Symptom Diary · Ne` navigation (`Our work · Meet ELUNE ↗`), DOM attributes (`data-target="newminds-studio_concept-elune"`), and stylesheet rule `font-face { font-family:EluneSerif;src:url('/elune-newsreader.ttf') format('truetype... }`.
+   - Landmark `<header class="ec-header">` (`1440x96px`) hosting `ELUNE — A Private Symptom Diary · Ne` navigation (`Our work · Meet ELUNE ↗`), DOM attributes (`data-target="newminds-studio_concept-elune"`), and stylesheet rule `.elune-case a { color:inherit;text-decoration:none }`.
 2. **Hero Stage & Focal Lead (<section.ec-hero> — `A little space to understand yours`)**:
-   - Landmark `<section class="ec-hero">` presenting display lead `A little space to understand yourself.` and copy excerpt *"A NEW MINDS PRODUCT / iOS + ANDROID"* over `#faf7f3` canvas and `#4b303a` ink.
+   - Landmark `<section class="ec-hero">` presenting display lead `A little space to understand yourself.` and copy excerpt *"A NEW MINDS PRODUCT / iOS + ANDROID"* over `#faf7f3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.ec-section> — `Less to navigate. More room to not`)**:
-   - Landmark `<section class="ec-section ec-opening">` rendering section `Less to navigate. More room to notice.` with copy *"A private symptom and cycle diary. Designed to make daily recordi"*, asset references (`concept-elune`, `elune-product-case.css`, `elune-product-today.jpg (ELUNE Today screen with a cycle overv...)`, `elune-product-symptoms.jpg (ELUNE check-in with optional intensit...)`), and grid rule `.elune-case a { color:inherit;text-decoration:none }`.
+   - Landmark `<section class="ec-section ec-opening">` rendering section `Less to navigate. More room to notice.` with copy *"A private symptom and cycle diary. Designed to make daily recordi"*, asset references (`concept-elune`, `elune-product-case.css`, `elune-product-today.jpg (ELUNE Today screen with a cycle overv...)`, `elune-product-symptoms.jpg (ELUNE check-in with optional intensit...)`), and grid rule `.elune-case img { max-width:100%;height:auto;display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.ec-feature> — `A quick check-in. At your own pace`)**:
-   - Landmark `<section class="ec-feature ec-feature-warm">` framing `A quick check-in. At your own pace.` and `Your own starting point` (*"In private testing on iPhone and Android."*) with `#e6e0ef` surface cards, `#d8ff65` accents, and `.elune-case a:focus-visible { outline:3px solid 6c4960;outline-offset:5px }`.
+   - Landmark `<section class="ec-feature ec-feature-warm">` framing `A quick check-in. At your own pace.` and `Your own starting point` (*"In private testing on iPhone and Android."*) with `#e6e0ef` surface cards, `#2e48bf` accents, and `.elune-case h2 { font-size:clamp(40px,4.4vw,64px) }`.
 5. **Colophon & Global Directory Footer (<footer.ec-footer> — `https://newminds.studio/concept-elune`)**:
    - Landmark `<footer class="ec-footer">` anchoring `ELUNE — A Private Symptom Diary ` footer links (`Our work · Meet ELUNE ↗`), copy *"Actual product interface · Example records"*, and `#e6ddd7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,13 +209,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `newminds-studio_concept-elune` (**ELUNE — A Private Symptom Diary · New Minds Product Case** — `https://newminds.studio/concept-elune`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#4b303a` ink, `#d8ff65` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#000000` ink, `#2e48bf` accent).
 - **Identity & Domain Context**: Inside ELUNE by New Minds: a calm daily check-in, a searchable symptom diary and privacy by design. Explore the iOS and Android product i...
-- **Primary Substrate**: `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#4b303a`, **Accent / Highlight**: `#d8ff65`.
+- **Primary Substrate**: `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2e48bf`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#4b303a` primary typography and `#d8ff65` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e48bf` accents.
   - **Grounded Typographic Hierarchy**: Pairs `EluneSerif` for display copy (`A little space to understand yoursel`) with `EluneSans` and `DM Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `72px`) with `cubic-bezier(.2,.65,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `72px`) with `cubic-bezier(.2,.65,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `newminds-studio_concept-elune` in your global stylesheet:
@@ -241,17 +243,19 @@ Declare and consume these exact custom properties extracted from `newminds-studi
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#faf7f3` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#4b303a` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e6e0ef` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#d8ff65` — grounded in `.button-primary { background: #d8ff65 }`
-- **Secondary / Muted Copy**: `#a3a4ad` — grounded in `var(--muted)` in `:root`
+- **Interactive Accent / Highlight**: `#2e48bf` — grounded in `.hearthos-demo-button:hover { background: #2e48bf }`
+- **Secondary / Muted Copy**: `#6d707b` — grounded in `var(--muted-2)` in `:root`
 - **Structural Hairline Border**: `#e6ddd7` — grounded in `var(--ec-line)` in `:root`
+- **Variable Token (`--ec-ink`)**: `#4b303a` — grounded in `var(--ec-ink)` in `:root`
 - **Variable Token (`--ec-muted`)**: `#74666b` — grounded in `var(--ec-muted)` in `:root`
 - **Variable Token (`--bg`)**: `#07080b` — grounded in `var(--bg)` in `:root`
 - **Variable Token (`--bg-soft`)**: `#0d0f14` — grounded in `var(--bg-soft)` in `:root`
 - **Variable Token (`--panel-solid`)**: `#11131a` — grounded in `var(--panel-solid)` in `:root`
 - **Variable Token (`--text`)**: `#f5f3ef` — grounded in `var(--text)` in `:root`
-- **Variable Token (`--muted-2`)**: `#6d707b` — grounded in `var(--muted-2)` in `:root`
+- **Variable Token (`--muted`)**: `#a3a4ad` — grounded in `var(--muted)` in `:root`
+- **Variable Token (`--acid`)**: `#d8ff65` — grounded in `var(--acid)` in `:root`
 - **Variable Token (`--violet`)**: `#a88cff` — grounded in `var(--violet)` in `:root`
 - **Variable Token (`--cyan`)**: `#78e7ff` — grounded in `var(--cyan)` in `:root`
 
@@ -277,20 +281,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `newminds-studio_concept-elune` (`ELUNE — A Private Symptom Diary · New Minds Product Case`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.ec-header> — `newminds-studio_concept-elune`)**:
-   - DOM & Selectors: Landmark `<header class="ec-header">` (`1440x96px`) hosting `ELUNE — A Private Symptom Diary · Ne` navigation (`Our work · Meet ELUNE ↗`), DOM attributes (`data-target="newminds-studio_concept-elune"`), and stylesheet rule `font-face { font-family:EluneSerif;src:url('/elune-newsreader.ttf') format('truetype... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.ec-header> — `newminds-studio_concept-elune`)` (`newminds-studio_concept-elune`) adapts across `@media (min-width:1500px)`, `@media (max-width:960px)`, `@media (max-width:640px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.2,.65,.2,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Our work · Meet ELUNE ↗`.
+   - DOM & Selectors: Landmark `<header class="ec-header">` (`1440x96px`) hosting `ELUNE — A Private Symptom Diary · Ne` navigation (`Our work · Meet ELUNE ↗`), DOM attributes (`data-target="newminds-studio_concept-elune"`), and stylesheet rule `.elune-case a { color:inherit;text-decoration:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.ec-header> — newminds-studio_concept-elune)** (`newminds-studio_concept-elune`) adapts across `@media (min-width:1500px)`, `@media (max-width:960px)`, `@media (max-width:640px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.2,.65,.2,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Our work · Meet ELUNE ↗`.
 2. **Hero Stage & Focal Lead (<section.ec-hero> — `A little space to understand yours`)**:
-   - DOM & Selectors: Landmark `<section class="ec-hero">` presenting display lead `A little space to understand yourself.` and copy excerpt *"A NEW MINDS PRODUCT / iOS + ANDROID"* over `#faf7f3` canvas and `#4b303a` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#faf7f3` background with `#4b303a` headline `A little space to understand yourself.`.
+   - DOM & Selectors: Landmark `<section class="ec-hero">` presenting display lead `A little space to understand yourself.` and copy excerpt *"A NEW MINDS PRODUCT / iOS + ANDROID"* over `#faf7f3` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#faf7f3` background with `#000000` headline `A little space to understand yourself.`.
 3. **Primary Showcase & Content Grid (<section.ec-section> — `Less to navigate. More room to not`)**:
-   - DOM & Selectors: Landmark `<section class="ec-section ec-opening">` rendering section `Less to navigate. More room to notice.` with copy *"A private symptom and cycle diary. Designed to make daily recordi"*, asset references (`concept-elune`, `elune-product-case.css`, `elune-product-today.jpg (ELUNE Today screen with a cycle overv...)`, `elune-product-symptoms.jpg (ELUNE check-in with optional intensit...)`), and grid rule `.elune-case a { color:inherit;text-decoration:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.ec-section> — `Less to navigate. More room to not`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="ec-section ec-opening">` rendering section `Less to navigate. More room to notice.` with copy *"A private symptom and cycle diary. Designed to make daily recordi"*, asset references (`concept-elune`, `elune-product-case.css`, `elune-product-today.jpg (ELUNE Today screen with a cycle overv...)`, `elune-product-symptoms.jpg (ELUNE check-in with optional intensit...)`), and grid rule `.elune-case img { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.ec-section> — Less to navigate. More room to not)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.ec-feature> — `A quick check-in. At your own pace`)**:
-   - DOM & Selectors: Landmark `<section class="ec-feature ec-feature-warm">` framing `A quick check-in. At your own pace.` and `Your own starting point` (*"In private testing on iPhone and Android."*) with `#e6e0ef` surface cards, `#d8ff65` accents, and `.elune-case a:focus-visible { outline:3px solid 6c4960;outline-offset:5px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.ec-feature> — `A quick check-in. At your own pace`)` uses `100px`, `50%`, `160px`, `40px` radii, `#d8ff65` highlights, and assets (concept-elune, elune-product-case.css, elune-product-today.jpg (ELUNE Today screen with a cycle overv...)).
+   - DOM & Selectors: Landmark `<section class="ec-feature ec-feature-warm">` framing `A quick check-in. At your own pace.` and `Your own starting point` (*"In private testing on iPhone and Android."*) with `#e6e0ef` surface cards, `#2e48bf` accents, and `.elune-case h2 { font-size:clamp(40px,4.4vw,64px) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.ec-feature> — A quick check-in. At your own pace)** uses `100px`, `50%`, `160px`, `40px` radii, `#2e48bf` highlights, and assets (concept-elune, elune-product-case.css, elune-product-today.jpg (ELUNE Today screen with a cycle overv...)).
 5. **Colophon & Global Directory Footer (<footer.ec-footer> — `https://newminds.studio/concept-elune`)**:
    - DOM & Selectors: Landmark `<footer class="ec-footer">` anchoring `ELUNE — A Private Symptom Diary ` footer links (`Our work · Meet ELUNE ↗`), copy *"Actual product interface · Example records"*, and `#e6ddd7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.ec-footer> — `https://newminds.studio/concept-elune`)` aligns to `1440px` (live computed `main` `max-width`) with `72px` lateral canvas padding with `24px` grid gap and attributes (newminds-studio_concept-elune).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ec-footer> — https://newminds.studio/concept-elune)** aligns to `1440px` (live computed `main` `max-width`) with `72px` lateral canvas padding with `24px` grid gap and attributes (newminds-studio_concept-elune).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A NEW MINDS PRODUCT / iOS + ANDROID"*
@@ -301,22 +305,23 @@ Scaffold `newminds-studio_concept-elune` (`ELUNE — A Private Symptom Diary · 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.65,.2,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`newminds-studio_concept-elune`)**:
-- `font-face { font-family:EluneSerif;src:url('/elune-newsreader.ttf') format('truetype... }`
 - `.elune-case a { color:inherit;text-decoration:none }`
-- `.elune-case a:focus-visible { outline:3px solid 6c4960;outline-offset:5px }`
 - `.elune-case img { max-width:100%;height:auto;display:block }`
-- `.elune-case h2 { font-family:EluneSerif,Georgia,serif;font-weight:400;letter-spacing:-.04... }`
+- `.elune-case h2 { font-size:clamp(40px,4.4vw,64px) }`
+- `.elune-case em { font-style:italic;color:8d626e }`
+- `.elune-case main:focus { outline:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.ec-button`**: `transition: background .15s` extracted from `newminds-studio_concept-elune` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none` extracted from `newminds-studio_concept-elune` stylesheet.
 - **Selector `.skip-link`**: `transition: top 0.2s ease` extracted from `newminds-studio_concept-elune` stylesheet.
+- **Selector `.cursor-glow`**: `transition: opacity 0.4s ease` extracted from `newminds-studio_concept-elune` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.65,.2,1)`)**: Governs interactive state transitions across `<header.ec-header>` and `<section.ec-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.ec-hero>` and `<section.ec-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5063px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: A little space to understan... (0%) -> Less to navigate. More room... (20%) -> Leave and come back (41%) -> A personal diary. That stay... (61%) -> Soft in tone. Clear in use. (82%) -> Built. Being tested. Gettin... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.15s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/` (other, MPA), `/concepts` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`newminds-studio_concept-elune`)**: Orchestrate `<section.ec-hero>` (`A little space to understand your...`, `99.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.65,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`newminds-studio_concept-elune`)**: Implement `native` progression up to `5063px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`newminds-studio_concept-elune`)**: A little space to understan... (0%) -> Less to navigate. More room... (20%) -> Leave and come back (41%) -> A personal diary. That stay... (61%) -> Soft in tone. Clear in use. (82%) -> Built. Being tested. Gettin... (100%).
+- **Hover Micro-Interaction (`newminds-studio_concept-elune` · `primary_cta`)**: Animate `backgroundColor` with `0.15s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`newminds-studio_concept-elune`)**: Scaffold internal routes `/` (other, MPA), `/concepts` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `newminds-studio_concept-elune`.

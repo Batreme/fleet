@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-agrumeafarm-it_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-agrumeafarm-it_en"
 status: analyzed
 capture: live
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Agrumea Farm · Jams, pestos and flavours of Sicily** (`https://www.agrumeafarm.it/en`). Agrumea Farm transforms Sicilian citrus fruits, other fruits and produce into artisanal jams, pestos and preserves with an authentic flavour
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e94e1b`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdf3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#762530` primary typography and `#e94e1b` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdf3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e94e1b` accents.
   - **Grounded Typographic Hierarchy**: Uses `ivystyle-sans` across display (`Agrumea Farm: Sicilian artisan marma`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0.5px`, padding `30px`) with `cubic-bezier(.645,.045,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 - **Captured Journey Filmstrips**: Desktop `1280×3312px` (`assets/desktop-journey.webp`, `4` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `30px` lateral canvas padding with `0.5px` grid gap.
-- **Border Radius Scale**: `0px 0px 15px`, `999px`, `14px`, `2px`.
+- **Border Radius Scale**: `999px`, `14px`, `2px`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0.5px`).
@@ -60,10 +60,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fdf3eb` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#762530` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `body { background: white }` (`#ffffff`) |
 | **Interactive Accent / Highlight** | `#e94e1b` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ffa500` | `:hover { color: orange }` (`#ffa500`) |
+| **Secondary / Muted Copy** | `#762530` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#762530` | `var(--color-border)` in `:root` |
 | **Variable Token (`--color-yellow`)** | `#f39200` | `var(--color-yellow)` in `:root` |
 
@@ -99,7 +99,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 41.6px`, `font-weight: 400`); CSS variables `--text-display: clamp(4rem, calc(2.9rem + 11vw) ,999999px)`.
 - **Section Heading (`H2`)**: observed font-size ladder: `32px`, `16px`, `13px`, `14px`, `var(--text-base)`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`.
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`; rule `)body` (`font-size: 16px`, `line-height: 1.3`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--text-small: .875rem`.
 
 ---
@@ -110,9 +110,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 - **Extracted Timing Functions**: `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `jar-slider.is-flying-out[data-v-a...`**: `transition: opacity .42s var(--ease-soft),scale .42s var(--ease-soft)` extracted from `www-agrumeafarm-it_en` stylesheet.
-- **Selector `.jar-slider__prompt[data-v-a006feed]`**: `transition: opacity .9s var(--ease-premium) .18s,transform .9s var(--ease-...` extracted from `www-agrumeafarm-it_en` stylesheet.
+- **Selector `.jar-slider.is-flying-out[data-v-a006feed]>*`**: `transition: opacity .42s var(--ease-soft),scale .42s var(--ease-soft)` extracted from `www-agrumeafarm-it_en` stylesheet.
 - **Selector `.site-footer__link[data-v-68ac8fad]`**: `transition: color .3s var(--ease-out-expo)` extracted from `www-agrumeafarm-it_en` stylesheet.
+- **Selector `.site-footer__credit[data-v-68ac8fad]`**: `transition: opacity .25s ease` extracted from `www-agrumeafarm-it_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.645,.045,.355,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.jar-slider:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -133,7 +133,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.jar-slider> (w=1440px)                        | │
 │ | H1: Agrumea Farm: Sicilian artisan marmalades, spread...           | │
-│ | Substrate: #fdf3eb | Ink: #762530 | Accent: #e94e1b                | │
+│ | Substrate: #fdf3eb | Ink: #000000 | Accent: #e94e1b                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.jar-slider:nth(2)) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -168,13 +168,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-agrumeafarm-it_en`)**:
-   - Landmark `<header class="site-header">` (`1440x97px`) hosting `Agrumea Farm · Jams, pestos and flav` navigation (`IT · EN`), DOM attributes (`data-v-aa931410`, `data-v-3a145d88`, `data-header-theme="dark"`, `data-header-logo="full"`), and stylesheet rule `active { cursor:grabbing }`.
+   - Landmark `<header class="site-header">` (`1440x97px`) hosting `Agrumea Farm · Jams, pestos and flav` navigation (`IT · EN`), DOM attributes (`data-v-3a145d88`, `data-header-theme="dark"`, `data-header-logo="full"`, `data-v-aa931410`), and stylesheet rule `.tk-ivystyle-sans { font-family: "ivystyle-sans",sans-serif; }`.
 2. **Hero Stage & Focal Lead (<section.jar-slider> — `Agrumea Farm: Sicilian artisan mar`)**:
-   - Landmark `<section class="jar-slider">` presenting display lead `Agrumea Farm: Sicilian artisan marmalades, spread...` and copy excerpt *"SCROLL TO DISCOVER"* over `#fdf3eb` canvas and `#762530` ink.
+   - Landmark `<section class="jar-slider">` presenting display lead `Agrumea Farm: Sicilian artisan marmalades, spread...` and copy excerpt *"SCROLL TO DISCOVER"* over `#fdf3eb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.jar-slider:nth(2)> — `SCROLL TO DISCOVER`)**:
-   - Landmark `<section class="jar-slider">` rendering section `SCROLL TO DISCOVER` with copy *"Scroll to discover"*, asset references (`use.typekit.net`, `p.typekit.net`, `yey3ruw.css`, `CmsHomePage.CpbPGEL3.css`), and grid rule `.tk-ivystyle-sans { font-family: "ivystyle-sans",sans-serif; }`.
+   - Landmark `<section class="jar-slider">` rendering section `SCROLL TO DISCOVER` with copy *"Scroll to discover"*, asset references (`use.typekit.net`, `p.typekit.net`, `yey3ruw.css`, `CmsHomePage.CpbPGEL3.css`), and grid rule `html { -webkit-text-size-adjust:100%;scroll-behavior:auto;scrollbar-width:none;... }`.
 4. **Interactive Detail & Feature Matrix (<section.jar-slider:nth(3)> — `Scroll to discover`)**:
-   - Landmark `<section class="jar-slider">` framing `Scroll to discover` and `Agrumea Farm · Jams, pestos and flavours of Sici` (*"Agrumea Farm · Jams, pestos and flavours of Sicily"*) with `#ffffff` surface cards, `#e94e1b` accents, and `.tk-ivymode { font-family: "ivymode",sans-serif; }`.
+   - Landmark `<section class="jar-slider">` framing `Scroll to discover` and `Agrumea Farm · Jams, pestos and flavours of Sici` (*"Agrumea Farm · Jams, pestos and flavours of Sicily"*) with `#ffffff` surface cards, `#e94e1b` accents, and `html.lenis.lenis-stopped { overflow:hidden }`.
 5. **Colophon & Global Directory Footer (<footer.site-shell__legal> — `https://www.agrumeafarm.it/en`)**:
    - Landmark `<footer class="site-shell__legal">` anchoring `Agrumea Farm · Jams, pestos and ` footer links (`IT · EN`), copy *"m m e e n n u u c c l l o o s s e e"*, and `#762530` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -195,9 +195,9 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e94e1b`).
 - **Identity & Domain Context**: Agrumea Farm transforms Sicilian citrus fruits, other fruits and produce into artisanal jams, pestos and preserves with an authentic flavour
-- **Primary Substrate**: `#fdf3eb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#762530`, **Accent / Highlight**: `#e94e1b`.
+- **Primary Substrate**: `#fdf3eb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e94e1b`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdf3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#762530` primary typography and `#e94e1b` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdf3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e94e1b` accents.
   - **Grounded Typographic Hierarchy**: Uses `ivystyle-sans` across display (`Agrumea Farm: Sicilian artisan marma`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0.5px`, padding `30px`) with `cubic-bezier(.645,.045,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -227,10 +227,10 @@ Declare and consume these exact custom properties extracted from `www-agrumeafar
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fdf3eb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#762530` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `body { background: white }` (`#ffffff`)
 - **Interactive Accent / Highlight**: `#e94e1b` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#ffa500` — grounded in `:hover { color: orange }` (`#ffa500`)
+- **Secondary / Muted Copy**: `#762530` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#762530` — grounded in `var(--color-border)` in `:root`
 - **Variable Token (`--color-yellow`)**: `#f39200` — grounded in `var(--color-yellow)` in `:root`
 
@@ -242,7 +242,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0.5px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `30px` horizontal padding
 - **Media Queries**: `@media (max-width:1024px)`, `@media (max-width:480px)`, `@media (prefers-reduced-motion:reduce)`
-- **Corner Radii**: `0px 0px 15px`, `999px`, `14px`, `2px`
+- **Corner Radii**: `999px`, `14px`, `2px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `ivystyle-sans`
@@ -250,26 +250,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 41.6px`, `font-weight: 400`); CSS variables `--text-display: clamp(4rem, calc(2.9rem + 11vw) ,999999px)`
 - **H2 Section Rule**: observed font-size ladder: `32px`, `16px`, `13px`, `14px`, `var(--text-base)`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--text-base: 1rem`; rule `)body` (`font-size: 16px`, `line-height: 1.3`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--text-small: .875rem`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-agrumeafarm-it_en` (`Agrumea Farm · Jams, pestos and flavours of Sicily`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-agrumeafarm-it_en`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x97px`) hosting `Agrumea Farm · Jams, pestos and flav` navigation (`IT · EN`), DOM attributes (`data-v-aa931410`, `data-v-3a145d88`, `data-header-theme="dark"`, `data-header-logo="full"`), and stylesheet rule `active { cursor:grabbing }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `www-agrumeafarm-it_en`)` (`www-agrumeafarm-it_en`) adapts across `@media (max-width:1024px)`, `@media (max-width:480px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `IT · EN`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x97px`) hosting `Agrumea Farm · Jams, pestos and flav` navigation (`IT · EN`), DOM attributes (`data-v-3a145d88`, `data-header-theme="dark"`, `data-header-logo="full"`, `data-v-aa931410`), and stylesheet rule `.tk-ivystyle-sans { font-family: "ivystyle-sans",sans-serif; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — www-agrumeafarm-it_en)** (`www-agrumeafarm-it_en`) adapts across `@media (max-width:1024px)`, `@media (max-width:480px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `IT · EN`.
 2. **Hero Stage & Focal Lead (<section.jar-slider> — `Agrumea Farm: Sicilian artisan mar`)**:
-   - DOM & Selectors: Landmark `<section class="jar-slider">` presenting display lead `Agrumea Farm: Sicilian artisan marmalades, spread...` and copy excerpt *"SCROLL TO DISCOVER"* over `#fdf3eb` canvas and `#762530` ink.
-   - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×872px` mobile) sets `#fdf3eb` background with `#762530` headline `Agrumea Farm: Sicilian artisan marmalades, spread...`.
+   - DOM & Selectors: Landmark `<section class="jar-slider">` presenting display lead `Agrumea Farm: Sicilian artisan marmalades, spread...` and copy excerpt *"SCROLL TO DISCOVER"* over `#fdf3eb` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×872px` mobile) sets `#fdf3eb` background with `#000000` headline `Agrumea Farm: Sicilian artisan marmalades, spread...`.
 3. **Primary Showcase & Content Grid (<section.jar-slider:nth(2)> — `SCROLL TO DISCOVER`)**:
-   - DOM & Selectors: Landmark `<section class="jar-slider">` rendering section `SCROLL TO DISCOVER` with copy *"Scroll to discover"*, asset references (`use.typekit.net`, `p.typekit.net`, `yey3ruw.css`, `CmsHomePage.CpbPGEL3.css`), and grid rule `.tk-ivystyle-sans { font-family: "ivystyle-sans",sans-serif; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.jar-slider:nth(2)> — `SCROLL TO DISCOVER`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0.5px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="jar-slider">` rendering section `SCROLL TO DISCOVER` with copy *"Scroll to discover"*, asset references (`use.typekit.net`, `p.typekit.net`, `yey3ruw.css`, `CmsHomePage.CpbPGEL3.css`), and grid rule `html { -webkit-text-size-adjust:100%;scroll-behavior:auto;scrollbar-width:none;... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.jar-slider:nth(2)> — SCROLL TO DISCOVER)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0.5px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.jar-slider:nth(3)> — `Scroll to discover`)**:
-   - DOM & Selectors: Landmark `<section class="jar-slider">` framing `Scroll to discover` and `Agrumea Farm · Jams, pestos and flavours of Sici` (*"Agrumea Farm · Jams, pestos and flavours of Sicily"*) with `#ffffff` surface cards, `#e94e1b` accents, and `.tk-ivymode { font-family: "ivymode",sans-serif; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.jar-slider:nth(3)> — `Scroll to discover`)` uses `0px 0px 15px`, `999px`, `14px`, `2px` radii, `#e94e1b` highlights, and assets (use.typekit.net, p.typekit.net, yey3ruw.css).
+   - DOM & Selectors: Landmark `<section class="jar-slider">` framing `Scroll to discover` and `Agrumea Farm · Jams, pestos and flavours of Sici` (*"Agrumea Farm · Jams, pestos and flavours of Sicily"*) with `#ffffff` surface cards, `#e94e1b` accents, and `html.lenis.lenis-stopped { overflow:hidden }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.jar-slider:nth(3)> — Scroll to discover)** uses `999px`, `14px`, `2px`, `50%` radii, `#e94e1b` highlights, and assets (use.typekit.net, p.typekit.net, yey3ruw.css).
 5. **Colophon & Global Directory Footer (<footer.site-shell__legal> — `https://www.agrumeafarm.it/en`)**:
    - DOM & Selectors: Landmark `<footer class="site-shell__legal">` anchoring `Agrumea Farm · Jams, pestos and ` footer links (`IT · EN`), copy *"m m e e n n u u c c l l o o s s e e"*, and `#762530` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-shell__legal> — `https://www.agrumeafarm.it/en`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `30px` lateral canvas padding with `0.5px` grid gap and attributes (data-v-aa931410, data-v-3a145d88, data-header-theme="dark").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-shell__legal> — https://www.agrumeafarm.it/en)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `30px` lateral canvas padding with `0.5px` grid gap and attributes (data-v-3a145d88, data-header-theme="dark", data-header-logo="full").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"SCROLL TO DISCOVER"*
@@ -280,21 +280,23 @@ Scaffold `www-agrumeafarm-it_en` (`Agrumea Farm · Jams, pestos and flavours of 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`www-agrumeafarm-it_en`)**:
-- `active { cursor:grabbing }`
 - `.tk-ivystyle-sans { font-family: "ivystyle-sans",sans-serif; }`
-- `.tk-ivymode { font-family: "ivymode",sans-serif; }`
-- `hover { color:var(--color-orange) }`
-- `.site-legal { align-items:flex-start;flex-direction:column;gap:.35rem }`
+- `html { -webkit-text-size-adjust:100%;scroll-behavior:auto;scrollbar-width:none;... }`
+- `html.lenis.lenis-stopped { overflow:hidden }`
+- `.skip-link:focus-visible { transform:translateY(0) }`
+- `.grid-12 { display:grid;gap:var(--grid-gap-y) var(--grid-gap-x);grid-template-colum... }`
 - **Per-Selector Transition Rules**:
-- **Selector `jar-slider.is-flying-out[data-v-a...`**: `transition: opacity .42s var(--ease-soft),scale .42s var(--ease-soft)` extracted from `www-agrumeafarm-it_en` stylesheet.
-- **Selector `.jar-slider__prompt[data-v-a006feed]`**: `transition: opacity .9s var(--ease-premium) .18s,transform .9s var(--ease-...` extracted from `www-agrumeafarm-it_en` stylesheet.
+- **Selector `.jar-slider.is-flying-out[data-v-a006feed]>*`**: `transition: opacity .42s var(--ease-soft),scale .42s var(--ease-soft)` extracted from `www-agrumeafarm-it_en` stylesheet.
 - **Selector `.site-footer__link[data-v-68ac8fad]`**: `transition: color .3s var(--ease-out-expo)` extracted from `www-agrumeafarm-it_en` stylesheet.
+- **Selector `.site-footer__credit[data-v-68ac8fad]`**: `transition: opacity .25s ease` extracted from `www-agrumeafarm-it_en` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.645,.045,.355,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.jar-slider:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 4 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`menu`) with Escape-to-close keyboard handling.
+- **Dynamic Hero Entry Choreography (`www-agrumeafarm-it_en`)**: Orchestrate `<section.jar-slider>` (`Agrumea Farm: Sicilian artisan ma...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-agrumeafarm-it_en`)**: Implement `wheel` progression up to `900px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-agrumeafarm-it_en`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%).
+- **Navigation Drawer / Menu State (`www-agrumeafarm-it_en`)**: Replicate interactive menu toggle (`menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-agrumeafarm-it_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.jar-slider>` and `<section.jar-slider:nth(2)>` with `cubic-bezier(.645,.045,.355,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-agrumeafarm-it_en`.

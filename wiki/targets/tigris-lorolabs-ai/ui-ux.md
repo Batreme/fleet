@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: tigris-lorolabs-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 227.52px`, `line-height: 216.144px`, `font-weight: 600`, `letter-spacing: 7.9632px`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 273.6px`, `line-height: 246.24px`, `font-weight: 800`, `letter-spacing: 5.472px`); rule `h2` (`letter-spacing: 0`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `p` (`font-size: .75rem`, `letter-spacing: .22em`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `)body` (`font-weight: 300`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 11.52px`, `line-height: normal`, `font-weight: 300`, `letter-spacing: 3.2256px`)
 
 ---
@@ -38,8 +38,9 @@ http_status: 200
 | **Primary Typography Ink** | `#f5e9d6` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#200610` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f2d38a` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#4a0e1a` | live computed `h2` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#201c17` | `.loro-study-consent button { border: #201c17 }` |
+| **Secondary / Muted Copy** | `#c7b6ad` | `.shop__note { color: #c7b6ad }` |
+| **Structural Hairline Border** | `#3e2219` | `.piece__media { border: #3e2219 }` |
+| **Variable Token (`--burgundy`)** | `#4a0e1a` | `var(--burgundy)` in `:root` |
 | **Variable Token (`--oxblood`)** | `#24060e` | `var(--oxblood)` in `:root` |
 | **Variable Token (`--void`)** | `#120309` | `var(--void)` in `:root` |
 | **Variable Token (`--gold`)** | `#c9a24a` | `var(--gold)` in `:root` |
@@ -63,8 +64,8 @@ http_status: 200
 | `--tigris-lorolabs--ink` | `#f5e9d6` | Primary Typography Ink (computed-derived) |
 | `--tigris-lorolabs--surface` | `#200610` | Surface Substrate (computed-derived) |
 | `--tigris-lorolabs--accent` | `#f2d38a` | Interactive Accent (computed-derived) |
-| `--tigris-lorolabs--muted` | `#4a0e1a` | Secondary Ink (computed-derived) |
-| `--tigris-lorolabs--border` | `#201c17` | Structural Border (computed-derived) |
+| `--tigris-lorolabs--muted` | `#c7b6ad` | Secondary Ink (computed-derived) |
+| `--tigris-lorolabs--border` | `#3e2219` | Structural Border (computed-derived) |
 | `--tigris-lorolabs--container` | `1440px` | Container Bound (computed-derived) |
 
 ---
@@ -75,8 +76,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.hero> — `TIGRIS`)**:
    - Landmark `<section class="hero">` presenting display lead `TIGRIS` and copy excerpt *"Instinct, in its rarest form."* over `#20060e` canvas and `#f5e9d6` ink.
 3. **Primary Showcase & Content Grid (<section.manifesto> — `A stripe, held in gold.`)**:
-   - Landmark `<section class="manifesto">` rendering section `A stripe, held in gold.` with copy *"Scroll to discover"*, asset references (`manifest.webmanifest`, `icon-192.png`, `bodoni-moda-latin-normal.woff2`, `space-grotesk-latin-normal.woff2`), and grid rule `.loro-study-panel p { margin:0 0 14px }`.
+   - Landmark `<section class="manifesto">` rendering section `A stripe, held in gold.` with copy *"Scroll to discover"*, asset references (`manifest.webmanifest`, `icon-192.png`, `bodoni-moda-latin-normal.woff2`, `space-grotesk-latin-normal.woff2`), and grid rule `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`.
 4. **Interactive Detail & Feature Matrix (<section.stripes> — `Power, unbroken.`)**:
-   - Landmark `<section class="stripes">` framing `Power, unbroken.` and `From Gold to Enamel` (*"A stripe, remembered in gold."*) with `#200610` surface cards, `#f2d38a` accents, and `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`.
+   - Landmark `<section class="stripes">` framing `Power, unbroken.` and `From Gold to Enamel` (*"A stripe, remembered in gold."*) with `#200610` surface cards, `#f2d38a` accents, and `.loro-study-demo { font-size:12px;color:c8baa5 }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tigris.lorolabs.ai/`)**:
-   - Landmark `<footer class="footer">` anchoring `TIGRIS · Instinct, in Its Rarest` footer links (`Collection · Heritage · Acquire`), copy *"Our story begins at dusk. A tiger crosses the river; its str"*, and `#201c17` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `TIGRIS · Instinct, in Its Rarest` footer links (`Collection · Heritage · Acquire`), copy *"Our story begins at dusk. A tiger crosses the river; its str"*, and `#3e2219` structural dividers.

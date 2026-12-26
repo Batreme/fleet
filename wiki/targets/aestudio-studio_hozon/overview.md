@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: aestudio-studio_hozon"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://aestudio.studio/hozon"
 final_url: "https://aestudio.studio/hozon"
 status: analyzed

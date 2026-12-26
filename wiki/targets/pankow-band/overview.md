@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: pankow-band"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://pankow.band"
 final_url: "https://pankow.band/"
 status: analyzed

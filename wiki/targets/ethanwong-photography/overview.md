@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: ethanwong-photography"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "http://ethanwong.photography"
 final_url: "https://ethanwong.photography/"
 status: analyzed

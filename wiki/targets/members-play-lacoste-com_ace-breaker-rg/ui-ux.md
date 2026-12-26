@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: members-play-lacoste-com_ace-breaker-rg"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `MonaSans`
 - **Body Font Stack**: `MonaSans`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: rule `h1` (`font-size: var(--title)`, `line-height: 1.1`, `letter-spacing: -.06em`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 50px`, `line-height: 1.08`, `font-weight: 600`); rule `h1` (`font-size: var(--title)`, `line-height: 1.1`, `letter-spacing: -.06em`)
 - **Section Heading (`H2`)**: rule `h2` (`font-size: 1.5em`, `font-weight: bold`)
 - **Body Copy**: live computed `body` (`font-size: 50px`, `line-height: 52.5px`, `font-weight: 500`); rule `p` (`font-size: 20px`)
 - **Metadata & Labels**: observed font-size ladder: `50px`, `var(--cta-text)`, `1em`, `14px`, `var(--home-title)`
@@ -36,10 +36,11 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f3f2e1` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#00503c` | `:after { background: #00503c }` |
+| **Elevated Surface / Card Substrate** | `#003427` | `.language-picker .dropdown { background: #003427 }` |
 | **Interactive Accent / Highlight** | `#fcd757` | `var(--color-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#3f8964` | `domi-gpc-label .right-container... { color: #3f8964 }` |
+| **Secondary / Muted Copy** | `#808080` | `#didomi-host hr { color: gray }` (`#808080`) |
 | **Structural Hairline Border** | `#7a7a2c` | `var(--border-color)` in `:root` (`rgba(245, 245, 88, .5)`) |
+| **Variable Token (`--color-main`)** | `#00503c` | `var(--color-main)` in `:root` |
 | **Variable Token (`--color-green`)** | `#008a20` | `var(--color-green)` in `:root` |
 
 ---
@@ -68,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.desktop> — `members-play-lacoste-com_ace-breaker-rg`)**:
-   - Landmark `<header class="desktop">` (`1440px`) hosting `Lacoste - Ace breaker` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-nosnippet="true"`, `data-lang-dir="ltr"`, `data-v-app`, `data-v-1c0d994a`), and stylesheet rule `path { fill:fcd757 }`.
+   - Landmark `<header class="desktop">` (`1440px`) hosting `Lacoste - Ace breaker` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-app`, `data-v-1c0d994a`, `data-engine="three.js r156"`), and stylesheet rule `.splide__container { box-sizing:border-box;position:relative }`.
 2. **Hero Stage & Focal Lead (<main.ui> — `Lacoste - Ace breaker`)**:
    - Landmark `<main class="ui">` presenting display lead `Lacoste - Ace breaker` and copy excerpt *"Play and break as many bricks as you can"* over `#000000` canvas and `#f3f2e1` ink.
 3. **Primary Showcase & Content Grid (<main.ui:nth(2)> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<main class="ui">` rendering section `Featured Work & Interactive Showcase` with copy *"Lacoste - Ace breaker"*, asset references (`gtm.js`, `loader.js`, `favicon.ico`, `favicon_dark.svg`), and grid rule `disabled { pointer-events:none;opacity:.5 }`.
+   - Landmark `<main class="ui">` rendering section `Featured Work & Interactive Showcase` with copy *"Lacoste - Ace breaker"*, asset references (`icon_180.png`, `manifest.webmanifest`, `vendor.9fe35287526f9beb.css`, `main.bde6de19526f9beb.css`), and grid rule `.splide__pagination { align-items:center;display:flex;flex-wrap:wrap;justify-content:center;ma... }`.
 4. **Interactive Detail & Feature Matrix (<main.ui:nth(3)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<main class="ui">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#00503c` surface cards, `#fcd757` accents, and `hover { background:fff;transform:scale(1.05) }`.
-5. **Colophon & Global Directory Footer (<footer.didomi-host> — `https://members-play.lacoste.com/ace-breaker-rg`)**:
-   - Landmark `<footer class="didomi-host">` anchoring `Lacoste - Ace breaker` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#7a7a2c` structural dividers.
+   - Landmark `<main class="ui">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#003427` surface cards, `#fcd757` accents, and `.splide { position:relative;visibility:hidden }`.
+5. **Colophon & Global Directory Footer (<footer.preloader-header> — `https://members-play.lacoste.com/ace-breaker-rg`)**:
+   - Landmark `<footer class="preloader-header">` anchoring `Lacoste - Ace breaker` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#7a7a2c` structural dividers.

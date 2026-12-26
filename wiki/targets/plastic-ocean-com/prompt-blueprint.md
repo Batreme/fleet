@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: plastic-ocean-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "plastic-ocean-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Plastic Ocean** (`http://plastic-ocean.com/`). Plastic Ocean
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d70ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0d70ff` accents.
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#eeeeee` | `.form .tt-form__captcha .form__... { background-color: #eeeeee }` |
-| **Interactive Accent / Highlight** | `#0d70ff` | `.tt-rich-link { color: #0d70ff }` |
+| **Interactive Accent / Highlight** | `#0d70ff` | `.shop-products__name-link { color: #0d70ff }` |
 | **Secondary / Muted Copy** | `#4f4f4f` | `var(--pswp-icon-color-secondary)` in `:root` |
 | **Structural Hairline Border** | `#4f4f4f` | `var(--pswp-icon-stroke-color)` in `:root` |
 | **Variable Token (`--pswp-placeholder-bg`)** | `#222222` | `var(--pswp-placeholder-bg)` in `:root` |
@@ -97,7 +97,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `24.048px`, `14px`, `22px`, `20px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `24.048px`, `14px`, `22px`, `20px`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 24.048px`, `line-height: 24.048px`, `font-weight: 400`, `letter-spacing: -1.2024px`).
@@ -110,11 +110,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0,0.22,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.icon *`**: `transition: inherit` extracted from `plastic-ocean-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .01ms!important` extracted from `plastic-ocean-com` stylesheet.
-- **Selector `.slider__list`**: `transition: linear` extracted from `plastic-ocean-com` stylesheet.
+- **Selector `.pswp__preloader .pswp__icn`**: `transition: opacity 0.2s linear` extracted from `plastic-ocean-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.22,1)`)**: Governs interactive state transitions across `<header.wf-intertight-n4-active>` and `<section.section--u-i8upocq6y>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `32178px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -173,7 +171,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 3. **Primary Showcase & Content Grid (<section.section--u-i8upocq6y> — `Featured Work & Interactive Showca`)**:
    - Landmark `<section class="section section--u-i8upocq6y">` rendering section `Featured Work & Interactive Showcase` with copy *"If you’re interested in this format of storytelling — get in touc"*, asset references (`tt_default_styles.css`, `design-i8z5xo3zc-1649318570_style...`, `shared-design-styles.css`, `animation-design-styles.css`), and grid rule `a:hover { text-decoration:none }`.
 4. **Interactive Detail & Feature Matrix (<section.section--u-ir9wd7wkv> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="section section--u-ir9wd7wkv">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Plastic pollution is often communicated through overwhelming stat"*) with `#eeeeee` surface cards, `#0d70ff` accents, and `.text-block-wrap-div { flex-grow:1;max-width:100% }`.
+   - Landmark `<section class="section section--u-ir9wd7wkv">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Plastic pollution is often communicated through overwhelming stat"*) with `#eeeeee` surface cards, `#0d70ff` accents, and `.is-removed { display:none!important }`.
 5. **Colophon & Global Directory Footer (<footer.lenis-smooth> — `http://plastic-ocean.com/`)**:
    - Landmark `<footer class="lenis-smooth">` anchoring `Plastic Ocean` footer links (`get in touch · Case · Nikolai Kudriavtsev · Natalia Pugacheva · Evgeny Kuzmin`), copy *"The vertical scroll acts as a timeline. As the user scrolls "*, and `#4f4f4f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -232,7 +230,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#eeeeee` — grounded in `.form .tt-form__captcha .form__... { background-color: #eeeeee }`
-- **Interactive Accent / Highlight**: `#0d70ff` — grounded in `.tt-rich-link { color: #0d70ff }`
+- **Interactive Accent / Highlight**: `#0d70ff` — grounded in `.shop-products__name-link { color: #0d70ff }`
 - **Secondary / Muted Copy**: `#4f4f4f` — grounded in `var(--pswp-icon-color-secondary)` in `:root`
 - **Structural Hairline Border**: `#4f4f4f` — grounded in `var(--pswp-icon-stroke-color)` in `:root`
 - **Variable Token (`--pswp-placeholder-bg`)**: `#222222` — grounded in `var(--pswp-placeholder-bg)` in `:root`
@@ -251,7 +249,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Host Grotesk Regular`
 - **Body Font Stack**: `Inter Tight`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `16px`, `24.048px`, `14px`, `22px`, `20px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: observed font-size ladder: `16px`, `24.048px`, `14px`, `22px`, `20px`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 24.048px`, `line-height: 24.048px`, `font-weight: 400`, `letter-spacing: -1.2024px`)
@@ -260,19 +258,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `plastic-ocean-com` (`Plastic Ocean`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.wf-intertight-n4-active> — `plastic-ocean-com`)**:
    - DOM & Selectors: Landmark `<header class="wf-intertight-n4-active">` (`1440px`) hosting `Plastic Ocean` navigation (`get in touch · Case · Nikolai Kudriavtsev · Natalia Pugacheva · Evgeny Kuzmin`), DOM attributes (`data-size="1920x1080"`, `data-origin-src="/thumb/2/evC8fvcePJXD..."`, `data-lenis-prevent="true"`, `data-url="https://t.me/nick_kudrya"`), and stylesheet rule `body { overflow-anchor:none;overflow-wrap:break-word;background:fff;margin:0;fo... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.wf-intertight-n4-active> — `plastic-ocean-com`)` (`plastic-ocean-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:479px)`, `@media (min-width:480px) and (max-width:767px)`, `@media (min-width:768px) and (max-width:991px)` with `cubic-bezier(0.4,0,0.22,1)` transitions and links `get in touch · Case · Nikolai Kudriavtsev · Natalia Pugacheva · Evgeny Kuzmin`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.wf-intertight-n4-active> — plastic-ocean-com)** (`plastic-ocean-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:479px)`, `@media (min-width:480px) and (max-width:767px)`, `@media (min-width:768px) and (max-width:991px)` with `cubic-bezier(0.4,0,0.22,1)` transitions and links `get in touch · Case · Nikolai Kudriavtsev · Natalia Pugacheva · Evgeny Kuzmin`.
 2. **Hero Stage & Focal Lead (<section.section> — `Plastic Ocean`)**:
    - DOM & Selectors: Landmark `<section class="section section--u-iqub3glf6">` presenting display lead `Plastic Ocean` and copy excerpt *"This website is a non-commercial demonstration project. We do not"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Plastic Ocean`.
 3. **Primary Showcase & Content Grid (<section.section--u-i8upocq6y> — `Featured Work & Interactive Showca`)**:
    - DOM & Selectors: Landmark `<section class="section section--u-i8upocq6y">` rendering section `Featured Work & Interactive Showcase` with copy *"If you’re interested in this format of storytelling — get in touc"*, asset references (`tt_default_styles.css`, `design-i8z5xo3zc-1649318570_style...`, `shared-design-styles.css`, `animation-design-styles.css`), and grid rule `a:hover { text-decoration:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section--u-i8upocq6y> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 5px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section--u-i8upocq6y> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 5px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section--u-ir9wd7wkv> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="section section--u-ir9wd7wkv">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Plastic pollution is often communicated through overwhelming stat"*) with `#eeeeee` surface cards, `#0d70ff` accents, and `.text-block-wrap-div { flex-grow:1;max-width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section--u-ir9wd7wkv> — `Technical Architecture & Narrative`)` uses `3px`, `5px`, `50%`, `6px` radii, `#0d70ff` highlights, and assets (tt_default_styles.css, design-i8z5xo3zc-1649318570_style..., shared-design-styles.css).
+   - DOM & Selectors: Landmark `<section class="section section--u-ir9wd7wkv">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Plastic pollution is often communicated through overwhelming stat"*) with `#eeeeee` surface cards, `#0d70ff` accents, and `.is-removed { display:none!important }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section--u-ir9wd7wkv> — Technical Architecture & Narrative)** uses `3px`, `5px`, `50%`, `6px` radii, `#0d70ff` highlights, and assets (tt_default_styles.css, design-i8z5xo3zc-1649318570_style..., shared-design-styles.css).
 5. **Colophon & Global Directory Footer (<footer.lenis-smooth> — `http://plastic-ocean.com/`)**:
    - DOM & Selectors: Landmark `<footer class="lenis-smooth">` anchoring `Plastic Ocean` footer links (`get in touch · Case · Nikolai Kudriavtsev · Natalia Pugacheva · Evgeny Kuzmin`), copy *"The vertical scroll acts as a timeline. As the user scrolls "*, and `#4f4f4f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.lenis-smooth> — `http://plastic-ocean.com/`)` aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `5px` grid gap and attributes (data-size="1920x1080", data-origin-src="/thumb/2/evC8fvcePJXD...", data-lenis-prevent="true").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.lenis-smooth> — http://plastic-ocean.com/)** aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `5px` grid gap and attributes (data-size="1920x1080", data-origin-src="/thumb/2/evC8fvcePJXD...", data-lenis-prevent="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"This website is a non-commercial demonstration project. We do not use contact form..."*
@@ -285,18 +283,18 @@ Scaffold `plastic-ocean-com` (`Plastic Ocean`) with these exact structural regio
 - **Extracted Stylesheet Rules (`plastic-ocean-com`)**:
 - `body { overflow-anchor:none;overflow-wrap:break-word;background:fff;margin:0;fo... }`
 - `a:hover { text-decoration:none }`
-- `.text-block-wrap-div { flex-grow:1;max-width:100% }`
-- `.text-block span a { color:inherit }`
 - `.is-removed { display:none!important }`
+- `.content-is-not-empty:before { content:"[Content is not empty]" }`
+- `.form .tt-form__captcha .form__field { color:444;text-align:center;background-color:eee;border:1px dashed 444;p... }`
 - **Per-Selector Transition Rules**:
-- **Selector `.icon *`**: `transition: inherit` extracted from `plastic-ocean-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .01ms!important` extracted from `plastic-ocean-com` stylesheet.
-- **Selector `.slider__list`**: `transition: linear` extracted from `plastic-ocean-com` stylesheet.
+- **Selector `.pswp__preloader .pswp__icn`**: `transition: opacity 0.2s linear` extracted from `plastic-ocean-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.22,1)`)**: Governs interactive state transitions across `<header.wf-intertight-n4-active>` and `<section.section--u-i8upocq6y>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `32178px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: #iqub3glf6_0 (0%) -> #iqub3glf6_0 (3%) -> #iqub3glf6_0 (8%) -> #iqub3glf6_0 (14%) -> #i8upocq6y_0 (22%) -> #i8upocq6y_0 (30%) -> #ir9wd7wkv_0 (43%) -> #ir9wd7wkv_0 (46%).
+- **Dynamic Hero Entry Choreography (`plastic-ocean-com`)**: Orchestrate `<section.section>` (`Plastic Ocean`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.22,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`plastic-ocean-com`)**: Implement `native` progression up to `32178px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`plastic-ocean-com`)**: #iqub3glf6_0 (0%) -> #iqub3glf6_0 (3%) -> #iqub3glf6_0 (8%) -> #iqub3glf6_0 (14%) -> #i8upocq6y_0 (22%) -> #i8upocq6y_0 (30%) -> #ir9wd7wkv_0 (43%) -> #ir9wd7wkv_0 (46%).
+- **Hover & State Micro-Physics (`plastic-ocean-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.section--u-i8upocq6y>` with `cubic-bezier(0.4,0,0.22,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `plastic-ocean-com`.

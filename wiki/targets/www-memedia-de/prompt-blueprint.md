@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-memedia-de"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-memedia-de"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1a1a1a` ink, `#f03714` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#7616fb` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-memedia-de
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Webdesign München für nachhaltig denkende Unternehmer** (`https://www.memedia.de`). Die Web-Experten für nachhaltig denkende Unternehmer: Strategie, Konzeption, Design und Umsetzung aus München. Websites, die Anfragen bri...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1a1a1a` ink, `#f03714` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#7616fb` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#f03714` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#7616fb` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`Die Web-Experten für nachhaltig denk`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28px`, padding `var(--gutter)`) with `cubic-bezier(.2,.7,.2,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `18690px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `var(--gutter)` lateral canvas padding with `28px` grid gap.
-- **Border Radius Scale**: `999px`, `2px`, `50%`, `var(--radius)`.
+- **Border Radius Scale**: `999px`, `2px`, `50%`, `16px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`).
@@ -60,16 +60,18 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1a1a1a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f4f4f2` | `var(--surface-2)` in `:root` |
-| **Interactive Accent / Highlight** | `#f03714` | `var(--brand)` in `:root` |
+| **Interactive Accent / Highlight** | `#7616fb` | `.g-ga-aufbewahrung__gr4 .g-ga-a... { color: #7616fb }` |
 | **Secondary / Muted Copy** | `#666665` | `var(--ink-muted)` in `:root` |
 | **Structural Hairline Border** | `#d8d8d6` | `var(--line)` in `:root` |
+| **Variable Token (`--ink`)** | `#1a1a1a` | `var(--ink)` in `:root` |
 | **Variable Token (`--muted-on-dark`)** | `#b4b4b3` | `var(--muted-on-dark)` in `:root` |
 | **Variable Token (`--label-on-dark`)** | `#9a9a99` | `var(--label-on-dark)` in `:root` |
 | **Variable Token (`--line-soft`)** | `#ececea` | `var(--line-soft)` in `:root` |
 | **Variable Token (`--line-dark`)** | `#414140` | `var(--line-dark)` in `:root` |
 | **Variable Token (`--surface-3`)** | `#eaeae8` | `var(--surface-3)` in `:root` |
+| **Variable Token (`--brand`)** | `#f03714` | `var(--brand)` in `:root` |
 | **Variable Token (`--cta`)** | `#e0320f` | `var(--cta)` in `:root` |
 | **Variable Token (`--brand-text`)** | `#c42a0c` | `var(--brand-text)` in `:root` |
 | **Variable Token (`--coral`)** | `#ff9d80` | `var(--coral)` in `:root` |
@@ -106,9 +108,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 112px`, `line-height: 112px`, `font-weight: 600`, `letter-spacing: -3.92px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 53.76px`, `font-weight: 600`, `letter-spacing: -0.72px`); CSS variables `--fs-h2: clamp(2rem,1.6rem + 1.556vw,3rem)`, `--fs-h2-s: clamp(1.625rem,1.3rem + 1vw,2.25rem)`; rule `h2` (`font-size: 1rem`, `font-weight: 600`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-body: clamp(1.0625rem,1rem + .15vw,1.125rem)`; rule `p` (`font-size: var(--fs-body)`, `line-height: 1.6`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-small: .9375rem`, `--fs-label: .8125rem`; rule `.meta` (`font-size: var(--fs-small)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 53.76px`, `font-weight: 600`, `letter-spacing: -0.72px`); CSS variables `--fs-h2: clamp(2rem,1.6rem + 1.556vw,3rem)`, `--fs-h2-s: clamp(1.625rem,1.3rem + 1vw,2.25rem)`; rule `).h2` (`font-size: var(--fs-h2)`, `line-height: 1.12`, `letter-spacing: -.015em`, `font-weight: 600`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-body: clamp(1.0625rem,1rem + .15vw,1.125rem)`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.6`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-small: .9375rem`, `--fs-label: .8125rem`; rule `).label` (`font-size: var(--fs-label)`, `letter-spacing: .14em`, `font-weight: 600`).
 
 ---
 
@@ -120,7 +122,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.btn`**: `transition: background-color .15s,border-color .15s,color .15s` extracted from `www-memedia-de` stylesheet.
 - **Selector `.lk .c`**: `transition: background-color .2s` extracted from `www-memedia-de` stylesheet.
-- **Selector `.lk .c svg`**: `transition: transform .2s` extracted from `www-memedia-de` stylesheet.
+- **Selector `.arrow-c svg`**: `transition: transform .2s` extracted from `www-memedia-de` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.intro>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.wp-block-group>` and `<section.intro>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -144,7 +146,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.wp-block-group> (w=1440px)                    | │
 │ | H1: Die Web-Experten für nachhaltig denkende Unterneh...           | │
-│ | Substrate: #ffffff | Ink: #1a1a1a | Accent: #f03714                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #7616fb                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.intro>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -179,13 +181,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-memedia-de`)**:
-   - Landmark `<header class="site-header">` (`1440x98px`) hosting `Webdesign München für nachhaltig den` navigation (`Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`), DOM attributes (`data-bereich="/leistungen/"`, `data-bereich="/technologien/"`, `data-bereich="/produkte/ /web-check..."`, `data-bereich="/referenzen/"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="site-header">` (`1440x98px`) hosting `Webdesign München für nachhaltig den` navigation (`Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`), DOM attributes (`data-bereich="/leistungen/"`, `data-bereich="/technologien/"`, `data-bereich="/produkte/ /web-check..."`, `data-bereich="/referenzen/"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smoo... }`.
 2. **Hero Stage & Focal Lead (<section.wp-block-group> — `Die Web-Experten für nachhaltig de`)**:
-   - Landmark `<section class="wp-block-group hero">` presenting display lead `Die Web-Experten für nachhaltig denkende Unterneh...` and copy excerpt *"NICHT IRGENDEINE WEBSITE."* over `#ffffff` canvas and `#1a1a1a` ink.
+   - Landmark `<section class="wp-block-group hero">` presenting display lead `Die Web-Experten für nachhaltig denkende Unterneh...` and copy excerpt *"NICHT IRGENDEINE WEBSITE."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.intro> — `Was willst du eigentlich? Eine sch`)**:
-   - Landmark `<section class="wp-block-group intro">` rendering section `Was willst du eigentlich? Eine schöne Website?` with copy *"Die Web-Experten für"*, asset references (`poppins-latin-600-normal.woff2`, `poppins-latin-500-normal.woff2`, `favicon.svg`, `apple-touch-icon.png`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smoo... }`.
+   - Landmark `<section class="wp-block-group intro">` rendering section `Was willst du eigentlich? Eine schöne Website?` with copy *"Die Web-Experten für"*, asset references (`poppins-latin-600-normal.woff2`, `poppins-latin-500-normal.woff2`, `main.css`, `logo-memedia.webp (memedia)`), and grid rule `img { height:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.section> — `Du willst eine hübsche Website?`)**:
-   - Landmark `<section class="wp-block-group section">` framing `Du willst eine hübsche Website?` and `Du willst eine technisch optimierte Website?` (*"nachhaltig denkende"*) with `#f4f4f2` surface cards, `#f03714` accents, and `video { display:block;max-width:100% }`.
+   - Landmark `<section class="wp-block-group section">` framing `Du willst eine hübsche Website?` and `Du willst eine technisch optimierte Website?` (*"nachhaltig denkende"*) with `#f4f4f2` surface cards, `#7616fb` accents, and `button { font:inherit;color:inherit }`.
 5. **Colophon & Global Directory Footer (<footer.gr-foot> — `https://www.memedia.de`)**:
    - Landmark `<footer class="gr-foot">` anchoring `Webdesign München für nachhaltig` footer links (`Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`), copy *"Nicht irgendeine Website."*, and `#d8d8d6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -213,11 +215,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-memedia-de` (**Webdesign München für nachhaltig denkende Unternehmer** — `https://www.memedia.de`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1a1a1a` ink, `#f03714` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#7616fb` accent).
 - **Identity & Domain Context**: Die Web-Experten für nachhaltig denkende Unternehmer: Strategie, Konzeption, Design und Umsetzung aus München. Websites, die Anfragen bri...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1a1a1a`, **Accent / Highlight**: `#f03714`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#7616fb`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#f03714` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#7616fb` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`Die Web-Experten für nachhaltig denk`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28px`, padding `var(--gutter)`) with `cubic-bezier(.2,.7,.2,1)` easing.
 
@@ -247,16 +249,18 @@ Declare and consume these exact custom properties extracted from `www-memedia-de
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1a1a1a` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f4f4f2` — grounded in `var(--surface-2)` in `:root`
-- **Interactive Accent / Highlight**: `#f03714` — grounded in `var(--brand)` in `:root`
+- **Interactive Accent / Highlight**: `#7616fb` — grounded in `.g-ga-aufbewahrung__gr4 .g-ga-a... { color: #7616fb }`
 - **Secondary / Muted Copy**: `#666665` — grounded in `var(--ink-muted)` in `:root`
 - **Structural Hairline Border**: `#d8d8d6` — grounded in `var(--line)` in `:root`
+- **Variable Token (`--ink`)**: `#1a1a1a` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--muted-on-dark`)**: `#b4b4b3` — grounded in `var(--muted-on-dark)` in `:root`
 - **Variable Token (`--label-on-dark`)**: `#9a9a99` — grounded in `var(--label-on-dark)` in `:root`
 - **Variable Token (`--line-soft`)**: `#ececea` — grounded in `var(--line-soft)` in `:root`
 - **Variable Token (`--line-dark`)**: `#414140` — grounded in `var(--line-dark)` in `:root`
 - **Variable Token (`--surface-3`)**: `#eaeae8` — grounded in `var(--surface-3)` in `:root`
+- **Variable Token (`--brand`)**: `#f03714` — grounded in `var(--brand)` in `:root`
 - **Variable Token (`--cta`)**: `#e0320f` — grounded in `var(--cta)` in `:root`
 - **Variable Token (`--brand-text`)**: `#c42a0c` — grounded in `var(--brand-text)` in `:root`
 - **Variable Token (`--coral`)**: `#ff9d80` — grounded in `var(--coral)` in `:root`
@@ -270,34 +274,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (min-width:900px)`, `@media (max-width:899px)`, `@media (min-width:1200px)`
-- **Corner Radii**: `999px`, `2px`, `50%`, `var(--radius)`
+- **Corner Radii**: `999px`, `2px`, `50%`, `16px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Poppins`
 - **Body Font Stack**: `Poppins`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 112px`, `line-height: 112px`, `font-weight: 600`, `letter-spacing: -3.92px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 53.76px`, `font-weight: 600`, `letter-spacing: -0.72px`); CSS variables `--fs-h2: clamp(2rem,1.6rem + 1.556vw,3rem)`, `--fs-h2-s: clamp(1.625rem,1.3rem + 1vw,2.25rem)`; rule `h2` (`font-size: 1rem`, `font-weight: 600`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-body: clamp(1.0625rem,1rem + .15vw,1.125rem)`; rule `p` (`font-size: var(--fs-body)`, `line-height: 1.6`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-small: .9375rem`, `--fs-label: .8125rem`; rule `.meta` (`font-size: var(--fs-small)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 53.76px`, `font-weight: 600`, `letter-spacing: -0.72px`); CSS variables `--fs-h2: clamp(2rem,1.6rem + 1.556vw,3rem)`, `--fs-h2-s: clamp(1.625rem,1.3rem + 1vw,2.25rem)`; rule `).h2` (`font-size: var(--fs-h2)`, `line-height: 1.12`, `letter-spacing: -.015em`, `font-weight: 600`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-body: clamp(1.0625rem,1rem + .15vw,1.125rem)`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.6`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--fs-small: .9375rem`, `--fs-label: .8125rem`; rule `).label` (`font-size: var(--fs-label)`, `letter-spacing: .14em`, `font-weight: 600`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-memedia-de` (`Webdesign München für nachhaltig denkende Unternehmer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-memedia-de`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x98px`) hosting `Webdesign München für nachhaltig den` navigation (`Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`), DOM attributes (`data-bereich="/leistungen/"`, `data-bereich="/technologien/"`, `data-bereich="/produkte/ /web-check..."`, `data-bereich="/referenzen/"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `www-memedia-de`)` (`www-memedia-de`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:900px)`, `@media (max-width:899px)`, `@media (min-width:1200px)` with `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.16,.84,.3,1)`, `cubic-bezier(.45,.05,.25,1)` transitions and links `Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x98px`) hosting `Webdesign München für nachhaltig den` navigation (`Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`), DOM attributes (`data-bereich="/leistungen/"`, `data-bereich="/technologien/"`, `data-bereich="/produkte/ /web-check..."`, `data-bereich="/referenzen/"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smoo... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — www-memedia-de)** (`www-memedia-de`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:900px)`, `@media (max-width:899px)`, `@media (min-width:1200px)` with `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.16,.84,.3,1)`, `cubic-bezier(.45,.05,.25,1)` transitions and links `Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`.
 2. **Hero Stage & Focal Lead (<section.wp-block-group> — `Die Web-Experten für nachhaltig de`)**:
-   - DOM & Selectors: Landmark `<section class="wp-block-group hero">` presenting display lead `Die Web-Experten für nachhaltig denkende Unterneh...` and copy excerpt *"NICHT IRGENDEINE WEBSITE."* over `#ffffff` canvas and `#1a1a1a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#1a1a1a` headline `Die Web-Experten für nachhaltig denkende Unterneh...`.
+   - DOM & Selectors: Landmark `<section class="wp-block-group hero">` presenting display lead `Die Web-Experten für nachhaltig denkende Unterneh...` and copy excerpt *"NICHT IRGENDEINE WEBSITE."* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Die Web-Experten für nachhaltig denkende Unterneh...`.
 3. **Primary Showcase & Content Grid (<section.intro> — `Was willst du eigentlich? Eine sch`)**:
-   - DOM & Selectors: Landmark `<section class="wp-block-group intro">` rendering section `Was willst du eigentlich? Eine schöne Website?` with copy *"Die Web-Experten für"*, asset references (`poppins-latin-600-normal.woff2`, `poppins-latin-500-normal.woff2`, `favicon.svg`, `apple-touch-icon.png`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smoo... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.intro> — `Was willst du eigentlich? Eine sch`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="wp-block-group intro">` rendering section `Was willst du eigentlich? Eine schöne Website?` with copy *"Die Web-Experten für"*, asset references (`poppins-latin-600-normal.woff2`, `poppins-latin-500-normal.woff2`, `main.css`, `logo-memedia.webp (memedia)`), and grid rule `img { height:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.intro> — Was willst du eigentlich? Eine sch)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section> — `Du willst eine hübsche Website?`)**:
-   - DOM & Selectors: Landmark `<section class="wp-block-group section">` framing `Du willst eine hübsche Website?` and `Du willst eine technisch optimierte Website?` (*"nachhaltig denkende"*) with `#f4f4f2` surface cards, `#f03714` accents, and `video { display:block;max-width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section> — `Du willst eine hübsche Website?`)` uses `999px`, `2px`, `50%`, `var(--radius)` radii, `#f03714` highlights, and assets (poppins-latin-600-normal.woff2, poppins-latin-500-normal.woff2, favicon.svg).
+   - DOM & Selectors: Landmark `<section class="wp-block-group section">` framing `Du willst eine hübsche Website?` and `Du willst eine technisch optimierte Website?` (*"nachhaltig denkende"*) with `#f4f4f2` surface cards, `#7616fb` accents, and `button { font:inherit;color:inherit }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section> — Du willst eine hübsche Website?)** uses `999px`, `2px`, `50%`, `16px` radii, `#7616fb` highlights, and assets (poppins-latin-600-normal.woff2, poppins-latin-500-normal.woff2, main.css).
 5. **Colophon & Global Directory Footer (<footer.gr-foot> — `https://www.memedia.de`)**:
    - DOM & Selectors: Landmark `<footer class="gr-foot">` anchoring `Webdesign München für nachhaltig` footer links (`Alle Leistungen · Konzeption & UX · Design · Umsetzung · Betreuung & Support`), copy *"Nicht irgendeine Website."*, and `#d8d8d6` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.gr-foot> — `https://www.memedia.de`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--gutter)` lateral canvas padding with `28px` grid gap and attributes (data-bereich="/leistungen/", data-bereich="/technologien/", data-bereich="/produkte/ /web-check...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.gr-foot> — https://www.memedia.de)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--gutter)` lateral canvas padding with `28px` grid gap and attributes (data-bereich="/leistungen/", data-bereich="/technologien/", data-bereich="/produkte/ /web-check...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"NICHT IRGENDEINE WEBSITE."*
@@ -308,22 +312,24 @@ Scaffold `www-memedia-de` (`Webdesign München für nachhaltig denkende Unterneh
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.16,.84,.3,1)`, `cubic-bezier(.45,.05,.25,1)`
 - **Extracted Stylesheet Rules (`www-memedia-de`)**:
-- `after { box-sizing:border-box }`
 - `html { -webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smoo... }`
-- `video { display:block;max-width:100% }`
 - `img { height:auto }`
 - `button { font:inherit;color:inherit }`
+- `.dark :focus-visible { outline-color:var(--lime) }`
+- `.wrap { width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.btn`**: `transition: background-color .15s,border-color .15s,color .15s` extracted from `www-memedia-de` stylesheet.
 - **Selector `.lk .c`**: `transition: background-color .2s` extracted from `www-memedia-de` stylesheet.
-- **Selector `.lk .c svg`**: `transition: transform .2s` extracted from `www-memedia-de` stylesheet.
+- **Selector `.arrow-c svg`**: `transition: transform .2s` extracted from `www-memedia-de` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.intro>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.wp-block-group>` and `<section.intro>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `18690px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Die Web-Experten für nachha... (0%) -> Section @ 5% (5%) -> Design (19%) -> Gemeinwohl-Ökonomie (öffnet... (33%) -> Ein Ansprechpartner. Die be... (48%) -> Section @ 62% (62%) -> Systemneutral, weil wir für... (76%) -> Shopware (81%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`LEISTUNGEN`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/blog/` (listing, MPA), `/leistungen/strategie/` (detail, direct), `/leistungen/konzeption-ux/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-memedia-de`)**: Orchestrate `<section.wp-block-group>` (`Die Web-Experten für nachhaltig d...`, `112.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-memedia-de`)**: Implement `native` progression up to `18690px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-memedia-de`)**: Die Web-Experten für nachha... (0%) -> Section @ 5% (5%) -> Design (19%) -> Gemeinwohl-Ökonomie (öffnet... (33%) -> Ein Ansprechpartner. Die be... (48%) -> Section @ 62% (62%) -> Systemneutral, weil wir für... (76%) -> Shopware (81%).
+- **Navigation Drawer / Menu State (`www-memedia-de`)**: Replicate interactive menu toggle (`LEISTUNGEN`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-memedia-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.wp-block-group>` and `<section.intro>` with `cubic-bezier(.2,.7,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-memedia-de`)**: Scaffold internal routes `/blog/` (listing, MPA), `/leistungen/strategie/` (detail, direct), `/leistungen/konzeption-ux/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-memedia-de`.

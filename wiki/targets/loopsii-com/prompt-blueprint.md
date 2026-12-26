@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: loopsii-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "loopsii-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c4f041`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#547354`)"
 ---
 
 # UI Design System & Master Generation Blueprint: loopsii-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Loopsii: the all-in-one app for freelancers** (`https://loopsii.com/`). Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation. 14-day f...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c4f041`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#547354`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c4f041` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Saans VF-1156b2189454d62c` across display (`Loopsii, the all-in-one app for free`) and body copy, paired with `Geist Mono-c001706f58ecc7d6` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1148px` container bounds (`gap: 45px`, padding `8px`) with `cubic-bezier(.84,0,.16,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#547354` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Saans VF` across display (`Loopsii, the all-in-one app for free`) and body copy, paired with `Geist Mono` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1148px` container bounds (`gap: 45px`, padding `8px`) with `cubic-bezier(.84,0,.16,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,8 +62,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 | **Primary Canvas Substrate** | `#f0f0f0` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.prose code { background: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#c4f041` | `var(--color-main)` in `:root` |
-| **Secondary / Muted Copy** | `#8fd8ff` | `var(--tp-input-foreground-color)` in `:root` |
+| **Interactive Accent / Highlight** | `#547354` | `.pricing_save { color: #547354 }` |
+| **Secondary / Muted Copy** | `#547354` | `.pricing_save { color: #547354 }` |
 | **Structural Hairline Border** | `#d0d0d0` | `.nav_legal .nav_legal-socials { border-color: #d0d0d0 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -91,15 +91,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 ## 4. Typographic Scale & Editorial Hierarchy
 
 ### Font Family Stacks
-- **Display Typography**: `Saans VF-1156b2189454d62c`.
-- **Primary Body Stack**: `Saans VF-1156b2189454d62c`.
-- **Technical / Metadata Stack**: `Geist Mono-c001706f58ecc7d6`.
+- **Display Typography**: `Saans VF`.
+- **Primary Body Stack**: `Saans VF`.
+- **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 55.5px`, `line-height: 55.5px`, `font-weight: 400`, `letter-spacing: -1.11px`); rule `h2` (`font-size: calc(28 * var(--spacing))`, `letter-spacing: -.01em`).
-- **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--font-body: var(--font-title)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--text-sm: .875rem`, `--text-sm--line-height: calc(1.25 / .875)`, `--default-mono-font-family: var(--font-mono)`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 55.5px`, `line-height: 1.08`, `font-weight: 400`); rule `).h1` (`font-size: calc(100 * var(--spacing-head))`, `line-height: 1`, `letter-spacing: -.03em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 55.5px`, `line-height: 55.5px`, `font-weight: 400`, `letter-spacing: -1.11px`); rule `).h2` (`font-size: calc(74 * var(--spacing-head))`, `line-height: 1`, `letter-spacing: -.02em`).
+- **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--font-body: var(--font-title)`; rule `)body` (`font-size: calc(16 * var(--spacing))`, `line-height: 1`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--text-sm: .875rem`, `--text-sm--line-height: calc(1.25 / .875)`, `--default-mono-font-family: var(--font-mono)`; rule `).label` (`font-size: clamp(12.6px, 14 * var(--spac...`, `line-height: .67`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 - **Extracted Timing Functions**: `cubic-bezier(.84,0,.16,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.65,0,.35,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.nav_body`**: `transition: background-color .5s ease, border-radius .5s ease, width .9s v...` extracted from `loopsii-com` stylesheet.
 - **Selector `.nav_body.is-active`**: `transition: background-color .5s,border-color .5s,border-radius .5s` extracted from `loopsii-com` stylesheet.
-- **Selector `.cookies_ok`**: `transition: background-color .3s,color .3s` extracted from `loopsii-com` stylesheet.
+- **Selector `.distraction_photo`**: `transition: opacity .6s` extracted from `loopsii-com` stylesheet.
+- **Selector `.stack_app`**: `transition: box-shadow .4s ease-out` extracted from `loopsii-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.84,0,.16,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.distraction>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `23868px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -134,7 +134,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.intro> (w=1440px)                             | │
 │ | H1: Loopsii, the all-in-one app for freelancers                    | │
-│ | Substrate: #f0f0f0 | Ink: #000000 | Accent: #c4f041                | │
+│ | Substrate: #f0f0f0 | Ink: #000000 | Accent: #547354                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.distraction>) max-w: 1148px                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +169,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `loopsii-com`)**:
-   - Landmark `<header class="lenis">` (`1440x872px`) hosting `Loopsii: the all-in-one app for free` navigation (`W h y L o o p s i i · F e a t u r e s · P r i c i n g`), DOM attributes (`data-transition="wrapper"`, `data-module="NavMorph"`, `data-track="nav-logo"`, `data-module="WeightHover"`), and stylesheet rule `root { --font-title:"Saans VF-1156b2189454d62c","Saans VF-1156b2189454d62c fall... }`.
+   - Landmark `<header class="lenis">` (`1440x872px`) hosting `Loopsii: the all-in-one app for free` navigation (`W h y L o o p s i i · F e a t u r e s · P r i c i n g`), DOM attributes (`data-transition="wrapper"`, `data-module="NavMorph"`, `data-track="nav-logo"`, `data-module="WeightHover"`), and stylesheet rule `.v-text { writing-mode:vertical-lr }`.
 2. **Hero Stage & Focal Lead (<section.intro> — `Loopsii, the all-in-one app for fr`)**:
    - Landmark `<section class="intro z-2">` presenting display lead `Loopsii, the all-in-one app for freelancers` and copy excerpt *"Every project follows a familiar loop. Loopsii keeps it moving, s"* over `#f0f0f0` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.distraction> — `The all-in-one app for freelancers`)**:
-   - Landmark `<section class="distraction z-3">` rendering section `The all-in-one app for freelancers. Like a person...` with copy *"Too many things pulling you away"*, asset references (`f1306f12b629075b.woff2`, `fd3499837a53ca88.woff2`, `favicon.ico`, `favicon.svg`), and grid rule `.v-text { writing-mode:vertical-lr }`.
+   - Landmark `<section class="distraction z-3">` rendering section `The all-in-one app for freelancers. Like a person...` with copy *"Too many things pulling you away"*, asset references (`f1306f12b629075b.woff2`, `fd3499837a53ca88.woff2`, `sitemap-index.xml`, `Layout.astro_astro_type_script_in...`), and grid rule `.h1 { font-size:calc(100 * var(--spacing-head));letter-spacing:-.03em;font-var... }`.
 4. **Interactive Detail & Feature Matrix (<section.app-demo> — `Loopsii helps freelance designers `)**:
-   - Landmark `<section class="app-demo app-demo--pinned">` framing `Loopsii helps freelance designers and developers...` and `That's why Loopsii exists` (*"from the work that actually matters"*) with `#ffffff` surface cards, `#c4f041` accents, and `.display { font-size:calc(164 * var(--spacing));letter-spacing:-.02em;font-variatio... }`.
+   - Landmark `<section class="app-demo app-demo--pinned">` framing `Loopsii helps freelance designers and developers...` and `That's why Loopsii exists` (*"from the work that actually matters"*) with `#ffffff` surface cards, `#547354` accents, and `.h1.s-32 { font-size:calc(32 * var(--spacing)) }`.
 5. **Colophon & Global Directory Footer (<footer.right-42> — `https://loopsii.com/`)**:
    - Landmark `<footer class="right-42">` anchoring `Loopsii: the all-in-one app for ` footer links (`W h y L o o p s i i · F e a t u r e s · P r i c i n g`), copy *"Forgot to start the timer"*, and `#d0d0d0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -201,13 +201,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `loopsii-com` (**Loopsii: the all-in-one app for freelancers** — `https://loopsii.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#c4f041`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#547354`).
 - **Identity & Domain Context**: Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation. 14-day f...
-- **Primary Substrate**: `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#c4f041`.
+- **Primary Substrate**: `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#547354`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c4f041` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Saans VF-1156b2189454d62c` across display (`Loopsii, the all-in-one app for free`) and body copy, paired with `Geist Mono-c001706f58ecc7d6` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1148px` container bounds (`gap: 45px`, padding `8px`) with `cubic-bezier(.84,0,.16,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#547354` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Saans VF` across display (`Loopsii, the all-in-one app for free`) and body copy, paired with `Geist Mono` for monospace/code.
+  - **Calibrated Spatial Grid & Motion**: Combines `1148px` container bounds (`gap: 45px`, padding `8px`) with `cubic-bezier(.84,0,.16,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `loopsii-com` in your global stylesheet:
@@ -237,8 +237,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f0f0f0` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.prose code { background: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#c4f041` — grounded in `var(--color-main)` in `:root`
-- **Secondary / Muted Copy**: `#8fd8ff` — grounded in `var(--tp-input-foreground-color)` in `:root`
+- **Interactive Accent / Highlight**: `#547354` — grounded in `.pricing_save { color: #547354 }`
+- **Secondary / Muted Copy**: `#547354` — grounded in `.pricing_save { color: #547354 }`
 - **Structural Hairline Border**: `#d0d0d0` — grounded in `.nav_legal .nav_legal-socials { border-color: #d0d0d0 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -252,31 +252,31 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Corner Radii**: `12px`, `50%`, `100%`, `18px`
 
 ### 5. Typography & Editorial Scale Contract
-- **Display Font Stack**: `Saans VF-1156b2189454d62c`
-- **Body Font Stack**: `Saans VF-1156b2189454d62c`
-- **Monospace / Technical Font Stack**: `Geist Mono-c001706f58ecc7d6`
-- **H1 Display Rule**: live computed `h1` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 55.5px`, `line-height: 55.5px`, `font-weight: 400`, `letter-spacing: -1.11px`); rule `h2` (`font-size: calc(28 * var(--spacing))`, `letter-spacing: -.01em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--font-body: var(--font-title)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--text-sm: .875rem`, `--text-sm--line-height: calc(1.25 / .875)`, `--default-mono-font-family: var(--font-mono)`
+- **Display Font Stack**: `Saans VF`
+- **Body Font Stack**: `Saans VF`
+- **Monospace / Technical Font Stack**: `Geist Mono`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 55.5px`, `line-height: 1.08`, `font-weight: 400`); rule `).h1` (`font-size: calc(100 * var(--spacing-head))`, `line-height: 1`, `letter-spacing: -.03em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 55.5px`, `line-height: 55.5px`, `font-weight: 400`, `letter-spacing: -1.11px`); rule `).h2` (`font-size: calc(74 * var(--spacing-head))`, `line-height: 1`, `letter-spacing: -.02em`)
+- **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--font-body: var(--font-title)`; rule `)body` (`font-size: calc(16 * var(--spacing))`, `line-height: 1`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`); CSS variables `--text-sm: .875rem`, `--text-sm--line-height: calc(1.25 / .875)`, `--default-mono-font-family: var(--font-mono)`; rule `).label` (`font-size: clamp(12.6px, 14 * var(--spac...`, `line-height: .67`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `loopsii-com` (`Loopsii: the all-in-one app for freelancers`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `loopsii-com`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x872px`) hosting `Loopsii: the all-in-one app for free` navigation (`W h y L o o p s i i · F e a t u r e s · P r i c i n g`), DOM attributes (`data-transition="wrapper"`, `data-module="NavMorph"`, `data-track="nav-logo"`, `data-module="WeightHover"`), and stylesheet rule `root { --font-title:"Saans VF-1156b2189454d62c","Saans VF-1156b2189454d62c fall... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `loopsii-com`)` (`loopsii-com`) adapts across `@media screen and (width<=1023px)`, `@media screen and (width<=767px)`, `@media screen and (width<=479px)`, `@media screen and (width<=1024px)` with `cubic-bezier(.84,0,.16,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `W h y L o o p s i i · F e a t u r e s · P r i c i n g`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x872px`) hosting `Loopsii: the all-in-one app for free` navigation (`W h y L o o p s i i · F e a t u r e s · P r i c i n g`), DOM attributes (`data-transition="wrapper"`, `data-module="NavMorph"`, `data-track="nav-logo"`, `data-module="WeightHover"`), and stylesheet rule `.v-text { writing-mode:vertical-lr }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — loopsii-com)** (`loopsii-com`) adapts across `@media screen and (width<=1023px)`, `@media screen and (width<=767px)`, `@media screen and (width<=479px)`, `@media screen and (width<=1024px)` with `cubic-bezier(.84,0,.16,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `W h y L o o p s i i · F e a t u r e s · P r i c i n g`.
 2. **Hero Stage & Focal Lead (<section.intro> — `Loopsii, the all-in-one app for fr`)**:
    - DOM & Selectors: Landmark `<section class="intro z-2">` presenting display lead `Loopsii, the all-in-one app for freelancers` and copy excerpt *"Every project follows a familiar loop. Loopsii keeps it moving, s"* over `#f0f0f0` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#f0f0f0` background with `#000000` headline `Loopsii, the all-in-one app for freelancers`.
 3. **Primary Showcase & Content Grid (<section.distraction> — `The all-in-one app for freelancers`)**:
-   - DOM & Selectors: Landmark `<section class="distraction z-3">` rendering section `The all-in-one app for freelancers. Like a person...` with copy *"Too many things pulling you away"*, asset references (`f1306f12b629075b.woff2`, `fd3499837a53ca88.woff2`, `favicon.ico`, `favicon.svg`), and grid rule `.v-text { writing-mode:vertical-lr }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.distraction> — `The all-in-one app for freelancers`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1148px`, `gap: 45px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="distraction z-3">` rendering section `The all-in-one app for freelancers. Like a person...` with copy *"Too many things pulling you away"*, asset references (`f1306f12b629075b.woff2`, `fd3499837a53ca88.woff2`, `sitemap-index.xml`, `Layout.astro_astro_type_script_in...`), and grid rule `.h1 { font-size:calc(100 * var(--spacing-head));letter-spacing:-.03em;font-var... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.distraction> — The all-in-one app for freelancers)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1148px`, `gap: 45px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.app-demo> — `Loopsii helps freelance designers `)**:
-   - DOM & Selectors: Landmark `<section class="app-demo app-demo--pinned">` framing `Loopsii helps freelance designers and developers...` and `That's why Loopsii exists` (*"from the work that actually matters"*) with `#ffffff` surface cards, `#c4f041` accents, and `.display { font-size:calc(164 * var(--spacing));letter-spacing:-.02em;font-variatio... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.app-demo> — `Loopsii helps freelance designers `)` uses `12px`, `50%`, `100%`, `18px` radii, `#c4f041` highlights, and assets (f1306f12b629075b.woff2, fd3499837a53ca88.woff2, favicon.ico).
+   - DOM & Selectors: Landmark `<section class="app-demo app-demo--pinned">` framing `Loopsii helps freelance designers and developers...` and `That's why Loopsii exists` (*"from the work that actually matters"*) with `#ffffff` surface cards, `#547354` accents, and `.h1.s-32 { font-size:calc(32 * var(--spacing)) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.app-demo> — Loopsii helps freelance designers )** uses `12px`, `50%`, `100%`, `18px` radii, `#547354` highlights, and assets (f1306f12b629075b.woff2, fd3499837a53ca88.woff2, sitemap-index.xml).
 5. **Colophon & Global Directory Footer (<footer.right-42> — `https://loopsii.com/`)**:
    - DOM & Selectors: Landmark `<footer class="right-42">` anchoring `Loopsii: the all-in-one app for ` footer links (`W h y L o o p s i i · F e a t u r e s · P r i c i n g`), copy *"Forgot to start the timer"*, and `#d0d0d0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.right-42> — `https://loopsii.com/`)` aligns to `1148px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `8px` lateral canvas padding with `45px` grid gap and attributes (data-transition="wrapper", data-module="NavMorph", data-track="nav-logo").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.right-42> — https://loopsii.com/)** aligns to `1148px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `8px` lateral canvas padding with `45px` grid gap and attributes (data-transition="wrapper", data-module="NavMorph", data-track="nav-logo").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Every project follows a familiar loop. Loopsii keeps it moving, so you don’t have..."*
@@ -287,21 +287,23 @@ Scaffold `loopsii-com` (`Loopsii: the all-in-one app for freelancers`) with thes
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.84,0,.16,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.65,0,.35,1)`
 - **Extracted Stylesheet Rules (`loopsii-com`)**:
-- `root { --font-title:"Saans VF-1156b2189454d62c","Saans VF-1156b2189454d62c fall... }`
 - `.v-text { writing-mode:vertical-lr }`
-- `.display { font-size:calc(164 * var(--spacing));letter-spacing:-.02em;font-variatio... }`
 - `.h1 { font-size:calc(100 * var(--spacing-head));letter-spacing:-.03em;font-var... }`
 - `.h1.s-32 { font-size:calc(32 * var(--spacing)) }`
+- `.counter { font-size:calc(270 * var(--spacing));letter-spacing:-.03em;font-variatio... }`
+- `.h2 { font-size:calc(74 * var(--spacing-head));letter-spacing:-.02em;font-vari... }`
 - **Per-Selector Transition Rules**:
-- **Selector `.nav_body`**: `transition: background-color .5s ease, border-radius .5s ease, width .9s v...` extracted from `loopsii-com` stylesheet.
 - **Selector `.nav_body.is-active`**: `transition: background-color .5s,border-color .5s,border-radius .5s` extracted from `loopsii-com` stylesheet.
-- **Selector `.cookies_ok`**: `transition: background-color .3s,color .3s` extracted from `loopsii-com` stylesheet.
+- **Selector `.distraction_photo`**: `transition: opacity .6s` extracted from `loopsii-com` stylesheet.
+- **Selector `.stack_app`**: `transition: box-shadow .4s ease-out` extracted from `loopsii-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.84,0,.16,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.distraction>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `23868px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: The all-in-one app for free... (0%) -> Loopsii helps freelance des... (4%) -> Section @ 15% (15%) -> Your workflow shouldn’t cos... (26%) -> Everything around your work... (37%) -> Know where your money stands (48%) -> Dictation (59%) -> Pre-meeting briefs (63%).
-- **Multi-Page Routes**: Scaffold internal routes `/connect` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`loopsii-com`)**: Orchestrate `<section.intro>` (`Loopsii, the all-in-one app for f...`, `55.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.84,0,.16,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`loopsii-com`)**: Implement `native` progression up to `23868px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`loopsii-com`)**: The all-in-one app for free... (0%) -> Loopsii helps freelance des... (4%) -> Section @ 15% (15%) -> Your workflow shouldn’t cos... (26%) -> Everything around your work... (37%) -> Know where your money stands (48%) -> Dictation (59%) -> Pre-meeting briefs (63%).
+- **Hover & State Micro-Physics (`loopsii-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.intro>` and `<section.distraction>` with `cubic-bezier(.84,0,.16,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`loopsii-com`)**: Scaffold internal routes `/connect` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `loopsii-com`.

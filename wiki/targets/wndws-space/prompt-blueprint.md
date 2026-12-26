@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: wndws-space"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "wndws-space"
 status: analyzed
 capture: live
@@ -14,7 +14,8 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#efefef`)"
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=0.0)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#000000`)"
 ---
 
 # UI Design System & Master Generation Blueprint: wndws-space
@@ -30,11 +31,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **windows · place is temporary. you are not.** (`https://wndws.space/`). Upload your window — tell what chapter of life you're living through.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#efefef`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#cacaca` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#efefef` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`105 windows`) and body copy.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#cacaca` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`windows · place is temporary. you ar`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px`, padding `9px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ---
@@ -62,9 +64,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 | **Primary Canvas Substrate** | `#cacaca` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#efefef` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#efefef` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ffffff` | `.prelude-route ::-moz-selection { color: #ffffff }` |
-| **Structural Hairline Border** | `#ffffff` | `tml.prelude-route::-webkit-scro... { border-color: #ffffff }` |
+| **Interactive Accent / Highlight** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#535353` | contrast-calibrated muted step derived from `.prelude-route ::-moz-selection { color: #ffffff }` |
+| **Structural Hairline Border** | `#ffffff` | `html.prelude-route::-webkit-scr... { border-color: #ffffff }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -96,7 +98,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `24px`, `16px`, `13px`, `13.3333px`, `64px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 64px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: normal`, `font-weight: 700`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
@@ -110,8 +112,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.slide-label-face`**: `transition: transform .34s cubic-bezier(.22,1,.36,1)` extracted from `wndws-space` stylesheet.
-- **Selector `.route-outgoing.up.closing[data-v...`**: `transition: opacity .45s cubic-bezier(.22,1,.36,1)` extracted from `wndws-space` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: 1ms` extracted from `wndws-space` stylesheet.
+- **Selector `.route-outgoing.up.closing[data-v-20a15833]`**: `transition: opacity .45s cubic-bezier(.22,1,.36,1)` extracted from `wndws-space` stylesheet.
+- **Selector `.error-home[data-v-d0439c2d]`**: `transition: opacity .2s ease,border-color .2s ease` extracted from `wndws-space` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<div.nuxt-route-announcer>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -131,15 +133,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 │ [ <nav.nav> (1x1px)                   | prelude prelude              ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.custom-cursor-enabled> (w=1440px)                 | │
-│ | H1: 105 windows                                                    | │
-│ | Substrate: #cacaca | Ink: #000000 | Accent: #efefef                | │
+│ | H1: windows · place is temporary. you are not.                     | │
+│ | Substrate: #cacaca | Ink: #000000 | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.nuxt-route-announcer>) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | windows · place is temporary |  | Vsevolod — Moscow, Russia    | | │
+│ | | Featured Work & Interactive  |  | Technical Architecture & Nar | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<div.route-stage>) — Sergey Savinykh — Mos          | │
+│ | DETAIL MODULE (<div.route-stage>) — Global Directory & Co          | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.site-footer>) | https://wndws.space/                 │
 └────────────────────────────────────────────────────────────────────────┘
@@ -153,13 +155,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 │ [ HEADER BAR (<nav.nav>               ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<div.custom-cursor-enabl) — 390px Vertical Lead        | │
-│ | H1: 105 windows                                                    | │
+│ | H1: windows · place is temporary. you are not.                     | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<div.nuxt-route-announ) — 1-Col Stack              | │
-│ | [ Item 1: windows · place is temporary. you are not.             ] | │
-│ | [ Item 2: Vsevolod — Moscow, Russia                              ] | │
+│ | [ Item 1: Featured Work & Interactive Showcase                   ] | │
+│ | [ Item 2: Technical Architecture & Narrative                     ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<div.route-stage>) — 1-Col (Sergey Savinykh — )      | │
+│ | DETAIL STACK (<div.route-stage>) — 1-Col (Global Directory &)      | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.site-footer>) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -167,13 +169,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.nav> — `wndws-space`)**:
-   - Landmark `<nav class="nav">` (`1x1px`) hosting `windows · place is temporary. you ar` navigation (`prelude prelude`), DOM attributes (`data-v-20a15833`, `data-v-045ed839`, `data-v-feaf1087`, `data-v-d791c00f`), and stylesheet rule `before { box-sizing:border-box;margin:0;padding:0 }`.
-2. **Hero Stage & Focal Lead (<div.custom-cursor-enabled> — `105 windows`)**:
-   - Landmark `<div class="custom-cursor-enabled">` presenting display lead `105 windows` and copy excerpt *"windows · place is temporary. you are not."* over `#cacaca` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<div.nuxt-route-announcer> — `windows · place is temporary. you `)**:
-   - Landmark `<div class="nuxt-route-announcer">` rendering section `windows · place is temporary. you are not.` with copy *"Vsevolod — Moscow, Russia"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `entry.DtyUHzly.css`), and grid rule `html::-webkit-scrollbar { width:10px }`.
-4. **Interactive Detail & Feature Matrix (<div.route-stage> — `Vsevolod — Moscow, Russia`)**:
-   - Landmark `<div class="route-stage">` framing `Vsevolod — Moscow, Russia` and `Sergey Savinykh — Moscow, Russia` (*"Sergey Savinykh — Moscow, Russia"*) with `#efefef` surface cards, `#efefef` accents, and `html::-webkit-scrollbar-track { background:transparent }`.
+   - Landmark `<nav class="nav">` (`1x1px`) hosting `windows · place is temporary. you ar` navigation (`prelude prelude`), DOM attributes (`data-v-20a15833`, `data-v-045ed839`, `data-v-feaf1087`, `data-v-d791c00f`), and stylesheet rule `body:after { display:none }`.
+2. **Hero Stage & Focal Lead (<div.custom-cursor-enabled> — `windows · place is temporary. you `)**:
+   - Landmark `<div class="custom-cursor-enabled">` presenting display lead `windows · place is temporary. you are not.` and copy excerpt *"windows · place is temporary. you are not."* over `#cacaca` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<div.nuxt-route-announcer> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<div class="nuxt-route-announcer">` rendering section `Featured Work & Interactive Showcase` with copy *"Vsevolod — Moscow, Russia"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `entry.DtyUHzly.css`), and grid rule `.slide-label { position:relative;display:inline-block;overflow:hidden;vertical-align:top }`.
+4. **Interactive Detail & Feature Matrix (<div.route-stage> — `Technical Architecture & Narrative`)**:
+   - Landmark `<div class="route-stage">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Sergey Savinykh — Moscow, Russia"*) with `#efefef` surface cards, `#000000` accents, and `.art-title { text-align:center;font-style:italic;font-size:64px;line-height:1;letter-... }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://wndws.space/`)**:
    - Landmark `<footer class="site-footer">` anchoring `windows · place is temporary. yo` footer links (`prelude prelude`), copy *"Polina — Chelyabinsk, Russia"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -194,12 +196,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#e
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `wndws-space` (**windows · place is temporary. you are not.** — `https://wndws.space/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#efefef`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#cacaca` / `#000000`).
 - **Identity & Domain Context**: Upload your window — tell what chapter of life you're living through.
-- **Primary Substrate**: `#cacaca` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#efefef`.
+- **Primary Substrate**: `#cacaca` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#cacaca` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#efefef` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`105 windows`) and body copy.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#cacaca` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
+  - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`windows · place is temporary. you ar`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px`, padding `9px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
@@ -230,9 +232,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#cacaca` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#efefef` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#efefef` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#ffffff` — grounded in `.prelude-route ::-moz-selection { color: #ffffff }`
-- **Structural Hairline Border**: `#ffffff` — grounded in `tml.prelude-route::-webkit-scro... { border-color: #ffffff }`
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#535353` — grounded in contrast-calibrated muted step derived from `.prelude-route ::-moz-selection { color: #ffffff }`
+- **Structural Hairline Border**: `#ffffff` — grounded in `html.prelude-route::-webkit-scr... { border-color: #ffffff }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -248,7 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `24px`, `16px`, `13px`, `13.3333px`, `64px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 64px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: normal`, `font-weight: 700`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
@@ -256,20 +258,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `wndws-space` (`windows · place is temporary. you are not.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.nav> — `wndws-space`)**:
-   - DOM & Selectors: Landmark `<nav class="nav">` (`1x1px`) hosting `windows · place is temporary. you ar` navigation (`prelude prelude`), DOM attributes (`data-v-20a15833`, `data-v-045ed839`, `data-v-feaf1087`, `data-v-d791c00f`), and stylesheet rule `before { box-sizing:border-box;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.nav> — `wndws-space`)` (`wndws-space`) adapts across `@media (max-width:700px)`, `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:430px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,.4,1)`, `cubic-bezier(.34,1.4,.5,1)` transitions and links `prelude prelude`.
-2. **Hero Stage & Focal Lead (<div.custom-cursor-enabled> — `105 windows`)**:
-   - DOM & Selectors: Landmark `<div class="custom-cursor-enabled">` presenting display lead `105 windows` and copy excerpt *"windows · place is temporary. you are not."* over `#cacaca` canvas and `#000000` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#cacaca` background with `#000000` headline `105 windows`.
-3. **Primary Showcase & Content Grid (<div.nuxt-route-announcer> — `windows · place is temporary. you `)**:
-   - DOM & Selectors: Landmark `<div class="nuxt-route-announcer">` rendering section `windows · place is temporary. you are not.` with copy *"Vsevolod — Moscow, Russia"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `entry.DtyUHzly.css`), and grid rule `html::-webkit-scrollbar { width:10px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.nuxt-route-announcer> — `windows · place is temporary. you `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<div.route-stage> — `Vsevolod — Moscow, Russia`)**:
-   - DOM & Selectors: Landmark `<div class="route-stage">` framing `Vsevolod — Moscow, Russia` and `Sergey Savinykh — Moscow, Russia` (*"Sergey Savinykh — Moscow, Russia"*) with `#efefef` surface cards, `#efefef` accents, and `html::-webkit-scrollbar-track { background:transparent }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.route-stage> — `Vsevolod — Moscow, Russia`)` uses `999px`, `2px`, `6px`, `5px` radii, `#efefef` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
+   - DOM & Selectors: Landmark `<nav class="nav">` (`1x1px`) hosting `windows · place is temporary. you ar` navigation (`prelude prelude`), DOM attributes (`data-v-20a15833`, `data-v-045ed839`, `data-v-feaf1087`, `data-v-d791c00f`), and stylesheet rule `body:after { display:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.nav> — wndws-space)** (`wndws-space`) adapts across `@media (max-width:700px)`, `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:430px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,.4,1)`, `cubic-bezier(.34,1.4,.5,1)` transitions and links `prelude prelude`.
+2. **Hero Stage & Focal Lead (<div.custom-cursor-enabled> — `windows · place is temporary. you `)**:
+   - DOM & Selectors: Landmark `<div class="custom-cursor-enabled">` presenting display lead `windows · place is temporary. you are not.` and copy excerpt *"windows · place is temporary. you are not."* over `#cacaca` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#cacaca` background with `#000000` headline `windows · place is temporary. you are not.`.
+3. **Primary Showcase & Content Grid (<div.nuxt-route-announcer> — `Featured Work & Interactive Showca`)**:
+   - DOM & Selectors: Landmark `<div class="nuxt-route-announcer">` rendering section `Featured Work & Interactive Showcase` with copy *"Vsevolod — Moscow, Russia"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `entry.DtyUHzly.css`), and grid rule `.slide-label { position:relative;display:inline-block;overflow:hidden;vertical-align:top }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.nuxt-route-announcer> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<div.route-stage> — `Technical Architecture & Narrative`)**:
+   - DOM & Selectors: Landmark `<div class="route-stage">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Sergey Savinykh — Moscow, Russia"*) with `#efefef` surface cards, `#000000` accents, and `.art-title { text-align:center;font-style:italic;font-size:64px;line-height:1;letter-... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.route-stage> — Technical Architecture & Narrative)** uses `999px`, `2px`, `6px`, `5px` radii, `#000000` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://wndws.space/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `windows · place is temporary. yo` footer links (`prelude prelude`), copy *"Polina — Chelyabinsk, Russia"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://wndws.space/`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `9px` lateral canvas padding with `20px` grid gap and attributes (data-v-20a15833, data-v-045ed839, data-v-feaf1087).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://wndws.space/)** aligns to `1440px` (full-bleed `100%` viewport stage) with `9px` lateral canvas padding with `20px` grid gap and attributes (data-v-20a15833, data-v-045ed839, data-v-feaf1087).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"windows · place is temporary. you are not."*
@@ -280,21 +282,23 @@ Scaffold `wndws-space` (`windows · place is temporary. you are not.`) with thes
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,.4,1)`, `cubic-bezier(.34,1.4,.5,1)`
 - **Extracted Stylesheet Rules (`wndws-space`)**:
-- `before { box-sizing:border-box;margin:0;padding:0 }`
-- `html::-webkit-scrollbar { width:10px }`
-- `html::-webkit-scrollbar-track { background:transparent }`
-- `html::-webkit-scrollbar-thumb { background:dcdcdc;border-radius:999px;border:2px solid cacaca;background... }`
-- `.prelude-route::-webkit-scrollbar... { border-color:fff }`
+- `body:after { display:none }`
+- `.slide-label { position:relative;display:inline-block;overflow:hidden;vertical-align:top }`
+- `.art-title { text-align:center;font-style:italic;font-size:64px;line-height:1;letter-... }`
+- `.art-body { width:500px;font-style:italic;font-size:20px;letter-spacing:-.6px }`
+- `.fig-group { display:contents;margin:0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.slide-label-face`**: `transition: transform .34s cubic-bezier(.22,1,.36,1)` extracted from `wndws-space` stylesheet.
-- **Selector `.route-outgoing.up.closing[data-v...`**: `transition: opacity .45s cubic-bezier(.22,1,.36,1)` extracted from `wndws-space` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: 1ms` extracted from `wndws-space` stylesheet.
+- **Selector `.route-outgoing.up.closing[data-v-20a15833]`**: `transition: opacity .45s cubic-bezier(.22,1,.36,1)` extracted from `wndws-space` stylesheet.
+- **Selector `.error-home[data-v-d0439c2d]`**: `transition: opacity .2s ease,border-color .2s ease` extracted from `wndws-space` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<div.nuxt-route-announcer>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `1462px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/windows/rec0z2tDFBaED478f` (detail, direct), `/windows/rec1qPUzxFlQMSlUl` (detail, direct), `/windows/rec2yRSKTwVXLn75o` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`wndws-space`)**: Orchestrate `<div.custom-cursor-enabled>` (`windows · place is temporary. you...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`wndws-space`)**: Implement `wheel` progression up to `1462px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`wndws-space`)**: Hero (0%).
+- **Hover & State Micro-Physics (`wndws-space`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.custom-cursor-enabled>` and `<div.nuxt-route-announcer>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`wndws-space`)**: Scaffold internal routes `/windows/rec0z2tDFBaED478f` (detail, direct), `/windows/rec1qPUzxFlQMSlUl` (detail, direct), `/windows/rec2yRSKTwVXLn75o` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `wndws-space`.

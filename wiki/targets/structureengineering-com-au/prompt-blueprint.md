@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: structureengineering-com-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "structureengineering-com-au"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#ffffff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#444444` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: structureengineering-com-au
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Structure Consulting Engineers · Structural Engineering Sydney** (`https://structureengineering.com.au/`). Specialists in structural engineering in Sydney, we work across a range of industries from residential to commercial, remedial, governmen...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#ffffff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#444444` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffffff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#444444` accents.
   - **Grounded Typographic Hierarchy**: Uses `SequelSans` across display (`A different approach to traditional `) and body copy, paired with `PPFraktionMono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `0.5rem`) with `cubic-bezier(0.015,0.791,0.757,1.024)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `0.5rem`) with `cubic-bezier(0.015,0.791,0.757,1.024)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8979px` / doc `9912px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `0.5rem` lateral canvas padding with `12px` grid gap.
-- **Border Radius Scale**: `1.04px`, `0px`, `100%`, `50%`.
+- **Border Radius Scale**: `1.04px`, `0.2em`, `0.065em`, `0.3em`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`).
@@ -62,12 +62,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 | **Primary Canvas Substrate** | `#f5f5f5` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.background-color-white { background-color: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#ffffff` | `ackground-color-gold .block-hea... { color: #ffffff }` |
-| **Secondary / Muted Copy** | `#777777` | `form-wrap .dropdown-menu>.disab... { color: #777777 }` |
-| **Structural Hairline Border** | `#ffffff` | `a.btn-with-arrow:hover { border-color: #ffffff }` |
+| **Interactive Accent / Highlight** | `#444444` | `.nf-form-wrap .ql-toolbar button { color: #444444 }` |
+| **Secondary / Muted Copy** | `#777777` | `.nf-form-wrap .dropdown-menu>.d... { color: #777777 }` |
+| **Structural Hairline Border** | `#c6c6c6` | `.preloader-animation { border: #c6c6c6 }` |
 | **Variable Token (`--color-gold`)** | `#b9b36d` | `var(--color-gold)` in `:root` |
 | **Variable Token (`--color-grey`)** | `#bebebe` | `var(--color-grey)` in `:root` |
-| **Variable Token (`--wp--preset--color--cyan-bluish-gray`)** | `#abb8c3` | `var(--wp--preset--color--cyan-bluish-gray)` in stylesheet |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -77,17 +76,17 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 | `--color-gold` | `#B9B36D` | Brand / Palette Token |
 | `--color-background-grey` | `#F5F5F5` | Canvas / Surface Token |
 | `--color-grey` | `#BEBEBE` | Brand / Palette Token |
-| `--wp--preset--aspect-ratio--square` | `1` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--4-3` | `4/3` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--3-4` | `3/4` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--3-2` | `3/2` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--2-3` | `2/3` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--16-9` | `16/9` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--9-16` | `9/16` | Design System Custom Token |
-| `--wp--preset--color--black` | `#000000` | Canvas / Surface Token |
-| `--wp--preset--color--cyan-bluish-gray` | `#abb8c3` | Brand / Palette Token |
 | `--structureenginee-bg` | `#f5f5f5` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--structureenginee-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--structureenginee-surface` | `#ffffff` | Surface Substrate (computed-derived) |
+| `--structureenginee-accent` | `#444444` | Interactive Accent (computed-derived) |
+| `--structureenginee-muted` | `#777777` | Secondary Ink (computed-derived) |
+| `--structureenginee-border` | `#c6c6c6` | Structural Border (computed-derived) |
+| `--structureenginee-container` | `1440px` | Container Bound (computed-derived) |
+| `--structureenginee-gap` | `12px` | Grid Gutter (computed-derived) |
+| `--structureenginee-pad` | `0.5rem` | Lateral Padding (computed-derived) |
+| `--structureenginee-ease` | `cubic-bezier(0.015,0.791,0.757,1.024)` | Primary Easing Function |
+| `--structureenginee-radius` | `1.04px` | Corner Radius (computed-derived) |
 
 ---
 
@@ -112,11 +111,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.015,0.791,0.757,1.024)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.66,0,0.34,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.preload *`**: `transition: none !important` extracted from `structureengineering-com-au` stylesheet.
 - **Selector `.rocket-lazyload`**: `transition: opacity 1s` extracted from `structureengineering-com-au` stylesheet.
 - **Selector `.media-link .media`**: `transition: ease-in-out 0.5s` extracted from `structureengineering-com-au` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.015,0.791,0.757,1.024)`)**: Governs interactive state transitions across `<nav.top-nav>` and `<section.section-intro>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `a:visited`**: `transition: ease-out 0.05s` extracted from `structureengineering-com-au` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.015,0.791,0.757,1.024)`)**: Governs interactive state transitions across `<nav.top-nav>` and `<section.section-spread>`.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9912px`, deepest scrollY reached `8979px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -136,14 +135,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.section> (w=1425px)                           | │
 │ | H1: A different approach to traditional structural en...           | │
-│ | Substrate: #f5f5f5 | Ink: #000000 | Accent: #ffffff                | │
+│ | Substrate: #f5f5f5 | Ink: #000000 | Accent: #444444                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.section-intro>) max-w: 1440px              | │
+│ | SHOWCASE GRID (<section.section-spread>) max-w: 1440px             | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Northbridge House II         |  | Castlecrag House             | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.section-spread>) — Marrickville House      | │
+│ | DETAIL MODULE (<section.section-4>) — Marrickville House           | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.preloadergon) | https://structureengineering.com.au  │
 └────────────────────────────────────────────────────────────────────────┘
@@ -159,11 +158,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 │ | HERO STAGE (<section.section>) — 390px Vertical Lead               | │
 │ | H1: A different approach to traditional structural en...           | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.section-intro) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<section.section-sprea) — 1-Col Stack              | │
 │ | [ Item 1: Northbridge House II                                   ] | │
 │ | [ Item 2: Castlecrag House                                       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.section-spread>) — 1-Col (Marrickville House) │
+│ | DETAIL STACK (<section.section-4>) — 1-Col (Marrickville House)    | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.preloadergon) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -171,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.top-nav> — `structureengineering-com-au`)**:
-   - Landmark `<nav class="top-nav font-PPFraktionMono">` (`878x93px`) hosting `Structure Consulting Engineers · Str` navigation (`About · Company · Careers · People · Sectors`), DOM attributes (`data-section-background-color="background-color-black"`, `data-rocket-prefetch`, `data-rocket-preload`, `data-rocket-async="style"`), and stylesheet rule `html { scrollbar-gutter: stable; }`.
+   - Landmark `<nav class="top-nav font-PPFraktionMono">` (`878x93px`) hosting `Structure Consulting Engineers · Str` navigation (`About · Company · Careers · People · Sectors`), DOM attributes (`data-section-background-color="background-color-black"`, `data-rocket-lazyload="fitvidscompatible"`, `data-lazy-src="https://www.googletag..."`, `data-rocket-lazy-bg-0faf19bb-7e7d-4f63-a479-6061864716a9="excluded"`), and stylesheet rule `html { scrollbar-gutter: stable; }`.
 2. **Hero Stage & Focal Lead (<section.section> — `A different approach to traditiona`)**:
-   - Landmark `<section class="section section-topbannerhome">` presenting display lead `A different approach to traditional structural en...` and copy excerpt *"Residential Northbridge House II"* over `#f5f5f5` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<section.section-intro> — `Northbridge House II`)**:
-   - Landmark `<section class="section section-intro">` rendering section `Northbridge House II` with copy *"Residential Castlecrag House"*, asset references (`gtm.js`, `www.googletagmanager.com`, `SequelSans-Medium.woff2`, `PPFraktionMono-Regular.woff2`), and grid rule `figure { border: none; padding: 0; display: inline-block; margin: 1em 0; }`.
-4. **Interactive Detail & Feature Matrix (<section.section-spread> — `Castlecrag House`)**:
-   - Landmark `<section class="section section-spread">` framing `Castlecrag House` and `Marrickville House` (*"Residential Marrickville House"*) with `#ffffff` surface cards, `#ffffff` accents, and `img { pointer-events: none; }`.
+   - Landmark `<section class="section section-intro">` presenting display lead `A different approach to traditional structural en...` and copy excerpt *"Residential Northbridge House II"* over `#f5f5f5` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.section-spread> — `Northbridge House II`)**:
+   - Landmark `<section class="section section-spread">` rendering section `Northbridge House II` with copy *"Residential Castlecrag House"*, asset references (`www.googletagmanager.com`, `SequelSans-Medium.woff2`, `PPFraktionMono-Regular.woff2`, `s.svg`), and grid rule `figure { border: none; padding: 0; display: inline-block; margin: 1em 0; }`.
+4. **Interactive Detail & Feature Matrix (<section.section-4> — `Castlecrag House`)**:
+   - Landmark `<section class="section section-spread">` framing `Castlecrag House` and `Marrickville House` (*"Residential Marrickville House"*) with `#ffffff` surface cards, `#444444` accents, and `img { pointer-events: none; }`.
 5. **Colophon & Global Directory Footer (<footer.preloadergone> — `https://structureengineering.com.au/`)**:
-   - Landmark `<footer class="preloadergone">` anchoring `Structure Consulting Engineers ·` footer links (`About · Company · Careers · People · Sectors`), copy *"Through thoughtful design, clear communication and lateral t"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="preloadergone">` anchoring `Structure Consulting Engineers ·` footer links (`About · Company · Careers · People · Sectors`), copy *"Through thoughtful design, clear communication and lateral t"*, and `#c6c6c6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `A different approach to traditional structural en...` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `9%`): Active landmark `Northbridge House II` · sticky/fixed elements: `2`
@@ -205,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `structureengineering-com-au` (**Structure Consulting Engineers · Structural Engineering Sydney** — `https://structureengineering.com.au/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#ffffff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#444444` accent).
 - **Identity & Domain Context**: Specialists in structural engineering in Sydney, we work across a range of industries from residential to commercial, remedial, governmen...
-- **Primary Substrate**: `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffffff`.
+- **Primary Substrate**: `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#444444`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffffff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#444444` accents.
   - **Grounded Typographic Hierarchy**: Uses `SequelSans` across display (`A different approach to traditional `) and body copy, paired with `PPFraktionMono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `0.5rem`) with `cubic-bezier(0.015,0.791,0.757,1.024)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `0.5rem`) with `cubic-bezier(0.015,0.791,0.757,1.024)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `structureengineering-com-au` in your global stylesheet:
@@ -223,17 +222,17 @@ Declare and consume these exact custom properties extracted from `structureengin
   --color-gold: #B9B36D; /* Brand / Palette Token (structureengineering-com-au) */
   --color-background-grey: #F5F5F5; /* Canvas / Surface Token (structureengineering-com-au) */
   --color-grey: #BEBEBE; /* Brand / Palette Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--square: 1; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--4-3: 4/3; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--3-4: 3/4; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--3-2: 3/2; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--2-3: 2/3; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--16-9: 16/9; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--aspect-ratio--9-16: 9/16; /* Design System Custom Token (structureengineering-com-au) */
-  --wp--preset--color--black: #000000; /* Canvas / Surface Token (structureengineering-com-au) */
-  --wp--preset--color--cyan-bluish-gray: #abb8c3; /* Brand / Palette Token (structureengineering-com-au) */
   --structureenginee-bg: #f5f5f5; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (structureengineering-com-au) */
   --structureenginee-ink: #000000; /* Primary Typography Ink (computed-derived) (structureengineering-com-au) */
+  --structureenginee-surface: #ffffff; /* Surface Substrate (computed-derived) (structureengineering-com-au) */
+  --structureenginee-accent: #444444; /* Interactive Accent (computed-derived) (structureengineering-com-au) */
+  --structureenginee-muted: #777777; /* Secondary Ink (computed-derived) (structureengineering-com-au) */
+  --structureenginee-border: #c6c6c6; /* Structural Border (computed-derived) (structureengineering-com-au) */
+  --structureenginee-container: 1440px; /* Container Bound (computed-derived) (structureengineering-com-au) */
+  --structureenginee-gap: 12px; /* Grid Gutter (computed-derived) (structureengineering-com-au) */
+  --structureenginee-pad: 0.5rem; /* Lateral Padding (computed-derived) (structureengineering-com-au) */
+  --structureenginee-ease: cubic-bezier(0.015,0.791,0.757,1.024); /* Primary Easing Function (structureengineering-com-au) */
+  --structureenginee-radius: 1.04px; /* Corner Radius (computed-derived) (structureengineering-com-au) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -241,12 +240,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f5f5` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.background-color-white { background-color: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#ffffff` — grounded in `ackground-color-gold .block-hea... { color: #ffffff }`
-- **Secondary / Muted Copy**: `#777777` — grounded in `form-wrap .dropdown-menu>.disab... { color: #777777 }`
-- **Structural Hairline Border**: `#ffffff` — grounded in `a.btn-with-arrow:hover { border-color: #ffffff }`
+- **Interactive Accent / Highlight**: `#444444` — grounded in `.nf-form-wrap .ql-toolbar button { color: #444444 }`
+- **Secondary / Muted Copy**: `#777777` — grounded in `.nf-form-wrap .dropdown-menu>.d... { color: #777777 }`
+- **Structural Hairline Border**: `#c6c6c6` — grounded in `.preloader-animation { border: #c6c6c6 }`
 - **Variable Token (`--color-gold`)**: `#b9b36d` — grounded in `var(--color-gold)` in `:root`
 - **Variable Token (`--color-grey`)**: `#bebebe` — grounded in `var(--color-grey)` in `:root`
-- **Variable Token (`--wp--preset--color--cyan-bluish-gray`)**: `#abb8c3` — grounded in `var(--wp--preset--color--cyan-bluish-gray)` in stylesheet
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -256,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `0.5rem` horizontal padding
 - **Media Queries**: `@media (max-width: 479px)`, `@media (min-width: 375px)`, `@media (min-width: 769px)`, `@media (min-width: 1200px)`
-- **Corner Radii**: `1.04px`, `0px`, `100%`, `50%`
+- **Corner Radii**: `1.04px`, `0.2em`, `0.065em`, `0.3em`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `SequelSans`
@@ -270,20 +268,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `structureengineering-com-au` (`Structure Consulting Engineers · Structural Engineering Sydney`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.top-nav> — `structureengineering-com-au`)**:
-   - DOM & Selectors: Landmark `<nav class="top-nav font-PPFraktionMono">` (`878x93px`) hosting `Structure Consulting Engineers · Str` navigation (`About · Company · Careers · People · Sectors`), DOM attributes (`data-section-background-color="background-color-black"`, `data-rocket-prefetch`, `data-rocket-preload`, `data-rocket-async="style"`), and stylesheet rule `html { scrollbar-gutter: stable; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.top-nav> — `structureengineering-com-au`)` (`structureengineering-com-au`) adapts across `@media (max-width: 479px)`, `@media (min-width: 375px)`, `@media (min-width: 769px)`, `@media (min-width: 1200px)` with `cubic-bezier(0.015,0.791,0.757,1.024)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.66,0,0.34,1)` transitions and links `About · Company · Careers · People · Sectors`.
+   - DOM & Selectors: Landmark `<nav class="top-nav font-PPFraktionMono">` (`878x93px`) hosting `Structure Consulting Engineers · Str` navigation (`About · Company · Careers · People · Sectors`), DOM attributes (`data-section-background-color="background-color-black"`, `data-rocket-lazyload="fitvidscompatible"`, `data-lazy-src="https://www.googletag..."`, `data-rocket-lazy-bg-0faf19bb-7e7d-4f63-a479-6061864716a9="excluded"`), and stylesheet rule `html { scrollbar-gutter: stable; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.top-nav> — structureengineering-com-au)** (`structureengineering-com-au`) adapts across `@media (max-width: 479px)`, `@media (min-width: 375px)`, `@media (min-width: 769px)`, `@media (min-width: 1200px)` with `cubic-bezier(0.015,0.791,0.757,1.024)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.66,0,0.34,1)` transitions and links `About · Company · Careers · People · Sectors`.
 2. **Hero Stage & Focal Lead (<section.section> — `A different approach to traditiona`)**:
-   - DOM & Selectors: Landmark `<section class="section section-topbannerhome">` presenting display lead `A different approach to traditional structural en...` and copy excerpt *"Residential Northbridge House II"* over `#f5f5f5` canvas and `#000000` ink.
+   - DOM & Selectors: Landmark `<section class="section section-intro">` presenting display lead `A different approach to traditional structural en...` and copy excerpt *"Residential Northbridge House II"* over `#f5f5f5` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5f5f5` background with `#000000` headline `A different approach to traditional structural en...`.
-3. **Primary Showcase & Content Grid (<section.section-intro> — `Northbridge House II`)**:
-   - DOM & Selectors: Landmark `<section class="section section-intro">` rendering section `Northbridge House II` with copy *"Residential Castlecrag House"*, asset references (`gtm.js`, `www.googletagmanager.com`, `SequelSans-Medium.woff2`, `PPFraktionMono-Regular.woff2`), and grid rule `figure { border: none; padding: 0; display: inline-block; margin: 1em 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section-intro> — `Northbridge House II`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.5rem` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.section-spread> — `Castlecrag House`)**:
-   - DOM & Selectors: Landmark `<section class="section section-spread">` framing `Castlecrag House` and `Marrickville House` (*"Residential Marrickville House"*) with `#ffffff` surface cards, `#ffffff` accents, and `img { pointer-events: none; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section-spread> — `Castlecrag House`)` uses `1.04px`, `0px`, `100%`, `50%` radii, `#ffffff` highlights, and assets (gtm.js, www.googletagmanager.com, SequelSans-Medium.woff2).
+3. **Primary Showcase & Content Grid (<section.section-spread> — `Northbridge House II`)**:
+   - DOM & Selectors: Landmark `<section class="section section-spread">` rendering section `Northbridge House II` with copy *"Residential Castlecrag House"*, asset references (`www.googletagmanager.com`, `SequelSans-Medium.woff2`, `PPFraktionMono-Regular.woff2`, `s.svg`), and grid rule `figure { border: none; padding: 0; display: inline-block; margin: 1em 0; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section-spread> — Northbridge House II)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.5rem` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.section-4> — `Castlecrag House`)**:
+   - DOM & Selectors: Landmark `<section class="section section-spread">` framing `Castlecrag House` and `Marrickville House` (*"Residential Marrickville House"*) with `#ffffff` surface cards, `#444444` accents, and `img { pointer-events: none; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section-4> — Castlecrag House)** uses `1.04px`, `0.2em`, `0.065em`, `0.3em` radii, `#444444` highlights, and assets (www.googletagmanager.com, SequelSans-Medium.woff2, PPFraktionMono-Regular.woff2).
 5. **Colophon & Global Directory Footer (<footer.preloadergone> — `https://structureengineering.com.au/`)**:
-   - DOM & Selectors: Landmark `<footer class="preloadergone">` anchoring `Structure Consulting Engineers ·` footer links (`About · Company · Careers · People · Sectors`), copy *"Through thoughtful design, clear communication and lateral t"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.preloadergone> — `https://structureengineering.com.au/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.5rem` lateral canvas padding with `12px` grid gap and attributes (data-section-background-color="background-color-black", data-rocket-prefetch, data-rocket-preload).
+   - DOM & Selectors: Landmark `<footer class="preloadergone">` anchoring `Structure Consulting Engineers ·` footer links (`About · Company · Careers · People · Sectors`), copy *"Through thoughtful design, clear communication and lateral t"*, and `#c6c6c6` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.preloadergone> — https://structureengineering.com.au/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.5rem` lateral canvas padding with `12px` grid gap and attributes (data-section-background-color="background-color-black", data-rocket-lazyload="fitvidscompatible", data-lazy-src="https://www.googletag...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Residential Northbridge House II"*
@@ -298,18 +296,19 @@ Scaffold `structureengineering-com-au` (`Structure Consulting Engineers · Struc
 - `figure { border: none; padding: 0; display: inline-block; margin: 1em 0; }`
 - `img { pointer-events: none; }`
 - `.rocket-lazyload { opacity: 0; transition: opacity 1s; }`
-- `.rocket-lazyload.lazyloaded { opacity: 1; }`
+- `.media { position: relative; overflow: hidden; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.preload *`**: `transition: none !important` extracted from `structureengineering-com-au` stylesheet.
 - **Selector `.rocket-lazyload`**: `transition: opacity 1s` extracted from `structureengineering-com-au` stylesheet.
 - **Selector `.media-link .media`**: `transition: ease-in-out 0.5s` extracted from `structureengineering-com-au` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.015,0.791,0.757,1.024)`)**: Governs interactive state transitions across `<nav.top-nav>` and `<section.section-intro>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `a:visited`**: `transition: ease-out 0.05s` extracted from `structureengineering-com-au` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.015,0.791,0.757,1.024)`)**: Governs interactive state transitions across `<nav.top-nav>` and `<section.section-spread>`.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9912px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: A different approach to tra... (0%) -> Northbridge House II (9%) -> Section @ 28% (28%) -> Do it once. Do it right. (47%) -> TAHMOOR SPORTS COMPLEX (57%) -> SPIN (75%) -> NORTHBRIDGE HOUSE II (95%) -> BONDI HOUSE II (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.25s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/journal/` (listing, MPA), `/sectors/residential-structural-engineers/` (detail, direct), `/people/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`structureengineering-com-au`)**: Orchestrate `<section.section>` (`A different approach to tradition...`, `81.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.015,0.791,0.757,1.024)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`structureengineering-com-au`)**: Implement `native` progression up to `9912px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`structureengineering-com-au`)**: A different approach to tra... (0%) -> Northbridge House II (9%) -> Section @ 28% (28%) -> Do it once. Do it right. (47%) -> TAHMOOR SPORTS COMPLEX (57%) -> SPIN (75%) -> NORTHBRIDGE HOUSE II (95%) -> BONDI HOUSE II (100%).
+- **Hover Micro-Interaction (`structureengineering-com-au` · `primary_cta`)**: Animate `color, backgroundColor` with `0.25s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`structureengineering-com-au`)**: Scaffold internal routes `/journal/` (listing, MPA), `/sectors/residential-structural-engineers/` (detail, direct), `/people/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `structureengineering-com-au`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: iroom-devinthehood-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "iroom-devinthehood-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 5
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#14181f` ink, `#1f72c7` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f72c7` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: iroom-devinthehood-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **iRoom framework 3 · Get started** (`https://iroom.devinthehood.com/`). iRoom, the flex CSS framework: a twelve columns grid, 30+ components, light and dark themes driven by CSS custom properties, parallax, a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#14181f` ink, `#1f72c7` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f72c7` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#14181f` primary typography and `#1f72c7` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f72c7` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Poppins` for display copy (`The flex one, in a flex world.`) with `Segoe UI` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `2rem`) with `cubic-bezier(0.2,0.7,0.3,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4140px` (`assets/desktop-journey.webp`, `5` keyframes up to `y=3044px` / doc `3944px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `2rem` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `8px`, `50%`, `var(--ir-radius)`, `var(--ir-radius-full)`.
+- **Border Radius Scale**: `8px`, `50%`, `0.5rem`, `999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`).
@@ -60,14 +60,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#14181f` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f7f9` | `var(--ir-surface-2)` in `:root` |
 | **Interactive Accent / Highlight** | `#1f72c7` | `var(--ir-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#8b93a1` | `var(--ir-text-subtle)` in `:root` |
+| **Secondary / Muted Copy** | `#5d6675` | `var(--ir-text-muted)` in `:root` |
 | **Structural Hairline Border** | `#e3e6eb` | `var(--ir-border)` in `:root` |
 | **Variable Token (`--ir-surface-3`)** | `#eceef2` | `var(--ir-surface-3)` in `:root` |
 | **Variable Token (`--ir-border-strong`)** | `#cdd2da` | `var(--ir-border-strong)` in `:root` |
-| **Variable Token (`--ir-text-muted`)** | `#5d6675` | `var(--ir-text-muted)` in `:root` |
+| **Variable Token (`--ir-text`)** | `#14181f` | `var(--ir-text)` in `:root` |
+| **Variable Token (`--ir-text-subtle`)** | `#8b93a1` | `var(--ir-text-subtle)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,10 +100,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 76px`, `line-height: 79.04px`, `font-weight: 700`, `letter-spacing: -2.66px`); rule `,.h1` (`font-size: clamp(2rem,1.55rem + 1.9vw,2....`, `letter-spacing: -0.02em`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 32px`, `line-height: 38.4px`, `font-weight: 600`, `letter-spacing: -0.48px`); rule `,.h2` (`font-size: clamp(1.5rem,1.3rem + .9vw,2rem)`, `letter-spacing: -0.015em`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 76px`, `line-height: 79.04px`, `font-weight: 700`, `letter-spacing: -2.66px`); rule `.h1` (`font-size: clamp(2rem,1.55rem + 1.9vw,2....`, `letter-spacing: -0.02em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 32px`, `line-height: 38.4px`, `font-weight: 600`, `letter-spacing: -0.48px`); rule `.h2` (`font-size: clamp(1.5rem,1.3rem + .9vw,2rem)`, `letter-spacing: -0.015em`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: var(--ir-font-size)`, `line-height: var(--ir-line-height)`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -114,7 +115,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.demo-swatch`**: `transition: scale var(--ir-duration) var(--ir-ease)` extracted from `iroom-devinthehood-com` stylesheet.
 - **Selector `.demo-anchor`**: `transition: opacity var(--ir-duration) var(--ir-ease)` extracted from `iroom-devinthehood-com` stylesheet.
-- **Selector `.demo-copy`**: `transition: opacity var(--ir-duration) var(--ir-ease), color var(--ir-dura...` extracted from `iroom-devinthehood-com` stylesheet.
+- **Selector `.demo-badge`**: `transition: opacity var(--ir-duration) var(--ir-ease)` extracted from `iroom-devinthehood-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.3,1)`)**: Governs interactive state transitions across `<header.navbar>` and `<section.demo-section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.demo-hero>` and `<section.demo-section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.demo-hero> (w=1440px)                         | │
 │ | H1: The flex one, in a flex world.                                 | │
-│ | Substrate: #ffffff | Ink: #14181f | Accent: #1f72c7                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #1f72c7                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.demo-section>) max-w: 1440px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,11 +176,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 1. **Brand Header & Navigation Bar (<header.navbar> — `iroom-devinthehood-com`)**:
    - Landmark `<header class="navbar navbar-sticky">` (`1440x65px`) hosting `iRoom framework 3 · Get started` navigation (`Get started · Components · CSS · JavaScript · Download`), DOM attributes (`data-theme="auto"`, `data-theme-toggle`, `data-tooltip="Dark theme"`, `data-tooltip-position="bottom"`), and stylesheet rule `.demo-brand { font-family: 'Libre Barcode 128 Text', cursive; font-size: 2.75rem; font... }`.
 2. **Hero Stage & Focal Lead (<section.demo-hero> — `The flex one, in a flex world.`)**:
-   - Landmark `<section class="demo-hero parallax">` presenting display lead `The flex one, in a flex world.` and copy excerpt *"A CSS framework built on flexbox, cascade layers and custom prope"* over `#ffffff` canvas and `#14181f` ink.
+   - Landmark `<section class="demo-hero parallax">` presenting display lead `The flex one, in a flex world.` and copy excerpt *"A CSS framework built on flexbox, cascade layers and custom prope"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.demo-section> — `Everything a page needs, nothing i`)**:
-   - Landmark `<section class="demo-section">` rendering section `Everything a page needs, nothing it does not` with copy *"Classes that read like what they do, a grid that bends to every s"*, asset references (`iroom.ico`, `favicon.png`, `iroom.min.css`, `demo.css`), and grid rule `.demo-logo-pending .demo-hero-bar... { visibility: hidden; }`.
+   - Landmark `<section class="demo-section">` rendering section `Everything a page needs, nothing it does not` with copy *"Classes that read like what they do, a grid that bends to every s"*, asset references (`iroom.ico`, `iroom.min.css`, `demo.css`, `home-2400.jpg`), and grid rule `.demo-hero .lead { max-width: 40rem; color: rgb(255 255 255 / .88); text-shadow: 0 1px 12px... }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-subtle> — `A real flex grid`)**:
-   - Landmark `<section class="demo-section bg-subtle">` framing `A real flex grid` and `Cascade layers` (*"Twelve columns, four sizes, true gaps instead of negative margins"*) with `#f6f7f9` surface cards, `#1f72c7` accents, and `.demo-hero .lead { max-width: 40rem; color: rgb(255 255 255 / .88); text-shadow: 0 1px 12px... }`.
+   - Landmark `<section class="demo-section bg-subtle">` framing `A real flex grid` and `Cascade layers` (*"Twelve columns, four sizes, true gaps instead of negative margins"*) with `#f6f7f9` surface cards, `#1f72c7` accents, and `.demo-hero-scroll:hover { color: ffffff; background-color: rgb(255 255 255 / .12); }`.
 5. **Colophon & Global Directory Footer (<footer.demo-footer> — `https://iroom.devinthehood.com/`)**:
    - Landmark `<footer class="demo-footer">` anchoring `iRoom framework 3 · Get started` footer links (`Get started · Components · CSS · JavaScript · Download`), copy *"Reset, tokens, base, layout, components, utilities: an utili"*, and `#e3e6eb` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,11 +205,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `iroom-devinthehood-com` (**iRoom framework 3 · Get started** — `https://iroom.devinthehood.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#14181f` ink, `#1f72c7` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f72c7` accent).
 - **Identity & Domain Context**: iRoom, the flex CSS framework: a twelve columns grid, 30+ components, light and dark themes driven by CSS custom properties, parallax, a...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#14181f`, **Accent / Highlight**: `#1f72c7`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1f72c7`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#14181f` primary typography and `#1f72c7` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f72c7` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Poppins` for display copy (`The flex one, in a flex world.`) with `Segoe UI` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `2rem`) with `cubic-bezier(0.2,0.7,0.3,1)` easing.
 
@@ -238,14 +239,15 @@ Declare and consume these exact custom properties extracted from `iroom-devinthe
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#14181f` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f7f9` — grounded in `var(--ir-surface-2)` in `:root`
 - **Interactive Accent / Highlight**: `#1f72c7` — grounded in `var(--ir-primary)` in `:root`
-- **Secondary / Muted Copy**: `#8b93a1` — grounded in `var(--ir-text-subtle)` in `:root`
+- **Secondary / Muted Copy**: `#5d6675` — grounded in `var(--ir-text-muted)` in `:root`
 - **Structural Hairline Border**: `#e3e6eb` — grounded in `var(--ir-border)` in `:root`
 - **Variable Token (`--ir-surface-3`)**: `#eceef2` — grounded in `var(--ir-surface-3)` in `:root`
 - **Variable Token (`--ir-border-strong`)**: `#cdd2da` — grounded in `var(--ir-border-strong)` in `:root`
-- **Variable Token (`--ir-text-muted`)**: `#5d6675` — grounded in `var(--ir-text-muted)` in `:root`
+- **Variable Token (`--ir-text`)**: `#14181f` — grounded in `var(--ir-text)` in `:root`
+- **Variable Token (`--ir-text-subtle`)**: `#8b93a1` — grounded in `var(--ir-text-subtle)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×4140px` (multi-frame vertical journey filmstrip (4140px), `1440px` standard desktop width).
@@ -255,34 +257,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding
 - **Media Queries**: `@media (max-width: 992px)`, `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion: no-preference)`, `@media (min-width: 601px)`
-- **Corner Radii**: `8px`, `50%`, `var(--ir-radius)`, `var(--ir-radius-full)`
+- **Corner Radii**: `8px`, `50%`, `0.5rem`, `999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Poppins`
 - **Body Font Stack**: `Segoe UI`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 76px`, `line-height: 79.04px`, `font-weight: 700`, `letter-spacing: -2.66px`); rule `,.h1` (`font-size: clamp(2rem,1.55rem + 1.9vw,2....`, `letter-spacing: -0.02em`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 32px`, `line-height: 38.4px`, `font-weight: 600`, `letter-spacing: -0.48px`); rule `,.h2` (`font-size: clamp(1.5rem,1.3rem + .9vw,2rem)`, `letter-spacing: -0.015em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 76px`, `line-height: 79.04px`, `font-weight: 700`, `letter-spacing: -2.66px`); rule `.h1` (`font-size: clamp(2rem,1.55rem + 1.9vw,2....`, `letter-spacing: -0.02em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 32px`, `line-height: 38.4px`, `font-weight: 600`, `letter-spacing: -0.48px`); rule `.h2` (`font-size: clamp(1.5rem,1.3rem + .9vw,2rem)`, `letter-spacing: -0.015em`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: var(--ir-font-size)`, `line-height: var(--ir-line-height)`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `iroom-devinthehood-com` (`iRoom framework 3 · Get started`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.navbar> — `iroom-devinthehood-com`)**:
    - DOM & Selectors: Landmark `<header class="navbar navbar-sticky">` (`1440x65px`) hosting `iRoom framework 3 · Get started` navigation (`Get started · Components · CSS · JavaScript · Download`), DOM attributes (`data-theme="auto"`, `data-theme-toggle`, `data-tooltip="Dark theme"`, `data-tooltip-position="bottom"`), and stylesheet rule `.demo-brand { font-family: 'Libre Barcode 128 Text', cursive; font-size: 2.75rem; font... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.navbar> — `iroom-devinthehood-com`)` (`iroom-devinthehood-com`) adapts across `@media (max-width: 992px)`, `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion: no-preference)`, `@media (min-width: 601px)` with `cubic-bezier(0.2,0.7,0.3,1)` transitions and links `Get started · Components · CSS · JavaScript · Download`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.navbar> — iroom-devinthehood-com)** (`iroom-devinthehood-com`) adapts across `@media (max-width: 992px)`, `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion: no-preference)`, `@media (min-width: 601px)` with `cubic-bezier(0.2,0.7,0.3,1)` transitions and links `Get started · Components · CSS · JavaScript · Download`.
 2. **Hero Stage & Focal Lead (<section.demo-hero> — `The flex one, in a flex world.`)**:
-   - DOM & Selectors: Landmark `<section class="demo-hero parallax">` presenting display lead `The flex one, in a flex world.` and copy excerpt *"A CSS framework built on flexbox, cascade layers and custom prope"* over `#ffffff` canvas and `#14181f` ink.
-   - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#14181f` headline `The flex one, in a flex world.`.
+   - DOM & Selectors: Landmark `<section class="demo-hero parallax">` presenting display lead `The flex one, in a flex world.` and copy excerpt *"A CSS framework built on flexbox, cascade layers and custom prope"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `The flex one, in a flex world.`.
 3. **Primary Showcase & Content Grid (<section.demo-section> — `Everything a page needs, nothing i`)**:
-   - DOM & Selectors: Landmark `<section class="demo-section">` rendering section `Everything a page needs, nothing it does not` with copy *"Classes that read like what they do, a grid that bends to every s"*, asset references (`iroom.ico`, `favicon.png`, `iroom.min.css`, `demo.css`), and grid rule `.demo-logo-pending .demo-hero-bar... { visibility: hidden; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.demo-section> — `Everything a page needs, nothing i`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="demo-section">` rendering section `Everything a page needs, nothing it does not` with copy *"Classes that read like what they do, a grid that bends to every s"*, asset references (`iroom.ico`, `iroom.min.css`, `demo.css`, `home-2400.jpg`), and grid rule `.demo-hero .lead { max-width: 40rem; color: rgb(255 255 255 / .88); text-shadow: 0 1px 12px... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.demo-section> — Everything a page needs, nothing i)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.bg-subtle> — `A real flex grid`)**:
-   - DOM & Selectors: Landmark `<section class="demo-section bg-subtle">` framing `A real flex grid` and `Cascade layers` (*"Twelve columns, four sizes, true gaps instead of negative margins"*) with `#f6f7f9` surface cards, `#1f72c7` accents, and `.demo-hero .lead { max-width: 40rem; color: rgb(255 255 255 / .88); text-shadow: 0 1px 12px... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.bg-subtle> — `A real flex grid`)` uses `8px`, `50%`, `var(--ir-radius)`, `var(--ir-radius-full)` radii, `#1f72c7` highlights, and assets (iroom.ico, favicon.png, iroom.min.css).
+   - DOM & Selectors: Landmark `<section class="demo-section bg-subtle">` framing `A real flex grid` and `Cascade layers` (*"Twelve columns, four sizes, true gaps instead of negative margins"*) with `#f6f7f9` surface cards, `#1f72c7` accents, and `.demo-hero-scroll:hover { color: ffffff; background-color: rgb(255 255 255 / .12); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-subtle> — A real flex grid)** uses `8px`, `50%`, `0.5rem`, `999px` radii, `#1f72c7` highlights, and assets (iroom.ico, iroom.min.css, demo.css).
 5. **Colophon & Global Directory Footer (<footer.demo-footer> — `https://iroom.devinthehood.com/`)**:
    - DOM & Selectors: Landmark `<footer class="demo-footer">` anchoring `iRoom framework 3 · Get started` footer links (`Get started · Components · CSS · JavaScript · Download`), copy *"Reset, tokens, base, layout, components, utilities: an utili"*, and `#e3e6eb` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.demo-footer> — `https://iroom.devinthehood.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2rem` lateral canvas padding with `16px` grid gap and attributes (data-theme="auto", data-theme-toggle, data-tooltip="Dark theme").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.demo-footer> — https://iroom.devinthehood.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2rem` lateral canvas padding with `16px` grid gap and attributes (data-theme="auto", data-theme-toggle, data-tooltip="Dark theme").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A CSS framework built on flexbox, cascade layers and custom properties: a twelve c..."*
@@ -294,21 +296,22 @@ Scaffold `iroom-devinthehood-com` (`iRoom framework 3 · Get started`) with thes
 - **Primary Easing Functions**: `cubic-bezier(0.2,0.7,0.3,1)`
 - **Extracted Stylesheet Rules (`iroom-devinthehood-com`)**:
 - `.demo-brand { font-family: 'Libre Barcode 128 Text', cursive; font-size: 2.75rem; font... }`
-- `.demo-logo-pending .demo-hero-bar... { visibility: hidden; }`
 - `.demo-hero .lead { max-width: 40rem; color: rgb(255 255 255 / .88); text-shadow: 0 1px 12px... }`
-- `.demo-hero .display { text-shadow: 0 2px 30px rgb(9 13 36 / .6); }`
 - `.demo-hero-scroll:hover { color: ffffff; background-color: rgb(255 255 255 / .12); }`
+- `.demo-parallax .lead { max-width: 28rem; color: rgb(255 255 255 / .85); }`
+- `.demo-icon svg { width: 1.25rem; height: 1.25rem; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.demo-swatch`**: `transition: scale var(--ir-duration) var(--ir-ease)` extracted from `iroom-devinthehood-com` stylesheet.
 - **Selector `.demo-anchor`**: `transition: opacity var(--ir-duration) var(--ir-ease)` extracted from `iroom-devinthehood-com` stylesheet.
-- **Selector `.demo-copy`**: `transition: opacity var(--ir-duration) var(--ir-ease), color var(--ir-dura...` extracted from `iroom-devinthehood-com` stylesheet.
+- **Selector `.demo-badge`**: `transition: opacity var(--ir-duration) var(--ir-ease)` extracted from `iroom-devinthehood-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.3,1)`)**: Governs interactive state transitions across `<header.navbar>` and `<section.demo-section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.demo-hero>` and `<section.demo-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `3944px` across 5 distinct viewport chapters.
-- **Vertical Chapter Sequence**: The flex one, in a flex world. (0%) -> Everything a page needs, no... (28%) -> One variable, a whole new look (56%) -> Download (84%) -> Build from the sources opti... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.18s, 0.18s, 0.18s, 0.18s cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/index.html` (other, MPA), `/components.html` (other, direct), `/css.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`iroom-devinthehood-com`)**: Orchestrate `<section.demo-hero>` (`The flex one, in a flex world.`, `76.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,0.7,0.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`iroom-devinthehood-com`)**: Implement `native` progression up to `3944px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`iroom-devinthehood-com`)**: The flex one, in a flex world. (0%) -> Everything a page needs, no... (28%) -> One variable, a whole new look (56%) -> Download (84%) -> Build from the sources opti... (100%).
+- **Hover Micro-Interaction (`iroom-devinthehood-com` · `primary_cta`)**: Animate `backgroundColor` with `0.18s, 0.18s, 0.18s, 0.18s cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`iroom-devinthehood-com`)**: Scaffold internal routes `/index.html` (other, MPA), `/components.html` (other, direct), `/css.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `iroom-devinthehood-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vc-prty-jp"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "vc-prty-jp"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **PARTY STARTUP STUDIO FUND** (`https://vc.prty.jp/`). 起業家とともに「未来の体験」をつくる創業・シード特化型VC
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#202020`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#202020` accents.
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `0px` lateral canvas padding with `11px` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `2px`, `4px`, `200px`.
+- **Border Radius Scale**: `9999px`, `2px`, `4px`, `200px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 11px`).
@@ -60,8 +60,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#000000` | `.text-black { color: black }` (`#000000`) |
-| **Elevated Surface / Card Substrate** | `#f1f1f1` | `:focus { background-color: #f1f1f1 }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#202020` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#737373` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#e5e5e5` | `var(--border)` in `:root` |
@@ -101,10 +101,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `12px`, `18px`, `1em`, `80%`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `12px`, `18px`, `1em`, `80%`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -114,9 +114,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `vc-prty-jp` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `vc-prty-jp` stylesheet.
-- **Selector `opacity\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `vc-prty-jp` stylesheet.
+- **Selector `body:after`**: `transition: opacity` extracted from `vc-prty-jp` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.left-0>` and `<section.h-dvh>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -171,13 +169,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.left-0> — `vc-prty-jp`)**:
-   - Landmark `<nav class="left-0 right-0">` (`710x56px`) hosting `PARTY STARTUP STUDIO FUND` navigation (`FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r184"`, `data-section="hero"`, `data-capture-hide`), and stylesheet rule `nter_fe8b9d92-module__LINzvG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Landmark `<nav class="left-0 right-0">` (`710x56px`) hosting `PARTY STARTUP STUDIO FUND` navigation (`FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`), DOM attributes (`data-section="hero"`, `data-capture-hide`, `data-section="mission"`, `data-mission-line-1="true"`), and stylesheet rule `.inter_fe8b9d92-module__LINzvG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.absolute> — `PARTY STARTUP STUDIO FUND`)**:
    - Landmark `<section class="absolute">` presenting display lead `PARTY STARTUP STUDIO FUND` and copy excerpt *"©PARTY STARTUP STUDIO FUND"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.h-dvh> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="h-dvh snap-start">` rendering section `Featured Work & Interactive Showcase` with copy *"( PRIVACY POLICY )"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `02utwymhem5xp.css`, `0hkdb982chs.y.js`, `090~fvud_dp_4.js`), and grid rule `inter_fe8b9d92-module__LINzvG__va... { --font-inter:"Inter", "Inter Fallback" }`.
+   - Landmark `<section class="h-dvh snap-start">` rendering section `Featured Work & Interactive Showcase` with copy *"( PRIVACY POLICY )"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `02utwymhem5xp.css`, `kbv3mfz.css`, `group-41.svg`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.h-lvh> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="h-lvh">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"PORTFOLIO SEE MORE"*) with `#f1f1f1` surface cards, `#202020` accents, and `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="h-lvh">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"PORTFOLIO SEE MORE"*) with `#f2f2f2` surface cards, `#202020` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.border-black> — `https://vc.prty.jp/`)**:
    - Landmark `<footer class="border-black relative">` anchoring `PARTY STARTUP STUDIO FUND` footer links (`FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`), copy *"Technical Architecture & Narrative"*, and `#e5e5e5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -227,8 +225,8 @@ Declare and consume these exact custom properties extracted from `vc-prty-jp` in
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#000000` — grounded in `.text-black { color: black }` (`#000000`)
-- **Elevated Surface / Card Substrate**: `#f1f1f1` — grounded in `:focus { background-color: #f1f1f1 }`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#202020` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#737373` — grounded in `var(--muted-foreground)` in `:root`
 - **Structural Hairline Border**: `#e5e5e5` — grounded in `var(--border)` in `:root`
@@ -246,34 +244,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 11px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `0px` horizontal padding
 - **Media Queries**: `@media (min-width:768px)`, `@media (min-width:48rem)`
-- **Corner Radii**: `3.35544e+07px`, `2px`, `4px`, `200px`
+- **Corner Radii**: `9999px`, `2px`, `4px`, `200px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: observed font-size ladder: `16px`, `12px`, `18px`, `1em`, `80%`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: observed font-size ladder: `16px`, `12px`, `18px`, `1em`, `80%`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `vc-prty-jp` (`PARTY STARTUP STUDIO FUND`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.left-0> — `vc-prty-jp`)**:
-   - DOM & Selectors: Landmark `<nav class="left-0 right-0">` (`710x56px`) hosting `PARTY STARTUP STUDIO FUND` navigation (`FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r184"`, `data-section="hero"`, `data-capture-hide`), and stylesheet rule `nter_fe8b9d92-module__LINzvG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.left-0> — `vc-prty-jp`)` (`vc-prty-jp`) adapts across `@media (min-width:768px)`, `@media (min-width:48rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`.
+   - DOM & Selectors: Landmark `<nav class="left-0 right-0">` (`710x56px`) hosting `PARTY STARTUP STUDIO FUND` navigation (`FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`), DOM attributes (`data-section="hero"`, `data-capture-hide`, `data-section="mission"`, `data-mission-line-1="true"`), and stylesheet rule `.inter_fe8b9d92-module__LINzvG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.left-0> — vc-prty-jp)** (`vc-prty-jp`) adapts across `@media (min-width:768px)`, `@media (min-width:48rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`.
 2. **Hero Stage & Focal Lead (<section.absolute> — `PARTY STARTUP STUDIO FUND`)**:
    - DOM & Selectors: Landmark `<section class="absolute">` presenting display lead `PARTY STARTUP STUDIO FUND` and copy excerpt *"©PARTY STARTUP STUDIO FUND"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `PARTY STARTUP STUDIO FUND`.
 3. **Primary Showcase & Content Grid (<section.h-dvh> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<section class="h-dvh snap-start">` rendering section `Featured Work & Interactive Showcase` with copy *"( PRIVACY POLICY )"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `02utwymhem5xp.css`, `0hkdb982chs.y.js`, `090~fvud_dp_4.js`), and grid rule `inter_fe8b9d92-module__LINzvG__va... { --font-inter:"Inter", "Inter Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.h-dvh> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 11px`) on desktop and Single-column vertical stack at `390px` viewport width with `0px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="h-dvh snap-start">` rendering section `Featured Work & Interactive Showcase` with copy *"( PRIVACY POLICY )"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `02utwymhem5xp.css`, `kbv3mfz.css`, `group-41.svg`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.h-dvh> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 11px`) on desktop and Single-column vertical stack at `390px` viewport width with `0px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.h-lvh> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="h-lvh">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"PORTFOLIO SEE MORE"*) with `#f1f1f1` surface cards, `#202020` accents, and `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.h-lvh> — `Technical Architecture & Narrative`)` uses `3.35544e+07px`, `2px`, `4px`, `200px` radii, `#202020` highlights, and assets (83afe278b6a6bb3c-s.p.0q-301v4kxxn..., 02utwymhem5xp.css, 0hkdb982chs.y.js).
+   - DOM & Selectors: Landmark `<section class="h-lvh">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"PORTFOLIO SEE MORE"*) with `#f2f2f2` surface cards, `#202020` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.h-lvh> — Technical Architecture & Narrative)** uses `9999px`, `2px`, `4px`, `200px` radii, `#202020` highlights, and assets (83afe278b6a6bb3c-s.p.0q-301v4kxxn..., 02utwymhem5xp.css, kbv3mfz.css).
 5. **Colophon & Global Directory Footer (<footer.border-black> — `https://vc.prty.jp/`)**:
    - DOM & Selectors: Landmark `<footer class="border-black relative">` anchoring `PARTY STARTUP STUDIO FUND` footer links (`FUND · PORTFOLIO · COMPANY · CAREERS · CONTACT`), copy *"Technical Architecture & Narrative"*, and `#e5e5e5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.border-black> — `https://vc.prty.jp/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0px` lateral canvas padding with `11px` grid gap and attributes (data-precedence="next", data-engine="three.js r184", data-section="hero").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.border-black> — https://vc.prty.jp/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0px` lateral canvas padding with `11px` grid gap and attributes (data-section="hero", data-capture-hide, data-section="mission").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"©PARTY STARTUP STUDIO FUND"*
@@ -283,20 +281,20 @@ Scaffold `vc-prty-jp` (`PARTY STARTUP STUDIO FUND`) with these exact structural 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`vc-prty-jp`)**:
-- `nter_fe8b9d92-module__LINzvG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`
-- `inter_fe8b9d92-module__LINzvG__va... { --font-inter:"Inter", "Inter Fallback" }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
+- `.inter_fe8b9d92-module__LINzvG__c... { font-family:Inter,Inter Fallback;font-style:normal }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `vc-prty-jp` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `vc-prty-jp` stylesheet.
-- **Selector `opacity\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `vc-prty-jp` stylesheet.
+- **Selector `body:after`**: `transition: opacity` extracted from `vc-prty-jp` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.left-0>` and `<section.h-dvh>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Viewport (0%).
+- **Dynamic Hero Entry Choreography (`vc-prty-jp`)**: Orchestrate `<section.absolute>` (`PARTY STARTUP STUDIO FUND`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`vc-prty-jp`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`vc-prty-jp`)**: Viewport (0%).
+- **Hover & State Micro-Physics (`vc-prty-jp`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.absolute>` and `<section.h-dvh>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `vc-prty-jp`.

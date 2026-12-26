@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: explorajourneys-com_int-en-explora-journal"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://explorajourneys.com/int/en/explora-journal"
 final_url: "https://explorajourneys.com/int/en/explora-journal"
 status: analyzed

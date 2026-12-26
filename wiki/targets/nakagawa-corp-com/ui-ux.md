@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: nakagawa-corp-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `nakagawa-corp-com` (**久留米・うきはで注文住宅を建てるなら株式会社ナカガワ（ナカガワホーム）**)
 - **Production URL**: [https://nakagawa-corp.com/](https://nakagawa-corp.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#202020` ink, `#185abc` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e24a4a` accent)
 - **Summary**: 【1963年創業、久留米・うきはで60年以上】株式会社ナカガワ(本社:福岡県久留米市)は、真っ白な図面から一邸ずつ設計する完全自由設計の工務店です。注文住宅・分譲住宅・土地探しまで、暮らしに合わせてご提案します。
 - **Total Clean CSS Variables Extracted**: `131` (curated live-grounded set below)
 
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Shuei KakuGo Gin M`
 - **Body Font Stack**: `Shuei KakuGo Gin M`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 14.1667px`, `line-height: 19.8333px`, `font-weight: 700`, `letter-spacing: 1.13333px`); CSS variables `--font-en-display: "Cardo", serif`, `--display-lg: 160`, `--display-md: 120`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 30px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--font-en-display: "Cardo", serif`, `--display-lg: 160`, `--display-md: 120`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 30px`, `line-height: 48px`, `font-weight: 400`, `letter-spacing: 4.5px`)
 - **Body Copy**: live computed `body` (`font-size: 14.1667px`, `line-height: 28.3333px`, `font-weight: 400`, `letter-spacing: 1.13333px`); rule `body` (`line-height: 1`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 14.1667px`, `line-height: 28.3333px`, `font-weight: 400`, `letter-spacing: 1.13333px`); rule `small` (`font-size: max(12px, 0.875rem)`)
@@ -35,11 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#202020` | live computed `a` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f7f7f4` | `var(--leap-project-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#185abc` | `.rc-2fa-submit-button-holder bu... { background-color: #185abc }` |
-| **Secondary / Muted Copy** | `#ad8a72` | `var(--clr-secondary-default)` in `:root` |
-| **Structural Hairline Border** | `#cccccc` | `hr { border-top: #cccccc }` |
+| **Interactive Accent / Highlight** | `#e24a4a` | `.rc-button-red { background: #e24a4a }` |
+| **Secondary / Muted Copy** | `#757575` | `var(--clr-text-secondary)` in `:root` |
+| **Structural Hairline Border** | `#999999` | `.post-edit-link { border: #999999 }` |
 | **Variable Token (`--leap-project-main`)** | `#0073aa` | `var(--leap-project-main)` in `:root` |
 | **Variable Token (`--leap-project-text-primary`)** | `#404044` | `var(--leap-project-text-primary)` in `:root` |
 | **Variable Token (`--leap-project-mono-01`)** | `#f2f2f2` | `var(--leap-project-mono-01)` in `:root` |
@@ -73,10 +73,10 @@ http_status: 200
 1. **Brand Header & Navigation Bar (<header.header> — `nakagawa-corp-com`)**:
    - Landmark `<header class="header header-main">` (`1425x80px`) hosting `久留米・うきはで注文住宅を建てるなら株式会社ナカガワ（ナカガワホーム）` navigation (`ナカガワホームの家づくり · 私たちについて · 快適な住まいづくり · 徹底したこだわり · 家づくりの流れ・アフターサポート`), DOM attributes (`data-js-parallax`, `data-speed="-0.08"`, `data-speed="0.05"`, `data-speed="-0.12"`), and stylesheet rule `.leap_table thead th { background-color: var(--leap-project-main); color: var(--leap-project-wh); }`.
 2. **Hero Stage & Focal Lead (<section.home-intro> — `あなたは出会う。 思い描く、その先の暮らしに。`)**:
-   - Landmark `<section class="home-intro">` presenting display lead `あなたは出会う。 思い描く、その先の暮らしに。` and copy excerpt *"あなたは出会う。 思い描く、その先の暮らしに。"* over `#ffffff` canvas and `#202020` ink.
+   - Landmark `<section class="home-intro">` presenting display lead `あなたは出会う。 思い描く、その先の暮らしに。` and copy excerpt *"あなたは出会う。 思い描く、その先の暮らしに。"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home-works> — `「応える」だけでなく、 「提案する」。`)**:
-   - Landmark `<section class="home-works">` rendering section `「応える」だけでなく、 「提案する」。` with copy *"福岡・佐賀・大分で60年以上。 まだ言葉になっていない理想まで、形にする工務店。"*, asset references (`gtm.js`, `embed`, `front.css`, `style.css`), and grid rule `.box--ttl { font-size: var(--font-size-heading6); font-family: var(--font-jp-heading); }`.
+   - Landmark `<section class="home-works">` rendering section `「応える」だけでなく、 「提案する」。` with copy *"福岡・佐賀・大分で60年以上。 まだ言葉になっていない理想まで、形にする工務店。"*, asset references (`embed`, `front.css`, `style.css`, `style-c.css`), and grid rule `.box--ttl { margin-bottom: 0.5rem; text-align: center; color: var(--leap-project-mai... }`.
 4. **Interactive Detail & Feature Matrix (<section.home-event> — `提案のための、余白を残す。`)**:
-   - Landmark `<section class="home-event section_pdg-md-top">` framing `提案のための、余白を残す。` and `いつも、真っ白な図面から。` (*"ご要望にお応えするだけでは、本当に心地よい住まいにはなりません。 ご家族の想いに、プロである私たちの提案を重ねていく。その先に、想"*) with `#f7f7f4` surface cards, `#185abc` accents, and `.leap_box.leap_box-01 { padding: 1rem 1.5rem; }`.
+   - Landmark `<section class="home-event section_pdg-md-top">` framing `提案のための、余白を残す。` and `いつも、真っ白な図面から。` (*"ご要望にお応えするだけでは、本当に心地よい住まいにはなりません。 ご家族の想いに、プロである私たちの提案を重ねていく。その先に、想"*) with `#f7f7f4` surface cards, `#e24a4a` accents, and `.box--txt { padding: 1.5rem 2.5rem; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://nakagawa-corp.com/`)**:
-   - Landmark `<footer class="footer">` anchoring `久留米・うきはで注文住宅を建てるなら株式会社ナカガワ（ナカガワホ` footer links (`ナカガワホームの家づくり · 私たちについて · 快適な住まいづくり · 徹底したこだわり · 家づくりの流れ・アフターサポート`), copy *"ご要望として語られるのは、理想のほんの一部。 言葉の奥にある暮らし方まで読み解き、ご提案します。"*, and `#cccccc` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `久留米・うきはで注文住宅を建てるなら株式会社ナカガワ（ナカガワホ` footer links (`ナカガワホームの家づくり · 私たちについて · 快適な住まいづくり · 徹底したこだわり · 家づくりの流れ・アフターサポート`), copy *"ご要望として語られるのは、理想のほんの一部。 言葉の奥にある暮らし方まで読み解き、ご提案します。"*, and `#999999` structural dividers.

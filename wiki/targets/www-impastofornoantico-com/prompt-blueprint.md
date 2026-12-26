@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-impastofornoantico-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-impastofornoantico-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `#312426` ink, `#0082f3` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `#000000` ink, `#0082f3` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-impastofornoantico-com
@@ -30,11 +30,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Handcrafted Bread with Soul - Impasto** (`https://www.impastofornoantico.com/`). Discover Impasto’s soulful, handcrafted bread - Rye, Focaccia, Sourdough. Experience the rhythm of baking with care. Order or contact us...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `#312426` ink, `#0082f3` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efefe7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#312426` primary typography and `#0082f3` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `aaux-next` for display copy (`FOCACCIA`) with `ff-scala`.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efefe7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `aaux-next` for display copy (`Handcrafted Bread with Soul - Impast`) with `ff-scala`.
   - **Calibrated Spatial Grid & Motion**: Combines `80em` container bounds (`gap: var(--space--2)`, padding `9px`) with `cubic-bezier(.625,.05,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10468px` / doc `11368px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `80em` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `9px` lateral canvas padding with `var(--space--2)` grid gap.
-- **Border Radius Scale**: `3px`, `100%`, `50%`, `var(--radius--small)`.
+- **Border Radius Scale**: `3px`, `100%`, `50%`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: var(--space--2)`).
@@ -60,10 +60,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#efefe7` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#312426` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#d9cec3` | live computed `p` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#312426` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -96,10 +96,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--h1--margin-bottom: var(--space--3)`, `--h1--font-family: var(--all-headings--heading-font-family)`, `--h1--font-size: var(--size--5rem)`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 168px`, `line-height: 168px`, `font-weight: 400`, `letter-spacing: -5.03999px`); CSS variables `--h2--margin-bottom: var(--space--3)`, `--h2--font-family: var(--all-headings--heading-font-family)`, `--h2--font-size: var(--size--4rem)`.
-- **Body Copy**: live computed `body` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--text-main--letter-spacing: var(--letter-spacing--0em)`, `--h1--letter-spacing: var(--all-headings--heading-letter-spacing)`, `--h2--letter-spacing: var(--all-headings--heading-letter-spacing)`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 168px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--h1--margin-bottom: var(--space--3)`, `--h1--font-family: var(--all-headings--heading-font-family)`, `--h1--font-size: var(--size--5rem)`; rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 168px`, `line-height: 168px`, `font-weight: 400`, `letter-spacing: -5.03999px`); CSS variables `--h2--margin-bottom: var(--space--3)`, `--h2--font-family: var(--all-headings--heading-font-family)`, `--h2--font-size: var(--size--4rem)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--text-main--letter-spacing: var(--letter-spacing--0em)`, `--h1--letter-spacing: var(--all-headings--heading-letter-spacing)`, `--h2--letter-spacing: var(--all-headings--heading-letter-spacing)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.49,.78,.46,1.34)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-impastofornoantico-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-impastofornoantico-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-impastofornoantico-com` stylesheet.
+- **Selector `.btn_main_wrap`**: `transition: border-color .2s,color .2s,background-color .2s` extracted from `www-impastofornoantico-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.625,.05,0,1)`)**: Governs interactive state transitions across `<nav.navigation>` and `<section.scaling-element-video>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11368px`, deepest scrollY reached `10468px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -131,15 +131,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 │ [ <nav.navigation> (1440x900px)       | Home · About · Products · St ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.scaling-element-header> (w=1440px)            | │
-│ | H1: FOCACCIA                                                       | │
-│ | Substrate: #efefe7 | Ink: #312426 | Accent: #0082f3                | │
+│ | H1: Handcrafted Bread with Soul - Impasto                          | │
+│ | Substrate: #efefe7 | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.scaling-element-v) max-w: 80em             | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | CIABATTA                     |  | SOURDOUGH                    | | │
+│ | | Featured Work & Interactive  |  | Technical Architecture & Nar | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.scaling-element-v) — Our ongoing pursuit o | │
+│ | DETAIL MODULE (<section.scaling-element-v) — Global Directory & Co | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer_compo) | https://www.impastofornoantico.com/  │
 └────────────────────────────────────────────────────────────────────────┘
@@ -153,13 +153,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 │ [ HEADER BAR (<nav.navigation>        ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<section.scaling-element) — 390px Vertical Lead        | │
-│ | H1: FOCACCIA                                                       | │
+│ | H1: Handcrafted Bread with Soul - Impasto                          | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.scaling-eleme) — 1-Col Stack              | │
-│ | [ Item 1: CIABATTA                                               ] | │
-│ | [ Item 2: SOURDOUGH                                              ] | │
+│ | [ Item 1: Featured Work & Interactive Showcase                   ] | │
+│ | [ Item 2: Technical Architecture & Narrative                     ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.scaling-element) — 1-Col (Our ongoing pursui) │
+│ | DETAIL STACK (<section.scaling-element) — 1-Col (Global Directory &) │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer_compo) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -168,12 +168,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.navigation> — `www-impastofornoantico-com`)**:
    - Landmark `<nav class="navigation">` (`1440x900px`) hosting `Handcrafted Bread with Soul - Impast` navigation (`Home · About · Products · Stockists · Wholesale`), DOM attributes (`data-wf-domain="www.impastofornoantic..."`, `data-wf-page="6774ded4742b832f88f9825e"`, `data-wf-site="6774ded4742b832f88f98269"`, `data-navigation-status="not-active"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-2. **Hero Stage & Focal Lead (<section.scaling-element-header> — `FOCACCIA`)**:
-   - Landmark `<section class="scaling-element-header">` presenting display lead `FOCACCIA` and copy excerpt *"For generations, the Villani family has followed a time-honored m"* over `#efefe7` canvas and `#312426` ink.
-3. **Primary Showcase & Content Grid (<section.scaling-element-video> — `CIABATTA`)**:
-   - Landmark `<section class="scaling-element-video">` rendering section `CIABATTA` with copy *"It’s a method rooted in patience, respect for ingredients, and a "*, asset references (`cdn.prod.website-files.com`, `impasto-tag.webflow.shared.02cb07...`, `recaptcha__en.js`, `gvw6vxl.js`), and grid rule `summary { display:block }`.
-4. **Interactive Detail & Feature Matrix (<section.scaling-element-video:nth(2)> — `SOURDOUGH`)**:
-   - Landmark `<section class="scaling-element-video">` framing `SOURDOUGH` and `Our ongoing pursuit of quality ensures that our ` (*"Our ongoing pursuit of quality ensures that our bread evolves wit"*) with `#ffff00` surface cards, `#0082f3` accents, and `video { vertical-align:baseline;display:inline-block }`.
+2. **Hero Stage & Focal Lead (<section.scaling-element-header> — `Handcrafted Bread with Soul - Impa`)**:
+   - Landmark `<section class="scaling-element-header">` presenting display lead `Handcrafted Bread with Soul - Impasto` and copy excerpt *"For generations, the Villani family has followed a time-honored m"* over `#efefe7` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.scaling-element-video> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="scaling-element-video">` rendering section `Featured Work & Interactive Showcase` with copy *"It’s a method rooted in patience, respect for ingredients, and a "*, asset references (`cdn.prod.website-files.com`, `impasto-tag.webflow.shared.02cb07...`, `6848dad93cca42ac945aa969_Frame%20...`, `6848daefba7e45df6eae5234_Frame%20...`), and grid rule `dfn { font-style:italic }`.
+4. **Interactive Detail & Feature Matrix (<section.scaling-element-video:nth(2)> — `Technical Architecture & Narrative`)**:
+   - Landmark `<section class="scaling-element-video">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Our ongoing pursuit of quality ensures that our bread evolves wit"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer_component> — `https://www.impastofornoantico.com/`)**:
    - Landmark `<footer class="footer_component">` anchoring `Handcrafted Bread with Soul - Im` footer links (`Home · About · Products · Stockists · Wholesale`), copy *"Today, a new approach is taking shape — one that still value"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -201,12 +201,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-impastofornoantico-com` (**Handcrafted Bread with Soul - Impasto** — `https://www.impastofornoantico.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `#312426` ink, `#0082f3` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#efefe7` canvas, `#000000` ink, `#0082f3` accent).
 - **Identity & Domain Context**: Discover Impasto’s soulful, handcrafted bread - Rye, Focaccia, Sourdough. Experience the rhythm of baking with care. Order or contact us...
-- **Primary Substrate**: `#efefe7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#312426`, **Accent / Highlight**: `#0082f3`.
+- **Primary Substrate**: `#efefe7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efefe7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#312426` primary typography and `#0082f3` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `aaux-next` for display copy (`FOCACCIA`) with `ff-scala`.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efefe7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `aaux-next` for display copy (`Handcrafted Bread with Soul - Impast`) with `ff-scala`.
   - **Calibrated Spatial Grid & Motion**: Combines `80em` container bounds (`gap: var(--space--2)`, padding `9px`) with `cubic-bezier(.625,.05,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
@@ -235,10 +235,10 @@ Declare and consume these exact custom properties extracted from `www-impastofor
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#efefe7` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#312426` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffff00` — grounded in `mark { background: #ffff00 }`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
-- **Secondary / Muted Copy**: `#d9cec3` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffdede` — grounded in `.w-form-fail { background-color: #ffdede }`
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#312426` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -249,34 +249,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: var(--space--2)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `9px` horizontal padding
 - **Media Queries**: `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)`
-- **Corner Radii**: `3px`, `100%`, `50%`, `var(--radius--small)`
+- **Corner Radii**: `3px`, `100%`, `50%`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `aaux-next`
 - **Body Font Stack**: `ff-scala`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: CSS variables `--h1--margin-bottom: var(--space--3)`, `--h1--font-family: var(--all-headings--heading-font-family)`, `--h1--font-size: var(--size--5rem)`
-- **H2 Section Rule**: live computed `h2` (`font-size: 168px`, `line-height: 168px`, `font-weight: 400`, `letter-spacing: -5.03999px`); CSS variables `--h2--margin-bottom: var(--space--3)`, `--h2--font-family: var(--all-headings--heading-font-family)`, `--h2--font-size: var(--size--4rem)`
-- **Body Copy Rule**: live computed `body` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--text-main--letter-spacing: var(--letter-spacing--0em)`, `--h1--letter-spacing: var(--all-headings--heading-letter-spacing)`, `--h2--letter-spacing: var(--all-headings--heading-letter-spacing)`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 168px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--h1--margin-bottom: var(--space--3)`, `--h1--font-family: var(--all-headings--heading-font-family)`, `--h1--font-size: var(--size--5rem)`; rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 168px`, `line-height: 168px`, `font-weight: 400`, `letter-spacing: -5.03999px`); CSS variables `--h2--margin-bottom: var(--space--3)`, `--h2--font-family: var(--all-headings--heading-font-family)`, `--h2--font-size: var(--size--4rem)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 19.2px`, `line-height: 28.8px`, `font-weight: 400`); CSS variables `--text-main--letter-spacing: var(--letter-spacing--0em)`, `--h1--letter-spacing: var(--all-headings--heading-letter-spacing)`, `--h2--letter-spacing: var(--all-headings--heading-letter-spacing)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-impastofornoantico-com` (`Handcrafted Bread with Soul - Impasto`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.navigation> — `www-impastofornoantico-com`)**:
    - DOM & Selectors: Landmark `<nav class="navigation">` (`1440x900px`) hosting `Handcrafted Bread with Soul - Impast` navigation (`Home · About · Products · Stockists · Wholesale`), DOM attributes (`data-wf-domain="www.impastofornoantic..."`, `data-wf-page="6774ded4742b832f88f9825e"`, `data-wf-site="6774ded4742b832f88f98269"`, `data-navigation-status="not-active"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.navigation> — `www-impastofornoantico-com`)` (`www-impastofornoantico-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.49,.78,.46,1.34)` transitions and links `Home · About · Products · Stockists · Wholesale`.
-2. **Hero Stage & Focal Lead (<section.scaling-element-header> — `FOCACCIA`)**:
-   - DOM & Selectors: Landmark `<section class="scaling-element-header">` presenting display lead `FOCACCIA` and copy excerpt *"For generations, the Villani family has followed a time-honored m"* over `#efefe7` canvas and `#312426` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#efefe7` background with `#312426` headline `FOCACCIA`.
-3. **Primary Showcase & Content Grid (<section.scaling-element-video> — `CIABATTA`)**:
-   - DOM & Selectors: Landmark `<section class="scaling-element-video">` rendering section `CIABATTA` with copy *"It’s a method rooted in patience, respect for ingredients, and a "*, asset references (`cdn.prod.website-files.com`, `impasto-tag.webflow.shared.02cb07...`, `recaptcha__en.js`, `gvw6vxl.js`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scaling-element-video> — `CIABATTA`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: var(--space--2)`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.scaling-element-video:nth(2)> — `SOURDOUGH`)**:
-   - DOM & Selectors: Landmark `<section class="scaling-element-video">` framing `SOURDOUGH` and `Our ongoing pursuit of quality ensures that our ` (*"Our ongoing pursuit of quality ensures that our bread evolves wit"*) with `#ffff00` surface cards, `#0082f3` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.scaling-element-video:nth(2)> — `SOURDOUGH`)` uses `3px`, `100%`, `50%`, `var(--radius--small)` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, impasto-tag.webflow.shared.02cb07..., recaptcha__en.js).
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.navigation> — www-impastofornoantico-com)** (`www-impastofornoantico-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.49,.78,.46,1.34)` transitions and links `Home · About · Products · Stockists · Wholesale`.
+2. **Hero Stage & Focal Lead (<section.scaling-element-header> — `Handcrafted Bread with Soul - Impa`)**:
+   - DOM & Selectors: Landmark `<section class="scaling-element-header">` presenting display lead `Handcrafted Bread with Soul - Impasto` and copy excerpt *"For generations, the Villani family has followed a time-honored m"* over `#efefe7` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#efefe7` background with `#000000` headline `Handcrafted Bread with Soul - Impasto`.
+3. **Primary Showcase & Content Grid (<section.scaling-element-video> — `Featured Work & Interactive Showca`)**:
+   - DOM & Selectors: Landmark `<section class="scaling-element-video">` rendering section `Featured Work & Interactive Showcase` with copy *"It’s a method rooted in patience, respect for ingredients, and a "*, asset references (`cdn.prod.website-files.com`, `impasto-tag.webflow.shared.02cb07...`, `6848dad93cca42ac945aa969_Frame%20...`, `6848daefba7e45df6eae5234_Frame%20...`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scaling-element-video> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: var(--space--2)`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.scaling-element-video:nth(2)> — `Technical Architecture & Narrative`)**:
+   - DOM & Selectors: Landmark `<section class="scaling-element-video">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Our ongoing pursuit of quality ensures that our bread evolves wit"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.scaling-element-video:nth(2)> — Technical Architecture & Narrative)** uses `3px`, `100%`, `50%`, `0.5rem` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, impasto-tag.webflow.shared.02cb07..., 6848dad93cca42ac945aa969_Frame%20...).
 5. **Colophon & Global Directory Footer (<footer.footer_component> — `https://www.impastofornoantico.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer_component">` anchoring `Handcrafted Bread with Soul - Im` footer links (`Home · About · Products · Stockists · Wholesale`), copy *"Today, a new approach is taking shape — one that still value"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer_component> — `https://www.impastofornoantico.com/`)` aligns to `80em` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `var(--space--2)` grid gap and attributes (data-wf-domain="www.impastofornoantic...", data-wf-page="6774ded4742b832f88f9825e", data-wf-site="6774ded4742b832f88f98269").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer_component> — https://www.impastofornoantico.com/)** aligns to `80em` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `var(--space--2)` grid gap and attributes (data-wf-domain="www.impastofornoantic...", data-wf-page="6774ded4742b832f88f9825e", data-wf-site="6774ded4742b832f88f98269").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"For generations, the Villani family has followed a time-honored method — a traditi..."*
@@ -288,20 +288,22 @@ Scaffold `www-impastofornoantico-com` (`Handcrafted Bread with Soul - Impasto`) 
 - **Primary Easing Functions**: `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.49,.78,.46,1.34)`
 - **Extracted Stylesheet Rules (`www-impastofornoantico-com`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-impastofornoantico-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-impastofornoantico-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-impastofornoantico-com` stylesheet.
+- **Selector `.btn_main_wrap`**: `transition: border-color .2s,color .2s,background-color .2s` extracted from `www-impastofornoantico-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.625,.05,0,1)`)**: Governs interactive state transitions across `<nav.navigation>` and `<section.scaling-element-video>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11368px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: FOCACCIA (0%) -> Section @ 8% (8%) -> From baking bread to breaki... (24%) -> Section @ 41% (41%) -> MEETS THE SERENE ART OF (65%) -> MADE DAILY. MADE WITH MEANING. (81%) -> Unravel the song of bread (97%) -> Unravel the song of bread (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/products` (listing, direct), `/about` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-impastofornoantico-com`)**: Orchestrate `<section.scaling-element-header>` (`Handcrafted Bread with Soul - Imp...`, `168.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.625,.05,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-impastofornoantico-com`)**: Implement `native` progression up to `11368px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-impastofornoantico-com`)**: FOCACCIA (0%) -> Section @ 8% (8%) -> From baking bread to breaki... (24%) -> Section @ 41% (41%) -> MEETS THE SERENE ART OF (65%) -> MADE DAILY. MADE WITH MEANING. (81%) -> Unravel the song of bread (97%) -> Unravel the song of bread (100%).
+- **Hover & State Micro-Physics (`www-impastofornoantico-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.scaling-element-header>` and `<section.scaling-element-video>` with `cubic-bezier(.625,.05,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-impastofornoantico-com`)**: Scaffold internal routes `/products` (listing, direct), `/about` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-impastofornoantico-com`.

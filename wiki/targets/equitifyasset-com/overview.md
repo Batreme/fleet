@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: equitifyasset-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://equitifyasset.com/"
 final_url: "https://equitifyasset.com/"
 status: analyzed

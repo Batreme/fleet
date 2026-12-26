@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: duda-works"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "http://duda.works"
 final_url: "https://www.duda.works/"
 status: analyzed

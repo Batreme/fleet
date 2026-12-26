@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: thetiebreak-merci-michel-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://thetiebreak.merci-michel.com/"
 final_url: "https://thetiebreak.merci-michel.com/eu/en/"
 status: analyzed

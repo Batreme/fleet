@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-apc-pallets-nl"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Aspekta`
 - **Body Font Stack**: `Aspekta`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: CSS variables `--_typography---font-size--h1: 3.75rem`, `--_typography---font-size--display: 6rem`; rule `h1` (`font-size: 2em`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 60px`, `line-height: 1.08`, `font-weight: 350`); CSS variables `--_typography---font-size--h1: 3.75rem`, `--_typography---font-size--display: 6rem`; rule `h1` (`font-size: 2em`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 60px`, `font-weight: 350`); CSS variables `--_typography---font-size--h2: 3rem`; rule `h2` (`font-size: 32px`, `line-height: 36px`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 21.6px`, `font-weight: 400`); CSS variables `--consent-studio-mixed-body-font-weight: inherit`, `--consent-studio-typo-body-min-font-size: 14px`; rule `body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 21.6px`, `font-weight: 400`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--normal)`, `--_responsive---small: 0`, `--_responsive---xsmall: 0`; rule `small` (`font-size: 80%`)
@@ -35,10 +35,10 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#042a22` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f5f5f5` | `var(--consent-studio-default-header-action-bg-color)` in `:root` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#333333` | `var(--consent-studio-default-heading-text-color)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#042a22` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 
 ---
@@ -69,10 +69,10 @@ http_status: 200
 1. **Brand Header & Navigation Bar (<nav.nav_component> — `www-apc-pallets-nl`)**:
    - Landmark `<nav class="nav_component">` (`1440x80px`) hosting `Algemeen Pallet Centrum · APC` navigation (`Contact · Vacatures · Nieuwe pallets · Gebruikte pallets · Gerecyclede pallets`), DOM attributes (`data-wf-domain="www.apc-pallets.nl"`, `data-wf-page="693a8a0b940fefc38834a6ec"`, `data-wf-site="693a8a0a940fefc38834a67f"`, `data-padding-bottom="none"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<section.u-section> — `Makers van pallets`)**:
-   - Landmark `<section class="u-section section_header">` presenting display lead `Makers van pallets` and copy excerpt *"Wat wij maken, maakt een verschil"* over `#ffffff` canvas and `#042a22` ink.
+   - Landmark `<section class="u-section section_header">` presenting display lead `Makers van pallets` and copy excerpt *"Wat wij maken, maakt een verschil"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section_home_subheader> — `Twijfel over de juiste pallet?`)**:
-   - Landmark `<section class="u-section section_home_subheader">` rendering section `Twijfel over de juiste pallet?` with copy *"W i j m a k e n n i e u w e p a l l e t s e n g e b r u i k t e p"*, asset references (`cdn.prod.website-files.com`, `apcdev.webflow.shared.2991ca99e.css`, `clarity.js`, `array.js`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="u-section section_home_subheader">` rendering section `Twijfel over de juiste pallet?` with copy *"W i j m a k e n n i e u w e p a l l e t s e n g e b r u i k t e p"*, asset references (`cdn.prod.website-files.com`, `apcdev.webflow.shared.2991ca99e.css`, `apc_loader_large.mp4`, `6a0e2809eee1b14ec1b261af_d1c36911...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.u-section:nth(2)> — `Aandacht voor kwaliteit met gecert`)**:
-   - Landmark `<section class="u-section">` framing `Aandacht voor kwaliteit met gecertificeerd hout` and `Ontdek meer over onze` (*"Nieuwe , Gebruikte of Maatwerk pallets"*) with `#f5f5f5` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<section class="u-section">` framing `Aandacht voor kwaliteit met gecertificeerd hout` and `Ontdek meer over onze` (*"Nieuwe , Gebruikte of Maatwerk pallets"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer_component> — `https://www.apc-pallets.nl/`)**:
    - Landmark `<footer class="footer_component">` anchoring `Algemeen Pallet Centrum · APC` footer links (`Contact · Vacatures · Nieuwe pallets · Gebruikte pallets · Gerecyclede pallets`), copy *"Elke toepassing vraagt om een andere oplossing. We denken gr"*, and `#e2e2e2` structural dividers.

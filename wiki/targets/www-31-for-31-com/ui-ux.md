@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-31-for-31-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-31-for-31-com` (**31 for 31 · One scary movie for every night of October**)
 - **Production URL**: [https://www.31-for-31.com/](https://www.31-for-31.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#07090c` / `#ff0000`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#07090c` / `#ff2d55`)
 - **Summary**: Thirty one horror movies, one for each night of October. Rate them, find where to stream them, and scroll through the whole tape.
 - **Total Clean CSS Variables Extracted**: `18` (curated live-grounded set below)
 
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#07090c` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#000000` | live computed `nav` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.rate button.dislike.is-mine { color: red }` (`#ff0000`) |
+| **Interactive Accent / Highlight** | `#ff2d55` | `.deck button::before { color: #ff2d55 }` |
 | **Secondary / Muted Copy** | `#8d8a80` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#313335` | `.film-day { stroke: #313335 }` |
 | **Variable Token (`--bg-2`)** | `#0d1218` | `var(--bg-2)` in `:root` |
@@ -45,7 +45,6 @@ http_status: 200
 | **Variable Token (`--green`)** | `#4dff8c` | `var(--green)` in `:root` |
 | **Variable Token (`--green-dim`)** | `#1f8f4e` | `var(--green-dim)` in `:root` |
 | **Variable Token (`--orange`)** | `#ff6a1a` | `var(--orange)` in `:root` |
-| **Variable Token (`--red`)** | `#ff2d55` | `var(--red)` in `:root` |
 | **Variable Token (`--cyan`)** | `#2ee6ff` | `var(--cyan)` in `:root` |
 | **Variable Token (`--block-a`)** | `#b8321f` | `var(--block-a)` in `:root` |
 | **Variable Token (`--block-b`)** | `#1f3d2b` | `var(--block-b)` in `:root` |
@@ -77,12 +76,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.topbar> — `www-31-for-31-com`)**:
-   - Landmark `<header class="topbar">` (`1440x98px`) hosting `31 for 31 · One scary movie for ever` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sound-toggle`, `data-view="scroll"`, `data-label="Scroll"`, `data-view="gallery"`), and stylesheet rule `focus { outline: none; }`.
+   - Landmark `<header class="topbar">` (`1440x98px`) hosting `31 for 31 · One scary movie for ever` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sound-toggle`, `data-view="scroll"`, `data-label="Scroll"`, `data-view="gallery"`), and stylesheet rule `html { background: var(--bg); color: var(--ink); scroll-behavior: auto; overflo... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Wes Craven's New Nightmare`)**:
    - Landmark `<section class="hero">` presenting display lead `Wes Craven's New Nightmare` and copy excerpt *"One scary movie for every night of October. Thirty one tapes, rew"* over `#07090c` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.film> — `Friday the 13th`)**:
-   - Landmark `<section class="film">` rendering section `Friday the 13th` with copy *"1948 DIR. ALFRED HITCHCOCK"*, asset references (`apple-touch-icon.png`, `Saans-Regular.woff`, `SaansMono-Regular.woff`, `style.css`), and grid rule `focus-visible { outline: 2px solid var(--green); outline-offset: 3px; box-shadow: 0 0 0... }`.
+   - Landmark `<section class="film">` rendering section `Friday the 13th` with copy *"1948 DIR. ALFRED HITCHCOCK"*, asset references (`Saans-Regular.woff`, `SaansMono-Regular.woff`, `style.css`, `nav-badge.svg`), and grid rule `.lenis.lenis-smooth { scroll-behavior: auto !important; }`.
 4. **Interactive Detail & Feature Matrix (<section.film:nth(2)> — `Sleepy Hollow`)**:
-   - Landmark `<section class="film">` framing `Sleepy Hollow` and `The House of the Devil` (*"DIR. ALFRED HITCHCOCK"*) with `#000000` surface cards, `#ff0000` accents, and `.stream a:focus-visible { outline-offset: 2px; }`.
+   - Landmark `<section class="film">` framing `Sleepy Hollow` and `The House of the Devil` (*"DIR. ALFRED HITCHCOCK"*) with `#000000` surface cards, `#ff2d55` accents, and `img { display: block; max-width: 100%; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://www.31-for-31.com/`)**:
    - Landmark `<footer class="footer">` anchoring `31 for 31 · One scary movie for ` footer links (`Overview · Index · Archive · About · Contact`), copy *"Two college friends strangle a classmate, hide the body in a"*, and `#313335` structural dividers.

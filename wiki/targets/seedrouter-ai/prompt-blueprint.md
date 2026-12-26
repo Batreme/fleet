@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seedrouter-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "seedrouter-ai"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `#090e12` ink, `#ffcc00` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f7f5f1` canvas, `#000000` ink, `#e1002d` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: seedrouter-ai
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **SeedRouter · One API for Image, Video, LLM and Audio Models** (`https://seedrouter.ai`). SeedRouter puts image, video, language and audio models behind one API key with pay-per-request billing. Failed requests cost nothing. Ge...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `#090e12` ink, `#ffcc00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f7f5f1` canvas, `#000000` ink, `#e1002d` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#090e12` primary typography and `#ffcc00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
   - **Grounded Typographic Hierarchy**: Uses `Outfit` across display (`SeedRouter: one API for every model `) and body copy, paired with `JetBrains Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 20px`, padding `var(--card-spacing)`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 20px`, padding `var(--card-spacing)`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9741px` / doc `10641px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `var(--card-spacing)` lateral canvas padding with `20px` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `var(--radius)`, `.25rem`, `var(--cell-radius)`.
+- **Border Radius Scale**: `9999px`, `0.75rem`, `0.25rem`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 20px`).
@@ -60,15 +60,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f7f5f1` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#090e12` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fffdf8` | `var(--card)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffcc00` | `crubber-button.ytp-swatch-backg... { background-color: #ffcc00 }` |
-| **Secondary / Muted Copy** | `#737373` | `var(--color-fd-muted-foreground)` in `:root` |
+| **Interactive Accent / Highlight** | `#e1002d` | `.ytp-settings-button.ytp-hdr-qu... { background-color: #e1002d }` |
+| **Secondary / Muted Copy** | `#6b6a63` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#e2ded4` | `var(--border)` in `:root` |
+| **Variable Token (`--card-foreground`)** | `#090e12` | `var(--card-foreground)` in `:root` |
 | **Variable Token (`--primary`)** | `#18763a` | `var(--primary)` in `:root` |
 | **Variable Token (`--secondary`)** | `#ece8df` | `var(--secondary)` in `:root` |
 | **Variable Token (`--muted`)** | `#f0ede6` | `var(--muted)` in `:root` |
-| **Variable Token (`--muted-foreground`)** | `#6b6a63` | `var(--muted-foreground)` in `:root` |
 | **Variable Token (`--destructive`)** | `#d92d20` | `var(--destructive)` in `:root` |
 | **Variable Token (`--destructive-foreground`)** | `#ffffff` | `var(--destructive-foreground)` in `:root` |
 | **Variable Token (`--input`)** | `#d3cec1` | `var(--input)` in `:root` |
@@ -104,9 +104,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 44.64px`, `line-height: 50.8896px`, `font-weight: 600`, `letter-spacing: -1.7856px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`letter-spacing: -.025em`, `font-weight: 500`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40.32px`, `line-height: 44.352px`, `font-weight: 600`, `letter-spacing: -1.6128px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `,h2` (`letter-spacing: -.02em`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body-ext: "Nunito Sans", "Nunito Sans Fallback"`, `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`line-height: 18px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-label)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40.32px`, `line-height: 44.352px`, `font-weight: 600`, `letter-spacing: -1.6128px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`letter-spacing: -.02em`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body-ext: "Nunito Sans", "Nunito Sans Fallback"`, `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-label)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,11 +116,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `seedrouter-ai` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `seedrouter-ai` stylesheet.
-- **Selector `transform\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `seedrouter-ai` stylesheet.
+- **Selector `.sr-fly`**: `transition: transform .8s cubic-bezier(0,0,.2,1),opacity .6s` extracted from `seedrouter-ai` stylesheet.
+- **Selector `.sr-model-landing [data-model-cta]`**: `transition: background-color .18s,transform .18s` extracted from `seedrouter-ai` stylesheet.
+- **Selector `.html5-video-player a`**: `transition: color .1s cubic-bezier(0,0,.2,1)` extracted from `seedrouter-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.sr-chrome>` and `<section.pb-16>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.sr-hero>` and `<section.pb-16>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10641px`, deepest scrollY reached `9741px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -143,7 +143,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.sr-hero> (w=1440px)                           | │
 │ | H1: SeedRouter: one API for every model your product...            | │
-│ | Substrate: #f7f5f1 | Ink: #090e12 | Accent: #ffcc00                | │
+│ | Substrate: #f7f5f1 | Ink: #000000 | Accent: #e1002d                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.pb-16>) max-w: 96rem                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -178,13 +178,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.sr-chrome> — `seedrouter-ai`)**:
-   - Landmark `<header class="sr-chrome inset-x-0">` (`1440x65px`) hosting `SeedRouter · One API for Image, Vide` navigation (`SeedRouter · Models · Pricing · Docs · Sign up`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-testid="announcement-dismiss"`, `data-nimg="1"`), and stylesheet rule `mono_744f2078-module__kLS_DW__cla... { font-family:JetBrains Mono,JetBrains Mono Fallback;font-style:normal }`.
+   - Landmark `<header class="sr-chrome inset-x-0">` (`1440x65px`) hosting `SeedRouter · One API for Image, Vide` navigation (`SeedRouter · Models · Pricing · Docs · Sign up`), DOM attributes (`data-nimg="1"`, `data-orientation="horizontal"`, `data-slot="navigation-menu"`, `data-viewport="true"`), and stylesheet rule `.outfit_300d5b1f-module__eNyfuq__... { font-family:Outfit,Outfit Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.sr-hero> — `SeedRouter: one API for every mode`)**:
-   - Landmark `<section class="sr-hero sr-chrome-dark">` presenting display lead `SeedRouter: one API for every model your product...` and copy excerpt *"01 · Image, video, language and audio · one key"* over `#f7f5f1` canvas and `#090e12` ink.
+   - Landmark `<section class="sr-hero sr-chrome-dark">` presenting display lead `SeedRouter: one API for every model your product...` and copy excerpt *"01 · Image, video, language and audio · one key"* over `#f7f5f1` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.pb-16> — `Models you can call on SeedRouter `)**:
-   - Landmark `<section class="pb-16 pt-12">` rendering section `Models you can call on SeedRouter today` with copy *"Generate and edit video from text or a first frame, at the resolu"*, asset references (`0c8c4ded07fff55c-s.p.2tcyrya9o07v...`, `1b99372b3eaef0c8-s.p.1gsd1jahc5dg...`, `70bc3e132a0a741e-s.p.3t6q91iet4ns...`, `google.svg`), and grid rule `mono_744f2078-module__kLS_DW__var... { --font-code:"JetBrains Mono", "JetBrains Mono Fallback" }`.
+   - Landmark `<section class="pb-16 pt-12">` rendering section `Models you can call on SeedRouter today` with copy *"Generate and edit video from text or a first frame, at the resolu"*, asset references (`0c8c4ded07fff55c-s.p.2tcyrya9o07v...`, `1b99372b3eaef0c8-s.p.1gsd1jahc5dg...`, `70bc3e132a0a741e-s.p.3t6q91iet4ns...`, `google.svg`), and grid rule `.vt323_f18b1ad5-module__HgsYcq__c... { font-family:VT323,VT323 Fallback;font-style:normal;font-weight:400 }`.
 4. **Interactive Detail & Feature Matrix (<section.py-16> — `Integration in 4 steps`)**:
-   - Landmark `<section class="py-16">` framing `Integration in 4 steps` and `Create an API key` (*"$ POST /v1/videos/generations ✓ completed"*) with `#fffdf8` surface cards, `#ffcc00` accents, and `tfit_300d5b1f-module__eNyfuq__cla... { font-family:Outfit,Outfit Fallback;font-style:normal }`.
+   - Landmark `<section class="py-16">` framing `Integration in 4 steps` and `Create an API key` (*"$ POST /v1/videos/generations ✓ completed"*) with `#fffdf8` surface cards, `#e1002d` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.sr-chrome-dark> — `https://seedrouter.ai`)**:
    - Landmark `<footer class="sr-chrome-dark relative">` anchoring `SeedRouter · One API for Image, ` footer links (`SeedRouter · Models · Pricing · Docs · Sign up`), copy *"$ POST /v1/videos/generations"*, and `#e2ded4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -212,13 +212,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `seedrouter-ai` (**SeedRouter · One API for Image, Video, LLM and Audio Models** — `https://seedrouter.ai`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f7f5f1` canvas, `#090e12` ink, `#ffcc00` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#f7f5f1` canvas, `#000000` ink, `#e1002d` accent).
 - **Identity & Domain Context**: SeedRouter puts image, video, language and audio models behind one API key with pay-per-request billing. Failed requests cost nothing. Ge...
-- **Primary Substrate**: `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#090e12`, **Accent / Highlight**: `#ffcc00`.
+- **Primary Substrate**: `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e1002d`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#090e12` primary typography and `#ffcc00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
   - **Grounded Typographic Hierarchy**: Uses `Outfit` across display (`SeedRouter: one API for every model `) and body copy, paired with `JetBrains Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 20px`, padding `var(--card-spacing)`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 20px`, padding `var(--card-spacing)`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `seedrouter-ai` in your global stylesheet:
@@ -246,15 +246,15 @@ Declare and consume these exact custom properties extracted from `seedrouter-ai`
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f7f5f1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#090e12` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fffdf8` — grounded in `var(--card)` in `:root`
-- **Interactive Accent / Highlight**: `#ffcc00` — grounded in `crubber-button.ytp-swatch-backg... { background-color: #ffcc00 }`
-- **Secondary / Muted Copy**: `#737373` — grounded in `var(--color-fd-muted-foreground)` in `:root`
+- **Interactive Accent / Highlight**: `#e1002d` — grounded in `.ytp-settings-button.ytp-hdr-qu... { background-color: #e1002d }`
+- **Secondary / Muted Copy**: `#6b6a63` — grounded in `var(--muted-foreground)` in `:root`
 - **Structural Hairline Border**: `#e2ded4` — grounded in `var(--border)` in `:root`
+- **Variable Token (`--card-foreground`)**: `#090e12` — grounded in `var(--card-foreground)` in `:root`
 - **Variable Token (`--primary`)**: `#18763a` — grounded in `var(--primary)` in `:root`
 - **Variable Token (`--secondary`)**: `#ece8df` — grounded in `var(--secondary)` in `:root`
 - **Variable Token (`--muted`)**: `#f0ede6` — grounded in `var(--muted)` in `:root`
-- **Variable Token (`--muted-foreground`)**: `#6b6a63` — grounded in `var(--muted-foreground)` in `:root`
 - **Variable Token (`--destructive`)**: `#d92d20` — grounded in `var(--destructive)` in `:root`
 - **Variable Token (`--destructive-foreground`)**: `#ffffff` — grounded in `var(--destructive-foreground)` in `:root`
 - **Variable Token (`--input`)**: `#d3cec1` — grounded in `var(--input)` in `:root`
@@ -267,34 +267,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 20px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--card-spacing)` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `3.35544e+07px`, `var(--radius)`, `.25rem`, `var(--cell-radius)`
+- **Corner Radii**: `9999px`, `0.75rem`, `0.25rem`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Outfit`
 - **Body Font Stack**: `Outfit`
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 44.64px`, `line-height: 50.8896px`, `font-weight: 600`, `letter-spacing: -1.7856px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`letter-spacing: -.025em`, `font-weight: 500`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 40.32px`, `line-height: 44.352px`, `font-weight: 600`, `letter-spacing: -1.6128px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `,h2` (`letter-spacing: -.02em`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body-ext: "Nunito Sans", "Nunito Sans Fallback"`, `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`line-height: 18px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-label)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **H2 Section Rule**: live computed `h2` (`font-size: 40.32px`, `line-height: 44.352px`, `font-weight: 600`, `letter-spacing: -1.6128px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`letter-spacing: -.02em`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body-ext: "Nunito Sans", "Nunito Sans Fallback"`, `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-label)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `seedrouter-ai` (`SeedRouter · One API for Image, Video, LLM and Audio Models`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.sr-chrome> — `seedrouter-ai`)**:
-   - DOM & Selectors: Landmark `<header class="sr-chrome inset-x-0">` (`1440x65px`) hosting `SeedRouter · One API for Image, Vide` navigation (`SeedRouter · Models · Pricing · Docs · Sign up`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-testid="announcement-dismiss"`, `data-nimg="1"`), and stylesheet rule `mono_744f2078-module__kLS_DW__cla... { font-family:JetBrains Mono,JetBrains Mono Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.sr-chrome> — `seedrouter-ai`)` (`seedrouter-ai`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `SeedRouter · Models · Pricing · Docs · Sign up`.
+   - DOM & Selectors: Landmark `<header class="sr-chrome inset-x-0">` (`1440x65px`) hosting `SeedRouter · One API for Image, Vide` navigation (`SeedRouter · Models · Pricing · Docs · Sign up`), DOM attributes (`data-nimg="1"`, `data-orientation="horizontal"`, `data-slot="navigation-menu"`, `data-viewport="true"`), and stylesheet rule `.outfit_300d5b1f-module__eNyfuq__... { font-family:Outfit,Outfit Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.sr-chrome> — seedrouter-ai)** (`seedrouter-ai`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `SeedRouter · Models · Pricing · Docs · Sign up`.
 2. **Hero Stage & Focal Lead (<section.sr-hero> — `SeedRouter: one API for every mode`)**:
-   - DOM & Selectors: Landmark `<section class="sr-hero sr-chrome-dark">` presenting display lead `SeedRouter: one API for every model your product...` and copy excerpt *"01 · Image, video, language and audio · one key"* over `#f7f5f1` canvas and `#090e12` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f5f1` background with `#090e12` headline `SeedRouter: one API for every model your product...`.
+   - DOM & Selectors: Landmark `<section class="sr-hero sr-chrome-dark">` presenting display lead `SeedRouter: one API for every model your product...` and copy excerpt *"01 · Image, video, language and audio · one key"* over `#f7f5f1` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f5f1` background with `#000000` headline `SeedRouter: one API for every model your product...`.
 3. **Primary Showcase & Content Grid (<section.pb-16> — `Models you can call on SeedRouter `)**:
-   - DOM & Selectors: Landmark `<section class="pb-16 pt-12">` rendering section `Models you can call on SeedRouter today` with copy *"Generate and edit video from text or a first frame, at the resolu"*, asset references (`0c8c4ded07fff55c-s.p.2tcyrya9o07v...`, `1b99372b3eaef0c8-s.p.1gsd1jahc5dg...`, `70bc3e132a0a741e-s.p.3t6q91iet4ns...`, `google.svg`), and grid rule `mono_744f2078-module__kLS_DW__var... { --font-code:"JetBrains Mono", "JetBrains Mono Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.pb-16> — `Models you can call on SeedRouter `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--card-spacing)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="pb-16 pt-12">` rendering section `Models you can call on SeedRouter today` with copy *"Generate and edit video from text or a first frame, at the resolu"*, asset references (`0c8c4ded07fff55c-s.p.2tcyrya9o07v...`, `1b99372b3eaef0c8-s.p.1gsd1jahc5dg...`, `70bc3e132a0a741e-s.p.3t6q91iet4ns...`, `google.svg`), and grid rule `.vt323_f18b1ad5-module__HgsYcq__c... { font-family:VT323,VT323 Fallback;font-style:normal;font-weight:400 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.pb-16> — Models you can call on SeedRouter )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--card-spacing)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.py-16> — `Integration in 4 steps`)**:
-   - DOM & Selectors: Landmark `<section class="py-16">` framing `Integration in 4 steps` and `Create an API key` (*"$ POST /v1/videos/generations ✓ completed"*) with `#fffdf8` surface cards, `#ffcc00` accents, and `tfit_300d5b1f-module__eNyfuq__cla... { font-family:Outfit,Outfit Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.py-16> — `Integration in 4 steps`)` uses `3.35544e+07px`, `var(--radius)`, `.25rem`, `var(--cell-radius)` radii, `#ffcc00` highlights, and assets (0c8c4ded07fff55c-s.p.2tcyrya9o07v..., 1b99372b3eaef0c8-s.p.1gsd1jahc5dg..., 70bc3e132a0a741e-s.p.3t6q91iet4ns...).
+   - DOM & Selectors: Landmark `<section class="py-16">` framing `Integration in 4 steps` and `Create an API key` (*"$ POST /v1/videos/generations ✓ completed"*) with `#fffdf8` surface cards, `#e1002d` accents, and `small { font-size:80% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.py-16> — Integration in 4 steps)** uses `9999px`, `0.75rem`, `0.25rem`, `2px` radii, `#e1002d` highlights, and assets (0c8c4ded07fff55c-s.p.2tcyrya9o07v..., 1b99372b3eaef0c8-s.p.1gsd1jahc5dg..., 70bc3e132a0a741e-s.p.3t6q91iet4ns...).
 5. **Colophon & Global Directory Footer (<footer.sr-chrome-dark> — `https://seedrouter.ai`)**:
    - DOM & Selectors: Landmark `<footer class="sr-chrome-dark relative">` anchoring `SeedRouter · One API for Image, ` footer links (`SeedRouter · Models · Pricing · Docs · Sign up`), copy *"$ POST /v1/videos/generations"*, and `#e2ded4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sr-chrome-dark> — `https://seedrouter.ai`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `var(--card-spacing)` lateral canvas padding with `20px` grid gap and attributes (data-precedence="next", data-precedence="next", data-testid="announcement-dismiss").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sr-chrome-dark> — https://seedrouter.ai)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `var(--card-spacing)` lateral canvas padding with `20px` grid gap and attributes (data-nimg="1", data-orientation="horizontal", data-slot="navigation-menu").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"01 · Image, video, language and audio · one key"*
@@ -305,23 +305,24 @@ Scaffold `seedrouter-ai` (`SeedRouter · One API for Image, Video, LLM and Audio
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`seedrouter-ai`)**:
-- `mono_744f2078-module__kLS_DW__cla... { font-family:JetBrains Mono,JetBrains Mono Fallback;font-style:normal }`
-- `mono_744f2078-module__kLS_DW__var... { --font-code:"JetBrains Mono", "JetBrains Mono Fallback" }`
-- `tfit_300d5b1f-module__eNyfuq__cla... { font-family:Outfit,Outfit Fallback;font-style:normal }`
-- `utfit_300d5b1f-module__eNyfuq__va... { --font-outfit:"Outfit", "Outfit Fallback" }`
-- `t323_f18b1ad5-module__HgsYcq__cla... { font-family:VT323,VT323 Fallback;font-style:normal;font-weight:400 }`
+- `.outfit_300d5b1f-module__eNyfuq__... { font-family:Outfit,Outfit Fallback;font-style:normal }`
+- `.vt323_f18b1ad5-module__HgsYcq__c... { font-family:VT323,VT323 Fallback;font-style:normal;font-weight:400 }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `seedrouter-ai` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `seedrouter-ai` stylesheet.
-- **Selector `transform\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `seedrouter-ai` stylesheet.
+- **Selector `.sr-fly`**: `transition: transform .8s cubic-bezier(0,0,.2,1),opacity .6s` extracted from `seedrouter-ai` stylesheet.
+- **Selector `.sr-model-landing [data-model-cta]`**: `transition: background-color .18s,transform .18s` extracted from `seedrouter-ai` stylesheet.
+- **Selector `.html5-video-player a`**: `transition: color .1s cubic-bezier(0,0,.2,1)` extracted from `seedrouter-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.sr-chrome>` and `<section.pb-16>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.sr-hero>` and `<section.pb-16>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10641px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: SeedRouter: one API for eve... (0%) -> Models you can call on Seed... (9%) -> Choose your integration (26%) -> AI Image, Video and Text Mo... (44%) -> Pay per use. No subscription. (61%) -> Latest from the blog (79%) -> Footer (96%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Tools`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `boxShadow` with `0.2s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/pricing` (listing, SPA), `/models/seedance-2-5` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`seedrouter-ai`)**: Orchestrate `<section.sr-hero>` (`SeedRouter: one API for every mod...`, `44.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`seedrouter-ai`)**: Implement `native` progression up to `10641px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`seedrouter-ai`)**: SeedRouter: one API for eve... (0%) -> Models you can call on Seed... (9%) -> Choose your integration (26%) -> AI Image, Video and Text Mo... (44%) -> Pay per use. No subscription. (61%) -> Latest from the blog (79%) -> Footer (96%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`seedrouter-ai`)**: Replicate interactive menu toggle (`Tools`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`seedrouter-ai` · `primary_cta`)**: Animate `boxShadow` with `0.2s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`seedrouter-ai`)**: Scaffold internal routes `/pricing` (listing, SPA), `/models/seedance-2-5` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `seedrouter-ai`.

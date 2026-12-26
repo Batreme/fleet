@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-ouiwill-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-ouiwill-com` (**Oui Will · Brand Transformation & Digital Experiences**)
 - **Production URL**: [https://www.ouiwill.com/](https://www.ouiwill.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#33ff96`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#878787`)
 - **Summary**: Oui Will is an independent digital agency shaping ambitious brands through strategy, identity, digital experiences, and technology.
 - **Total Clean CSS Variables Extracted**: `106` (curated live-grounded set below)
 
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `base`
 - **Body Font Stack**: `base`
 - **Monospace / Technical Font Stack**: `mono`
-- **Hero Display (`H1`)**: observed font-size ladder: `60px`, `50px`, `14px`, `12px`, `2.66667vw`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 60px`, `line-height: 1.08`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 63px`, `font-weight: 400`, `letter-spacing: -1.2px`)
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `p` (`font-size: 1.2rem`, `line-height: 1.3`, `letter-spacing: -.02em`)
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `)body` (`font-size: max(1.4rem,14px)`, `line-height: 1`, `font-weight: 400`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`)
 
 ---
@@ -35,9 +35,9 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#060606` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#00ffff` | `.HLP_GD .GRI-CL div:before { background: #00ffff }` |
-| **Interactive Accent / Highlight** | `#33ff96` | `.aBtn.A { background-color: #33ff96 }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#33ff96` | `.aBtn.A { background-color: #33ff96 }` |
+| **Interactive Accent / Highlight** | `#878787` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#878787` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d9d9d9` | `.aBtn-dkB { border: #d9d9d9 }` |
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.nav> — `www-ouiwill-com`)**:
-   - Landmark `<nav class="nav">` (`1440x900px`) hosting `Oui Will · Brand Transformation & Di` navigation (`Home Home · Work Work · About About · Careers Careers · Awwwards`), DOM attributes (`data-deck="[("lg":"/uploads/fina..."`, `data-req="true"`, `data-engine="three.js r182 webgpu"`, `data-id="contact"`), and stylesheet rule `root { --csk-rev:"csk-ffec67d3-72a4-404e-9353-3cf2742cdeb5" }`.
+   - Landmark `<nav class="nav">` (`1440x900px`) hosting `Oui Will · Brand Transformation & Di` navigation (`Home Home · Work Work · About About · Careers Careers · Awwwards`), DOM attributes (`data-req="true"`, `data-engine="three.js r182 webgpu"`, `data-id="contact"`, `data-url="/contact"`), and stylesheet rule `html { -webkit-text-size-adjust:none;-moz-text-size-adjust:none;text-size-adjus... }`.
 2. **Hero Stage & Focal Lead (<section.home_intro> — `Shaping the next generation of bra`)**:
-   - Landmark `<section class="home_intro">` presenting display lead `Shaping the next generation of brands that matter...` and copy excerpt *"We use essential cookies to make this site work. Analytics and ad"* over `#ffffff` canvas and `#060606` ink.
+   - Landmark `<section class="home_intro">` presenting display lead `Shaping the next generation of brands that matter...` and copy excerpt *"We use essential cookies to make this site work. Analytics and ad"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home_reel> — `Selected Work Selected Work`)**:
-   - Landmark `<section class="home_reel GRI-vw">` rendering section `Selected Work Selected Work` with copy *"Shaping the next generation of brands that matter."*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `after { box-sizing:border-box }`.
+   - Landmark `<section class="home_reel GRI-vw">` rendering section `Selected Work Selected Work` with copy *"Shaping the next generation of brands that matter."*, asset references (`final-hero-d20b.avif`, `SM_final-hero-d20b.avif`, `XS_Ouiwill-Oura-work-21e8.avif`, `SM_Ouiwill-Oura-work-21e8.avif`), and grid rule `img { max-block-size:100%;max-inline-size:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.home_aboutlog> — `About`)**:
-   - Landmark `<section class="home_aboutlog GRI">` framing `About` and `Oura` (*"Play Showreel Play Showreel"*) with `#00ffff` surface cards, `#33ff96` accents, and `html { -webkit-text-size-adjust:none;-moz-text-size-adjust:none;text-size-adjus... }`.
+   - Landmark `<section class="home_aboutlog GRI">` framing `About` and `Oura` (*"Play Showreel Play Showreel"*) with `#33ff96` surface cards, `#878787` accents, and `textarea { white-space:revert }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://www.ouiwill.com/`)**:
-   - Landmark `<footer class="foot">` anchoring `Oui Will · Brand Transformation ` footer links (`Home Home · Work Work · About About · Careers Careers · Awwwards`), copy *"0 0 : 0 0 / 0 0 : 0 0"*, and `#d9d9d9` structural dividers.
+   - Landmark `<footer class="foot">` anchoring `Oui Will · Brand Transformation ` footer links (`Home Home · Work Work · About About · Careers Careers · Awwwards`), copy *"We partner with founding teams for big moments— Series A lau"*, and `#d9d9d9` structural dividers.

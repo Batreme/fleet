@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: montarville-ca"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas, `#fafafa` ink, `#d0112b` accent)
 - **Summary**: Un partenaire engagé. Une expertise reconnue. Une exécution maîtrisée. - Une approche globale et intégrée dans la gestion de vos projets...
-- **Total Clean CSS Variables Extracted**: `89` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `88` (curated live-grounded set below)
 
 ---
 
@@ -38,9 +38,9 @@ http_status: 200
 | **Primary Typography Ink** | `#fafafa` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#d0112b` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#d0112b` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#000000` | `var(--ff_wp_tracking_text_color)` in `:root` |
-| **Structural Hairline Border** | `#090909` | `var(--ff_wp_tracking_border_color)` in `:root` (`rgb(0 0 0 / 50%)`) |
-| **Variable Token (`--ff_wp_tracking_background_color`)** | `#ffffff` | `var(--ff_wp_tracking_background_color)` in `:root` |
+| **Secondary / Muted Copy** | `#ffffff` | `:root { color: #ffffff }` |
+| **Structural Hairline Border** | `#4a4a4a` | `.u-circle { border: #4a4a4a }` |
+| **Variable Token (`--ff_wp_tracking_text_color`)** | `#000000` | `var(--ff_wp_tracking_text_color)` in `:root` |
 
 ---
 
@@ -72,8 +72,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.c-home-intro> — `Un partenaire engagé. Une expertis`)**:
    - Landmark `<section class="c-home-intro">` presenting display lead `Un partenaire engagé. Une expertise reconnue. Une...` and copy excerpt *"Du début à la fin, nous avons le souci de livrer un projet à la h"* over `#121212` canvas and `#fafafa` ink.
 3. **Primary Showcase & Content Grid (<section.c-home-about> — `Un partenaire engagé . Une experti`)**:
-   - Landmark `<section class="c-home-about">` rendering section `Un partenaire engagé . Une expertise reconnue. Un...` with copy *"Une approche globale et intégrée dans la gestion de vos projets d"*, asset references (`orphisme_photographie_20210816-_2...`, `favicon.ico`, `FiraSans-Bold.woff2`, `GeneralSans-Variable.woff2`), and grid rule `.ff-wp-tracking h4 { font-size:1.3rem }`.
+   - Landmark `<section class="c-home-about">` rendering section `Un partenaire engagé . Une expertise reconnue. Un...` with copy *"Une approche globale et intégrée dans la gestion de vos projets d"*, asset references (`orphisme_photographie_20210816-_2...`, `FiraSans-Bold.woff2`, `GeneralSans-Variable.woff2`, `Sono-Medium.woff2`), and grid rule `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`.
 4. **Interactive Detail & Feature Matrix (<section.c-home-target> — `Partenaire de vos réussites`)**:
-   - Landmark `<section class="c-home-target">` framing `Partenaire de vos réussites` and `Vous êtes...` (*"Que vous soyez au stade de la planification, à la recherche d’un "*) with `#d0112b` surface cards, `#d0112b` accents, and `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`.
+   - Landmark `<section class="c-home-target">` framing `Partenaire de vos réussites` and `Vous êtes...` (*"Que vous soyez au stade de la planification, à la recherche d’un "*) with `#d0112b` surface cards, `#d0112b` accents, and `.ff-wp-tracking::-webkit-scrollbar { display:none }`.
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://montarville.ca/`)**:
-   - Landmark `<footer class="c-footer">` anchoring `montarville · Une approche globa` footer links (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), copy *"montarville . se distingue par sa capacité à offrir un servi"*, and `#090909` structural dividers.
+   - Landmark `<footer class="c-footer">` anchoring `montarville · Une approche globa` footer links (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), copy *"montarville . se distingue par sa capacité à offrir un servi"*, and `#4a4a4a` structural dividers.

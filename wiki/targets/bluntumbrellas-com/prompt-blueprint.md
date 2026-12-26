@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bluntumbrellas-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "bluntumbrellas-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#1c1c1c` ink, `#ffc700` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#1990c6` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: bluntumbrellas-com
@@ -31,12 +31,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 
 - **Brand Essence & Persona**: **BLUNT Umbrellas · Built to Resist Every Weather** (`https://bluntumbrellas.com`). Discover Blunt Umbrellas: premium stormproof umbrellas designed to withstand extreme weather. Innovative design, superior durability, and...
 - **Final Redirected URL**: [https://bluntumbrellas.eu/](https://bluntumbrellas.eu/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#1c1c1c` ink, `#ffc700` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1c1c1c` primary typography and `#ffc700` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`BLUNT Umbrellas EU`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 10px 40px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 10px 40px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -46,7 +46,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10802px` / doc `11748px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1600px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `16px` lateral canvas padding with `10px 40px` grid gap.
-- **Border Radius Scale**: `0px`, `5px`, `34px`, `50%`.
+- **Border Radius Scale**: `5px`, `34px`, `50%`, `40px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 10px 40px`).
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f1f1f1` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1c1c1c` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `var(--bundle-component-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffc700` | `oduct-review .question-form .ra... { color: #ffc700 }` |
-| **Secondary / Muted Copy** | `#7b7b7b` | `var(--jdgm-snippet-lighter-text-color)` in `:root` |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
+| **Secondary / Muted Copy** | `#606775` | `var(--cs-secondary-text)` in `:root` |
 | **Structural Hairline Border** | `#cccccc` | `var(--bundle-option-border-color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -97,10 +97,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 28px`, `line-height: 46.2px`, `font-weight: 700`); CSS variables `--loyalty-shimmer-display: none`, `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`; rule `,.h1` (`font-size: 140px`, `line-height: .99em`, `font-weight: 600`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 28px`, `line-height: 39.2px`, `font-weight: 400`, `letter-spacing: 2.8px`); CSS variables `--loyalty-banner-subtitle-size: 14px`; rule `,.h2` (`font-size: 95px`, `line-height: .95em`, `font-weight: 600`).
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--text-base: 0.875rem`, `--paragraph-font-size: 16px`, `--paragraph-font-weight: 400`; rule `p` (`font-size: 13px`, `line-height: 17px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.1em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.18em`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 28px`, `line-height: 46.2px`, `font-weight: 700`); CSS variables `--loyalty-shimmer-display: none`, `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`; rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 28px`, `line-height: 39.2px`, `font-weight: 400`, `letter-spacing: 2.8px`); CSS variables `--loyalty-banner-subtitle-size: 14px`; rule `.h2` (`font-size: 95px`, `line-height: .95em`, `font-weight: 600`).
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--text-base: 0.875rem`, `--paragraph-font-size: 16px`, `--paragraph-font-weight: 400`; rule `)body` (`font-weight: 500`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.1em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.18em`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -112,9 +112,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.button`**: `transition: all .3s ease` extracted from `bluntumbrellas-com` stylesheet.
 - **Selector `.underline-link`**: `transition: all .3s ease` extracted from `bluntumbrellas-com` stylesheet.
-- **Selector `.underline-link:after`**: `transition: all .3s ease` extracted from `bluntumbrellas-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.jdgm-settings-script>` and `<section.shopify-section--scrolling-content>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.toggle-switch .slider`**: `transition: .4s` extracted from `bluntumbrellas-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.features--button-transition>` and `<section.shopify-section--scrolling-content>`.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11748px`, deepest scrollY reached `10802px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -131,11 +131,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — BLUNT Umbrellas · Built to Resist Every We │
 │ ====================================================================== │
-│ [ <header.jdgm-settings- (1440x75px)  | Regular Models · Limited Edi ] │
+│ [ <header.features--butt (1440x75px)  | Regular Models · Limited Edi ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-section> (w=1440px)                   | │
 │ | H1: BLUNT Umbrellas EU                                             | │
-│ | Substrate: #f1f1f1 | Ink: #1c1c1c | Accent: #ffc700                | │
+│ | Substrate: #f1f1f1 | Ink: #000000 | Accent: #1990c6                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.shopify-section--) max-w: 1600px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -144,7 +144,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.shopify-section:n) — The original full len | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.analytics>  ) | https://bluntumbrellas.com           │
+│ [ FOOTER (<footer.shopify-pc__) | https://bluntumbrellas.com           │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -153,7 +153,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 10px 40p)   │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.jdgm-settings-sc) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.features--button) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<section.shopify-section) — 390px Vertical Lead        | │
 │ | H1: BLUNT Umbrellas EU                                             | │
@@ -164,21 +164,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.shopify-section) — 1-Col (The original full ) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.analytics>  ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.shopify-pc__) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.jdgm-settings-script> — `bluntumbrellas-com`)**:
-   - Landmark `<header class="jdgm-settings-script">` (`1440x75px`) hosting `BLUNT Umbrellas · Built to Resist Ev` navigation (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+1. **Brand Header & Navigation Bar (<header.features--button-transition> — `bluntumbrellas-com`)**:
+   - Landmark `<header class="features--button-transition">` (`1440x75px`) hosting `BLUNT Umbrellas · Built to Resist Ev` navigation (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), DOM attributes (`data-follow-link="/pages/all-collections"`, `data-title="Shop"`, `data-title="Our Design"`, `data-follow-link="/pages/about"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `BLUNT Umbrellas EU`)**:
-   - Landmark `<section class="shopify-section shopify-section--neo-hero">` presenting display lead `BLUNT Umbrellas EU` and copy excerpt *"Our smallest and lightest yet. Folds to just 26 cm and slips into"* over `#f1f1f1` canvas and `#1c1c1c` ink.
+   - Landmark `<section class="shopify-section shopify-section--neo-hero">` presenting display lead `BLUNT Umbrellas EU` and copy excerpt *"Our smallest and lightest yet. Folds to just 26 cm and slips into"* over `#f1f1f1` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.shopify-section--scrolling-content> — `What others say about Blunt`)**:
-   - Landmark `<section class="shopify-section shopify-section--scrolling-content">` rendering section `What others say about Blunt` with copy *"Your trusted sidekick. Compact, collapsible and convenient for li"*, asset references (`blunt_favicon.png`, `fonts.shopifycdn.com`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `es-modules-shim.2.4.0.js`), and grid rule `main { display:block }`.
+   - Landmark `<section class="shopify-section shopify-section--scrolling-content">` rendering section `What others say about Blunt` with copy *"Your trusted sidekick. Compact, collapsible and convenient for li"*, asset references (`fonts.shopifycdn.com`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `shop.app`, `accelerated-checkout-backwards-co...`), and grid rule `main { display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Your trusted sidekick. Compact, co`)**:
-   - Landmark `<section class="shopify-section">` framing `Your trusted sidekick. Compact, collapsible and ` and `The original full length umbrella, inspired by t` (*"The original full length umbrella, inspired by tradition and desi"*) with `#ffffff` surface cards, `#ffc700` accents, and `pre { font-family:monospace,monospace;font-size:1em }`.
-5. **Colophon & Global Directory Footer (<footer.analytics> — `https://bluntumbrellas.com`)**:
-   - Landmark `<footer class="analytics">` anchoring `BLUNT Umbrellas · Built to Resis` footer links (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), copy *"In the business of keeping you dry with relentless performan"*, and `#cccccc` structural dividers.
+   - Landmark `<section class="shopify-section">` framing `Your trusted sidekick. Compact, collapsible and ` and `The original full length umbrella, inspired by t` (*"The original full length umbrella, inspired by tradition and desi"*) with `#ffffff` surface cards, `#1990c6` accents, and `pre { font-family:monospace,monospace;font-size:1em }`.
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — `https://bluntumbrellas.com`)**:
+   - Landmark `<footer class="shopify-pc__banner__dialog">` anchoring `BLUNT Umbrellas · Built to Resis` footer links (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), copy *"In the business of keeping you dry with relentless performan"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `BLUNT Umbrellas EU` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `8%`): Active landmark `BLUNT Umbrellas EU` · sticky/fixed elements: `1`
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `bluntumbrellas-com` (**BLUNT Umbrellas · Built to Resist Every Weather** — `https://bluntumbrellas.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#1c1c1c` ink, `#ffc700` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#1990c6` accent).
 - **Identity & Domain Context**: Discover Blunt Umbrellas: premium stormproof umbrellas designed to withstand extreme weather. Innovative design, superior durability, and...
-- **Primary Substrate**: `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1c1c1c`, **Accent / Highlight**: `#ffc700`.
+- **Primary Substrate**: `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1990c6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1c1c1c` primary typography and `#ffc700` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`BLUNT Umbrellas EU`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 10px 40px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 10px 40px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `bluntumbrellas-com` in your global stylesheet:
@@ -238,10 +238,10 @@ Declare and consume these exact custom properties extracted from `bluntumbrellas
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f1f1f1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1c1c1c` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `var(--bundle-component-background)` in `:root`
-- **Interactive Accent / Highlight**: `#ffc700` — grounded in `oduct-review .question-form .ra... { color: #ffc700 }`
-- **Secondary / Muted Copy**: `#7b7b7b` — grounded in `var(--jdgm-snippet-lighter-text-color)` in `:root`
+- **Interactive Accent / Highlight**: `#1990c6` — grounded in `.shopify-payment-button__button... { background-color: #1990c6 }`
+- **Secondary / Muted Copy**: `#606775` — grounded in `var(--cs-secondary-text)` in `:root`
 - **Structural Hairline Border**: `#cccccc` — grounded in `var(--bundle-option-border-color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -252,34 +252,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 10px 40px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `16px` horizontal padding
 - **Media Queries**: `@media (max-width:991.98px)`, `@media (max-width:767.98px)`, `@media (max-width:767.98px)and (max-width:767.98px)`, `@media (min-width:900px)`
-- **Corner Radii**: `0px`, `5px`, `34px`, `50%`
+- **Corner Radii**: `5px`, `34px`, `50%`, `40px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Poppins`
 - **Body Font Stack**: `Poppins`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 28px`, `line-height: 46.2px`, `font-weight: 700`); CSS variables `--loyalty-shimmer-display: none`, `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`; rule `,.h1` (`font-size: 140px`, `line-height: .99em`, `font-weight: 600`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 28px`, `line-height: 39.2px`, `font-weight: 400`, `letter-spacing: 2.8px`); CSS variables `--loyalty-banner-subtitle-size: 14px`; rule `,.h2` (`font-size: 95px`, `line-height: .95em`, `font-weight: 600`)
-- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--text-base: 0.875rem`, `--paragraph-font-size: 16px`, `--paragraph-font-weight: 400`; rule `p` (`font-size: 13px`, `line-height: 17px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.1em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.18em`
+- **H1 Display Rule**: live computed `h1` (`font-size: 28px`, `line-height: 46.2px`, `font-weight: 700`); CSS variables `--loyalty-shimmer-display: none`, `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`; rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 28px`, `line-height: 39.2px`, `font-weight: 400`, `letter-spacing: 2.8px`); CSS variables `--loyalty-banner-subtitle-size: 14px`; rule `.h2` (`font-size: 95px`, `line-height: .95em`, `font-weight: 600`)
+- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--text-base: 0.875rem`, `--paragraph-font-size: 16px`, `--paragraph-font-weight: 400`; rule `)body` (`font-weight: 500`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 23.1px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.1em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.18em`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `bluntumbrellas-com` (`BLUNT Umbrellas · Built to Resist Every Weather`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.jdgm-settings-script> — `bluntumbrellas-com`)**:
-   - DOM & Selectors: Landmark `<header class="jdgm-settings-script">` (`1440x75px`) hosting `BLUNT Umbrellas · Built to Resist Ev` navigation (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.jdgm-settings-script> — `bluntumbrellas-com`)` (`bluntumbrellas-com`) adapts across `@media (max-width:991.98px)`, `@media (max-width:767.98px)`, `@media (max-width:767.98px)and (max-width:767.98px)`, `@media (min-width:900px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.785,.135,.15,.86)`, `cubic-bezier(.4,0,.22,1)` transitions and links `Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`.
+1. **Brand Header & Navigation Bar (<header.features--button-transition> — `bluntumbrellas-com`)**:
+   - DOM & Selectors: Landmark `<header class="features--button-transition">` (`1440x75px`) hosting `BLUNT Umbrellas · Built to Resist Ev` navigation (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), DOM attributes (`data-follow-link="/pages/all-collections"`, `data-title="Shop"`, `data-title="Our Design"`, `data-follow-link="/pages/about"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.features--button-transition> — bluntumbrellas-com)** (`bluntumbrellas-com`) adapts across `@media (max-width:991.98px)`, `@media (max-width:767.98px)`, `@media (max-width:767.98px)and (max-width:767.98px)`, `@media (min-width:900px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.785,.135,.15,.86)`, `cubic-bezier(.4,0,.22,1)` transitions and links `Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `BLUNT Umbrellas EU`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--neo-hero">` presenting display lead `BLUNT Umbrellas EU` and copy excerpt *"Our smallest and lightest yet. Folds to just 26 cm and slips into"* over `#f1f1f1` canvas and `#1c1c1c` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1f1f1` background with `#1c1c1c` headline `BLUNT Umbrellas EU`.
+   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--neo-hero">` presenting display lead `BLUNT Umbrellas EU` and copy excerpt *"Our smallest and lightest yet. Folds to just 26 cm and slips into"* over `#f1f1f1` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1f1f1` background with `#000000` headline `BLUNT Umbrellas EU`.
 3. **Primary Showcase & Content Grid (<section.shopify-section--scrolling-content> — `What others say about Blunt`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--scrolling-content">` rendering section `What others say about Blunt` with copy *"Your trusted sidekick. Compact, collapsible and convenient for li"*, asset references (`blunt_favicon.png`, `fonts.shopifycdn.com`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `es-modules-shim.2.4.0.js`), and grid rule `main { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.shopify-section--scrolling-content> — `What others say about Blunt`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 10px 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--scrolling-content">` rendering section `What others say about Blunt` with copy *"Your trusted sidekick. Compact, collapsible and convenient for li"*, asset references (`fonts.shopifycdn.com`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `shop.app`, `accelerated-checkout-backwards-co...`), and grid rule `main { display:block }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.shopify-section--scrolling-content> — What others say about Blunt)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 10px 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Your trusted sidekick. Compact, co`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section">` framing `Your trusted sidekick. Compact, collapsible and ` and `The original full length umbrella, inspired by t` (*"The original full length umbrella, inspired by tradition and desi"*) with `#ffffff` surface cards, `#ffc700` accents, and `pre { font-family:monospace,monospace;font-size:1em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Your trusted sidekick. Compact, co`)` uses `0px`, `5px`, `34px`, `50%` radii, `#ffc700` highlights, and assets (blunt_favicon.png, fonts.shopifycdn.com, poppins_n4.0ba78fa5af9b0e1a374041...).
-5. **Colophon & Global Directory Footer (<footer.analytics> — `https://bluntumbrellas.com`)**:
-   - DOM & Selectors: Landmark `<footer class="analytics">` anchoring `BLUNT Umbrellas · Built to Resis` footer links (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), copy *"In the business of keeping you dry with relentless performan"*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.analytics> — `https://bluntumbrellas.com`)` aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `16px` lateral canvas padding with `10px 40px` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-source-attribution="shopify.loadfeatures", data-source-attribution="shopify.dynamic_check...").
+   - DOM & Selectors: Landmark `<section class="shopify-section">` framing `Your trusted sidekick. Compact, collapsible and ` and `The original full length umbrella, inspired by t` (*"The original full length umbrella, inspired by tradition and desi"*) with `#ffffff` surface cards, `#1990c6` accents, and `pre { font-family:monospace,monospace;font-size:1em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — Your trusted sidekick. Compact, co)** uses `5px`, `34px`, `50%`, `40px` radii, `#1990c6` highlights, and assets (fonts.shopifycdn.com, poppins_n4.0ba78fa5af9b0e1a374041..., shop.app).
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — `https://bluntumbrellas.com`)**:
+   - DOM & Selectors: Landmark `<footer class="shopify-pc__banner__dialog">` anchoring `BLUNT Umbrellas · Built to Resis` footer links (`Regular Models · Limited Editions · UV Umbrellas · All Umbrellas · Our Design`), copy *"In the business of keeping you dry with relentless performan"*, and `#cccccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — https://bluntumbrellas.com)** aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `16px` lateral canvas padding with `10px 40px` grid gap and attributes (data-follow-link="/pages/all-collections", data-title="Shop", data-title="Our Design").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Our smallest and lightest yet. Folds to just 26 cm and slips into any bag."*
@@ -293,19 +293,20 @@ Scaffold `bluntumbrellas-com` (`BLUNT Umbrellas · Built to Resist Every Weather
 - `html { line-height:1.15;-webkit-text-size-adjust:100% }`
 - `main { display:block }`
 - `pre { font-family:monospace,monospace;font-size:1em }`
-- `strong { font-weight:bolder }`
-- `samp { font-family:monospace,monospace;font-size:1em }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
 - **Selector `.button`**: `transition: all .3s ease` extracted from `bluntumbrellas-com` stylesheet.
 - **Selector `.underline-link`**: `transition: all .3s ease` extracted from `bluntumbrellas-com` stylesheet.
-- **Selector `.underline-link:after`**: `transition: all .3s ease` extracted from `bluntumbrellas-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.jdgm-settings-script>` and `<section.shopify-section--scrolling-content>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.toggle-switch .slider`**: `transition: .4s` extracted from `bluntumbrellas-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.features--button-transition>` and `<section.shopify-section--scrolling-content>`.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11748px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: BLUNT Umbrellas EU (0%) -> BLUNT Umbrellas EU (8%) -> BLUNT Umbrellas EU (24%) -> BLUNT Umbrellas EU (39%) -> BLUNT Umbrellas EU (63%) -> BLUNT Umbrellas EU (79%) -> BLUNT Umbrellas EU (94%) -> BLUNT Umbrellas EU (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/pages/all-collections` (detail, direct), `/collections/limited-editions` (detail, direct), `/collections/uv-umbrellas` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`bluntumbrellas-com`)**: Orchestrate `<section.shopify-section>` (`BLUNT Umbrellas EU`, `28.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`bluntumbrellas-com`)**: Implement `native` progression up to `11748px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`bluntumbrellas-com`)**: BLUNT Umbrellas EU (0%) -> BLUNT Umbrellas EU (8%) -> BLUNT Umbrellas EU (24%) -> BLUNT Umbrellas EU (39%) -> BLUNT Umbrellas EU (63%) -> BLUNT Umbrellas EU (79%) -> BLUNT Umbrellas EU (94%) -> BLUNT Umbrellas EU (100%).
+- **Hover Micro-Interaction (`bluntumbrellas-com` · `primary_cta`)**: Animate `color, borderColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`bluntumbrellas-com`)**: Scaffold internal routes `/pages/all-collections` (detail, direct), `/collections/limited-editions` (detail, direct), `/collections/uv-umbrellas` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `bluntumbrellas-com`.

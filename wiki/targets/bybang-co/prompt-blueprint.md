@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bybang-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "bybang-co"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 2
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#141414` ink, `#c7161d` accent)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#946ec4`)"
 ---
 
 # UI Design System & Master Generation Blueprint: bybang-co
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Estudio Bang · Architecture, Interiors, Objects & Digital Media** (`https://bybang.co/`). Estudio Bang is a Barcelona-based architecture studio working across architecture, interiors, objects and digital media. We create spaces...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#141414` ink, `#c7161d` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#946ec4`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#141414` primary typography and `#c7161d` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#141414` primary typography and `#946ec4` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`estudiobang`) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 18px`, padding `10px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`).
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 18px`, padding `10px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,12 +62,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#141414` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f5f5f2` | `var(--bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#c7161d` | `.case-contact-button--error { background: #c7161d }` |
+| **Interactive Accent / Highlight** | `#946ec4` | `var(--accent)` in `:root` |
 | **Secondary / Muted Copy** | `#2e2e2e` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ececec` | `var(--border)` in `:root` (`rgba(20, 20, 20, .08)`) |
 | **Variable Token (`--panel`)** | `#e1e1e1` | `var(--panel)` in `:root` |
 | **Variable Token (`--panel-dark`)** | `#d7d7d0` | `var(--panel-dark)` in `:root` |
-| **Variable Token (`--accent`)** | `#946ec4` | `var(--accent)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -112,11 +111,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.68,-.48,.28,1.48)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `bybang-co` stylesheet.
 - **Selector `.home-stage`**: `transition: transform .42s cubic-bezier(.2,.8,.2,1),opacity .22s ease` extracted from `bybang-co` stylesheet.
 - **Selector `.site-language__option`**: `transition: opacity .24s ease` extracted from `bybang-co` stylesheet.
+- **Selector `.clock-label__colon`**: `transition: opacity .18s linear` extracted from `bybang-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.site-chrome>` and `<main.site-home--ready>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `56160px`, deepest scrollY reached `25330px` across `2` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -134,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <main.site-home> (w=1440px)                            | │
 │ | H1: estudiobang                                                    | │
-│ | Substrate: #ffffff | Ink: #141414 | Accent: #c7161d                | │
+│ | Substrate: #ffffff | Ink: #141414 | Accent: #946ec4                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.site-home--ready>) max-w: 1440px              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -143,7 +142,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<main.site-home:nth(2)>) — Copyright Estudio Ban    | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.custom-curso) | https://bybang.co/                   │
+│ [ FOOTER (<footer.bang-mark>  ) | https://bybang.co/                   │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -163,21 +162,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<main.site-home:nth(2)>) — 1-Col (Copyright Estudio )  │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.custom-curso) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.bang-mark>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-chrome> — `bybang-co`)**:
-   - Landmark `<header class="site-chrome">` (`1376x24px`) hosting `Estudio Bang · Architecture, Interio` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-cursor-target="logo"`, `data-cursor-target="logo"`, `data-entry-signal="0"`, `data-filter="all"`), and stylesheet rule `html.lenis body { height:auto }`.
+   - Landmark `<header class="site-chrome">` (`1376x24px`) hosting `Estudio Bang · Architecture, Interio` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-cursor-target="logo"`, `data-cursor-target="logo"`, `data-entry-signal="0"`, `data-filter="all"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<main.site-home> — `estudiobang`)**:
    - Landmark `<main class="site-home site-home--ready">` presenting display lead `estudiobang` and copy excerpt *"BCN 13 : 59 BUE 09 : 59"* over `#ffffff` canvas and `#141414` ink.
 3. **Primary Showcase & Content Grid (<main.site-home--ready> — `BCN 13 : 59 BUE 09 : 59`)**:
-   - Landmark `<main class="site-home site-home--ready">` rendering section `BCN 13 : 59 BUE 09 : 59` with copy *"Copyright Estudio Bang® 2026 · Legal & Privacy · Made by Tremendo"*, asset references (`intro-01.webp`, `intro-02.webp`, `intro-03.webp`, `intro-04.webp`), and grid rule `.lenis-stopped { overflow:clip }`.
+   - Landmark `<main class="site-home site-home--ready">` rendering section `BCN 13 : 59 BUE 09 : 59` with copy *"Copyright Estudio Bang® 2026 · Legal & Privacy · Made by Tremendo"*, asset references (`intro-01.webp`, `intro-02.webp`, `intro-03.webp`, `intro-04.webp`), and grid rule `body { margin:0;min-width:320px;overscroll-behavior:none;scrollbar-width:none }`.
 4. **Interactive Detail & Feature Matrix (<main.site-home:nth(2)> — `Copyright Estudio Bang® 2026 · Leg`)**:
-   - Landmark `<main class="site-home site-home--ready">` framing `Copyright Estudio Bang® 2026 · Legal & Privacy ·` and `Copyright Estudio Bang® 2026` (*"Copyright Estudio Bang® 2026"*) with `#f5f5f2` surface cards, `#c7161d` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
-5. **Colophon & Global Directory Footer (<footer.custom-cursor__label> — `https://bybang.co/`)**:
-   - Landmark `<footer class="custom-cursor__label">` anchoring `Estudio Bang · Architecture, Int` footer links (`Overview · Index · Archive · About · Contact`), copy *"Copyright Estudio Bang® 2026 · Legal & Privacy ·"*, and `#ececec` structural dividers.
+   - Landmark `<main class="site-home site-home--ready">` framing `Copyright Estudio Bang® 2026 · Legal & Privacy ·` and `Copyright Estudio Bang® 2026` (*"Copyright Estudio Bang® 2026"*) with `#f5f5f2` surface cards, `#946ec4` accents, and `img { display:block;width:100% }`.
+5. **Colophon & Global Directory Footer (<footer.bang-mark> — `https://bybang.co/`)**:
+   - Landmark `<footer class="bang-mark">` anchoring `Estudio Bang · Architecture, Int` footer links (`Overview · Index · Archive · About · Contact`), copy *"Copyright Estudio Bang® 2026 · Legal & Privacy ·"*, and `#ececec` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=24480px`, `0%`): Active landmark `estudiobang` · sticky/fixed elements: `4`
 - **Step 02** (`y=25330px`, `46%`): Active landmark `estudiobang` · sticky/fixed elements: `4`
@@ -192,13 +191,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `bybang-co` (**Estudio Bang · Architecture, Interiors, Objects & Digital Media** — `https://bybang.co/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#141414` ink, `#c7161d` accent).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#946ec4`).
 - **Identity & Domain Context**: Estudio Bang is a Barcelona-based architecture studio working across architecture, interiors, objects and digital media. We create spaces...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#141414`, **Accent / Highlight**: `#c7161d`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#141414`, **Accent / Highlight**: `#946ec4`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#141414` primary typography and `#c7161d` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#141414` primary typography and `#946ec4` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`estudiobang`) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 18px`, padding `10px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`).
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 18px`, padding `10px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `bybang-co` in your global stylesheet:
@@ -228,12 +227,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#141414` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f5f5f2` — grounded in `var(--bg)` in `:root`
-- **Interactive Accent / Highlight**: `#c7161d` — grounded in `.case-contact-button--error { background: #c7161d }`
+- **Interactive Accent / Highlight**: `#946ec4` — grounded in `var(--accent)` in `:root`
 - **Secondary / Muted Copy**: `#2e2e2e` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#ececec` — grounded in `var(--border)` in `:root` (`rgba(20, 20, 20, .08)`)
 - **Variable Token (`--panel`)**: `#e1e1e1` — grounded in `var(--panel)` in `:root`
 - **Variable Token (`--panel-dark`)**: `#d7d7d0` — grounded in `var(--panel-dark)` in `:root`
-- **Variable Token (`--accent`)**: `#946ec4` — grounded in `var(--accent)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×1656px` (full-page live capture (1656px), `1440px` standard desktop width).
@@ -257,20 +255,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `bybang-co` (`Estudio Bang · Architecture, Interiors, Objects & Digital Media`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-chrome> — `bybang-co`)**:
-   - DOM & Selectors: Landmark `<header class="site-chrome">` (`1376x24px`) hosting `Estudio Bang · Architecture, Interio` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-cursor-target="logo"`, `data-cursor-target="logo"`, `data-entry-signal="0"`, `data-filter="all"`), and stylesheet rule `html.lenis body { height:auto }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-chrome> — `bybang-co`)` (`bybang-co`) adapts across `@media (max-width:700px)`, `@media (max-width:980px)`, `@media (max-width:1100px)`, `@media (max-width:760px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.68,-.48,.28,1.48)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="site-chrome">` (`1376x24px`) hosting `Estudio Bang · Architecture, Interio` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-cursor-target="logo"`, `data-cursor-target="logo"`, `data-entry-signal="0"`, `data-filter="all"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-chrome> — bybang-co)** (`bybang-co`) adapts across `@media (max-width:700px)`, `@media (max-width:980px)`, `@media (max-width:1100px)`, `@media (max-width:760px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.68,-.48,.28,1.48)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<main.site-home> — `estudiobang`)**:
    - DOM & Selectors: Landmark `<main class="site-home site-home--ready">` presenting display lead `estudiobang` and copy excerpt *"BCN 13 : 59 BUE 09 : 59"* over `#ffffff` canvas and `#141414` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#141414` headline `estudiobang`.
 3. **Primary Showcase & Content Grid (<main.site-home--ready> — `BCN 13 : 59 BUE 09 : 59`)**:
-   - DOM & Selectors: Landmark `<main class="site-home site-home--ready">` rendering section `BCN 13 : 59 BUE 09 : 59` with copy *"Copyright Estudio Bang® 2026 · Legal & Privacy · Made by Tremendo"*, asset references (`intro-01.webp`, `intro-02.webp`, `intro-03.webp`, `intro-04.webp`), and grid rule `.lenis-stopped { overflow:clip }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.site-home--ready> — `BCN 13 : 59 BUE 09 : 59`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="site-home site-home--ready">` rendering section `BCN 13 : 59 BUE 09 : 59` with copy *"Copyright Estudio Bang® 2026 · Legal & Privacy · Made by Tremendo"*, asset references (`intro-01.webp`, `intro-02.webp`, `intro-03.webp`, `intro-04.webp`), and grid rule `body { margin:0;min-width:320px;overscroll-behavior:none;scrollbar-width:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.site-home--ready> — BCN 13 : 59 BUE 09 : 59)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.site-home:nth(2)> — `Copyright Estudio Bang® 2026 · Leg`)**:
-   - DOM & Selectors: Landmark `<main class="site-home site-home--ready">` framing `Copyright Estudio Bang® 2026 · Legal & Privacy ·` and `Copyright Estudio Bang® 2026` (*"Copyright Estudio Bang® 2026"*) with `#f5f5f2` surface cards, `#c7161d` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.site-home:nth(2)> — `Copyright Estudio Bang® 2026 · Leg`)` uses `999px`, `8px`, `6px`, `50%` radii, `#c7161d` highlights, and assets (intro-01.webp, intro-02.webp, intro-03.webp).
-5. **Colophon & Global Directory Footer (<footer.custom-cursor__label> — `https://bybang.co/`)**:
-   - DOM & Selectors: Landmark `<footer class="custom-cursor__label">` anchoring `Estudio Bang · Architecture, Int` footer links (`Overview · Index · Archive · About · Contact`), copy *"Copyright Estudio Bang® 2026 · Legal & Privacy ·"*, and `#ececec` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.custom-cursor__label> — `https://bybang.co/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `18px` grid gap and attributes (data-cursor-target="logo", data-cursor-target="logo", data-entry-signal="0").
+   - DOM & Selectors: Landmark `<main class="site-home site-home--ready">` framing `Copyright Estudio Bang® 2026 · Legal & Privacy ·` and `Copyright Estudio Bang® 2026` (*"Copyright Estudio Bang® 2026"*) with `#f5f5f2` surface cards, `#946ec4` accents, and `img { display:block;width:100% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.site-home:nth(2)> — Copyright Estudio Bang® 2026 · Leg)** uses `999px`, `8px`, `6px`, `50%` radii, `#946ec4` highlights, and assets (intro-01.webp, intro-02.webp, intro-03.webp).
+5. **Colophon & Global Directory Footer (<footer.bang-mark> — `https://bybang.co/`)**:
+   - DOM & Selectors: Landmark `<footer class="bang-mark">` anchoring `Estudio Bang · Architecture, Int` footer links (`Overview · Index · Archive · About · Contact`), copy *"Copyright Estudio Bang® 2026 · Legal & Privacy ·"*, and `#ececec` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bang-mark> — https://bybang.co/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `18px` grid gap and attributes (data-cursor-target="logo", data-cursor-target="logo", data-entry-signal="0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"BCN 13 : 59 BUE 09 : 59"*
@@ -280,20 +278,22 @@ Scaffold `bybang-co` (`Estudio Bang · Architecture, Interiors, Objects & Digita
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.68,-.48,.28,1.48)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`bybang-co`)**:
-- `html.lenis body { height:auto }`
-- `.lenis-stopped { overflow:clip }`
 - `.lenis.lenis-smooth iframe { pointer-events:none }`
-- `.lenis.lenis-autoToggle { transition-property:overflow;transition-duration:1ms;transition-behavior... }`
-- `selection { background:000;color:fff }`
+- `body { margin:0;min-width:320px;overscroll-behavior:none;scrollbar-width:none }`
+- `img { display:block;width:100% }`
+- `.public-experience { min-height:100vh;overscroll-behavior-x:none;overflow-x:clip;position:rel... }`
+- `.not-found__scroll-spacer { height:calc(100svh + 4180px);pointer-events:none }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `bybang-co` stylesheet.
 - **Selector `.home-stage`**: `transition: transform .42s cubic-bezier(.2,.8,.2,1),opacity .22s ease` extracted from `bybang-co` stylesheet.
 - **Selector `.site-language__option`**: `transition: opacity .24s ease` extracted from `bybang-co` stylesheet.
+- **Selector `.clock-label__colon`**: `transition: opacity .18s linear` extracted from `bybang-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.site-chrome>` and `<main.site-home--ready>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `56160px` across 2 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: estudiobang (0%) -> estudiobang (46%).
+- **Dynamic Hero Entry Choreography (`bybang-co`)**: Orchestrate `<main.site-home>` (`estudiobang`, `74.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`bybang-co`)**: Implement `native` progression up to `56160px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`bybang-co`)**: estudiobang (0%) -> estudiobang (46%).
+- **Hover & State Micro-Physics (`bybang-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.site-home>` and `<main.site-home--ready>` with `cubic-bezier(.2,.8,.2,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `bybang-co`.

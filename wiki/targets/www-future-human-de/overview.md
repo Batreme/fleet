@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-future-human-de"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://www.future-human.de/"
 final_url: "https://www.future-human.de/"
 status: analyzed

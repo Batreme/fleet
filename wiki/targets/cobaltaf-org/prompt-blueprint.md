@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: cobaltaf-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "cobaltaf-org"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0047ba` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: cobaltaf-org
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Cobalt Abortion Fund** (`https://cobaltaf.org/`). Read privacy and digital security tips here →
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0047ba` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0047ba` accents.
   - **Grounded Typographic Hierarchy**: Pairs `bookmania` for display copy (`Abortion Seekers`) with `Poppins`.
-  - **Calibrated Spatial Grid & Motion**: Combines `100rem` container bounds (`gap: 2%`, padding `8px`) with `cubic-bezier(0.23,1,0.32,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `100rem` container bounds (`gap: 2%`, padding `8px`) with `cubic-bezier(0.23,1,0.32,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6741px` / doc `7718px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `100rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `8px` lateral canvas padding with `2%` grid gap.
-- **Border Radius Scale**: `8px`, `var(--border-radius)`, `50%`, `4px`.
+- **Border Radius Scale**: `8px`, `50%`, `4px`, `3px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100rem`, `gap: 2%`).
@@ -62,8 +62,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `#sb_instagram .sbi_follow_btn a { background: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#468847` | `var(--success-text-color)` in `:root` |
+| **Interactive Accent / Highlight** | `#0047ba` | `#sb_instagram .sbi_follow_btn a { background: #0047ba }` |
+| **Secondary / Muted Copy** | `#667085` | `var(--text-color-disabled)` in `:root` |
 | **Structural Hairline Border** | `#dcdee2` | `var(--ss-border-color)` in `:root` |
 | **Variable Token (`--ss-primary-color`)** | `#5897fb` | `var(--ss-primary-color)` in `:root` |
 | **Variable Token (`--ss-font-color`)** | `#4d4d4d` | `var(--ss-font-color)` in `:root` |
@@ -102,10 +102,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 95.368px`, `line-height: 100.136px`, `font-weight: 400`); rule `,h1` (`font-size: clamp(2.5658rem,1.4795rem + 5...`, `font-weight: 400`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 61.0352px`, `line-height: 64.087px`, `font-weight: 500`); rule `,h2` (`font-size: clamp(2.0273rem,1.4553rem + 2...`, `font-weight: 500`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 95.368px`, `line-height: 100.136px`, `font-weight: 400`); rule `h1` (`font-size: clamp(2.5658rem,1.4795rem + 5...`, `font-weight: 400`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 61.0352px`, `line-height: 64.087px`, `font-weight: 500`); rule `h2` (`font-size: clamp(2.0273rem,1.4553rem + 2...`, `font-weight: 500`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); rule `p` (`font-size: var(--form-desc-size)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--container-small: 76rem`, `--label-padding: 0px 0px 5px 0px`; rule `,small` (`font-size: clamp(.8rem,.9173rem + -.1422...`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--container-small: 76rem`, `--label-padding: 0px 0px 5px 0px`; rule `small` (`font-size: clamp(.8rem,.9173rem + -.1422...`).
 
 ---
 
@@ -116,10 +116,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.with_frm_style .frm_form_fields`**: `transition: opacity 0.1s linear` extracted from `cobaltaf-org` stylesheet.
-- **Selector `with_frm_style input:-webkit-auto...`**: `transition: background-color 5000s ease-in-out 0s` extracted from `cobaltaf-org` stylesheet.
-- **Selector `rm_inside_container > textarea::p...`**: `transition: opacity 0.3s ease-in` extracted from `cobaltaf-org` stylesheet.
+- **Selector `.with_frm_style input:-webkit-autofill:focus`**: `transition: background-color 5000s ease-in-out 0s` extracted from `cobaltaf-org` stylesheet.
+- **Selector `#frm_loading .progress-bar`**: `transition: width 0.6s ease 0s` extracted from `cobaltaf-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.23,1,0.32,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.section-2>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7718px`, deepest scrollY reached `6741px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -140,7 +140,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.section> (w=1440px)                           | │
 │ | H1: Abortion Seekers                                               | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0047ba                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section-2>) max-w: 100rem                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,13 +175,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `cobaltaf-org`)**:
-   - Landmark `<header class="header js-header">` (`1440x89px`) hosting `Cobalt Abortion Fund` navigation (`Support · Services · Find A Clinic · Resources · Necesito Apoyo`), DOM attributes (`data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`, `data-acsb-force-visible="true"`, `data-acsb`), and stylesheet rule `.with_frm_style .frm_button.frm_h... { display:none; }`.
+   - Landmark `<header class="header js-header">` (`1440x89px`) hosting `Cobalt Abortion Fund` navigation (`Support · Services · Find A Clinic · Resources · Necesito Apoyo`), DOM attributes (`data-acsb`, `data-toggle="collapse"`, `data-srcset="https://cobaltaf.org/..."`, `data-srcset="https://cobaltaf.org/..."`), and stylesheet rule `input:-webkit-autofill { -webkit-box-shadow: 0 0 0 30px white inset; }`.
 2. **Hero Stage & Focal Lead (<section.section> — `Abortion Seekers`)**:
    - Landmark `<section class="section section-1">` presenting display lead `Abortion Seekers` and copy excerpt *"Read privacy and digital security tips here →"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section-2> — `Cobalt Abortion Fund provides dire`)**:
-   - Landmark `<section class="section section-2">` rendering section `Cobalt Abortion Fund provides direct financial as...` with copy *"Cobalt Abortion Fund provides direct financial assistance for abo"*, asset references (`analytics.js`, `gtm.js`, `static.addtoany.com`, `maps.googleapis.com`), and grid rule `le .frm-show-form div.frm_descrip... { text-align: var(--form-align); }`.
+   - Landmark `<section class="section section-2">` rendering section `Cobalt Abortion Fund provides direct financial as...` with copy *"Cobalt Abortion Fund provides direct financial assistance for abo"*, asset references (`static.addtoany.com`, `maps.googleapis.com`, `embed`, `formidableforms.css`), and grid rule `.with_frm_style fieldset { min-width:0;display: block; }`.
 4. **Interactive Detail & Feature Matrix (<section.section-3> — `Whatever your reason is for gettin`)**:
-   - Landmark `<section class="section section-3">` framing `Whatever your reason is for getting an abortion,...` and `Our Services` (*"We exist to support anyone seeking abortion care at one of the cl"*) with `#dddddd` surface cards, `#0000ff` accents, and `input:-webkit-autofill { -webkit-box-shadow: 0 0 0 30px white inset; }`.
+   - Landmark `<section class="section section-3">` framing `Whatever your reason is for getting an abortion,...` and `Our Services` (*"We exist to support anyone seeking abortion care at one of the cl"*) with `#dddddd` surface cards, `#0047ba` accents, and `legend.frm_hidden { display:none !important; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://cobaltaf.org/`)**:
    - Landmark `<footer class="footer">` anchoring `Cobalt Abortion Fund` footer links (`Support · Services · Find A Clinic · Resources · Necesito Apoyo`), copy *"We know there are many barriers people face while trying to "*, and `#dcdee2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,13 +209,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `cobaltaf-org` (**Cobalt Abortion Fund** — `https://cobaltaf.org/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0047ba` accent).
 - **Identity & Domain Context**: Read privacy and digital security tips here →
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0047ba`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0047ba` accents.
   - **Grounded Typographic Hierarchy**: Pairs `bookmania` for display copy (`Abortion Seekers`) with `Poppins`.
-  - **Calibrated Spatial Grid & Motion**: Combines `100rem` container bounds (`gap: 2%`, padding `8px`) with `cubic-bezier(0.23,1,0.32,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `100rem` container bounds (`gap: 2%`, padding `8px`) with `cubic-bezier(0.23,1,0.32,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `cobaltaf-org` in your global stylesheet:
@@ -245,8 +245,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `#sb_instagram .sbi_follow_btn a { background: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#468847` — grounded in `var(--success-text-color)` in `:root`
+- **Interactive Accent / Highlight**: `#0047ba` — grounded in `#sb_instagram .sbi_follow_btn a { background: #0047ba }`
+- **Secondary / Muted Copy**: `#667085` — grounded in `var(--text-color-disabled)` in `:root`
 - **Structural Hairline Border**: `#dcdee2` — grounded in `var(--ss-border-color)` in `:root`
 - **Variable Token (`--ss-primary-color`)**: `#5897fb` — grounded in `var(--ss-primary-color)` in `:root`
 - **Variable Token (`--ss-font-color`)**: `#4d4d4d` — grounded in `var(--ss-font-color)` in `:root`
@@ -263,34 +263,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100rem`, `gap: 2%`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `8px` horizontal padding
 - **Media Queries**: `@media only screen and (max-width: 750px)`, `@media only screen and (max-width: 600px)`, `@media (max-width: 640px)`, `@media screen and (-webkit-min-device-pixel-ratio: 0)`
-- **Corner Radii**: `8px`, `var(--border-radius)`, `50%`, `4px`
+- **Corner Radii**: `8px`, `50%`, `4px`, `3px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `bookmania`
 - **Body Font Stack**: `Poppins`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 95.368px`, `line-height: 100.136px`, `font-weight: 400`); rule `,h1` (`font-size: clamp(2.5658rem,1.4795rem + 5...`, `font-weight: 400`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 61.0352px`, `line-height: 64.087px`, `font-weight: 500`); rule `,h2` (`font-size: clamp(2.0273rem,1.4553rem + 2...`, `font-weight: 500`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 95.368px`, `line-height: 100.136px`, `font-weight: 400`); rule `h1` (`font-size: clamp(2.5658rem,1.4795rem + 5...`, `font-weight: 400`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 61.0352px`, `line-height: 64.087px`, `font-weight: 500`); rule `h2` (`font-size: clamp(2.0273rem,1.4553rem + 2...`, `font-weight: 500`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); rule `p` (`font-size: var(--form-desc-size)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--container-small: 76rem`, `--label-padding: 0px 0px 5px 0px`; rule `,small` (`font-size: clamp(.8rem,.9173rem + -.1422...`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--container-small: 76rem`, `--label-padding: 0px 0px 5px 0px`; rule `small` (`font-size: clamp(.8rem,.9173rem + -.1422...`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `cobaltaf-org` (`Cobalt Abortion Fund`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `cobaltaf-org`)**:
-   - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x89px`) hosting `Cobalt Abortion Fund` navigation (`Support · Services · Find A Clinic · Resources · Necesito Apoyo`), DOM attributes (`data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`, `data-acsb-force-visible="true"`, `data-acsb`), and stylesheet rule `.with_frm_style .frm_button.frm_h... { display:none; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `cobaltaf-org`)` (`cobaltaf-org`) adapts across `@media only screen and (max-width: 750px)`, `@media only screen and (max-width: 600px)`, `@media (max-width: 640px)`, `@media screen and (-webkit-min-device-pixel-ratio: 0)` with `cubic-bezier(0.23,1,0.32,1)`, `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(.28,.84,.42,1)` transitions and links `Support · Services · Find A Clinic · Resources · Necesito Apoyo`.
+   - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x89px`) hosting `Cobalt Abortion Fund` navigation (`Support · Services · Find A Clinic · Resources · Necesito Apoyo`), DOM attributes (`data-acsb`, `data-toggle="collapse"`, `data-srcset="https://cobaltaf.org/..."`, `data-srcset="https://cobaltaf.org/..."`), and stylesheet rule `input:-webkit-autofill { -webkit-box-shadow: 0 0 0 30px white inset; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — cobaltaf-org)** (`cobaltaf-org`) adapts across `@media only screen and (max-width: 750px)`, `@media only screen and (max-width: 600px)`, `@media (max-width: 640px)`, `@media screen and (-webkit-min-device-pixel-ratio: 0)` with `cubic-bezier(0.23,1,0.32,1)`, `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(.28,.84,.42,1)` transitions and links `Support · Services · Find A Clinic · Resources · Necesito Apoyo`.
 2. **Hero Stage & Focal Lead (<section.section> — `Abortion Seekers`)**:
    - DOM & Selectors: Landmark `<section class="section section-1">` presenting display lead `Abortion Seekers` and copy excerpt *"Read privacy and digital security tips here →"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Abortion Seekers`.
 3. **Primary Showcase & Content Grid (<section.section-2> — `Cobalt Abortion Fund provides dire`)**:
-   - DOM & Selectors: Landmark `<section class="section section-2">` rendering section `Cobalt Abortion Fund provides direct financial as...` with copy *"Cobalt Abortion Fund provides direct financial assistance for abo"*, asset references (`analytics.js`, `gtm.js`, `static.addtoany.com`, `maps.googleapis.com`), and grid rule `le .frm-show-form div.frm_descrip... { text-align: var(--form-align); }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section-2> — `Cobalt Abortion Fund provides dire`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100rem`, `gap: 2%`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section section-2">` rendering section `Cobalt Abortion Fund provides direct financial as...` with copy *"Cobalt Abortion Fund provides direct financial assistance for abo"*, asset references (`static.addtoany.com`, `maps.googleapis.com`, `embed`, `formidableforms.css`), and grid rule `.with_frm_style fieldset { min-width:0;display: block; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section-2> — Cobalt Abortion Fund provides dire)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100rem`, `gap: 2%`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section-3> — `Whatever your reason is for gettin`)**:
-   - DOM & Selectors: Landmark `<section class="section section-3">` framing `Whatever your reason is for getting an abortion,...` and `Our Services` (*"We exist to support anyone seeking abortion care at one of the cl"*) with `#dddddd` surface cards, `#0000ff` accents, and `input:-webkit-autofill { -webkit-box-shadow: 0 0 0 30px white inset; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section-3> — `Whatever your reason is for gettin`)` uses `8px`, `var(--border-radius)`, `50%`, `4px` radii, `#0000ff` highlights, and assets (analytics.js, gtm.js, static.addtoany.com).
+   - DOM & Selectors: Landmark `<section class="section section-3">` framing `Whatever your reason is for getting an abortion,...` and `Our Services` (*"We exist to support anyone seeking abortion care at one of the cl"*) with `#dddddd` surface cards, `#0047ba` accents, and `legend.frm_hidden { display:none !important; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section-3> — Whatever your reason is for gettin)** uses `8px`, `50%`, `4px`, `3px` radii, `#0047ba` highlights, and assets (static.addtoany.com, maps.googleapis.com, embed).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://cobaltaf.org/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Cobalt Abortion Fund` footer links (`Support · Services · Find A Clinic · Resources · Necesito Apoyo`), copy *"We know there are many barriers people face while trying to "*, and `#dcdee2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://cobaltaf.org/`)` aligns to `100rem` (non-`@media` desktop container stylesheet rule) with `8px` lateral canvas padding with `2%` grid gap and attributes (data-acsb-sr-alert="true", data-acsb-sr-only="true", data-acsb-force-visible="true").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://cobaltaf.org/)** aligns to `100rem` (non-`@media` desktop container stylesheet rule) with `8px` lateral canvas padding with `2%` grid gap and attributes (data-acsb, data-toggle="collapse", data-srcset="https://cobaltaf.org/...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Read privacy and digital security tips here →"*
@@ -301,22 +301,23 @@ Scaffold `cobaltaf-org` (`Cobalt Abortion Fund`) with these exact structural reg
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.23,1,0.32,1)`, `cubic-bezier(0.77,0,0.175,1)`, `cubic-bezier(.28,.84,.42,1)`
 - **Extracted Stylesheet Rules (`cobaltaf-org`)**:
-- `.with_frm_style .frm_button.frm_h... { display:none; }`
-- `le .frm-show-form div.frm_descrip... { text-align: var(--form-align); }`
 - `input:-webkit-autofill { -webkit-box-shadow: 0 0 0 30px white inset; }`
 - `.with_frm_style fieldset { min-width:0;display: block; }`
-- `.with_frm_style fieldset fieldset { border:none;margin:0;padding:0;background-color:transparent; }`
+- `legend.frm_hidden { display:none !important; }`
+- `.with_frm_style .frm_doing_ajax { opacity:.5; }`
+- `.with_frm_style .frm_required { color: var(--required-color);font-weight: var(--required-weight); }`
 - **Per-Selector Transition Rules**:
 - **Selector `.with_frm_style .frm_form_fields`**: `transition: opacity 0.1s linear` extracted from `cobaltaf-org` stylesheet.
-- **Selector `with_frm_style input:-webkit-auto...`**: `transition: background-color 5000s ease-in-out 0s` extracted from `cobaltaf-org` stylesheet.
-- **Selector `rm_inside_container > textarea::p...`**: `transition: opacity 0.3s ease-in` extracted from `cobaltaf-org` stylesheet.
+- **Selector `.with_frm_style input:-webkit-autofill:focus`**: `transition: background-color 5000s ease-in-out 0s` extracted from `cobaltaf-org` stylesheet.
+- **Selector `#frm_loading .progress-bar`**: `transition: width 0.6s ease 0s` extracted from `cobaltaf-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.23,1,0.32,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.section-2>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7718px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Cobalt Abortion Fund provid... (0%) -> Whatever your reason is for... (13%) -> Our Services (25%) -> How the Cobalt Abortion Fun... (38%) -> Hours of Operation + Respon... (62%) -> Cobalt Abortion Fund staff... (75%) -> Donors (87%) -> Footer (99%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.3s, 0.3s ease-in, ease-in`.
-- **Multi-Page Routes**: Scaffold internal routes `/services/` (listing, direct), `/find-a-clinic/` (other, direct), `/resources/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`cobaltaf-org`)**: Orchestrate `<section.section>` (`Abortion Seekers`, `95.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.23,1,0.32,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`cobaltaf-org`)**: Implement `native` progression up to `7718px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`cobaltaf-org`)**: Cobalt Abortion Fund provid... (0%) -> Whatever your reason is for... (13%) -> Our Services (25%) -> How the Cobalt Abortion Fun... (38%) -> Hours of Operation + Respon... (62%) -> Cobalt Abortion Fund staff... (75%) -> Donors (87%) -> Footer (99%).
+- **Hover Micro-Interaction (`cobaltaf-org` · `primary_cta`)**: Animate `color, backgroundColor` with `0.3s, 0.3s ease-in, ease-in` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`cobaltaf-org`)**: Scaffold internal routes `/services/` (listing, direct), `/find-a-clinic/` (other, direct), `/resources/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `cobaltaf-org`.

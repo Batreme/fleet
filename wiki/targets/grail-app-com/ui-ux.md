@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: grail-app-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -38,10 +38,9 @@ http_status: 200
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1c1c1e` | `var(--shell-text)` in `:root` |
 | **Interactive Accent / Highlight** | `#c9a24a` | `var(--accent)` in `:root` |
-| **Secondary / Muted Copy** | `#71717a` | `var(--landing-text-secondary)` in `:root` |
-| **Structural Hairline Border** | `#010102` | `var(--landing-border)` in `:root` (`18181b0f`) |
+| **Secondary / Muted Copy** | `#8e8e93` | `var(--text-secondary)` in `:root` |
+| **Structural Hairline Border** | `#242424` | `var(--pill-border)` in `:root` (`ffffff24`) |
 | **Variable Token (`--bg-secondary`)** | `#f2f2f7` | `var(--bg-secondary)` in `:root` |
-| **Variable Token (`--text-secondary`)** | `#8e8e93` | `var(--text-secondary)` in `:root` |
 | **Variable Token (`--text-tertiary`)** | `#c7c7cc` | `var(--text-tertiary)` in `:root` |
 | **Variable Token (`--text-quaternary`)** | `#d1d1d6` | `var(--text-quaternary)` in `:root` |
 | **Variable Token (`--tint`)** | `#007aff` | `var(--tint)` in `:root` |
@@ -76,12 +75,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.lenis> — `grail-app-com`)**:
-   - Landmark `<header class="lenis">` (`1440x900px`) hosting `Grail: Real-world quests, every day` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-controls="true"`, `data-guild-title="true"`, `data-tile="true"`, `data-side="right"`), and stylesheet rule `after { box-sizing:border-box;margin:0;padding:0 }`.
+   - Landmark `<header class="lenis">` (`1440x900px`) hosting `Grail: Real-world quests, every day` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-controls="true"`, `data-guild-title="true"`), and stylesheet rule `root { width:100%;height:100% }`.
 2. **Hero Stage & Focal Lead (<section.home-root> — `RECLAIMYOURLIFE`)**:
    - Landmark `<section class="home-root">` presenting display lead `RECLAIMYOURLIFE` and copy excerpt *"One real-world quest a day. Four stats that go up when you do thi"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.sr-only> — `Everyone's out living. You're watc`)**:
-   - Landmark `<section class="sr-only">` rendering section `Everyone's out living. You're watching them do it...` with copy *"Same week, over and over, until you can't tell them apart. You ke"*, asset references (`Fav.svg`, `Fav.png`, `Switzer-Variable.woff2`, `PPPangaia-Light.woff2`), and grid rule `root { width:100%;height:100% }`.
-4. **Interactive Detail & Feature Matrix (<section> — `Same week, over and over, until yo`)**:
-   - Landmark `<section>` landmark framing `Same week, over and over, until you can't tell t` and `Now there’s a clock on it. Forty-eight hours to ` (*"Now there’s a clock on it. Forty-eight hours to go do the thing, "*) with `#1c1c1e` surface cards, `#c9a24a` accents, and `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`.
+3. **Primary Showcase & Content Grid (<section> — `One real-world quest a day. Four s`)**:
+   - Landmark `<section>` landmark rendering section `One real-world quest a day. Four stats that go u` with copy *"Same week, over and over, until you can't tell them apart. You ke"*, asset references (`Fav.svg`, `Fav.png`, `Switzer-Variable.woff2`, `PPPangaia-Light.woff2`), and grid rule `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`.
+4. **Interactive Detail & Feature Matrix (<section:nth(2)> — `Same week, over and over, until yo`)**:
+   - Landmark `<section>` landmark framing `Same week, over and over, until you can't tell t` and `It starts as one quest.` (*"It starts as one quest."*) with `#1c1c1e` surface cards, `#c9a24a` accents, and `._copy_1lt29_33 { flex:320px;margin:0;font-size:13px;line-height:1.45 }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://grail-app.com/`)**:
-   - Landmark `<footer>` landmark anchoring `Grail: Real-world quests, every ` footer links (`Overview · Index · Archive · About · Contact`), copy *"Not 24, since a day is too easy to lose to work or weather o"*, and `#010102` structural dividers.
+   - Landmark `<footer>` landmark anchoring `Grail: Real-world quests, every ` footer links (`Overview · Index · Archive · About · Contact`), copy *"It rarely stays that way."*, and `#242424` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-glowingcheetah-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-glowingcheetah-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-glowingcheetah-com
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Glowing Cheetah Studios · Father & Son Indie Game Studio** (`https://www.glowingcheetah.com/`). Glowing Cheetah is a father and son indie studio making games, books and animation. Creators of Pigeon’s Mission, a pixel platformer on S...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#131313` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffff00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Ojuju` for display copy (`WE CRAFT STORIES`) with `Circular Std` and `SF Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px 32px`, padding `4px`) with `cubic-bezier(.2,.8,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px 32px`, padding `4px`) with `cubic-bezier(.2,.8,.2,1)` easing.
 
 ---
 
@@ -61,12 +61,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#131313` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#b00020` | `.sc-logic-error { background: #b00020 }` |
-| **Interactive Accent / Highlight** | `#ffff00` | `a:hover { color: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#1f1f1f` | live computed `p` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#262626` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffff00` | `.gc-menu__links a:active .gc-me... { color: yellow }` (`#ffff00`) |
+| **Secondary / Muted Copy** | `#fffdb8` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#2f2f2f` | `var(--line-1)` in `:root` (`rgba(255,255,255,.12)`) |
+| **Variable Token (`--night`)** | `#1f1f1f` | `var(--night)` in `:root` |
 | **Variable Token (`--night-2`)** | `#2a2a2a` | `var(--night-2)` in `:root` |
-| **Variable Token (`--yellow`)** | `#fffdb8` | `var(--yellow)` in `:root` |
 | **Variable Token (`--yellow-glow`)** | `#d5b123` | `var(--yellow-glow)` in `:root` |
 | **Variable Token (`--yellow-deep`)** | `#b8981c` | `var(--yellow-deep)` in `:root` |
 | **Variable Token (`--ember`)** | `#df7042` | `var(--ember)` in `:root` |
@@ -114,11 +114,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `::after`**: `transition: 0s !important` extracted from `www-glowingcheetah-com` stylesheet.
 - **Selector `.gc-menu__word`**: `transition: color .2s` extracted from `www-glowingcheetah-com` stylesheet.
-- **Selector `html.gc-rv [data-rv]`**: `transition: opacity .8s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezie...` extracted from `www-glowingcheetah-com` stylesheet.
+- **Selector `html.gc-rv [data-rv="img"] img`**: `transition: transform 1.4s cubic-bezier(.2,.8,.2,1)` extracted from `www-glowingcheetah-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<nav.gc-rv>` and `<section.gc-skip>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.sc-host>` and `<section.gc-skip>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8559px`, deepest scrollY reached `7659px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -145,9 +144,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 │ | | We craft stories             |  | An indie studio              | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.gc-intro__panel>) — Pigeon's Mission       | │
+│ | DETAIL MODULE (<section.gc-sr>) — Pigeon's Mission                 | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.gc-sr>      ) | https://www.glowingcheetah.com/      │
+│ [ FOOTER (<footer.gc-title>   ) | https://www.glowingcheetah.com/      │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -165,23 +164,23 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 │ | [ Item 1: We craft stories                                       ] | │
 │ | [ Item 2: An indie studio                                        ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.gc-intro__panel) — 1-Col (Pigeon's Mission) | │
+│ | DETAIL STACK (<section.gc-sr>) — 1-Col (Pigeon's Mission)          | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.gc-sr>      ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.gc-title>   ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.gc-rv> — `www-glowingcheetah-com`)**:
-   - Landmark `<nav class="gc-rv">` (`1440x144px`) hosting `Glowing Cheetah Studios · Father & S` navigation (`Projects · Team · Contact`), DOM attributes (`data-dc-tpl="1"`, `data-sc-name="Root"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`), and stylesheet rule `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`.
+   - Landmark `<nav class="gc-rv">` (`1440x144px`) hosting `Glowing Cheetah Studios · Father & S` navigation (`Projects · Team · Contact`), DOM attributes (`data-sc-name="Root"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-screen-label="Home"`), and stylesheet rule `.sc-host.sc-has-error { position:relative }`.
 2. **Hero Stage & Focal Lead (<section.sc-host> — `WE CRAFT STORIES`)**:
    - Landmark `<section class="sc-host">` presenting display lead `WE CRAFT STORIES` and copy excerpt *"We're a father and son creative studio bringing stories to life t"* over `#131313` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.gc-skip> — `We craft stories`)**:
-   - Landmark `<section class="gc-skip">` rendering section `We craft stories` with copy *"We're a father and son creative studio bringing stories to life t"*, asset references (`clarity.js`, `ylwyja15eg`, `icon.svg`, `favicon-32.png`), and grid rule `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`.
-4. **Interactive Detail & Feature Matrix (<section.gc-intro__panel> — `An indie studio`)**:
-   - Landmark `<section class="gc-intro__panel">` framing `An indie studio` and `Pigeon's Mission` (*"Fly into a world of excitement as Archie embarks on a mission to "*) with `#b00020` surface cards, `#ffff00` accents, and `.sc-host.sc-has-error { position:relative }`.
-5. **Colophon & Global Directory Footer (<footer.gc-sr> — `https://www.glowingcheetah.com/`)**:
-   - Landmark `<footer class="gc-sr">` anchoring `Glowing Cheetah Studios · Father` footer links (`Projects · Team · Contact`), copy *"A sci-fi epic rooted in Afrofuturism about three interconnec"*, and `#2f2f2f` structural dividers.
+   - Landmark `<section class="gc-skip">` rendering section `We craft stories` with copy *"We're a father and son creative studio bringing stories to life t"*, asset references (`icon.svg`, `ojuju-latin-1.woff2`, `thanks.woff2`, `circularstd-book.woff2`), and grid rule `a:hover { color:var(--link-hover);text-shadow:var(--glow-sm) }`.
+4. **Interactive Detail & Feature Matrix (<section.gc-sr> — `An indie studio`)**:
+   - Landmark `<section class="gc-sr">` framing `An indie studio` and `Pigeon's Mission` (*"Fly into a world of excitement as Archie embarks on a mission to "*) with `#262626` surface cards, `#ffff00` accents, and `x-dc { display:none!important }`.
+5. **Colophon & Global Directory Footer (<footer.gc-title> — `https://www.glowingcheetah.com/`)**:
+   - Landmark `<footer class="gc-title">` anchoring `Glowing Cheetah Studios · Father` footer links (`Projects · Team · Contact`), copy *"A sci-fi epic rooted in Afrofuturism about three interconnec"*, and `#2f2f2f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `WE CRAFT STORIES` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `11%`): Active landmark `AN INDIE STUDIO` · sticky/fixed elements: `0`
@@ -202,13 +201,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-glowingcheetah-com` (**Glowing Cheetah Studios · Father & Son Indie Game Studio** — `https://www.glowingcheetah.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent).
 - **Identity & Domain Context**: Glowing Cheetah is a father and son indie studio making games, books and animation. Creators of Pigeon’s Mission, a pixel platformer on S...
 - **Primary Substrate**: `#131313` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ffff00`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#131313` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffff00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Ojuju` for display copy (`WE CRAFT STORIES`) with `Circular Std` and `SF Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px 32px`, padding `4px`) with `cubic-bezier(.2,.8,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20px 32px`, padding `4px`) with `cubic-bezier(.2,.8,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-glowingcheetah-com` in your global stylesheet:
@@ -237,12 +236,12 @@ Declare and consume these exact custom properties extracted from `www-glowingche
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#131313` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#b00020` — grounded in `.sc-logic-error { background: #b00020 }`
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `a:hover { color: yellow }` (`#ffff00`)
-- **Secondary / Muted Copy**: `#1f1f1f` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#262626` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.gc-menu__links a:active .gc-me... { color: yellow }` (`#ffff00`)
+- **Secondary / Muted Copy**: `#fffdb8` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#2f2f2f` — grounded in `var(--line-1)` in `:root` (`rgba(255,255,255,.12)`)
+- **Variable Token (`--night`)**: `#1f1f1f` — grounded in `var(--night)` in `:root`
 - **Variable Token (`--night-2`)**: `#2a2a2a` — grounded in `var(--night-2)` in `:root`
-- **Variable Token (`--yellow`)**: `#fffdb8` — grounded in `var(--yellow)` in `:root`
 - **Variable Token (`--yellow-glow`)**: `#d5b123` — grounded in `var(--yellow-glow)` in `:root`
 - **Variable Token (`--yellow-deep`)**: `#b8981c` — grounded in `var(--yellow-deep)` in `:root`
 - **Variable Token (`--ember`)**: `#df7042` — grounded in `var(--ember)` in `:root`
@@ -269,20 +268,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-glowingcheetah-com` (`Glowing Cheetah Studios · Father & Son Indie Game Studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.gc-rv> — `www-glowingcheetah-com`)**:
-   - DOM & Selectors: Landmark `<nav class="gc-rv">` (`1440x144px`) hosting `Glowing Cheetah Studios · Father & S` navigation (`Projects · Team · Contact`), DOM attributes (`data-dc-tpl="1"`, `data-sc-name="Root"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`), and stylesheet rule `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.gc-rv> — `www-glowingcheetah-com`)` (`www-glowingcheetah-com`) adapts across `@media (max-width:900px)`, `@media (max-width:640px)`, `@media (min-width:641px) and (max-width:900px)`, `@media (max-width:1024px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.2,1)` transitions and links `Projects · Team · Contact`.
+   - DOM & Selectors: Landmark `<nav class="gc-rv">` (`1440x144px`) hosting `Glowing Cheetah Studios · Father & S` navigation (`Projects · Team · Contact`), DOM attributes (`data-sc-name="Root"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-screen-label="Home"`), and stylesheet rule `.sc-host.sc-has-error { position:relative }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.gc-rv> — www-glowingcheetah-com)** (`www-glowingcheetah-com`) adapts across `@media (max-width:900px)`, `@media (max-width:640px)`, `@media (min-width:641px) and (max-width:900px)`, `@media (max-width:1024px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.2,1)` transitions and links `Projects · Team · Contact`.
 2. **Hero Stage & Focal Lead (<section.sc-host> — `WE CRAFT STORIES`)**:
    - DOM & Selectors: Landmark `<section class="sc-host">` presenting display lead `WE CRAFT STORIES` and copy excerpt *"We're a father and son creative studio bringing stories to life t"* over `#131313` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#131313` background with `#ffffff` headline `WE CRAFT STORIES`.
 3. **Primary Showcase & Content Grid (<section.gc-skip> — `We craft stories`)**:
-   - DOM & Selectors: Landmark `<section class="gc-skip">` rendering section `We craft stories` with copy *"We're a father and son creative studio bringing stories to life t"*, asset references (`clarity.js`, `ylwyja15eg`, `icon.svg`, `favicon-32.png`), and grid rule `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.gc-skip> — `We craft stories`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20px 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.gc-intro__panel> — `An indie studio`)**:
-   - DOM & Selectors: Landmark `<section class="gc-intro__panel">` framing `An indie studio` and `Pigeon's Mission` (*"Fly into a world of excitement as Archie embarks on a mission to "*) with `#b00020` surface cards, `#ffff00` accents, and `.sc-host.sc-has-error { position:relative }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.gc-intro__panel> — `An indie studio`)` uses `2px`, `3px`, `4px`, `50%` radii, `#ffff00` highlights, and assets (clarity.js, ylwyja15eg, icon.svg).
-5. **Colophon & Global Directory Footer (<footer.gc-sr> — `https://www.glowingcheetah.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="gc-sr">` anchoring `Glowing Cheetah Studios · Father` footer links (`Projects · Team · Contact`), copy *"A sci-fi epic rooted in Afrofuturism about three interconnec"*, and `#2f2f2f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.gc-sr> — `https://www.glowingcheetah.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `20px 32px` grid gap and attributes (data-dc-tpl="1", data-sc-name="Root", data-dc-tpl="2").
+   - DOM & Selectors: Landmark `<section class="gc-skip">` rendering section `We craft stories` with copy *"We're a father and son creative studio bringing stories to life t"*, asset references (`icon.svg`, `ojuju-latin-1.woff2`, `thanks.woff2`, `circularstd-book.woff2`), and grid rule `a:hover { color:var(--link-hover);text-shadow:var(--glow-sm) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.gc-skip> — We craft stories)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20px 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.gc-sr> — `An indie studio`)**:
+   - DOM & Selectors: Landmark `<section class="gc-sr">` framing `An indie studio` and `Pigeon's Mission` (*"Fly into a world of excitement as Archie embarks on a mission to "*) with `#262626` surface cards, `#ffff00` accents, and `x-dc { display:none!important }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.gc-sr> — An indie studio)** uses `2px`, `3px`, `4px`, `50%` radii, `#ffff00` highlights, and assets (icon.svg, ojuju-latin-1.woff2, thanks.woff2).
+5. **Colophon & Global Directory Footer (<footer.gc-title> — `https://www.glowingcheetah.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="gc-title">` anchoring `Glowing Cheetah Studios · Father` footer links (`Projects · Team · Contact`), copy *"A sci-fi epic rooted in Afrofuturism about three interconnec"*, and `#2f2f2f` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.gc-title> — https://www.glowingcheetah.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `20px 32px` grid gap and attributes (data-sc-name="Root", data-dc-tpl="2", data-dc-tpl="3").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We're a father and son creative studio bringing stories to life through games, boo..."*
@@ -293,22 +292,22 @@ Scaffold `www-glowingcheetah-com` (`Glowing Cheetah Studios · Father & Son Indi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-glowingcheetah-com`)**:
-- `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`
-- `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`
 - `.sc-host.sc-has-error { position:relative }`
-- `page { margin: 0.5cm; }`
-- `table { break-inside: avoid; }`
+- `a:hover { color:var(--link-hover);text-shadow:var(--glow-sm) }`
+- `x-dc { display:none!important }`
+- `body { margin:0;background:var(--night-deep) }`
+- `team { padding-bottom:120px!important }`
 - **Per-Selector Transition Rules**:
-- **Selector `::after`**: `transition: 0s !important` extracted from `www-glowingcheetah-com` stylesheet.
 - **Selector `.gc-menu__word`**: `transition: color .2s` extracted from `www-glowingcheetah-com` stylesheet.
-- **Selector `html.gc-rv [data-rv]`**: `transition: opacity .8s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezie...` extracted from `www-glowingcheetah-com` stylesheet.
+- **Selector `html.gc-rv [data-rv="img"] img`**: `transition: transform 1.4s cubic-bezier(.2,.8,.2,1)` extracted from `www-glowingcheetah-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<nav.gc-rv>` and `<section.gc-skip>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.sc-host>` and `<section.gc-skip>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8559px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WE CRAFT STORIES (0%) -> AN INDIE STUDIO (11%) -> #clip (33%) -> #team (44%) -> #team (67%) -> LOGAN SAUNDERS (78%) -> #contact (100%) -> WE'D LOVE TO HEAR FROM YOU! (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.12s cubic-bezier(0.2, 0.8, 0.2, 1)`.
-- **Hover Micro-Interaction (`first_card`)**: Animate `color, borderColor` with `0.12s cubic-bezier(0.2, 0.8, 0.2, 1)`.
+- **Dynamic Hero Entry Choreography (`www-glowingcheetah-com`)**: Orchestrate `<section.sc-host>` (`WE CRAFT STORIES`, `153.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-glowingcheetah-com`)**: Implement `native` progression up to `8559px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-glowingcheetah-com`)**: WE CRAFT STORIES (0%) -> AN INDIE STUDIO (11%) -> #clip (33%) -> #team (44%) -> #team (67%) -> LOGAN SAUNDERS (78%) -> #contact (100%) -> WE'D LOVE TO HEAR FROM YOU! (100%).
+- **Hover Micro-Interaction (`www-glowingcheetah-com` · `primary_cta`)**: Animate `color, borderColor` with `0.12s cubic-bezier(0.2, 0.8, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Hover Micro-Interaction (`www-glowingcheetah-com` · `first_card`)**: Animate `color, borderColor` with `0.12s cubic-bezier(0.2, 0.8, 0.2, 1)` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-glowingcheetah-com`.

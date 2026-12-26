@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: michellekayewashington-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `michellekayewashington-com` (**Michelle Kaye — Fine Arts · Contemporary Artist, Charleston SC**)
 - **Production URL**: [https://michellekayewashington.com/](https://michellekayewashington.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#120a09` ink, `#7a6560` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#000000` ink, `#7a6560` accent)
 - **Summary**: Michelle Kaye is a contemporary artist in Charleston, SC, exploring humanity’s relationship with the natural world. See Against the Grain...
 - **Total Clean CSS Variables Extracted**: `42` (curated live-grounded set below)
 
@@ -35,12 +35,14 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fffdf8` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#120a09` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f0e8` | `var(--paper-2)` in `:root` |
 | **Interactive Accent / Highlight** | `#7a6560` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#9a675c` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#7a6560` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#dedbd7` | `var(--rule)` in `:root` (`rgb(18 10 9 / 14%)`) |
+| **Variable Token (`--ink`)** | `#120a09` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-2`)** | `#2b201d` | `var(--ink-2)` in `:root` |
+| **Variable Token (`--rose`)** | `#9a675c` | `var(--rose)` in `:root` |
 | **Variable Token (`--rose-2`)** | `#c68f81` | `var(--rose-2)` in `:root` |
 | **Variable Token (`--tan`)** | `#b7a397` | `var(--tan)` in `:root` |
 
@@ -72,10 +74,10 @@ http_status: 200
 1. **Brand Header & Navigation Bar (<header.shell> — `michellekayewashington-com`)**:
    - Landmark `<header class="shell">` (`216x900px`) hosting `Michelle Kaye — Fine Arts · Contempo` navigation (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), DOM attributes (`data-page="index"`, `data-ready="index"`, `data-shell`, `data-nav="index"`), and stylesheet rule `html { --room-title: var(--fg); }`.
 2. **Hero Stage & Focal Lead (<section.home> — `Michelle Kaye`)**:
-   - Landmark `<section class="home">` presenting display lead `Michelle Kaye` and copy excerpt *"Michelle Kaye explores the human condition through humanity’s rel"* over `#fffdf8` canvas and `#120a09` ink.
+   - Landmark `<section class="home">` presenting display lead `Michelle Kaye` and copy excerpt *"Michelle Kaye explores the human condition through humanity’s rel"* over `#fffdf8` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home:nth(2)> — `About the Artist`)**:
-   - Landmark `<section class="home">` rendering section `About the Artist` with copy *"Ways to get in touch"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `after { box-sizing: border-box; }`.
+   - Landmark `<section class="home">` rendering section `About the Artist` with copy *"Ways to get in touch"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `img { display: block; max-width: 100%; height: auto; }`.
 4. **Interactive Detail & Feature Matrix (<section.home:nth(3)> — `Ways to get in touch`)**:
-   - Landmark `<section class="home">` framing `Ways to get in touch` and `Keep scrolling to the Gallery` (*"Keep scrolling to the Gallery"*) with `#f6f0e8` surface cards, `#7a6560` accents, and `body { margin: 0; height: 100%; }`.
-5. **Colophon & Global Directory Footer (<footer.wordmark-name> — `https://michellekayewashington.com/`)**:
-   - Landmark `<footer class="wordmark-name">` anchoring `Michelle Kaye — Fine Arts · Cont` footer links (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), copy *"Ways to get in touch"*, and `#dedbd7` structural dividers.
+   - Landmark `<section class="home">` framing `Ways to get in touch` and `michellekayewashington-com Archive & Directory` (*"About the Artist"*) with `#f6f0e8` surface cards, `#7a6560` accents, and `button { font: inherit; color: inherit; }`.
+5. **Colophon & Global Directory Footer (<footer.wordmark-fine> — `https://michellekayewashington.com/`)**:
+   - Landmark `<footer class="wordmark-fine">` anchoring `Michelle Kaye — Fine Arts · Cont` footer links (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), copy *"Ways to get in touch"*, and `#dedbd7` structural dividers.

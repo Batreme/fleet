@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: skhiladze-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "skhiladze-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#090c12` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Luka Skhiladze, motion designer and product engineer** (`https://skhiladze.com`). Motion design, AI film, 3D and original sound, plus the website or app to go with them. Tbilisi, working worldwide.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#090c12` / `#fb5e28`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#090c12` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2ef` primary typography and `#fb5e28` accents.
   - **Grounded Typographic Hierarchy**: Uses `Martian Grotesk` across display (`Luka Skhiladze, motion designer and `) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20.16px`, padding `31.68px`) with `cubic-bezier(.23,1,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20.16px`, padding `31.68px`) with `cubic-bezier(.23,1,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#090c12` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=4815px` / doc `15769px`), Mobile `390×1744px` (`assets/mobile-journey.webp`, `2` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `31.68px` lateral canvas padding with `20.16px` grid gap.
-- **Border Radius Scale**: `999px`, `2px`, `50%`, `var(--gr)`.
+- **Border Radius Scale**: `999px`, `2px`, `50%`, `1px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20.16px`).
@@ -100,7 +100,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#090c12` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 34px`, `line-height: 51px`, `font-weight: 400`); CSS variables `--s-display: clamp(58px, 9.4vw, 180px)`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 24.96px`, `line-height: 37.44px`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--s-body: clamp(16px, .15vw + 15.4px, 17px)`.
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--s-body: clamp(16px, .15vw + 15.4px, 17px)`; rule `)body` (`font-size: var(--s-body)`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 16.8px`, `font-weight: 500`); CSS variables `--s-small: 14px`.
 
 ---
@@ -111,11 +111,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#090c12` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(.33,1,.68,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.btn`**: `transition: transform var(--t-press) var(--ease-out),background-color var(...` extracted from `skhiladze-com` stylesheet.
 - **Selector `.roll>span`**: `transition: transform .38s var(--ease-io),opacity .22s ease` extracted from `skhiladze-com` stylesheet.
 - **Selector `.gate__v`**: `transition: opacity .42s var(--ease-out),filter 1.1s var(--ease-soft)` extracted from `skhiladze-com` stylesheet.
+- **Selector `.gate__rows`**: `transition: opacity .26s var(--ease-out)` extracted from `skhiladze-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.make>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `15769px`, deepest scrollY reached `4815px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -170,13 +170,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#090c12` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.bar> — `skhiladze-com`)**:
-   - Landmark `<header class="bar">` (`1430x64px`) hosting `Luka Skhiladze, motion designer and ` navigation (`01 Work · 02 About`), DOM attributes (`data-base`, `data-av1="loop,film,teaser"`, `data-av1-same="film/bassface film/bo..."`, `data-gl="soft"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="bar">` (`1430x64px`) hosting `Luka Skhiladze, motion designer and ` navigation (`01 Work · 02 About`), DOM attributes (`data-base`, `data-av1="loop,film,teaser"`, `data-av1-same="film/bassface film/bo..."`, `data-gl="soft"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Luka Skhiladze, motion designer an`)**:
    - Landmark `<section class="hero is-top">` presenting display lead `Luka Skhiladze, motion designer and product engineer` and copy excerpt *"Logos, type, characters and interfaces in motion, and explainers "* over `#090c12` canvas and `#f2f2ef` ink.
 3. **Primary Showcase & Content Grid (<section.make> — `What I make`)**:
-   - Landmark `<section class="make">` rendering section `What I make` with copy *"Logicor Park 08 Client, AI"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `martian-display-lat.woff2`), and grid rule `html.lenis body { height:auto }`.
+   - Landmark `<section class="make">` rendering section `What I make` with copy *"Logicor Park 08 Client, AI"*, asset references (`martian-display-lat.woff2`, `martian-grotesk-lat.woff2`, `site.css`, `teaser.mp4`), and grid rule `.pt { display:inline-block;width:.5em;height:.5em;border-radius:50%;background... }`.
 4. **Interactive Detail & Feature Matrix (<section.op> — `About`)**:
-   - Landmark `<section class="op">` framing `About` and `Coffee prices Spec` (*"Coffee prices Spec"*) with `#11151c` surface cards, `#fb5e28` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Landmark `<section class="op">` framing `About` and `Coffee prices Spec` (*"Coffee prices Spec"*) with `#11151c` surface cards, `#fb5e28` accents, and `.name { font-family:Martian Display,Martian Grotesk,sans-serif;white-space:nowrap }`.
 5. **Colophon & Global Directory Footer (<footer.no-gl> — `https://skhiladze.com`)**:
    - Landmark `<footer class="no-gl">` anchoring `Luka Skhiladze, motion designer ` footer links (`01 Work · 02 About`), copy *"01 Motion design and explainers GemiVexa Spec Logos, type, c"*, and `#25282d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,7 +208,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#090c12` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2ef` primary typography and `#fb5e28` accents.
   - **Grounded Typographic Hierarchy**: Uses `Martian Grotesk` across display (`Luka Skhiladze, motion designer and `) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20.16px`, padding `31.68px`) with `cubic-bezier(.23,1,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20.16px`, padding `31.68px`) with `cubic-bezier(.23,1,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `skhiladze-com` in your global stylesheet:
@@ -252,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20.16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `31.68px` horizontal padding
 - **Media Queries**: `@media (min-width:761px)and (min-height:541px)and (max-height:82...`, `@media (max-width:760px),(max-height:540px)`, `@media (max-width:760px)`, `@media (max-width:1080px)`
-- **Corner Radii**: `999px`, `2px`, `50%`, `var(--gr)`
+- **Corner Radii**: `999px`, `2px`, `50%`, `1px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Martian Grotesk`
@@ -260,26 +260,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 34px`, `line-height: 51px`, `font-weight: 400`); CSS variables `--s-display: clamp(58px, 9.4vw, 180px)`
 - **H2 Section Rule**: live computed `h2` (`font-size: 24.96px`, `line-height: 37.44px`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--s-body: clamp(16px, .15vw + 15.4px, 17px)`
+- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--s-body: clamp(16px, .15vw + 15.4px, 17px)`; rule `)body` (`font-size: var(--s-body)`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 16.8px`, `font-weight: 500`); CSS variables `--s-small: 14px`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `skhiladze-com` (`Luka Skhiladze, motion designer and product engineer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.bar> — `skhiladze-com`)**:
-   - DOM & Selectors: Landmark `<header class="bar">` (`1430x64px`) hosting `Luka Skhiladze, motion designer and ` navigation (`01 Work · 02 About`), DOM attributes (`data-base`, `data-av1="loop,film,teaser"`, `data-av1-same="film/bassface film/bo..."`, `data-gl="soft"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.bar> — `skhiladze-com`)` (`skhiladze-com`) adapts across `@media (min-width:761px)and (min-height:541px)and (max-height:82...`, `@media (max-width:760px),(max-height:540px)`, `@media (max-width:760px)`, `@media (max-width:1080px)` with `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `01 Work · 02 About`.
+   - DOM & Selectors: Landmark `<header class="bar">` (`1430x64px`) hosting `Luka Skhiladze, motion designer and ` navigation (`01 Work · 02 About`), DOM attributes (`data-base`, `data-av1="loop,film,teaser"`, `data-av1-same="film/bassface film/bo..."`, `data-gl="soft"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bar> — skhiladze-com)** (`skhiladze-com`) adapts across `@media (min-width:761px)and (min-height:541px)and (max-height:82...`, `@media (max-width:760px),(max-height:540px)`, `@media (max-width:760px)`, `@media (max-width:1080px)` with `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `01 Work · 02 About`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Luka Skhiladze, motion designer an`)**:
    - DOM & Selectors: Landmark `<section class="hero is-top">` presenting display lead `Luka Skhiladze, motion designer and product engineer` and copy excerpt *"Logos, type, characters and interfaces in motion, and explainers "* over `#090c12` canvas and `#f2f2ef` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#090c12` background with `#f2f2ef` headline `Luka Skhiladze, motion designer and product engineer`.
 3. **Primary Showcase & Content Grid (<section.make> — `What I make`)**:
-   - DOM & Selectors: Landmark `<section class="make">` rendering section `What I make` with copy *"Logicor Park 08 Client, AI"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `martian-display-lat.woff2`), and grid rule `html.lenis body { height:auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.make> — `What I make`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20.16px`) on desktop and Single-column vertical stack at `390px` viewport width with `31.68px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="make">` rendering section `What I make` with copy *"Logicor Park 08 Client, AI"*, asset references (`martian-display-lat.woff2`, `martian-grotesk-lat.woff2`, `site.css`, `teaser.mp4`), and grid rule `.pt { display:inline-block;width:.5em;height:.5em;border-radius:50%;background... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.make> — What I make)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20.16px`) on desktop and Single-column vertical stack at `390px` viewport width with `31.68px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.op> — `About`)**:
-   - DOM & Selectors: Landmark `<section class="op">` framing `About` and `Coffee prices Spec` (*"Coffee prices Spec"*) with `#11151c` surface cards, `#fb5e28` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.op> — `About`)` uses `999px`, `2px`, `50%`, `var(--gr)` radii, `#fb5e28` highlights, and assets (favicon.svg, favicon-32.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="op">` framing `About` and `Coffee prices Spec` (*"Coffee prices Spec"*) with `#11151c` surface cards, `#fb5e28` accents, and `.name { font-family:Martian Display,Martian Grotesk,sans-serif;white-space:nowrap }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.op> — About)** uses `999px`, `2px`, `50%`, `1px` radii, `#fb5e28` highlights, and assets (martian-display-lat.woff2, martian-grotesk-lat.woff2, site.css).
 5. **Colophon & Global Directory Footer (<footer.no-gl> — `https://skhiladze.com`)**:
    - DOM & Selectors: Landmark `<footer class="no-gl">` anchoring `Luka Skhiladze, motion designer ` footer links (`01 Work · 02 About`), copy *"01 Motion design and explainers GemiVexa Spec Logos, type, c"*, and `#25282d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.no-gl> — `https://skhiladze.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `31.68px` lateral canvas padding with `20.16px` grid gap and attributes (data-base, data-av1="loop,film,teaser", data-av1-same="film/bassface film/bo...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.no-gl> — https://skhiladze.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `31.68px` lateral canvas padding with `20.16px` grid gap and attributes (data-base, data-av1="loop,film,teaser", data-av1-same="film/bassface film/bo...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Logos, type, characters and interfaces in motion, and explainers that make a produ..."*
@@ -290,22 +290,23 @@ Scaffold `skhiladze-com` (`Luka Skhiladze, motion designer and product engineer`
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(.33,1,.68,1)`
 - **Extracted Stylesheet Rules (`skhiladze-com`)**:
-- `after { box-sizing:border-box }`
-- `html.lenis body { height:auto }`
 - `.lenis.lenis-smooth { scroll-behavior:auto!important }`
-- `svg { display:block;max-width:100% }`
-- `input { font:inherit;color:inherit }`
+- `.pt { display:inline-block;width:.5em;height:.5em;border-radius:50%;background... }`
+- `.name { font-family:Martian Display,Martian Grotesk,sans-serif;white-space:nowrap }`
+- `.name__b { font-weight:700 }`
+- `.btn:active { transform:scale(.97) }`
 - **Per-Selector Transition Rules**:
-- **Selector `.btn`**: `transition: transform var(--t-press) var(--ease-out),background-color var(...` extracted from `skhiladze-com` stylesheet.
 - **Selector `.roll>span`**: `transition: transform .38s var(--ease-io),opacity .22s ease` extracted from `skhiladze-com` stylesheet.
 - **Selector `.gate__v`**: `transition: opacity .42s var(--ease-out),filter 1.1s var(--ease-soft)` extracted from `skhiladze-com` stylesheet.
+- **Selector `.gate__rows`**: `transition: opacity .26s var(--ease-out)` extracted from `skhiladze-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.make>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `15769px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: #top (0%) -> #top (5%) -> #top (10%) -> #top (15%) -> What I make (20%) -> What I make (25%) -> What I make (29%) -> What I make (32%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.18s, 0.18s ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/ru/` (other, MPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`skhiladze-com`)**: Orchestrate `<section.hero>` (`Luka Skhiladze, motion designer a...`, `34.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`skhiladze-com`)**: Implement `wheel` progression up to `15769px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`skhiladze-com`)**: #top (0%) -> #top (5%) -> #top (10%) -> #top (15%) -> What I make (20%) -> What I make (25%) -> What I make (29%) -> What I make (32%).
+- **Hover Micro-Interaction (`skhiladze-com` · `primary_cta`)**: Animate `color, borderColor` with `0.18s, 0.18s ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`skhiladze-com`)**: Scaffold internal routes `/ru/` (other, MPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `skhiladze-com`.

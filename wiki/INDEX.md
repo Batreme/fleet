@@ -18,6 +18,7 @@ Logs of past projects, refactors, and investigations—capturing the intended go
 - [2026-11-15-ui-prompt-designer-and-claude-loop](ventures/2026-11-15-ui-prompt-designer-and-claude-loop.md) — UI Prompt Designer skill ([ui-prompt-designer](../skills/ui-prompt-designer/SKILL.md)), Anthropic `claude-loop` verification workflow ([claude-loop](../skills/claude-loop/SKILL.md)), Batch 1 zero-shot UI Prompt Blueprints (`prompt-blueprint.md`) with full-page desktop/mobile captures, and [UI_EVALS_DASHBOARD](UI_EVALS_DASHBOARD.md).
 - [2026-11-23-full-behavioral-journey-webp](ventures/2026-11-23-full-behavioral-journey-webp.md) — Full top-to-bottom `behavioral_journey_v2` crawl & WebP (`q=82`) migration across all 575 targets (`435/435` live at `25.0/25.0`, `0` legacy PNGs, `140/140` blocked C15-clean, labeled desktop/mobile journey filmstrips, interactive UI probes, multi-page subpage crawls, and enriched Sections 5–8 blueprints).
 - [2026-12-04-ui-prompt-composer](ventures/2026-12-04-ui-prompt-composer.md) — Grounded UI Prompt Composer (`reverse-harness index-prompts` / `compose` + `skills/ui-prompt-composer`), hybrid SQLite + `sqlite-vec` retrieval over all 435 live `behavioral_journey_v2` blueprints, deterministic prompt quality validator, and benchmark verification.
+- [2026-12-26-catalog-v3-motion-composer-9-5-loop](ventures/2026-12-26-catalog-v3-motion-composer-9-5-loop.md) — 575-target audit, deterministic v3 hygiene & dynamic hero motion backfill across all 435 live blueprints (`25.0/25.0`, C13 max Jaccard `0.201`), Framer Motion (`motion/react`) prompt composer upgrades + live-site feedback loop (`22/22` tests PASS), and 4 verified Next.js 15 + Framer Motion websites (`9.70–9.77/10`).
 
 ---
 
@@ -32,7 +33,7 @@ Logs of past projects, refactors, and investigations—capturing the intended go
 Reusable autonomous agent skills:
 
 - [ui-prompt-designer](../skills/ui-prompt-designer/SKILL.md) — Reverse-engineers web properties, design tokens, DOM hierarchies, and visual assets into actionable, production-grade AI prompt blueprints.
-- [ui-prompt-composer](../skills/ui-prompt-composer/SKILL.md) — Synthesizes high-craft, zero-AI-slop Master UI Generation Prompts from any natural-language brief by retrieving and harmonizing verified live `behavioral_journey_v2` blueprints, WebP filmstrips, and playbooks.
+- [ui-prompt-composer](../skills/ui-prompt-composer/SKILL.md) — Synthesizes `>= 9.5/10`, zero-AI-slop Master UI Generation Prompts with dynamic `0ms–1200ms` hero choreography, Framer Motion (`motion/react`) physics, 8 spatial layout archetypes, and multi-reference creative remixing grounded in live `behavioral_journey_v2` blueprints and playbooks.
 - [claude-loop](../skills/claude-loop/SKILL.md) — Anthropic Claude-powered review loop for autonomous multi-round rubrics verification.
 - [leaving-pr-comments](../skills/leaving-pr-comments/SKILL.md) — High-craft PR review feedback and merge guardrails.
 - [takeover](../skills/takeover/SKILL.md) — Takeover existing branches, pull requests, and agent thread workflows.
@@ -42,6 +43,7 @@ Reusable autonomous agent skills:
 ### 📖 Playbooks & Standards (`wiki/playbooks/`)
 Actionable, proven patterns synthesized from past ventures.
 
+- [motion-and-hero-choreography](playbooks/motion-and-hero-choreography.md) — Production reference for dynamic hero archetypes (`0ms–1200ms` entry timelines), calibrated Framer Motion (`motion/react`) spring & scroll choreography, multi-engine selection (`framer-motion` / `framer-lenis` / `r3f-framer` / `gsap-lenis` / `css-scroll` / `css-minimal`), mobile coarse-pointer & reduced-motion degradation, and 8-archetype creative remix rules.
 - [agency-and-ecommerce-patterns](playbooks/agency-and-ecommerce-patterns.md) — Production-tested architectural blueprints, headless commerce state patterns, design token systems, and anti-AI-slop design principles reverse-engineered from elite agency and e-commerce targets.
 - [agent-harness-principles](playbooks/agent-harness-principles.md) — Core principles for designing agent skills without unnecessary wrappers or dependencies.
 - [architectural-and-spatial-patterns](playbooks/architectural-and-spatial-patterns.md) — Architectural and spatial design patterns: blueprint framing, modular grid mathematics, elevation viewports, austere serif/monoline typography, and anti-slop technical case studies.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: grids03-obys-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "grids03-obys-agency"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Grids — DES Season 03** (`https://grids03.obys.agency/`). Grids is an interactive project exploring grids, composition, and key design principles through visual experiments. First launched in 202...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Obys Sans` across display (`G R I D S S 0 3`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `4px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `4px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,8 +62,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#d9d9d9` | `.grid-entry__picture { background: #d9d9d9 }` |
-| **Interactive Accent / Highlight** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#b2b2b2` | `.about__line--quiet i { color: #b2b2b2 }` |
+| **Interactive Accent / Highlight** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#747474` | contrast-calibrated muted step derived from `.about__line--quiet i { color: #b2b2b2 }` |
 | **Structural Hairline Border** | `#e1e1e1` | `var(--color-rule)` in `:root` |
 | **Variable Token (`--color-ground`)** | `#dedfd9` | `var(--color-ground)` in `:root` |
 
@@ -114,7 +114,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Selector `.about__copy .about__link`**: `transition: opacity .3s` extracted from `grids03-obys-agency` stylesheet.
 - **Selector `.about__row`**: `transition: opacity .35s` extracted from `grids03-obys-agency` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `23462px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -171,9 +171,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 2. **Hero Stage & Focal Lead (<section.intro> — `G R I D S S 0 3`)**:
    - Landmark `<section class="intro">` presenting display lead `G R I D S S 0 3` and copy excerpt *"Design Education Series®Obys"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.grid-block> — `G r i d s S 0 3`)**:
-   - Landmark `<section class="grid-block">` rendering section `G r i d s S 0 3` with copy *"Design Education Series® Obys"*, asset references (`favicon.svg`, `favicon-32.png`, `favicon-180.png`, `ObysSans-Regular.woff2`), and grid rule `.stage { width:100%;height:100%;z-index:var(--layer-gl);pointer-events:none;posit... }`.
+   - Landmark `<section class="grid-block">` rendering section `G r i d s S 0 3` with copy *"Design Education Series® Obys"*, asset references (`ObysSans-Regular.woff2`, `index-DESn0ymm.css`, `trailer.mp4`), and grid rule `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`.
 4. **Interactive Detail & Feature Matrix (<section.story> — `4 - C o l u m n`)**:
-   - Landmark `<section class="story">` framing `4 - C o l u m n` and `G r i d` (*"Grids — DES Season 03. 17 lectures."*) with `#d9d9d9` surface cards, `#000000` accents, and `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`.
+   - Landmark `<section class="story">` framing `4 - C o l u m n` and `G r i d` (*"Grids — DES Season 03. 17 lectures."*) with `#d9d9d9` surface cards, `#000000` accents, and `.preloader__bar { background:var(--color-ink);will-change:transform;height:1px;margin-top:... }`.
 5. **Colophon & Global Directory Footer (<footer.preloader__ground> — `https://grids03.obys.agency/`)**:
    - Landmark `<footer class="preloader__ground">` anchoring `Grids — DES Season 03` footer links (`Grids · More About Season · Enroll Now · Learn for Free · Obys`), copy *"4+ hours on grids and composition."*, and `#e1e1e1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -195,7 +195,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Obys Sans` across display (`G R I D S S 0 3`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `4px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `4px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `grids03-obys-agency` in your global stylesheet:
@@ -225,8 +225,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#d9d9d9` — grounded in `.grid-entry__picture { background: #d9d9d9 }`
-- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#b2b2b2` — grounded in `.about__line--quiet i { color: #b2b2b2 }`
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#747474` — grounded in contrast-calibrated muted step derived from `.about__line--quiet i { color: #b2b2b2 }`
 - **Structural Hairline Border**: `#e1e1e1` — grounded in `var(--color-rule)` in `:root`
 - **Variable Token (`--color-ground`)**: `#dedfd9` — grounded in `var(--color-ground)` in `:root`
 
@@ -253,19 +253,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `grids03-obys-agency` (`Grids — DES Season 03`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.is-up> — `grids03-obys-agency`)**:
    - DOM & Selectors: Landmark `<header class="is-up">` (`1440px`) hosting `Grids — DES Season 03` navigation (`Grids · More About Season · Enroll Now · Learn for Free · Obys`), DOM attributes (`data-preloader`, `data-ground`, `data-bar`, `data-letter="G"`), and stylesheet rule `body { overflow-x:hidden }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.is-up> — `grids03-obys-agency`)` (`grids03-obys-agency`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Grids · More About Season · Enroll Now · Learn for Free · Obys`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.is-up> — grids03-obys-agency)** (`grids03-obys-agency`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Grids · More About Season · Enroll Now · Learn for Free · Obys`.
 2. **Hero Stage & Focal Lead (<section.intro> — `G R I D S S 0 3`)**:
    - DOM & Selectors: Landmark `<section class="intro">` presenting display lead `G R I D S S 0 3` and copy excerpt *"Design Education Series®Obys"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `G R I D S S 0 3`.
 3. **Primary Showcase & Content Grid (<section.grid-block> — `G r i d s S 0 3`)**:
-   - DOM & Selectors: Landmark `<section class="grid-block">` rendering section `G r i d s S 0 3` with copy *"Design Education Series® Obys"*, asset references (`favicon.svg`, `favicon-32.png`, `favicon-180.png`, `ObysSans-Regular.woff2`), and grid rule `.stage { width:100%;height:100%;z-index:var(--layer-gl);pointer-events:none;posit... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.grid-block> — `G r i d s S 0 3`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="grid-block">` rendering section `G r i d s S 0 3` with copy *"Design Education Series® Obys"*, asset references (`ObysSans-Regular.woff2`, `index-DESn0ymm.css`, `trailer.mp4`), and grid rule `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.grid-block> — G r i d s S 0 3)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.story> — `4 - C o l u m n`)**:
-   - DOM & Selectors: Landmark `<section class="story">` framing `4 - C o l u m n` and `G r i d` (*"Grids — DES Season 03. 17 lectures."*) with `#d9d9d9` surface cards, `#000000` accents, and `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.story> — `4 - C o l u m n`)` uses `50%` radii, `#000000` highlights, and assets (favicon.svg, favicon-32.png, favicon-180.png).
+   - DOM & Selectors: Landmark `<section class="story">` framing `4 - C o l u m n` and `G r i d` (*"Grids — DES Season 03. 17 lectures."*) with `#d9d9d9` surface cards, `#000000` accents, and `.preloader__bar { background:var(--color-ink);will-change:transform;height:1px;margin-top:... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.story> — 4 - C o l u m n)** uses `50%` radii, `#000000` highlights, and assets (ObysSans-Regular.woff2, index-DESn0ymm.css, trailer.mp4).
 5. **Colophon & Global Directory Footer (<footer.preloader__ground> — `https://grids03.obys.agency/`)**:
    - DOM & Selectors: Landmark `<footer class="preloader__ground">` anchoring `Grids — DES Season 03` footer links (`Grids · More About Season · Enroll Now · Learn for Free · Obys`), copy *"4+ hours on grids and composition."*, and `#e1e1e1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.preloader__ground> — `https://grids03.obys.agency/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-preloader, data-ground, data-bar).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.preloader__ground> — https://grids03.obys.agency/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-preloader, data-ground, data-bar).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Design Education Series®Obys"*
@@ -277,19 +277,21 @@ Scaffold `grids03-obys-agency` (`Grids — DES Season 03`) with these exact stru
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`grids03-obys-agency`)**:
 - `body { overflow-x:hidden }`
-- `.stage { width:100%;height:100%;z-index:var(--layer-gl);pointer-events:none;posit... }`
 - `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`
-- `.preloader__ground { background:var(--color-ground);will-change:transform;width:100%;height:1... }`
 - `.preloader__bar { background:var(--color-ink);will-change:transform;height:1px;margin-top:... }`
+- `.preloader__module { background:var(--color-ink);will-change:transform;display:block;position... }`
+- `.intro { position:relative }`
 - **Per-Selector Transition Rules**:
 - **Selector `.intro__link`**: `transition: opacity .3s` extracted from `grids03-obys-agency` stylesheet.
 - **Selector `.about__copy .about__link`**: `transition: opacity .3s` extracted from `grids03-obys-agency` stylesheet.
 - **Selector `.about__row`**: `transition: opacity .35s` extracted from `grids03-obys-agency` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `23462px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: G R I D S S 0 3 (0%).
+- **Dynamic Hero Entry Choreography (`grids03-obys-agency`)**: Orchestrate `<section.intro>` (`G R I D S S 0 3`, `90.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`grids03-obys-agency`)**: Implement `native` progression up to `23462px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`grids03-obys-agency`)**: G R I D S S 0 3 (0%).
+- **Hover & State Micro-Physics (`grids03-obys-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.intro>` and `<section.grid-block>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `grids03-obys-agency`.

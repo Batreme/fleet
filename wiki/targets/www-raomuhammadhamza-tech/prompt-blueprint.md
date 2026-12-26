@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-raomuhammadhamza-tech"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-raomuhammadhamza-tech"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0f1220` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Rao Muhammad Hamza, AI Engineer** (`https://www.raomuhammadhamza.tech/`). Rao Muhammad Hamza, AI Engineer. RAG pipelines, LLM orchestration and agentic workflows, built to hold up in production.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0f1220` / `#ff9ebb`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0f1220` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f4e7e2` primary typography and `#ff9ebb` accents.
   - **Grounded Typographic Hierarchy**: Uses `Space Grotesk` across display (`R A O M U H A M M A D H A M Z A`) and body copy, paired with `Space Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 14px`, padding `20px`) with `cubic-bezier(.2,.7,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 14px`, padding `20px`) with `cubic-bezier(.2,.7,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0f1220` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9830px` / doc `10730px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `20px` lateral canvas padding with `14px` grid gap.
-- **Border Radius Scale**: `8px`, `var(--tv-radius)`, `50%`, `11px`.
+- **Border Radius Scale**: `8px`, `12px`, `50%`, `11px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 14px`).
@@ -121,7 +121,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0f1220` / `#
 - **Selector `#awwwards`**: `transition: opacity .45s` extracted from `www-raomuhammadhamza-tech` stylesheet.
 - **Selector `.enter button`**: `transition: background .2s,border-color .2s` extracted from `www-raomuhammadhamza-tech` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.2,1)`)**: Governs interactive state transitions across `<header.ui>` and `<article.case>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10730px`, deepest scrollY reached `9830px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -150,7 +150,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0f1220` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<article.case:nth(2)>) — Nothing on right now       | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.train-chart>) | https://www.raomuhammadhamza.tech/   │
+│ [ FOOTER (<footer.sig>        ) | https://www.raomuhammadhamza.tech/   │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -170,21 +170,21 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0f1220` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<article.case:nth(2)>) — 1-Col (Nothing on right n)  | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.train-chart>) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.sig>        ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.ui> — `www-raomuhammadhamza-tech`)**:
-   - Landmark `<header class="ui sig">` (`680x228px`) hosting `Rao Muhammad Hamza, AI Engineer` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sound="on"`, `data-sound="off"`, `data-go="projects"`, `data-go="experience"`), and stylesheet rule `font-face { font-family:Space Mono;src:url(/fonts/SpaceMono-400.woff2)format("woff2"... }`.
+   - Landmark `<header class="ui sig">` (`680x228px`) hosting `Rao Muhammad Hamza, AI Engineer` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sound="on"`, `data-sound="off"`, `data-go="projects"`, `data-go="experience"`), and stylesheet rule `.loader.done { opacity:0;visibility:hidden }`.
 2. **Hero Stage & Focal Lead (<section.surface> — `R A O M U H A M M A D H A M Z A`)**:
    - Landmark `<section class="surface desk">` presenting display lead `R A O M U H A M M A D H A M Z A` and copy excerpt *"I build AI that ships."* over `#0f1220` canvas and `#f4e7e2` ink.
 3. **Primary Showcase & Content Grid (<article.case> — `R a o M u h a m m a d H a m z a`)**:
-   - Landmark `<article class="case">` rendering section `R a o M u h a m m a d H a m z a` with copy *"Drag to look around"*, asset references (`favicon.svg`, `SpaceGrotesk-Variable.woff2`, `index.BGUfTFpU.css`, `edi-poster.webp`), and grid rule `body { color:f4e7e2;background:0f1220;height:100%;font-family:Space Grotesk,sys... }`.
+   - Landmark `<article class="case">` rendering section `R a o M u h a m m a d H a m z a` with copy *"AI Engineer · Karachi"*, asset references (`SpaceGrotesk-Variable.woff2`, `index.BGUfTFpU.css`, `edi-poster.webp`, `resumewesume-poster.webp`), and grid rule `.loader:after { content:"";background:var(--scan);pointer-events:none;position:absolute;... }`.
 4. **Interactive Detail & Feature Matrix (<article.case:nth(2)> — `ResumeWesume`)**:
-   - Landmark `<article class="case">` framing `ResumeWesume` and `Nothing on right now` (*"AI Engineer · Karachi"*) with `#0b0e17` surface cards, `#ff9ebb` accents, and `.loader.done { opacity:0;visibility:hidden }`.
-5. **Colophon & Global Directory Footer (<footer.train-chart> — `https://www.raomuhammadhamza.tech/`)**:
-   - Landmark `<footer class="train-chart">` anchoring `Rao Muhammad Hamza, AI Engineer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Flat version WebGL isn't available in this browser."*, and `#1d202d` structural dividers.
+   - Landmark `<article class="case">` framing `ResumeWesume` and `Nothing on right now` (*"Flat version WebGL isn't available in this browser."*) with `#0b0e17` surface cards, `#ff9ebb` accents, and `.boot-head { color:var(--text);letter-spacing:.08em }`.
+5. **Colophon & Global Directory Footer (<footer.sig> — `https://www.raomuhammadhamza.tech/`)**:
+   - Landmark `<footer class="sig">` anchoring `Rao Muhammad Hamza, AI Engineer` footer links (`Overview · Index · Archive · About · Contact`), copy *"EDI An AI spreadsheet that runs on your own machine."*, and `#1d202d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `R A O M U H A M M A D H A M Z A` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `9%`): Active landmark `#projects` · sticky/fixed elements: `2`
@@ -211,7 +211,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0f1220` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f4e7e2` primary typography and `#ff9ebb` accents.
   - **Grounded Typographic Hierarchy**: Uses `Space Grotesk` across display (`R A O M U H A M M A D H A M Z A`) and body copy, paired with `Space Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 14px`, padding `20px`) with `cubic-bezier(.2,.7,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 14px`, padding `20px`) with `cubic-bezier(.2,.7,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-raomuhammadhamza-tech` in your global stylesheet:
@@ -261,7 +261,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 14px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `20px` horizontal padding
 - **Media Queries**: `@media (width<=700px),(height<=500px)`, `@media (width<=480px)`, `@media (prefers-reduced-motion:reduce)`, `@media (width<=700px)`
-- **Corner Radii**: `8px`, `var(--tv-radius)`, `50%`, `11px`
+- **Corner Radii**: `8px`, `12px`, `50%`, `11px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Space Grotesk`
@@ -275,45 +275,46 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-raomuhammadhamza-tech` (`Rao Muhammad Hamza, AI Engineer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.ui> — `www-raomuhammadhamza-tech`)**:
-   - DOM & Selectors: Landmark `<header class="ui sig">` (`680x228px`) hosting `Rao Muhammad Hamza, AI Engineer` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sound="on"`, `data-sound="off"`, `data-go="projects"`, `data-go="experience"`), and stylesheet rule `font-face { font-family:Space Mono;src:url(/fonts/SpaceMono-400.woff2)format("woff2"... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.ui> — `www-raomuhammadhamza-tech`)` (`www-raomuhammadhamza-tech`) adapts across `@media (width<=700px),(height<=500px)`, `@media (width<=480px)`, `@media (prefers-reduced-motion:reduce)`, `@media (width<=700px)` with `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="ui sig">` (`680x228px`) hosting `Rao Muhammad Hamza, AI Engineer` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sound="on"`, `data-sound="off"`, `data-go="projects"`, `data-go="experience"`), and stylesheet rule `.loader.done { opacity:0;visibility:hidden }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.ui> — www-raomuhammadhamza-tech)** (`www-raomuhammadhamza-tech`) adapts across `@media (width<=700px),(height<=500px)`, `@media (width<=480px)`, `@media (prefers-reduced-motion:reduce)`, `@media (width<=700px)` with `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.surface> — `R A O M U H A M M A D H A M Z A`)**:
    - DOM & Selectors: Landmark `<section class="surface desk">` presenting display lead `R A O M U H A M M A D H A M Z A` and copy excerpt *"I build AI that ships."* over `#0f1220` canvas and `#f4e7e2` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0f1220` background with `#f4e7e2` headline `R A O M U H A M M A D H A M Z A`.
 3. **Primary Showcase & Content Grid (<article.case> — `R a o M u h a m m a d H a m z a`)**:
-   - DOM & Selectors: Landmark `<article class="case">` rendering section `R a o M u h a m m a d H a m z a` with copy *"Drag to look around"*, asset references (`favicon.svg`, `SpaceGrotesk-Variable.woff2`, `index.BGUfTFpU.css`, `edi-poster.webp`), and grid rule `body { color:f4e7e2;background:0f1220;height:100%;font-family:Space Grotesk,sys... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.case> — `R a o M u h a m m a d H a m z a`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 14px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="case">` rendering section `R a o M u h a m m a d H a m z a` with copy *"AI Engineer · Karachi"*, asset references (`SpaceGrotesk-Variable.woff2`, `index.BGUfTFpU.css`, `edi-poster.webp`, `resumewesume-poster.webp`), and grid rule `.loader:after { content:"";background:var(--scan);pointer-events:none;position:absolute;... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.case> — R a o M u h a m m a d H a m z a)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 14px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.case:nth(2)> — `ResumeWesume`)**:
-   - DOM & Selectors: Landmark `<article class="case">` framing `ResumeWesume` and `Nothing on right now` (*"AI Engineer · Karachi"*) with `#0b0e17` surface cards, `#ff9ebb` accents, and `.loader.done { opacity:0;visibility:hidden }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.case:nth(2)> — `ResumeWesume`)` uses `8px`, `var(--tv-radius)`, `50%`, `11px` radii, `#ff9ebb` highlights, and assets (favicon.svg, SpaceGrotesk-Variable.woff2, index.BGUfTFpU.css).
-5. **Colophon & Global Directory Footer (<footer.train-chart> — `https://www.raomuhammadhamza.tech/`)**:
-   - DOM & Selectors: Landmark `<footer class="train-chart">` anchoring `Rao Muhammad Hamza, AI Engineer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Flat version WebGL isn't available in this browser."*, and `#1d202d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.train-chart> — `https://www.raomuhammadhamza.tech/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `20px` lateral canvas padding with `14px` grid gap and attributes (data-sound="on", data-sound="off", data-go="projects").
+   - DOM & Selectors: Landmark `<article class="case">` framing `ResumeWesume` and `Nothing on right now` (*"Flat version WebGL isn't available in this browser."*) with `#0b0e17` surface cards, `#ff9ebb` accents, and `.boot-head { color:var(--text);letter-spacing:.08em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.case:nth(2)> — ResumeWesume)** uses `8px`, `12px`, `50%`, `11px` radii, `#ff9ebb` highlights, and assets (SpaceGrotesk-Variable.woff2, index.BGUfTFpU.css, edi-poster.webp).
+5. **Colophon & Global Directory Footer (<footer.sig> — `https://www.raomuhammadhamza.tech/`)**:
+   - DOM & Selectors: Landmark `<footer class="sig">` anchoring `Rao Muhammad Hamza, AI Engineer` footer links (`Overview · Index · Archive · About · Contact`), copy *"EDI An AI spreadsheet that runs on your own machine."*, and `#1d202d` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sig> — https://www.raomuhammadhamza.tech/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `20px` lateral canvas padding with `14px` grid gap and attributes (data-sound="on", data-sound="off", data-go="projects").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"I build AI that ships."*
-- Copy Excerpt 2: *"Drag to look around"*
-- Copy Excerpt 3: *"AI Engineer · Karachi"*
-- Copy Excerpt 4: *"Flat version WebGL isn't available in this browser."*
+- Copy Excerpt 2: *"AI Engineer · Karachi"*
+- Copy Excerpt 3: *"Flat version WebGL isn't available in this browser."*
+- Copy Excerpt 4: *"EDI An AI spreadsheet that runs on your own machine."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.2,.8,.2,1)`
 - **Extracted Stylesheet Rules (`www-raomuhammadhamza-tech`)**:
-- `font-face { font-family:Space Mono;src:url(/fonts/SpaceMono-400.woff2)format("woff2"... }`
-- `body { color:f4e7e2;background:0f1220;height:100%;font-family:Space Grotesk,sys... }`
 - `.loader.done { opacity:0;visibility:hidden }`
-- `awwwards { transition:opacity .45s }`
 - `.loader:after { content:"";background:var(--scan);pointer-events:none;position:absolute;... }`
+- `.boot-head { color:var(--text);letter-spacing:.08em }`
+- `.boot-head b { color:var(--screen);font-weight:400 }`
+- `.train-chart { gap:6px;display:grid }`
 - **Per-Selector Transition Rules**:
 - **Selector `.loader`**: `transition: opacity .45s,visibility 0s .45s` extracted from `www-raomuhammadhamza-tech` stylesheet.
 - **Selector `#awwwards`**: `transition: opacity .45s` extracted from `www-raomuhammadhamza-tech` stylesheet.
 - **Selector `.enter button`**: `transition: background .2s,border-color .2s` extracted from `www-raomuhammadhamza-tech` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.2,1)`)**: Governs interactive state transitions across `<header.ui>` and `<article.case>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10730px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: R A O M U H A M M A D H A M... (0%) -> #projects (9%) -> #projects (26%) -> Mentora (43%) -> Naqsha (61%) -> EXPERIENCE (78%) -> Rao Muhammad Hamza (95%) -> Nothing on right now (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.3s, 0.3s ease, ease`.
+- **Dynamic Hero Entry Choreography (`www-raomuhammadhamza-tech`)**: Orchestrate `<section.surface>` (`R A O M U H A M M A D H A M Z A`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-raomuhammadhamza-tech`)**: Implement `native` progression up to `10730px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-raomuhammadhamza-tech`)**: R A O M U H A M M A D H A M... (0%) -> #projects (9%) -> #projects (26%) -> Mentora (43%) -> Naqsha (61%) -> EXPERIENCE (78%) -> Rao Muhammad Hamza (95%) -> Nothing on right now (100%).
+- **Hover Micro-Interaction (`www-raomuhammadhamza-tech` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.3s, 0.3s ease, ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-raomuhammadhamza-tech`.

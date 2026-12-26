@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: kohenavocats-com_avocats-droit-famille-paris"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "kohenavocats-com_avocats-droit-famille-paris"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Avocat Droit de la Famille Paris · Divorce, Garde d'Enfants, Succession** (`https://kohenavocats.com/avocats-droit-famille-paris/`). Avocat en droit de la famille à Paris. Divorce amiable ou contentieux, garde d'enfants, pension alimentaire, succession. Première analyse...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0077ed` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0077ed` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Lato` for display copy (`AVOCAT EN DROIT DE LA FAMILLE À PARI`) with `Segoe UI`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: .5rem`, padding `8px`) with `cubic-bezier(.58,.3,.005,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: .5rem`, padding `8px`) with `cubic-bezier(.58,.3,.005,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×1656px` (`assets/desktop-journey.webp`, `2` keyframes up to `y=850px` / doc `5775px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `8px` lateral canvas padding with `.5rem` grid gap.
-- **Border Radius Scale**: `18px`, `3px`, `var(--border-radius)`, `2px`.
+- **Border Radius Scale**: `18px`, `3px`, `2px`, `4px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .5rem`).
@@ -63,15 +63,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6faff` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#0077ed` | `.kcf-wrap .kcf-btn:hover { background: #0077ed }` |
-| **Secondary / Muted Copy** | `#7c7c7c` | `var(--e-global-color-secondary)` in `:root` |
+| **Secondary / Muted Copy** | `#687781` | `var(--kohen-avis-muted)` in `:root` |
 | **Structural Hairline Border** | `#dce3e7` | `var(--kohen-avis-border)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--wp--style--global--content-size` | `800px` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `1200px` | Layout / Spatial Grid Token |
-| `--wp--style--block-gap` | `24px` | Layout / Spatial Grid Token |
 | `--direction-multiplier` | `1` | Design System Custom Token |
 | `--page-title-display` | `block` | Design System Custom Token |
 | `--flex-direction` | `initial` | Design System Custom Token |
@@ -85,6 +82,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--flex-shrink` | `initial` | Typography Ink Token |
 | `--order` | `initial` | Design System Custom Token |
 | `--align-self` | `initial` | Design System Custom Token |
+| `--border-radius` | `0` | Elevation / Border Token |
+| `--border-top-width` | `0px` | Layout / Spatial Grid Token |
+| `--border-right-width` | `0px` | Layout / Spatial Grid Token |
 
 ---
 
@@ -96,10 +96,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 900`, `letter-spacing: -1.1px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: clamp(26px, 6vw, 86px)`, `line-height: 1.12`, `letter-spacing: -.025em`, `font-weight: 900`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 110.88px`, `line-height: 97.5744px`, `font-weight: 900`, `letter-spacing: -7.2072px`); rule `h2` (`font-size: clamp(18px, 0.9rem + 0.6vw, 2...`, `line-height: 1.12`, `letter-spacing: 0.02em`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 18px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--e-global-typography-primary-letter-spacing: -0.3px`, `--e-global-typography-secondary-letter-spacing: 0px`, `--e-global-typography-text-letter-spacing: -0.8px`; rule `small` (`font-size: 11px`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 900`, `letter-spacing: -1.1px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 110.88px`, `line-height: 97.5744px`, `font-weight: 900`, `letter-spacing: -7.2072px`); rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--e-contact-buttons-size-small: 55px`, `--e-contact-buttons-svg-size-small: 32px`, `--e-contact-buttons-profile-image-size-small: 65px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `-holder .site-navigation-toggle-i...`**: `transition: all .2s ease-in-out` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
 - **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
-- **Selector `.site-navigation-dropdown ul.menu...`**: `transition: max-height .3s,transform .3s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
+- **Selector `.elementor-custom-embed-play svg`**: `transition: all .5s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.58,.3,.005,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<section.kohen-avis-panel>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5775px`, deepest scrollY reached `850px` across `2` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -132,7 +132,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Avocat Droit de la Famille Paris · Divorce │
 │ ====================================================================== │
-│ [ <header.elementor> (1440x60px)      | Urgence pénale · Garde à vue ] │
+│ [ <header.elementor> (1440x60px)      | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.kfh-conversion> (w=1440px)                    | │
 │ | H1: AVOCAT EN DROIT DE LA FAMILLE À PARIS                          | │
@@ -171,15 +171,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.elementor> — `kohenavocats-com_avocats-droit-famille-paris`)**:
-   - Landmark `<header class="elementor elementor-25177">` (`1440x60px`) hosting `Avocat Droit de la Famille Paris · D` navigation (`Urgence pénale · Garde à vue · Détention provisoire · Cour d’assises · Instruction pénale`), DOM attributes (`data-kfh-variant="transparent"`, `data-cfasync="false"`, `data-no-minify="1"`, `data-no-optimize="1"`), and stylesheet rule `.site-header .site-title { font-size:2.5rem;font-weight:500;line-height:1.2 }`.
+   - Landmark `<header class="elementor elementor-25177">` (`1440x60px`) hosting `Avocat Droit de la Famille Paris · D` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-kfh-variant="transparent"`, `data-elementor-device-mode="laptop"`, `data-elementor-type="header"`, `data-elementor-id="25177"`), and stylesheet rule `.site-header .site-title { font-size:2.5rem;font-weight:500;line-height:1.2 }`.
 2. **Hero Stage & Focal Lead (<section.kfh-conversion> — `AVOCAT EN DROIT DE LA FAMILLE À PA`)**:
    - Landmark `<section class="kfh-conversion kfg-unified">` presenting display lead `AVOCAT EN DROIT DE LA FAMILLE À PARIS` and copy excerpt *"Divorce Séparation Enfants Succession"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.kohen-avis-panel> — `Avocat en droit de la famille à Pa`)**:
-   - Landmark `<section class="kohen-avis-panel kohen-avis-wrap">` rendering section `Avocat en droit de la famille à Paris` with copy *"droit de la famille"*, asset references (`scevent.min.js`, `insight.min.js`, `bat.js`, `scripts.clarity.ms`), and grid rule `.site-header .site-branding { display:flex;flex-direction:column;gap:.5rem;justify-content:center }`.
+   - Landmark `<section class="kohen-avis-panel kohen-avis-wrap">` rendering section `Avocat en droit de la famille à Paris` with copy *"droit de la famille"*, asset references (`scripts.clarity.ms`, `www.googletagmanager.com`, `www.clarity.ms`, `snap.licdn.com`), and grid rule `.site-header .header-inner { display:flex;flex-wrap:wrap;justify-content:space-between }`.
 4. **Interactive Detail & Feature Matrix (<section.knp> — `Recevez une première analyse`)**:
-   - Landmark `<section class="knp knp--manuel">` framing `Recevez une première analyse` and `Ils parlent de nous` (*"Première analyse écrite 80 € TTC"*) with `#f6faff` surface cards, `#0077ed` accents, and `.site-header .header-inner { display:flex;flex-wrap:wrap;justify-content:space-between }`.
+   - Landmark `<section class="knp knp--manuel">` framing `Recevez une première analyse` and `Ils parlent de nous` (*"Première analyse écrite 80 € TTC"*) with `#f6faff` surface cards, `#0077ed` accents, and `.site-header.header-inverted .hea... { flex-direction:row-reverse }`.
 5. **Colophon & Global Directory Footer (<footer.kohen-avis-panel-footer> — `https://kohenavocats.com/avocats-droit-famille-paris/`)**:
-   - Landmark `<footer class="kohen-avis-panel-footer">` anchoring `Avocat Droit de la Famille Paris` footer links (`Urgence pénale · Garde à vue · Détention provisoire · Cour d’assises · Instruction pénale`), copy *"Première analyse écrite"*, and `#dce3e7` structural dividers.
+   - Landmark `<footer class="kohen-avis-panel-footer">` anchoring `Avocat Droit de la Famille Paris` footer links (`Overview · Index · Archive · About · Contact`), copy *"Première analyse écrite"*, and `#dce3e7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `AVOCAT EN DROIT DE LA FAMILLE À PARIS` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `17%`): Active landmark `Ils parlent de nous` · sticky/fixed elements: `2`
@@ -205,16 +205,13 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0077ed` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Lato` for display copy (`AVOCAT EN DROIT DE LA FAMILLE À PARI`) with `Segoe UI`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: .5rem`, padding `8px`) with `cubic-bezier(.58,.3,.005,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: .5rem`, padding `8px`) with `cubic-bezier(.58,.3,.005,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `kohenavocats-com_avocats-droit-famille-paris` in your global stylesheet:
 
 :root {
   /* Avocat Droit de la Famille Paris · Divorce, Garde d'Enfants, Succession (kohenavocats-com_avocats-droit-famille-paris) — Live-Grounded CSS Variables */
-  --wp--style--global--content-size: 800px; /* Layout / Spatial Grid Token (kohenavocats-com_avocats-droit-famille-paris) */
-  --wp--style--global--wide-size: 1200px; /* Layout / Spatial Grid Token (kohenavocats-com_avocats-droit-famille-paris) */
-  --wp--style--block-gap: 24px; /* Layout / Spatial Grid Token (kohenavocats-com_avocats-droit-famille-paris) */
   --direction-multiplier: 1; /* Design System Custom Token (kohenavocats-com_avocats-droit-famille-paris) */
   --page-title-display: block; /* Design System Custom Token (kohenavocats-com_avocats-droit-famille-paris) */
   --flex-direction: initial; /* Design System Custom Token (kohenavocats-com_avocats-droit-famille-paris) */
@@ -228,6 +225,9 @@ Declare and consume these exact custom properties extracted from `kohenavocats-c
   --flex-shrink: initial; /* Typography Ink Token (kohenavocats-com_avocats-droit-famille-paris) */
   --order: initial; /* Design System Custom Token (kohenavocats-com_avocats-droit-famille-paris) */
   --align-self: initial; /* Design System Custom Token (kohenavocats-com_avocats-droit-famille-paris) */
+  --border-radius: 0; /* Elevation / Border Token (kohenavocats-com_avocats-droit-famille-paris) */
+  --border-top-width: 0px; /* Layout / Spatial Grid Token (kohenavocats-com_avocats-droit-famille-paris) */
+  --border-right-width: 0px; /* Layout / Spatial Grid Token (kohenavocats-com_avocats-droit-famille-paris) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -236,7 +236,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6faff` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#0077ed` — grounded in `.kcf-wrap .kcf-btn:hover { background: #0077ed }`
-- **Secondary / Muted Copy**: `#7c7c7c` — grounded in `var(--e-global-color-secondary)` in `:root`
+- **Secondary / Muted Copy**: `#687781` — grounded in `var(--kohen-avis-muted)` in `:root`
 - **Structural Hairline Border**: `#dce3e7` — grounded in `var(--kohen-avis-border)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -247,34 +247,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .5rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `8px` horizontal padding
 - **Media Queries**: `@media (max-width:576px)`, `@media (min-width:768px)`, `@media (min-width:576px)and (max-width:767px)`, `@media (min-width:992px)`
-- **Corner Radii**: `18px`, `3px`, `var(--border-radius)`, `2px`
+- **Corner Radii**: `18px`, `3px`, `2px`, `4px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Lato`
 - **Body Font Stack**: `Segoe UI`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 900`, `letter-spacing: -1.1px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: clamp(26px, 6vw, 86px)`, `line-height: 1.12`, `letter-spacing: -.025em`, `font-weight: 900`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 110.88px`, `line-height: 97.5744px`, `font-weight: 900`, `letter-spacing: -7.2072px`); rule `h2` (`font-size: clamp(18px, 0.9rem + 0.6vw, 2...`, `line-height: 1.12`, `letter-spacing: 0.02em`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 18px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--e-global-typography-primary-letter-spacing: -0.3px`, `--e-global-typography-secondary-letter-spacing: 0px`, `--e-global-typography-text-letter-spacing: -0.8px`; rule `small` (`font-size: 11px`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 900`, `letter-spacing: -1.1px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 110.88px`, `line-height: 97.5744px`, `font-weight: 900`, `letter-spacing: -7.2072px`); rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--e-contact-buttons-size-small: 55px`, `--e-contact-buttons-svg-size-small: 32px`, `--e-contact-buttons-profile-image-size-small: 65px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `kohenavocats-com_avocats-droit-famille-paris` (`Avocat Droit de la Famille Paris · Divorce, Garde d'Enfants, Succession`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `kohenavocats-com_avocats-droit-famille-paris`)**:
-   - DOM & Selectors: Landmark `<header class="elementor elementor-25177">` (`1440x60px`) hosting `Avocat Droit de la Famille Paris · D` navigation (`Urgence pénale · Garde à vue · Détention provisoire · Cour d’assises · Instruction pénale`), DOM attributes (`data-kfh-variant="transparent"`, `data-cfasync="false"`, `data-no-minify="1"`, `data-no-optimize="1"`), and stylesheet rule `.site-header .site-title { font-size:2.5rem;font-weight:500;line-height:1.2 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `kohenavocats-com_avocats-droit-famille-paris`)` (`kohenavocats-com_avocats-droit-famille-paris`) adapts across `@media (max-width:576px)`, `@media (min-width:768px)`, `@media (min-width:576px)and (max-width:767px)`, `@media (min-width:992px)` with `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Urgence pénale · Garde à vue · Détention provisoire · Cour d’assises · Instruction pénale`.
+   - DOM & Selectors: Landmark `<header class="elementor elementor-25177">` (`1440x60px`) hosting `Avocat Droit de la Famille Paris · D` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-kfh-variant="transparent"`, `data-elementor-device-mode="laptop"`, `data-elementor-type="header"`, `data-elementor-id="25177"`), and stylesheet rule `.site-header .site-title { font-size:2.5rem;font-weight:500;line-height:1.2 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — kohenavocats-com_avocats-droit-famille-paris)** (`kohenavocats-com_avocats-droit-famille-paris`) adapts across `@media (max-width:576px)`, `@media (min-width:768px)`, `@media (min-width:576px)and (max-width:767px)`, `@media (min-width:992px)` with `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.kfh-conversion> — `AVOCAT EN DROIT DE LA FAMILLE À PA`)**:
    - DOM & Selectors: Landmark `<section class="kfh-conversion kfg-unified">` presenting display lead `AVOCAT EN DROIT DE LA FAMILLE À PARIS` and copy excerpt *"Divorce Séparation Enfants Succession"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `AVOCAT EN DROIT DE LA FAMILLE À PARIS`.
 3. **Primary Showcase & Content Grid (<section.kohen-avis-panel> — `Avocat en droit de la famille à Pa`)**:
-   - DOM & Selectors: Landmark `<section class="kohen-avis-panel kohen-avis-wrap">` rendering section `Avocat en droit de la famille à Paris` with copy *"droit de la famille"*, asset references (`scevent.min.js`, `insight.min.js`, `bat.js`, `scripts.clarity.ms`), and grid rule `.site-header .site-branding { display:flex;flex-direction:column;gap:.5rem;justify-content:center }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.kohen-avis-panel> — `Avocat en droit de la famille à Pa`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="kohen-avis-panel kohen-avis-wrap">` rendering section `Avocat en droit de la famille à Paris` with copy *"droit de la famille"*, asset references (`scripts.clarity.ms`, `www.googletagmanager.com`, `www.clarity.ms`, `snap.licdn.com`), and grid rule `.site-header .header-inner { display:flex;flex-wrap:wrap;justify-content:space-between }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.kohen-avis-panel> — Avocat en droit de la famille à Pa)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.knp> — `Recevez une première analyse`)**:
-   - DOM & Selectors: Landmark `<section class="knp knp--manuel">` framing `Recevez une première analyse` and `Ils parlent de nous` (*"Première analyse écrite 80 € TTC"*) with `#f6faff` surface cards, `#0077ed` accents, and `.site-header .header-inner { display:flex;flex-wrap:wrap;justify-content:space-between }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.knp> — `Recevez une première analyse`)` uses `18px`, `3px`, `var(--border-radius)`, `2px` radii, `#0077ed` highlights, and assets (scevent.min.js, insight.min.js, bat.js).
+   - DOM & Selectors: Landmark `<section class="knp knp--manuel">` framing `Recevez une première analyse` and `Ils parlent de nous` (*"Première analyse écrite 80 € TTC"*) with `#f6faff` surface cards, `#0077ed` accents, and `.site-header.header-inverted .hea... { flex-direction:row-reverse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.knp> — Recevez une première analyse)** uses `18px`, `3px`, `2px`, `4px` radii, `#0077ed` highlights, and assets (scripts.clarity.ms, www.googletagmanager.com, www.clarity.ms).
 5. **Colophon & Global Directory Footer (<footer.kohen-avis-panel-footer> — `https://kohenavocats.com/avocats-droit-famille-paris/`)**:
-   - DOM & Selectors: Landmark `<footer class="kohen-avis-panel-footer">` anchoring `Avocat Droit de la Famille Paris` footer links (`Urgence pénale · Garde à vue · Détention provisoire · Cour d’assises · Instruction pénale`), copy *"Première analyse écrite"*, and `#dce3e7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.kohen-avis-panel-footer> — `https://kohenavocats.com/avocats-droit-famille-paris/`)` aligns to `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `8px` lateral canvas padding with `.5rem` grid gap and attributes (data-kfh-variant="transparent", data-cfasync="false", data-no-minify="1").
+   - DOM & Selectors: Landmark `<footer class="kohen-avis-panel-footer">` anchoring `Avocat Droit de la Famille Paris` footer links (`Overview · Index · Archive · About · Contact`), copy *"Première analyse écrite"*, and `#dce3e7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.kohen-avis-panel-footer> — https://kohenavocats.com/avocats-droit-famille-paris/)** aligns to `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `8px` lateral canvas padding with `.5rem` grid gap and attributes (data-kfh-variant="transparent", data-elementor-device-mode="laptop", data-elementor-type="header").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Divorce Séparation Enfants Succession"*
@@ -286,21 +286,23 @@ Scaffold `kohenavocats-com_avocats-droit-famille-paris` (`Avocat Droit de la Fam
 - **Primary Easing Functions**: `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`kohenavocats-com_avocats-droit-famille-paris`)**:
 - `.site-header .site-title { font-size:2.5rem;font-weight:500;line-height:1.2 }`
-- `.site-header .site-branding { display:flex;flex-direction:column;gap:.5rem;justify-content:center }`
 - `.site-header .header-inner { display:flex;flex-wrap:wrap;justify-content:space-between }`
-- `header .header-inner .custom-logo... { display:block }`
-- `der-inner .site-branding .site-lo... { display:block }`
+- `.site-header.header-inverted .hea... { flex-direction:row-reverse }`
+- `.site-header.header-stacked .head... { align-items:center;flex-direction:column;text-align:center }`
+- `.site-footer .site-title { font-size:1.5rem;font-weight:500;line-height:1.2 }`
 - **Per-Selector Transition Rules**:
-- **Selector `-holder .site-navigation-toggle-i...`**: `transition: all .2s ease-in-out` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
 - **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
-- **Selector `.site-navigation-dropdown ul.menu...`**: `transition: max-height .3s,transform .3s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
+- **Selector `.elementor-custom-embed-play svg`**: `transition: all .5s` extracted from `kohenavocats-com_avocats-droit-famille-paris` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.58,.3,.005,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<section.kohen-avis-panel>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5775px` across 2 distinct viewport chapters.
-- **Vertical Chapter Sequence**: AVOCAT EN DROIT DE LA FAMIL... (0%) -> Ils parlent de nous (17%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Ouvrir le menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/` (other, MPA), `/avocat-urgence-paris/` (other, direct), `/avocats-en-droit-penal-a-paris-conseil-et-defense-strategique/avocats-garde-a-vue-paris/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`kohenavocats-com_avocats-droit-famille-paris`)**: Orchestrate `<section.kfh-conversion>` (`AVOCAT EN DROIT DE LA FAMILLE À P...`, `44.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.58,.3,.005,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`kohenavocats-com_avocats-droit-famille-paris`)**: Implement `native` progression up to `5775px` across `2` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`kohenavocats-com_avocats-droit-famille-paris`)**: AVOCAT EN DROIT DE LA FAMIL... (0%) -> Ils parlent de nous (17%).
+- **Navigation Drawer / Menu State (`kohenavocats-com_avocats-droit-famille-paris`)**: Replicate interactive menu toggle (`Ouvrir le menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`kohenavocats-com_avocats-droit-famille-paris`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.kfh-conversion>` and `<section.kohen-avis-panel>` with `cubic-bezier(.58,.3,.005,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`kohenavocats-com_avocats-droit-famille-paris`)**: Scaffold internal routes `/` (other, MPA), `/avocat-urgence-paris/` (other, direct), `/avocats-en-droit-penal-a-paris-conseil-et-defense-strategique/avocats-garde-a-vue-paris/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `kohenavocats-com_avocats-droit-famille-paris`.

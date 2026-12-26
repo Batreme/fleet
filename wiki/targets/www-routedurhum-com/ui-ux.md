@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-routedurhum-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-routedurhum-com` (**Route du Rhum 2026 – Destination Guadeloupe · Site Officiel**)
 - **Production URL**: [https://www.routedurhum.com/](https://www.routedurhum.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fcf150` accent)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008080` accent)
 - **Summary**: Suivez la Route du Rhum, course légendaire entre Saint-Malo et la Guadeloupe. Skippers, actualités, villages de Saint-Malo à la Guadeloupe.
 - **Total Clean CSS Variables Extracted**: `485` (curated live-grounded set below)
 
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Montserrat`
 - **Body Font Stack**: `Varien`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 20px`, `line-height: normal`, `font-weight: 700`); CSS variables `--display: inline-block`, `--comp-display: unset`, `--container-display: grid`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 63.4px`, `line-height: 1.08`, `font-weight: 700`); CSS variables `--display: inline-block`, `--comp-display: unset`, `--container-display: grid`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 63.36px`, `line-height: 65.2608px`, `font-weight: 700`); CSS variables `--wst-font-style-h2: var(--font_2)`, `--item-depth2-direction: inherit`, `--item-depth2-align: inherit`; rule `h2` (`font-size: clamp(34px,min(4.6vw,7.4vh),7...`, `line-height: 1.1`)
 - **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--wst-font-style-body-large: var(--font_7)`, `--wst-font-style-body-medium: var(--font_8)`, `--wst-font-style-body-small: var(--font_9)`; rule `p` (`font-size: 13px`, `line-height: 1.5`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--wst-font-style-body-small: var(--font_9)`, `--wst-font-style-body-x-small: var(--font_10)`; rule `small` (`letter-spacing: 0`)
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f2f6f9` | `var(--rn-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#fcf150` | `rdr-dernieres-infos .rdi-badge-... { background: #fcf150 }` |
+| **Interactive Accent / Highlight** | `#008080` | `rdr-accueil-apercu .cta:hover .... { color: teal }` (`#008080`) |
 | **Secondary / Muted Copy** | `#7b8aa0` | `var(--ink-3)` in `:root` |
 | **Structural Hairline Border** | `#e1e6ee` | `var(--line)` in `:root` |
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.gt> — `www-routedurhum-com`)**:
-   - Landmark `<header class="gt est-pause">` (`1440px`) hosting `Route du Rhum 2026 – Destination Gua` navigation (`Cartographie Carto · Classement`), DOM attributes (`data-rdr-entete="dessus"`, `data-url="https://static.parast..."`, `data-url="https://static.parast..."`, `data-url="https://static.parast..."`), and stylesheet rule `root:active-view-transition { view-transition-name:none }`.
+   - Landmark `<header class="gt est-pause">` (`1440px`) hosting `Route du Rhum 2026 – Destination Gua` navigation (`Cartographie Carto · Classement`), DOM attributes (`data-rdr-entete="dessus"`, `data-cpt-aria="Compte à rebours jusq..."`, `data-fmt="https://static.wixsta..."`, `data-compte`), and stylesheet rule `body { overflow-x:auto;overflow-y:scroll }`.
 2. **Hero Stage & Focal Lead (<section.ke5pl1> — `Route du Rhum, Destination Guadelo`)**:
    - Landmark `<section class="ke5pl1 comp-muf996vx">` presenting display lead `Route du Rhum, Destination Guadeloupe` and copy excerpt *"ARRIVÉES EN GUADELOUPE · COMMENT LES SUIVRE EN COURSE SUIVEZ LA F"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.em> — `Saint-Malo est en fête !`)**:
-   - Landmark `<section class="em">` rendering section `Saint-Malo est en fête !` with copy *"Là où les rêves prennent le large"*, asset references (`7bb303_9e59bb8f77444a2fbb905831b5...`, `minified.js`, `focus-within-polyfill.js`, `cdn.jsdelivr.net`), and grid rule `root::view-transition { pointer-events:none }`.
+   - Landmark `<section class="em">` rendering section `Saint-Malo est en fête !` with copy *"Là où les rêves prennent le large"*, asset references (`7bb303_9e59bb8f77444a2fbb905831b5...`, `cdn.jsdelivr.net`, `static.wixstatic.com`, `file.woff2`), and grid rule `interact-element { display:contents }`.
 4. **Interactive Detail & Feature Matrix (<section.hero> — `Jean Le Cam, le retour du Roi`)**:
-   - Landmark `<section class="hero est-photo">` framing `Jean Le Cam, le retour du Roi` and `Se souvenir des belles choses` (*"Route du Rhum Destination Guadeloupe Départ le dimanche 1 er nove"*) with `#f2f6f9` surface cards, `#fcf150` accents, and `SITE_HEADER { view-transition-name:header-group }`.
+   - Landmark `<section class="hero est-photo">` framing `Jean Le Cam, le retour du Roi` and `La course en direct` (*"Route du Rhum Destination Guadeloupe Départ le dimanche 1 er nove"*) with `#f2f6f9` surface cards, `#008080` accents, and `ins { text-decoration:none }`.
 5. **Colophon & Global Directory Footer (<footer.comp-mmxzg4ms> — `https://www.routedurhum.com/`)**:
    - Landmark `<footer class="comp-mmxzg4ms S829f_">` anchoring `Route du Rhum 2026 – Destination` footer links (`Cartographie Carto · Classement`), copy *"Route du Rhum Destination Guadeloupe"*, and `#e1e6ee` structural dividers.

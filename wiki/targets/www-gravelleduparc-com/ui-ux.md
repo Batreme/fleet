@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-gravelleduparc-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-gravelleduparc-com` (**Gravelle du Parc · Événement gravel bike — 2-4 octobre 2026**)
 - **Production URL**: [https://www.gravelleduparc.com/](https://www.gravelleduparc.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `#000000` ink, `#0000ee` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `#000000` ink, `#15663c` accent)
 - **Summary**: La Gravelle du Parc, c’est un week-end de gravel : vélo de gravelle le samedi, course à pied le dimanche. Plusieurs distances, expérience...
 - **Total Clean CSS Variables Extracted**: `53` (curated live-grounded set below)
 
@@ -22,7 +22,7 @@ http_status: 200
 
 ## Typography & Hierarchy
 - **Display Font Stack**: `PP Frama Regular`
-- **Body Font Stack**: `PP Frama Regular Placeholder`
+- **Body Font Stack**: `Satoshi`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 112px`, `line-height: 112px`, `font-weight: 400`); rule `h1` (`font-size: calc(var(--framer-root-font-s...`, `line-height: 1em`, `letter-spacing: 0em`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 96px`, `font-weight: 400`); rule `h2` (`font-size: calc(var(--framer-root-font-s...`, `line-height: 1.2em`, `letter-spacing: 0em`, `font-weight: 400`)
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#fffbf0` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#baf1c5` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#15663c` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#15663c` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#222222` | `var(--border-color)` in `:root` |
 | **Variable Token (`--token-801dfdec-b31d-4dcb-87a3-9e0e817b84a0`)** | `#cca7e4` | `var(--token-801dfdec-b31d-4dcb-87a3-9e0e817b84a0)` in `:root` |
@@ -80,12 +80,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.lenis> — `www-gravelleduparc-com`)**:
-   - Landmark `<header class="lenis">` (`437x113px`) hosting `Gravelle du Parc · Événement gravel ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-framer-font-css`, `data-framer-breakpoint-css`, `data-framer-css-ssr-minified`, `data-framer-components="framer-lib-cursors-ho..."`), and stylesheet rule `html.lenis body { height: auto; }`.
+   - Landmark `<header class="lenis">` (`437x113px`) hosting `Gravelle du Parc · Événement gravel ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-19T11:56:06.388Z"`, `data-framer-page-optimized-at="2026-10-20T15:01:03.759Z"`, `data-framer-generated-page`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events: none; }`.
 2. **Hero Stage & Focal Lead (<section.framer-3c888> — `GRAVELLE DU PARC`)**:
    - Landmark `<section class="framer-3c888">` presenting display lead `GRAVELLE DU PARC` and copy excerpt *"2–4 octobre 2026 · Wakefield, QC"* over `#fffbf0` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.framer-1qtcgda> — `Ils seront là! Et toi?`)**:
-   - Landmark `<section class="framer-1qtcgda">` rendering section `Ils seront là! Et toi?` with copy *"Découvrir l'événement"*, asset references (`iM7hUimGereN8t0VwJyHekeIY.png`, `kPdF8fyktsGL7BKiYVgEs0g8Ozg.png`, `BPKxeJbv6FMQXmeKTCEyN570iaI.png`, `hls.min.js`), and grid rule `.lenis-stopped { overflow: clip; }`.
+   - Landmark `<section class="framer-1qtcgda">` rendering section `Ils seront là! Et toi?` with copy *"Découvrir l'événement"*, asset references (`iM7hUimGereN8t0VwJyHekeIY.png`, `kPdF8fyktsGL7BKiYVgEs0g8Ozg.png`, `BPKxeJbv6FMQXmeKTCEyN570iaI.png`, `lenis.css`), and grid rule `.icon-align-center-horizontal:before { content: "\eb1b"; }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-597gjk> — `Les expériences`)**:
-   - Landmark `<section class="framer-597gjk">` framing `Les expériences` and `Commanditaire` (*"S'inscrire maintenant"*) with `#baf1c5` surface cards, `#0000ee` accents, and `.lenis.lenis-smooth iframe { pointer-events: none; }`.
-5. **Colophon & Global Directory Footer (<footer.framer-17xvneb-container> — `https://www.gravelleduparc.com/`)**:
-   - Landmark `<footer class="framer-17xvneb-container">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"Gravelle du Parc c'est pas juste une course. C'est un weeken"*, and `#222222` structural dividers.
+   - Landmark `<section class="framer-597gjk">` framing `Les expériences` and `Commanditaire` (*"S'inscrire maintenant"*) with `#baf1c5` surface cards, `#15663c` accents, and `.icon-align-end-horizontal:before { content: "\eb1d"; }`.
+5. **Colophon & Global Directory Footer (<footer.ssr-variant> — `https://www.gravelleduparc.com/`)**:
+   - Landmark `<footer class="ssr-variant">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.

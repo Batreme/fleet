@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: akaiito-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "akaiito-ai"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#ff0000`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#111113`)"
 ---
 
 # UI Design System & Master Generation Blueprint: akaiito-ai
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Akai Ito — Your twin dates millions. You go on one date.** (`https://akaiito.ai`). Akai Ito builds a digital twin of you. It goes on millions of first dates, lives ten thousand lives with your best match, then books one...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#ff0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#111113`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebe5` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#111113` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebe5` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111113` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Your twin dates millions. You go on `) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `.5rem`) with `cubic-bezier(.2,.7,.1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `.5rem`) with `cubic-bezier(.2,.7,.1,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` viewport stage).
 - **Canvas Lateral Padding & Spacing**: `.5rem` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `50%`, `62.4375rem`, `1.5rem`, `.75rem`.
+- **Border Radius Scale**: `50%`, `62.438rem`, `1.5rem`, `0.75rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`).
@@ -60,9 +60,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ecebe5` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111113` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fbfaf7` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.btn.red { background: red }` (`#ff0000`) |
+| **Interactive Accent / Highlight** | `#111113` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#6f6e6a` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d2d1cc` | `var(--line)` in `:root` (`rgba(17,17,19,.12)`) |
 | **Variable Token (`--red`)** | `#e4322b` | `var(--red)` in `:root` |
@@ -99,10 +99,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 112.5px`, `line-height: 101.25px`, `font-weight: 500`, `letter-spacing: -6.1875px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 67.68px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `h2` (`font-size: clamp(44px, 6.4vw, 120px)`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 112.5px`, `line-height: 101.25px`, `font-weight: 500`, `letter-spacing: -6.1875px`); rule `)h1` (`font-size: clamp(3rem, 7vw, 7.75rem)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 67.68px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h2` (`font-size: clamp(2.375rem, 5vw, 5.5rem)`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: .9375rem`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--mono: "Geist","Geist Fallback","Inter",system-ui,sans-serif`; rule `small` (`font-size: .74rem`, `line-height: 1.25`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--mono: "Geist","Geist Fallback","Inter",system-ui,sans-serif`; rule `).label` (`letter-spacing: -.02em`).
 
 ---
 
@@ -116,10 +116,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 - **Selector `.btn`**: `transition: transform .25s cubic-bezier(.2,.7,.1,1)` extracted from `akaiito-ai` stylesheet.
 - **Selector `.ln`**: `transition: transform .55s cubic-bezier(.2,.7,.1,1),opacity .4s` extracted from `akaiito-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.1,1)`)**: Governs interactive state transitions across `<header.ahd>` and `<section.hero>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 
 ---
 
@@ -134,7 +134,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.sec> (w=1440px)                               | │
 │ | H1: Your twin dates millions. You go on one date.                  | │
-│ | Substrate: #ecebe5 | Ink: #111113 | Accent: #ff0000                | │
+│ | Substrate: #ecebe5 | Ink: #000000 | Accent: #111113                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hero>) max-w: 1440px                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,11 +171,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 1. **Brand Header & Navigation Bar (<header.ahd> — `akaiito-ai`)**:
    - Landmark `<header class="ahd">` (`1440px`) hosting `Akai Ito — Your twin dates millions.` navigation (`Akai Ito · App · How it works · The model · Simulation`), DOM attributes (`data-slot="head"`, `data-d="-1"`, `data-d="1"`, `data-slot="body"`), and stylesheet rule `html { background:var(--paper);font-size:16px;overflow-x:clip }`.
 2. **Hero Stage & Focal Lead (<section.sec> — `Your twin dates millions. You go o`)**:
-   - Landmark `<section class="sec opener">` presenting display lead `Your twin dates millions. You go on one date.` and copy excerpt *"Akai Ito is for grown-ups. Are you 18 or older?"* over `#ecebe5` canvas and `#111113` ink.
+   - Landmark `<section class="sec opener">` presenting display lead `Your twin dates millions. You go on one date.` and copy excerpt *"Akai Ito is for grown-ups. Are you 18 or older?"* over `#ecebe5` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hero> — `1 window awake on this block Every`)**:
-   - Landmark `<section class="hero sec">` rendering section `1 window awake on this block Everyone you could l...` with copy *"Akai Ito · AI dating, by simulation"*, asset references (`icon.webp`, `favicon.png`, `apple-touch.png`, `phone.webp`), and grid rule `body { overflow-x:clip }`.
+   - Landmark `<section class="hero sec">` rendering section `1 window awake on this block Everyone you could l...` with copy *"Akai Ito · AI dating, by simulation"*, asset references (`icon.webp`, `apple-touch.png`, `phone.webp`, `knot.webp`), and grid rule `body { margin:0;background:0 0;color:var(--ink);font:400 1rem/1.5 var(--sans);-... }`.
 4. **Interactive Detail & Feature Matrix (<section.appsec> — `Your twin lives in your pocket.`)**:
-   - Landmark `<section class="sec appsec">` framing `Your twin lives in your pocket.` and `Act I · Right now You’ve swiped almost 4,000 times.` (*"Your twin dates millions."*) with `#fbfaf7` surface cards, `#ff0000` accents, and `stage { position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0 }`.
+   - Landmark `<section class="sec appsec">` framing `Your twin lives in your pocket.` and `Act I · Right now You’ve swiped almost 4,000 times.` (*"Your twin dates millions."*) with `#fbfaf7` surface cards, `#111113` accents, and `flow { position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none }`.
 5. **Colophon & Global Directory Footer (<footer.anim-off> — `https://akaiito.ai`)**:
    - Landmark `<footer class="anim-off">` anchoring `Akai Ito — Your twin dates milli` footer links (`Akai Ito · App · How it works · The model · Simulation`), copy *"You go on one date."*, and `#d2d1cc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -191,13 +191,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `akaiito-ai` (**Akai Ito — Your twin dates millions. You go on one date.** — `https://akaiito.ai`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#ff0000`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ecebe5` / `#111113`).
 - **Identity & Domain Context**: Akai Ito builds a digital twin of you. It goes on millions of first dates, lives ten thousand lives with your best match, then books one...
-- **Primary Substrate**: `#ecebe5` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#111113`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#ecebe5` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#111113`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebe5` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#111113` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebe5` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111113` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Your twin dates millions. You go on `) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `.5rem`) with `cubic-bezier(.2,.7,.1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 8px`, padding `.5rem`) with `cubic-bezier(.2,.7,.1,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `akaiito-ai` in your global stylesheet:
@@ -225,9 +225,9 @@ Declare and consume these exact custom properties extracted from `akaiito-ai` in
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ecebe5` — grounded in live computed `html` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#111113` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fbfaf7` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.btn.red { background: red }` (`#ff0000`)
+- **Interactive Accent / Highlight**: `#111113` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#6f6e6a` — grounded in live computed `footer` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#d2d1cc` — grounded in `var(--line)` in `:root` (`rgba(17,17,19,.12)`)
 - **Variable Token (`--red`)**: `#e4322b` — grounded in `var(--red)` in `:root`
@@ -242,34 +242,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding
 - **Media Queries**: `@media (min-width:1500px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:56.25rem)`
-- **Corner Radii**: `50%`, `62.4375rem`, `1.5rem`, `.75rem`
+- **Corner Radii**: `50%`, `62.438rem`, `1.5rem`, `0.75rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 112.5px`, `line-height: 101.25px`, `font-weight: 500`, `letter-spacing: -6.1875px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 67.68px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `h2` (`font-size: clamp(44px, 6.4vw, 120px)`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 112.5px`, `line-height: 101.25px`, `font-weight: 500`, `letter-spacing: -6.1875px`); rule `)h1` (`font-size: clamp(3rem, 7vw, 7.75rem)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 67.68px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h2` (`font-size: clamp(2.375rem, 5vw, 5.5rem)`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: .9375rem`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--mono: "Geist","Geist Fallback","Inter",system-ui,sans-serif`; rule `small` (`font-size: .74rem`, `line-height: 1.25`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--mono: "Geist","Geist Fallback","Inter",system-ui,sans-serif`; rule `).label` (`letter-spacing: -.02em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `akaiito-ai` (`Akai Ito — Your twin dates millions. You go on one date.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.ahd> — `akaiito-ai`)**:
    - DOM & Selectors: Landmark `<header class="ahd">` (`1440px`) hosting `Akai Ito — Your twin dates millions.` navigation (`Akai Ito · App · How it works · The model · Simulation`), DOM attributes (`data-slot="head"`, `data-d="-1"`, `data-d="1"`, `data-slot="body"`), and stylesheet rule `html { background:var(--paper);font-size:16px;overflow-x:clip }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.ahd> — `akaiito-ai`)` (`akaiito-ai`) adapts across `@media (min-width:1500px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:56.25rem)` with `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.2,1.3,.35,1)`, `cubic-bezier(.2,1.45,.35,1)` transitions and links `Akai Ito · App · How it works · The model · Simulation`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.ahd> — akaiito-ai)** (`akaiito-ai`) adapts across `@media (min-width:1500px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:56.25rem)` with `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.2,1.3,.35,1)`, `cubic-bezier(.2,1.45,.35,1)` transitions and links `Akai Ito · App · How it works · The model · Simulation`.
 2. **Hero Stage & Focal Lead (<section.sec> — `Your twin dates millions. You go o`)**:
-   - DOM & Selectors: Landmark `<section class="sec opener">` presenting display lead `Your twin dates millions. You go on one date.` and copy excerpt *"Akai Ito is for grown-ups. Are you 18 or older?"* over `#ecebe5` canvas and `#111113` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#ecebe5` background with `#111113` headline `Your twin dates millions. You go on one date.`.
+   - DOM & Selectors: Landmark `<section class="sec opener">` presenting display lead `Your twin dates millions. You go on one date.` and copy excerpt *"Akai Ito is for grown-ups. Are you 18 or older?"* over `#ecebe5` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#ecebe5` background with `#000000` headline `Your twin dates millions. You go on one date.`.
 3. **Primary Showcase & Content Grid (<section.hero> — `1 window awake on this block Every`)**:
-   - DOM & Selectors: Landmark `<section class="hero sec">` rendering section `1 window awake on this block Everyone you could l...` with copy *"Akai Ito · AI dating, by simulation"*, asset references (`icon.webp`, `favicon.png`, `apple-touch.png`, `phone.webp`), and grid rule `body { overflow-x:clip }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero> — `1 window awake on this block Every`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero sec">` rendering section `1 window awake on this block Everyone you could l...` with copy *"Akai Ito · AI dating, by simulation"*, asset references (`icon.webp`, `apple-touch.png`, `phone.webp`, `knot.webp`), and grid rule `body { margin:0;background:0 0;color:var(--ink);font:400 1rem/1.5 var(--sans);-... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero> — 1 window awake on this block Every)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.appsec> — `Your twin lives in your pocket.`)**:
-   - DOM & Selectors: Landmark `<section class="sec appsec">` framing `Your twin lives in your pocket.` and `Act I · Right now You’ve swiped almost 4,000 times.` (*"Your twin dates millions."*) with `#fbfaf7` surface cards, `#ff0000` accents, and `stage { position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.appsec> — `Your twin lives in your pocket.`)` uses `50%`, `62.4375rem`, `1.5rem`, `.75rem` radii, `#ff0000` highlights, and assets (icon.webp, favicon.png, apple-touch.png).
+   - DOM & Selectors: Landmark `<section class="sec appsec">` framing `Your twin lives in your pocket.` and `Act I · Right now You’ve swiped almost 4,000 times.` (*"Your twin dates millions."*) with `#fbfaf7` surface cards, `#111113` accents, and `flow { position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.appsec> — Your twin lives in your pocket.)** uses `50%`, `62.438rem`, `1.5rem`, `0.75rem` radii, `#111113` highlights, and assets (icon.webp, apple-touch.png, phone.webp).
 5. **Colophon & Global Directory Footer (<footer.anim-off> — `https://akaiito.ai`)**:
    - DOM & Selectors: Landmark `<footer class="anim-off">` anchoring `Akai Ito — Your twin dates milli` footer links (`Akai Ito · App · How it works · The model · Simulation`), copy *"You go on one date."*, and `#d2d1cc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.anim-off> — `https://akaiito.ai`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `.5rem` lateral canvas padding with `8px` grid gap and attributes (data-slot="head", data-d="-1", data-d="1").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.anim-off> — https://akaiito.ai)** aligns to `1440px` (full-bleed `100%` viewport stage) with `.5rem` lateral canvas padding with `8px` grid gap and attributes (data-slot="head", data-d="-1", data-d="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Akai Ito is for grown-ups. Are you 18 or older?"*
@@ -281,19 +281,21 @@ Scaffold `akaiito-ai` (`Akai Ito — Your twin dates millions. You go on one dat
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.2,1.3,.35,1)`, `cubic-bezier(.2,1.45,.35,1)`
 - **Extracted Stylesheet Rules (`akaiito-ai`)**:
 - `html { background:var(--paper);font-size:16px;overflow-x:clip }`
-- `body { overflow-x:clip }`
-- `stage { position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0 }`
+- `body { margin:0;background:0 0;color:var(--ink);font:400 1rem/1.5 var(--sans);-... }`
 - `flow { position:fixed;inset:0;width:100%;height:100%;z-index:2;pointer-events:none }`
-- `main { position:relative;z-index:1 }`
+- `.boil { filter:url(#boil) }`
+- `html.lite .boil { filter:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.nav`**: `transition: translate .45s cubic-bezier(.2,.7,.1,1),padding .4s` extracted from `akaiito-ai` stylesheet.
 - **Selector `.btn`**: `transition: transform .25s cubic-bezier(.2,.7,.1,1)` extracted from `akaiito-ai` stylesheet.
 - **Selector `.ln`**: `transition: transform .55s cubic-bezier(.2,.7,.1,1),opacity .4s` extracted from `akaiito-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.1,1)`)**: Governs interactive state transitions across `<header.ahd>` and `<section.hero>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`akaiito-ai`)**: Orchestrate `<section.sec>` (`Your twin dates millions. You go...`, `112.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`akaiito-ai`)**: Implement `native` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`akaiito-ai`)**: Hero (0%).
+- **Hover & State Micro-Physics (`akaiito-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.sec>` and `<section.hero>` with `cubic-bezier(.2,.7,.1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `akaiito-ai`.

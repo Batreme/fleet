@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-qissa-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://www.qissa.co.uk/"
 final_url: "https://www.qissa.co.uk/"
 status: analyzed

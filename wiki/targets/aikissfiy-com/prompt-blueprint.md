@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aikissfiy-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "aikissfiy-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#020617` ink, `#4f46e5` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#4f46e5` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: aikissfiy-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Free AI Kissing Video Generator: Create AI Kiss Videos Online - AIKissfiy** (`https://aikissfiy.com`). Description: AIKissfiy creates realistic AI kissing videos from your photos. Choose different kiss styles, keep faces recognizable, and e...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#020617` ink, `#4f46e5` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#4f46e5` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#020617` primary typography and `#4f46e5` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#4f46e5` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Plus Jakarta Sans` for display copy (`Free AI Kissing Video Generator`) with `Inter` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1196px` container bounds (`gap: 4px`, padding `13px`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1196px` container bounds (`gap: 4px`, padding `13px`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=7843px` / doc `8743px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1196px` (measured `<main>` bounding box width within `1440px` desktop viewport).
 - **Canvas Lateral Padding & Spacing**: `13px` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `10px`, `30px`, `.75rem`, `.5rem`.
+- **Border Radius Scale**: `10px`, `30px`, `0.75rem`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: 2-column persistent left sidebar (`232px`, <nav.app-navigation__nav>) + `1196px` main content stage at `1440px` (`max-width: 1196px`, `gap: 4px`).
@@ -60,14 +60,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#020617` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f7f8fb` | live computed `footer` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#4f46e5` | `.dark .btn-ambient { background: #4f46e5 }` |
-| **Secondary / Muted Copy** | `#909399` | `var(--ak-text-color-secondary)` in `:root` |
+| **Secondary / Muted Copy** | `#64748b` | `var(--aikiss-soft-muted)` in `:root` |
 | **Structural Hairline Border** | `#d1d5db` | `var(--border-color)` in `:root` |
 | **Variable Token (`--aikiss-text`)** | `#0f172a` | `var(--aikiss-text)` in `:root` |
 | **Variable Token (`--aikiss-muted`)** | `#475569` | `var(--aikiss-muted)` in `:root` |
-| **Variable Token (`--aikiss-soft-muted`)** | `#64748b` | `var(--aikiss-soft-muted)` in `:root` |
 | **Variable Token (`--gradient-primary`)** | `#6c63ff` | `var(--gradient-primary)` in `:root` |
 | **Variable Token (`--gradient-primary`)** | `#8b81ff` | `var(--gradient-primary)` in `:root` |
 | **Variable Token (`--gradient-primary`)** | `#b941ff` | `var(--gradient-primary)` in `:root` |
@@ -105,8 +104,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 50px`, `line-height: 54px`, `font-weight: 800`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: 1.11111`, `--text-5xl: 3rem`; rule `h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 60px`, `font-weight: 900`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: 1.33333`, `--text-3xl: 1.875rem`; rule `h2` (`line-height: 1.33`, `font-weight: 600`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`, `--ak-font-size-base: 14px`; rule `p` (`font-size: 1rem`, `line-height: 1.5rem`, `font-weight: 700`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: 1.33333`, `--text-sm: .875rem`.
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`, `--ak-font-size-base: 14px`; rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: 1.33333`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,11 +115,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.btn:before`**: `transition: .5s` extracted from `aikissfiy-com` stylesheet.
-- **Selector `.glass-btn`**: `transition: .3s` extracted from `aikissfiy-com` stylesheet.
-- **Selector `.glass-btn__icon`**: `transition: .3s` extracted from `aikissfiy-com` stylesheet.
+- **Selector `.faq-body`**: `transition: height .3s ease` extracted from `aikissfiy-com` stylesheet.
+- **Selector `.fade-in-linear-leave-active`**: `transition: var(--ak-transition-fade-linear)` extracted from `aikissfiy-com` stylesheet.
+- **Selector `.ak-fade-in-linear-leave-active`**: `transition: var(--ak-transition-fade-linear)` extracted from `aikissfiy-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.navigate-new>` and `<article.gap-3>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.home-section>` and `<article.gap-3>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8743px`, deepest scrollY reached `7843px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -143,7 +142,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ | - Home                | ------------------------------------------ | │
 │ | - Nano Banana Pro     | HERO STAGE: <section.home-section>         | │
 │ | - AI Effects          | H1: Free AI Kissing Video Generator        | │
-│ | - Explore             | Bg:#ffffff Ink:#020617 Acc:#4f46e5         | │
+│ | - Explore             | Bg:#ffffff Ink:#000000 Acc:#4f46e5         | │
 │ | x=11 h=608px rail     | ------------------------------------------ | │
 │ |                       | SHOWCASE: <article.gap-3> max:1196px       | │
 │ |                       | [Generate AI Kiss V] [What Else Can You ]  | │
@@ -175,13 +174,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Persistent Left Sidebar Navigation (<nav.app-navigation__nav> — `232×608px` at `x=11`)**:
-   - Fixed/sticky left rail `<nav class="app-navigation__nav desktop-only">` (`232px` wide) paired with top bar `<header class="navigate-new top-0">` hosting `Free AI Kissing Video Generato` navigation (`Home · Nano Banana Pro · AI Effects`), DOM attributes (`data-hid="page-structured-data"`, `data-gtag`, `data-v-3c617593`, `data-v-122af031`), and rule `before { border-color:var(--color-gray-200);border-style:solid;border-width:0;box... }`.
+   - Fixed/sticky left rail `<nav class="app-navigation__nav desktop-only">` (`232px` wide) paired with top bar `<header class="navigate-new top-0">` hosting `Free AI Kissing Video Generato` navigation (`Home · Nano Banana Pro · AI Effects`), DOM attributes (`data-v-5f71a25b`, `data-v-a6b3f275`, `data-v-e35b4aaa`, `data-v-4c59e0ba`), and rule `body { line-height:inherit;margin:0 }`.
 2. **Hero Stage & Focal Lead (<section.home-section> — `Free AI Kissing Video Generator`)**:
-   - Landmark `<section class="home-section aikiss-ambient-section">` inside `1196px` main stage presenting display lead `Free AI Kissing Video Generator` and copy excerpt *"Upload two photos, choose a kiss style, and create a realistic AI"* over `#ffffff` canvas and `#020617` ink.
+   - Landmark `<section class="home-section aikiss-ambient-section">` inside `1196px` main stage presenting display lead `Free AI Kissing Video Generator` and copy excerpt *"Upload two photos, choose a kiss style, and create a realistic AI"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.gap-3> — `Generate AI Kiss Videos in Any Sty`)**:
-   - Landmark `<article class="gap-3 px-3">` rendering section `Generate AI Kiss Videos in Any Style` with copy *"AI Kissing Video Generator"*, asset references (`cdn.aikissfiy.com`, `entry.BRsH49Xa.css`, `OverlayScrollbar.CrLIJdLh.css`, `LanguageSwitch.BsPr10ru.css`), and grid rule `body { line-height:inherit;margin:0 }`.
+   - Landmark `<article class="gap-3 px-3">` rendering section `Generate AI Kiss Videos in Any Style` with copy *"AI Kissing Video Generator"*, asset references (`cdn.aikissfiy.com`, `entry.BRsH49Xa.css`, `OverlayScrollbar.CrLIJdLh.css`, `LanguageSwitch.BsPr10ru.css`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<article.px-3> — `What Else Can You Create with AIKi`)**:
-   - Landmark `<article class="gap-3 px-3">` framing `What Else Can You Create with AIKissfiy?` and `Generate Romantic Videos & Love Stories` (*"Start Creating Now"*) with `#f7f8fb` surface cards, `#4f46e5` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<article class="gap-3 px-3">` framing `What Else Can You Create with AIKissfiy?` and `Generate Romantic Videos & Love Stories` (*"Start Creating Now"*) with `#f7f8fb` surface cards, `#4f46e5` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.border-slate-200> — `https://aikissfiy.com`)**:
    - Landmark `<footer class="border-slate-200 pt-8">` anchoring `Free AI Kissing Video Generator:` footer links (`Home · Nano Banana Pro · AI Effects`), copy *"Your Photos Stay Private"*, and `#d1d5db` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,13 +208,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `aikissfiy-com` (**Free AI Kissing Video Generator: Create AI Kiss Videos Online - AIKissfiy** — `https://aikissfiy.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#020617` ink, `#4f46e5` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#4f46e5` accent).
 - **Identity & Domain Context**: Description: AIKissfiy creates realistic AI kissing videos from your photos. Choose different kiss styles, keep faces recognizable, and e...
-- **Primary Substrate**: `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#020617`, **Accent / Highlight**: `#4f46e5`.
+- **Primary Substrate**: `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#4f46e5`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#020617` primary typography and `#4f46e5` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#4f46e5` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Plus Jakarta Sans` for display copy (`Free AI Kissing Video Generator`) with `Inter` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1196px` container bounds (`gap: 4px`, padding `13px`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1196px` container bounds (`gap: 4px`, padding `13px`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `aikissfiy-com` in your global stylesheet:
@@ -243,14 +242,13 @@ Declare and consume these exact custom properties extracted from `aikissfiy-com`
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#020617` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f7f8fb` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#4f46e5` — grounded in `.dark .btn-ambient { background: #4f46e5 }`
-- **Secondary / Muted Copy**: `#909399` — grounded in `var(--ak-text-color-secondary)` in `:root`
+- **Secondary / Muted Copy**: `#64748b` — grounded in `var(--aikiss-soft-muted)` in `:root`
 - **Structural Hairline Border**: `#d1d5db` — grounded in `var(--border-color)` in `:root`
 - **Variable Token (`--aikiss-text`)**: `#0f172a` — grounded in `var(--aikiss-text)` in `:root`
 - **Variable Token (`--aikiss-muted`)**: `#475569` — grounded in `var(--aikiss-muted)` in `:root`
-- **Variable Token (`--aikiss-soft-muted`)**: `#64748b` — grounded in `var(--aikiss-soft-muted)` in `:root`
 - **Variable Token (`--gradient-primary`)**: `#6c63ff` — grounded in `var(--gradient-primary)` in `:root`
 - **Variable Token (`--gradient-primary`)**: `#8b81ff` — grounded in `var(--gradient-primary)` in `:root`
 - **Variable Token (`--gradient-primary`)**: `#b941ff` — grounded in `var(--gradient-primary)` in `:root`
@@ -264,7 +262,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: 2-column persistent left sidebar (`232px`, <nav.app-navigation__nav>) + `1196px` main content stage at `1440px` (`max-width: 1196px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with collapsed `<nav.app-navigation__nav>` drawer navigation and `13px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)`
-- **Corner Radii**: `10px`, `30px`, `.75rem`, `.5rem`
+- **Corner Radii**: `10px`, `30px`, `0.75rem`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Plus Jakarta Sans`
@@ -272,26 +270,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 50px`, `line-height: 54px`, `font-weight: 800`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: 1.11111`, `--text-5xl: 3rem`; rule `h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 60px`, `line-height: 60px`, `font-weight: 900`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: 1.33333`, `--text-3xl: 1.875rem`; rule `h2` (`line-height: 1.33`, `font-weight: 600`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`, `--ak-font-size-base: 14px`; rule `p` (`font-size: 1rem`, `line-height: 1.5rem`, `font-weight: 700`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: 1.33333`, `--text-sm: .875rem`
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`, `--ak-font-size-base: 14px`; rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: 1.33333`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `aikissfiy-com` (`Free AI Kissing Video Generator: Create AI Kiss Videos Online - AIKissfiy`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Persistent Left Sidebar Navigation (<nav.app-navigation__nav> — `232×608px` at `x=11`)**:
-   - DOM & Selectors: Fixed/sticky left rail `<nav class="app-navigation__nav desktop-only">` (`232px` wide) paired with top bar `<header class="navigate-new top-0">` hosting `Free AI Kissing Video Generato` navigation (`Home · Nano Banana Pro · AI Effects`), DOM attributes (`data-hid="page-structured-data"`, `data-gtag`, `data-v-3c617593`, `data-v-122af031`), and rule `before { border-color:var(--color-gray-200);border-style:solid;border-width:0;box... }`.
-   - Responsive Contract: Header `Persistent Left Sidebar Navigation (<nav.app-navigation__nav> — `232×608px` at `x=11`)` (`aikissfiy-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `Home · Nano Banana Pro · AI Effects`.
+   - DOM & Selectors: Fixed/sticky left rail `<nav class="app-navigation__nav desktop-only">` (`232px` wide) paired with top bar `<header class="navigate-new top-0">` hosting `Free AI Kissing Video Generato` navigation (`Home · Nano Banana Pro · AI Effects`), DOM attributes (`data-v-5f71a25b`, `data-v-a6b3f275`, `data-v-e35b4aaa`, `data-v-4c59e0ba`), and rule `body { line-height:inherit;margin:0 }`.
+   - Responsive Contract: Header **Persistent Left Sidebar Navigation (<nav.app-navigation__nav> — 232×608px at x=11)** (`aikissfiy-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `Home · Nano Banana Pro · AI Effects`.
 2. **Hero Stage & Focal Lead (<section.home-section> — `Free AI Kissing Video Generator`)**:
-   - DOM & Selectors: Landmark `<section class="home-section aikiss-ambient-section">` inside `1196px` main stage presenting display lead `Free AI Kissing Video Generator` and copy excerpt *"Upload two photos, choose a kiss style, and create a realistic AI"* over `#ffffff` canvas and `#020617` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#020617` headline `Free AI Kissing Video Generator`.
+   - DOM & Selectors: Landmark `<section class="home-section aikiss-ambient-section">` inside `1196px` main stage presenting display lead `Free AI Kissing Video Generator` and copy excerpt *"Upload two photos, choose a kiss style, and create a realistic AI"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Free AI Kissing Video Generator`.
 3. **Primary Showcase & Content Grid (<article.gap-3> — `Generate AI Kiss Videos in Any Sty`)**:
-   - DOM & Selectors: Landmark `<article class="gap-3 px-3">` rendering section `Generate AI Kiss Videos in Any Style` with copy *"AI Kissing Video Generator"*, asset references (`cdn.aikissfiy.com`, `entry.BRsH49Xa.css`, `OverlayScrollbar.CrLIJdLh.css`, `LanguageSwitch.BsPr10ru.css`), and grid rule `body { line-height:inherit;margin:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.gap-3> — `Generate AI Kiss Videos in Any Sty`)` applies 2-column persistent left sidebar (`232px`, <nav.app-navigation__nav>) + `1196px` main content stage at `1440px` (`max-width: 1196px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<nav.app-navigation__nav>` drawer navigation and `13px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="gap-3 px-3">` rendering section `Generate AI Kiss Videos in Any Style` with copy *"AI Kissing Video Generator"*, asset references (`cdn.aikissfiy.com`, `entry.BRsH49Xa.css`, `OverlayScrollbar.CrLIJdLh.css`, `LanguageSwitch.BsPr10ru.css`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.gap-3> — Generate AI Kiss Videos in Any Sty)** applies 2-column persistent left sidebar (`232px`, <nav.app-navigation__nav>) + `1196px` main content stage at `1440px` (`max-width: 1196px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<nav.app-navigation__nav>` drawer navigation and `13px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.px-3> — `What Else Can You Create with AIKi`)**:
-   - DOM & Selectors: Landmark `<article class="gap-3 px-3">` framing `What Else Can You Create with AIKissfiy?` and `Generate Romantic Videos & Love Stories` (*"Start Creating Now"*) with `#f7f8fb` surface cards, `#4f46e5` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.px-3> — `What Else Can You Create with AIKi`)` uses `10px`, `30px`, `.75rem`, `.5rem` radii, `#4f46e5` highlights, and assets (cdn.aikissfiy.com, entry.BRsH49Xa.css, OverlayScrollbar.CrLIJdLh.css).
+   - DOM & Selectors: Landmark `<article class="gap-3 px-3">` framing `What Else Can You Create with AIKissfiy?` and `Generate Romantic Videos & Love Stories` (*"Start Creating Now"*) with `#f7f8fb` surface cards, `#4f46e5` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.px-3> — What Else Can You Create with AIKi)** uses `10px`, `30px`, `0.75rem`, `0.5rem` radii, `#4f46e5` highlights, and assets (cdn.aikissfiy.com, entry.BRsH49Xa.css, OverlayScrollbar.CrLIJdLh.css).
 5. **Colophon & Global Directory Footer (<footer.border-slate-200> — `https://aikissfiy.com`)**:
    - DOM & Selectors: Landmark `<footer class="border-slate-200 pt-8">` anchoring `Free AI Kissing Video Generator:` footer links (`Home · Nano Banana Pro · AI Effects`), copy *"Your Photos Stay Private"*, and `#d1d5db` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.border-slate-200> — `https://aikissfiy.com`)` aligns to `1196px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `13px` lateral canvas padding with `4px` grid gap and attributes (data-hid="page-structured-data", data-gtag, data-v-3c617593).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.border-slate-200> — https://aikissfiy.com)** aligns to `1196px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `13px` lateral canvas padding with `4px` grid gap and attributes (data-v-5f71a25b, data-v-a6b3f275, data-v-e35b4aaa).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Upload two photos, choose a kiss style, and create a realistic AI kiss video with..."*
@@ -302,21 +300,23 @@ Scaffold `aikissfiy-com` (`Free AI Kissing Video Generator: Create AI Kiss Video
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)`
 - **Extracted Stylesheet Rules (`aikissfiy-com`)**:
-- `before { border-color:var(--color-gray-200);border-style:solid;border-width:0;box... }`
 - `body { line-height:inherit;margin:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { font-size:75%;line-height:0;position:relative;vertical-align:baseline }`
+- `sub { bottom:-.25em }`
+- `table { border-collapse:collapse;border-color:inherit;text-indent:0 }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `.btn:before`**: `transition: .5s` extracted from `aikissfiy-com` stylesheet.
-- **Selector `.glass-btn`**: `transition: .3s` extracted from `aikissfiy-com` stylesheet.
-- **Selector `.glass-btn__icon`**: `transition: .3s` extracted from `aikissfiy-com` stylesheet.
+- **Selector `.faq-body`**: `transition: height .3s ease` extracted from `aikissfiy-com` stylesheet.
+- **Selector `.fade-in-linear-leave-active`**: `transition: var(--ak-transition-fade-linear)` extracted from `aikissfiy-com` stylesheet.
+- **Selector `.ak-fade-in-linear-leave-active`**: `transition: var(--ak-transition-fade-linear)` extracted from `aikissfiy-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.navigate-new>` and `<article.gap-3>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.home-section>` and `<article.gap-3>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8743px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Free AI Kissing Video Gener... (0%) -> What Else Can You Create wi... (11%) -> Create More Photos with You... (33%) -> Explore More Romantic AI Tools (43%) -> What Users Say About AIKiss... (65%) -> Frequently Asked Questions... (76%) -> Footer (98%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/pricing` (listing, direct), `/characters/create` (detail, direct), `/ai-kissing-generator` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`aikissfiy-com`)**: Orchestrate `<section.home-section>` (`Free AI Kissing Video Generator`, `50.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`aikissfiy-com`)**: Implement `native` progression up to `8743px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`aikissfiy-com`)**: Free AI Kissing Video Gener... (0%) -> What Else Can You Create wi... (11%) -> Create More Photos with You... (33%) -> Explore More Romantic AI Tools (43%) -> What Users Say About AIKiss... (65%) -> Frequently Asked Questions... (76%) -> Footer (98%) -> Footer (100%).
+- **Hover & State Micro-Physics (`aikissfiy-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-section>` and `<article.gap-3>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`aikissfiy-com`)**: Scaffold internal routes `/pricing` (listing, direct), `/characters/create` (detail, direct), `/ai-kissing-generator` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `aikissfiy-com`.

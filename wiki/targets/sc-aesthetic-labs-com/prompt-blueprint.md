@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sc-aesthetic-labs-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "sc-aesthetic-labs-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#151616` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Digital Systems for Visible Trust – S/C Lab** (`https://sc-aesthetic-labs.com/`). Digital Systems for Visible Trust by S/C Lab. Public image, digital form and visible trust for serious brands, clinics and institutions.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#151616` canvas, `#f2f4f4` ink, `#ff4d00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#151616` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f4f4` primary typography and `#ff4d00` accents.
@@ -113,8 +113,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#151616` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.poster-mark`**: `transition: opacity 260ms ease, transform 260ms ease` extracted from `sc-aesthetic-labs-com` stylesheet.
-- **Selector `.scroll-video-hero .hero-sticky::...`**: `transition: opacity 80ms linear` extracted from `sc-aesthetic-labs-com` stylesheet.
-- **Selector `eo-hero .page-hero-media .hero-fr...`**: `transition: opacity 120ms linear` extracted from `sc-aesthetic-labs-com` stylesheet.
+- **Selector `.scroll-video-hero .hero-sticky::after`**: `transition: opacity 80ms linear` extracted from `sc-aesthetic-labs-com` stylesheet.
+- **Selector `.case26-col h3::after`**: `transition: transform 640ms cubic-bezier(0.16,1,0.3,1)` extracted from `sc-aesthetic-labs-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.page-hero>` and `<article.what-col>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.what-grid>` and `<article.what-col>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -175,9 +175,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#151616` canvas
 2. **Hero Stage & Focal Lead (<section.what-grid> — `S/C LABSTM`)**:
    - Landmark `<section class="what-grid tone-graphite">` presenting display lead `S/C LABSTM` and copy excerpt *"S/C Aesthetic Labs designs identities, websites and digital exper"* over `#151616` canvas and `#f2f4f4` ink.
 3. **Primary Showcase & Content Grid (<article.what-col> — `S/C Labs TM`)**:
-   - Landmark `<article class="what-col">` rendering section `S/C Labs TM` with copy *"Public Image Digital Systems"*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.css`), and grid rule `textarea { font-weight: 400; }`.
+   - Landmark `<article class="what-col">` rendering section `S/C Labs TM` with copy *"Public Image Digital Systems"*, asset references (`site.css`, `hero-scroll-scrub.mp4`, `freez_profi.jpg`, `audi.svg (Audi Gießen)`), and grid rule `img { display: block; width: 100%; height: 100%; object-fit: cover; }`.
 4. **Interactive Detail & Feature Matrix (<article.what-col:nth(2)> — `Public Image`)**:
-   - Landmark `<article class="what-col">` framing `Public Image` and `Digital Form` (*"Visible Trust Surface Logic"*) with `#696967` surface cards, `#ff4d00` accents, and `img { display: block; width: 100%; height: 100%; object-fit: cover; }`.
+   - Landmark `<article class="what-col">` framing `Public Image` and `Digital Form` (*"Visible Trust Surface Logic"*) with `#696967` surface cards, `#ff4d00` accents, and `.body { margin: 0; font-size: 19px; line-height: 1.22; font-weight: 400; letter-... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://sc-aesthetic-labs.com/`)**:
    - Landmark `<footer class="footer">` anchoring `Digital Systems for Visible Trus` footer links (`S/C Aesthetic Labs · Approach · Practice · Notes · Contact`), copy *"Each project takes the shape the brand needs. Discuss a proj"*, and `#3e3f3f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -271,19 +271,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `sc-aesthetic-labs-com` (`Digital Systems for Visible Trust – S/C Lab`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.page-hero> — `sc-aesthetic-labs-com`)**:
    - DOM & Selectors: Landmark `<header class="page-hero poster-hero">` (`1440x2880px`) hosting `Digital Systems for Visible Trust – ` navigation (`S/C Aesthetic Labs · Approach · Practice · Notes · Contact`), DOM attributes (`data-final-text="S/C Aesthetic Labs"`, `data-final-text="Approach"`, `data-final-text="Practice"`, `data-final-text="Notes"`), and stylesheet rule `body { margin: 0; background: var(--paper); color: var(--white); font-weight: 4... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.page-hero> — `sc-aesthetic-labs-com`)` (`sc-aesthetic-labs-com`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1100px)`, `@media (max-width: 720px)`, `@media (max-width: 767px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.19,1,0.22,1)` transitions and links `S/C Aesthetic Labs · Approach · Practice · Notes · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.page-hero> — sc-aesthetic-labs-com)** (`sc-aesthetic-labs-com`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1100px)`, `@media (max-width: 720px)`, `@media (max-width: 767px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.19,1,0.22,1)` transitions and links `S/C Aesthetic Labs · Approach · Practice · Notes · Contact`.
 2. **Hero Stage & Focal Lead (<section.what-grid> — `S/C LABSTM`)**:
    - DOM & Selectors: Landmark `<section class="what-grid tone-graphite">` presenting display lead `S/C LABSTM` and copy excerpt *"S/C Aesthetic Labs designs identities, websites and digital exper"* over `#151616` canvas and `#f2f4f4` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#151616` background with `#f2f4f4` headline `S/C LABSTM`.
 3. **Primary Showcase & Content Grid (<article.what-col> — `S/C Labs TM`)**:
-   - DOM & Selectors: Landmark `<article class="what-col">` rendering section `S/C Labs TM` with copy *"Public Image Digital Systems"*, asset references (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `site.css`), and grid rule `textarea { font-weight: 400; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.what-col> — `S/C Labs TM`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--gutter)`) on desktop and Single-column vertical stack at `390px` viewport width with `43px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="what-col">` rendering section `S/C Labs TM` with copy *"Public Image Digital Systems"*, asset references (`site.css`, `hero-scroll-scrub.mp4`, `freez_profi.jpg`, `audi.svg (Audi Gießen)`), and grid rule `img { display: block; width: 100%; height: 100%; object-fit: cover; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.what-col> — S/C Labs TM)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--gutter)`) on desktop and Single-column vertical stack at `390px` viewport width with `43px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.what-col:nth(2)> — `Public Image`)**:
-   - DOM & Selectors: Landmark `<article class="what-col">` framing `Public Image` and `Digital Form` (*"Visible Trust Surface Logic"*) with `#696967` surface cards, `#ff4d00` accents, and `img { display: block; width: 100%; height: 100%; object-fit: cover; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.what-col:nth(2)> — `Public Image`)` uses `50%`, `999px` radii, `#ff4d00` highlights, and assets (favicon.svg, favicon.ico, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<article class="what-col">` framing `Public Image` and `Digital Form` (*"Visible Trust Surface Logic"*) with `#696967` surface cards, `#ff4d00` accents, and `.body { margin: 0; font-size: 19px; line-height: 1.22; font-weight: 400; letter-... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.what-col:nth(2)> — Public Image)** uses `50%`, `999px` radii, `#ff4d00` highlights, and assets (site.css, hero-scroll-scrub.mp4, freez_profi.jpg).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://sc-aesthetic-labs.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Digital Systems for Visible Trus` footer links (`S/C Aesthetic Labs · Approach · Practice · Notes · Contact`), copy *"Each project takes the shape the brand needs. Discuss a proj"*, and `#3e3f3f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://sc-aesthetic-labs.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43px` lateral canvas padding with `var(--gutter)` grid gap and attributes (data-final-text="S/C Aesthetic Labs", data-final-text="Approach", data-final-text="Practice").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://sc-aesthetic-labs.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43px` lateral canvas padding with `var(--gutter)` grid gap and attributes (data-final-text="S/C Aesthetic Labs", data-final-text="Approach", data-final-text="Practice").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"S/C Aesthetic Labs designs identities, websites and digital experiences, alongside..."*
@@ -295,20 +295,22 @@ Scaffold `sc-aesthetic-labs-com` (`Digital Systems for Visible Trust – S/C Lab
 - **Primary Easing Functions**: `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.19,1,0.22,1)`
 - **Extracted Stylesheet Rules (`sc-aesthetic-labs-com`)**:
 - `body { margin: 0; background: var(--paper); color: var(--white); font-weight: 4... }`
-- `textarea { font-weight: 400; }`
 - `img { display: block; width: 100%; height: 100%; object-fit: cover; }`
 - `.body { margin: 0; font-size: 19px; line-height: 1.22; font-weight: 400; letter-... }`
-- `.micro { margin: 0; font-size: 15px; line-height: 24px; font-weight: 400; letter-... }`
+- `.nav-brand { grid-column: 1 / 5; }`
+- `.nav-toggle { display: none; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.poster-mark`**: `transition: opacity 260ms ease, transform 260ms ease` extracted from `sc-aesthetic-labs-com` stylesheet.
-- **Selector `.scroll-video-hero .hero-sticky::...`**: `transition: opacity 80ms linear` extracted from `sc-aesthetic-labs-com` stylesheet.
-- **Selector `eo-hero .page-hero-media .hero-fr...`**: `transition: opacity 120ms linear` extracted from `sc-aesthetic-labs-com` stylesheet.
+- **Selector `.scroll-video-hero .hero-sticky::after`**: `transition: opacity 80ms linear` extracted from `sc-aesthetic-labs-com` stylesheet.
+- **Selector `.case26-col h3::after`**: `transition: transform 640ms cubic-bezier(0.16,1,0.3,1)` extracted from `sc-aesthetic-labs-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.page-hero>` and `<article.what-col>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.what-grid>` and `<article.what-col>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `15597px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: S/C LABSTM (0%) -> S/C LABSTM (6%) -> Public Image (23%) -> SIGNALS (40%) -> Image interlude (58%) -> Image interlude (75%) -> Maintain (93%) -> Footer (98%).
-- **Multi-Page Routes**: Scaffold internal routes `/contact.html` (other, MPA), `/index.html` (other, direct), `/approach.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`sc-aesthetic-labs-com`)**: Orchestrate `<section.what-grid>` (`S/C LABSTM`, `60.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`sc-aesthetic-labs-com`)**: Implement `native` progression up to `15597px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sc-aesthetic-labs-com`)**: S/C LABSTM (0%) -> S/C LABSTM (6%) -> Public Image (23%) -> SIGNALS (40%) -> Image interlude (58%) -> Image interlude (75%) -> Maintain (93%) -> Footer (98%).
+- **Hover & State Micro-Physics (`sc-aesthetic-labs-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.what-grid>` and `<article.what-col>` with `cubic-bezier(0.16,1,0.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`sc-aesthetic-labs-com`)**: Scaffold internal routes `/contact.html` (other, MPA), `/index.html` (other, direct), `/approach.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sc-aesthetic-labs-com`.

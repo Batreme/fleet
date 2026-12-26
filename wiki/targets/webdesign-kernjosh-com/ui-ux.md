@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: webdesign-kernjosh-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `DM Sans`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 15.3px`, `line-height: 26.775px`, `font-weight: 400`); CSS variables `--about-font-display: "UglyDave", cursive`; rule `h1` (`font-size: clamp(.9rem,1.7vmin,1.1rem)`, `line-height: 1.75`, `font-weight: inherit`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 34px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--about-font-display: "UglyDave", cursive`; rule `h1` (`font-size: clamp(.9rem,1.7vmin,1.1rem)`, `line-height: 1.75`, `font-weight: inherit`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 26.4px`, `font-weight: 400`, `letter-spacing: -0.24px`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--about-font-body: "DM Sans", sans-serif`
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--about-font-label: "DM Sans", sans-serif`, `--about-label-size: .98rem`, `--about-label-tracking: -.005em`
@@ -35,13 +35,14 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f1e6` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0c0908` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ece3cb` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#007aff` | `.mail-nav__btn { color: #007aff }` |
 | **Secondary / Muted Copy** | `#3f3f3f` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#8b8983` | `.nico-batt { border: #8b8983 }` |
 | **Variable Token (`--base-200`)** | `#e0dfd7` | `var(--base-200)` in `:root` |
 | **Variable Token (`--base-300`)** | `#5f5f5f` | `var(--base-300)` in `:root` |
+| **Variable Token (`--base-400`)** | `#0c0908` | `var(--base-400)` in `:root` |
 | **Variable Token (`--kuli-ground`)** | `#e6dfd0` | `var(--kuli-ground)` in `:root` |
 | **Variable Token (`--buy-bg`)** | `#2a1d15` | `var(--buy-bg)` in `:root` |
 
@@ -71,12 +72,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.nav> — `webdesign-kernjosh-com`)**:
-   - Landmark `<nav class="nav">` (`1440x42px`) hosting `Josh Kern` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landscape="primary"`, `data-back-pill`, `data-back-arrow-path`, `data-work-open`), and stylesheet rule `selection { color:0a0a0a;background:fff19a }`.
+   - Landmark `<nav class="nav">` (`1440x42px`) hosting `Josh Kern` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landscape="primary"`, `data-back-pill`, `data-work-open`, `data-work-label`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjus... }`.
 2. **Hero Stage & Focal Lead (<section.desk> — `Hey my name is Josh and I cool web`)**:
-   - Landmark `<section class="desk">` presenting display lead `Hey my name is Josh and I cool websites :)` and copy excerpt *"I ask a lot of questions because I want the website to feel like "* over `#f5f1e6` canvas and `#0c0908` ink.
-3. **Primary Showcase & Content Grid (<section.work-stage> — `Getting to know you`)**:
-   - Landmark `<section class="work-stage">` rendering section `Getting to know you` with copy *"1 Getting to know you I ask a lot of questions because I want the"*, asset references (`favicon.png`, `apple-touch-icon.png`, `challenges.cloudflare.com`, `main-CwptEoZ4.js`), and grid rule `font-face { font-family:Outfit;src:url(/assets/Outfit-Variable-D6ftewdU.woff2)format... }`.
-4. **Interactive Detail & Feature Matrix (<section.process-shell> — `Building the site`)**:
-   - Landmark `<section class="process-shell">` framing `Building the site` and `Handover & going live` (*"I start exploring ideas for the landing page by throwing a lot of"*) with `#ece3cb` surface cards, `#007aff` accents, and `root { --base-100:f5f1e6;--base-200:e0dfd7;--base-300:5f5f5f;--base-350:3f3f3f;... }`.
+   - Landmark `<section class="desk">` presenting display lead `Hey my name is Josh and I cool websites :)` and copy excerpt *"I ask a lot of questions because I want the website to feel like "* over `#f5f1e6` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.desk:nth(2)> — `Getting to know you`)**:
+   - Landmark `<section class="desk">` rendering section `Getting to know you` with copy *"1 Getting to know you I ask a lot of questions because I want the"*, asset references (`challenges.cloudflare.com`, `styles-BSGglFK2.css`, `newloadingbubble-320w-b9gPi1-F.webp`, `titlejosh-BbmAizgS.png (josh)`), and grid rule `.loader--waiting { opacity:0;animation-play-state:paused }`.
+4. **Interactive Detail & Feature Matrix (<section.desk:nth(3)> — `Building the site`)**:
+   - Landmark `<section class="desk">` framing `Building the site` and `Handover & going live` (*"I start exploring ideas for the landing page by throwing a lot of"*) with `#ece3cb` surface cards, `#007aff` accents, and `.loader__frame { animation:none }`.
 5. **Colophon & Global Directory Footer (<footer.legal-footer> — `https://webdesign.kernjosh.com`)**:
    - Landmark `<footer class="legal-footer">` anchoring `Josh Kern` footer links (`Overview · Index · Archive · About · Contact`), copy *"3 Building the site I build everything with custom code, add"*, and `#8b8983` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: re-cycle-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "re-cycle-org"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#193838` ink, `#ff0000` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#007bff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: re-cycle-org
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Re-Cycle · Changing Lives Through Bicycle Reuse** (`https://re-cycle.org/`). We are Re-Cycle. We collect unwanted bikes from across the UK and ship them to trusted partners in Africa. Donate a bike, change a life.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#193838` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#007bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#193838` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007bff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Rubik` for display copy (`DONATE A BIKE. CHANGE A LIFE.`) with `DM Sans` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `6px`) with `cubic-bezier(.795,-.035,0,1)` easing and Swiper Touch Carousel Engine.
 
@@ -60,18 +60,20 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#193838` | live computed `a` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#c8df0a` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.woocommerce a.remove { color: red }` (`#ff0000`) |
+| **Interactive Accent / Highlight** | `#007bff` | `.asl-cont .btn-primary:disabled { background-color: #007bff }` |
 | **Secondary / Muted Copy** | `#767676` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#d6d6d6` | `var(--border)` in `:root` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
 | **Variable Token (`--wp-editor-canvas-background`)** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
 | **Variable Token (`--woocommerce`)** | `#720eec` | `var(--woocommerce)` in `:root` |
-| **Variable Token (`--wc-green`)** | `#007518` | `var(--wc-green)` in `:root` |
+| **Variable Token (`--secondary`)** | `#96cdcf` | `var(--secondary)` in `:root` |
+| **Variable Token (`--secondary-light`)** | `#e4f2f3` | `var(--secondary-light)` in `:root` |
+| **Variable Token (`--light`)** | `#f8f8f8` | `var(--light)` in `:root` |
+| **Variable Token (`--dark`)** | `#193838` | `var(--dark)` in `:root` |
+| **Variable Token (`--black`)** | `#051a1a` | `var(--black)` in `:root` |
+| **Variable Token (`--body`)** | `#343434` | `var(--body)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -80,18 +82,18 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
-| `--wp--style--global--content-size` | `70rem` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `70rem` | Layout / Spatial Grid Token |
 | `--woocommerce` | `#720eec` | Color / Atmospheric Token |
-| `--wc-green` | `#007518` | Color / Atmospheric Token |
+| `--primary` | `#c8df0a` | Brand / Palette Token |
+| `--secondary` | `#96cdcf` | Brand / Palette Token |
+| `--secondary-light` | `#e4f2f3` | Canvas / Surface Token |
+| `--light` | `#f8f8f8` | Canvas / Surface Token |
+| `--dark` | `#193838` | Canvas / Surface Token |
+| `--white` | `#fff` | Canvas / Surface Token |
+| `--black` | `#051a1a` | Canvas / Surface Token |
+| `--muted` | `#767676` | Color / Atmospheric Token |
+| `--border` | `#d6d6d6` | Elevation / Border Token |
+| `--body` | `#343434` | Color / Atmospheric Token |
+| `--background` | `white` | Canvas / Surface Token |
 
 ---
 
@@ -103,9 +105,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 81px`, `line-height: 67.5px`, `font-weight: 700`); CSS variables `--font-display: "Rubik", sans-serif`, `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`; rule `h1` (`font-size: 2.5rem`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 81px`, `line-height: 67.5px`, `font-weight: 700`); CSS variables `--font-display: "Rubik", sans-serif`, `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`; rule `)h1` (`font-size: var(--text-4xl)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tracking-tighter)`, `font-weight: var(--font-we...`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 54px`, `line-height: 54px`, `font-weight: 700`, `letter-spacing: -1.35px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: var(--sl-title-size, 15px)`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif`, `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `p` (`font-size: var(--text-xl)`, `line-height: var(--leading-relaxed)`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif`, `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `)body` (`line-height: var(--leading-normal)`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `small` (`font-size: 15px`).
 
 ---
@@ -116,9 +118,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.apbct-check_email_exist-load`**: `transition: none!important` extracted from `re-cycle-org` stylesheet.
-- **Selector `.apbct-check_email_exist-popup_de...`**: `transition: all 1s ease-out!important` extracted from `re-cycle-org` stylesheet.
-- **Selector `aceholder]:focus::-webkit-input-p...`**: `transition: opacity .5s .5s ease` extracted from `re-cycle-org` stylesheet.
+- **Selector `.apbct-check_email_exist-popup_description`**: `transition: all 1s ease-out` extracted from `re-cycle-org` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `re-cycle-org` stylesheet.
+- **Selector `div#asl-lead-form-modal.fade.show`**: `transition: all .5s` extracted from `re-cycle-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.795,-.035,0,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.relative>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -141,7 +143,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.footer-main> (w=1440px)                       | │
 │ | H1: DONATE A BIKE. CHANGE A LIFE.                                  | │
-│ | Substrate: #ffffff | Ink: #193838 | Accent: #ff0000                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #007bff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.relative>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,13 +178,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `re-cycle-org`)**:
-   - Landmark `<header class="inset-x-0 w-full">` (`1440x207px`) hosting `Re-Cycle · Changing Lives Through Bi` navigation (`What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`), DOM attributes (`data-cfasync="false"`, `data-cookieconsent="ignore"`, `data-ezscrex="false"`, `data-no-defer="1"`), and stylesheet rule `.apbct-real-user-wrapper { display:inline-flex;color:000!important;flex-wrap:nowrap;justify-content... }`.
+   - Landmark `<header class="inset-x-0 w-full">` (`1440x207px`) hosting `Re-Cycle · Changing Lives Through Bi` navigation (`What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`), DOM attributes (`data-phone`, `data-email`, `data-toggle="mobile-menu"`, `data-img="1"`), and stylesheet rule `.apbct-real-user-wrapper { display:inline-flex;color:000!important;flex-wrap:nowrap;justify-content... }`.
 2. **Hero Stage & Focal Lead (<section.footer-main> — `DONATE A BIKE. CHANGE A LIFE.`)**:
-   - Landmark `<section class="footer-main relative">` presenting display lead `DONATE A BIKE. CHANGE A LIFE.` and copy excerpt *"We collect unwanted bikes across the UK and send them to Africa, "* over `#ffffff` canvas and `#193838` ink.
+   - Landmark `<section class="footer-main relative">` presenting display lead `DONATE A BIKE. CHANGE A LIFE.` and copy excerpt *"We collect unwanted bikes across the UK and send them to Africa, "* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.relative> — `HOW IT WORKS`)**:
-   - Landmark `<section class="footer-main relative">` rendering section `HOW IT WORKS` with copy *"Containers Shipped"*, asset references (`analytics.js`, `gtm.js`, `ct-bot-detector.min.js`, `543115586334417`), and grid rule `.apbct-real-user-wrapper-woo { display:inline;align-items:center;color:444!important;font-size:14px }`.
+   - Landmark `<section class="footer-main relative">` rendering section `HOW IT WORKS` with copy *"Containers Shipped"*, asset references (`adamina-v22-latin-regular-16jl3Kf...`, `dm-sans-v17-latin-300-C46oWILc.woff2`, `dm-sans-v17-latin-600-Aqo67rzb.woff2`, `dm-sans-v17-latin-700-DvUfVpUG.woff2`), and grid rule `.apbct-real-user-author-name { display:inline-flex }`.
 4. **Interactive Detail & Feature Matrix (<section.z-10> — `Make your donation go twice as far`)**:
-   - Landmark `<section class="footer-main relative">` framing `Make your donation go twice as far!` and `Real Life Impact` (*"Partners Across Africa"*) with `#c8df0a` surface cards, `#ff0000` accents, and `.apbct-real-user-author-name { display:inline-flex }`.
+   - Landmark `<section class="footer-main relative">` framing `Make your donation go twice as far!` and `Real Life Impact` (*"Partners Across Africa"*) with `#c8df0a` surface cards, `#007bff` accents, and `.apbct-real-user-popup.visible { z-index:1;opacity:1 }`.
 5. **Colophon & Global Directory Footer (<footer.bg-dark> — `https://re-cycle.org/`)**:
    - Landmark `<footer class="bg-dark footer-mask">` anchoring `Re-Cycle · Changing Lives Throug` footer links (`What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`), copy *"Changing Lives through Bicycle reuse"*, and `#d6d6d6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,11 +211,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `re-cycle-org` (**Re-Cycle · Changing Lives Through Bicycle Reuse** — `https://re-cycle.org/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#193838` ink, `#ff0000` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#007bff` accent).
 - **Identity & Domain Context**: We are Re-Cycle. We collect unwanted bikes from across the UK and ship them to trusted partners in Africa. Donate a bike, change a life.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#193838`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#007bff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#193838` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007bff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Rubik` for display copy (`DONATE A BIKE. CHANGE A LIFE.`) with `DM Sans` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `6px`) with `cubic-bezier(.795,-.035,0,1)` easing and Swiper Touch Carousel Engine.
 
@@ -226,35 +228,37 @@ Declare and consume these exact custom properties extracted from `re-cycle-org` 
   --wp-block-synced-color--rgb: 122,0,223; /* Brand / Palette Token (re-cycle-org) */
   --wp-bound-block-color: var(--wp-block-synced-color); /* Brand / Palette Token (re-cycle-org) */
   --wp-editor-canvas-background: #ddd; /* Canvas / Surface Token (re-cycle-org) */
-  --wp-admin-theme-color: #007cba; /* Brand / Palette Token (re-cycle-org) */
-  --wp-admin-theme-color--rgb: 0,124,186; /* Brand / Palette Token (re-cycle-org) */
-  --wp-admin-theme-color-darker-10: #006ba1; /* Canvas / Surface Token (re-cycle-org) */
-  --wp-admin-theme-color-darker-10--rgb: 0,107,160.5; /* Canvas / Surface Token (re-cycle-org) */
-  --wp-admin-theme-color-darker-20: #005a87; /* Canvas / Surface Token (re-cycle-org) */
-  --wp-admin-theme-color-darker-20--rgb: 0,90,135; /* Canvas / Surface Token (re-cycle-org) */
-  --wp-admin-border-width-focus: 2px; /* Layout / Spatial Grid Token (re-cycle-org) */
-  --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height,0px); /* Dimension / Scale Token (re-cycle-org) */
-  --wp--style--global--content-size: 70rem; /* Layout / Spatial Grid Token (re-cycle-org) */
-  --wp--style--global--wide-size: 70rem; /* Layout / Spatial Grid Token (re-cycle-org) */
   --woocommerce: #720eec; /* Color / Atmospheric Token (re-cycle-org) */
-  --wc-green: #007518; /* Color / Atmospheric Token (re-cycle-org) */
+  --primary: #c8df0a; /* Brand / Palette Token (re-cycle-org) */
+  --secondary: #96cdcf; /* Brand / Palette Token (re-cycle-org) */
+  --secondary-light: #e4f2f3; /* Canvas / Surface Token (re-cycle-org) */
+  --light: #f8f8f8; /* Canvas / Surface Token (re-cycle-org) */
+  --dark: #193838; /* Canvas / Surface Token (re-cycle-org) */
+  --white: #fff; /* Canvas / Surface Token (re-cycle-org) */
+  --black: #051a1a; /* Canvas / Surface Token (re-cycle-org) */
+  --muted: #767676; /* Color / Atmospheric Token (re-cycle-org) */
+  --border: #d6d6d6; /* Elevation / Border Token (re-cycle-org) */
+  --body: #343434; /* Color / Atmospheric Token (re-cycle-org) */
+  --background: white; /* Canvas / Surface Token (re-cycle-org) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#193838` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#c8df0a` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.woocommerce a.remove { color: red }` (`#ff0000`)
+- **Interactive Accent / Highlight**: `#007bff` — grounded in `.asl-cont .btn-primary:disabled { background-color: #007bff }`
 - **Secondary / Muted Copy**: `#767676` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#d6d6d6` — grounded in `var(--border)` in `:root`
 - **Variable Token (`--wp-block-synced-color`)**: `#7a00df` — grounded in `var(--wp-block-synced-color)` in `:root`
 - **Variable Token (`--wp-editor-canvas-background`)**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Variable Token (`--wp-admin-theme-color`)**: `#007cba` — grounded in `var(--wp-admin-theme-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-10`)**: `#006ba1` — grounded in `var(--wp-admin-theme-color-darker-10)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-20`)**: `#005a87` — grounded in `var(--wp-admin-theme-color-darker-20)` in `:root`
 - **Variable Token (`--woocommerce`)**: `#720eec` — grounded in `var(--woocommerce)` in `:root`
-- **Variable Token (`--wc-green`)**: `#007518` — grounded in `var(--wc-green)` in `:root`
+- **Variable Token (`--secondary`)**: `#96cdcf` — grounded in `var(--secondary)` in `:root`
+- **Variable Token (`--secondary-light`)**: `#e4f2f3` — grounded in `var(--secondary-light)` in `:root`
+- **Variable Token (`--light`)**: `#f8f8f8` — grounded in `var(--light)` in `:root`
+- **Variable Token (`--dark`)**: `#193838` — grounded in `var(--dark)` in `:root`
+- **Variable Token (`--black`)**: `#051a1a` — grounded in `var(--black)` in `:root`
+- **Variable Token (`--body`)**: `#343434` — grounded in `var(--body)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×5796px` (multi-frame vertical journey filmstrip (5796px), `1440px` standard desktop width).
@@ -270,28 +274,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Rubik`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 81px`, `line-height: 67.5px`, `font-weight: 700`); CSS variables `--font-display: "Rubik", sans-serif`, `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`; rule `h1` (`font-size: 2.5rem`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 81px`, `line-height: 67.5px`, `font-weight: 700`); CSS variables `--font-display: "Rubik", sans-serif`, `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`; rule `)h1` (`font-size: var(--text-4xl)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tracking-tighter)`, `font-weight: var(--font-we...`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 54px`, `line-height: 54px`, `font-weight: 700`, `letter-spacing: -1.35px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: var(--sl-title-size, 15px)`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif`, `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `p` (`font-size: var(--text-xl)`, `line-height: var(--leading-relaxed)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif`, `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `)body` (`line-height: var(--leading-normal)`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `small` (`font-size: 15px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `re-cycle-org` (`Re-Cycle · Changing Lives Through Bicycle Reuse`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `re-cycle-org`)**:
-   - DOM & Selectors: Landmark `<header class="inset-x-0 w-full">` (`1440x207px`) hosting `Re-Cycle · Changing Lives Through Bi` navigation (`What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`), DOM attributes (`data-cfasync="false"`, `data-cookieconsent="ignore"`, `data-ezscrex="false"`, `data-no-defer="1"`), and stylesheet rule `.apbct-real-user-wrapper { display:inline-flex;color:000!important;flex-wrap:nowrap;justify-content... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.inset-x-0> — `re-cycle-org`)` (`re-cycle-org`) adapts across `@media screen and (max-width:782px)`, `@media (prefers-reduced-motion: reduce)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`.
+   - DOM & Selectors: Landmark `<header class="inset-x-0 w-full">` (`1440x207px`) hosting `Re-Cycle · Changing Lives Through Bi` navigation (`What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`), DOM attributes (`data-phone`, `data-email`, `data-toggle="mobile-menu"`, `data-img="1"`), and stylesheet rule `.apbct-real-user-wrapper { display:inline-flex;color:000!important;flex-wrap:nowrap;justify-content... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.inset-x-0> — re-cycle-org)** (`re-cycle-org`) adapts across `@media screen and (max-width:782px)`, `@media (prefers-reduced-motion: reduce)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`.
 2. **Hero Stage & Focal Lead (<section.footer-main> — `DONATE A BIKE. CHANGE A LIFE.`)**:
-   - DOM & Selectors: Landmark `<section class="footer-main relative">` presenting display lead `DONATE A BIKE. CHANGE A LIFE.` and copy excerpt *"We collect unwanted bikes across the UK and send them to Africa, "* over `#ffffff` canvas and `#193838` ink.
-   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#193838` headline `DONATE A BIKE. CHANGE A LIFE.`.
+   - DOM & Selectors: Landmark `<section class="footer-main relative">` presenting display lead `DONATE A BIKE. CHANGE A LIFE.` and copy excerpt *"We collect unwanted bikes across the UK and send them to Africa, "* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `DONATE A BIKE. CHANGE A LIFE.`.
 3. **Primary Showcase & Content Grid (<section.relative> — `HOW IT WORKS`)**:
-   - DOM & Selectors: Landmark `<section class="footer-main relative">` rendering section `HOW IT WORKS` with copy *"Containers Shipped"*, asset references (`analytics.js`, `gtm.js`, `ct-bot-detector.min.js`, `543115586334417`), and grid rule `.apbct-real-user-wrapper-woo { display:inline;align-items:center;color:444!important;font-size:14px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.relative> — `HOW IT WORKS`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `6px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="footer-main relative">` rendering section `HOW IT WORKS` with copy *"Containers Shipped"*, asset references (`adamina-v22-latin-regular-16jl3Kf...`, `dm-sans-v17-latin-300-C46oWILc.woff2`, `dm-sans-v17-latin-600-Aqo67rzb.woff2`, `dm-sans-v17-latin-700-DvUfVpUG.woff2`), and grid rule `.apbct-real-user-author-name { display:inline-flex }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.relative> — HOW IT WORKS)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `6px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.z-10> — `Make your donation go twice as far`)**:
-   - DOM & Selectors: Landmark `<section class="footer-main relative">` framing `Make your donation go twice as far!` and `Real Life Impact` (*"Partners Across Africa"*) with `#c8df0a` surface cards, `#ff0000` accents, and `.apbct-real-user-author-name { display:inline-flex }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.z-10> — `Make your donation go twice as far`)` uses `4px`, `5px`, `16px`, `50%` radii, `#ff0000` highlights, and assets (analytics.js, gtm.js, ct-bot-detector.min.js).
+   - DOM & Selectors: Landmark `<section class="footer-main relative">` framing `Make your donation go twice as far!` and `Real Life Impact` (*"Partners Across Africa"*) with `#c8df0a` surface cards, `#007bff` accents, and `.apbct-real-user-popup.visible { z-index:1;opacity:1 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.z-10> — Make your donation go twice as far)** uses `4px`, `5px`, `16px`, `50%` radii, `#007bff` highlights, and assets (adamina-v22-latin-regular-16jl3Kf..., dm-sans-v17-latin-300-C46oWILc.woff2, dm-sans-v17-latin-600-Aqo67rzb.woff2).
 5. **Colophon & Global Directory Footer (<footer.bg-dark> — `https://re-cycle.org/`)**:
    - DOM & Selectors: Landmark `<footer class="bg-dark footer-mask">` anchoring `Re-Cycle · Changing Lives Throug` footer links (`What We Do · How We Do It · Bikes to Africa · UK Community · Our Impact`), copy *"Changing Lives through Bicycle reuse"*, and `#d6d6d6` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-dark> — `https://re-cycle.org/`)` aligns to `1440px` (live computed `main` `max-width`) with `6px` lateral canvas padding with `4px` grid gap and attributes (data-cfasync="false", data-cookieconsent="ignore", data-ezscrex="false").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-dark> — https://re-cycle.org/)** aligns to `1440px` (live computed `main` `max-width`) with `6px` lateral canvas padding with `4px` grid gap and attributes (data-phone, data-email, data-toggle="mobile-menu").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We collect unwanted bikes across the UK and send them to Africa, where they help p..."*
@@ -303,20 +307,22 @@ Scaffold `re-cycle-org` (`Re-Cycle · Changing Lives Through Bicycle Reuse`) wit
 - **Primary Easing Functions**: `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`re-cycle-org`)**:
 - `.apbct-real-user-wrapper { display:inline-flex;color:000!important;flex-wrap:nowrap;justify-content... }`
-- `.apbct-real-user-wrapper-woo { display:inline;align-items:center;color:444!important;font-size:14px }`
 - `.apbct-real-user-author-name { display:inline-flex }`
-- `.apbct-real-user-badge { display:inline-flex;padding-left:6px;cursor:pointer;position:relative }`
 - `.apbct-real-user-popup.visible { z-index:1;opacity:1 }`
+- `.apbct-real-user-popup-content_row { display:flex;flex-direction:column;gap:1px }`
+- `.apbct-real-user-popup-content_ro... { color:initial;font-style:initial }`
 - **Per-Selector Transition Rules**:
-- **Selector `.apbct-check_email_exist-load`**: `transition: none!important` extracted from `re-cycle-org` stylesheet.
-- **Selector `.apbct-check_email_exist-popup_de...`**: `transition: all 1s ease-out!important` extracted from `re-cycle-org` stylesheet.
-- **Selector `aceholder]:focus::-webkit-input-p...`**: `transition: opacity .5s .5s ease` extracted from `re-cycle-org` stylesheet.
+- **Selector `.apbct-check_email_exist-popup_description`**: `transition: all 1s ease-out` extracted from `re-cycle-org` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `re-cycle-org` stylesheet.
+- **Selector `div#asl-lead-form-modal.fade.show`**: `transition: all .5s` extracted from `re-cycle-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.795,-.035,0,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.relative>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5881px` across 7 distinct viewport chapters.
-- **Vertical Chapter Sequence**: DONATE A BIKE. CHANGE A LIFE. (0%) -> HOW IT WORKS (17%) -> Make your donation go twice... (34%) -> 700+ Bikes Helping Students... (51%) -> Sustainable Transport (68%) -> HOW YOU CAN GET INVOLVED (85%) -> NAVIGATION (99%).
-- **Multi-Page Routes**: Scaffold internal routes `/articles/` (listing, direct), `/support-us/donate-a-bike/` (detail, direct), `/support-us/make-a-donation/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`re-cycle-org`)**: Orchestrate `<section.footer-main>` (`DONATE A BIKE. CHANGE A LIFE.`, `81.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.795,-.035,0,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`re-cycle-org`)**: Implement `native` progression up to `5881px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`re-cycle-org`)**: DONATE A BIKE. CHANGE A LIFE. (0%) -> HOW IT WORKS (17%) -> Make your donation go twice... (34%) -> 700+ Bikes Helping Students... (51%) -> Sustainable Transport (68%) -> HOW YOU CAN GET INVOLVED (85%) -> NAVIGATION (99%).
+- **Hover & State Micro-Physics (`re-cycle-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.footer-main>` and `<section.relative>` with `cubic-bezier(.795,-.035,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`re-cycle-org`)**: Scaffold internal routes `/articles/` (listing, direct), `/support-us/donate-a-bike/` (detail, direct), `/support-us/make-a-donation/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `re-cycle-org`.

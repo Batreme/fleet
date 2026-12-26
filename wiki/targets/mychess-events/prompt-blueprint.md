@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mychess-events"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "mychess-events"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: mychess-events
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Find Chess Tournaments Worldwide · MyChess.Events** (`https://mychess.events/`). Find chess tournaments worldwide. Explore FIDE-rated classical, rapid and blitz events, schedules, venues and registration details.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0096ff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Open Sans` for display copy (`Manage your data`) with `Roboto`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 20px`, padding `10px`) with `cubic-bezier(.58,.3,.005,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 20px`, padding `10px`) with `cubic-bezier(.58,.3,.005,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -98,10 +98,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 18px`, `line-height: normal`, `font-weight: 700`); CSS variables `--page-title-display: block`, `--display: flex`; rule `,h1` (`font-size: 2em`, `line-height: 1.2`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 50px`, `line-height: 65px`, `font-weight: 600`); rule `,h2` (`font-size: 1.7em`, `line-height: 1.3`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 50px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: 2em`, `line-height: 1.2`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 50px`, `line-height: 65px`, `font-weight: 600`); rule `h2` (`font-size: 1.7em`, `line-height: 1.3`).
 - **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 25.2px`, `font-weight: 400`); rule `p` (`font-size: 20px`, `line-height: 1.65`, `font-weight: 300`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 25.2px`, `font-weight: 400`); CSS variables `--ast-blog-meta-weight: 600`, `--rdp-caption-font-size: 18px`; rule `small` (`font-size: 13px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 25.2px`, `font-weight: 400`); CSS variables `--ast-blog-meta-weight: 600`, `--rdp-caption-font-size: 18px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,11 +111,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.44,0,1,1)`, `cubic-bezier(.5,0,.5,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.site-title:hover a`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
+- **Selector `a`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
 - **Selector `.main-header-menu>a`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
-- **Selector `.site-header .menu-link *`**: `transition: none` extracted from `mychess-events` stylesheet.
+- **Selector `.page-links .page-link`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.58,.3,.005,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<article.mced-home-card:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8073px`, deepest scrollY reached `7173px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -169,13 +169,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.elementor> — `mychess-events`)**:
-   - Landmark `<header class="elementor elementor-191">` (`1440x90px`) hosting `Find Chess Tournaments Worldwide · M` navigation (`UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`), DOM attributes (`data-noptimize="1"`, `data-cfasync="false"`, `data-wpfc-render="false"`, `data-noptimize="1"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
+   - Landmark `<header class="elementor elementor-191">` (`1440x90px`) hosting `Find Chess Tournaments Worldwide · M` navigation (`UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="191"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<article.mced-home-card> — `Manage your data`)**:
    - Landmark `<article class="mced-home-card">` presenting display lead `Manage your data` and copy excerpt *"Find tournaments worldwide"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.mced-home-card:nth(2)> — `Upcoming Featured Events`)**:
-   - Landmark `<article class="mced-home-card">` rendering section `Upcoming Featured Events` with copy *"UPCOMING TOURNAMENTS"*, asset references (`show_ads_impl_fy2021.js`, `clarity.js`, `letmeallez.js`, `uwt.js`), and grid rule `progress { display:inline-block;vertical-align:baseline }`.
+   - Landmark `<article class="mced-home-card">` rendering section `Upcoming Featured Events` with copy *"UPCOMING TOURNAMENTS"*, asset references (`www.googletagmanager.com`, `fonts.googleapis.com`, `fundingchoicesmessages.google.com`, `i0.wp.com`), and grid rule `progress { display:inline-block;vertical-align:baseline }`.
 4. **Interactive Detail & Feature Matrix (<article.mced-home-card:nth(3)> — `FIDE World Junior U20 Championship`)**:
-   - Landmark `<article class="mced-home-card">` framing `FIDE World Junior U20 Championships 2026` and `Jordan Aqaba Red Sea Chess Seminar Tournament 2026` (*"SUBMIT A TOURNAMENT"*) with `#0b0b0b` surface cards, `#0096ff` accents, and `a:visited { text-decoration:none }`.
+   - Landmark `<article class="mced-home-card">` framing `FIDE World Junior U20 Championships 2026` and `Jordan Aqaba Red Sea Chess Seminar Tournament 2026` (*"SUBMIT A TOURNAMENT"*) with `#0b0b0b` surface cards, `#0096ff` accents, and `dfn { font-style:italic }`.
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://mychess.events/`)**:
    - Landmark `<footer class="elementor elementor-317">` anchoring `Find Chess Tournaments Worldwide` footer links (`UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`), copy *"EASY SEARCH & FILTERS"*, and `#333647` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,13 +203,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `mychess-events` (**Find Chess Tournaments Worldwide · MyChess.Events** — `https://mychess.events/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent).
 - **Identity & Domain Context**: Find chess tournaments worldwide. Explore FIDE-rated classical, rapid and blitz events, schedules, venues and registration details.
 - **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0096ff`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0096ff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Open Sans` for display copy (`Manage your data`) with `Roboto`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 20px`, padding `10px`) with `cubic-bezier(.58,.3,.005,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 20px`, padding `10px`) with `cubic-bezier(.58,.3,.005,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `mychess-events` in your global stylesheet:
@@ -259,28 +259,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Open Sans`
 - **Body Font Stack**: `Roboto`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 18px`, `line-height: normal`, `font-weight: 700`); CSS variables `--page-title-display: block`, `--display: flex`; rule `,h1` (`font-size: 2em`, `line-height: 1.2`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 50px`, `line-height: 65px`, `font-weight: 600`); rule `,h2` (`font-size: 1.7em`, `line-height: 1.3`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 50px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: 2em`, `line-height: 1.2`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 50px`, `line-height: 65px`, `font-weight: 600`); rule `h2` (`font-size: 1.7em`, `line-height: 1.3`)
 - **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 25.2px`, `font-weight: 400`); rule `p` (`font-size: 20px`, `line-height: 1.65`, `font-weight: 300`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 25.2px`, `font-weight: 400`); CSS variables `--ast-blog-meta-weight: 600`, `--rdp-caption-font-size: 18px`; rule `small` (`font-size: 13px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 25.2px`, `font-weight: 400`); CSS variables `--ast-blog-meta-weight: 600`, `--rdp-caption-font-size: 18px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `mychess-events` (`Find Chess Tournaments Worldwide · MyChess.Events`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `mychess-events`)**:
-   - DOM & Selectors: Landmark `<header class="elementor elementor-191">` (`1440x90px`) hosting `Find Chess Tournaments Worldwide · M` navigation (`UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`), DOM attributes (`data-noptimize="1"`, `data-cfasync="false"`, `data-wpfc-render="false"`, `data-noptimize="1"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `mychess-events`)` (`mychess-events`) adapts across `@media (min-width:768px) and (max-width:921px)`, `@media (min-width:769px) and (max-width:921px)`, `@media (max-width:768px)`, `@media (max-width:992px)` with `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.44,0,1,1)`, `cubic-bezier(.5,0,.5,1)` transitions and links `UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`.
+   - DOM & Selectors: Landmark `<header class="elementor elementor-191">` (`1440x90px`) hosting `Find Chess Tournaments Worldwide · M` navigation (`UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="191"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — mychess-events)** (`mychess-events`) adapts across `@media (min-width:768px) and (max-width:921px)`, `@media (min-width:769px) and (max-width:921px)`, `@media (max-width:768px)`, `@media (max-width:992px)` with `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(.44,0,1,1)`, `cubic-bezier(.5,0,.5,1)` transitions and links `UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`.
 2. **Hero Stage & Focal Lead (<article.mced-home-card> — `Manage your data`)**:
    - DOM & Selectors: Landmark `<article class="mced-home-card">` presenting display lead `Manage your data` and copy excerpt *"Find tournaments worldwide"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Manage your data`.
 3. **Primary Showcase & Content Grid (<article.mced-home-card:nth(2)> — `Upcoming Featured Events`)**:
-   - DOM & Selectors: Landmark `<article class="mced-home-card">` rendering section `Upcoming Featured Events` with copy *"UPCOMING TOURNAMENTS"*, asset references (`show_ads_impl_fy2021.js`, `clarity.js`, `letmeallez.js`, `uwt.js`), and grid rule `progress { display:inline-block;vertical-align:baseline }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.mced-home-card:nth(2)> — `Upcoming Featured Events`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1480px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="mced-home-card">` rendering section `Upcoming Featured Events` with copy *"UPCOMING TOURNAMENTS"*, asset references (`www.googletagmanager.com`, `fonts.googleapis.com`, `fundingchoicesmessages.google.com`, `i0.wp.com`), and grid rule `progress { display:inline-block;vertical-align:baseline }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.mced-home-card:nth(2)> — Upcoming Featured Events)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1480px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.mced-home-card:nth(3)> — `FIDE World Junior U20 Championship`)**:
-   - DOM & Selectors: Landmark `<article class="mced-home-card">` framing `FIDE World Junior U20 Championships 2026` and `Jordan Aqaba Red Sea Chess Seminar Tournament 2026` (*"SUBMIT A TOURNAMENT"*) with `#0b0b0b` surface cards, `#0096ff` accents, and `a:visited { text-decoration:none }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.mced-home-card:nth(3)> — `FIDE World Junior U20 Championship`)` uses `2px`, `13.6px`, `50px`, `50%` radii, `#0096ff` highlights, and assets (show_ads_impl_fy2021.js, clarity.js, letmeallez.js).
+   - DOM & Selectors: Landmark `<article class="mced-home-card">` framing `FIDE World Junior U20 Championships 2026` and `Jordan Aqaba Red Sea Chess Seminar Tournament 2026` (*"SUBMIT A TOURNAMENT"*) with `#0b0b0b` surface cards, `#0096ff` accents, and `dfn { font-style:italic }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.mced-home-card:nth(3)> — FIDE World Junior U20 Championship)** uses `2px`, `13.6px`, `50px`, `50%` radii, `#0096ff` highlights, and assets (www.googletagmanager.com, fonts.googleapis.com, fundingchoicesmessages.google.com).
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://mychess.events/`)**:
    - DOM & Selectors: Landmark `<footer class="elementor elementor-317">` anchoring `Find Chess Tournaments Worldwide` footer links (`UPCOMING TOURNAMENTS · MAP · Calendar · PAST · ORGANIZERS`), copy *"EASY SEARCH & FILTERS"*, and `#333647` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.elementor> — `https://mychess.events/`)` aligns to `1480px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `20px` grid gap and attributes (data-noptimize="1", data-cfasync="false", data-wpfc-render="false").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.elementor> — https://mychess.events/)** aligns to `1480px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `20px` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="191").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Find tournaments worldwide"*
@@ -293,19 +293,21 @@ Scaffold `mychess-events` (`Find Chess Tournaments Worldwide · MyChess.Events`)
 - **Extracted Stylesheet Rules (`mychess-events`)**:
 - `html { -webkit-text-size-adjust:100% }`
 - `progress { display:inline-block;vertical-align:baseline }`
-- `a:visited { text-decoration:none }`
-- `strong { font-weight:700 }`
 - `dfn { font-style:italic }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `.site-title:hover a`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
+- **Selector `a`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
 - **Selector `.main-header-menu>a`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
-- **Selector `.site-header .menu-link *`**: `transition: none` extracted from `mychess-events` stylesheet.
+- **Selector `.page-links .page-link`**: `transition: all .2s linear` extracted from `mychess-events` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.58,.3,.005,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<article.mced-home-card:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8073px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: FIDE-RATED EVENTS (0%) -> FIND YOUR NEXT CHESS TOURNA... (12%) -> Frederic Friedel (24%) -> Salesforce FIDE World Champ... (47%) -> 3rd International Chess Pon... (59%) -> 51st Styrian Senior Chess C... (83%) -> Hillerød Open November 2026 (95%) -> Hillerød Open November 2026 (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/event/fide-world-junior-u20-championships-2026/` (detail, direct), `/contact/` (about, direct), `/event/jordan-aqaba-red-sea-chess-seminar-tournament-2026/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`mychess-events`)**: Orchestrate `<article.mced-home-card>` (`Manage your data`, `50.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.58,.3,.005,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`mychess-events`)**: Implement `native` progression up to `8073px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`mychess-events`)**: FIDE-RATED EVENTS (0%) -> FIND YOUR NEXT CHESS TOURNA... (12%) -> Frederic Friedel (24%) -> Salesforce FIDE World Champ... (47%) -> 3rd International Chess Pon... (59%) -> 51st Styrian Senior Chess C... (83%) -> Hillerød Open November 2026 (95%) -> Hillerød Open November 2026 (100%).
+- **Hover & State Micro-Physics (`mychess-events`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.mced-home-card>` and `<article.mced-home-card:nth(2)>` with `cubic-bezier(.58,.3,.005,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`mychess-events`)**: Scaffold internal routes `/event/fide-world-junior-u20-championships-2026/` (detail, direct), `/contact/` (about, direct), `/event/jordan-aqaba-red-sea-chess-seminar-tournament-2026/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `mychess-events`.

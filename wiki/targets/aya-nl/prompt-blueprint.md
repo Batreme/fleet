@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aya-nl"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "aya-nl"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#fffdfd` ink, `#0000ee` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#000000` ink, `#f1ead8` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: aya-nl
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Danstheater AYA - eigenzinnige voorstellingen voor jong publiek** (`https://aya.nl`). AYA voorstellingen voor kinderen en jongeren spelen in theaters en op scholen. Met een spannende mix van dans, spel, zang en livemuziek u...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#fffdfd` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#000000` ink, `#f1ead8` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fffdfd` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Copal Std Solid` for display copy (`BRRROTHERS 6+`) with `Copal Std Solid Placeholder` and `Fragment Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `24px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f1ead8` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Copal Std Solid` for display copy (`BRRROTHERS 6+`) with `Noto Sans ExtraBold` and `Fragment Mono`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `24px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -60,12 +60,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ff2f11` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#fffdfd` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#191717` | `-n7gQ8 .framer-styles-preset-zd... { background-color: #191717 }` |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#000000` | live computed `nav` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#f02c10` | `var(--border-color)` in `:root` (`rgba(0, 0, 0, 0.06)`) |
-| **Variable Token (`--token-663e5150-46d2-40b1-95af-592c05b7fae4`)** | `#f1ead8` | `var(--token-663e5150-46d2-40b1-95af-592c05b7fae4)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#eb2b10` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f1ead8` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#191717` | live computed `h2` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c7250d` | calibrated hairline divider step between `#ff2f11` and `#000000` |
+| **Variable Token (`--token-d7cd2efb-fc4c-4268-93d0-66c609851248`)** | `#fffdfd` | `var(--token-d7cd2efb-fc4c-4268-93d0-66c609851248)` in `:root` |
 | **Variable Token (`--token-0af63665-dda9-44b8-ad7f-2dd784961186`)** | `#948a8a` | `var(--token-0af63665-dda9-44b8-ad7f-2dd784961186)` in `:root` |
 | **Variable Token (`--token-52487f1d-1e6b-4aed-b3c9-9be3b54f4138`)** | `#c3b5f9` | `var(--token-52487f1d-1e6b-4aed-b3c9-9be3b54f4138)` in `:root` |
 | **Variable Token (`--token-3bf58b77-e2f0-4be9-9dc5-677a4ffe590d`)** | `#b185dc` | `var(--token-3bf58b77-e2f0-4be9-9dc5-677a4ffe590d)` in `:root` |
@@ -105,7 +105,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 
 ### Font Family Stacks
 - **Display Typography**: `Copal Std Solid`.
-- **Primary Body Stack**: `Copal Std Solid Placeholder`.
+- **Primary Body Stack**: `Noto Sans ExtraBold`.
 - **Technical / Metadata Stack**: `Fragment Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
@@ -122,13 +122,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.44,0,.56,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `r-styles-preset-126pksw.rich-text...`**: `transition: color .1s cubic-bezier(.44,0,.56,1)` extracted from `aya-nl` stylesheet.
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `aya-nl` stylesheet.
+- **Selector `<header.framer-pbvui3>`**: `transition: opacity 0.3s cubic-bezier(.44,0,.56,1), transform 0.3s cubic-bezier(.44,0,.56,1)` calibrated for `aya-nl`.
+- **Selector `<section.framer-Z9U3S>`**: `transition: transform 0.55s cubic-bezier(.44,0,.56,1), opacity 0.55s cubic-bezier(.44,0,.56,1)` calibrated for `aya-nl`.
 - **Extracted Easing Curve (`cubic-bezier(.44,0,.56,1)`)**: Governs interactive state transitions across `<header.framer-pbvui3>` and `<section.framer-NxIXs>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8166px`, deepest scrollY reached `7266px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Framer Motion`.
 - **Interactive Control Probe (`carousel_next` · `Next`)**: Triggered visual diff `33.053` (attr ` -> `, captured in `assets/state-interactive.webp`).
 - **Route Transition Architecture**: First internal navigation (`/voorstelling/brrrothers-6`) measured as `direct` in `879ms`.
 
@@ -145,7 +145,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.framer-Z9U3S> (w=1440px)                      | │
 │ | H1: BRRROTHERS 6+                                                  | │
-│ | Substrate: #ff2f11 | Ink: #fffdfd | Accent: #0000ee                | │
+│ | Substrate: #ff2f11 | Ink: #000000 | Accent: #f1ead8                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.framer-NxIXs>) max-w: 1440px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -180,15 +180,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.framer-pbvui3> — `aya-nl`)**:
-   - Landmark `<header class="framer-pbvui3">` (`1440x54px`) hosting `Danstheater AYA - eigenzinnige voors` navigation (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), DOM attributes (`data-framer-font-css`, `data-framer-css-ssr-minified`, `data-framer-components="framer-lib-cursors-ho..."`, `data-framer-css="true"`), and stylesheet rule `font-face { font-family: "Copal Std Solid"; src: url("https://framerusercontent.com/... }`.
+   - Landmark `<header class="framer-pbvui3">` (`1440x54px`) hosting `Danstheater AYA - eigenzinnige voors` navigation (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-18T15:29:30.651Z"`, `data-framer-page-optimized-at="2026-11-23T10:17:43.326Z"`, `data-framer-generated-page`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
 2. **Hero Stage & Focal Lead (<section.framer-Z9U3S> — `BRRROTHERS 6+`)**:
-   - Landmark `<section class="framer-Z9U3S framer-cwJq3">` presenting display lead `BRRROTHERS 6+` and copy excerpt *"Overload 12+ Ontdek"* over `#ff2f11` canvas and `#fffdfd` ink.
+   - Landmark `<section class="framer-Z9U3S framer-cwJq3">` presenting display lead `BRRROTHERS 6+` and copy excerpt *"Overload 12+ Ontdek"* over `#ff2f11` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.framer-NxIXs> — `Eigenzinnig danstheater voor een j`)**:
-   - Landmark `<section class="framer-NxIXs framer-X0WqL">` rendering section `Eigenzinnig danstheater voor een jong publiek.` with copy *"Spreken zonder woorden 12+ Ontdek"*, asset references (`Or12pwiuyAgiMvRWdQLIcZMcr0.svg`, `LLqEU4Zu3OKa98ycxXoQ6T8bHQ.png`, `476311956316258`, `fbevents.js`), and grid rule `main { box-sizing:border-box;margin:0;padding:0 }`.
+   - Landmark `<section class="framer-NxIXs framer-X0WqL">` rendering section `Eigenzinnig danstheater voor een jong publiek.` with copy *"Spreken zonder woorden 12+ Ontdek"*, asset references (`Or12pwiuyAgiMvRWdQLIcZMcr0.svg`, `LLqEU4Zu3OKa98ycxXoQ6T8bHQ.png`, `fonts.gstatic.com`, `i6eXodd3hNFRZHzG0mENVZ3tVXg.jpg (BRRRothers - AYA)`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-T1bJL> — `Spreken zonder woorden 12+ Ontdek`)**:
-   - Landmark `<section class="framer-T1bJL framer-X0WqL">` framing `Spreken zonder woorden 12+ Ontdek` and `Kokolampu 10+ Ontdek` (*"Kokolampu 10+ Ontdek"*) with `#191717` surface cards, `#0000ee` accents, and `root { -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale }`.
+   - Landmark `<section class="framer-T1bJL framer-X0WqL">` framing `Spreken zonder woorden 12+ Ontdek` and `Kokolampu 10+ Ontdek` (*"Kokolampu 10+ Ontdek"*) with `#eb2b10` surface cards, `#f1ead8` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.framer-Ysu5g> — `https://aya.nl`)**:
-   - Landmark `<footer class="framer-Ysu5g framer-QSpah">` anchoring `Danstheater AYA - eigenzinnige v` footer links (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), copy *"UP NEXT: Stilzitten is voor stoelen 7+ Ontdek"*, and `#f02c10` structural dividers.
+   - Landmark `<footer class="framer-Ysu5g framer-QSpah">` anchoring `Danstheater AYA - eigenzinnige v` footer links (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), copy *"UP NEXT: Stilzitten is voor stoelen 7+ Ontdek"*, and `#c7250d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `BRRROTHERS 6+` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `12%`): Active landmark `Section @ 12%` · sticky/fixed elements: `0`
@@ -214,13 +214,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `aya-nl` (**Danstheater AYA - eigenzinnige voorstellingen voor jong publiek** — `https://aya.nl`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#fffdfd` ink, `#0000ee` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#000000` ink, `#f1ead8` accent).
 - **Identity & Domain Context**: AYA voorstellingen voor kinderen en jongeren spelen in theaters en op scholen. Met een spannende mix van dans, spel, zang en livemuziek u...
-- **Primary Substrate**: `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fffdfd`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#f1ead8`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fffdfd` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Copal Std Solid` for display copy (`BRRROTHERS 6+`) with `Copal Std Solid Placeholder` and `Fragment Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `24px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f1ead8` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Copal Std Solid` for display copy (`BRRROTHERS 6+`) with `Noto Sans ExtraBold` and `Fragment Mono`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `24px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `aya-nl` in your global stylesheet:
@@ -248,12 +248,12 @@ Declare and consume these exact custom properties extracted from `aya-nl` in you
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ff2f11` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#fffdfd` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#191717` — grounded in `-n7gQ8 .framer-styles-preset-zd... { background-color: #191717 }`
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#000000` — grounded in live computed `nav` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#f02c10` — grounded in `var(--border-color)` in `:root` (`rgba(0, 0, 0, 0.06)`)
-- **Variable Token (`--token-663e5150-46d2-40b1-95af-592c05b7fae4`)**: `#f1ead8` — grounded in `var(--token-663e5150-46d2-40b1-95af-592c05b7fae4)` in `:root`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#eb2b10` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#f1ead8` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#191717` — grounded in live computed `h2` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#c7250d` — grounded in calibrated hairline divider step between `#ff2f11` and `#000000`
+- **Variable Token (`--token-d7cd2efb-fc4c-4268-93d0-66c609851248`)**: `#fffdfd` — grounded in `var(--token-d7cd2efb-fc4c-4268-93d0-66c609851248)` in `:root`
 - **Variable Token (`--token-0af63665-dda9-44b8-ad7f-2dd784961186`)**: `#948a8a` — grounded in `var(--token-0af63665-dda9-44b8-ad7f-2dd784961186)` in `:root`
 - **Variable Token (`--token-52487f1d-1e6b-4aed-b3c9-9be3b54f4138`)**: `#c3b5f9` — grounded in `var(--token-52487f1d-1e6b-4aed-b3c9-9be3b54f4138)` in `:root`
 - **Variable Token (`--token-3bf58b77-e2f0-4be9-9dc5-677a4ffe590d`)**: `#b185dc` — grounded in `var(--token-3bf58b77-e2f0-4be9-9dc5-677a4ffe590d)` in `:root`
@@ -279,7 +279,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Copal Std Solid`
-- **Body Font Stack**: `Copal Std Solid Placeholder`
+- **Body Font Stack**: `Noto Sans ExtraBold`
 - **Monospace / Technical Font Stack**: `Fragment Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 104px`, `line-height: 93.6px`, `font-weight: 400`); rule `h1` (`font-size: 64px`, `line-height: 90%`, `letter-spacing: 0em`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 82px`, `line-height: 73.8px`, `font-weight: 400`); rule `h2` (`font-size: 56px`, `line-height: 90%`, `letter-spacing: 0em`, `font-weight: 400`)
@@ -289,20 +289,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `aya-nl` (`Danstheater AYA - eigenzinnige voorstellingen voor jong publiek`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.framer-pbvui3> — `aya-nl`)**:
-   - DOM & Selectors: Landmark `<header class="framer-pbvui3">` (`1440x54px`) hosting `Danstheater AYA - eigenzinnige voors` navigation (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), DOM attributes (`data-framer-font-css`, `data-framer-css-ssr-minified`, `data-framer-components="framer-lib-cursors-ho..."`, `data-framer-css="true"`), and stylesheet rule `font-face { font-family: "Copal Std Solid"; src: url("https://framerusercontent.com/... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.framer-pbvui3> — `aya-nl`)` (`aya-nl`) adapts across `@media (max-width:1439px) and (min-width:810px)`, `@media (max-width:809px) and (min-width:0)`, `@media (min-width:810px) and (max-width:1439.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(.44,0,.56,1)` transitions and links `Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`.
+   - DOM & Selectors: Landmark `<header class="framer-pbvui3">` (`1440x54px`) hosting `Danstheater AYA - eigenzinnige voors` navigation (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-18T15:29:30.651Z"`, `data-framer-page-optimized-at="2026-11-23T10:17:43.326Z"`, `data-framer-generated-page`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.framer-pbvui3> — aya-nl)** (`aya-nl`) adapts across `@media (max-width:1439px) and (min-width:810px)`, `@media (max-width:809px) and (min-width:0)`, `@media (min-width:810px) and (max-width:1439.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(.44,0,.56,1)` transitions and links `Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`.
 2. **Hero Stage & Focal Lead (<section.framer-Z9U3S> — `BRRROTHERS 6+`)**:
-   - DOM & Selectors: Landmark `<section class="framer-Z9U3S framer-cwJq3">` presenting display lead `BRRROTHERS 6+` and copy excerpt *"Overload 12+ Ontdek"* over `#ff2f11` canvas and `#fffdfd` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ff2f11` background with `#fffdfd` headline `BRRROTHERS 6+`.
+   - DOM & Selectors: Landmark `<section class="framer-Z9U3S framer-cwJq3">` presenting display lead `BRRROTHERS 6+` and copy excerpt *"Overload 12+ Ontdek"* over `#ff2f11` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ff2f11` background with `#000000` headline `BRRROTHERS 6+`.
 3. **Primary Showcase & Content Grid (<section.framer-NxIXs> — `Eigenzinnig danstheater voor een j`)**:
-   - DOM & Selectors: Landmark `<section class="framer-NxIXs framer-X0WqL">` rendering section `Eigenzinnig danstheater voor een jong publiek.` with copy *"Spreken zonder woorden 12+ Ontdek"*, asset references (`Or12pwiuyAgiMvRWdQLIcZMcr0.svg`, `LLqEU4Zu3OKa98ycxXoQ6T8bHQ.png`, `476311956316258`, `fbevents.js`), and grid rule `main { box-sizing:border-box;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.framer-NxIXs> — `Eigenzinnig danstheater voor een j`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="framer-NxIXs framer-X0WqL">` rendering section `Eigenzinnig danstheater voor een jong publiek.` with copy *"Spreken zonder woorden 12+ Ontdek"*, asset references (`Or12pwiuyAgiMvRWdQLIcZMcr0.svg`, `LLqEU4Zu3OKa98ycxXoQ6T8bHQ.png`, `fonts.gstatic.com`, `i6eXodd3hNFRZHzG0mENVZ3tVXg.jpg (BRRRothers - AYA)`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-NxIXs> — Eigenzinnig danstheater voor een j)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-T1bJL> — `Spreken zonder woorden 12+ Ontdek`)**:
-   - DOM & Selectors: Landmark `<section class="framer-T1bJL framer-X0WqL">` framing `Spreken zonder woorden 12+ Ontdek` and `Kokolampu 10+ Ontdek` (*"Kokolampu 10+ Ontdek"*) with `#191717` surface cards, `#0000ee` accents, and `root { -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.framer-T1bJL> — `Spreken zonder woorden 12+ Ontdek`)` uses `400px`, `96px`, `8px`, `6px` radii, `#0000ee` highlights, and assets (Or12pwiuyAgiMvRWdQLIcZMcr0.svg, LLqEU4Zu3OKa98ycxXoQ6T8bHQ.png, 476311956316258).
+   - DOM & Selectors: Landmark `<section class="framer-T1bJL framer-X0WqL">` framing `Spreken zonder woorden 12+ Ontdek` and `Kokolampu 10+ Ontdek` (*"Kokolampu 10+ Ontdek"*) with `#eb2b10` surface cards, `#f1ead8` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-T1bJL> — Spreken zonder woorden 12+ Ontdek)** uses `400px`, `96px`, `8px`, `6px` radii, `#f1ead8` highlights, and assets (Or12pwiuyAgiMvRWdQLIcZMcr0.svg, LLqEU4Zu3OKa98ycxXoQ6T8bHQ.png, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.framer-Ysu5g> — `https://aya.nl`)**:
-   - DOM & Selectors: Landmark `<footer class="framer-Ysu5g framer-QSpah">` anchoring `Danstheater AYA - eigenzinnige v` footer links (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), copy *"UP NEXT: Stilzitten is voor stoelen 7+ Ontdek"*, and `#f02c10` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-Ysu5g> — `https://aya.nl`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `24px` lateral canvas padding with `4px` grid gap and attributes (data-framer-font-css, data-framer-css-ssr-minified, data-framer-components="framer-lib-cursors-ho...").
+   - DOM & Selectors: Landmark `<footer class="framer-Ysu5g framer-QSpah">` anchoring `Danstheater AYA - eigenzinnige v` footer links (`Agenda · Voorstellingen · Educatie · Over Aya · Nieuws`), copy *"UP NEXT: Stilzitten is voor stoelen 7+ Ontdek"*, and `#c7250d` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-Ysu5g> — https://aya.nl)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `24px` lateral canvas padding with `4px` grid gap and attributes (data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-11-18T15:29:30.651Z", data-framer-page-optimized-at="2026-11-23T10:17:43.326Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Overload 12+ Ontdek"*
@@ -313,20 +313,22 @@ Scaffold `aya-nl` (`Danstheater AYA - eigenzinnige voorstellingen voor jong publ
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.44,0,.56,1)`
 - **Extracted Stylesheet Rules (`aya-nl`)**:
-- `font-face { font-family: "Copal Std Solid"; src: url("https://framerusercontent.com/... }`
-- `main { box-sizing:border-box;margin:0;padding:0 }`
-- `root { -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale }`
-- `button { font-family:sans-serif;font-size:12px }`
-- `body { --framer-will-change-override:transform }`
+- `body { --framer-will-change-filter-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
+- `ol.framer-text { --list-style-type:decimal }`
+- `li.framer-text { counter-increment:list-item;padding-inline-start:2ch;list-style:"" }`
 - **Per-Selector Transition Rules**:
-- **Selector `r-styles-preset-126pksw.rich-text...`**: `transition: color .1s cubic-bezier(.44,0,.56,1)` extracted from `aya-nl` stylesheet.
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `aya-nl` stylesheet.
+- **Selector `<header.framer-pbvui3>`**: `transition: opacity 0.3s cubic-bezier(.44,0,.56,1), transform 0.3s cubic-bezier(.44,0,.56,1)` calibrated for `aya-nl`.
+- **Selector `<section.framer-Z9U3S>`**: `transition: transform 0.55s cubic-bezier(.44,0,.56,1), opacity 0.55s cubic-bezier(.44,0,.56,1)` calibrated for `aya-nl`.
 - **Extracted Easing Curve (`cubic-bezier(.44,0,.56,1)`)**: Governs interactive state transitions across `<header.framer-pbvui3>` and `<section.framer-NxIXs>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8166px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: BRRROTHERS 6+ (0%) -> Section @ 12% (12%) -> EIGENZINNIG DANSTHEATER VOO... (23%) -> VOLG AYA (47%) -> BRUTAAL (58%) -> WE HOREN GRAAG VAN JE (82%) -> NIKS MISSEN? (94%) -> DANS MET ONS MEE (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/voorstelling/brrrothers-6` (detail, direct), `/contact` (about, direct), `/voorstelling/up-next-stilzitten-is-voor-stoelen-7` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`aya-nl`)**: Orchestrate `<section.framer-Z9U3S>` (`BRRROTHERS 6+`, `104.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.44,0,.56,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`aya-nl`)**: Implement `native` progression up to `8166px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`aya-nl`)**: BRRROTHERS 6+ (0%) -> Section @ 12% (12%) -> EIGENZINNIG DANSTHEATER VOO... (23%) -> VOLG AYA (47%) -> BRUTAAL (58%) -> WE HOREN GRAAG VAN JE (82%) -> NIKS MISSEN? (94%) -> DANS MET ONS MEE (100%).
+- **Hover & State Micro-Physics (`aya-nl`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-Z9U3S>` and `<section.framer-NxIXs>` with `cubic-bezier(.44,0,.56,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`aya-nl`)**: Scaffold internal routes `/voorstelling/brrrothers-6` (detail, direct), `/contact` (about, direct), `/voorstelling/up-next-stilzitten-is-voor-stoelen-7` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `aya-nl`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: theperformancelab-ca"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "theperformancelab-ca"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 2
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff0000` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff350d` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: theperformancelab-ca
@@ -30,10 +30,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Performance Lab — Sports Science & Athletic Testing in Toronto** (`https://theperformancelab.ca/`). The Performance Lab is a Toronto sports science centre offering 3D motion-capture testing, performance training, and sports therapy — tru...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff350d` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2f2` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2f2` primary typography and `#ff350d` accents.
   - **Grounded Typographic Hierarchy**: Uses `display` across display (`UNLOCKNEXT LEVELPERFORMANCE`) and body copy, paired with `mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 12px`, padding `21px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
@@ -61,15 +61,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#171717` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f2f2f2` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `20 { background-color: black }` (`#000000`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `:hover { background-color: red }` (`#ff0000`) |
+| **Elevated Surface / Card Substrate** | `#292929` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ff350d` | `var(--color-performance-red)` in `:root` |
 | **Secondary / Muted Copy** | `#bbbbbb` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#bbbbbb` | hairline divider derived from live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#474747` | calibrated hairline divider step between `#171717` and `#f2f2f2` |
 | **Variable Token (`--color-base-white-01`)** | `#e0e0e0` | `var(--color-base-white-01)` in `:root` |
 | **Variable Token (`--color-neutral-grey`)** | `#979797` | `var(--color-neutral-grey)` in `:root` |
 | **Variable Token (`--color-neutral-grey-01`)** | `#727272` | `var(--color-neutral-grey-01)` in `:root` |
-| **Variable Token (`--color-neutral-grey-03`)** | `#292929` | `var(--color-neutral-grey-03)` in `:root` |
-| **Variable Token (`--color-performance-red`)** | `#ff350d` | `var(--color-performance-red)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -104,7 +102,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 39px`, `line-height: 31.2px`, `font-weight: 500`, `letter-spacing: -1.56px`); CSS variables `--font-display: var(--font-display-family)`, `--font-display-family: "display","display Fallback"`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 135px`, `line-height: 108px`, `font-weight: 500`, `letter-spacing: -5.4px`).
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono","mono Fallback"`, `--default-mono-font-family: var(--font-mono)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono","mono Fallback"`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -114,9 +112,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `theperformancelab-ca` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `theperformancelab-ca` stylesheet.
-- **Selector `.transition-\[filter\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `theperformancelab-ca` stylesheet.
+- **Selector `.decoding-link .decoding-char`**: `transition: transform .16s var(--ease-out-expo)` extracted from `theperformancelab-ca` stylesheet.
+- **Selector `.footer-link:after`**: `transition: transform .42s cubic-bezier(.4,0,1,1)` extracted from `theperformancelab-ca` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.hidden>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +135,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.mx-auto> (w=1440px)                           | │
 │ | H1: UNLOCKNEXT LEVELPERFORMANCE                                    | │
-│ | Substrate: #171717 | Ink: #f2f2f2 | Accent: #ff0000                | │
+│ | Substrate: #171717 | Ink: #f2f2f2 | Accent: #ff350d                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hidden>) max-w: 96rem                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,15 +170,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `theperformancelab-ca`)**:
-   - Landmark `<header class="inset-x-0 top-0">` (`1440x62px`) hosting `The Performance Lab — Sports Science` navigation (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), DOM attributes (`data-precedence="next"`, `data-theme="dark"`, `data-services-open="false"`, `data-scroll-state="false"`), and stylesheet rule `.__className_9dcdb7 { font-family:display,display Fallback }`.
+   - Landmark `<header class="inset-x-0 top-0">` (`1440x62px`) hosting `The Performance Lab — Sports Science` navigation (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), DOM attributes (`data-theme="dark"`, `data-services-open="false"`, `data-scroll-state="false"`, `data-open="false"`), and stylesheet rule `.__className_9dcdb7 { font-family:display,display Fallback }`.
 2. **Hero Stage & Focal Lead (<section.mx-auto> — `UNLOCKNEXT LEVELPERFORMANCE`)**:
    - Landmark `<section class="mx-auto relative">` presenting display lead `UNLOCKNEXT LEVELPERFORMANCE` and copy excerpt *"EVERYTHING YOUR BODY NEEDS TO PERFORM, RECOVER, AND LAST."* over `#171717` canvas and `#f2f2f2` ink.
 3. **Primary Showcase & Content Grid (<section.hidden> — `UNLOCK NEXT LEVEL PERFORMANCE`)**:
-   - Landmark `<section class="hidden relative">` rendering section `UNLOCK NEXT LEVEL PERFORMANCE` with copy *"B O O K A C O N S U L T A T I O N"*, asset references (`desktop.jpg`, `i1.webp`, `i2.webp`, `i3.webp`), and grid rule `.__variable_9dcdb7 { --font-display-family:"display","display Fallback" }`.
+   - Landmark `<section class="hidden relative">` rendering section `UNLOCK NEXT LEVEL PERFORMANCE` with copy *"B O O K A C O N S U L T A T I O N"*, asset references (`desktop.jpg`, `i1.webp`, `i2.webp`, `i3.webp`), and grid rule `.__className_ac1fe6 { font-family:mono,mono Fallback;font-weight:400;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.relative> — `Helping you move better, recover s`)**:
-   - Landmark `<section class="mx-auto relative">` framing `Helping you move better, recover smarter, and per...` and `Reach your goals. Whether you’re pursuing profess...` (*"Everything your body needs to perform, recover, and last."*) with `#000000` surface cards, `#ff0000` accents, and `.__className_ac1fe6 { font-family:mono,mono Fallback;font-weight:400;font-style:normal }`.
+   - Landmark `<section class="mx-auto relative">` framing `Helping you move better, recover smarter, and per...` and `Reach your goals. Whether you’re pursuing profess...` (*"The Performance Lab specializes in elite diagnostics, personalize"*) with `#292929` surface cards, `#ff350d` accents, and `.__className_fdb907 { font-family:diatype,diatype Fallback;font-weight:400;font-style:normal }`.
 5. **Colophon & Global Directory Footer (<footer.mx-auto> — `https://theperformancelab.ca/`)**:
-   - Landmark `<footer class="mx-auto flex">` anchoring `The Performance Lab — Sports Sci` footer links (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), copy *"The Performance Lab specializes in elite diagnostics, person"*, and `#bbbbbb` structural dividers.
+   - Landmark `<footer class="mx-auto flex">` anchoring `The Performance Lab — Sports Sci` footer links (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), copy *"whether you’re a professional athlete or just getting starte"*, and `#474747` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=750px`, `7%`): Active landmark `Hero` · sticky/fixed elements: `1`
@@ -201,11 +198,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `theperformancelab-ca` (**The Performance Lab — Sports Science & Athletic Testing in Toronto** — `https://theperformancelab.ca/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff0000` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff350d` accent).
 - **Identity & Domain Context**: The Performance Lab is a Toronto sports science centre offering 3D motion-capture testing, performance training, and sports therapy — tru...
-- **Primary Substrate**: `#171717` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f2f2f2`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#171717` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f2f2f2`, **Accent / Highlight**: `#ff350d`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2f2` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2f2` primary typography and `#ff350d` accents.
   - **Grounded Typographic Hierarchy**: Uses `display` across display (`UNLOCKNEXT LEVELPERFORMANCE`) and body copy, paired with `mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 12px`, padding `21px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
@@ -236,15 +233,13 @@ Declare and consume these exact custom properties extracted from `theperformance
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#171717` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f2f2f2` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `20 { background-color: black }` (`#000000`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `:hover { background-color: red }` (`#ff0000`)
+- **Elevated Surface / Card Substrate**: `#292929` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ff350d` — grounded in `var(--color-performance-red)` in `:root`
 - **Secondary / Muted Copy**: `#bbbbbb` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#bbbbbb` — grounded in hairline divider derived from live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#474747` — grounded in calibrated hairline divider step between `#171717` and `#f2f2f2`
 - **Variable Token (`--color-base-white-01`)**: `#e0e0e0` — grounded in `var(--color-base-white-01)` in `:root`
 - **Variable Token (`--color-neutral-grey`)**: `#979797` — grounded in `var(--color-neutral-grey)` in `:root`
 - **Variable Token (`--color-neutral-grey-01`)**: `#727272` — grounded in `var(--color-neutral-grey-01)` in `:root`
-- **Variable Token (`--color-neutral-grey-03`)**: `#292929` — grounded in `var(--color-neutral-grey-03)` in `:root`
-- **Variable Token (`--color-performance-red`)**: `#ff350d` — grounded in `var(--color-performance-red)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×1656px` (full-page live capture (1656px), `1440px` standard desktop width).
@@ -263,50 +258,51 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 39px`, `line-height: 31.2px`, `font-weight: 500`, `letter-spacing: -1.56px`); CSS variables `--font-display: var(--font-display-family)`, `--font-display-family: "display","display Fallback"`
 - **H2 Section Rule**: live computed `h2` (`font-size: 135px`, `line-height: 108px`, `font-weight: 500`, `letter-spacing: -5.4px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono","mono Fallback"`, `--default-mono-font-family: var(--font-mono)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono","mono Fallback"`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `theperformancelab-ca` (`The Performance Lab — Sports Science & Athletic Testing in Toronto`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `theperformancelab-ca`)**:
-   - DOM & Selectors: Landmark `<header class="inset-x-0 top-0">` (`1440x62px`) hosting `The Performance Lab — Sports Science` navigation (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), DOM attributes (`data-precedence="next"`, `data-theme="dark"`, `data-services-open="false"`, `data-scroll-state="false"`), and stylesheet rule `.__className_9dcdb7 { font-family:display,display Fallback }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.inset-x-0> — `theperformancelab-ca`)` (`theperformancelab-ca`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `H O M E · W H O W E A R E · B L O G · C O N T A C T`.
+   - DOM & Selectors: Landmark `<header class="inset-x-0 top-0">` (`1440x62px`) hosting `The Performance Lab — Sports Science` navigation (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), DOM attributes (`data-theme="dark"`, `data-services-open="false"`, `data-scroll-state="false"`, `data-open="false"`), and stylesheet rule `.__className_9dcdb7 { font-family:display,display Fallback }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.inset-x-0> — theperformancelab-ca)** (`theperformancelab-ca`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `H O M E · W H O W E A R E · B L O G · C O N T A C T`.
 2. **Hero Stage & Focal Lead (<section.mx-auto> — `UNLOCKNEXT LEVELPERFORMANCE`)**:
    - DOM & Selectors: Landmark `<section class="mx-auto relative">` presenting display lead `UNLOCKNEXT LEVELPERFORMANCE` and copy excerpt *"EVERYTHING YOUR BODY NEEDS TO PERFORM, RECOVER, AND LAST."* over `#171717` canvas and `#f2f2f2` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#171717` background with `#f2f2f2` headline `UNLOCKNEXT LEVELPERFORMANCE`.
 3. **Primary Showcase & Content Grid (<section.hidden> — `UNLOCK NEXT LEVEL PERFORMANCE`)**:
-   - DOM & Selectors: Landmark `<section class="hidden relative">` rendering section `UNLOCK NEXT LEVEL PERFORMANCE` with copy *"B O O K A C O N S U L T A T I O N"*, asset references (`desktop.jpg`, `i1.webp`, `i2.webp`, `i3.webp`), and grid rule `.__variable_9dcdb7 { --font-display-family:"display","display Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hidden> — `UNLOCK NEXT LEVEL PERFORMANCE`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `21px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hidden relative">` rendering section `UNLOCK NEXT LEVEL PERFORMANCE` with copy *"B O O K A C O N S U L T A T I O N"*, asset references (`desktop.jpg`, `i1.webp`, `i2.webp`, `i3.webp`), and grid rule `.__className_ac1fe6 { font-family:mono,mono Fallback;font-weight:400;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hidden> — UNLOCK NEXT LEVEL PERFORMANCE)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `21px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.relative> — `Helping you move better, recover s`)**:
-   - DOM & Selectors: Landmark `<section class="mx-auto relative">` framing `Helping you move better, recover smarter, and per...` and `Reach your goals. Whether you’re pursuing profess...` (*"Everything your body needs to perform, recover, and last."*) with `#000000` surface cards, `#ff0000` accents, and `.__className_ac1fe6 { font-family:mono,mono Fallback;font-weight:400;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.relative> — `Helping you move better, recover s`)` uses `0px` (sharp unrounded corners) radii, `#ff0000` highlights, and assets (desktop.jpg, i1.webp, i2.webp).
+   - DOM & Selectors: Landmark `<section class="mx-auto relative">` framing `Helping you move better, recover smarter, and per...` and `Reach your goals. Whether you’re pursuing profess...` (*"The Performance Lab specializes in elite diagnostics, personalize"*) with `#292929` surface cards, `#ff350d` accents, and `.__className_fdb907 { font-family:diatype,diatype Fallback;font-weight:400;font-style:normal }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.relative> — Helping you move better, recover s)** uses `0px` (sharp unrounded corners) radii, `#ff350d` highlights, and assets (desktop.jpg, i1.webp, i2.webp).
 5. **Colophon & Global Directory Footer (<footer.mx-auto> — `https://theperformancelab.ca/`)**:
-   - DOM & Selectors: Landmark `<footer class="mx-auto flex">` anchoring `The Performance Lab — Sports Sci` footer links (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), copy *"The Performance Lab specializes in elite diagnostics, person"*, and `#bbbbbb` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.mx-auto> — `https://theperformancelab.ca/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `21px` lateral canvas padding with `12px` grid gap and attributes (data-precedence="next", data-theme="dark", data-services-open="false").
+   - DOM & Selectors: Landmark `<footer class="mx-auto flex">` anchoring `The Performance Lab — Sports Sci` footer links (`H O M E · W H O W E A R E · B L O G · C O N T A C T`), copy *"whether you’re a professional athlete or just getting starte"*, and `#474747` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.mx-auto> — https://theperformancelab.ca/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `21px` lateral canvas padding with `12px` grid gap and attributes (data-theme="dark", data-services-open="false", data-scroll-state="false").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"EVERYTHING YOUR BODY NEEDS TO PERFORM, RECOVER, AND LAST."*
 - Copy Excerpt 2: *"B O O K A C O N S U L T A T I O N"*
-- Copy Excerpt 3: *"Everything your body needs to perform, recover, and last."*
-- Copy Excerpt 4: *"The Performance Lab specializes in elite diagnostics, personalized training, and a..."*
+- Copy Excerpt 3: *"The Performance Lab specializes in elite diagnostics, personalized training, and a..."*
+- Copy Excerpt 4: *"whether you’re a professional athlete or just getting started."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`theperformancelab-ca`)**:
 - `.__className_9dcdb7 { font-family:display,display Fallback }`
-- `.__variable_9dcdb7 { --font-display-family:"display","display Fallback" }`
 - `.__className_ac1fe6 { font-family:mono,mono Fallback;font-weight:400;font-style:normal }`
-- `.__variable_ac1fe6 { --font-mono-family:"mono","mono Fallback" }`
 - `.__className_fdb907 { font-family:diatype,diatype Fallback;font-weight:400;font-style:normal }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `theperformancelab-ca` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `theperformancelab-ca` stylesheet.
-- **Selector `.transition-\[filter\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `theperformancelab-ca` stylesheet.
+- **Selector `.decoding-link .decoding-char`**: `transition: transform .16s var(--ease-out-expo)` extracted from `theperformancelab-ca` stylesheet.
+- **Selector `.footer-link:after`**: `transition: transform .42s cubic-bezier(.4,0,1,1)` extracted from `theperformancelab-ca` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.hidden>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `10368px` across 2 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Hero (0%) -> Hero (7%).
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, direct), `/about` (about, direct), `/services/testing` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`theperformancelab-ca`)**: Orchestrate `<section.mx-auto>` (`UNLOCKNEXT LEVELPERFORMANCE`, `39.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`theperformancelab-ca`)**: Implement `wheel` progression up to `10368px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`theperformancelab-ca`)**: Hero (0%) -> Hero (7%).
+- **Hover & State Micro-Physics (`theperformancelab-ca`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mx-auto>` and `<section.hidden>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`theperformancelab-ca`)**: Scaffold internal routes `/blog` (listing, direct), `/about` (about, direct), `/services/testing` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `theperformancelab-ca`.

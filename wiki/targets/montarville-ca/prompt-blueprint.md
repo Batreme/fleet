@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: montarville-ca"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "montarville-ca"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=0.0)"
 archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas, `#fafafa` ink, `#d0112b` accent)"
 ---
 
@@ -30,12 +31,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **montarville · Une approche globale et intégrée dans la gestion de vos pr...** (`https://montarville.ca/`). Un partenaire engagé. Une expertise reconnue. Une exécution maîtrisée. - Une approche globale et intégrée dans la gestion de vos projets...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas, `#fafafa` ink, `#d0112b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fafafa` primary typography and `#d0112b` accents.
   - **Grounded Typographic Hierarchy**: Uses `General Sans` across display (`Un partenaire engagé. Une expertise `) and body copy, paired with `Fira Sans` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `1.5rem`) with `cubic-bezier(0.25,1,0.5,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `1.5rem`) with `cubic-bezier(0.25,1,0.5,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +47,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10426px` / doc `11326px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `1.5rem` lateral canvas padding with `1rem` grid gap.
-- **Border Radius Scale**: `2px`, `1px`, `50%`, `var(--border-radius)`.
+- **Border Radius Scale**: `2px`, `0.1em`, `1px`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 1rem`).
@@ -63,9 +65,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 | **Primary Typography Ink** | `#fafafa` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#d0112b` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#d0112b` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#000000` | `var(--ff_wp_tracking_text_color)` in `:root` |
-| **Structural Hairline Border** | `#090909` | `var(--ff_wp_tracking_border_color)` in `:root` (`rgb(0 0 0 / 50%)`) |
-| **Variable Token (`--ff_wp_tracking_background_color`)** | `#ffffff` | `var(--ff_wp_tracking_background_color)` in `:root` |
+| **Secondary / Muted Copy** | `#ffffff` | `:root { color: #ffffff }` |
+| **Structural Hairline Border** | `#4a4a4a` | `.u-circle { border: #4a4a4a }` |
+| **Variable Token (`--ff_wp_tracking_text_color`)** | `#000000` | `var(--ff_wp_tracking_text_color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -112,9 +114,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `.ff-wp-tracking__overlay`**: `transition: all .3s var(--ff_wp_tracking_ease)` extracted from `montarville-ca` stylesheet.
 - **Selector `.ff-wp-tracking__ctn`**: `transition: height .3s var(--ff_wp_tracking_ease)` extracted from `montarville-ca` stylesheet.
-- **Selector `.ff-wp-tracking__scroll-zone`**: `transition: height .6s var(--ff_wp_tracking_ease),visibility .6s var(--ff_...` extracted from `montarville-ca` stylesheet.
+- **Selector `.ff-wp-tracking__fixed-btn-ctn`**: `transition: visibility .3s var(--ff_wp_tracking_ease)` extracted from `montarville-ca` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.25,1,0.5,1)`)**: Governs interactive state transitions across `<header.c-header>` and `<section.c-home-about>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11326px`, deepest scrollY reached `10426px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -173,11 +175,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 2. **Hero Stage & Focal Lead (<section.c-home-intro> — `Un partenaire engagé. Une expertis`)**:
    - Landmark `<section class="c-home-intro">` presenting display lead `Un partenaire engagé. Une expertise reconnue. Une...` and copy excerpt *"Du début à la fin, nous avons le souci de livrer un projet à la h"* over `#121212` canvas and `#fafafa` ink.
 3. **Primary Showcase & Content Grid (<section.c-home-about> — `Un partenaire engagé . Une experti`)**:
-   - Landmark `<section class="c-home-about">` rendering section `Un partenaire engagé . Une expertise reconnue. Un...` with copy *"Une approche globale et intégrée dans la gestion de vos projets d"*, asset references (`orphisme_photographie_20210816-_2...`, `favicon.ico`, `FiraSans-Bold.woff2`, `GeneralSans-Variable.woff2`), and grid rule `.ff-wp-tracking h4 { font-size:1.3rem }`.
+   - Landmark `<section class="c-home-about">` rendering section `Un partenaire engagé . Une expertise reconnue. Un...` with copy *"Une approche globale et intégrée dans la gestion de vos projets d"*, asset references (`orphisme_photographie_20210816-_2...`, `FiraSans-Bold.woff2`, `GeneralSans-Variable.woff2`, `Sono-Medium.woff2`), and grid rule `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`.
 4. **Interactive Detail & Feature Matrix (<section.c-home-target> — `Partenaire de vos réussites`)**:
-   - Landmark `<section class="c-home-target">` framing `Partenaire de vos réussites` and `Vous êtes...` (*"Que vous soyez au stade de la planification, à la recherche d’un "*) with `#d0112b` surface cards, `#d0112b` accents, and `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`.
+   - Landmark `<section class="c-home-target">` framing `Partenaire de vos réussites` and `Vous êtes...` (*"Que vous soyez au stade de la planification, à la recherche d’un "*) with `#d0112b` surface cards, `#d0112b` accents, and `.ff-wp-tracking::-webkit-scrollbar { display:none }`.
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://montarville.ca/`)**:
-   - Landmark `<footer class="c-footer">` anchoring `montarville · Une approche globa` footer links (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), copy *"montarville . se distingue par sa capacité à offrir un servi"*, and `#090909` structural dividers.
+   - Landmark `<footer class="c-footer">` anchoring `montarville · Une approche globa` footer links (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), copy *"montarville . se distingue par sa capacité à offrir un servi"*, and `#4a4a4a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Un partenaire engagé. Une expertise reconnue. Une...` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `8%`): Active landmark `Partenaire de vos réussites` · sticky/fixed elements: `0`
@@ -209,7 +211,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fafafa` primary typography and `#d0112b` accents.
   - **Grounded Typographic Hierarchy**: Uses `General Sans` across display (`Un partenaire engagé. Une expertise `) and body copy, paired with `Fira Sans` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `1.5rem`) with `cubic-bezier(0.25,1,0.5,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `1.5rem`) with `cubic-bezier(0.25,1,0.5,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `montarville-ca` in your global stylesheet:
@@ -240,9 +242,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#fafafa` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#d0112b` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#d0112b` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#000000` — grounded in `var(--ff_wp_tracking_text_color)` in `:root`
-- **Structural Hairline Border**: `#090909` — grounded in `var(--ff_wp_tracking_border_color)` in `:root` (`rgb(0 0 0 / 50%)`)
-- **Variable Token (`--ff_wp_tracking_background_color`)**: `#ffffff` — grounded in `var(--ff_wp_tracking_background_color)` in `:root`
+- **Secondary / Muted Copy**: `#ffffff` — grounded in `:root { color: #ffffff }`
+- **Structural Hairline Border**: `#4a4a4a` — grounded in `.u-circle { border: #4a4a4a }`
+- **Variable Token (`--ff_wp_tracking_text_color`)**: `#000000` — grounded in `var(--ff_wp_tracking_text_color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -252,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 1rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding
 - **Media Queries**: `@media (min-width:1201px)`, `@media (max-width:1200px)`, `@media (max-width:750px)`, `@media (prefers-reduced-motion:reduce)`
-- **Corner Radii**: `2px`, `1px`, `50%`, `var(--border-radius)`
+- **Corner Radii**: `2px`, `0.1em`, `1px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `General Sans`
@@ -267,19 +269,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `montarville-ca` (`montarville · Une approche globale et intégrée dans la gestion de vos pr...`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.c-header> — `montarville-ca`)**:
    - DOM & Selectors: Landmark `<header class="c-header">` (`1440x0px`) hosting `montarville · Une approche globale e` navigation (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), DOM attributes (`data-browser="Chrome"`, `data-browser-version="131.0.0.0"`, `data-platform="Apple"`, `data-os="Mac OS"`), and stylesheet rule `.ff-wp-tracking h3 { font-size:1.6rem }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.c-header> — `montarville-ca`)` (`montarville-ca`) adapts across `@media (min-width:1201px)`, `@media (max-width:1200px)`, `@media (max-width:750px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(0.25,1,0.5,1)`, `cubic-bezier(.28,.84,.42,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.c-header> — montarville-ca)** (`montarville-ca`) adapts across `@media (min-width:1201px)`, `@media (max-width:1200px)`, `@media (max-width:750px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(0.25,1,0.5,1)`, `cubic-bezier(.28,.84,.42,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`.
 2. **Hero Stage & Focal Lead (<section.c-home-intro> — `Un partenaire engagé. Une expertis`)**:
    - DOM & Selectors: Landmark `<section class="c-home-intro">` presenting display lead `Un partenaire engagé. Une expertise reconnue. Une...` and copy excerpt *"Du début à la fin, nous avons le souci de livrer un projet à la h"* over `#121212` canvas and `#fafafa` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#121212` background with `#fafafa` headline `Un partenaire engagé. Une expertise reconnue. Une...`.
 3. **Primary Showcase & Content Grid (<section.c-home-about> — `Un partenaire engagé . Une experti`)**:
-   - DOM & Selectors: Landmark `<section class="c-home-about">` rendering section `Un partenaire engagé . Une expertise reconnue. Un...` with copy *"Une approche globale et intégrée dans la gestion de vos projets d"*, asset references (`orphisme_photographie_20210816-_2...`, `favicon.ico`, `FiraSans-Bold.woff2`, `GeneralSans-Variable.woff2`), and grid rule `.ff-wp-tracking h4 { font-size:1.3rem }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.c-home-about> — `Un partenaire engagé . Une experti`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="c-home-about">` rendering section `Un partenaire engagé . Une expertise reconnue. Un...` with copy *"Une approche globale et intégrée dans la gestion de vos projets d"*, asset references (`orphisme_photographie_20210816-_2...`, `FiraSans-Bold.woff2`, `GeneralSans-Variable.woff2`, `Sono-Medium.woff2`), and grid rule `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.c-home-about> — Un partenaire engagé . Une experti)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.c-home-target> — `Partenaire de vos réussites`)**:
-   - DOM & Selectors: Landmark `<section class="c-home-target">` framing `Partenaire de vos réussites` and `Vous êtes...` (*"Que vous soyez au stade de la planification, à la recherche d’un "*) with `#d0112b` surface cards, `#d0112b` accents, and `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.c-home-target> — `Partenaire de vos réussites`)` uses `2px`, `1px`, `50%`, `var(--border-radius)` radii, `#d0112b` highlights, and assets (orphisme_photographie_20210816-_2..., favicon.ico, FiraSans-Bold.woff2).
+   - DOM & Selectors: Landmark `<section class="c-home-target">` framing `Partenaire de vos réussites` and `Vous êtes...` (*"Que vous soyez au stade de la planification, à la recherche d’un "*) with `#d0112b` surface cards, `#d0112b` accents, and `.ff-wp-tracking::-webkit-scrollbar { display:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.c-home-target> — Partenaire de vos réussites)** uses `2px`, `0.1em`, `1px`, `50%` radii, `#d0112b` highlights, and assets (orphisme_photographie_20210816-_2..., FiraSans-Bold.woff2, GeneralSans-Variable.woff2).
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://montarville.ca/`)**:
-   - DOM & Selectors: Landmark `<footer class="c-footer">` anchoring `montarville · Une approche globa` footer links (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), copy *"montarville . se distingue par sa capacité à offrir un servi"*, and `#090909` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.c-footer> — `https://montarville.ca/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `1.5rem` lateral canvas padding with `1rem` grid gap and attributes (data-browser="Chrome", data-browser-version="131.0.0.0", data-platform="Apple").
+   - DOM & Selectors: Landmark `<footer class="c-footer">` anchoring `montarville · Une approche globa` footer links (`À propos · Découvrir · Projets forfaitaires · Projets clés en main · Institutionnel`), copy *"montarville . se distingue par sa capacité à offrir un servi"*, and `#4a4a4a` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.c-footer> — https://montarville.ca/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `1.5rem` lateral canvas padding with `1rem` grid gap and attributes (data-browser="Chrome", data-browser-version="131.0.0.0", data-platform="Apple").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Du début à la fin, nous avons le souci de livrer un projet à la hauteur de vos att..."*
@@ -291,21 +293,22 @@ Scaffold `montarville-ca` (`montarville · Une approche globale et intégrée da
 - **Primary Easing Functions**: `cubic-bezier(0.25,1,0.5,1)`, `cubic-bezier(.28,.84,.42,1)`, `cubic-bezier(.4,0,.6,1)`
 - **Extracted Stylesheet Rules (`montarville-ca`)**:
 - `.ff-wp-tracking h3 { font-size:1.6rem }`
-- `.ff-wp-tracking h4 { font-size:1.3rem }`
 - `.ff-wp-tracking p { font-size:1rem;margin-top:1em }`
 - `.ff-wp-tracking::-webkit-scrollbar { display:none }`
-- `.ff-wp-tracking a:visited { color:inherit;text-decoration:underline }`
+- `.ff-wp-tracking button { background:0 0;border:none;padding:0;margin:0;cursor:pointer;color:inherit }`
+- `.ff-wp-tracking__u-mobile-only { display:none!important }`
 - **Per-Selector Transition Rules**:
 - **Selector `.ff-wp-tracking__overlay`**: `transition: all .3s var(--ff_wp_tracking_ease)` extracted from `montarville-ca` stylesheet.
 - **Selector `.ff-wp-tracking__ctn`**: `transition: height .3s var(--ff_wp_tracking_ease)` extracted from `montarville-ca` stylesheet.
-- **Selector `.ff-wp-tracking__scroll-zone`**: `transition: height .6s var(--ff_wp_tracking_ease),visibility .6s var(--ff_...` extracted from `montarville-ca` stylesheet.
+- **Selector `.ff-wp-tracking__fixed-btn-ctn`**: `transition: visibility .3s var(--ff_wp_tracking_ease)` extracted from `montarville-ca` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.25,1,0.5,1)`)**: Governs interactive state transitions across `<header.c-header>` and `<section.c-home-about>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11326px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Un partenaire engagé. Une e... (0%) -> Partenaire de vos réussites (8%) -> Nos services se distinguent... (24%) -> Nos récentes réalisations (41%) -> G Mining - Phase 2 (65%) -> Vous en voulez plus? (82%) -> Développement durable (98%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.3s, 0.3s cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/expertises/gestion-de-construction/` (detail, direct), `/expertises/projets-forfaitaires/` (detail, direct), `/expertises/expertise-en-avant-projet/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`montarville-ca`)**: Orchestrate `<section.c-home-intro>` (`Un partenaire engagé. Une experti...`, `36.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,1,0.5,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`montarville-ca`)**: Implement `native` progression up to `11326px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`montarville-ca`)**: Un partenaire engagé. Une e... (0%) -> Partenaire de vos réussites (8%) -> Nos services se distinguent... (24%) -> Nos récentes réalisations (41%) -> G Mining - Phase 2 (65%) -> Vous en voulez plus? (82%) -> Développement durable (98%) -> Footer (100%).
+- **Hover Micro-Interaction (`montarville-ca` · `primary_cta`)**: Animate `color, backgroundColor` with `0.3s, 0.3s cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`montarville-ca`)**: Scaffold internal routes `/expertises/gestion-de-construction/` (detail, direct), `/expertises/projets-forfaitaires/` (detail, direct), `/expertises/expertise-en-avant-projet/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `montarville-ca`.

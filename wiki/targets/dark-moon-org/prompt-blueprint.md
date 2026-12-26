@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dark-moon-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "dark-moon-org"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Darkmoon: Autonomous AI Penetration Testing Platform** (`https://dark-moon.org/`). Darkmoon is an open-source, AI-powered autonomous penetration testing platform. 50 specialized AI agents covering web, cloud, identity, C...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#f97316` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f97316` accents.
   - **Grounded Typographic Hierarchy**: Pairs `googleSans` for display copy (`Darkmoon, Autonomous AI Penetration `) with `Poppins` and `Google Sans Code`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1217px` container bounds (`gap: 2px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1217px` container bounds (`gap: 2px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `17359px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1217px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `1px` lateral canvas padding with `2px` grid gap.
-- **Border Radius Scale**: `100px`, `99px`, `.25rem`, `15px`.
+- **Border Radius Scale**: `100px`, `99px`, `0.25rem`, `15px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: 2-column persistent left sidebar (`212px`, <aside.dm-sidebar>) + `1429px` main content stage at `1440px` (`max-width: 1217px`, `gap: 2px`).
@@ -96,10 +96,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Technical / Metadata Stack**: `Google Sans Code`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); CSS variables `--dm-display: clamp(3.25rem,7.8vw,7.75rem)`, `--m-display: clamp(3.5rem,calc(2rem + 8.2vw),4.5rem)`, `--m-h1: clamp(2.25rem,calc(1.25rem + 5.13vw),2.75rem)`; rule `h1` (`font-size: min(var(--m-h1),calc((100vw -...`, `line-height: .95`, `letter-spacing: -.02em`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 48.0px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--dm-display: clamp(3.25rem,7.8vw,7.75rem)`, `--m-display: clamp(3.5rem,calc(2rem + 8.2vw),4.5rem)`, `--m-h1: clamp(2.25rem,calc(1.25rem + 5.13vw),2.75rem)`; rule `h1` (`font-size: min(var(--m-h1),calc((100vw -...`, `line-height: .95`, `letter-spacing: -.02em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 47.952px`, `line-height: 47.952px`, `font-weight: 500`, `letter-spacing: -0.47952px`); rule `h2` (`letter-spacing: -.01em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--dm-body: clamp(1rem,1.11vw,1.125rem)`, `--dm-body-lh: 1.45`, `--text-base: 1rem`; rule `p` (`font-size: .9375rem`, `line-height: 1.4`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--dm-label: .78rem`, `--font-mono: var(--font-code)`, `--text-xs: .75rem`; rule `small` (`font-size: 80%`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--dm-label: .78rem`, `--font-mono: var(--font-code)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `dark-moon-org` stylesheet.
 - **Selector `.dm-pill`**: `transition: background-color .15s,color .15s,transform .15s` extracted from `dark-moon-org` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `dark-moon-org` stylesheet.
+- **Selector `.dm-close-ico`**: `transition: transform .45s cubic-bezier(0,0,.2,1),opacity .3s` extracted from `dark-moon-org` stylesheet.
+- **Selector `.dm-sheet[data-open]`**: `transition: background-color .2s linear,visibility 0s linear .2s` extracted from `dark-moon-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.scroll-mt-24>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.dm-hero>` and `<section.scroll-mt-24>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17359px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -168,13 +168,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Persistent Left Sidebar Navigation (<aside.dm-sidebar> — `212×804px` at `x=0`)**:
-   - Fixed/sticky left rail `<aside class="dm-sidebar rl">` (`212px` wide) paired with top bar `<header class="inset-x-0 top-0">` hosting `Darkmoon: Autonomous AI Penetr` navigation (`Product · Attack paths · Pricing · Docs · Blog`), DOM attributes (`data-route-lang="en"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and rule `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Fixed/sticky left rail `<aside class="dm-sidebar rl">` (`212px` wide) paired with top bar `<header class="inset-x-0 top-0">` hosting `Darkmoon: Autonomous AI Penetr` navigation (`Product · Attack paths · Pricing · Docs · Blog`), DOM attributes (`data-route-lang="en"`, `data-gl-snap`, `data-dm-hdr`, `data-hidden="false"`), and rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.dm-hero> — `Darkmoon, Autonomous AI Penetratio`)**:
    - Landmark `<section class="dm-hero w6">` inside `1429px` main stage presenting display lead `Darkmoon, Autonomous AI Penetration Testing Platform` and copy excerpt *"AUTONOMOUS, CONTINUOUS PENETRATION TESTING"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.scroll-mt-24> — `Attack surface camp_20260426_3d2f `)**:
-   - Landmark `<section class="scroll-mt-24 overflow-clip">` rendering section `Attack surface camp_20260426_3d2f · 26 Apr 2026` with copy *"Autonomous, continuous penetration testing"*, asset references (`eafabf029ad39a43-s.p.woff2`, `3d4d48715202a72c.css`, `6e008cfa72251405.css`, `e824d722814de74c.css`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="scroll-mt-24 overflow-clip">` rendering section `Attack surface camp_20260426_3d2f · 26 Apr 2026` with copy *"Autonomous, continuous penetration testing"*, asset references (`eafabf029ad39a43-s.p.woff2`, `3d4d48715202a72c.css`, `6e008cfa72251405.css`, `e824d722814de74c.css`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.dc> — `Not a scanner. An autonomous secur`)**:
-   - Landmark `<section class="dc dc--default">` framing `Not a scanner. An autonomous security conductor.` and `Darkmoon + Splunk: Send AI Pentest Findings to Yo...` (*"Autonomous, continuous"*) with `#151515` surface cards, `#f97316` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="dc dc--default">` framing `Not a scanner. An autonomous security conductor.` and `Darkmoon + Splunk: Send AI Pentest Findings to Yo...` (*"Autonomous, continuous"*) with `#151515` surface cards, `#f97316` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://dark-moon.org/`)**:
    - Landmark `<footer class="relative bg-white">` anchoring `Darkmoon: Autonomous AI Penetrat` footer links (`Product · Attack paths · Pricing · Docs · Blog`), copy *"penetration testing"*, and `#5c6168` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,7 +208,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f97316` accents.
   - **Grounded Typographic Hierarchy**: Pairs `googleSans` for display copy (`Darkmoon, Autonomous AI Penetration `) with `Poppins` and `Google Sans Code`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1217px` container bounds (`gap: 2px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1217px` container bounds (`gap: 2px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `dark-moon-org` in your global stylesheet:
@@ -250,34 +250,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: 2-column persistent left sidebar (`212px`, <aside.dm-sidebar>) + `1429px` main content stage at `1440px` (`max-width: 1217px`, `gap: 2px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with collapsed `<aside.dm-sidebar>` drawer navigation and `1px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`
-- **Corner Radii**: `100px`, `99px`, `.25rem`, `15px`
+- **Corner Radii**: `100px`, `99px`, `0.25rem`, `15px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `googleSans`
 - **Body Font Stack**: `Poppins`
 - **Monospace / Technical Font Stack**: `Google Sans Code`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 500`); CSS variables `--dm-display: clamp(3.25rem,7.8vw,7.75rem)`, `--m-display: clamp(3.5rem,calc(2rem + 8.2vw),4.5rem)`, `--m-h1: clamp(2.25rem,calc(1.25rem + 5.13vw),2.75rem)`; rule `h1` (`font-size: min(var(--m-h1),calc((100vw -...`, `line-height: .95`, `letter-spacing: -.02em`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 48.0px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--dm-display: clamp(3.25rem,7.8vw,7.75rem)`, `--m-display: clamp(3.5rem,calc(2rem + 8.2vw),4.5rem)`, `--m-h1: clamp(2.25rem,calc(1.25rem + 5.13vw),2.75rem)`; rule `h1` (`font-size: min(var(--m-h1),calc((100vw -...`, `line-height: .95`, `letter-spacing: -.02em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 47.952px`, `line-height: 47.952px`, `font-weight: 500`, `letter-spacing: -0.47952px`); rule `h2` (`letter-spacing: -.01em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--dm-body: clamp(1rem,1.11vw,1.125rem)`, `--dm-body-lh: 1.45`, `--text-base: 1rem`; rule `p` (`font-size: .9375rem`, `line-height: 1.4`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--dm-label: .78rem`, `--font-mono: var(--font-code)`, `--text-xs: .75rem`; rule `small` (`font-size: 80%`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--dm-label: .78rem`, `--font-mono: var(--font-code)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `dark-moon-org` (`Darkmoon: Autonomous AI Penetration Testing Platform`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Persistent Left Sidebar Navigation (<aside.dm-sidebar> — `212×804px` at `x=0`)**:
-   - DOM & Selectors: Fixed/sticky left rail `<aside class="dm-sidebar rl">` (`212px` wide) paired with top bar `<header class="inset-x-0 top-0">` hosting `Darkmoon: Autonomous AI Penetr` navigation (`Product · Attack paths · Pricing · Docs · Blog`), DOM attributes (`data-route-lang="en"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and rule `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Persistent Left Sidebar Navigation (<aside.dm-sidebar> — `212×804px` at `x=0`)` (`dark-moon-org`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Product · Attack paths · Pricing · Docs · Blog`.
+   - DOM & Selectors: Fixed/sticky left rail `<aside class="dm-sidebar rl">` (`212px` wide) paired with top bar `<header class="inset-x-0 top-0">` hosting `Darkmoon: Autonomous AI Penetr` navigation (`Product · Attack paths · Pricing · Docs · Blog`), DOM attributes (`data-route-lang="en"`, `data-gl-snap`, `data-dm-hdr`, `data-hidden="false"`), and rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Persistent Left Sidebar Navigation (<aside.dm-sidebar> — 212×804px at x=0)** (`dark-moon-org`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Product · Attack paths · Pricing · Docs · Blog`.
 2. **Hero Stage & Focal Lead (<section.dm-hero> — `Darkmoon, Autonomous AI Penetratio`)**:
    - DOM & Selectors: Landmark `<section class="dm-hero w6">` inside `1429px` main stage presenting display lead `Darkmoon, Autonomous AI Penetration Testing Platform` and copy excerpt *"AUTONOMOUS, CONTINUOUS PENETRATION TESTING"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Darkmoon, Autonomous AI Penetration Testing Platform`.
 3. **Primary Showcase & Content Grid (<section.scroll-mt-24> — `Attack surface camp_20260426_3d2f `)**:
-   - DOM & Selectors: Landmark `<section class="scroll-mt-24 overflow-clip">` rendering section `Attack surface camp_20260426_3d2f · 26 Apr 2026` with copy *"Autonomous, continuous penetration testing"*, asset references (`eafabf029ad39a43-s.p.woff2`, `3d4d48715202a72c.css`, `6e008cfa72251405.css`, `e824d722814de74c.css`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scroll-mt-24> — `Attack surface camp_20260426_3d2f `)` applies 2-column persistent left sidebar (`212px`, <aside.dm-sidebar>) + `1429px` main content stage at `1440px` (`max-width: 1217px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<aside.dm-sidebar>` drawer navigation and `1px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="scroll-mt-24 overflow-clip">` rendering section `Attack surface camp_20260426_3d2f · 26 Apr 2026` with copy *"Autonomous, continuous penetration testing"*, asset references (`eafabf029ad39a43-s.p.woff2`, `3d4d48715202a72c.css`, `6e008cfa72251405.css`, `e824d722814de74c.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scroll-mt-24> — Attack surface camp_20260426_3d2f )** applies 2-column persistent left sidebar (`212px`, <aside.dm-sidebar>) + `1429px` main content stage at `1440px` (`max-width: 1217px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<aside.dm-sidebar>` drawer navigation and `1px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.dc> — `Not a scanner. An autonomous secur`)**:
-   - DOM & Selectors: Landmark `<section class="dc dc--default">` framing `Not a scanner. An autonomous security conductor.` and `Darkmoon + Splunk: Send AI Pentest Findings to Yo...` (*"Autonomous, continuous"*) with `#151515` surface cards, `#f97316` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.dc> — `Not a scanner. An autonomous secur`)` uses `100px`, `99px`, `.25rem`, `15px` radii, `#f97316` highlights, and assets (eafabf029ad39a43-s.p.woff2, 3d4d48715202a72c.css, 6e008cfa72251405.css).
+   - DOM & Selectors: Landmark `<section class="dc dc--default">` framing `Not a scanner. An autonomous security conductor.` and `Darkmoon + Splunk: Send AI Pentest Findings to Yo...` (*"Autonomous, continuous"*) with `#151515` surface cards, `#f97316` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.dc> — Not a scanner. An autonomous secur)** uses `100px`, `99px`, `0.25rem`, `15px` radii, `#f97316` highlights, and assets (eafabf029ad39a43-s.p.woff2, 3d4d48715202a72c.css, 6e008cfa72251405.css).
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://dark-moon.org/`)**:
    - DOM & Selectors: Landmark `<footer class="relative bg-white">` anchoring `Darkmoon: Autonomous AI Penetrat` footer links (`Product · Attack paths · Pricing · Docs · Blog`), copy *"penetration testing"*, and `#5c6168` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.relative> — `https://dark-moon.org/`)` aligns to `1217px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `1px` lateral canvas padding with `2px` grid gap and attributes (data-route-lang="en", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.relative> — https://dark-moon.org/)** aligns to `1217px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `1px` lateral canvas padding with `2px` grid gap and attributes (data-route-lang="en", data-gl-snap, data-dm-hdr).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"AUTONOMOUS, CONTINUOUS PENETRATION TESTING"*
@@ -288,23 +288,24 @@ Scaffold `dark-moon-org` (`Darkmoon: Autonomous AI Penetration Testing Platform`
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`dark-moon-org`)**:
-- `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `dark-moon-org` stylesheet.
 - **Selector `.dm-pill`**: `transition: background-color .15s,color .15s,transform .15s` extracted from `dark-moon-org` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `dark-moon-org` stylesheet.
+- **Selector `.dm-close-ico`**: `transition: transform .45s cubic-bezier(0,0,.2,1),opacity .3s` extracted from `dark-moon-org` stylesheet.
+- **Selector `.dm-sheet[data-open]`**: `transition: background-color .2s linear,visibility 0s linear .2s` extracted from `dark-moon-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.scroll-mt-24>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.dm-hero>` and `<section.scroll-mt-24>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17359px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: #product (0%) -> Attack surface camp_2026042... (5%) -> Find the root cause (21%) -> SEE IT RUN Two minutes. One... (36%) -> #agents (52%) -> OPEN SOURCE The model plans... (67%) -> Get the Darkmoon licence (83%) -> Darkmoon Appliance (87%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color` with `0.2s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/blog/` (listing, SPA), `/for/ai-developers/` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`dark-moon-org`)**: Orchestrate `<section.dm-hero>` (`Darkmoon, Autonomous AI Penetrati...`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`dark-moon-org`)**: Implement `native` progression up to `17359px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`dark-moon-org`)**: #product (0%) -> Attack surface camp_2026042... (5%) -> Find the root cause (21%) -> SEE IT RUN Two minutes. One... (36%) -> #agents (52%) -> OPEN SOURCE The model plans... (67%) -> Get the Darkmoon licence (83%) -> Darkmoon Appliance (87%).
+- **Navigation Drawer / Menu State (`dark-moon-org`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`dark-moon-org` · `primary_cta`)**: Animate `color` with `0.2s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`dark-moon-org`)**: Scaffold internal routes `/blog/` (listing, SPA), `/for/ai-developers/` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `dark-moon-org`.

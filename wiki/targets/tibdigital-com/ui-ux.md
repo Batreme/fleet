@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: tibdigital-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -25,10 +25,10 @@ http_status: 200
 - **Display Font Stack**: `Geist`
 - **Body Font Stack**: `Geist Fallback`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **Hero Display (`H1`)**: rule `,.h1` (`font-size: 2.5rem`, `line-height: calc(var(--spacing) *...`, `letter-spacing: -.06em`)
-- **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `,.h2` (`font-size: 2rem`, `line-height: calc(var(--spacing) * 9)`, `letter-spacing: -.06em`, `font-weight: var(--font-we...`)
-- **Body Copy**: CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `,.paragraph` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: -.04em`)
-- **Metadata & Labels**: CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`, `--font-mono: var(--font-geist-mono)`, `--text-xs: .75rem`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 100px`, `line-height: 1.08`, `font-weight: 600`); rule `.h1` (`font-size: 2.5rem`, `line-height: calc(var(--spacing) *...`, `letter-spacing: -.06em`)
+- **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `.h2` (`font-size: 2rem`, `line-height: calc(var(--spacing) * 9)`, `letter-spacing: -.06em`, `font-weight: var(--font-we...`)
+- **Body Copy**: CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: var(--text-xl)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tracking-normal)`, `font-weight: var(--font-we...`)
+- **Metadata & Labels**: CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`, `--font-mono: var(--font-geist-mono)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -70,12 +70,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.text-light> — `tibdigital-com`)**:
-   - Landmark `<header class="text-light top-0">` (`1440px`) hosting `TIB Digital · Built by humans. Power` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-lg="sheen-grad"`), and stylesheet rule `root { --pl-dark:0b0c10;--pl-green:00ff85;--pl-ink:e9eceb }`.
+   - Landmark `<header class="text-light top-0">` (`1440px`) hosting `TIB Digital · Built by humans. Power` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-lg="sheen-grad"`, `data-lg="wipe-t"`, `data-lg="wipe-i"`, `data-lg="wipe-b"`), and stylesheet rule `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `Built by Humans. Powered by AI. Ma`)**:
    - Landmark `<section class="relative w-full">` presenting display lead `Built by Humans. Powered by AI. Made for what's n...` and copy excerpt *"IRONING OUT DIGITAL PRODUCTS"* over `#0a0c10` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.bg-grey-light> — `First prototype <24 hrs`)**:
-   - Landmark `<section class="bg-grey-light relative">` rendering section `First prototype <24 hrs` with copy *"Built by Humans. Powered by AI. Made for what's next."*, asset references (`07a39a8a4660cc7c-s.p.0r6juujl39pe...`, `605ce01b664af129-s.p.0wgildi0cnwt...`, `24e2077-fs8_m.css`, `235q64u4xcxu9.css`), and grid rule `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`.
+   - Landmark `<section class="bg-grey-light relative">` rendering section `First prototype <24 hrs` with copy *"NO WRINKLES. NO SHORTCUTS."*, asset references (`07a39a8a4660cc7c-s.p.0r6juujl39pe...`, `605ce01b664af129-s.p.0wgildi0cnwt...`, `24e2077-fs8_m.css`, `235q64u4xcxu9.css`), and grid rule `.pl-wordmark { opacity:0;will-change:opacity, transform;line-height:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.text-rich-black> — `Design systems that ship`)**:
-   - Landmark `<section class="bg-grey-light text-rich-black">` framing `Design systems that ship` and `AI agents in production` (*"NO WRINKLES. NO SHORTCUTS."*) with `#000000` surface cards, `#00ff84` accents, and `.pl-glow { pointer-events:none;width:100%;height:100%;display:block;position:absolu... }`.
+   - Landmark `<section class="bg-grey-light text-rich-black">` framing `Design systems that ship` and `AI agents in production` (*"TIB Digital combines human creativity and advanced AI to build pr"*) with `#000000` surface cards, `#00ff84` accents, and `.pl-dot { color:var(--pl-green);margin:0 .3rem }`.
 5. **Colophon & Global Directory Footer (<footer.text-light> — `https://tibdigital.com`)**:
-   - Landmark `<footer class="text-light relative">` anchoring `TIB Digital · Built by humans. P` footer links (`Overview · Index · Archive · About · Contact`), copy *"TIB Digital combines human creativity and advanced AI to bui"*, and `#008000` structural dividers.
+   - Landmark `<footer class="text-light relative">` anchoring `TIB Digital · Built by humans. P` footer links (`Overview · Index · Archive · About · Contact`), copy *"start your project ) ( s % & t $ · a ( [ r 9 0 t % & y ) ( o"*, and `#008000` structural dividers.

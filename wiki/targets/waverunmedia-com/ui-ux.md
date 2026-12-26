@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: waverunmedia-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `waverunmedia-com` (**WaveRun Media**)
 - **Production URL**: [https://waverunmedia.com/](https://waverunmedia.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ff` accent)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#9c7ff9` accent)
 - **Summary**: WaveRun Media captures the pulse of real stories that move markets and shape culture.
 - **Total Clean CSS Variables Extracted**: `103` (curated live-grounded set below)
 
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#4b4b4b` | `.deco-lines--grey div { background-color: #4b4b4b }` |
-| **Interactive Accent / Highlight** | `#0000ff` | `var(--wndb--color--primary)` in `:root` |
-| **Secondary / Muted Copy** | `#0000ff` | `var(--wndb--color--secondary)` in `:root` |
-| **Structural Hairline Border** | `#00a0d2` | `.wpcf7 form .wpcf7-response-output { border: #00a0d2 }` |
+| **Elevated Surface / Card Substrate** | `#0e0e0e` | `.contact-form { background-color: #0e0e0e }` |
+| **Interactive Accent / Highlight** | `#9c7ff9` | `.btn--purple { background-color: #9c7ff9 }` |
+| **Secondary / Muted Copy** | `#989898` | `.slider-block__social { color: #989898 }` |
+| **Structural Hairline Border** | `#008000` | `.has-vivid-green-cyan-border-color { border-color: #008000 }` |
 
 ---
 
@@ -71,8 +71,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<article.universal> — `the flow of culture`)**:
    - Landmark `<article class="universal">` presenting display lead `the flow of culture` and copy excerpt *"WaveRun Media captures the pulse of real stories that move market"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.hero> — `Stories in Motion`)**:
-   - Landmark `<section class="hero hero--bottom">` rendering section `Stories in Motion` with copy *"Featuring Rashauna Scott"*, asset references (`apple-icon-57x57.png`, `apple-icon-60x60.png`, `apple-icon-72x72.png`, `apple-icon-76x76.png`), and grid rule `a:active { outline:none }`.
+   - Landmark `<section class="hero hero--bottom">` rendering section `Stories in Motion` with copy *"Featuring Rashauna Scott"*, asset references (`i0.wp.com`, `header.Cklnw-Nc.css`, `footer.B88CEw2X.css`, `block-hero.BfeURHex.css`), and grid rule `img { border:0;-ms-interpolation-mode:bicubic;vertical-align:middle }`.
 4. **Interactive Detail & Feature Matrix (<section.slider-block> — `Flippin’ in Heels`)**:
-   - Landmark `<section class="slider-block">` framing `Flippin’ in Heels` and `The Elevator Pitch` (*"Featuring Kareem Edwards"*) with `#4b4b4b` surface cards, `#0000ff` accents, and `strong { font-weight:700 }`.
+   - Landmark `<section class="slider-block">` framing `Flippin’ in Heels` and `The Elevator Pitch` (*"Featuring Kareem Edwards"*) with `#0e0e0e` surface cards, `#9c7ff9` accents, and `textarea { overflow:auto;vertical-align:top;resize:vertical }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://waverunmedia.com/`)**:
-   - Landmark `<footer class="footer">` anchoring `WaveRun Media` footer links (`Home · About · Partners · KWILL Advisors · ADTV`), copy *"New Killah Priest video"*, and `#00a0d2` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `WaveRun Media` footer links (`Home · About · Partners · KWILL Advisors · ADTV`), copy *"New Killah Priest video"*, and `#008000` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-danielebuser-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-danielebuser-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 3
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-danielebuser-com
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Daniele Buser · Creative Developer** (`https://www.danielebuser.com/`). Explore Daniele Buser's creative development projects: interactive 3D web experiences, WebGL experiments, and high-performance front-end...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f6f6` primary typography and `#ff4500` accents.
   - **Grounded Typographic Hierarchy**: Uses `neueHaasGrotesk` across display (`Projects '26`) and body copy, paired with `PP Neue Montreal Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×2484px` (`assets/desktop-journey.webp`, `3` keyframes up to `y=1513px` / doc `2413px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `16px` lateral canvas padding with `var(--spacing)` grid gap.
-- **Border Radius Scale**: `.25rem`, `18px`, `20px`, `28px`.
+- **Border Radius Scale**: `0.25rem`, `18px`, `20px`, `28px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: var(--spacing)`).
@@ -102,8 +102,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 208.8px`, `line-height: 177.48px`, `font-weight: 400`, `letter-spacing: -5.22px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48.8px`, `line-height: 46.36px`, `font-weight: 400`, `letter-spacing: -1.22px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--text-body-lg: 1.125rem`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `.caption` (`font-size: 10px`, `line-height: 1.5`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--text-body-lg: 1.125rem`; rule `)body` (`line-height: 1`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,11 +113,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.8,0,1,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-danielebuser-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-danielebuser-com` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-danielebuser-com` stylesheet.
+- **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
+- **Selector `<section.pt-16>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<section.pb-64>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `2413px`, deepest scrollY reached `1513px` across `3` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -172,15 +171,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.pointer-events-none> — `www-danielebuser-com`)**:
-   - Landmark `<header class="pointer-events-none top-0">` (`1440x69px`) hosting `Daniele Buser · Creative Developer` navigation (`PROJECTS · ABOUT · CONTACTS`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`, `data-disable-auto-track="1"`), and stylesheet rule `host { --color-rose-400:lab(64.4125% 63.0291 19.2068);--color-neutral-200:lab(9... }`.
+   - Landmark `<header class="pointer-events-none top-0">` (`1440x69px`) hosting `Daniele Buser · Creative Developer` navigation (`PROJECTS · ABOUT · CONTACTS`), DOM attributes (`data-project-card="true"`, `data-project-id="leonardo-berselli-por..."`, `data-nimg="fill"`, `data-project-card="true"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.pt-16> — `Projects '26`)**:
    - Landmark `<section class="pt-16 flex">` presenting display lead `Projects '26` and copy excerpt *"Creative Developer"* over `#0a0a0a` canvas and `#f6f6f6` ink.
 3. **Primary Showcase & Content Grid (<section.pb-64> — `Projects ' 26`)**:
-   - Landmark `<section class="pb-64 relative">` rendering section `Projects ' 26` with copy *"If you have a project in mind, feel free to reach out - I'd be gl"*, asset references (`NeueHaasGroteskDisplay_Bold-s.p.0...`, `NeueHaasGroteskDisplay_Light-s.p....`, `NeueHaasGroteskDisplay_Reg-s.p.2r...`, `0g5culx7t__ba.css`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="pb-64 relative">` rendering section `Projects ' 26` with copy *"If you have a project in mind, feel free to reach out - I'd be gl"*, asset references (`NeueHaasGroteskDisplay_Bold-s.p.0...`, `NeueHaasGroteskDisplay_Light-s.p....`, `NeueHaasGroteskDisplay_Reg-s.p.2r...`, `0g5culx7t__ba.css`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-background> — `SELECTED WORKS`)**:
-   - Landmark `<section class="bg-background text-foreground">` framing `SELECTED WORKS` and `Leonardo Berselli's Portfolio` (*"LinkedIn (opens in new tab)"*) with `#1e1e1e` surface cards, `#ff4500` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="bg-background text-foreground">` framing `SELECTED WORKS` and `Leonardo Berselli's Portfolio` (*"LinkedIn (opens in new tab)"*) with `#1e1e1e` surface cards, `#ff4500` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.pointer-events-none> — `https://www.danielebuser.com/`)**:
-   - Landmark `<footer class="pointer-events-none bottom-0">` anchoring `Daniele Buser · Creative Develop` footer links (`PROJECTS · ABOUT · CONTACTS`), copy *"(opens in new tab)"*, and `#1a1a1a` structural dividers.
+   - Landmark `<footer class="pointer-events-none bottom-0">` anchoring `Daniele Buser · Creative Develop` footer links (`PROJECTS · ABOUT · CONTACTS`), copy *"GitHub (opens in new tab)"*, and `#1a1a1a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Projects '26` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `56%`): Active landmark `Leonardo Berselli's Portfolio` · sticky/fixed elements: `3`
@@ -201,13 +200,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-danielebuser-com` (**Daniele Buser · Creative Developer** — `https://www.danielebuser.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`).
 - **Identity & Domain Context**: Explore Daniele Buser's creative development projects: interactive 3D web experiences, WebGL experiments, and high-performance front-end...
 - **Primary Substrate**: `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f6f6f6`, **Accent / Highlight**: `#ff4500`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f6f6` primary typography and `#ff4500` accents.
   - **Grounded Typographic Hierarchy**: Uses `neueHaasGrotesk` across display (`Projects '26`) and body copy, paired with `PP Neue Montreal Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-danielebuser-com` in your global stylesheet:
@@ -253,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: var(--spacing)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `16px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `.25rem`, `18px`, `20px`, `28px`
+- **Corner Radii**: `0.25rem`, `18px`, `20px`, `28px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `neueHaasGrotesk`
@@ -261,51 +260,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `PP Neue Montreal Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 208.8px`, `line-height: 177.48px`, `font-weight: 400`, `letter-spacing: -5.22px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 48.8px`, `line-height: 46.36px`, `font-weight: 400`, `letter-spacing: -1.22px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--text-body-lg: 1.125rem`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `.caption` (`font-size: 10px`, `line-height: 1.5`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--text-body-lg: 1.125rem`; rule `)body` (`line-height: 1`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-danielebuser-com` (`Daniele Buser · Creative Developer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.pointer-events-none> — `www-danielebuser-com`)**:
-   - DOM & Selectors: Landmark `<header class="pointer-events-none top-0">` (`1440x69px`) hosting `Daniele Buser · Creative Developer` navigation (`PROJECTS · ABOUT · CONTACTS`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`, `data-disable-auto-track="1"`), and stylesheet rule `host { --color-rose-400:lab(64.4125% 63.0291 19.2068);--color-neutral-200:lab(9... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.pointer-events-none> — `www-danielebuser-com`)` (`www-danielebuser-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.8,0,1,1)` transitions and links `PROJECTS · ABOUT · CONTACTS`.
+   - DOM & Selectors: Landmark `<header class="pointer-events-none top-0">` (`1440x69px`) hosting `Daniele Buser · Creative Developer` navigation (`PROJECTS · ABOUT · CONTACTS`), DOM attributes (`data-project-card="true"`, `data-project-id="leonardo-berselli-por..."`, `data-nimg="fill"`, `data-project-card="true"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.pointer-events-none> — www-danielebuser-com)** (`www-danielebuser-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.8,0,1,1)` transitions and links `PROJECTS · ABOUT · CONTACTS`.
 2. **Hero Stage & Focal Lead (<section.pt-16> — `Projects '26`)**:
    - DOM & Selectors: Landmark `<section class="pt-16 flex">` presenting display lead `Projects '26` and copy excerpt *"Creative Developer"* over `#0a0a0a` canvas and `#f6f6f6` ink.
    - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×2616px` mobile) sets `#0a0a0a` background with `#f6f6f6` headline `Projects '26`.
 3. **Primary Showcase & Content Grid (<section.pb-64> — `Projects ' 26`)**:
-   - DOM & Selectors: Landmark `<section class="pb-64 relative">` rendering section `Projects ' 26` with copy *"If you have a project in mind, feel free to reach out - I'd be gl"*, asset references (`NeueHaasGroteskDisplay_Bold-s.p.0...`, `NeueHaasGroteskDisplay_Light-s.p....`, `NeueHaasGroteskDisplay_Reg-s.p.2r...`, `0g5culx7t__ba.css`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.pb-64> — `Projects ' 26`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="pb-64 relative">` rendering section `Projects ' 26` with copy *"If you have a project in mind, feel free to reach out - I'd be gl"*, asset references (`NeueHaasGroteskDisplay_Bold-s.p.0...`, `NeueHaasGroteskDisplay_Light-s.p....`, `NeueHaasGroteskDisplay_Reg-s.p.2r...`, `0g5culx7t__ba.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.pb-64> — Projects ' 26)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.bg-background> — `SELECTED WORKS`)**:
-   - DOM & Selectors: Landmark `<section class="bg-background text-foreground">` framing `SELECTED WORKS` and `Leonardo Berselli's Portfolio` (*"LinkedIn (opens in new tab)"*) with `#1e1e1e` surface cards, `#ff4500` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.bg-background> — `SELECTED WORKS`)` uses `.25rem`, `18px`, `20px`, `28px` radii, `#ff4500` highlights, and assets (NeueHaasGroteskDisplay_Bold-s.p.0..., NeueHaasGroteskDisplay_Light-s.p...., NeueHaasGroteskDisplay_Reg-s.p.2r...).
+   - DOM & Selectors: Landmark `<section class="bg-background text-foreground">` framing `SELECTED WORKS` and `Leonardo Berselli's Portfolio` (*"LinkedIn (opens in new tab)"*) with `#1e1e1e` surface cards, `#ff4500` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-background> — SELECTED WORKS)** uses `0.25rem`, `18px`, `20px`, `28px` radii, `#ff4500` highlights, and assets (NeueHaasGroteskDisplay_Bold-s.p.0..., NeueHaasGroteskDisplay_Light-s.p...., NeueHaasGroteskDisplay_Reg-s.p.2r...).
 5. **Colophon & Global Directory Footer (<footer.pointer-events-none> — `https://www.danielebuser.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="pointer-events-none bottom-0">` anchoring `Daniele Buser · Creative Develop` footer links (`PROJECTS · ABOUT · CONTACTS`), copy *"(opens in new tab)"*, and `#1a1a1a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.pointer-events-none> — `https://www.danielebuser.com/`)` aligns to `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-precedence="next", data-sdkn="@vercel/analytics/next", data-sdkv="2.0.1").
+   - DOM & Selectors: Landmark `<footer class="pointer-events-none bottom-0">` anchoring `Daniele Buser · Creative Develop` footer links (`PROJECTS · ABOUT · CONTACTS`), copy *"GitHub (opens in new tab)"*, and `#1a1a1a` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.pointer-events-none> — https://www.danielebuser.com/)** aligns to `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-project-card="true", data-project-id="leonardo-berselli-por...", data-nimg="fill").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Creative Developer"*
 - Copy Excerpt 2: *"If you have a project in mind, feel free to reach out - I'd be glad to help bring..."*
 - Copy Excerpt 3: *"LinkedIn (opens in new tab)"*
-- Copy Excerpt 4: *"(opens in new tab)"*
+- Copy Excerpt 4: *"GitHub (opens in new tab)"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.8,0,1,1)`
 - **Extracted Stylesheet Rules (`www-danielebuser-com`)**:
-- `host { --color-rose-400:lab(64.4125% 63.0291 19.2068);--color-neutral-200:lab(9... }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-danielebuser-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-danielebuser-com` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-danielebuser-com` stylesheet.
+- **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
+- **Selector `<section.pt-16>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<section.pb-64>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `2413px` across 3 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Projects '26 (0%) -> Leonardo Berselli's Portfolio (56%) -> Say Hello. (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/projects/leonardo-berselli-portfolio` (detail, direct), `/about` (about, direct), `/projects/ignition-finance` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-danielebuser-com`)**: Orchestrate `<section.pt-16>` (`Projects '26`, `208.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-danielebuser-com`)**: Implement `native` progression up to `2413px` across `3` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-danielebuser-com`)**: Projects '26 (0%) -> Leonardo Berselli's Portfolio (56%) -> Say Hello. (100%).
+- **Hover & State Micro-Physics (`www-danielebuser-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.pt-16>` and `<section.pb-64>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-danielebuser-com`)**: Scaffold internal routes `/projects/leonardo-berselli-portfolio` (detail, direct), `/about` (about, direct), `/projects/ignition-finance` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-danielebuser-com`.

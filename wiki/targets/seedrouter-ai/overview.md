@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: seedrouter-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://seedrouter.ai"
 final_url: "https://seedrouter.ai/"
 status: analyzed

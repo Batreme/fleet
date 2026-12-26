@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: jld2nd-dev"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "jld2nd-dev"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **JLD'2nd – Designer & Developer** (`https://jld2nd.dev`). I believe web design should be as expressive as the ideas behind it. Driven by curiosity, I explore new possibilities at the intersection...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas, `#ffffff` ink, `#f6c53a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f6c53a` accents.
@@ -63,7 +63,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 | **Primary Typography Ink** | `#ffffff` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#263238` | `var(--base-bg-dark)` in `:root` |
 | **Interactive Accent / Highlight** | `#f6c53a` | `.dock-btn { color: #f6c53a }` |
-| **Secondary / Muted Copy** | `#11b76b` | `var(--base-text-success)` in `:root` |
+| **Secondary / Muted Copy** | `#9e9e9e` | `var(--cm-muted)` in `:root` |
 | **Structural Hairline Border** | `#dddedf` | `var(--base-border-color)` in `:root` |
 | **Variable Token (`--color-lime`)** | `#ceff00` | `var(--color-lime)` in `:root` |
 
@@ -97,9 +97,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--fs-display-2xl: clamp(3.75rem, 3.5536rem + .9821vw, 5.125rem)`, `--fs-display-xl: clamp(3.5rem, calc(3.4rem + .5vw), 4rem)`, `--fs-display-lg: clamp(3.125rem, 2.9018rem + 1.1161vw, 4.6875rem)`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 70.9998px`, `line-height: 70.9998px`, `font-weight: 600`, `letter-spacing: 5px`).
-- **Body Copy**: live computed `body` (`font-size: 16.9995px`, `line-height: 25.4993px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 71.0px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--fs-display-2xl: clamp(3.75rem, 3.5536rem + .9821vw, 5.125rem)`, `--fs-display-xl: clamp(3.5rem, calc(3.4rem + .5vw), 4rem)`, `--fs-display-lg: clamp(3.125rem, 2.9018rem + 1.1161vw, 4.6875rem)`.
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 70.9998px`, `line-height: 70.9998px`, `font-weight: 600`, `letter-spacing: 5px`); rule `)h2` (`font-size: 2.1em`, `line-height: 1.4`).
+- **Body Copy**: live computed `body` (`font-size: 16.9995px`, `line-height: 25.4993px`, `font-weight: 400`); rule `)body` (`font-size: 15px`, `line-height: 1.7`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16.9995px`, `line-height: 25.4993px`, `font-weight: 400`); CSS variables `--fs-text-sm: .875rem`, `--fs-text-xs: .75rem`.
 
 ---
@@ -110,9 +110,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.65,0,.35,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer base`**: `transition: all .2s` extracted from `jld2nd-dev` stylesheet.
 - **Selector `.popup .popup-backdrop`**: `transition: all 1s ease-in-out` extracted from `jld2nd-dev` stylesheet.
 - **Selector `body`**: `transition: var(--base-transition)` extracted from `jld2nd-dev` stylesheet.
+- **Selector `input:not([type=submit])`**: `transition: var(--base-transition)` extracted from `jld2nd-dev` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<header.sticky>` and `<section.p-relative>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.section>` and `<section.p-relative>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -172,9 +172,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 2. **Hero Stage & Focal Lead (<section.section> — `T u r n i n g P i x e l s i n t o `)**:
    - Landmark `<section class="section grid-container">` presenting display lead `T u r n i n g P i x e l s i n t o M e m o r a b l...` and copy excerpt *"E x p e r i e n c e s ."* over `#121212` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.p-relative> — `T h e C r e a t o r B e h i n d t `)**:
-   - Landmark `<section class="section p-relative">` rendering section `T h e C r e a t o r B e h i n d t h e C o d e a n...` with copy *"t h o u g h t f u l"*, asset references (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:auto;line-height:1.15 }`.
+   - Landmark `<section class="section p-relative">` rendering section `T h e C r e a t o r B e h i n d t h e C o d e a n...` with copy *"t h o u g h t f u l"*, asset references (`site.webmanifest`, `MozillaHeadline-VariableFont_wdth...`, `ContactModal.ZSGGRTqp.css`, `index.Cz0XGOXR.css`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:auto;line-height:1.15 }`.
 4. **Interactive Detail & Feature Matrix (<section.h-150> — `I t a l l s t a r t s w i t h t h `)**:
-   - Landmark `<section class="section p-relative">` framing `I t a l l s t a r t s w i t h t h e p i x e l s .` and `T h i s i s w h e r e i d e a s t a k e s h a p e .` (*"s t r u c t u r e ,"*) with `#263238` surface cards, `#f6c53a` accents, and `section { display:block }`.
+   - Landmark `<section class="section p-relative">` framing `I t a l l s t a r t s w i t h t h e p i x e l s .` and `T h i s i s w h e r e i d e a s t a k e s h a p e .` (*"s t r u c t u r e ,"*) with `#263238` surface cards, `#f6c53a` accents, and `img { border-style:none }`.
 5. **Colophon & Global Directory Footer (<footer.home-footer> — `https://jld2nd.dev`)**:
    - Landmark `<footer class="home-footer">` anchoring `JLD'2nd – Designer & Developer` footer links (`Overview · Index · Archive · About · Contact`), copy *"i n t e r a c t i o n ,"*, and `#dddedf` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -238,7 +238,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#263238` — grounded in `var(--base-bg-dark)` in `:root`
 - **Interactive Accent / Highlight**: `#f6c53a` — grounded in `.dock-btn { color: #f6c53a }`
-- **Secondary / Muted Copy**: `#11b76b` — grounded in `var(--base-text-success)` in `:root`
+- **Secondary / Muted Copy**: `#9e9e9e` — grounded in `var(--cm-muted)` in `:root`
 - **Structural Hairline Border**: `#dddedf` — grounded in `var(--base-border-color)` in `:root`
 - **Variable Token (`--color-lime`)**: `#ceff00` — grounded in `var(--color-lime)` in `:root`
 
@@ -256,28 +256,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Minecraft`
 - **Body Font Stack**: `Mozilla Headline`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: CSS variables `--fs-display-2xl: clamp(3.75rem, 3.5536rem + .9821vw, 5.125rem)`, `--fs-display-xl: clamp(3.5rem, calc(3.4rem + .5vw), 4rem)`, `--fs-display-lg: clamp(3.125rem, 2.9018rem + 1.1161vw, 4.6875rem)`
-- **H2 Section Rule**: live computed `h2` (`font-size: 70.9998px`, `line-height: 70.9998px`, `font-weight: 600`, `letter-spacing: 5px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16.9995px`, `line-height: 25.4993px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 71.0px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--fs-display-2xl: clamp(3.75rem, 3.5536rem + .9821vw, 5.125rem)`, `--fs-display-xl: clamp(3.5rem, calc(3.4rem + .5vw), 4rem)`, `--fs-display-lg: clamp(3.125rem, 2.9018rem + 1.1161vw, 4.6875rem)`
+- **H2 Section Rule**: live computed `h2` (`font-size: 70.9998px`, `line-height: 70.9998px`, `font-weight: 600`, `letter-spacing: 5px`); rule `)h2` (`font-size: 2.1em`, `line-height: 1.4`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16.9995px`, `line-height: 25.4993px`, `font-weight: 400`); rule `)body` (`font-size: 15px`, `line-height: 1.7`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16.9995px`, `line-height: 25.4993px`, `font-weight: 400`); CSS variables `--fs-text-sm: .875rem`, `--fs-text-xs: .75rem`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `jld2nd-dev` (`JLD'2nd – Designer & Developer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.sticky> — `jld2nd-dev`)**:
    - DOM & Selectors: Landmark `<header class="sticky">` (`1440x0px`) hosting `JLD'2nd – Designer & Developer` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-no-grid`, `data-section="hero"`, `data-section="about"`, `data-section="pixels"`), and stylesheet rule `main-content:focus { outline:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.sticky> — `jld2nd-dev`)` (`jld2nd-dev`) adapts across `@media (width<=767px)`, `@media (width<=991px)`, `@media (width>=1440px)`, `@media (width>=1920px)` with `cubic-bezier(.65,0,.35,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.sticky> — jld2nd-dev)** (`jld2nd-dev`) adapts across `@media (width<=767px)`, `@media (width<=991px)`, `@media (width>=1440px)`, `@media (width>=1920px)` with `cubic-bezier(.65,0,.35,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.section> — `T u r n i n g P i x e l s i n t o `)**:
    - DOM & Selectors: Landmark `<section class="section grid-container">` presenting display lead `T u r n i n g P i x e l s i n t o M e m o r a b l...` and copy excerpt *"E x p e r i e n c e s ."* over `#121212` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#121212` background with `#ffffff` headline `T u r n i n g P i x e l s i n t o M e m o r a b l...`.
 3. **Primary Showcase & Content Grid (<section.p-relative> — `T h e C r e a t o r B e h i n d t `)**:
-   - DOM & Selectors: Landmark `<section class="section p-relative">` rendering section `T h e C r e a t o r B e h i n d t h e C o d e a n...` with copy *"t h o u g h t f u l"*, asset references (`favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:auto;line-height:1.15 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.p-relative> — `T h e C r e a t o r B e h i n d t `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section p-relative">` rendering section `T h e C r e a t o r B e h i n d t h e C o d e a n...` with copy *"t h o u g h t f u l"*, asset references (`site.webmanifest`, `MozillaHeadline-VariableFont_wdth...`, `ContactModal.ZSGGRTqp.css`, `index.Cz0XGOXR.css`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:auto;line-height:1.15 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.p-relative> — T h e C r e a t o r B e h i n d t )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.h-150> — `I t a l l s t a r t s w i t h t h `)**:
-   - DOM & Selectors: Landmark `<section class="section p-relative">` framing `I t a l l s t a r t s w i t h t h e p i x e l s .` and `T h i s i s w h e r e i d e a s t a k e s h a p e .` (*"s t r u c t u r e ,"*) with `#263238` surface cards, `#f6c53a` accents, and `section { display:block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.h-150> — `I t a l l s t a r t s w i t h t h `)` uses `4px` radii, `#f6c53a` highlights, and assets (favicon.ico, favicon-32x32.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="section p-relative">` framing `I t a l l s t a r t s w i t h t h e p i x e l s .` and `T h i s i s w h e r e i d e a s t a k e s h a p e .` (*"s t r u c t u r e ,"*) with `#263238` surface cards, `#f6c53a` accents, and `img { border-style:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.h-150> — I t a l l s t a r t s w i t h t h )** uses `4px` radii, `#f6c53a` highlights, and assets (site.webmanifest, MozillaHeadline-VariableFont_wdth..., ContactModal.ZSGGRTqp.css).
 5. **Colophon & Global Directory Footer (<footer.home-footer> — `https://jld2nd.dev`)**:
    - DOM & Selectors: Landmark `<footer class="home-footer">` anchoring `JLD'2nd – Designer & Developer` footer links (`Overview · Index · Archive · About · Contact`), copy *"i n t e r a c t i o n ,"*, and `#dddedf` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.home-footer> — `https://jld2nd.dev`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `30px` lateral canvas padding with `10px` grid gap and attributes (data-no-grid, data-section="hero", data-section="about").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.home-footer> — https://jld2nd.dev)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `30px` lateral canvas padding with `10px` grid gap and attributes (data-no-grid, data-section="hero", data-section="about").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"E x p e r i e n c e s ."*
@@ -290,19 +290,21 @@ Scaffold `jld2nd-dev` (`JLD'2nd – Designer & Developer`) with these exact stru
 - **Extracted Stylesheet Rules (`jld2nd-dev`)**:
 - `main-content:focus { outline:none }`
 - `html { -webkit-text-size-adjust:100%;text-size-adjust:auto;line-height:1.15 }`
-- `section { display:block }`
 - `img { border-style:none }`
-- `input { margin:0;font-family:sans-serif;font-size:100%;line-height:1.15;overflow... }`
+- `button { text-transform:none }`
+- `canvas { display:inline-block }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer base`**: `transition: all .2s` extracted from `jld2nd-dev` stylesheet.
 - **Selector `.popup .popup-backdrop`**: `transition: all 1s ease-in-out` extracted from `jld2nd-dev` stylesheet.
 - **Selector `body`**: `transition: var(--base-transition)` extracted from `jld2nd-dev` stylesheet.
+- **Selector `input:not([type=submit])`**: `transition: var(--base-transition)` extracted from `jld2nd-dev` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<header.sticky>` and `<section.p-relative>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.section>` and `<section.p-relative>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `24450px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Turning Pixels into Memorab... (0%) -> The Creator Behind the Code... (4%) -> This is where ideas take sh... (18%) -> Concept (29%) -> From this strand, everythin... (40%) -> More than just function. (51%) -> Creator (58%) -> Form follows function, but... (61%).
-- **Multi-Page Routes**: Scaffold internal routes `/projects` (listing, MPA), `/game` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`jld2nd-dev`)**: Orchestrate `<section.section>` (`T u r n i n g P i x e l s i n t o...`, `71.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`jld2nd-dev`)**: Implement `native` progression up to `24450px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`jld2nd-dev`)**: Turning Pixels into Memorab... (0%) -> The Creator Behind the Code... (4%) -> This is where ideas take sh... (18%) -> Concept (29%) -> From this strand, everythin... (40%) -> More than just function. (51%) -> Creator (58%) -> Form follows function, but... (61%).
+- **Hover & State Micro-Physics (`jld2nd-dev`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.p-relative>` with `cubic-bezier(.65,0,.35,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`jld2nd-dev`)**: Scaffold internal routes `/projects` (listing, MPA), `/game` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `jld2nd-dev`.

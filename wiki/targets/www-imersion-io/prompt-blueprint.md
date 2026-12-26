@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-imersion-io"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-imersion-io"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas, `#ffffff` ink, `#007bff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#111111` canvas, `#ffffff` ink, `#007bff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-imersion-io
@@ -30,8 +30,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Imersion — Get Immersed in the World's Most Beautiful Places** (`https://www.imersion.io`). Get immersed in the most beautiful places on Earth — breathtaking landscapes, hidden hotels and surreal restaurants, each with its own st...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas, `#ffffff` ink, `#007bff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#111111` canvas, `#ffffff` ink, `#007bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#111111` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#007bff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Geist Mono` for display copy (`GETIMMERSED`) with `Source Code Pro` and `Geist Mono`.
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6364px` / doc `7269px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1140px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `86.3906px` lateral canvas padding with `24px` grid gap.
-- **Border Radius Scale**: `0px 0px 6px 6px`, `.25rem`, `.2rem`, `.3rem`.
+- **Border Radius Scale**: `0.25rem`, `0.2rem`, `0.3rem`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1140px`, `gap: 24px`).
@@ -64,7 +64,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 | **Elevated Surface / Card Substrate** | `#0a0a0d` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#007bff` | `var(--primary)` in `:root` |
 | **Secondary / Muted Copy** | `#999999` | live computed `footer` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#0f0f0f` | `hr { border-top: #0f0f0f }` |
+| **Structural Hairline Border** | `#95999c` | `.table-dark thead th { border-color: #95999c }` |
 | **Variable Token (`--indigo`)** | `#6610f2` | `var(--indigo)` in `:root` |
 | **Variable Token (`--purple`)** | `#6f42c1` | `var(--purple)` in `:root` |
 | **Variable Token (`--pink`)** | `#e83e8c` | `var(--pink)` in `:root` |
@@ -107,10 +107,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 100.8px`, `line-height: 92.736px`, `font-weight: 500`, `letter-spacing: -3.528px`); rule `,h1` (`font-size: 2.5rem`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 76.8px`, `line-height: 78.336px`, `font-weight: 500`, `letter-spacing: -2.304px`); rule `,h2` (`font-size: 2rem`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `,small` (`font-size: 80%`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 100.8px`, `line-height: 92.736px`, `font-weight: 500`, `letter-spacing: -3.528px`); rule `h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 76.8px`, `line-height: 78.336px`, `font-weight: 500`, `letter-spacing: -2.304px`); rule `h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -120,9 +120,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.7,0,.3,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.form-control`**: `transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out` extracted from `www-imersion-io` stylesheet.
-- **Selector `screen and (prefers-reduced-motio...`**: `transition: none` extracted from `www-imersion-io` stylesheet.
-- **Selector `.btn`**: `transition: color .15s ease-in-out,background-color .15s ease-in-out,borde...` extracted from `www-imersion-io` stylesheet.
+- **Selector `.fade`**: `transition: opacity .15s linear` extracted from `www-imersion-io` stylesheet.
+- **Selector `.collapsing`**: `transition: height .35s ease` extracted from `www-imersion-io` stylesheet.
+- **Selector `.progress-bar`**: `transition: width .6s ease` extracted from `www-imersion-io` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.hh>` and `<section.recent>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -178,15 +178,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.hh> — `www-imersion-io`)**:
-   - Landmark `<header class="hh">` (`1440x80px`) hosting `Imersion — Get Immersed in the World` navigation (`Contact Contact`), DOM attributes (`data-n-head="%7B%22lang%22:%7B%22s..."`, `data-n-head="ssr"`, `data-n-head="ssr"`, `data-n-head="ssr"`), and stylesheet rule `before { box-sizing:border-box }`.
+   - Landmark `<header class="hh">` (`1440x80px`) hosting `Imersion — Get Immersed in the World` navigation (`Contact Contact`), DOM attributes (`data-n-head="%7B%22lang%22:%7B%22s..."`, `data-v-4bf1bef3`, `data-cursor="start"`, `data-typed`), and stylesheet rule `html { font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-w... }`.
 2. **Hero Stage & Focal Lead (<section.wow> — `GETIMMERSED`)**:
    - Landmark `<section class="wow">` presenting display lead `GETIMMERSED` and copy excerpt *"…in breathtaking landscapes, hidden hotels and surreal restaurant"* over `#111111` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.recent> — `…in breathtaking landscapes, hidde`)**:
-   - Landmark `<section class="recent">` rendering section `…in breathtaking landscapes, hidden hotels and s` with copy *"Need a crew of AI agents?"*, asset references (`favicon.ico`, `hero-poster.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `html { font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-w... }`.
+   - Landmark `<section class="recent">` rendering section `…in breathtaking landscapes, hidden hotels and s` with copy *"Need a crew of AI agents?"*, asset references (`hero-poster.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`, `cdnjs.cloudflare.com`), and grid rule `address { margin-bottom:1rem;font-style:normal;line-height:inherit }`.
 4. **Interactive Detail & Feature Matrix (<section.about> — `Need a crew of AI agents?`)**:
-   - Landmark `<section class="about">` framing `Need a crew of AI agents?` and `G E T I M M E R S E D` (*"G E T I M M E R S E D"*) with `#0a0a0d` surface cards, `#007bff` accents, and `section { display:block }`.
+   - Landmark `<section class="about">` framing `Need a crew of AI agents?` and `G E T I M M E R S E D` (*"G E T I M M E R S E D"*) with `#0a0a0d` surface cards, `#007bff` accents, and `blockquote { margin:0 0 1rem }`.
 5. **Colophon & Global Directory Footer (<footer.hf> — `https://www.imersion.io`)**:
-   - Landmark `<footer class="hf">` anchoring `Imersion — Get Immersed in the W` footer links (`Contact Contact`), copy *"Nusa Penida, Klungkung, Indonesia"*, and `#0f0f0f` structural dividers.
+   - Landmark `<footer class="hf">` anchoring `Imersion — Get Immersed in the W` footer links (`Contact Contact`), copy *"Nusa Penida, Klungkung, Indonesia"*, and `#95999c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `GETIMMERSED` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `13%`): Active landmark `Section @ 13%` · sticky/fixed elements: `1`
@@ -212,7 +212,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-imersion-io` (**Imersion — Get Immersed in the World's Most Beautiful Places** — `https://www.imersion.io`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas, `#ffffff` ink, `#007bff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#111111` canvas, `#ffffff` ink, `#007bff` accent).
 - **Identity & Domain Context**: Get immersed in the most beautiful places on Earth — breathtaking landscapes, hidden hotels and surreal restaurants, each with its own st...
 - **Primary Substrate**: `#111111` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#007bff`.
 - **Site-Specific Differentiators**:
@@ -250,7 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Elevated Surface / Card Substrate**: `#0a0a0d` — grounded in live computed `a` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#007bff` — grounded in `var(--primary)` in `:root`
 - **Secondary / Muted Copy**: `#999999` — grounded in live computed `footer` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#0f0f0f` — grounded in `hr { border-top: #0f0f0f }`
+- **Structural Hairline Border**: `#95999c` — grounded in `.table-dark thead th { border-color: #95999c }`
 - **Variable Token (`--indigo`)**: `#6610f2` — grounded in `var(--indigo)` in `:root`
 - **Variable Token (`--purple`)**: `#6f42c1` — grounded in `var(--purple)` in `:root`
 - **Variable Token (`--pink`)**: `#e83e8c` — grounded in `var(--pink)` in `:root`
@@ -271,34 +271,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1140px`, `gap: 24px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `86.3906px` horizontal padding
 - **Media Queries**: `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)`, `@media (min-width:1200px)`
-- **Corner Radii**: `0px 0px 6px 6px`, `.25rem`, `.2rem`, `.3rem`
+- **Corner Radii**: `0.25rem`, `0.2rem`, `0.3rem`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist Mono`
 - **Body Font Stack**: `Source Code Pro`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 100.8px`, `line-height: 92.736px`, `font-weight: 500`, `letter-spacing: -3.528px`); rule `,h1` (`font-size: 2.5rem`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 76.8px`, `line-height: 78.336px`, `font-weight: 500`, `letter-spacing: -2.304px`); rule `,h2` (`font-size: 2rem`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `,small` (`font-size: 80%`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 100.8px`, `line-height: 92.736px`, `font-weight: 500`, `letter-spacing: -3.528px`); rule `h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 76.8px`, `line-height: 78.336px`, `font-weight: 500`, `letter-spacing: -2.304px`); rule `h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-imersion-io` (`Imersion — Get Immersed in the World's Most Beautiful Places`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hh> — `www-imersion-io`)**:
-   - DOM & Selectors: Landmark `<header class="hh">` (`1440x80px`) hosting `Imersion — Get Immersed in the World` navigation (`Contact Contact`), DOM attributes (`data-n-head="%7B%22lang%22:%7B%22s..."`, `data-n-head="ssr"`, `data-n-head="ssr"`, `data-n-head="ssr"`), and stylesheet rule `before { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hh> — `www-imersion-io`)` (`www-imersion-io`) adapts across `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)`, `@media (min-width:1200px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.7,0,.3,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Contact Contact`.
+   - DOM & Selectors: Landmark `<header class="hh">` (`1440x80px`) hosting `Imersion — Get Immersed in the World` navigation (`Contact Contact`), DOM attributes (`data-n-head="%7B%22lang%22:%7B%22s..."`, `data-v-4bf1bef3`, `data-cursor="start"`, `data-typed`), and stylesheet rule `html { font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-w... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hh> — www-imersion-io)** (`www-imersion-io`) adapts across `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)`, `@media (min-width:1200px)` with `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.7,0,.3,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Contact Contact`.
 2. **Hero Stage & Focal Lead (<section.wow> — `GETIMMERSED`)**:
    - DOM & Selectors: Landmark `<section class="wow">` presenting display lead `GETIMMERSED` and copy excerpt *"…in breathtaking landscapes, hidden hotels and surreal restaurant"* over `#111111` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#111111` background with `#ffffff` headline `GETIMMERSED`.
 3. **Primary Showcase & Content Grid (<section.recent> — `…in breathtaking landscapes, hidde`)**:
-   - DOM & Selectors: Landmark `<section class="recent">` rendering section `…in breathtaking landscapes, hidden hotels and s` with copy *"Need a crew of AI agents?"*, asset references (`favicon.ico`, `hero-poster.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `html { font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-w... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.recent> — `…in breathtaking landscapes, hidde`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1140px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `86.3906px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="recent">` rendering section `…in breathtaking landscapes, hidden hotels and s` with copy *"Need a crew of AI agents?"*, asset references (`hero-poster.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`, `cdnjs.cloudflare.com`), and grid rule `address { margin-bottom:1rem;font-style:normal;line-height:inherit }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.recent> — …in breathtaking landscapes, hidde)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1140px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `86.3906px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.about> — `Need a crew of AI agents?`)**:
-   - DOM & Selectors: Landmark `<section class="about">` framing `Need a crew of AI agents?` and `G E T I M M E R S E D` (*"G E T I M M E R S E D"*) with `#0a0a0d` surface cards, `#007bff` accents, and `section { display:block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.about> — `Need a crew of AI agents?`)` uses `0px 0px 6px 6px`, `.25rem`, `.2rem`, `.3rem` radii, `#007bff` highlights, and assets (favicon.ico, hero-poster.jpg, fonts.googleapis.com).
+   - DOM & Selectors: Landmark `<section class="about">` framing `Need a crew of AI agents?` and `G E T I M M E R S E D` (*"G E T I M M E R S E D"*) with `#0a0a0d` surface cards, `#007bff` accents, and `blockquote { margin:0 0 1rem }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.about> — Need a crew of AI agents?)** uses `0.25rem`, `0.2rem`, `0.3rem`, `50%` radii, `#007bff` highlights, and assets (hero-poster.jpg, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.hf> — `https://www.imersion.io`)**:
-   - DOM & Selectors: Landmark `<footer class="hf">` anchoring `Imersion — Get Immersed in the W` footer links (`Contact Contact`), copy *"Nusa Penida, Klungkung, Indonesia"*, and `#0f0f0f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.hf> — `https://www.imersion.io`)` aligns to `1140px` (non-`@media` desktop container stylesheet rule) with `86.3906px` lateral canvas padding with `24px` grid gap and attributes (data-n-head="%7B%22lang%22:%7B%22s...", data-n-head="ssr", data-n-head="ssr").
+   - DOM & Selectors: Landmark `<footer class="hf">` anchoring `Imersion — Get Immersed in the W` footer links (`Contact Contact`), copy *"Nusa Penida, Klungkung, Indonesia"*, and `#95999c` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.hf> — https://www.imersion.io)** aligns to `1140px` (non-`@media` desktop container stylesheet rule) with `86.3906px` lateral canvas padding with `24px` grid gap and attributes (data-n-head="%7B%22lang%22:%7B%22s...", data-v-4bf1bef3, data-cursor="start").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"…in breathtaking landscapes, hidden hotels and surreal restaurants — the most beau..."*
@@ -309,21 +309,23 @@ Scaffold `www-imersion-io` (`Imersion — Get Immersed in the World's Most Beaut
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.7,0,.3,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`www-imersion-io`)**:
-- `before { box-sizing:border-box }`
 - `html { font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-w... }`
-- `section { display:block }`
-- `focus { outline:0!important }`
 - `address { margin-bottom:1rem;font-style:normal;line-height:inherit }`
+- `blockquote { margin:0 0 1rem }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `.form-control`**: `transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out` extracted from `www-imersion-io` stylesheet.
-- **Selector `screen and (prefers-reduced-motio...`**: `transition: none` extracted from `www-imersion-io` stylesheet.
-- **Selector `.btn`**: `transition: color .15s ease-in-out,background-color .15s ease-in-out,borde...` extracted from `www-imersion-io` stylesheet.
+- **Selector `.fade`**: `transition: opacity .15s linear` extracted from `www-imersion-io` stylesheet.
+- **Selector `.collapsing`**: `transition: height .35s ease` extracted from `www-imersion-io` stylesheet.
+- **Selector `.progress-bar`**: `transition: width .6s ease` extracted from `www-imersion-io` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.hh>` and `<section.recent>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7269px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: GETIMMERSED (0%) -> Section @ 13% (13%) -> An immersive experience thr... (27%) -> RECENTLY ADDED (40%) -> LOCATION SCOUT (67%) -> QUALITY CHECKER (80%) -> Section @ 93% (93%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/places/346` (detail, direct), `/places/342` (detail, direct), `/places/16` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-imersion-io`)**: Orchestrate `<section.wow>` (`GETIMMERSED`, `100.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-imersion-io`)**: Implement `native` progression up to `7269px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-imersion-io`)**: GETIMMERSED (0%) -> Section @ 13% (13%) -> An immersive experience thr... (27%) -> RECENTLY ADDED (40%) -> LOCATION SCOUT (67%) -> QUALITY CHECKER (80%) -> Section @ 93% (93%) -> Footer (100%).
+- **Hover & State Micro-Physics (`www-imersion-io`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.wow>` and `<section.recent>` with `cubic-bezier(.2,.8,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-imersion-io`)**: Scaffold internal routes `/places/346` (detail, direct), `/places/342` (detail, direct), `/places/16` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-imersion-io`.

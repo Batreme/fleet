@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-dontlookup-app"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-dontlookup-app` (**Don't Look Up — a game about keeping everyone looking down**)
 - **Production URL**: [https://www.dontlookup.app/](https://www.dontlookup.app/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3ef` / `#ffffff`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3ef` / `#c0342a`)
 - **Summary**: You are very rich, very tall, and standing on quite a lot of people. Keep them distracted and they keep paying. Let them look up, and the...
 - **Total Clean CSS Variables Extracted**: `24` (curated live-grounded set below)
 
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Nunito`
 - **Body Font Stack**: `Nunito`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `11px`, `15px`, `13px`, `10px`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `11px`, `15px`, `13px`, `10px`
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body: 'Nunito', ui-rounded, "SF Pro Rounded", system-ui, sans-serif`
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 11px`, `line-height: 16.5px`, `font-weight: 600`, `letter-spacing: 0.11px`)
@@ -37,10 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#f4f3ef` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#14140f` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#8a5d02` | `#hud.is-warn .mtxt { color: #8a5d02 }` |
+| **Interactive Accent / Highlight** | `#c0342a` | `var(--red)` in `:root` |
+| **Secondary / Muted Copy** | `#62625d` | contrast-calibrated secondary step of live computed `body` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e0dfdb` | `.mitem { border-top: #e0dfdb }` |
-| **Variable Token (`--red`)** | `#c0342a` | `var(--red)` in `:root` |
 | **Variable Token (`--convert`)** | `#9abeef` | `var(--convert)` in `:root` |
 | **Variable Token (`--follow`)** | `#2b5a9b` | `var(--follow)` in `:root` |
 | **Variable Token (`--y1`)** | `#f8e08a` | `var(--y1)` in `:root` |
@@ -77,8 +76,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<div.is-asking> — `Don't Look Up — a game about keepi`)**:
    - Landmark `<div class="is-asking">` presenting display lead `Don't Look Up — a game about keeping everyone lo` and copy excerpt *"We count runs, not people. Anonymously, through Google Analytics,"* over `#f4f3ef` canvas and `#14140f` ink.
 3. **Primary Showcase & Content Grid (<div.is-teaching> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<div class="is-teaching">` rendering section `Featured Work & Interactive Showcase` with copy *"Keep your eye on the ball, not on the fees."*, asset references (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`), and grid rule `stage canvas { display: block; touch-action: none; }`.
+   - Landmark `<div class="is-teaching">` rendering section `Featured Work & Interactive Showcase` with copy *"Keep your eye on the ball, not on the fees."*, asset references (`icon-192.png`, `icon_ball.png`, `ball.jpg`, `icon_cat.png`), and grid rule `bubbles { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }`.
 4. **Interactive Detail & Feature Matrix (<div.mcell> — `Technical Architecture & Narrative`)**:
-   - Landmark `<div class="mcell">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Raise the fee Use +. This crowd will carry about 30%. Anything yo"*) with `#ffffff` surface cards, `#ffffff` accents, and `bubbles { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }`.
+   - Landmark `<div class="mcell">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Raise the fee Use +. This crowd will carry about 30%. Anything yo"*) with `#ffffff` surface cards, `#c0342a` accents, and `.btail-fill { fill: fff; }`.
 5. **Colophon & Global Directory Footer (<footer.lbl> — `https://www.dontlookup.app/`)**:
    - Landmark `<footer class="lbl">` anchoring `Don't Look Up — a game about kee` footer links (`here`), copy *"Plant a distraction"*, and `#e0dfdb` structural dividers.

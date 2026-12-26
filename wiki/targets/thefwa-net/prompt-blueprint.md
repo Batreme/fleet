@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thefwa-net"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "thefwa-net"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 5
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffcc00` ink, `#ff9900` accent)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffcc00`)"
 ---
 
 # UI Design System & Master Generation Blueprint: thefwa-net
@@ -30,10 +30,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **FWA Wire — winners' newswire** (`https://thefwa.net/`). News from FWA winners — hires, launches, talks and work in progress. One post per person per day, newest first. No algorithm, no ranking.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffcc00` ink, `#ff9900` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffcc00`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffcc00` primary typography and `#ff9900` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffcc00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Silkscreen` for display copy (`FWA // CANON_STATUS: VERIFIED`) with `Verdana`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `8px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -60,9 +60,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#ffcc00` | live computed `h2` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0c0c0c` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff9900` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffcc00` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#7e7e7e` | live computed `a` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#303030` | `var(--line)` in `:root` |
 | **Variable Token (`--inset`)** | `#151515` | `var(--inset)` in `:root` |
@@ -70,6 +70,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | **Variable Token (`--body`)** | `#b4b4b4` | `var(--body)` in `:root` |
 | **Variable Token (`--bright`)** | `#e6e6e6` | `var(--bright)` in `:root` |
 | **Variable Token (`--yellow-dk`)** | `#8a6e00` | `var(--yellow-dk)` in `:root` |
+| **Variable Token (`--amber`)** | `#ff9900` | `var(--amber)` in `:root` |
 | **Variable Token (`--green`)** | `#9acd00` | `var(--green)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -89,7 +90,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | `--green` | `#9ACD00` | Color / Atmospheric Token |
 | `--logo-knockout` | `var(--inset)` | Design System Custom Token |
 | `--thefwa-net-bg` | `#000000` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--thefwa-net-ink` | `#ffcc00` | Primary Typography Ink (computed-derived) |
+| `--thefwa-net-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
 | `--thefwa-net-surface` | `#0c0c0c` | Surface Substrate (computed-derived) |
 
 ---
@@ -102,7 +103,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `11px`, `14px`, `12px`, `11.5px`, `8px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 11px`, `line-height: 16.5px`, `font-weight: 700`, `letter-spacing: 2.42px`); rule `h2` (`font-size: 11px`, `letter-spacing: .22em`, `font-weight: 700`).
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); rule `body` (`font-size: 12px`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); rule `.meta` (`font-size: 8px`, `letter-spacing: .06em`).
@@ -139,7 +140,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.panel> (w=1440px)                             | │
 │ | H1: FWA // CANON_STATUS: VERIFIED                                  | │
-│ | Substrate: #000000 | Ink: #ffcc00 | Accent: #ff9900                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #ffcc00                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.filters>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,11 +177,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 1. **Brand Header & Navigation Bar (<nav.pager> — `thefwa-net`)**:
    - Landmark `<nav class="pager">` (`598x45px`) hosting `FWA Wire — winners' newswire` navigation (`older →`), DOM attributes (`data-id="90"`, `data-view="image"`, `data-seen="p90:image"`, `data-src="/media/posts/mwtbqeue..."`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.panel> — `FWA // CANON_STATUS: VERIFIED`)**:
-   - Landmark `<section class="panel">` presenting display lead `FWA // CANON_STATUS: VERIFIED` and copy excerpt *"CREDITSDaiki Fujita"* over `#000000` canvas and `#ffcc00` ink.
+   - Landmark `<section class="panel">` presenting display lead `FWA // CANON_STATUS: VERIFIED` and copy excerpt *"CREDITSDaiki Fujita"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.filters> — `A DAY — Seasons of Youth`)**:
-   - Landmark `<section class="panel filters">` rendering section `A DAY — Seasons of Youth` with copy *"Posted by FWA winners >>> one post per person per day >>> newest "*, asset references (`favicon.ico`, `icon.svg`, `apple-touch-icon.png`, `manifest.webmanifest`), and grid rule `.px { font-family:'Silkscreen',monospace;font-weight:400;letter-spacing:.02em }`.
+   - Landmark `<section class="panel filters">` rendering section `A DAY — Seasons of Youth` with copy *"Posted by FWA winners >>> one post per person per day >>> newest "*, asset references (`icon.svg`, `manifest.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.px { font-family:'Silkscreen',monospace;font-weight:400;letter-spacing:.02em }`.
 4. **Interactive Detail & Feature Matrix (<section.wire> — `Posted by FWA winners >>> one post`)**:
-   - Landmark `<section class="panel wire">` framing `Posted by FWA winners >>> one post per person pe` and `Winners post here. One item a day, newest first.` (*"Winners post here. One item a day, newest first."*) with `#0c0c0c` surface cards, `#ff9900` accents, and `.shell { max-width:940px;margin:0 auto;padding:8px }`.
+   - Landmark `<section class="panel wire">` framing `Posted by FWA winners >>> one post per person pe` and `Winners post here. One item a day, newest first.` (*"Winners post here. One item a day, newest first."*) with `#0c0c0c` surface cards, `#ffcc00` accents, and `.shell { max-width:940px;margin:0 auto;padding:8px }`.
 5. **Colophon & Global Directory Footer (<footer.ticker> — `https://thefwa.net/`)**:
    - Landmark `<footer class="ticker">` anchoring `FWA Wire — winners' newswire` footer links (`older →`), copy *"Credits Daiki Fujita"*, and `#303030` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,11 +206,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `thefwa-net` (**FWA Wire — winners' newswire** — `https://thefwa.net/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffcc00` ink, `#ff9900` accent).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffcc00`).
 - **Identity & Domain Context**: News from FWA winners — hires, launches, talks and work in progress. One post per person per day, newest first. No algorithm, no ranking.
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffcc00`, **Accent / Highlight**: `#ff9900`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ffcc00`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffcc00` primary typography and `#ff9900` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffcc00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Silkscreen` for display copy (`FWA // CANON_STATUS: VERIFIED`) with `Verdana`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `8px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -232,16 +233,16 @@ Declare and consume these exact custom properties extracted from `thefwa-net` in
   --green: #9ACD00; /* Color / Atmospheric Token (thefwa-net) */
   --logo-knockout: var(--inset); /* Design System Custom Token (thefwa-net) */
   --thefwa-net-bg: #000000; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (thefwa-net) */
-  --thefwa-net-ink: #ffcc00; /* Primary Typography Ink (computed-derived) (thefwa-net) */
+  --thefwa-net-ink: #ffffff; /* Primary Typography Ink (computed-derived) (thefwa-net) */
   --thefwa-net-surface: #0c0c0c; /* Surface Substrate (computed-derived) (thefwa-net) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#ffcc00` — grounded in live computed `h2` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#0c0c0c` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff9900` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ffcc00` — grounded in live computed `a` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#7e7e7e` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#303030` — grounded in `var(--line)` in `:root`
 - **Variable Token (`--inset`)**: `#151515` — grounded in `var(--inset)` in `:root`
@@ -249,6 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Variable Token (`--body`)**: `#b4b4b4` — grounded in `var(--body)` in `:root`
 - **Variable Token (`--bright`)**: `#e6e6e6` — grounded in `var(--bright)` in `:root`
 - **Variable Token (`--yellow-dk`)**: `#8a6e00` — grounded in `var(--yellow-dk)` in `:root`
+- **Variable Token (`--amber`)**: `#ff9900` — grounded in `var(--amber)` in `:root`
 - **Variable Token (`--green`)**: `#9acd00` — grounded in `var(--green)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -265,7 +267,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Silkscreen`
 - **Body Font Stack**: `Verdana`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `11px`, `14px`, `12px`, `11.5px`, `8px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 11px`, `line-height: 16.5px`, `font-weight: 700`, `letter-spacing: 2.42px`); rule `h2` (`font-size: 11px`, `letter-spacing: .22em`, `font-weight: 700`)
 - **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); rule `body` (`font-size: 12px`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); rule `.meta` (`font-size: 8px`, `letter-spacing: .06em`)
@@ -274,19 +276,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `thefwa-net` (`FWA Wire — winners' newswire`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.pager> — `thefwa-net`)**:
    - DOM & Selectors: Landmark `<nav class="pager">` (`598x45px`) hosting `FWA Wire — winners' newswire` navigation (`older →`), DOM attributes (`data-id="90"`, `data-view="image"`, `data-seen="p90:image"`, `data-src="/media/posts/mwtbqeue..."`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.pager> — `thefwa-net`)` (`thefwa-net`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:760px)`, `@media (max-width:520px)`, `@media (max-width:519px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `older →`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.pager> — thefwa-net)** (`thefwa-net`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:760px)`, `@media (max-width:520px)`, `@media (max-width:519px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `older →`.
 2. **Hero Stage & Focal Lead (<section.panel> — `FWA // CANON_STATUS: VERIFIED`)**:
-   - DOM & Selectors: Landmark `<section class="panel">` presenting display lead `FWA // CANON_STATUS: VERIFIED` and copy excerpt *"CREDITSDaiki Fujita"* over `#000000` canvas and `#ffcc00` ink.
-   - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffcc00` headline `FWA // CANON_STATUS: VERIFIED`.
+   - DOM & Selectors: Landmark `<section class="panel">` presenting display lead `FWA // CANON_STATUS: VERIFIED` and copy excerpt *"CREDITSDaiki Fujita"* over `#000000` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `FWA // CANON_STATUS: VERIFIED`.
 3. **Primary Showcase & Content Grid (<section.filters> — `A DAY — Seasons of Youth`)**:
-   - DOM & Selectors: Landmark `<section class="panel filters">` rendering section `A DAY — Seasons of Youth` with copy *"Posted by FWA winners >>> one post per person per day >>> newest "*, asset references (`favicon.ico`, `icon.svg`, `apple-touch-icon.png`, `manifest.webmanifest`), and grid rule `.px { font-family:'Silkscreen',monospace;font-weight:400;letter-spacing:.02em }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.filters> — `A DAY — Seasons of Youth`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="panel filters">` rendering section `A DAY — Seasons of Youth` with copy *"Posted by FWA winners >>> one post per person per day >>> newest "*, asset references (`icon.svg`, `manifest.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.px { font-family:'Silkscreen',monospace;font-weight:400;letter-spacing:.02em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.filters> — A DAY — Seasons of Youth)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.wire> — `Posted by FWA winners >>> one post`)**:
-   - DOM & Selectors: Landmark `<section class="panel wire">` framing `Posted by FWA winners >>> one post per person pe` and `Winners post here. One item a day, newest first.` (*"Winners post here. One item a day, newest first."*) with `#0c0c0c` surface cards, `#ff9900` accents, and `.shell { max-width:940px;margin:0 auto;padding:8px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.wire> — `Posted by FWA winners >>> one post`)` uses `0px` (sharp unrounded corners) radii, `#ff9900` highlights, and assets (favicon.ico, icon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="panel wire">` framing `Posted by FWA winners >>> one post per person pe` and `Winners post here. One item a day, newest first.` (*"Winners post here. One item a day, newest first."*) with `#0c0c0c` surface cards, `#ffcc00` accents, and `.shell { max-width:940px;margin:0 auto;padding:8px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.wire> — Posted by FWA winners >>> one post)** uses `0px` (sharp unrounded corners) radii, `#ffcc00` highlights, and assets (icon.svg, manifest.webmanifest, fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.ticker> — `https://thefwa.net/`)**:
    - DOM & Selectors: Landmark `<footer class="ticker">` anchoring `FWA Wire — winners' newswire` footer links (`older →`), copy *"Credits Daiki Fujita"*, and `#303030` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.ticker> — `https://thefwa.net/`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `8px` lateral canvas padding with `10px` grid gap and attributes (data-id="90", data-view="image", data-seen="p90:image").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ticker> — https://thefwa.net/)** aligns to `1440px` (full-bleed `100%` viewport stage) with `8px` lateral canvas padding with `10px` grid gap and attributes (data-id="90", data-view="image", data-seen="p90:image").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CREDITSDaiki Fujita"*
@@ -301,16 +303,17 @@ Scaffold `thefwa-net` (`FWA Wire — winners' newswire`) with these exact struct
 - `.px { font-family:'Silkscreen',monospace;font-weight:400;letter-spacing:.02em }`
 - `.shell { max-width:940px;margin:0 auto;padding:8px }`
 - `.strip.lead { display:flex;align-items:center;gap:10px;color:var(--dim) }`
-- `.strip.lead svg { width:58px;height:auto;color:var(--yellow);flex:none }`
+- `.strip.lead .t { flex:1;overflow:hidden;text-overflow:ellipsis }`
 - **Per-Selector Transition Rules**:
 - **Selector `.dropzone`**: `transition: border-color .12s` extracted from `thefwa-net` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `3960px` across 5 distinct viewport chapters.
-- **Vertical Chapter Sequence**: THE_ARCHIVIST (0%) -> APPLY TO POST (28%) -> #wire (56%) -> #wire (83%) -> #wire (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/label/rob` (detail, MPA), `/label/news` (detail, direct), `/label/launch` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`thefwa-net`)**: Orchestrate `<section.panel>` (`FWA // CANON_STATUS: VERIFIED`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`thefwa-net`)**: Implement `native` progression up to `3960px` across `5` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`thefwa-net`)**: THE_ARCHIVIST (0%) -> APPLY TO POST (28%) -> #wire (56%) -> #wire (83%) -> #wire (100%).
+- **Hover Micro-Interaction (`thefwa-net` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`thefwa-net`)**: Scaffold internal routes `/label/rob` (detail, MPA), `/label/news` (detail, direct), `/label/launch` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `thefwa-net`.

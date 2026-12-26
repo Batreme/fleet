@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dailymoscow-ru_mirpay"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "dailymoscow-ru_mirpay"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#007bff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#ff3b43` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: dailymoscow-ru_mirpay
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Спорт без лишних действий — Mir Pay × Daily Moscow** (`https://dailymoscow.ru/mirpay`). Бокс, гольф, бассейн, падел, скалодром и йога — и ни одного лишнего движения, когда дело доходит до оплаты
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#007bff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#ff3b43` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007bff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff3b43` accents.
   - **Grounded Typographic Hierarchy**: Pairs `MP Graphik` for display copy (`СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`) with `Manrope`.
   - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 2px`, padding `48px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=12362px` / doc `13262px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `48px` lateral canvas padding with `2px` grid gap.
-- **Border Radius Scale**: `50%`, `6px`, `.5px`, `.5rem`.
+- **Border Radius Scale**: `50%`, `6px`, `0.5px`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 2px`).
@@ -62,10 +62,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 | **Primary Canvas Substrate** | `#f4f7fc` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.main-btn.active { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#007bff` | `.privacy-consent__link { color: #007bff }` |
+| **Interactive Accent / Highlight** | `#ff3b43` | `.bl--rich .bl-plan--best .bl-btn { background: #ff3b43 }` |
 | **Secondary / Muted Copy** | `#7b7b81` | `var(--bl-muted)` in `:root` |
-| **Structural Hairline Border** | `#efeff3` | `var(--bl-rule)` in `:root` |
+| **Structural Hairline Border** | `#e2e2ea` | `.main-social ul li { border-right: #e2e2ea }` |
 | **Variable Token (`--dmf-muted`)** | `#9d9da4` | `var(--dmf-muted)` in `:root` |
+| **Variable Token (`--bl-rule`)** | `#efeff3` | `var(--bl-rule)` in `:root` |
 | **Variable Token (`--bl-fill`)** | `#f6f6f9` | `var(--bl-fill)` in `:root` |
 | **Variable Token (`--bl-accent`)** | `#d5181f` | `var(--bl-accent)` in `:root` |
 | **Variable Token (`--blue`)** | `#1f5bd7` | `var(--blue)` in `:root` |
@@ -104,7 +105,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 103.68px`, `line-height: 101.606px`, `font-weight: 700`, `letter-spacing: -3.1104px`); rule `h1` (`font-size: 56px`, `line-height: 60px`, `letter-spacing: -1.2px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 67.68px`, `line-height: 67.68px`, `font-weight: 700`, `letter-spacing: -2.7072px`); rule `.section-title` (`font-weight: 800`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); rule `p` (`font-size: 14px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -138,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.m3-body> (w=1440px)                           | │
 │ | H1: СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ                                      | │
-│ | Substrate: #f4f7fc | Ink: #000000 | Accent: #007bff                | │
+│ | Substrate: #f4f7fc | Ink: #000000 | Accent: #ff3b43                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.m3-sec>) max-w: 1392px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -177,11 +178,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 2. **Hero Stage & Focal Lead (<article.m3-body> — `СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`)**:
    - Landmark `<article class="m3-body">` presenting display lead `СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ` and copy excerpt *"Бокс, гольф, бассейн, падел, скалодром и йога — и ни одного лишне"* over `#f4f7fc` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.m3-sec> — `Спорт без лишних действий`)**:
-   - Landmark `<section class="m3-sec">` rendering section `Спорт без лишних действий` with copy *"Елена Карнеева редактор Daily Moscow"*, asset references (`tag.js`, `mirpay`, `footer-v2.css`, `components.css`), and grid rule `.dm-footer__logo { display: block; line-height: 0; }`.
+   - Landmark `<section class="m3-sec">` rendering section `Спорт без лишних действий` with copy *"Елена Карнеева редактор Daily Moscow"*, asset references (`mirpay`, `footer-v2.css`, `components.css`, `main.css`), and grid rule `.dm-footer__logo { display: block; line-height: 0; }`.
 4. **Interactive Detail & Feature Matrix (<section.m3-sec:nth(2)> — `Начинала я с бокса`)**:
-   - Landmark `<section class="m3-sec">` framing `Начинала я с бокса` and `Потом был гольф` (*"редактор Daily Moscow"*) with `#ffffff` surface cards, `#007bff` accents, and `.dm-footer__logo img { width: 220px; height: auto; }`.
+   - Landmark `<section class="m3-sec">` framing `Начинала я с бокса` and `Потом был гольф` (*"редактор Daily Moscow"*) with `#ffffff` surface cards, `#ff3b43` accents, and `.dm-awards { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://dailymoscow.ru/mirpay`)**:
-   - Landmark `<footer class="footer dm-footer">` anchoring `Спорт без лишних действий — Mir ` footer links (`Бокс · Гольф · Бассейн · Падел · Скалодром`), copy *"Я не спортсменка. Я женщина, которая время от времени вспоми"*, and `#efeff3` structural dividers.
+   - Landmark `<footer class="footer dm-footer">` anchoring `Спорт без лишних действий — Mir ` footer links (`Бокс · Гольф · Бассейн · Падел · Скалодром`), copy *"Я не спортсменка. Я женщина, которая время от времени вспоми"*, and `#e2e2ea` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `7%`): Active landmark `#box` · sticky/fixed elements: `2`
@@ -207,11 +208,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `dailymoscow-ru_mirpay` (**Спорт без лишних действий — Mir Pay × Daily Moscow** — `https://dailymoscow.ru/mirpay`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#007bff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#ff3b43` accent).
 - **Identity & Domain Context**: Бокс, гольф, бассейн, падел, скалодром и йога — и ни одного лишнего движения, когда дело доходит до оплаты
-- **Primary Substrate**: `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#007bff`.
+- **Primary Substrate**: `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff3b43`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007bff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff3b43` accents.
   - **Grounded Typographic Hierarchy**: Pairs `MP Graphik` for display copy (`СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`) with `Manrope`.
   - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 2px`, padding `48px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
@@ -243,10 +244,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f7fc` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.main-btn.active { background: #ffffff }`
-- **Interactive Accent / Highlight**: `#007bff` — grounded in `.privacy-consent__link { color: #007bff }`
+- **Interactive Accent / Highlight**: `#ff3b43` — grounded in `.bl--rich .bl-plan--best .bl-btn { background: #ff3b43 }`
 - **Secondary / Muted Copy**: `#7b7b81` — grounded in `var(--bl-muted)` in `:root`
-- **Structural Hairline Border**: `#efeff3` — grounded in `var(--bl-rule)` in `:root`
+- **Structural Hairline Border**: `#e2e2ea` — grounded in `.main-social ul li { border-right: #e2e2ea }`
 - **Variable Token (`--dmf-muted`)**: `#9d9da4` — grounded in `var(--dmf-muted)` in `:root`
+- **Variable Token (`--bl-rule`)**: `#efeff3` — grounded in `var(--bl-rule)` in `:root`
 - **Variable Token (`--bl-fill`)**: `#f6f6f9` — grounded in `var(--bl-fill)` in `:root`
 - **Variable Token (`--bl-accent`)**: `#d5181f` — grounded in `var(--bl-accent)` in `:root`
 - **Variable Token (`--blue`)**: `#1f5bd7` — grounded in `var(--blue)` in `:root`
@@ -260,7 +262,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 2px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `48px` horizontal padding
 - **Media Queries**: `@media only screen and (max-width: 1100px)`, `@media only screen and (max-width: 940px)`, `@media only screen and (max-width: 630px)`, `@media (prefers-reduced-motion: reduce)`
-- **Corner Radii**: `50%`, `6px`, `.5px`, `.5rem`
+- **Corner Radii**: `50%`, `6px`, `0.5px`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `MP Graphik`
@@ -269,25 +271,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 103.68px`, `line-height: 101.606px`, `font-weight: 700`, `letter-spacing: -3.1104px`); rule `h1` (`font-size: 56px`, `line-height: 60px`, `letter-spacing: -1.2px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 67.68px`, `line-height: 67.68px`, `font-weight: 700`, `letter-spacing: -2.7072px`); rule `.section-title` (`font-weight: 800`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); rule `p` (`font-size: 14px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `dailymoscow-ru_mirpay` (`Спорт без лишних действий — Mir Pay × Daily Moscow`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `dailymoscow-ru_mirpay`)**:
    - DOM & Selectors: Landmark `<header class="header header-news">` (`1440x120px`) hosting `Спорт без лишних действий — Mir Pay ` navigation (`Бокс · Гольф · Бассейн · Падел · Скалодром`), DOM attributes (`data-pd="26"`, `data-mx="-.4"`, `data-sp=".5"`, `data-pd="-40"`), and stylesheet rule `.dm-footer__wrapper { max-width: 1280px; margin: 0 auto; padding: 0 16px; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `dailymoscow-ru_mirpay`)` (`dailymoscow-ru_mirpay`) adapts across `@media only screen and (max-width: 1100px)`, `@media only screen and (max-width: 940px)`, `@media only screen and (max-width: 630px)`, `@media (prefers-reduced-motion: reduce)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.2,.7,.2,1)` transitions and links `Бокс · Гольф · Бассейн · Падел · Скалодром`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — dailymoscow-ru_mirpay)** (`dailymoscow-ru_mirpay`) adapts across `@media only screen and (max-width: 1100px)`, `@media only screen and (max-width: 940px)`, `@media only screen and (max-width: 630px)`, `@media (prefers-reduced-motion: reduce)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.2,.7,.2,1)` transitions and links `Бокс · Гольф · Бассейн · Падел · Скалодром`.
 2. **Hero Stage & Focal Lead (<article.m3-body> — `СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`)**:
    - DOM & Selectors: Landmark `<article class="m3-body">` presenting display lead `СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ` and copy excerpt *"Бокс, гольф, бассейн, падел, скалодром и йога — и ни одного лишне"* over `#f4f7fc` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f7fc` background with `#000000` headline `СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`.
 3. **Primary Showcase & Content Grid (<section.m3-sec> — `Спорт без лишних действий`)**:
-   - DOM & Selectors: Landmark `<section class="m3-sec">` rendering section `Спорт без лишних действий` with copy *"Елена Карнеева редактор Daily Moscow"*, asset references (`tag.js`, `mirpay`, `footer-v2.css`, `components.css`), and grid rule `.dm-footer__logo { display: block; line-height: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.m3-sec> — `Спорт без лишних действий`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="m3-sec">` rendering section `Спорт без лишних действий` with copy *"Елена Карнеева редактор Daily Moscow"*, asset references (`mirpay`, `footer-v2.css`, `components.css`, `main.css`), and grid rule `.dm-footer__logo { display: block; line-height: 0; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.m3-sec> — Спорт без лишних действий)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.m3-sec:nth(2)> — `Начинала я с бокса`)**:
-   - DOM & Selectors: Landmark `<section class="m3-sec">` framing `Начинала я с бокса` and `Потом был гольф` (*"редактор Daily Moscow"*) with `#ffffff` surface cards, `#007bff` accents, and `.dm-footer__logo img { width: 220px; height: auto; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.m3-sec:nth(2)> — `Начинала я с бокса`)` uses `50%`, `6px`, `.5px`, `.5rem` radii, `#007bff` highlights, and assets (tag.js, mirpay, footer-v2.css).
+   - DOM & Selectors: Landmark `<section class="m3-sec">` framing `Начинала я с бокса` and `Потом был гольф` (*"редактор Daily Moscow"*) with `#ffffff` surface cards, `#ff3b43` accents, and `.dm-awards { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.m3-sec:nth(2)> — Начинала я с бокса)** uses `50%`, `6px`, `0.5px`, `0.5rem` radii, `#ff3b43` highlights, and assets (mirpay, footer-v2.css, components.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://dailymoscow.ru/mirpay`)**:
-   - DOM & Selectors: Landmark `<footer class="footer dm-footer">` anchoring `Спорт без лишних действий — Mir ` footer links (`Бокс · Гольф · Бассейн · Падел · Скалодром`), copy *"Я не спортсменка. Я женщина, которая время от времени вспоми"*, and `#efeff3` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://dailymoscow.ru/mirpay`)` aligns to `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `48px` lateral canvas padding with `2px` grid gap and attributes (data-pd="26", data-mx="-.4", data-sp=".5").
+   - DOM & Selectors: Landmark `<footer class="footer dm-footer">` anchoring `Спорт без лишних действий — Mir ` footer links (`Бокс · Гольф · Бассейн · Падел · Скалодром`), copy *"Я не спортсменка. Я женщина, которая время от времени вспоми"*, and `#e2e2ea` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://dailymoscow.ru/mirpay)** aligns to `1392px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `48px` lateral canvas padding with `2px` grid gap and attributes (data-pd="26", data-mx="-.4", data-sp=".5").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Бокс, гольф, бассейн, падел, скалодром и йога — и ни одного лишнего движения, когд..."*
@@ -300,9 +302,9 @@ Scaffold `dailymoscow-ru_mirpay` (`Спорт без лишних действи
 - **Extracted Stylesheet Rules (`dailymoscow-ru_mirpay`)**:
 - `.dm-footer__wrapper { max-width: 1280px; margin: 0 auto; padding: 0 16px; }`
 - `.dm-footer__logo { display: block; line-height: 0; }`
-- `.dm-footer__logo img { width: 220px; height: auto; }`
 - `.dm-awards { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }`
-- `.dm-awards__item { display: block; line-height: 0; opacity: .75; transition: opacity .18s e... }`
+- `.dm-awards__item img { display: block; width: auto; height: 52px; }`
+- `.dm-footer__main::before { content: ""; grid-column: 2; grid-row: 1; background: var(--dmf-rule); }`
 - **Per-Selector Transition Rules**:
 - **Selector `.dm-awards__item`**: `transition: opacity .18s ease` extracted from `dailymoscow-ru_mirpay` stylesheet.
 - **Selector `.dm-col__list a`**: `transition: color .18s ease` extracted from `dailymoscow-ru_mirpay` stylesheet.
@@ -310,10 +312,11 @@ Scaffold `dailymoscow-ru_mirpay` (`Спорт без лишних действи
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.m3-sec>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.m3-body>` and `<section.m3-sec>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13262px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ (0%) -> #box (7%) -> #box (28%) -> Дальше была вода, то есть а... (41%) -> #padel (62%) -> #yoga (76%) -> Footer (96%) -> РУБРИКИ (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `opacity` with `0.2s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/cabinet/start` (detail, MPA), `/about` (about, direct), `/static/search` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`dailymoscow-ru_mirpay`)**: Orchestrate `<article.m3-body>` (`СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`, `103.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`dailymoscow-ru_mirpay`)**: Implement `native` progression up to `13262px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`dailymoscow-ru_mirpay`)**: СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ (0%) -> #box (7%) -> #box (28%) -> Дальше была вода, то есть а... (41%) -> #padel (62%) -> #yoga (76%) -> Footer (96%) -> РУБРИКИ (100%).
+- **Hover Micro-Interaction (`dailymoscow-ru_mirpay` · `primary_cta`)**: Animate `opacity` with `0.2s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`dailymoscow-ru_mirpay`)**: Scaffold internal routes `/cabinet/start` (detail, MPA), `/about` (about, direct), `/static/search` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `dailymoscow-ru_mirpay`.

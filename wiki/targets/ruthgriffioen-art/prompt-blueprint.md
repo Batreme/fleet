@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ruthgriffioen-art"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "ruthgriffioen-art"
 status: analyzed
 capture: live
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ruth Griffioen – Colourful paintings & art prints** (`https://ruthgriffioen.art/`). Discover colourful paintings by Dutch artist Ruth Griffioen, from portraits of women to still lifes and landscapes. Art prints coming Jan...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c42000`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111111` primary typography and `#c42000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c42000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Playfair Display` for display copy (`Ruth Griffioen`) with `Inter` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: normal 31.9984px`, padding `31.9936px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1536px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `31.9936px` lateral canvas padding with `normal 31.9984px` grid gap.
-- **Border Radius Scale**: `2px`, `var(--radius)`, `var(--diamond-round)`, `999px`.
+- **Border Radius Scale**: `2px`, `0.5rem`, `24%`, `999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: normal 31.9984px`).
@@ -60,11 +60,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111111` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f2f4f5` | `to { background-color: #f2f4f5 }` |
 | **Interactive Accent / Highlight** | `#c42000` | `var(--highlight-strong)` in `:root` |
 | **Secondary / Muted Copy** | `#6f6f6f` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#e2e2e2` | `var(--line)` in `:root` (`rgba(17, 17, 17, .12)`) |
+| **Variable Token (`--ink`)** | `#111111` | `var(--ink)` in `:root` |
 | **Variable Token (`--soft`)** | `#f8f1eb` | `var(--soft)` in `:root` |
 | **Variable Token (`--accent`)** | `#4d1224` | `var(--accent)` in `:root` |
 | **Variable Token (`--accent-light`)** | `#c77b8c` | `var(--accent-light)` in `:root` |
@@ -102,8 +103,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 160px`, `line-height: 0px`, `font-weight: 400`, `letter-spacing: -4.8px`); CSS variables `--font-display: "Playfair Display", Georgia, "Times New Roman", serif`; rule `h1` (`font-size: var(--step-7)`, `line-height: .95`, `letter-spacing: -.03em`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 19.2px`, `line-height: 29.76px`, `font-weight: 700`); rule `h2` (`font-size: var(--step-2)`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif`; rule `p` (`font-size: var(--step--1)`, `letter-spacing: .3em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif`; rule `)body` (`font-size: var(--step-0)`, `line-height: 1.55`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,9 +114,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 - **Extracted Timing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.8,0,.4,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.btn`**: `transition: background .3s var(--ease),color .3s var(--ease),border-color...` extracted from `ruthgriffioen-art` stylesheet.
 - **Selector `.btn .dot`**: `transition: background .3s` extracted from `ruthgriffioen-art` stylesheet.
 - **Selector `shopify-account::part(dialog)`**: `transition: opacity .45s var(--ease-line),transform .6s var(--ease-line)` extracted from `ruthgriffioen-art` stylesheet.
+- **Selector `#shopify-pc__prefs__overlay`**: `transition: opacity .45s var(--ease-line)` extracted from `ruthgriffioen-art` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.artwall>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -137,7 +138,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-pc__banner__dialog> (w=1440px)        | │
 │ | H1: Ruth Griffioen                                                 | │
-│ | Substrate: #ffffff | Ink: #111111 | Accent: #c42000                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #c42000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.artwall>) max-w: 1536px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,13 +173,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `ruthgriffioen-art`)**:
-   - Landmark `<header class="site-header">` (`1440x84px`) hosting `Ruth Griffioen – Colourful paintings` navigation (`Home H o m e · Work W o r k · About A b o u t`), DOM attributes (`data-cookie-preferences-ready="true"`, `data-source-attribution="shopify.exit_intersti..."`, `data-shop-id="109163413834"`, `data-venmo-supported="false"`), and stylesheet rule `font-face { font-family:Inter;font-style:normal;font-weight:400 500;font-display:swa... }`.
+   - Landmark `<header class="site-header">` (`1440x84px`) hosting `Ruth Griffioen – Colourful paintings` navigation (`Home H o m e · Work W o r k · About A b o u t`), DOM attributes (`data-cart-count`, `data-menu-toggle`, `data-artwall`, `data-rows="3"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.shopify-pc__banner__dialog> — `Ruth Griffioen`)**:
-   - Landmark `<section class="shopify-pc__banner__dialog">` presenting display lead `Ruth Griffioen` and copy excerpt *"PAINTINGS — THE NETHERLANDS"* over `#ffffff` canvas and `#111111` ink.
+   - Landmark `<section class="shopify-pc__banner__dialog">` presenting display lead `Ruth Griffioen` and copy excerpt *"PAINTINGS — THE NETHERLANDS"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.artwall> — `PAINTINGS — THE NETHERLANDS`)**:
-   - Landmark `<section class="artwall is-ready">` rendering section `PAINTINGS — THE NETHERLANDS` with copy *"Contemplating · Coming soon"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `playfair-display.woff2`), and grid rule `root { --header-h: 4.5rem }`.
+   - Landmark `<section class="artwall is-ready">` rendering section `PAINTINGS — THE NETHERLANDS` with copy *"Contemplating · Coming soon"*, asset references (`playfair-display.woff2`, `inter.woff2`, `theme.css`, `#main-end`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
 4. **Interactive Detail & Feature Matrix (<section.is-ready> — `Contemplating · Coming soon`)**:
-   - Landmark `<section class="artwall is-ready">` framing `Contemplating · Coming soon` and `From Holland with love · Coming soon` (*"From Holland with love · Coming soon"*) with `#f2f4f5` surface cards, `#c42000` accents, and `after { box-sizing:border-box }`.
+   - Landmark `<section class="artwall is-ready">` framing `Contemplating · Coming soon` and `From Holland with love · Coming soon` (*"From Holland with love · Coming soon"*) with `#f2f4f5` surface cards, `#c42000` accents, and `.menu-panel ::selection { background:var(--paper);color:var(--accent) }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://ruthgriffioen.art/`)**:
    - Landmark `<footer class="site-footer site-footer--overlay">` anchoring `Ruth Griffioen – Colourful paint` footer links (`Home H o m e · Work W o r k · About A b o u t`), copy *"Her Sunday Best · Coming soon"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,9 +209,9 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#c42000`).
 - **Identity & Domain Context**: Discover colourful paintings by Dutch artist Ruth Griffioen, from portraits of women to still lifes and landscapes. Art prints coming Jan...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#111111`, **Accent / Highlight**: `#c42000`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#c42000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111111` primary typography and `#c42000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c42000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Playfair Display` for display copy (`Ruth Griffioen`) with `Inter` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: normal 31.9984px`, padding `31.9936px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -240,11 +241,12 @@ Declare and consume these exact custom properties extracted from `ruthgriffioen-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#111111` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f2f4f5` — grounded in `to { background-color: #f2f4f5 }`
 - **Interactive Accent / Highlight**: `#c42000` — grounded in `var(--highlight-strong)` in `:root`
 - **Secondary / Muted Copy**: `#6f6f6f` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `var(--line)` in `:root` (`rgba(17, 17, 17, .12)`)
+- **Variable Token (`--ink`)**: `#111111` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--soft`)**: `#f8f1eb` — grounded in `var(--soft)` in `:root`
 - **Variable Token (`--accent`)**: `#4d1224` — grounded in `var(--accent)` in `:root`
 - **Variable Token (`--accent-light`)**: `#c77b8c` — grounded in `var(--accent-light)` in `:root`
@@ -258,7 +260,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: normal 31.9984px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `31.9936px` horizontal padding
 - **Media Queries**: `@media (max-width:46.875em)`, `@media (max-width:46.875em)and (prefers-reduced-motion:reduce)`, `@media (max-width:46.875em),(max-aspect-ratio:4/5)`, `@media (prefers-reduced-motion:reduce)`
-- **Corner Radii**: `2px`, `var(--radius)`, `var(--diamond-round)`, `999px`
+- **Corner Radii**: `2px`, `0.5rem`, `24%`, `999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Playfair Display`
@@ -266,26 +268,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 160px`, `line-height: 0px`, `font-weight: 400`, `letter-spacing: -4.8px`); CSS variables `--font-display: "Playfair Display", Georgia, "Times New Roman", serif`; rule `h1` (`font-size: var(--step-7)`, `line-height: .95`, `letter-spacing: -.03em`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 19.2px`, `line-height: 29.76px`, `font-weight: 700`); rule `h2` (`font-size: var(--step-2)`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif`; rule `p` (`font-size: var(--step--1)`, `letter-spacing: .3em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif`; rule `)body` (`font-size: var(--step-0)`, `line-height: 1.55`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ruthgriffioen-art` (`Ruth Griffioen – Colourful paintings & art prints`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `ruthgriffioen-art`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x84px`) hosting `Ruth Griffioen – Colourful paintings` navigation (`Home H o m e · Work W o r k · About A b o u t`), DOM attributes (`data-cookie-preferences-ready="true"`, `data-source-attribution="shopify.exit_intersti..."`, `data-shop-id="109163413834"`, `data-venmo-supported="false"`), and stylesheet rule `font-face { font-family:Inter;font-style:normal;font-weight:400 500;font-display:swa... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `ruthgriffioen-art`)` (`ruthgriffioen-art`) adapts across `@media (max-width:46.875em)`, `@media (max-width:46.875em)and (prefers-reduced-motion:reduce)`, `@media (max-width:46.875em),(max-aspect-ratio:4/5)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.8,0,.4,1)` transitions and links `Home H o m e · Work W o r k · About A b o u t`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x84px`) hosting `Ruth Griffioen – Colourful paintings` navigation (`Home H o m e · Work W o r k · About A b o u t`), DOM attributes (`data-cart-count`, `data-menu-toggle`, `data-artwall`, `data-rows="3"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — ruthgriffioen-art)** (`ruthgriffioen-art`) adapts across `@media (max-width:46.875em)`, `@media (max-width:46.875em)and (prefers-reduced-motion:reduce)`, `@media (max-width:46.875em),(max-aspect-ratio:4/5)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.8,0,.4,1)` transitions and links `Home H o m e · Work W o r k · About A b o u t`.
 2. **Hero Stage & Focal Lead (<section.shopify-pc__banner__dialog> — `Ruth Griffioen`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` presenting display lead `Ruth Griffioen` and copy excerpt *"PAINTINGS — THE NETHERLANDS"* over `#ffffff` canvas and `#111111` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#111111` headline `Ruth Griffioen`.
+   - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` presenting display lead `Ruth Griffioen` and copy excerpt *"PAINTINGS — THE NETHERLANDS"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `Ruth Griffioen`.
 3. **Primary Showcase & Content Grid (<section.artwall> — `PAINTINGS — THE NETHERLANDS`)**:
-   - DOM & Selectors: Landmark `<section class="artwall is-ready">` rendering section `PAINTINGS — THE NETHERLANDS` with copy *"Contemplating · Coming soon"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `playfair-display.woff2`), and grid rule `root { --header-h: 4.5rem }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.artwall> — `PAINTINGS — THE NETHERLANDS`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: normal 31.9984px`) on desktop and Single-column vertical stack at `390px` viewport width with `31.9936px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="artwall is-ready">` rendering section `PAINTINGS — THE NETHERLANDS` with copy *"Contemplating · Coming soon"*, asset references (`playfair-display.woff2`, `inter.woff2`, `theme.css`, `#main-end`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.artwall> — PAINTINGS — THE NETHERLANDS)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: normal 31.9984px`) on desktop and Single-column vertical stack at `390px` viewport width with `31.9936px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.is-ready> — `Contemplating · Coming soon`)**:
-   - DOM & Selectors: Landmark `<section class="artwall is-ready">` framing `Contemplating · Coming soon` and `From Holland with love · Coming soon` (*"From Holland with love · Coming soon"*) with `#f2f4f5` surface cards, `#c42000` accents, and `after { box-sizing:border-box }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.is-ready> — `Contemplating · Coming soon`)` uses `2px`, `var(--radius)`, `var(--diamond-round)`, `999px` radii, `#c42000` highlights, and assets (favicon.svg, favicon-32.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="artwall is-ready">` framing `Contemplating · Coming soon` and `From Holland with love · Coming soon` (*"From Holland with love · Coming soon"*) with `#f2f4f5` surface cards, `#c42000` accents, and `.menu-panel ::selection { background:var(--paper);color:var(--accent) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.is-ready> — Contemplating · Coming soon)** uses `2px`, `0.5rem`, `24%`, `999px` radii, `#c42000` highlights, and assets (playfair-display.woff2, inter.woff2, theme.css).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://ruthgriffioen.art/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer site-footer--overlay">` anchoring `Ruth Griffioen – Colourful paint` footer links (`Home H o m e · Work W o r k · About A b o u t`), copy *"Her Sunday Best · Coming soon"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://ruthgriffioen.art/`)` aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `31.9936px` lateral canvas padding with `normal 31.9984px` grid gap and attributes (data-cookie-preferences-ready="true", data-source-attribution="shopify.exit_intersti...", data-shop-id="109163413834").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://ruthgriffioen.art/)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `31.9936px` lateral canvas padding with `normal 31.9984px` grid gap and attributes (data-cart-count, data-menu-toggle, data-artwall).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"PAINTINGS — THE NETHERLANDS"*
@@ -296,21 +298,23 @@ Scaffold `ruthgriffioen-art` (`Ruth Griffioen – Colourful paintings & art prin
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.8,0,.4,1)`
 - **Extracted Stylesheet Rules (`ruthgriffioen-art`)**:
-- `font-face { font-family:Inter;font-style:normal;font-weight:400 500;font-display:swa... }`
-- `root { --header-h: 4.5rem }`
-- `after { box-sizing:border-box }`
-- `html.lenis body { height:auto }`
 - `.lenis.lenis-smooth { scroll-behavior:auto!important }`
+- `.lenis.lenis-stopped { overflow:hidden }`
+- `.menu-panel ::selection { background:var(--paper);color:var(--accent) }`
+- `img { max-width:100%;display:block }`
+- `button { font:inherit;color:inherit }`
 - **Per-Selector Transition Rules**:
-- **Selector `.btn`**: `transition: background .3s var(--ease),color .3s var(--ease),border-color...` extracted from `ruthgriffioen-art` stylesheet.
 - **Selector `.btn .dot`**: `transition: background .3s` extracted from `ruthgriffioen-art` stylesheet.
 - **Selector `shopify-account::part(dialog)`**: `transition: opacity .45s var(--ease-line),transform .6s var(--ease-line)` extracted from `ruthgriffioen-art` stylesheet.
+- **Selector `#shopify-pc__prefs__overlay`**: `transition: opacity .45s var(--ease-line)` extracted from `ruthgriffioen-art` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.artwall>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Ruth Griffioen (0%) -> Ruth Griffioen (8%) -> Ruth Griffioen (17%) -> Ruth Griffioen (25%) -> Ruth Griffioen (33%) -> Ruth Griffioen (42%) -> Ruth Griffioen (50%) -> Ruth Griffioen (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/collections` (listing, MPA), `/pages/about` (detail, direct), `/pages/contact` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ruthgriffioen-art`)**: Orchestrate `<section.shopify-pc__banner__dialog>` (`Ruth Griffioen`, `160.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`ruthgriffioen-art`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ruthgriffioen-art`)**: Ruth Griffioen (0%) -> Ruth Griffioen (8%) -> Ruth Griffioen (17%) -> Ruth Griffioen (25%) -> Ruth Griffioen (33%) -> Ruth Griffioen (42%) -> Ruth Griffioen (50%) -> Ruth Griffioen (58%).
+- **Hover & State Micro-Physics (`ruthgriffioen-art`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-pc__banner__dialog>` and `<section.artwall>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`ruthgriffioen-art`)**: Scaffold internal routes `/collections` (listing, MPA), `/pages/about` (detail, direct), `/pages/contact` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ruthgriffioen-art`.

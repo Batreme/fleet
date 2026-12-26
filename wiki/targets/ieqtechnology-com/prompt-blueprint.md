@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ieqtechnology-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "ieqtechnology-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0a0a0a` ink, `#0d91d0` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d91d0` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: ieqtechnology-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **IEQ Technology · Innovation. Experience. Quality.** (`https://ieqtechnology.com/`). Managed IT, legacy system modernization, custom software and custom websites from a 100% U.S.-based team in Springfield, Oregon. Since 2011.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0a0a0a` ink, `#0d91d0` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d91d0` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0a0a0a` primary typography and `#0d91d0` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0d91d0` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cabin` for display copy (`Innovation. Experience. Quality. THA`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `4px`) with `cubic-bezier(.2,.7,.1,1)` easing.
 
@@ -60,7 +60,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0a0a0a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fafafa` | `var(--bg-2)` in `:root` |
 | **Interactive Accent / Highlight** | `#0d91d0` | `var(--brand)` in `:root` |
 | **Secondary / Muted Copy** | `#6b7280` | live computed `p` `color` (`computed_styles.json`) |
@@ -101,10 +101,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `h1` (`font-size: 34px`, `letter-spacing: -.03em`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `.h2` (`font-size: clamp(40px,5vw,68px)`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `).h2` (`font-size: clamp(34px,4.6vw,60px)`, `letter-spacing: -.035em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 15px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `small` (`font-size: 12px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`).
 
 ---
 
@@ -115,8 +115,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `body`**: `transition: background-color .3s var(--ease),color .3s var(--ease)` extracted from `ieqtechnology-com` stylesheet.
-- **Selector `.btn`**: `transition: transform .2s var(--ease),background-color .2s,border-color .2...` extracted from `ieqtechnology-com` stylesheet.
-- **Selector `.btn svg`**: `transition: transform .25s var(--ease)` extracted from `ieqtechnology-com` stylesheet.
+- **Selector `.btn-primary`**: `transition: transform .2s var(--ease),box-shadow .3s var(--ease)` extracted from `ieqtechnology-com` stylesheet.
+- **Selector `.nav-links a`**: `transition: color .2s,background-color .2s` extracted from `ieqtechnology-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.1,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.block>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.block>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -141,7 +141,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Innovation. Experience. Quality. THAT'S IEQ TECHN...           | │
-│ | Substrate: #ffffff | Ink: #0a0a0a | Accent: #0d91d0                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0d91d0                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.block>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,13 +176,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `ieqtechnology-com`)**:
-   - Landmark `<header class="nav">` (`1440x77px`) hosting `IEQ Technology · Innovation. Experie` navigation (`About · Services · All services · Our Work · Awards`), DOM attributes (`data-theme="light"`, `data-k="nw"`, `data-k="ne"`, `data-k="sw"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="nav">` (`1440x77px`) hosting `IEQ Technology · Innovation. Experie` navigation (`About · Services · All services · Our Work · Awards`), DOM attributes (`data-theme="light"`, `data-k="nw"`, `data-k="ne"`, `data-k="sw"`), and stylesheet rule `html { scroll-behavior:smooth;-webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Innovation. Experience. Quality. T`)**:
-   - Landmark `<section class="hero">` presenting display lead `Innovation. Experience. Quality. THAT'S IEQ TECHN...` and copy excerpt *"Managed IT, legacy system modernization, custom software, and web"* over `#ffffff` canvas and `#0a0a0a` ink.
+   - Landmark `<section class="hero">` presenting display lead `Innovation. Experience. Quality. THAT'S IEQ TECHN...` and copy excerpt *"Managed IT, legacy system modernization, custom software, and web"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.block> — `I nnovation. E xperience. Q uality`)**:
-   - Landmark `<section class="block">` rendering section `I nnovation. E xperience. Q uality. That's IEQ Te...` with copy *"Business of the Year"*, asset references (`favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `sitemap.xml`), and grid rule `html { scroll-behavior:smooth;-webkit-text-size-adjust:100% }`.
+   - Landmark `<section class="block">` rendering section `I nnovation. E xperience. Q uality. That's IEQ Te...` with copy *"Business of the Year"*, asset references (`sitemap.xml`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.sr { clip:rect(0 0 0 0);white-space:nowrap;width:1px;height:1px;position:abso... }`.
 4. **Interactive Detail & Feature Matrix (<section.block:nth(2)> — `Four core services. One dedicated `)**:
-   - Landmark `<section class="block">` framing `Four core services. One dedicated local team.` and `Managed IT Services` (*"Springfield Chamber"*) with `#fafafa` surface cards, `#0d91d0` accents, and `svg { display:block }`.
+   - Landmark `<section class="block">` framing `Four core services. One dedicated local team.` and `Managed IT Services` (*"Springfield Chamber"*) with `#fafafa` surface cards, `#0d91d0` accents, and `.eyebrow b { color:var(--fg);font-weight:500 }`.
 5. **Colophon & Global Directory Footer (<footer.site-foot> — `https://ieqtechnology.com/`)**:
    - Landmark `<footer class="site-foot block">` anchoring `IEQ Technology · Innovation. Exp` footer links (`About · Services · All services · Our Work · Awards`), copy *"Q uality. That's IEQ Technology."*, and `#0b80bd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -210,11 +210,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `ieqtechnology-com` (**IEQ Technology · Innovation. Experience. Quality.** — `https://ieqtechnology.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0a0a0a` ink, `#0d91d0` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d91d0` accent).
 - **Identity & Domain Context**: Managed IT, legacy system modernization, custom software and custom websites from a 100% U.S.-based team in Springfield, Oregon. Since 2011.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0a0a0a`, **Accent / Highlight**: `#0d91d0`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0d91d0`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0a0a0a` primary typography and `#0d91d0` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0d91d0` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cabin` for display copy (`Innovation. Experience. Quality. THA`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `4px`) with `cubic-bezier(.2,.7,.1,1)` easing.
 
@@ -244,7 +244,7 @@ Declare and consume these exact custom properties extracted from `ieqtechnology-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0a0a0a` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fafafa` — grounded in `var(--bg-2)` in `:root`
 - **Interactive Accent / Highlight**: `#0d91d0` — grounded in `var(--brand)` in `:root`
 - **Secondary / Muted Copy**: `#6b7280` — grounded in live computed `p` `color` (`computed_styles.json`)
@@ -269,28 +269,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Cabin`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `h1` (`font-size: 34px`, `letter-spacing: -.03em`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `.h2` (`font-size: clamp(40px,5vw,68px)`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `).h2` (`font-size: clamp(34px,4.6vw,60px)`, `letter-spacing: -.035em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 15px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `small` (`font-size: 12px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ieqtechnology-com` (`IEQ Technology · Innovation. Experience. Quality.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `ieqtechnology-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1440x77px`) hosting `IEQ Technology · Innovation. Experie` navigation (`About · Services · All services · Our Work · Awards`), DOM attributes (`data-theme="light"`, `data-k="nw"`, `data-k="ne"`, `data-k="sw"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `ieqtechnology-com`)` (`ieqtechnology-com`) adapts across `@media (width<=860px)`, `@media (width<=640px)`, `@media (width<=1240px)`, `@media (width<=1040px)` with `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(0.2,0.7,0.1,1)` transitions and links `About · Services · All services · Our Work · Awards`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`1440x77px`) hosting `IEQ Technology · Innovation. Experie` navigation (`About · Services · All services · Our Work · Awards`), DOM attributes (`data-theme="light"`, `data-k="nw"`, `data-k="ne"`, `data-k="sw"`), and stylesheet rule `html { scroll-behavior:smooth;-webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — ieqtechnology-com)** (`ieqtechnology-com`) adapts across `@media (width<=860px)`, `@media (width<=640px)`, `@media (width<=1240px)`, `@media (width<=1040px)` with `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(0.2,0.7,0.1,1)` transitions and links `About · Services · All services · Our Work · Awards`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Innovation. Experience. Quality. T`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Innovation. Experience. Quality. THAT'S IEQ TECHN...` and copy excerpt *"Managed IT, legacy system modernization, custom software, and web"* over `#ffffff` canvas and `#0a0a0a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#0a0a0a` headline `Innovation. Experience. Quality. THAT'S IEQ TECHN...`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Innovation. Experience. Quality. THAT'S IEQ TECHN...` and copy excerpt *"Managed IT, legacy system modernization, custom software, and web"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Innovation. Experience. Quality. THAT'S IEQ TECHN...`.
 3. **Primary Showcase & Content Grid (<section.block> — `I nnovation. E xperience. Q uality`)**:
-   - DOM & Selectors: Landmark `<section class="block">` rendering section `I nnovation. E xperience. Q uality. That's IEQ Te...` with copy *"Business of the Year"*, asset references (`favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `sitemap.xml`), and grid rule `html { scroll-behavior:smooth;-webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.block> — `I nnovation. E xperience. Q uality`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="block">` rendering section `I nnovation. E xperience. Q uality. That's IEQ Te...` with copy *"Business of the Year"*, asset references (`sitemap.xml`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.sr { clip:rect(0 0 0 0);white-space:nowrap;width:1px;height:1px;position:abso... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.block> — I nnovation. E xperience. Q uality)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.block:nth(2)> — `Four core services. One dedicated `)**:
-   - DOM & Selectors: Landmark `<section class="block">` framing `Four core services. One dedicated local team.` and `Managed IT Services` (*"Springfield Chamber"*) with `#fafafa` surface cards, `#0d91d0` accents, and `svg { display:block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.block:nth(2)> — `Four core services. One dedicated `)` uses `999px`, `4px`, `5px`, `50%` radii, `#0d91d0` highlights, and assets (favicon.ico, favicon-32.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="block">` framing `Four core services. One dedicated local team.` and `Managed IT Services` (*"Springfield Chamber"*) with `#fafafa` surface cards, `#0d91d0` accents, and `.eyebrow b { color:var(--fg);font-weight:500 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.block:nth(2)> — Four core services. One dedicated )** uses `999px`, `4px`, `5px`, `50%` radii, `#0d91d0` highlights, and assets (sitemap.xml, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.site-foot> — `https://ieqtechnology.com/`)**:
    - DOM & Selectors: Landmark `<footer class="site-foot block">` anchoring `IEQ Technology · Innovation. Exp` footer links (`About · Services · All services · Our Work · Awards`), copy *"Q uality. That's IEQ Technology."*, and `#0b80bd` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-foot> — `https://ieqtechnology.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `2px` grid gap and attributes (data-theme="light", data-k="nw", data-k="ne").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-foot> — https://ieqtechnology.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `4px` lateral canvas padding with `2px` grid gap and attributes (data-theme="light", data-k="nw", data-k="ne").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Managed IT, legacy system modernization, custom software, and web development. Eve..."*
@@ -301,23 +301,24 @@ Scaffold `ieqtechnology-com` (`IEQ Technology · Innovation. Experience. Quality
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(0.2,0.7,0.1,1)`
 - **Extracted Stylesheet Rules (`ieqtechnology-com`)**:
-- `after { box-sizing:border-box }`
 - `html { scroll-behavior:smooth;-webkit-text-size-adjust:100% }`
-- `svg { display:block }`
-- `textarea { font:inherit;color:inherit }`
-- `selection { background:var(--brand);color:fff }`
+- `.sr { clip:rect(0 0 0 0);white-space:nowrap;width:1px;height:1px;position:abso... }`
+- `.eyebrow b { color:var(--fg);font-weight:500 }`
+- `.h2 { letter-spacing:-.035em;font-size:clamp(34px,4.6vw,60px) }`
+- `.lede strong { color:var(--fg);font-weight:500 }`
 - **Per-Selector Transition Rules**:
 - **Selector `body`**: `transition: background-color .3s var(--ease),color .3s var(--ease)` extracted from `ieqtechnology-com` stylesheet.
-- **Selector `.btn`**: `transition: transform .2s var(--ease),background-color .2s,border-color .2...` extracted from `ieqtechnology-com` stylesheet.
-- **Selector `.btn svg`**: `transition: transform .25s var(--ease)` extracted from `ieqtechnology-com` stylesheet.
+- **Selector `.btn-primary`**: `transition: transform .2s var(--ease),box-shadow .3s var(--ease)` extracted from `ieqtechnology-com` stylesheet.
+- **Selector `.nav-links a`**: `transition: color .2s,background-color .2s` extracted from `ieqtechnology-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.1,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.block>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.block>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9051px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Innovation. Experience. Qua... (0%) -> Four core services. One ded... (10%) -> AIMS Mobile Nursing and Vas... (31%) -> Built for the way your fiel... (42%) -> Over ten years of award-win... (63%) -> Don't take our word for it. (73%) -> Give us a try. (94%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `borderColor` with `0.2s ease`.
-- **Hover Micro-Interaction (`first_card`)**: Animate `boxShadow` with `0.3s, 0.4s, 0.3s ease, cubic-bezier(0.2, 0.7, 0.1, 1), ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/services/` (listing, MPA), `/about/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ieqtechnology-com`)**: Orchestrate `<section.hero>` (`Innovation. Experience. Quality....`, `108.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.1,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`ieqtechnology-com`)**: Implement `native` progression up to `9051px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ieqtechnology-com`)**: Innovation. Experience. Qua... (0%) -> Four core services. One ded... (10%) -> AIMS Mobile Nursing and Vas... (31%) -> Built for the way your fiel... (42%) -> Over ten years of award-win... (63%) -> Don't take our word for it. (73%) -> Give us a try. (94%) -> Footer (100%).
+- **Hover Micro-Interaction (`ieqtechnology-com` · `primary_cta`)**: Animate `borderColor` with `0.2s ease` (`whileHover` / `whileTap`).
+- **Hover Micro-Interaction (`ieqtechnology-com` · `first_card`)**: Animate `boxShadow` with `0.3s, 0.4s, 0.3s ease, cubic-bezier(0.2, 0.7, 0.1, 1), ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`ieqtechnology-com`)**: Scaffold internal routes `/services/` (listing, MPA), `/about/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ieqtechnology-com`.

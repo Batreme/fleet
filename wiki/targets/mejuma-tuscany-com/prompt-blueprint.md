@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mejuma-tuscany-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "mejuma-tuscany-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#0000ee` ink, `#ffff00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#0082f3` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: mejuma-tuscany-com
@@ -31,10 +31,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 
 - **Brand Essence & Persona**: **Mejuma Tuscany** (`https://mejuma-tuscany.com/`). Find your dream home in Tuscany with expert guidance. We handle property search, purchase, renovation & local coordination. Trusted turnk...
 - **Final Redirected URL**: [https://www.mejuma-tuscany.com/](https://www.mejuma-tuscany.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#0000ee` ink, `#ffff00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0000ee` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Roxale Story 400` for display copy (`mejuma`) with `Golos Text` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `80rem` container bounds (`gap: 12px`, padding `9px`) with `cubic-bezier(.77,0,.175,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -46,7 +46,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8110px` / doc `9010px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `80rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `9px` lateral canvas padding with `12px` grid gap.
-- **Border Radius Scale**: `3px`, `100%`, `50%`, `.125rem`.
+- **Border Radius Scale**: `3px`, `100%`, `50%`, `0.125rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80rem`, `gap: 12px`).
@@ -61,9 +61,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f1f1f1` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e8e4e1` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffff00` | `.small-cta-base { background-color: yellow }` (`#ffff00`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#38352c` | live computed `body` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e0e0e0` | `var(--cs-color-secondary-border)` in `:root` |
 | **Variable Token (`--yellow`)** | `#ffca4f` | `var(--yellow)` in `:root` |
@@ -113,9 +113,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(0.65,0.05,0,1)`, `cubic-bezier(0.65,0.1,0,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `mejuma-tuscany-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `mejuma-tuscany-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `mejuma-tuscany-com` stylesheet.
+- **Selector `.preview-item`**: `transition: opacity .2s` extracted from `mejuma-tuscany-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.77,0,.175,1)`)**: Governs interactive state transitions across `<header.cs-banner__header>` and `<section.wf-golostext-n4-active>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -136,7 +136,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.js> (w=1440px)                                | │
 │ | H1: mejuma                                                         | │
-│ | Substrate: #f1f1f1 | Ink: #0000ee | Accent: #ffff00                | │
+│ | Substrate: #f1f1f1 | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.wf-golostext-n4-a) max-w: 80rem            | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,11 +173,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 1. **Brand Header & Navigation Bar (<header.cs-banner__header> — `mejuma-tuscany-com`)**:
    - Landmark `<header class="cs-banner__header">` (`1440px`) hosting `Mejuma Tuscany` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.mejuma-tuscany.com"`, `data-wf-page="6a71d6d6aa3293dbfd19a3b3"`, `data-wf-site="6a71d6d6aa3293dbfd19a3b7"`, `data-scroll-orientation="vertical"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<section.js> — `mejuma`)**:
-   - Landmark `<section class="js">` presenting display lead `mejuma` and copy excerpt *"Discover a carefully curated selection of Tuscan homes, with pers"* over `#f1f1f1` canvas and `#0000ee` ink.
+   - Landmark `<section class="js">` presenting display lead `mejuma` and copy excerpt *"Discover a carefully curated selection of Tuscan homes, with pers"* over `#f1f1f1` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.wf-golostext-n4-active> — `m e j u m a`)**:
-   - Landmark `<section class="wf-golostext-n4-active">` rendering section `m e j u m a` with copy *"Explore our properties"*, asset references (`cdn.prod.website-files.com`, `mejuma-staging.webflow.shared.777...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="wf-golostext-n4-active">` rendering section `m e j u m a` with copy *"Explore our properties"*, asset references (`cdn.prod.website-files.com`, `mejuma-staging.webflow.shared.777...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.wf-golostext-n7-active> — `Explore our properties`)**:
-   - Landmark `<section class="wf-golostext-n7-active">` framing `Explore our properties` and `Our mission is simple: to make buying and owning` (*"Our mission is simple: to make buying and owning a home in Tuscan"*) with `#e8e4e1` surface cards, `#ffff00` accents, and `summary { display: block; }`.
+   - Landmark `<section class="wf-golostext-n7-active">` framing `Explore our properties` and `Our mission is simple: to make buying and owning` (*"Our mission is simple: to make buying and owning a home in Tuscan"*) with `#e8e4e1` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.wf-active> — `https://mejuma-tuscany.com/`)**:
    - Landmark `<footer class="wf-active">` anchoring `Mejuma Tuscany` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected properties"*, and `#e0e0e0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,11 +205,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `mejuma-tuscany-com` (**Mejuma Tuscany** — `https://mejuma-tuscany.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#0000ee` ink, `#ffff00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#0082f3` accent).
 - **Identity & Domain Context**: Find your dream home in Tuscany with expert guidance. We handle property search, purchase, renovation & local coordination. Trusted turnk...
-- **Primary Substrate**: `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0000ee`, **Accent / Highlight**: `#ffff00`.
+- **Primary Substrate**: `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0000ee` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Roxale Story 400` for display copy (`mejuma`) with `Golos Text` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `80rem` container bounds (`gap: 12px`, padding `9px`) with `cubic-bezier(.77,0,.175,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -239,9 +239,9 @@ Declare and consume these exact custom properties extracted from `mejuma-tuscany
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f1f1f1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e8e4e1` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.small-cta-base { background-color: yellow }` (`#ffff00`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
 - **Secondary / Muted Copy**: `#38352c` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e0e0e0` — grounded in `var(--cs-color-secondary-border)` in `:root`
 - **Variable Token (`--yellow`)**: `#ffca4f` — grounded in `var(--yellow)` in `:root`
@@ -256,7 +256,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80rem`, `gap: 12px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `9px` horizontal padding
 - **Media Queries**: `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)`
-- **Corner Radii**: `3px`, `100%`, `50%`, `.125rem`
+- **Corner Radii**: `3px`, `100%`, `50%`, `0.125rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Roxale Story 400`
@@ -271,19 +271,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `mejuma-tuscany-com` (`Mejuma Tuscany`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.cs-banner__header> — `mejuma-tuscany-com`)**:
    - DOM & Selectors: Landmark `<header class="cs-banner__header">` (`1440px`) hosting `Mejuma Tuscany` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.mejuma-tuscany.com"`, `data-wf-page="6a71d6d6aa3293dbfd19a3b3"`, `data-wf-site="6a71d6d6aa3293dbfd19a3b7"`, `data-scroll-orientation="vertical"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.cs-banner__header> — `mejuma-tuscany-com`)` (`mejuma-tuscany-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(0.65,0.05,0,1)`, `cubic-bezier(0.65,0.1,0,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.cs-banner__header> — mejuma-tuscany-com)** (`mejuma-tuscany-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(0.65,0.05,0,1)`, `cubic-bezier(0.65,0.1,0,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.js> — `mejuma`)**:
-   - DOM & Selectors: Landmark `<section class="js">` presenting display lead `mejuma` and copy excerpt *"Discover a carefully curated selection of Tuscan homes, with pers"* over `#f1f1f1` canvas and `#0000ee` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1f1f1` background with `#0000ee` headline `mejuma`.
+   - DOM & Selectors: Landmark `<section class="js">` presenting display lead `mejuma` and copy excerpt *"Discover a carefully curated selection of Tuscan homes, with pers"* over `#f1f1f1` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1f1f1` background with `#000000` headline `mejuma`.
 3. **Primary Showcase & Content Grid (<section.wf-golostext-n4-active> — `m e j u m a`)**:
-   - DOM & Selectors: Landmark `<section class="wf-golostext-n4-active">` rendering section `m e j u m a` with copy *"Explore our properties"*, asset references (`cdn.prod.website-files.com`, `mejuma-staging.webflow.shared.777...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.wf-golostext-n4-active> — `m e j u m a`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80rem`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="wf-golostext-n4-active">` rendering section `m e j u m a` with copy *"Explore our properties"*, asset references (`cdn.prod.website-files.com`, `mejuma-staging.webflow.shared.777...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.wf-golostext-n4-active> — m e j u m a)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80rem`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.wf-golostext-n7-active> — `Explore our properties`)**:
-   - DOM & Selectors: Landmark `<section class="wf-golostext-n7-active">` framing `Explore our properties` and `Our mission is simple: to make buying and owning` (*"Our mission is simple: to make buying and owning a home in Tuscan"*) with `#e8e4e1` surface cards, `#ffff00` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.wf-golostext-n7-active> — `Explore our properties`)` uses `3px`, `100%`, `50%`, `.125rem` radii, `#ffff00` highlights, and assets (cdn.prod.website-files.com, mejuma-staging.webflow.shared.777..., fonts.googleapis.com).
+   - DOM & Selectors: Landmark `<section class="wf-golostext-n7-active">` framing `Explore our properties` and `Our mission is simple: to make buying and owning` (*"Our mission is simple: to make buying and owning a home in Tuscan"*) with `#e8e4e1` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.wf-golostext-n7-active> — Explore our properties)** uses `3px`, `100%`, `50%`, `0.125rem` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, mejuma-staging.webflow.shared.777..., fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.wf-active> — `https://mejuma-tuscany.com/`)**:
    - DOM & Selectors: Landmark `<footer class="wf-active">` anchoring `Mejuma Tuscany` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected properties"*, and `#e0e0e0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wf-active> — `https://mejuma-tuscany.com/`)` aligns to `80rem` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `12px` grid gap and attributes (data-wf-domain="www.mejuma-tuscany.com", data-wf-page="6a71d6d6aa3293dbfd19a3b3", data-wf-site="6a71d6d6aa3293dbfd19a3b7").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wf-active> — https://mejuma-tuscany.com/)** aligns to `80rem` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `12px` grid gap and attributes (data-wf-domain="www.mejuma-tuscany.com", data-wf-page="6a71d6d6aa3293dbfd19a3b3", data-wf-site="6a71d6d6aa3293dbfd19a3b7").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Discover a carefully curated selection of Tuscan homes, with personal guidance eve..."*
@@ -295,20 +295,22 @@ Scaffold `mejuma-tuscany-com` (`Mejuma Tuscany`) with these exact structural reg
 - **Primary Easing Functions**: `cubic-bezier(.77,0,.175,1)`, `cubic-bezier(0.65,0.05,0,1)`, `cubic-bezier(0.65,0.1,0,1)`
 - **Extracted Stylesheet Rules (`mejuma-tuscany-com`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `mejuma-tuscany-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `mejuma-tuscany-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `mejuma-tuscany-com` stylesheet.
+- **Selector `.preview-item`**: `transition: opacity .2s` extracted from `mejuma-tuscany-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.77,0,.175,1)`)**: Governs interactive state transitions across `<header.cs-banner__header>` and `<section.wf-golostext-n4-active>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9010px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, Locomotive Scroll.
-- **Vertical Chapter Sequence**: mejuma (0%) -> We guide the search, purcha... (10%) -> Tuscan Farmhouse Portion in... (31%) -> Leave the complexity to us. (42%) -> Buying in Italy is romantic... (63%) -> Section @ 73% (73%) -> Thinking about Tuscany? (94%) -> Footer / Bottom (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/solutions` (listing, direct), `/properties/la-valle-di-semifonte` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`mejuma-tuscany-com`)**: Orchestrate `<section.js>` (`mejuma`, `411.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.77,0,.175,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`mejuma-tuscany-com`)**: Implement `native` progression up to `9010px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`mejuma-tuscany-com`)**: mejuma (0%) -> We guide the search, purcha... (10%) -> Tuscan Farmhouse Portion in... (31%) -> Leave the complexity to us. (42%) -> Buying in Italy is romantic... (63%) -> Section @ 73% (73%) -> Thinking about Tuscany? (94%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`mejuma-tuscany-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.js>` and `<section.wf-golostext-n4-active>` with `cubic-bezier(.77,0,.175,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`mejuma-tuscany-com`)**: Scaffold internal routes `/solutions` (listing, direct), `/properties/la-valle-di-semifonte` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `mejuma-tuscany-com`.

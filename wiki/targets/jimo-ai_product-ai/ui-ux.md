@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: jimo-ai_product-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `jimo-ai_product-ai` (**AI Agent for User Onboarding in SaaS · Jimo**)
 - **Production URL**: [https://jimo.ai/product/ai](https://jimo.ai/product/ai)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#2b7fff`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#7ab1fe`)
 - **Summary**: Jimo's Adoption Agent lives inside your SaaS. It guides users step by step, answers questions from your docs, and takes actions for them....
 - **Total Clean CSS Variables Extracted**: `317` (curated live-grounded set below)
 
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0f0f0f` | `var(--pbg)` in `:root` |
-| **Interactive Accent / Highlight** | `#2b7fff` | `.jlp-root .jlp-launcher-btn--start { background: #2b7fff }` |
+| **Interactive Accent / Highlight** | `#7ab1fe` | `var(--jlp-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#9aa3b5` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#141414` | `var(--line)` in `:root` (`ffffff14`) |
 | **Variable Token (`--pm-fg`)** | `#071331` | `var(--pm-fg)` in `:root` |
@@ -71,12 +71,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.jlp-fnav> — `jimo-ai_product-ai`)**:
-   - Landmark `<header class="jlp-fnav jlp-btn-dark">` (`1440x88px`) hosting `AI Agent for User Onboarding in SaaS` navigation (`Products · Use Case · Pricing · Customers · Resources`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `module__rJ0bIq__row::-webkit-scro... { display:none }`.
+   - Landmark `<header class="jlp-fnav jlp-btn-dark">` (`1440x88px`) hosting `AI Agent for User Onboarding in SaaS` navigation (`Products · Use Case · Pricing · Customers · Resources`), DOM attributes (`data-jlp-fnav-variant="desktop"`, `data-framer-name="Desktop • AI"`, `data-hide-scrollbars="true"`, `data-framer-name="wrapper"`), and stylesheet rule `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`.
 2. **Hero Stage & Focal Lead (<section.text-center> — `An agent in your SaaS that makes a`)**:
    - Landmark `<section class="text-center relative">` presenting display lead `An agent in your SaaS that makes adoption skyrock...` and copy excerpt *"Jimo Agent sees your interface, and becomes a tutor for your user"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.relative> — `One agent. Three modes .`)**:
-   - Landmark `<section class="relative">` rendering section `One agent. Three modes .` with copy *"Every user gets a guide"*, asset references (`5c285b27cdda1fe8-s.p.0yo6-5yoeeud...`, `83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `gt-walsheim-medium.ttf`, `gt-walsheim-regular.ttf`), and grid rule `.customer-stories-module__rJ0bIq_... { --card-w:344px;--card-h:300px;--pad:22px;--book-w:176px;flex:0 0 var(--c... }`.
-4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `Guides users on the fly`)**:
-   - Landmark `<section class="relative">` framing `Guides users on the fly` and `Answers contextual questions` (*"Help your users convert with a personal guide."*) with `#0f0f0f` surface cards, `#2b7fff` accents, and `ries-module__rJ0bIq__card:focus-v... { transform:translateY(-4px);box-shadow:inset 0 0 0 1px fff3,0 24px 60px 0... }`.
+   - Landmark `<section class="relative">` rendering section `One agent. Three modes .` with copy *"Every user gets a guide"*, asset references (`5c285b27cdda1fe8-s.p.0yo6-5yoeeud...`, `83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `gt-walsheim-medium.ttf`, `gt-walsheim-regular.ttf`), and grid rule `.pricing-module__g3fRWG__root { place-items:center;min-height:92vh;padding:18vh 24px;display:grid;positi... }`.
+4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `The only in-app agent with Interfa`)**:
+   - Landmark `<section class="relative">` framing `The only in-app agent with Interface Context ™` and `Trusted by the 1000+ best product-driven folks` (*"Help your users convert with a personal guide."*) with `#0f0f0f` surface cards, `#7ab1fe` accents, and `.pricing-module__g3fRWG__inner { text-align:center;flex-direction:column;align-items:center;width:100%;ma... }`.
 5. **Colophon & Global Directory Footer (<footer.footer-module__d_pQKq__root> — `https://jimo.ai/product/ai`)**:
    - Landmark `<footer class="footer-module__d_pQKq__root">` anchoring `AI Agent for User Onboarding in ` footer links (`Products · Use Case · Pricing · Customers · Resources`), copy *"Help your users convert"*, and `#141414` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: webdesign-kernjosh-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "webdesign-kernjosh-com"
 status: analyzed
 capture: live
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Josh Kern** (`https://webdesign.kernjosh.com`). Josh Kern - webdesign and dev. Some work, info, and how to get in touch.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#007aff`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0908` primary typography and `#007aff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007aff` accents.
   - **Grounded Typographic Hierarchy**: Uses `DM Sans` across display (`Hey my name is Josh and I cool websi`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 12px`, padding `.45rem`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -60,13 +60,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f1e6` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0c0908` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ece3cb` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#007aff` | `.mail-nav__btn { color: #007aff }` |
 | **Secondary / Muted Copy** | `#3f3f3f` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#8b8983` | `.nico-batt { border: #8b8983 }` |
 | **Variable Token (`--base-200`)** | `#e0dfd7` | `var(--base-200)` in `:root` |
 | **Variable Token (`--base-300`)** | `#5f5f5f` | `var(--base-300)` in `:root` |
+| **Variable Token (`--base-400`)** | `#0c0908` | `var(--base-400)` in `:root` |
 | **Variable Token (`--kuli-ground`)** | `#e6dfd0` | `var(--kuli-ground)` in `:root` |
 | **Variable Token (`--buy-bg`)** | `#2a1d15` | `var(--buy-bg)` in `:root` |
 
@@ -100,7 +101,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 15.3px`, `line-height: 26.775px`, `font-weight: 400`); CSS variables `--about-font-display: "UglyDave", cursive`; rule `h1` (`font-size: clamp(.9rem,1.7vmin,1.1rem)`, `line-height: 1.75`, `font-weight: inherit`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 34px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--about-font-display: "UglyDave", cursive`; rule `h1` (`font-size: clamp(.9rem,1.7vmin,1.1rem)`, `line-height: 1.75`, `font-weight: inherit`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 26.4px`, `font-weight: 400`, `letter-spacing: -0.24px`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--about-font-body: "DM Sans", sans-serif`.
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--about-font-label: "DM Sans", sans-serif`, `--about-label-size: .98rem`, `--about-label-tracking: -.005em`.
@@ -114,13 +115,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.loader`**: `transition: opacity .12s` extracted from `webdesign-kernjosh-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `webdesign-kernjosh-com` stylesheet.
-- **Selector `.loader .loading-hint`**: `transition: none` extracted from `webdesign-kernjosh-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.work-stage>`.
+- **Selector `.nav-pill`**: `transition: background-color .25s` extracted from `webdesign-kernjosh-com` stylesheet.
+- **Selector `.nav-toggle__label`**: `transition: max-width .26s cubic-bezier(.22,1,.36,1),opacity .18s` extracted from `webdesign-kernjosh-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.desk:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 
 ---
 
@@ -135,14 +136,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.desk> (w=1440px)                              | │
 │ | H1: Hey my name is Josh and I cool websites :)                     | │
-│ | Substrate: #f5f1e6 | Ink: #0c0908 | Accent: #007aff                | │
+│ | Substrate: #f5f1e6 | Ink: #000000 | Accent: #007aff                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.work-stage>) max-w: 1400px                 | │
+│ | SHOWCASE GRID (<section.desk:nth(2)>) max-w: 1400px                | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Getting to know you          |  | Building the site            | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.process-shell>) — Handover & going live    | │
+│ | DETAIL MODULE (<section.desk:nth(3)>) — Handover & going live      | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.legal-footer) | https://webdesign.kernjosh.com       │
 └────────────────────────────────────────────────────────────────────────┘
@@ -158,11 +159,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 │ | HERO STAGE (<section.desk>) — 390px Vertical Lead                  | │
 │ | H1: Hey my name is Josh and I cool websites :)                     | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.work-stage>) — 1-Col Stack                | │
+│ | SHOWCASE STACK (<section.desk:nth(2)>) — 1-Col Stack               | │
 │ | [ Item 1: Getting to know you                                    ] | │
 │ | [ Item 2: Building the site                                      ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.process-shell>) — 1-Col (Handover & going l)  │
+│ | DETAIL STACK (<section.desk:nth(3)>) — 1-Col (Handover & going l)  | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.legal-footer) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -170,13 +171,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.nav> — `webdesign-kernjosh-com`)**:
-   - Landmark `<nav class="nav">` (`1440x42px`) hosting `Josh Kern` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landscape="primary"`, `data-back-pill`, `data-back-arrow-path`, `data-work-open`), and stylesheet rule `selection { color:0a0a0a;background:fff19a }`.
+   - Landmark `<nav class="nav">` (`1440x42px`) hosting `Josh Kern` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landscape="primary"`, `data-back-pill`, `data-work-open`, `data-work-label`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjus... }`.
 2. **Hero Stage & Focal Lead (<section.desk> — `Hey my name is Josh and I cool web`)**:
-   - Landmark `<section class="desk">` presenting display lead `Hey my name is Josh and I cool websites :)` and copy excerpt *"I ask a lot of questions because I want the website to feel like "* over `#f5f1e6` canvas and `#0c0908` ink.
-3. **Primary Showcase & Content Grid (<section.work-stage> — `Getting to know you`)**:
-   - Landmark `<section class="work-stage">` rendering section `Getting to know you` with copy *"1 Getting to know you I ask a lot of questions because I want the"*, asset references (`favicon.png`, `apple-touch-icon.png`, `challenges.cloudflare.com`, `main-CwptEoZ4.js`), and grid rule `font-face { font-family:Outfit;src:url(/assets/Outfit-Variable-D6ftewdU.woff2)format... }`.
-4. **Interactive Detail & Feature Matrix (<section.process-shell> — `Building the site`)**:
-   - Landmark `<section class="process-shell">` framing `Building the site` and `Handover & going live` (*"I start exploring ideas for the landing page by throwing a lot of"*) with `#ece3cb` surface cards, `#007aff` accents, and `root { --base-100:f5f1e6;--base-200:e0dfd7;--base-300:5f5f5f;--base-350:3f3f3f;... }`.
+   - Landmark `<section class="desk">` presenting display lead `Hey my name is Josh and I cool websites :)` and copy excerpt *"I ask a lot of questions because I want the website to feel like "* over `#f5f1e6` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.desk:nth(2)> — `Getting to know you`)**:
+   - Landmark `<section class="desk">` rendering section `Getting to know you` with copy *"1 Getting to know you I ask a lot of questions because I want the"*, asset references (`challenges.cloudflare.com`, `styles-BSGglFK2.css`, `newloadingbubble-320w-b9gPi1-F.webp`, `titlejosh-BbmAizgS.png (josh)`), and grid rule `.loader--waiting { opacity:0;animation-play-state:paused }`.
+4. **Interactive Detail & Feature Matrix (<section.desk:nth(3)> — `Building the site`)**:
+   - Landmark `<section class="desk">` framing `Building the site` and `Handover & going live` (*"I start exploring ideas for the landing page by throwing a lot of"*) with `#ece3cb` surface cards, `#007aff` accents, and `.loader__frame { animation:none }`.
 5. **Colophon & Global Directory Footer (<footer.legal-footer> — `https://webdesign.kernjosh.com`)**:
    - Landmark `<footer class="legal-footer">` anchoring `Josh Kern` footer links (`Overview · Index · Archive · About · Contact`), copy *"3 Building the site I build everything with custom code, add"*, and `#8b8983` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -194,9 +195,9 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e6` / `#007aff`).
 - **Identity & Domain Context**: Josh Kern - webdesign and dev. Some work, info, and how to get in touch.
-- **Primary Substrate**: `#f5f1e6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0c0908`, **Accent / Highlight**: `#007aff`.
+- **Primary Substrate**: `#f5f1e6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#007aff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0908` primary typography and `#007aff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007aff` accents.
   - **Grounded Typographic Hierarchy**: Uses `DM Sans` across display (`Hey my name is Josh and I cool websi`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 12px`, padding `.45rem`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -226,13 +227,14 @@ Declare and consume these exact custom properties extracted from `webdesign-kern
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f1e6` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0c0908` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ece3cb` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#007aff` — grounded in `.mail-nav__btn { color: #007aff }`
 - **Secondary / Muted Copy**: `#3f3f3f` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#8b8983` — grounded in `.nico-batt { border: #8b8983 }`
 - **Variable Token (`--base-200`)**: `#e0dfd7` — grounded in `var(--base-200)` in `:root`
 - **Variable Token (`--base-300`)**: `#5f5f5f` — grounded in `var(--base-300)` in `:root`
+- **Variable Token (`--base-400`)**: `#0c0908` — grounded in `var(--base-400)` in `:root`
 - **Variable Token (`--kuli-ground`)**: `#e6dfd0` — grounded in `var(--kuli-ground)` in `:root`
 - **Variable Token (`--buy-bg`)**: `#2a1d15` — grounded in `var(--buy-bg)` in `:root`
 
@@ -250,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `DM Sans`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 15.3px`, `line-height: 26.775px`, `font-weight: 400`); CSS variables `--about-font-display: "UglyDave", cursive`; rule `h1` (`font-size: clamp(.9rem,1.7vmin,1.1rem)`, `line-height: 1.75`, `font-weight: inherit`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 34px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--about-font-display: "UglyDave", cursive`; rule `h1` (`font-size: clamp(.9rem,1.7vmin,1.1rem)`, `line-height: 1.75`, `font-weight: inherit`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: 26.4px`, `font-weight: 400`, `letter-spacing: -0.24px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--about-font-body: "DM Sans", sans-serif`
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--about-font-label: "DM Sans", sans-serif`, `--about-label-size: .98rem`, `--about-label-tracking: -.005em`
@@ -258,20 +260,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `webdesign-kernjosh-com` (`Josh Kern`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.nav> — `webdesign-kernjosh-com`)**:
-   - DOM & Selectors: Landmark `<nav class="nav">` (`1440x42px`) hosting `Josh Kern` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landscape="primary"`, `data-back-pill`, `data-back-arrow-path`, `data-work-open`), and stylesheet rule `selection { color:0a0a0a;background:fff19a }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.nav> — `webdesign-kernjosh-com`)` (`webdesign-kernjosh-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width<=600px)`, `@media (width<=1000px)`, `@media (width<=560px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<nav class="nav">` (`1440x42px`) hosting `Josh Kern` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-landscape="primary"`, `data-back-pill`, `data-work-open`, `data-work-label`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjus... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.nav> — webdesign-kernjosh-com)** (`webdesign-kernjosh-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width<=600px)`, `@media (width<=1000px)`, `@media (width<=560px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.desk> — `Hey my name is Josh and I cool web`)**:
-   - DOM & Selectors: Landmark `<section class="desk">` presenting display lead `Hey my name is Josh and I cool websites :)` and copy excerpt *"I ask a lot of questions because I want the website to feel like "* over `#f5f1e6` canvas and `#0c0908` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#f5f1e6` background with `#0c0908` headline `Hey my name is Josh and I cool websites :)`.
-3. **Primary Showcase & Content Grid (<section.work-stage> — `Getting to know you`)**:
-   - DOM & Selectors: Landmark `<section class="work-stage">` rendering section `Getting to know you` with copy *"1 Getting to know you I ask a lot of questions because I want the"*, asset references (`favicon.png`, `apple-touch-icon.png`, `challenges.cloudflare.com`, `main-CwptEoZ4.js`), and grid rule `font-face { font-family:Outfit;src:url(/assets/Outfit-Variable-D6ftewdU.woff2)format... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.work-stage> — `Getting to know you`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `.45rem` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.process-shell> — `Building the site`)**:
-   - DOM & Selectors: Landmark `<section class="process-shell">` framing `Building the site` and `Handover & going live` (*"I start exploring ideas for the landing page by throwing a lot of"*) with `#ece3cb` surface cards, `#007aff` accents, and `root { --base-100:f5f1e6;--base-200:e0dfd7;--base-300:5f5f5f;--base-350:3f3f3f;... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.process-shell> — `Building the site`)` uses `999px`, `6px`, `4px`, `1px` radii, `#007aff` highlights, and assets (favicon.png, apple-touch-icon.png, challenges.cloudflare.com).
+   - DOM & Selectors: Landmark `<section class="desk">` presenting display lead `Hey my name is Josh and I cool websites :)` and copy excerpt *"I ask a lot of questions because I want the website to feel like "* over `#f5f1e6` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#f5f1e6` background with `#000000` headline `Hey my name is Josh and I cool websites :)`.
+3. **Primary Showcase & Content Grid (<section.desk:nth(2)> — `Getting to know you`)**:
+   - DOM & Selectors: Landmark `<section class="desk">` rendering section `Getting to know you` with copy *"1 Getting to know you I ask a lot of questions because I want the"*, asset references (`challenges.cloudflare.com`, `styles-BSGglFK2.css`, `newloadingbubble-320w-b9gPi1-F.webp`, `titlejosh-BbmAizgS.png (josh)`), and grid rule `.loader--waiting { opacity:0;animation-play-state:paused }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.desk:nth(2)> — Getting to know you)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `.45rem` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.desk:nth(3)> — `Building the site`)**:
+   - DOM & Selectors: Landmark `<section class="desk">` framing `Building the site` and `Handover & going live` (*"I start exploring ideas for the landing page by throwing a lot of"*) with `#ece3cb` surface cards, `#007aff` accents, and `.loader__frame { animation:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.desk:nth(3)> — Building the site)** uses `999px`, `6px`, `4px`, `1px` radii, `#007aff` highlights, and assets (challenges.cloudflare.com, styles-BSGglFK2.css, newloadingbubble-320w-b9gPi1-F.webp).
 5. **Colophon & Global Directory Footer (<footer.legal-footer> — `https://webdesign.kernjosh.com`)**:
    - DOM & Selectors: Landmark `<footer class="legal-footer">` anchoring `Josh Kern` footer links (`Overview · Index · Archive · About · Contact`), copy *"3 Building the site I build everything with custom code, add"*, and `#8b8983` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.legal-footer> — `https://webdesign.kernjosh.com`)` aligns to `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.45rem` lateral canvas padding with `12px` grid gap and attributes (data-landscape="primary", data-back-pill, data-back-arrow-path).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.legal-footer> — https://webdesign.kernjosh.com)** aligns to `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.45rem` lateral canvas padding with `12px` grid gap and attributes (data-landscape="primary", data-back-pill, data-work-open).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"I ask a lot of questions because I want the website to feel like something that is..."*
@@ -282,20 +284,22 @@ Scaffold `webdesign-kernjosh-com` (`Josh Kern`) with these exact structural regi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.33,1,.68,1)`
 - **Extracted Stylesheet Rules (`webdesign-kernjosh-com`)**:
-- `selection { color:0a0a0a;background:fff19a }`
-- `font-face { font-family:Outfit;src:url(/assets/Outfit-Variable-D6ftewdU.woff2)format... }`
-- `root { --base-100:f5f1e6;--base-200:e0dfd7;--base-300:5f5f5f;--base-350:3f3f3f;... }`
 - `html { -webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjus... }`
-- `body { background:var(--base-100);color:var(--base-400);overscroll-behavior:non... }`
+- `.loader--waiting { opacity:0;animation-play-state:paused }`
+- `.loader__frame { animation:none }`
+- `.loader .loading-hint { transition:none }`
+- `.preloader.is-done { pointer-events:none;background:0 0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.loader`**: `transition: opacity .12s` extracted from `webdesign-kernjosh-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `webdesign-kernjosh-com` stylesheet.
-- **Selector `.loader .loading-hint`**: `transition: none` extracted from `webdesign-kernjosh-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.work-stage>`.
+- **Selector `.nav-pill`**: `transition: background-color .25s` extracted from `webdesign-kernjosh-com` stylesheet.
+- **Selector `.nav-toggle__label`**: `transition: max-width .26s cubic-bezier(.22,1,.36,1),opacity .18s` extracted from `webdesign-kernjosh-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.desk:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Getting to know you (0%).
+- **Dynamic Hero Entry Choreography (`webdesign-kernjosh-com`)**: Orchestrate `<section.desk>` (`Hey my name is Josh and I cool we...`, `34.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`webdesign-kernjosh-com`)**: Implement `native` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`webdesign-kernjosh-com`)**: Getting to know you (0%).
+- **Hover & State Micro-Physics (`webdesign-kernjosh-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.desk>` and `<section.desk:nth(2)>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `webdesign-kernjosh-com`.

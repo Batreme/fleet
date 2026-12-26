@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: thecontenders-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `iki-mono-variable`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 180px`, `line-height: 144px`, `font-weight: 400`); CSS variables `--heading-h1-font-family: var(--font-serif)`, `--heading-h1-font-size: 4rem`, `--heading-h1-font-weight: 400`
 - **Section Heading (`H2`)**: CSS variables `--heading-h2-font-family: var(--font-serif)`, `--heading-h2-font-size: 3.5rem`, `--heading-h2-font-weight: 400`
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 200`); CSS variables `--body-l-font-family: var(--font-sans)`, `--body-l-font-size: 1.125rem`, `--body-l-font-weight: 400`
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 200`); CSS variables `--font-mono: "iki-mono-variable", sans-serif`, `--heading-h1-letter-spacing: -.02em`, `--heading-h2-letter-spacing: -.02em`
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 200`); CSS variables `--body-l-font-family: var(--font-sans)`, `--body-l-font-size: 1.125rem`, `--body-l-font-weight: 400`; rule `)body` (`font-weight: 200`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 200`); CSS variables `--font-mono: "iki-mono-variable", sans-serif`, `--heading-h1-letter-spacing: -.02em`, `--heading-h2-letter-spacing: -.02em`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e5e5e5` | `.bg-black-10 { background-color: #e5e5e5 }` |
+| **Elevated Surface / Card Substrate** | `#b2b2b2` | `.bg-black-30 { background-color: #b2b2b2 }` |
 | **Interactive Accent / Highlight** | `#ed0000` | `.homepage-intro-link__artwork { color: #ed0000 }` |
 | **Secondary / Muted Copy** | `#808080` | `.text-gray-900 { color: gray }` (`#808080`) |
-| **Structural Hairline Border** | `#b2b2b2` | `.border-black-30 { border-color: #b2b2b2 }` |
+| **Structural Hairline Border** | `#808080` | `.border-gray-300 { border-color: #808080 }` |
 
 ---
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.py-4> — `thecontenders-co`)**:
-   - Landmark `<nav class="py-4 navbar-transition-excluded">` (`1385x134px`) hosting `The Contenders · Strategic Brand & D` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-theme="white"`, `data-homepage="true"`, `data-lenis-prevent="true"`), and stylesheet rule `.WkV8yq_className { font-family:DieGrotesk,DieGrotesk Fallback }`.
+   - Landmark `<nav class="py-4 navbar-transition-excluded">` (`1385x134px`) hosting `The Contenders · Strategic Brand & D` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="white"`, `data-homepage="true"`, `data-theme="default"`, `data-noise-intensity="0.16"`), and stylesheet rule `.WkV8yq_className { font-family:DieGrotesk,DieGrotesk Fallback }`.
 2. **Hero Stage & Focal Lead (<section.homepage-intro-copy> — `THE CONTENDERS IS A CONSULTANCY WH`)**:
    - Landmark `<section class="homepage-intro-copy">` presenting display lead `THE CONTENDERS IS A CONSULTANCY WHERE BUSINESS ME...` and copy excerpt *"In the spirit of reconciliation, The Contenders acknowledges the "* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.homepage-intro-copy:nth(2)> — `THE CONTENDERS`)**:
-   - Landmark `<section class="homepage-intro-copy">` rendering section `THE CONTENDERS` with copy *"THE CONTENDERS IS A CONSULTANCY WHERE BUSINESS MEETS BRAND."*, asset references (`Horizontal-3fa5268f-53f1-4223-a6c...`, `Compact-7923dd47-d322-4f23-802c-c...`, `00k7ot6zx_lfg.css`, `123l3rregymnq.js`), and grid rule `.WkV8yq_variable { --font-die-grotesk:"DieGrotesk", "DieGrotesk Fallback" }`.
+   - Landmark `<section class="homepage-intro-copy">` rendering section `THE CONTENDERS` with copy *"THE CONTENDERS IS A CONSULTANCY WHERE BUSINESS MEETS BRAND."*, asset references (`Horizontal-3fa5268f-53f1-4223-a6c...`, `Compact-7923dd47-d322-4f23-802c-c...`, `00k7ot6zx_lfg.css`, `thecontenders.co`), and grid rule `.HMGLSG_className { font-family:Mesapholic,Mesapholic Fallback }`.
 4. **Interactive Detail & Feature Matrix (<section.homepage-intro-copy:nth(3)> — `THE CONTENDERS IS A CONSULTANCY WH`)**:
-   - Landmark `<section class="homepage-intro-copy">` framing `THE CONTENDERS IS A CONSULTANCY WHERE BUSINESS M` and `WE UNDERSTAND THAT YOUR ORGANISATION IS FIGHTING` (*"WE UNDERSTAND THAT YOUR ORGANISATION IS FIGHTING FOR SOMETHING."*) with `#e5e5e5` surface cards, `#ed0000` accents, and `.HMGLSG_className { font-family:Mesapholic,Mesapholic Fallback }`.
+   - Landmark `<section class="homepage-intro-copy">` framing `THE CONTENDERS IS A CONSULTANCY WHERE BUSINESS M` and `Newsletter sign up` (*"Newsletter sign up"*) with `#b2b2b2` surface cards, `#ed0000` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.fixed> — `https://thecontenders.co/`)**:
-   - Landmark `<footer class="fixed">` anchoring `The Contenders · Strategic Brand` footer links (`Overview · Index · Archive · About · Contact`), copy *"GREATER GROWTH. GREATER INFLUENCE. GREATER IMPACT."*, and `#b2b2b2` structural dividers.
+   - Landmark `<footer class="fixed">` anchoring `The Contenders · Strategic Brand` footer links (`Overview · Index · Archive · About · Contact`), copy *"The Contenders © 2026"*, and `#808080` structural dividers.

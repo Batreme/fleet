@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: brandonyasin-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `brandonyasin-com` (**Brandon Yasin — Creative Director & Designer**)
 - **Production URL**: [https://brandonyasin.com](https://brandonyasin.com)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#cec9bb` canvas, `#111111` ink, `#ffeb48` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#cec9bb` canvas, `#111111` ink, `#263b1c` accent)
 - **Summary**: Brand, digital and spatial design within lifestyle and luxury. AI scales the production, not the craft. Based in Denmark, working globally.
 - **Total Clean CSS Variables Extracted**: `18` (curated live-grounded set below)
 
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 90.144px`, `line-height: 111.779px`, `font-weight: 400`, `letter-spacing: -3.60576px`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 40.032px`, `line-height: 48.0384px`, `font-weight: 400`, `letter-spacing: -1.60128px`)
-- **Body Copy**: live computed `body` (`font-size: 15.984px`, `line-height: 20.7792px`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 15.984px`, `line-height: 20.7792px`, `font-weight: 400`); rule `)body` (`letter-spacing: 0`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 12px`, `font-weight: 400`)
 
 ---
@@ -37,11 +37,10 @@ http_status: 200
 | **Primary Canvas Substrate** | `#cec9bb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#111111` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f8f6f2` | `var(--color-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffeb48` | `::-moz-placeholder { color: #ffeb48 }` |
-| **Secondary / Muted Copy** | `#8c1919` | `label span { color: #8c1919 }` |
-| **Structural Hairline Border** | `#ffffff` | `:before { border: #ffffff }` |
+| **Interactive Accent / Highlight** | `#263b1c` | `var(--color-green)` in `:root` |
+| **Secondary / Muted Copy** | `#222222` | `textarea { color: #222222 }` |
+| **Structural Hairline Border** | `#a4a196` | calibrated hairline divider step between `#cec9bb` and `#111111` |
 | **Variable Token (`--selection-bg`)** | `#443000` | `var(--selection-bg)` in `:root` |
-| **Variable Token (`--color-green`)** | `#263b1c` | `var(--color-green)` in `:root` |
 
 ---
 
@@ -69,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `brandonyasin-com`)**:
-   - Landmark `<header class="header font-body-12">` (`1440x84px`) hosting `Brandon Yasin — Creative Director & ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hid="initial-time-theme"`, `data-v-b4d4802c`, `data-slug="/archive"`, `data-menu-title-lag`), and stylesheet rule `.font-headline-1 { letter-spacing:-.04em;font:400 5.4rem/1.24 Neue Haas Unica Pro,Helvetica... }`.
+   - Landmark `<header class="header font-body-12">` (`1440x84px`) hosting `Brandon Yasin — Creative Director & ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-b4d4802c`, `data-slug="/archive"`, `data-menu-title-lag`, `data-v-f18b5448`), and stylesheet rule `.font-headline-1 { letter-spacing:-.04em;font:400 5.4rem/1.24 Neue Haas Unica Pro,Helvetica... }`.
 2. **Hero Stage & Focal Lead (<section.archive-container> — `archive`)**:
    - Landmark `<section class="archive-container container">` presenting display lead `archive` and copy excerpt *"Every project begins with observation. Understanding the context,"* over `#cec9bb` canvas and `#111111` ink.
 3. **Primary Showcase & Content Grid (<section.header> — `Every project begins with observat`)**:
-   - Landmark `<section class="header about-header">` rendering section `Every project begins with observation. Understan` with copy *"Brandon Awwwards Site of the day SOTD Yasin Site of the day SOTD "*, asset references (`entry.CxmSBJR3.css`, `BUkWhEWa.js`, `DK3Fl9T5.js`, `IQKDJ7dv.js`), and grid rule `.font-headline-2 { letter-spacing:0;font:251 2.8rem/1.2 Neue Haas Unica Pro,Helvetica Neue,... }`.
-4. **Interactive Detail & Feature Matrix (<section.holder> — `Brandon Awwwards Site of the day S`)**:
-   - Landmark `<section class="holder">` framing `Brandon Awwwards Site of the day SOTD Yasin Site` and `Brandon Awwwards Site of the day SOTD` (*"Brandon Awwwards Site of the day SOTD"*) with `#f8f6f2` surface cards, `#ffeb48` accents, and `.font-headline-2-large { letter-spacing:0;font:251 5.5rem/1.24 Neue Haas Unica Pro,Helvetica Neue... }`.
+   - Landmark `<section class="header about-header">` rendering section `Every project begins with observation. Understan` with copy *"Local Time Time Travel ✕"*, asset references (`entry.CxmSBJR3.css`, `BESTSELLER.BwMYxazI.jpg`, `COPENHAGEN_FASHION_WEEK.Cif1zX-w.jpg`, `MALL_OF_THE_EMIRATES.Bj_Dy64E.jpg`), and grid rule `.font-headline-2 { letter-spacing:0;font:251 2.8rem/1.2 Neue Haas Unica Pro,Helvetica Neue,... }`.
+4. **Interactive Detail & Feature Matrix (<section.holder> — `Local Time Time Travel ✕`)**:
+   - Landmark `<section class="holder">` framing `Local Time Time Travel ✕` and `01. Creative direction` (*"01. Creative direction"*) with `#f8f6f2` surface cards, `#263b1c` accents, and `.font-headline-2-large { letter-spacing:0;font:251 5.5rem/1.24 Neue Haas Unica Pro,Helvetica Neue... }`.
 5. **Colophon & Global Directory Footer (<footer.menu-tile> — `https://brandonyasin.com`)**:
-   - Landmark `<footer class="menu-tile">` anchoring `Brandon Yasin — Creative Directo` footer links (`Overview · Index · Archive · About · Contact`), copy *"Site of the day SOTD"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="menu-tile">` anchoring `Brandon Yasin — Creative Directo` footer links (`Overview · Index · Archive · About · Contact`), copy *"03. Digital & UI design"*, and `#a4a196` structural dividers.

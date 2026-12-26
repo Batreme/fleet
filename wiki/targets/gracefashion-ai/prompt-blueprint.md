@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: gracefashion-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "gracefashion-ai"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#9ca3af` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: gracefashion-ai
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **KI-Fotostudio für Mode: Bilder ohne Shooting · grace ai** (`https://gracefashion.ai`). KI-Modefotografie aus deinen eigenen Teilen: On-Model-Bilder, Kampagnen und Videos. Als Software oder als Service, rund 80 Prozent unter...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#9ca3af` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9ca3af` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Instrument Sans` across display (`KI-Fotostudio für Modemarken: Softwa`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: .125rem`, padding `.25rem`) with `cubic-bezier(.4,0,.6,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=12201px` / doc `13101px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1536px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.25rem` lateral canvas padding with `.125rem` grid gap.
-- **Border Radius Scale**: `.25rem`, `1rem`, `10px`, `22%`.
+- **Border Radius Scale**: `0.25rem`, `1rem`, `10px`, `22%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: .125rem`).
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#737373` | `.blog-content ul li:before { background: #737373 }` |
-| **Interactive Accent / Highlight** | `#9ca3af` | `textarea::-moz-placeholder { color: #9ca3af }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#737373` | `.blog-content ol li::marker { color: #737373 }` |
-| **Structural Hairline Border** | `#fba9a3` | `60 { border-color: #fba9a3 }` |
+| **Structural Hairline Border** | `#f0f0f0` | `.blog-content td { border-bottom: #f0f0f0 }` |
 | **Variable Token (`--color-cool-gray`)** | `#808285` | `var(--color-cool-gray)` in `:root` |
 | **Variable Token (`--color-light-gray`)** | `#d1d3d4` | `var(--color-light-gray)` in `:root` |
 | **Variable Token (`--color-warm-gray`)** | `#a7a9ac` | `var(--color-warm-gray)` in `:root` |
@@ -83,11 +83,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--font-instrument-sans` | `"Instrument Sans", "Instrument Sans Fallback"` | Typography / Scale Token |
 | `--font-space-grotesk` | `"Space Grotesk", "Space Grotesk Fallback"` | Typography / Scale Token |
 | `--ai-mark-w` | `70vw` | Dimension / Scale Token |
-| `--tw-border-spacing-x` | `0` | Layout / Spatial Grid Token |
-| `--tw-border-spacing-y` | `0` | Layout / Spatial Grid Token |
-| `--tw-translate-x` | `0` | Design System Custom Token |
 | `--gracefashion-ai-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--gracefashion-ai-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--gracefashion-ai-surface` | `#f2f2f2` | Surface Substrate (computed-derived) |
+| `--gracefashion-ai-accent` | `#000000` | Interactive Accent (computed-derived) |
+| `--gracefashion-ai-muted` | `#737373` | Secondary Ink (computed-derived) |
 
 ---
 
@@ -99,10 +99,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-display: var(--font-sans)`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 66px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--font-display: var(--font-sans)`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 66px`, `line-height: 69.3px`, `font-weight: 500`, `letter-spacing: -2.244px`); rule `h2` (`font-size: clamp(21px,16.62px + 1.124vw,...`, `line-height: 1.15`, `letter-spacing: -.026em`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 18px`, `line-height: 1.5`, `letter-spacing: -.011em`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -112,9 +112,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.transition`**: `transition: .15s` extracted from `gracefashion-ai` stylesheet.
-- **Selector `.transition-\[fill\]`**: `transition: .15s` extracted from `gracefashion-ai` stylesheet.
-- **Selector `.transition-\[filter\]`**: `transition: .15s` extracted from `gracefashion-ai` stylesheet.
+- **Selector `.page-surface`**: `transition: background-color .7s` extracted from `gracefashion-ai` stylesheet.
+- **Selector `.blog-content a`**: `transition: text-decoration-color .2s` extracted from `gracefashion-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<nav.top-0>` and `<section.bg-black>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.page-surface>` and `<section.bg-black>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -136,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.page-surface> (w=1440px)                      | │
 │ | H1: KI-Fotostudio für Modemarken: Software und Servic...           | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #9ca3af                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.bg-black>) max-w: 1536px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.top-0> — `gracefashion-ai`)**:
-   - Landmark `<nav class="top-0 left-0">` (`1440x56px`) hosting `KI-Fotostudio für Mode: Bilder ohne ` navigation (`Software · Service · Ratgeber · Team · Demo buchen`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`), and stylesheet rule `.vGn8MW_className { font-family:Instrument Sans,Instrument Sans Fallback;font-style:normal }`.
+   - Landmark `<nav class="top-0 left-0">` (`1440x56px`) hosting `KI-Fotostudio für Mode: Bilder ohne ` navigation (`Software · Service · Ratgeber · Team · Demo buchen`), DOM attributes (`data-target="gracefashion-ai"`), and stylesheet rule `.vGn8MW_className { font-family:Instrument Sans,Instrument Sans Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.page-surface> — `KI-Fotostudio für Modemarken: Soft`)**:
    - Landmark `<section class="page-surface px-8">` presenting display lead `KI-Fotostudio für Modemarken: Software und Servic...` and copy excerpt *"Models ohne Buchung."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.bg-black> — `Du entscheidest, was die Welt sehe`)**:
-   - Landmark `<section class="bg-black">` rendering section `Du entscheidest, was die Welt sehen und tragen soll.` with copy *"Du entscheidest, was die Welt"*, asset references (`237858b39a32779d-s.p.1ii7211jqpzi...`, `4cf231d25563e07b-s.p.3uuun_-7zsf1...`, `62f37606a5bd6f6f-s.p.3wn_q526zaol...`, `92b6de9cb55945e2-s.p.44ks8kcggj01...`), and grid rule `.vGn8MW_variable { --font-instrument-sans:"Instrument Sans", "Instrument Sans Fallback" }`.
+   - Landmark `<section class="bg-black">` rendering section `Du entscheidest, was die Welt sehen und tragen soll.` with copy *"Du entscheidest, was die Welt"*, asset references (`237858b39a32779d-s.p.1ii7211jqpzi...`, `4cf231d25563e07b-s.p.3uuun_-7zsf1...`, `62f37606a5bd6f6f-s.p.3wn_q526zaol...`, `92b6de9cb55945e2-s.p.44ks8kcggj01...`), and grid rule `.wdTYSa_className { font-family:Space Grotesk,Space Grotesk Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-neutral-900> — `Du entscheidest, was die Welt`)**:
-   - Landmark `<section class="bg-neutral-900 relative">` framing `Du entscheidest, was die Welt` and `sehen und tragen soll.` (*"sehen und tragen soll."*) with `#737373` surface cards, `#9ca3af` accents, and `.wdTYSa_className { font-family:Space Grotesk,Space Grotesk Fallback;font-style:normal }`.
+   - Landmark `<section class="bg-neutral-900 relative">` framing `Du entscheidest, was die Welt` and `sehen und tragen soll.` (*"sehen und tragen soll."*) with `#f2f2f2` surface cards, `#000000` accents, and `body { line-height:inherit;margin:0 }`.
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://gracefashion.ai`)**:
-   - Landmark `<footer class="relative text-white">` anchoring `KI-Fotostudio für Mode: Bilder o` footer links (`Software · Service · Ratgeber · Team · Demo buchen`), copy *"Aus deinem Produkt wird ein ganzes Shooting. In Minuten."*, and `#fba9a3` structural dividers.
+   - Landmark `<footer class="relative text-white">` anchoring `KI-Fotostudio für Mode: Bilder o` footer links (`Software · Service · Ratgeber · Team · Demo buchen`), copy *"Aus deinem Produkt wird ein ganzes Shooting. In Minuten."*, and `#f0f0f0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `7%`): Active landmark `Du entscheidest, was die Welt sehen und tragen soll.` · sticky/fixed elements: `2`
@@ -205,11 +204,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `gracefashion-ai` (**KI-Fotostudio für Mode: Bilder ohne Shooting · grace ai** — `https://gracefashion.ai`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#9ca3af` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent).
 - **Identity & Domain Context**: KI-Modefotografie aus deinen eigenen Teilen: On-Model-Bilder, Kampagnen und Videos. Als Software oder als Service, rund 80 Prozent unter...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#9ca3af`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9ca3af` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Instrument Sans` across display (`KI-Fotostudio für Modemarken: Softwa`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: .125rem`, padding `.25rem`) with `cubic-bezier(.4,0,.6,1)` easing.
 
@@ -229,21 +228,21 @@ Declare and consume these exact custom properties extracted from `gracefashion-a
   --font-instrument-sans: "Instrument Sans", "Instrument Sans Fallback"; /* Typography / Scale Token (gracefashion-ai) */
   --font-space-grotesk: "Space Grotesk", "Space Grotesk Fallback"; /* Typography / Scale Token (gracefashion-ai) */
   --ai-mark-w: 70vw; /* Dimension / Scale Token (gracefashion-ai) */
-  --tw-border-spacing-x: 0; /* Layout / Spatial Grid Token (gracefashion-ai) */
-  --tw-border-spacing-y: 0; /* Layout / Spatial Grid Token (gracefashion-ai) */
-  --tw-translate-x: 0; /* Design System Custom Token (gracefashion-ai) */
   --gracefashion-ai-bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (gracefashion-ai) */
   --gracefashion-ai-ink: #000000; /* Primary Typography Ink (computed-derived) (gracefashion-ai) */
+  --gracefashion-ai-surface: #f2f2f2; /* Surface Substrate (computed-derived) (gracefashion-ai) */
+  --gracefashion-ai-accent: #000000; /* Interactive Accent (computed-derived) (gracefashion-ai) */
+  --gracefashion-ai-muted: #737373; /* Secondary Ink (computed-derived) (gracefashion-ai) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#737373` — grounded in `.blog-content ul li:before { background: #737373 }`
-- **Interactive Accent / Highlight**: `#9ca3af` — grounded in `textarea::-moz-placeholder { color: #9ca3af }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#737373` — grounded in `.blog-content ol li::marker { color: #737373 }`
-- **Structural Hairline Border**: `#fba9a3` — grounded in `60 { border-color: #fba9a3 }`
+- **Structural Hairline Border**: `#f0f0f0` — grounded in `.blog-content td { border-bottom: #f0f0f0 }`
 - **Variable Token (`--color-cool-gray`)**: `#808285` — grounded in `var(--color-cool-gray)` in `:root`
 - **Variable Token (`--color-light-gray`)**: `#d1d3d4` — grounded in `var(--color-light-gray)` in `:root`
 - **Variable Token (`--color-warm-gray`)**: `#a7a9ac` — grounded in `var(--color-warm-gray)` in `:root`
@@ -256,34 +255,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: .125rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding
 - **Media Queries**: `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)`
-- **Corner Radii**: `.25rem`, `1rem`, `10px`, `22%`
+- **Corner Radii**: `0.25rem`, `1rem`, `10px`, `22%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Instrument Sans`
 - **Body Font Stack**: `Instrument Sans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-display: var(--font-sans)`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 66px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--font-display: var(--font-sans)`
 - **H2 Section Rule**: live computed `h2` (`font-size: 66px`, `line-height: 69.3px`, `font-weight: 500`, `letter-spacing: -2.244px`); rule `h2` (`font-size: clamp(21px,16.62px + 1.124vw,...`, `line-height: 1.15`, `letter-spacing: -.026em`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 18px`, `line-height: 1.5`, `letter-spacing: -.011em`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `gracefashion-ai` (`KI-Fotostudio für Mode: Bilder ohne Shooting · grace ai`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.top-0> — `gracefashion-ai`)**:
-   - DOM & Selectors: Landmark `<nav class="top-0 left-0">` (`1440x56px`) hosting `KI-Fotostudio für Mode: Bilder ohne ` navigation (`Software · Service · Ratgeber · Team · Demo buchen`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`), and stylesheet rule `.vGn8MW_className { font-family:Instrument Sans,Instrument Sans Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.top-0> — `gracefashion-ai`)` (`gracefashion-ai`) adapts across `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Software · Service · Ratgeber · Team · Demo buchen`.
+   - DOM & Selectors: Landmark `<nav class="top-0 left-0">` (`1440x56px`) hosting `KI-Fotostudio für Mode: Bilder ohne ` navigation (`Software · Service · Ratgeber · Team · Demo buchen`), DOM attributes (`data-target="gracefashion-ai"`), and stylesheet rule `.vGn8MW_className { font-family:Instrument Sans,Instrument Sans Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.top-0> — gracefashion-ai)** (`gracefashion-ai`) adapts across `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Software · Service · Ratgeber · Team · Demo buchen`.
 2. **Hero Stage & Focal Lead (<section.page-surface> — `KI-Fotostudio für Modemarken: Soft`)**:
    - DOM & Selectors: Landmark `<section class="page-surface px-8">` presenting display lead `KI-Fotostudio für Modemarken: Software und Servic...` and copy excerpt *"Models ohne Buchung."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `KI-Fotostudio für Modemarken: Software und Servic...`.
 3. **Primary Showcase & Content Grid (<section.bg-black> — `Du entscheidest, was die Welt sehe`)**:
-   - DOM & Selectors: Landmark `<section class="bg-black">` rendering section `Du entscheidest, was die Welt sehen und tragen soll.` with copy *"Du entscheidest, was die Welt"*, asset references (`237858b39a32779d-s.p.1ii7211jqpzi...`, `4cf231d25563e07b-s.p.3uuun_-7zsf1...`, `62f37606a5bd6f6f-s.p.3wn_q526zaol...`, `92b6de9cb55945e2-s.p.44ks8kcggj01...`), and grid rule `.vGn8MW_variable { --font-instrument-sans:"Instrument Sans", "Instrument Sans Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bg-black> — `Du entscheidest, was die Welt sehe`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: .125rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bg-black">` rendering section `Du entscheidest, was die Welt sehen und tragen soll.` with copy *"Du entscheidest, was die Welt"*, asset references (`237858b39a32779d-s.p.1ii7211jqpzi...`, `4cf231d25563e07b-s.p.3uuun_-7zsf1...`, `62f37606a5bd6f6f-s.p.3wn_q526zaol...`, `92b6de9cb55945e2-s.p.44ks8kcggj01...`), and grid rule `.wdTYSa_className { font-family:Space Grotesk,Space Grotesk Fallback;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bg-black> — Du entscheidest, was die Welt sehe)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: .125rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.bg-neutral-900> — `Du entscheidest, was die Welt`)**:
-   - DOM & Selectors: Landmark `<section class="bg-neutral-900 relative">` framing `Du entscheidest, was die Welt` and `sehen und tragen soll.` (*"sehen und tragen soll."*) with `#737373` surface cards, `#9ca3af` accents, and `.wdTYSa_className { font-family:Space Grotesk,Space Grotesk Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.bg-neutral-900> — `Du entscheidest, was die Welt`)` uses `.25rem`, `1rem`, `10px`, `22%` radii, `#9ca3af` highlights, and assets (237858b39a32779d-s.p.1ii7211jqpzi..., 4cf231d25563e07b-s.p.3uuun_-7zsf1..., 62f37606a5bd6f6f-s.p.3wn_q526zaol...).
+   - DOM & Selectors: Landmark `<section class="bg-neutral-900 relative">` framing `Du entscheidest, was die Welt` and `sehen und tragen soll.` (*"sehen und tragen soll."*) with `#f2f2f2` surface cards, `#000000` accents, and `body { line-height:inherit;margin:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-neutral-900> — Du entscheidest, was die Welt)** uses `0.25rem`, `1rem`, `10px`, `22%` radii, `#000000` highlights, and assets (237858b39a32779d-s.p.1ii7211jqpzi..., 4cf231d25563e07b-s.p.3uuun_-7zsf1..., 62f37606a5bd6f6f-s.p.3wn_q526zaol...).
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://gracefashion.ai`)**:
-   - DOM & Selectors: Landmark `<footer class="relative text-white">` anchoring `KI-Fotostudio für Mode: Bilder o` footer links (`Software · Service · Ratgeber · Team · Demo buchen`), copy *"Aus deinem Produkt wird ein ganzes Shooting. In Minuten."*, and `#fba9a3` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.relative> — `https://gracefashion.ai`)` aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `.25rem` lateral canvas padding with `.125rem` grid gap and attributes (data-precedence="next", data-sdkn="@vercel/analytics/react", data-sdkv="2.0.1").
+   - DOM & Selectors: Landmark `<footer class="relative text-white">` anchoring `KI-Fotostudio für Mode: Bilder o` footer links (`Software · Service · Ratgeber · Team · Demo buchen`), copy *"Aus deinem Produkt wird ein ganzes Shooting. In Minuten."*, and `#f0f0f0` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.relative> — https://gracefashion.ai)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `.25rem` lateral canvas padding with `.125rem` grid gap and attributes (gracefashion-ai).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Models ohne Buchung."*
@@ -295,20 +294,21 @@ Scaffold `gracefashion-ai` (`KI-Fotostudio für Mode: Bilder ohne Shooting · gr
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`gracefashion-ai`)**:
 - `.vGn8MW_className { font-family:Instrument Sans,Instrument Sans Fallback;font-style:normal }`
-- `.vGn8MW_variable { --font-instrument-sans:"Instrument Sans", "Instrument Sans Fallback" }`
 - `.wdTYSa_className { font-family:Space Grotesk,Space Grotesk Fallback;font-style:normal }`
-- `.wdTYSa_variable { --font-space-grotesk:"Space Grotesk", "Space Grotesk Fallback" }`
-- `after { box-sizing:border-box;border:0 solid e5e7eb }`
+- `body { line-height:inherit;margin:0 }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `.transition`**: `transition: .15s` extracted from `gracefashion-ai` stylesheet.
-- **Selector `.transition-\[fill\]`**: `transition: .15s` extracted from `gracefashion-ai` stylesheet.
-- **Selector `.transition-\[filter\]`**: `transition: .15s` extracted from `gracefashion-ai` stylesheet.
+- **Selector `.page-surface`**: `transition: background-color .7s` extracted from `gracefashion-ai` stylesheet.
+- **Selector `.blog-content a`**: `transition: text-decoration-color .2s` extracted from `gracefashion-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<nav.top-0>` and `<section.bg-black>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.page-surface>` and `<section.bg-black>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13101px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Hero (0%) -> Du entscheidest, was die We... (7%) -> Du entscheidest, was die We... (21%) -> Section @ 42% (42%) -> Jedes Detail sitzt. (56%) -> Dein Team erstellt die Bilder. (77%) -> Software: Dein Team erstell... (98%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, direct), `/service/e-commerce` (detail, direct), `/team` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`gracefashion-ai`)**: Orchestrate `<section.page-surface>` (`KI-Fotostudio für Modemarken: Sof...`, `66.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`gracefashion-ai`)**: Implement `native` progression up to `13101px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`gracefashion-ai`)**: Hero (0%) -> Du entscheidest, was die We... (7%) -> Du entscheidest, was die We... (21%) -> Section @ 42% (42%) -> Jedes Detail sitzt. (56%) -> Dein Team erstellt die Bilder. (77%) -> Software: Dein Team erstell... (98%) -> Footer (100%).
+- **Hover & State Micro-Physics (`gracefashion-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.page-surface>` and `<section.bg-black>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`gracefashion-ai`)**: Scaffold internal routes `/blog` (listing, direct), `/service/e-commerce` (detail, direct), `/team` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `gracefashion-ai`.

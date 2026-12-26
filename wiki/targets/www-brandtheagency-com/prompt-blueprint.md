@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-brandtheagency-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-brandtheagency-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 3
 subpages_crawled: 0
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e4351e`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#f6f6f6`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-brandtheagency-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **BR& – Creating brands that make you smile** (`https://www.brandtheagency.com/`). BR& is a creative agency based in Dubai offering branding, marketing, strategy, advertising and social media services. Blending local exp...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e4351e`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#f6f6f6`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e4351e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f6f6f6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Gloock` for display copy (`creating brands that make you smile`) with `Helvetica Neue` and `Pixelify Sans`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.175,.885,.32,1.275)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.175,.885,.32,1.275)` easing and Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×2484px` (`assets/desktop-journey.webp`, `3` keyframes up to `y=904px` / doc `1804px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `17px` lateral canvas padding with `var(--form-field-checkbox-space-between-icon-and-text)` grid gap.
-- **Border Radius Scale**: `1000px`, `3px`, `.4rem`, `0.4rem`.
+- **Border Radius Scale**: `1000px`, `3px`, `0.4rem`, `10px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`).
@@ -61,10 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `button` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#3e3e3e` | `.sqs-system-error input.disable... { background-color: #3e3e3e }` |
-| **Interactive Accent / Highlight** | `#e4351e` | `ontent .buttons .confirmation-b... { background-color: #e4351e }` |
+| **Elevated Surface / Card Substrate** | `#3e3e3e` | `.sqs-action-overlay { background-color: #3e3e3e }` |
+| **Interactive Accent / Highlight** | `#f6f6f6` | `.sqsp-tooltip .buttons a.reject... { background-color: #f6f6f6 }` |
 | **Secondary / Muted Copy** | `#efeee9` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#262626` | `.T7RRDU2nDIcMmFA2 { border-color: #262626 }` |
+| **Structural Hairline Border** | `#262626` | `.sqs-spin.light { border-top-color: #262626 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -97,9 +97,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 67.84px`, `line-height: 94.976px`, `font-weight: 400`); CSS variables `--heading-1-size: 4.6rem`, `--heading-1-size-value: 4.6`; rule `.title` (`font-size: 1rem`, `line-height: 1.4`, `font-weight: 500`).
-- **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 29.824px`, `line-height: 34.6436px`, `font-weight: 400`); CSS variables `--heading-2-size: 4rem`, `--heading-2-size-value: 4`.
+- **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 29.824px`, `line-height: 34.6436px`, `font-weight: 400`); CSS variables `--heading-2-size: 4rem`, `--heading-2-size-value: 4`; rule `)h2` (`line-height: calc(var(--heading-fo...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font-font-family: "Helvetica Neue",Arial,sans-serif`, `--body-font-font-style: normal`, `--body-font-font-weight: 400`; rule `p` (`line-height: 1.68em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Pixelify Sans"`; rule `.caption` (`font-size: 12px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Pixelify Sans"`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,10 +110,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.HJfcnBEmS6s00rth`**: `transition: background-color .1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
-- **Selector `aption-overlay-hover .image-capti...`**: `transition: opacity .1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
-- **Selector `layout-caption-overlay-hover .ima...`**: `transition: margin-bottom .1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
+- **Selector `.image-block-v2:not([class*=-animation-])`**: `transition: opacity 1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
+- **Selector `.product-list .product-list-item`**: `transition: opacity 1s ease,transform 1s ease` extracted from `www-brandtheagency-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.175,.885,.32,1.275)`)**: Governs interactive state transitions across `<header.yui3-js-enabled>` and `<section.region>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `1804px`, deepest scrollY reached `904px` across `3` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -131,7 +131,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.page-regions> (w=1440px)                      | │
 │ | H1: creating brands that make you smile                            | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #e4351e                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #f6f6f6                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.region>) max-w: 1440px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -166,13 +166,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.yui3-js-enabled> — `www-brandtheagency-com`)**:
-   - Landmark `<header class="yui3-js-enabled">` (`1440px`) hosting `BR& – Creating brands that make you ` navigation (`Subscribe · our services · projects · careers · contact us`), DOM attributes (`data-sqsp-font-ids="6a313988fd7025398af25..."`, `data-name="static-context"`, `data-sqs-type="cookiepreferencesgetter"`, `data-motion-style="m-6b08526a3060ed6bcdf2"`), and stylesheet rule `.J5FOAYd29BA3bVlN { animation-name:spin;animation-duration:1s;animation-timing-function:line... }`.
+   - Landmark `<header class="yui3-js-enabled">` (`1440px`) hosting `BR& – Creating brands that make you ` navigation (`Subscribe · our services · projects · careers · contact us`), DOM attributes (`data-animation-state="booted"`, `data-collection-id="690776f96efbcb796b1f1216"`, `data-item-id`, `data-regions-source="collection"`), and stylesheet rule `.J5FOAYd29BA3bVlN { animation-name:spin;animation-duration:1s;animation-timing-function:line... }`.
 2. **Hero Stage & Focal Lead (<article.page-regions> — `creating brands that make you smil`)**:
-   - Landmark `<article class="page-regions">` presenting display lead `creating brands that make you smile` and copy excerpt *"creating brands that make you smile"* over `#000000` canvas and `#ffffff` ink.
+   - Landmark `<article class="page-regions">` presenting display lead `creating brands that make you smile` and copy excerpt *"BR& is a creative agency based in Dubai offering branding, market"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.region> — `creating brands that make you smil`)**:
-   - Landmark `<section class="region">` rendering section `creating brands that make you smile creating bran...` with copy *"creating brands that make you smile"*, asset references (`favicon.ico`, `www.brandtheagency.com`, `BR%26_banner.jpg`, `images.squarespace-cdn.com`), and grid rule `.n0vbvuFosektXczs { animation-name:fadeout;animation-iteration-count:1 }`.
+   - Landmark `<section class="region">` rendering section `creating brands that make you smile creating bran...` with copy *"creating brands that make you smile"*, asset references (`www.brandtheagency.com`, `BR%26_banner.jpg`, `images.squarespace-cdn.com`, `file.squarespace-cdn.com`), and grid rule `.n0vbvuFosektXczs { animation-name:fadeout;animation-iteration-count:1 }`.
 4. **Interactive Detail & Feature Matrix (<section.page-section> — `www-brandtheagency-com Interactive`)**:
-   - Landmark `<section class="page-section full-bleed-section">` framing `www-brandtheagency-com Interactive Matrix` and `www-brandtheagency-com Archive & Directory` (*"creating brands that make you smile creating bran..."*) with `#3e3e3e` surface cards, `#e4351e` accents, and `.hWuyu_pGCLQnxiCx { animation-name:fadein;animation-iteration-count:1 }`.
+   - Landmark `<section class="page-section full-bleed-section">` framing `www-brandtheagency-com Interactive Matrix` and `www-brandtheagency-com Archive & Directory` (*"creating brands that make you smile creating bran..."*) with `#3e3e3e` surface cards, `#f6f6f6` accents, and `.ZW7PDoaiuIANOlaf { animation-name:riseandfadein;animation-iteration-count:1 }`.
 5. **Colophon & Global Directory Footer (<footer.sections> — `https://www.brandtheagency.com/`)**:
    - Landmark `<footer class="sections">` anchoring `BR& – Creating brands that make ` footer links (`Subscribe · our services · projects · careers · contact us`), copy *"www-brandtheagency-com Interactive Matrix"*, and `#262626` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -190,13 +190,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-brandtheagency-com` (**BR& – Creating brands that make you smile** — `https://www.brandtheagency.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e4351e`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#f6f6f6`).
 - **Identity & Domain Context**: BR& is a creative agency based in Dubai offering branding, marketing, strategy, advertising and social media services. Blending local exp...
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#e4351e`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#f6f6f6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e4351e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f6f6f6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Gloock` for display copy (`creating brands that make you smile`) with `Helvetica Neue` and `Pixelify Sans`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.175,.885,.32,1.275)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.175,.885,.32,1.275)` easing and Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-brandtheagency-com` in your global stylesheet:
@@ -225,10 +225,10 @@ Declare and consume these exact custom properties extracted from `www-brandtheag
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#3e3e3e` — grounded in `.sqs-system-error input.disable... { background-color: #3e3e3e }`
-- **Interactive Accent / Highlight**: `#e4351e` — grounded in `ontent .buttons .confirmation-b... { background-color: #e4351e }`
+- **Elevated Surface / Card Substrate**: `#3e3e3e` — grounded in `.sqs-action-overlay { background-color: #3e3e3e }`
+- **Interactive Accent / Highlight**: `#f6f6f6` — grounded in `.sqsp-tooltip .buttons a.reject... { background-color: #f6f6f6 }`
 - **Secondary / Muted Copy**: `#efeee9` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#262626` — grounded in `.T7RRDU2nDIcMmFA2 { border-color: #262626 }`
+- **Structural Hairline Border**: `#262626` — grounded in `.sqs-spin.light { border-top-color: #262626 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×2484px` (multi-frame vertical journey filmstrip (2484px), `1440px` standard desktop width).
@@ -238,55 +238,57 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `17px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:1024px)`
-- **Corner Radii**: `1000px`, `3px`, `.4rem`, `0.4rem`
+- **Corner Radii**: `1000px`, `3px`, `0.4rem`, `10px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Gloock`
 - **Body Font Stack**: `Helvetica Neue`
 - **Monospace / Technical Font Stack**: `Pixelify Sans`
 - **H1 Display Rule**: live computed `h1` (`font-size: 67.84px`, `line-height: 94.976px`, `font-weight: 400`); CSS variables `--heading-1-size: 4.6rem`, `--heading-1-size-value: 4.6`; rule `.title` (`font-size: 1rem`, `line-height: 1.4`, `font-weight: 500`)
-- **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 29.824px`, `line-height: 34.6436px`, `font-weight: 400`); CSS variables `--heading-2-size: 4rem`, `--heading-2-size-value: 4`
+- **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 29.824px`, `line-height: 34.6436px`, `font-weight: 400`); CSS variables `--heading-2-size: 4rem`, `--heading-2-size-value: 4`; rule `)h2` (`line-height: calc(var(--heading-fo...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font-font-family: "Helvetica Neue",Arial,sans-serif`, `--body-font-font-style: normal`, `--body-font-font-weight: 400`; rule `p` (`line-height: 1.68em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Pixelify Sans"`; rule `.caption` (`font-size: 12px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Pixelify Sans"`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-brandtheagency-com` (`BR& – Creating brands that make you smile`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.yui3-js-enabled> — `www-brandtheagency-com`)**:
-   - DOM & Selectors: Landmark `<header class="yui3-js-enabled">` (`1440px`) hosting `BR& – Creating brands that make you ` navigation (`Subscribe · our services · projects · careers · contact us`), DOM attributes (`data-sqsp-font-ids="6a313988fd7025398af25..."`, `data-name="static-context"`, `data-sqs-type="cookiepreferencesgetter"`, `data-motion-style="m-6b08526a3060ed6bcdf2"`), and stylesheet rule `.J5FOAYd29BA3bVlN { animation-name:spin;animation-duration:1s;animation-timing-function:line... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.yui3-js-enabled> — `www-brandtheagency-com`)` (`www-brandtheagency-com`) adapts across `@media (prefers-reduced-motion)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:1024px)` with `cubic-bezier(.175,.885,.32,1.275)`, `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Subscribe · our services · projects · careers · contact us`.
+   - DOM & Selectors: Landmark `<header class="yui3-js-enabled">` (`1440px`) hosting `BR& – Creating brands that make you ` navigation (`Subscribe · our services · projects · careers · contact us`), DOM attributes (`data-animation-state="booted"`, `data-collection-id="690776f96efbcb796b1f1216"`, `data-item-id`, `data-regions-source="collection"`), and stylesheet rule `.J5FOAYd29BA3bVlN { animation-name:spin;animation-duration:1s;animation-timing-function:line... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.yui3-js-enabled> — www-brandtheagency-com)** (`www-brandtheagency-com`) adapts across `@media (prefers-reduced-motion)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:1024px)` with `cubic-bezier(.175,.885,.32,1.275)`, `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Subscribe · our services · projects · careers · contact us`.
 2. **Hero Stage & Focal Lead (<article.page-regions> — `creating brands that make you smil`)**:
-   - DOM & Selectors: Landmark `<article class="page-regions">` presenting display lead `creating brands that make you smile` and copy excerpt *"creating brands that make you smile"* over `#000000` canvas and `#ffffff` ink.
+   - DOM & Selectors: Landmark `<article class="page-regions">` presenting display lead `creating brands that make you smile` and copy excerpt *"BR& is a creative agency based in Dubai offering branding, market"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `creating brands that make you smile`.
 3. **Primary Showcase & Content Grid (<section.region> — `creating brands that make you smil`)**:
-   - DOM & Selectors: Landmark `<section class="region">` rendering section `creating brands that make you smile creating bran...` with copy *"creating brands that make you smile"*, asset references (`favicon.ico`, `www.brandtheagency.com`, `BR%26_banner.jpg`, `images.squarespace-cdn.com`), and grid rule `.n0vbvuFosektXczs { animation-name:fadeout;animation-iteration-count:1 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.region> — `creating brands that make you smil`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`) on desktop and Single-column vertical stack at `390px` viewport width with `17px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="region">` rendering section `creating brands that make you smile creating bran...` with copy *"creating brands that make you smile"*, asset references (`www.brandtheagency.com`, `BR%26_banner.jpg`, `images.squarespace-cdn.com`, `file.squarespace-cdn.com`), and grid rule `.n0vbvuFosektXczs { animation-name:fadeout;animation-iteration-count:1 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.region> — creating brands that make you smil)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`) on desktop and Single-column vertical stack at `390px` viewport width with `17px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.page-section> — `www-brandtheagency-com Interactive`)**:
-   - DOM & Selectors: Landmark `<section class="page-section full-bleed-section">` framing `www-brandtheagency-com Interactive Matrix` and `www-brandtheagency-com Archive & Directory` (*"creating brands that make you smile creating bran..."*) with `#3e3e3e` surface cards, `#e4351e` accents, and `.hWuyu_pGCLQnxiCx { animation-name:fadein;animation-iteration-count:1 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.page-section> — `www-brandtheagency-com Interactive`)` uses `1000px`, `3px`, `.4rem`, `0.4rem` radii, `#e4351e` highlights, and assets (favicon.ico, www.brandtheagency.com, BR%26_banner.jpg).
+   - DOM & Selectors: Landmark `<section class="page-section full-bleed-section">` framing `www-brandtheagency-com Interactive Matrix` and `www-brandtheagency-com Archive & Directory` (*"creating brands that make you smile creating bran..."*) with `#3e3e3e` surface cards, `#f6f6f6` accents, and `.ZW7PDoaiuIANOlaf { animation-name:riseandfadein;animation-iteration-count:1 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.page-section> — www-brandtheagency-com Interactive)** uses `1000px`, `3px`, `0.4rem`, `10px` radii, `#f6f6f6` highlights, and assets (www.brandtheagency.com, BR%26_banner.jpg, images.squarespace-cdn.com).
 5. **Colophon & Global Directory Footer (<footer.sections> — `https://www.brandtheagency.com/`)**:
    - DOM & Selectors: Landmark `<footer class="sections">` anchoring `BR& – Creating brands that make ` footer links (`Subscribe · our services · projects · careers · contact us`), copy *"www-brandtheagency-com Interactive Matrix"*, and `#262626` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sections> — `https://www.brandtheagency.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `17px` lateral canvas padding with `var(--form-field-checkbox-space-between-icon-and-text)` grid gap and attributes (data-sqsp-font-ids="6a313988fd7025398af25...", data-name="static-context", data-sqs-type="cookiepreferencesgetter").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sections> — https://www.brandtheagency.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `17px` lateral canvas padding with `var(--form-field-checkbox-space-between-icon-and-text)` grid gap and attributes (data-animation-state="booted", data-collection-id="690776f96efbcb796b1f1216", data-item-id).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"creating brands that make you smile"*
+- Lead Copy: *"BR& is a creative agency based in Dubai offering branding, marketing, strategy, advertising and social media services. Blending local exp..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.175,.885,.32,1.275)`, `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-brandtheagency-com`)**:
 - `.J5FOAYd29BA3bVlN { animation-name:spin;animation-duration:1s;animation-timing-function:line... }`
 - `.n0vbvuFosektXczs { animation-name:fadeout;animation-iteration-count:1 }`
-- `.hWuyu_pGCLQnxiCx { animation-name:fadein;animation-iteration-count:1 }`
 - `.ZW7PDoaiuIANOlaf { animation-name:riseandfadein;animation-iteration-count:1 }`
 - `.HJfcnBEmS6s00rth.mVW8qfAVC5cSpu5x { background-color:0000 }`
+- `.sqs-block-form { border-color:var(--tweak-form-block-stroke-color) }`
 - **Per-Selector Transition Rules**:
 - **Selector `.HJfcnBEmS6s00rth`**: `transition: background-color .1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
-- **Selector `aption-overlay-hover .image-capti...`**: `transition: opacity .1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
-- **Selector `layout-caption-overlay-hover .ima...`**: `transition: margin-bottom .1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
+- **Selector `.image-block-v2:not([class*=-animation-])`**: `transition: opacity 1s ease-out` extracted from `www-brandtheagency-com` stylesheet.
+- **Selector `.product-list .product-list-item`**: `transition: opacity 1s ease,transform 1s ease` extracted from `www-brandtheagency-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.175,.885,.32,1.275)`)**: Governs interactive state transitions across `<header.yui3-js-enabled>` and `<section.region>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `1804px` across 3 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Hero (0%) -> creating brands that make y... (94%) -> creating brands that make y... (100%).
+- **Dynamic Hero Entry Choreography (`www-brandtheagency-com`)**: Orchestrate `<article.page-regions>` (`creating brands that make you smile`, `67.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.175,.885,.32,1.275)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-brandtheagency-com`)**: Implement `native` progression up to `1804px` across `3` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-brandtheagency-com`)**: Hero (0%) -> creating brands that make y... (94%) -> creating brands that make y... (100%).
+- **Hover & State Micro-Physics (`www-brandtheagency-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.page-regions>` and `<section.region>` with `cubic-bezier(.175,.885,.32,1.275)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-brandtheagency-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: houseofgiants-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "houseofgiants-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **House of Giants · Product engineering partner** (`https://houseofgiants.com`). House of Giants designs and builds software products. We help you work out what to build, build it, and keep improving it.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo Black` for display copy (`BIG IDEAS. SERIOUS SOFTWARE.`) with `IBM Plex Sans` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .625rem`, padding `.75rem`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .625rem`, padding `.75rem`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5515px` / doc `6415px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.75rem` lateral canvas padding with `.625rem` grid gap.
-- **Border Radius Scale**: `50%`, `999px`, `1.25rem`, `.5rem`.
+- **Border Radius Scale**: `50%`, `999px`, `1.25rem`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .625rem`).
@@ -60,11 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#000000` | `body` default contrast ink (`#000000`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | transparent/inherited card surface over live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#000000` | `body` default contrast ink (`#000000`) |
-| **Secondary / Muted Copy** | `#000000` | secondary opacity step of `body` default contrast ink (`#000000`) |
-| **Structural Hairline Border** | `#000000` | hairline divider derived from secondary opacity step of `body` default contrast ink (`#000000`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `browser-default` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of live computed `html` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,7 +99,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 111.387px`, `line-height: 98.021px`, `font-weight: 400`, `letter-spacing: -4.4555px`); CSS variables `--font-hog-display: "Newsreader", Georgia, serif`, `--text-5xl: 3rem`, `--text-5xl--line-height: 1`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 64px`, `line-height: 70.4px`, `font-weight: 400`, `letter-spacing: -3.4px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: var(--text-title-sm)`, `line-height: var(--text-title-sm--...`, `letter-spacing: var(--text-title-sm--...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-hog-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif`, `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-hog-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-hog-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `houseofgiants-com` stylesheet.
-- **Selector `layer components`**: `transition: background-color var(--motion-duration-fast) var(--motion-ease...` extracted from `houseofgiants-com` stylesheet.
-- **Selector `.site-footer__link`**: `transition: color var(--motion-duration-fast) var(--motion-ease-standard),...` extracted from `houseofgiants-com` stylesheet.
+- **Selector `.site-footer__wordmark`**: `transition: color var(--motion-duration-fast) var(--motion-ease-standard)` extracted from `houseofgiants-com` stylesheet.
+- **Selector `.thing-mark__pupil`**: `transition: transform 90ms var(--motion-ease-standard)` extracted from `houseofgiants-com` stylesheet.
+- **Selector `.case-study-gallery__tile img`**: `transition: scale var(--motion-duration-base) var(--motion-ease-standard)` extracted from `houseofgiants-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-navigation>` and `<section.home-selected-work>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.home-hero>` and `<section.home-selected-work>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6415px`, deepest scrollY reached `5515px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -169,15 +169,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-navigation> — `houseofgiants-com`)**:
-   - Landmark `<header class="site-navigation inset-x-0">` (`1440x61px`) hosting `House of Giants · Product engineerin` navigation (`Work · How we decide · Services · Pricing · About`), DOM attributes (`data-precedence="default"`, `data-precedence="default"`, `data-status="active"`, `data-footprint-ready`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="site-navigation inset-x-0">` (`1440x61px`) hosting `House of Giants · Product engineerin` navigation (`Work · How we decide · Services · Pricing · About`), DOM attributes (`data-status="active"`, `data-footprint-ready`, `data-state="pending"`, `data-fill="script"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `BIG IDEAS. SERIOUS SOFTWARE.`)**:
    - Landmark `<section class="home-hero pt-10">` presenting display lead `BIG IDEAS. SERIOUS SOFTWARE.` and copy excerpt *"We build software, systems and processes for teams that are sick "* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home-selected-work> — `Big Ideas. Serious Software.`)**:
-   - Landmark `<section class="home-selected-work bg-moss">` rendering section `Big Ideas. Serious Software.` with copy *"We've worked with hundreds of amazing brands over the years. Thes"*, asset references (`thing-walk.svg`, `thing-tufts.svg`, `boulder.svg`, `thing-footprint-right.svg`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="home-selected-work bg-moss">` rendering section `Big Ideas. Serious Software.` with copy *"We've worked with hundreds of amazing brands over the years. Thes"*, asset references (`thing-walk.svg`, `thing-tufts.svg`, `boulder.svg`, `thing-footprint-right.svg`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.home-process> — `The Living Proof`)**:
-   - Landmark `<section class="home-process overflow-clip">` framing `The Living Proof` and `Booking system app` (*"PebbleSpaces Booking system app The prototype we inherited was ha"*) with `#ffffff` surface cards, `#000000` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="home-process overflow-clip">` framing `The Living Proof` and `Booking system app` (*"PebbleSpaces Booking system app The prototype we inherited was ha"*) with `#f2f2f2` surface cards, `#000000` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://houseofgiants.com`)**:
-   - Landmark `<footer class="site-footer">` anchoring `House of Giants · Product engine` footer links (`Work · How we decide · Services · Pricing · About`), copy *"The prototype we inherited was half-built and the first loca"*, and `#000000` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `House of Giants · Product engine` footer links (`Work · How we decide · Services · Pricing · About`), copy *"The prototype we inherited was half-built and the first loca"*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `BIG IDEAS. SERIOUS SOFTWARE.` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `15%`): Active landmark `THE LIVING PROOF` · sticky/fixed elements: `0`
@@ -209,7 +209,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo Black` for display copy (`BIG IDEAS. SERIOUS SOFTWARE.`) with `IBM Plex Sans` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .625rem`, padding `.75rem`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .625rem`, padding `.75rem`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `houseofgiants-com` in your global stylesheet:
@@ -237,11 +237,11 @@ Declare and consume these exact custom properties extracted from `houseofgiants-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#000000` — grounded in `body` default contrast ink (`#000000`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in transparent/inherited card surface over live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#000000` — grounded in `body` default contrast ink (`#000000`)
-- **Secondary / Muted Copy**: `#000000` — grounded in secondary opacity step of `body` default contrast ink (`#000000`)
-- **Structural Hairline Border**: `#000000` — grounded in hairline divider derived from secondary opacity step of `body` default contrast ink (`#000000`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `browser-default` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of live computed `html` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -251,7 +251,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .625rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.75rem` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (width>=64rem)`, `@media (width>=48rem)`, `@media (scripting:enabled) and (prefers-reduced-motion:no-prefer...`
-- **Corner Radii**: `50%`, `999px`, `1.25rem`, `.5rem`
+- **Corner Radii**: `50%`, `999px`, `1.25rem`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Archivo Black`
@@ -260,25 +260,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 111.387px`, `line-height: 98.021px`, `font-weight: 400`, `letter-spacing: -4.4555px`); CSS variables `--font-hog-display: "Newsreader", Georgia, serif`, `--text-5xl: 3rem`, `--text-5xl--line-height: 1`
 - **H2 Section Rule**: live computed `h2` (`font-size: 64px`, `line-height: 70.4px`, `font-weight: 400`, `letter-spacing: -3.4px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: var(--text-title-sm)`, `line-height: var(--text-title-sm--...`, `letter-spacing: var(--text-title-sm--...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-hog-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif`, `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-hog-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-hog-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `houseofgiants-com` (`House of Giants · Product engineering partner`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-navigation> — `houseofgiants-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-navigation inset-x-0">` (`1440x61px`) hosting `House of Giants · Product engineerin` navigation (`Work · How we decide · Services · Pricing · About`), DOM attributes (`data-precedence="default"`, `data-precedence="default"`, `data-status="active"`, `data-footprint-ready`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-navigation> — `houseofgiants-com`)` (`houseofgiants-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width>=64rem)`, `@media (width>=48rem)`, `@media (scripting:enabled) and (prefers-reduced-motion:no-prefer...` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Work · How we decide · Services · Pricing · About`.
+   - DOM & Selectors: Landmark `<header class="site-navigation inset-x-0">` (`1440x61px`) hosting `House of Giants · Product engineerin` navigation (`Work · How we decide · Services · Pricing · About`), DOM attributes (`data-status="active"`, `data-footprint-ready`, `data-state="pending"`, `data-fill="script"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-navigation> — houseofgiants-com)** (`houseofgiants-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width>=64rem)`, `@media (width>=48rem)`, `@media (scripting:enabled) and (prefers-reduced-motion:no-prefer...` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Work · How we decide · Services · Pricing · About`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `BIG IDEAS. SERIOUS SOFTWARE.`)**:
    - DOM & Selectors: Landmark `<section class="home-hero pt-10">` presenting display lead `BIG IDEAS. SERIOUS SOFTWARE.` and copy excerpt *"We build software, systems and processes for teams that are sick "* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `BIG IDEAS. SERIOUS SOFTWARE.`.
 3. **Primary Showcase & Content Grid (<section.home-selected-work> — `Big Ideas. Serious Software.`)**:
-   - DOM & Selectors: Landmark `<section class="home-selected-work bg-moss">` rendering section `Big Ideas. Serious Software.` with copy *"We've worked with hundreds of amazing brands over the years. Thes"*, asset references (`thing-walk.svg`, `thing-tufts.svg`, `boulder.svg`, `thing-footprint-right.svg`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home-selected-work> — `Big Ideas. Serious Software.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .625rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.75rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home-selected-work bg-moss">` rendering section `Big Ideas. Serious Software.` with copy *"We've worked with hundreds of amazing brands over the years. Thes"*, asset references (`thing-walk.svg`, `thing-tufts.svg`, `boulder.svg`, `thing-footprint-right.svg`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home-selected-work> — Big Ideas. Serious Software.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .625rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.75rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home-process> — `The Living Proof`)**:
-   - DOM & Selectors: Landmark `<section class="home-process overflow-clip">` framing `The Living Proof` and `Booking system app` (*"PebbleSpaces Booking system app The prototype we inherited was ha"*) with `#ffffff` surface cards, `#000000` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home-process> — `The Living Proof`)` uses `50%`, `999px`, `1.25rem`, `.5rem` radii, `#000000` highlights, and assets (thing-walk.svg, thing-tufts.svg, boulder.svg).
+   - DOM & Selectors: Landmark `<section class="home-process overflow-clip">` framing `The Living Proof` and `Booking system app` (*"PebbleSpaces Booking system app The prototype we inherited was ha"*) with `#f2f2f2` surface cards, `#000000` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home-process> — The Living Proof)** uses `50%`, `999px`, `1.25rem`, `0.5rem` radii, `#000000` highlights, and assets (thing-walk.svg, thing-tufts.svg, boulder.svg).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://houseofgiants.com`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `House of Giants · Product engine` footer links (`Work · How we decide · Services · Pricing · About`), copy *"The prototype we inherited was half-built and the first loca"*, and `#000000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://houseofgiants.com`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `.75rem` lateral canvas padding with `.625rem` grid gap and attributes (data-precedence="default", data-precedence="default", data-status="active").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `House of Giants · Product engine` footer links (`Work · How we decide · Services · Pricing · About`), copy *"The prototype we inherited was half-built and the first loca"*, and `#c7c7c7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://houseofgiants.com)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `.75rem` lateral canvas padding with `.625rem` grid gap and attributes (data-status="active", data-footprint-ready, data-state="pending").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We build software, systems and processes for teams that are sick of getting advice..."*
@@ -289,22 +289,23 @@ Scaffold `houseofgiants-com` (`House of Giants · Product engineering partner`) 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`houseofgiants-com`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `houseofgiants-com` stylesheet.
-- **Selector `layer components`**: `transition: background-color var(--motion-duration-fast) var(--motion-ease...` extracted from `houseofgiants-com` stylesheet.
-- **Selector `.site-footer__link`**: `transition: color var(--motion-duration-fast) var(--motion-ease-standard),...` extracted from `houseofgiants-com` stylesheet.
+- **Selector `.site-footer__wordmark`**: `transition: color var(--motion-duration-fast) var(--motion-ease-standard)` extracted from `houseofgiants-com` stylesheet.
+- **Selector `.thing-mark__pupil`**: `transition: transform 90ms var(--motion-ease-standard)` extracted from `houseofgiants-com` stylesheet.
+- **Selector `.case-study-gallery__tile img`**: `transition: scale var(--motion-duration-base) var(--motion-ease-standard)` extracted from `houseofgiants-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-navigation>` and `<section.home-selected-work>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.home-hero>` and `<section.home-selected-work>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6415px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: BIG IDEAS. SERIOUS SOFTWARE. (0%) -> THE LIVING PROOF (15%) -> HOW WE START (31%) -> YOU'RE NOT SURE WHAT TO BUI... (46%) -> WE BUILD IT, YOU OWN IT (62%) -> Testimonial (77%) -> Footer (92%) -> SEE IF WE’RE THE RIGHT FIT (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.16s, 0.16s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, SPA), `/work/pebblespaces` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`houseofgiants-com`)**: Orchestrate `<section.home-hero>` (`BIG IDEAS. SERIOUS SOFTWARE.`, `111.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`houseofgiants-com`)**: Implement `native` progression up to `6415px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`houseofgiants-com`)**: BIG IDEAS. SERIOUS SOFTWARE. (0%) -> THE LIVING PROOF (15%) -> HOW WE START (31%) -> YOU'RE NOT SURE WHAT TO BUI... (46%) -> WE BUILD IT, YOU OWN IT (62%) -> Testimonial (77%) -> Footer (92%) -> SEE IF WE’RE THE RIGHT FIT (100%).
+- **Hover Micro-Interaction (`houseofgiants-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.16s, 0.16s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`houseofgiants-com`)**: Scaffold internal routes `/work` (listing, SPA), `/work/pebblespaces` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `houseofgiants-com`.

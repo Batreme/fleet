@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: vadimcarazan-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Editorial Old Italic`
 - **Body Font Stack**: `Inter Tight`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 33.1px`, `line-height: 1.08`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 33.12px`, `line-height: 35.7696px`, `font-weight: 400`, `letter-spacing: -0.4968px`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
@@ -36,9 +36,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a0a0b` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f2f2f2` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0a0a0b` | transparent/inherited card surface over live computed `body` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#f2f2f2` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#f2f2f2` | secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#1d1d1d` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f2f2f2` | live computed `h1` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#a1a1a1` | contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#272728` | `var(--line)` in `:root` (`rgba(255, 255, 255, 0.12)`) |
 
 ---
@@ -57,9 +57,9 @@ http_status: 200
 | `--ease` | `cubic-bezier(0.22, 1, 0.36, 1)` | Motion / Easing Token |
 | `--vadimcarazan-com-bg` | `#0a0a0b` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--vadimcarazan-com-ink` | `#f2f2f2` | Primary Typography Ink (computed-derived) |
-| `--vadimcarazan-com-surface` | `#0a0a0b` | Surface Substrate (computed-derived) |
+| `--vadimcarazan-com-surface` | `#1d1d1d` | Surface Substrate (computed-derived) |
 | `--vadimcarazan-com-accent` | `#f2f2f2` | Interactive Accent (computed-derived) |
-| `--vadimcarazan-com-muted` | `#f2f2f2` | Secondary Ink (computed-derived) |
+| `--vadimcarazan-com-muted` | `#a1a1a1` | Secondary Ink (computed-derived) |
 | `--vadimcarazan-com-border` | `#272728` | Structural Border (computed-derived) |
 | `--vadimcarazan-com-container` | `1382px` | Container Bound (computed-derived) |
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.topbar> — `vadimcarazan-com`)**:
-   - Landmark `<header class="topbar">` (`1382x41px`) hosting `Vadim Carazan, Creative Director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r169"`, `data-go="about"`, `data-go="about"`, `data-go="selected"`), and stylesheet rule `vc-consent.in { opacity:1;transform:none }`.
+   - Landmark `<header class="topbar">` (`1382x41px`) hosting `Vadim Carazan, Creative Director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="about"`, `data-go="about"`, `data-go="selected"`, `data-go="work"`), and stylesheet rule `body { background: #0a0a0b; color: #f2f2f2; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Vadim Carazan, Creative Director`)**:
    - Landmark `<section class="hero">` presenting display lead `Vadim Carazan, Creative Director` and copy excerpt *"Fourteen years of brand identities, websites and products for fou"* over `#0a0a0b` canvas and `#f2f2f2` ink.
 3. **Primary Showcase & Content Grid (<section.view> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="view v-project">` rendering section `Featured Work & Interactive Showcase` with copy *"Creative Director, WeGrow"*, asset references (`clarity.js`, `ywzmdkawk4`, `track.js`, `favicon.ico`), and grid rule `vc-consent.out { opacity:0;transform:translateY(14px) }`.
+   - Landmark `<section class="view v-project">` rendering section `Featured Work & Interactive Showcase` with copy *"Creative Director, WeGrow"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `cosmos.json`), and grid rule `main { max-width: 1382px; gap: 8px; }`.
 4. **Interactive Detail & Feature Matrix (<section.v-selected> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="view v-selected">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Cluj-Napoca, Romania ( 19:06 )"*) with `#0a0a0b` surface cards, `#f2f2f2` accents, and `vc-consent p { margin:0 0 12px;color:rgba(242,242,242,.82) }`.
-5. **Colophon & Global Directory Footer (<footer.logo> — `https://vadimcarazan.com/`)**:
-   - Landmark `<footer class="logo">` anchoring `Vadim Carazan, Creative Director` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected , Work , About , Contact"*, and `#272728` structural dividers.
+   - Landmark `<section class="view v-selected">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Cluj-Napoca, Romania ( 19:06 )"*) with `#1d1d1d` surface cards, `#f2f2f2` accents, and `header { border-color: #272728; }`.
+5. **Colophon & Global Directory Footer (<footer.col-go> — `https://vadimcarazan.com/`)**:
+   - Landmark `<footer class="col-go">` anchoring `Vadim Carazan, Creative Director` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected , Work , About , Contact"*, and `#272728` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: serus-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "serus-ai"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native+wheel
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#800080`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#f5f5f5`)"
 ---
 
 # UI Design System & Master Generation Blueprint: serus-ai
@@ -31,10 +31,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 
 - **Brand Essence & Persona**: **Serus — Agentic Privacy & Intelligence** (`https://serus.ai/`). Your own privacy agent: finds what's exposed, removes it, watches for more and lets you check who you're dealing with. Protection and int...
 - **Final Redirected URL**: [https://www.serus.ai/](https://www.serus.ai/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#800080`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#f5f5f5`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#800080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f5f5f5` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Reckless` for display copy (`Meet your personal security assistan`) with `Geist Variable` and `Geist Mono Variable`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 8px`, padding `24px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -46,7 +46,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=7110px` / doc `8557px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `24px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `999px`, `.5rem`, `9999px`, `.25rem`.
+- **Border Radius Scale**: `999px`, `0.5rem`, `9999px`, `0.25rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`).
@@ -61,10 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#0d0d0d` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#f5f5f5` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#800080` | `.bt-pill-page { background-color: purple }` (`#800080`) |
-| **Interactive Accent / Highlight** | `#800080` | `.prose-serus a:hover { color: purple }` (`#800080`) |
-| **Secondary / Muted Copy** | `#808080` | `.eyebrow { color: gray }` (`#808080`) |
+| **Interactive Accent / Highlight** | `#f5f5f5` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#f5f5f5` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#808080` | `.border-gray-200 { border-color: #808080 }` |
 | **Variable Token (`--dither-fill`)** | `#ebebeb` | `var(--dither-fill)` in `:root` |
 
@@ -101,7 +101,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.7px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 52.8px`, `font-weight: 400`, `letter-spacing: -0.96px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: 30px`, `line-height: 40px`, `letter-spacing: -.6px`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`line-height: 1.625`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--chart-label: oklch(45% .01 260)`, `--font-mono: "Geist Mono Variable", ui-monospace, monospace`, `--text-xs: .75rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--chart-label: oklch(45% .01 260)`, `--font-mono: "Geist Mono Variable", ui-monospace, monospace`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,9 +111,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `ta-js] .chat-slide[data-astro-cid...`**: `transition: opacity .35s ease-in,filter .35s ease-in,visibility 0s .35s` extracted from `serus-ai` stylesheet.
-- **Selector `slide[data-astro-cid-2z7eqyuz][da...`**: `transition: opacity .6s ease-out .25s,filter .6s ease-out .25s` extracted from `serus-ai` stylesheet.
-- **Selector `.chat-label-wrap[data-astro-cid-2...`**: `transition: grid-template-rows .3s,grid-template-columns .3s` extracted from `serus-ai` stylesheet.
+- **Selector `.chat-label-wrap[data-astro-cid-2z7eqyuz]`**: `transition: grid-template-rows .3s,grid-template-columns .3s` extracted from `serus-ai` stylesheet.
+- **Selector `.chat-bar[data-astro-cid-2z7eqyuz]`**: `transition: background-color .2s` extracted from `serus-ai` stylesheet.
+- **Selector `.channel-tile[data-astro-cid-2z7eqyuz]`**: `transition: transform .3s cubic-bezier(.22,1,.36,1)` extracted from `serus-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.px-4>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +138,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.bg-background-canvas> (w=1440px)              | │
 │ | H1: Meet your personal security assistant                          | │
-│ | Substrate: #0d0d0d | Ink: #f5f5f5 | Accent: #800080                | │
+│ | Substrate: #0d0d0d | Ink: #ffffff | Accent: #f5f5f5                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.px-4>) max-w: 96rem                        | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,13 +173,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top-0> — `serus-ai`)**:
-   - Landmark `<header class="top-0 bg-background-canvas">` (`1440x56px`) hosting `Serus — Agentic Privacy & Intelligen` navigation (`People Meet the team · Blog News & guides`), DOM attributes (`data-id="D6EM0HRC77UCIF8JNLS0"`, `data-id="D6EM0HRC77UCIF8JNLS0"`, `data-astro-cid-nen7h5rs`, `data-nav-menu`), and stylesheet rule `hover { transform:translateY(calc(var(--lift) - 6px)) rotate(0deg) }`.
+   - Landmark `<header class="top-0 bg-background-canvas">` (`1440x56px`) hosting `Serus — Agentic Privacy & Intelligen` navigation (`People Meet the team · Blog News & guides`), DOM attributes (`data-astro-cid-nen7h5rs`, `data-nav-menu`, `data-init="1"`, `data-nav-trigger`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.bg-background-canvas> — `Meet your personal security assist`)**:
-   - Landmark `<section class="bg-background-canvas text-sds-text-default">` presenting display lead `Meet your personal security assistant` and copy excerpt *"Proactive protection against threats and scams, and removal of yo"* over `#0d0d0d` canvas and `#f5f5f5` ink.
+   - Landmark `<section class="bg-background-canvas text-sds-text-default">` presenting display lead `Meet your personal security assistant` and copy excerpt *"Proactive protection against threats and scams, and removal of yo"* over `#0d0d0d` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.px-4> — `Other AI waits to be asked. Serus `)**:
-   - Landmark `<section class="px-4 py-20">` rendering section `Other AI waits to be asked. Serus texts you first.` with copy *"Serus announces fundraising"*, asset references (`clientParamBuilder.bundle.js`, `identify_f7846436.js`, `main.MTUyMzg1YjAxMQ.js`, `events.js`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="px-4 py-20">` rendering section `Other AI waits to be asked. Serus texts you first.` with copy *"Serus announces fundraising"*, asset references (`23e9b6c532a183c280b129fec77fdf385...`, `cdn.sanity.io`, `global.BolHvEIY.css`, `index.Dk_Xcz9u.css`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.py-20> — `It notices when your data comes ba`)**:
-   - Landmark `<section class="px-4 py-20">` framing `It notices when your data comes back` and `It watches the world around you` (*"Used by people at leading companies"*) with `#800080` surface cards, `#800080` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="px-4 py-20">` framing `It notices when your data comes back` and `It watches the world around you` (*"Used by people at leading companies"*) with `#800080` surface cards, `#f5f5f5` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.pb-6> — `https://serus.ai/`)**:
    - Landmark `<footer class="pb-6 pt-16">` anchoring `Serus — Agentic Privacy & Intell` footer links (`People Meet the team · Blog News & guides`), copy *"A contact is hacked"*, and `#808080` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,11 +207,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `serus-ai` (**Serus — Agentic Privacy & Intelligence** — `https://serus.ai/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#800080`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#f5f5f5`).
 - **Identity & Domain Context**: Your own privacy agent: finds what's exposed, removes it, watches for more and lets you check who you're dealing with. Protection and int...
-- **Primary Substrate**: `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f5f5f5`, **Accent / Highlight**: `#800080`.
+- **Primary Substrate**: `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#f5f5f5`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#800080` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f5f5f5` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Reckless` for display copy (`Meet your personal security assistan`) with `Geist Variable` and `Geist Mono Variable`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 8px`, padding `24px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -241,10 +241,10 @@ Declare and consume these exact custom properties extracted from `serus-ai` in y
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0d0d0d` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#f5f5f5` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#800080` — grounded in `.bt-pill-page { background-color: purple }` (`#800080`)
-- **Interactive Accent / Highlight**: `#800080` — grounded in `.prose-serus a:hover { color: purple }` (`#800080`)
-- **Secondary / Muted Copy**: `#808080` — grounded in `.eyebrow { color: gray }` (`#808080`)
+- **Interactive Accent / Highlight**: `#f5f5f5` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#f5f5f5` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#808080` — grounded in `.border-gray-200 { border-color: #808080 }`
 - **Variable Token (`--dither-fill`)**: `#ebebeb` — grounded in `var(--dither-fill)` in `:root`
 
@@ -256,7 +256,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `24px` horizontal padding
 - **Media Queries**: `@media (width<=639px)`, `@media not all and (width>=40rem)`, `@media (width>=40rem)`, `@media (width>=48rem)`
-- **Corner Radii**: `999px`, `.5rem`, `9999px`, `.25rem`
+- **Corner Radii**: `999px`, `0.5rem`, `9999px`, `0.25rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Reckless`
@@ -265,25 +265,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.7px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 52.8px`, `font-weight: 400`, `letter-spacing: -0.96px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: 30px`, `line-height: 40px`, `letter-spacing: -.6px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`line-height: 1.625`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--chart-label: oklch(45% .01 260)`, `--font-mono: "Geist Mono Variable", ui-monospace, monospace`, `--text-xs: .75rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--chart-label: oklch(45% .01 260)`, `--font-mono: "Geist Mono Variable", ui-monospace, monospace`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `serus-ai` (`Serus — Agentic Privacy & Intelligence`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top-0> — `serus-ai`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 bg-background-canvas">` (`1440x56px`) hosting `Serus — Agentic Privacy & Intelligen` navigation (`People Meet the team · Blog News & guides`), DOM attributes (`data-id="D6EM0HRC77UCIF8JNLS0"`, `data-id="D6EM0HRC77UCIF8JNLS0"`, `data-astro-cid-nen7h5rs`, `data-nav-menu`), and stylesheet rule `hover { transform:translateY(calc(var(--lift) - 6px)) rotate(0deg) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `serus-ai`)` (`serus-ai`) adapts across `@media (width<=639px)`, `@media not all and (width>=40rem)`, `@media (width>=40rem)`, `@media (width>=48rem)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `People Meet the team · Blog News & guides`.
+   - DOM & Selectors: Landmark `<header class="top-0 bg-background-canvas">` (`1440x56px`) hosting `Serus — Agentic Privacy & Intelligen` navigation (`People Meet the team · Blog News & guides`), DOM attributes (`data-astro-cid-nen7h5rs`, `data-nav-menu`, `data-init="1"`, `data-nav-trigger`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top-0> — serus-ai)** (`serus-ai`) adapts across `@media (width<=639px)`, `@media not all and (width>=40rem)`, `@media (width>=40rem)`, `@media (width>=48rem)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `People Meet the team · Blog News & guides`.
 2. **Hero Stage & Focal Lead (<section.bg-background-canvas> — `Meet your personal security assist`)**:
-   - DOM & Selectors: Landmark `<section class="bg-background-canvas text-sds-text-default">` presenting display lead `Meet your personal security assistant` and copy excerpt *"Proactive protection against threats and scams, and removal of yo"* over `#0d0d0d` canvas and `#f5f5f5` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0d0d0d` background with `#f5f5f5` headline `Meet your personal security assistant`.
+   - DOM & Selectors: Landmark `<section class="bg-background-canvas text-sds-text-default">` presenting display lead `Meet your personal security assistant` and copy excerpt *"Proactive protection against threats and scams, and removal of yo"* over `#0d0d0d` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0d0d0d` background with `#ffffff` headline `Meet your personal security assistant`.
 3. **Primary Showcase & Content Grid (<section.px-4> — `Other AI waits to be asked. Serus `)**:
-   - DOM & Selectors: Landmark `<section class="px-4 py-20">` rendering section `Other AI waits to be asked. Serus texts you first.` with copy *"Serus announces fundraising"*, asset references (`clientParamBuilder.bundle.js`, `identify_f7846436.js`, `main.MTUyMzg1YjAxMQ.js`, `events.js`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.px-4> — `Other AI waits to be asked. Serus `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="px-4 py-20">` rendering section `Other AI waits to be asked. Serus texts you first.` with copy *"Serus announces fundraising"*, asset references (`23e9b6c532a183c280b129fec77fdf385...`, `cdn.sanity.io`, `global.BolHvEIY.css`, `index.Dk_Xcz9u.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.px-4> — Other AI waits to be asked. Serus )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.py-20> — `It notices when your data comes ba`)**:
-   - DOM & Selectors: Landmark `<section class="px-4 py-20">` framing `It notices when your data comes back` and `It watches the world around you` (*"Used by people at leading companies"*) with `#800080` surface cards, `#800080` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.py-20> — `It notices when your data comes ba`)` uses `999px`, `.5rem`, `9999px`, `.25rem` radii, `#800080` highlights, and assets (clientParamBuilder.bundle.js, identify_f7846436.js, main.MTUyMzg1YjAxMQ.js).
+   - DOM & Selectors: Landmark `<section class="px-4 py-20">` framing `It notices when your data comes back` and `It watches the world around you` (*"Used by people at leading companies"*) with `#800080` surface cards, `#f5f5f5` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.py-20> — It notices when your data comes ba)** uses `999px`, `0.5rem`, `9999px`, `0.25rem` radii, `#f5f5f5` highlights, and assets (23e9b6c532a183c280b129fec77fdf385..., cdn.sanity.io, global.BolHvEIY.css).
 5. **Colophon & Global Directory Footer (<footer.pb-6> — `https://serus.ai/`)**:
    - DOM & Selectors: Landmark `<footer class="pb-6 pt-16">` anchoring `Serus — Agentic Privacy & Intell` footer links (`People Meet the team · Blog News & guides`), copy *"A contact is hacked"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.pb-6> — `https://serus.ai/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `24px` lateral canvas padding with `8px` grid gap and attributes (data-id="D6EM0HRC77UCIF8JNLS0", data-id="D6EM0HRC77UCIF8JNLS0", data-astro-cid-nen7h5rs).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.pb-6> — https://serus.ai/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `24px` lateral canvas padding with `8px` grid gap and attributes (data-astro-cid-nen7h5rs, data-nav-menu, data-init="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Proactive protection against threats and scams, and removal of your exposed data."*
@@ -294,22 +294,23 @@ Scaffold `serus-ai` (`Serus — Agentic Privacy & Intelligence`) with these exac
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`serus-ai`)**:
-- `hover { transform:translateY(calc(var(--lift) - 6px)) rotate(0deg) }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `ta-js] .chat-slide[data-astro-cid...`**: `transition: opacity .35s ease-in,filter .35s ease-in,visibility 0s .35s` extracted from `serus-ai` stylesheet.
-- **Selector `slide[data-astro-cid-2z7eqyuz][da...`**: `transition: opacity .6s ease-out .25s,filter .6s ease-out .25s` extracted from `serus-ai` stylesheet.
-- **Selector `.chat-label-wrap[data-astro-cid-2...`**: `transition: grid-template-rows .3s,grid-template-columns .3s` extracted from `serus-ai` stylesheet.
+- **Selector `.chat-label-wrap[data-astro-cid-2z7eqyuz]`**: `transition: grid-template-rows .3s,grid-template-columns .3s` extracted from `serus-ai` stylesheet.
+- **Selector `.chat-bar[data-astro-cid-2z7eqyuz]`**: `transition: background-color .2s` extracted from `serus-ai` stylesheet.
+- **Selector `.channel-tile[data-astro-cid-2z7eqyuz]`**: `transition: transform .3s cubic-bezier(.22,1,.36,1)` extracted from `serus-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.px-4>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native+wheel` vertical progression up to `8557px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Meet your personal security... (0%) -> Other AI waits to be asked.... (11%) -> Most AI stops at advice. Se... (44%) -> A threat intelligence engin... (54%) -> Get started today Get start... (63%) -> Get started today Get start... (73%) -> Frequently asked (83%) -> 300,000 registered users (93%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/blog/` (listing, direct), `/blog/serus-announces-fundraising/` (detail, direct), `/manifesto/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`serus-ai`)**: Orchestrate `<section.bg-background-canvas>` (`Meet your personal security assis...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`serus-ai`)**: Implement `native+wheel` progression up to `8557px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`serus-ai`)**: Meet your personal security... (0%) -> Other AI waits to be asked.... (11%) -> Most AI stops at advice. Se... (44%) -> A threat intelligence engin... (54%) -> Get started today Get start... (63%) -> Get started today Get start... (73%) -> Frequently asked (83%) -> 300,000 registered users (93%).
+- **Hover Micro-Interaction (`serus-ai` · `primary_cta`)**: Animate `color, borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`serus-ai`)**: Scaffold internal routes `/blog/` (listing, direct), `/blog/serus-announces-fundraising/` (detail, direct), `/manifesto/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `serus-ai`.

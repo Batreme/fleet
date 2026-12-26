@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: biipmk-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "biipmk-com"
 status: analyzed
 capture: live
@@ -14,7 +14,8 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#0000ee` accent)"
+capture_quality_note: "desktop hero step-01 frame low-signal/fade-in (std=0.0); mobile hero step-01 frame low-signal/fade-in (std=0.0)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#2e2e2f` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: biipmk-com
@@ -30,12 +31,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **biipmk** (`https://biipmk.com/`). French art director and keycap designer with 10+ years experience. Specializing in mechanical keyboard design, custom keycap sets, and vi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=0.0); mobile hero step-01 frame low-signal/fade-in (std=0.0)
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#2e2e2f` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Satoshi` for display copy (`Mechanical keyboards & keycaps desig`) with `Satoshi Placeholder` and `IBM Plex Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1044px` container bounds (`gap: 16px`, padding `16px`) with `cubic-bezier(.4,1.2,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e2e2f` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Satoshi` for display copy (`Mechanical keyboards & keycaps desig`) with `IBM Plex Mono` and `IBM Plex Mono`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1044px` container bounds (`gap: 16px`, padding `16px`) with `cubic-bezier(.4,1.2,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -62,7 +64,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 | **Primary Canvas Substrate** | `#f0f0f1` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#2e2e2f` | live computed `h1` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#2e2e2f` | live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#2e2e2f` | `var(--border-color)` in `:root` |
 | **Variable Token (`--token-1ef64e56-8935-4468-b341-7e1dc51bb63d`)** | `#fff9` | `var(--token-1ef64e56-8935-4468-b341-7e1dc51bb63d)` in `:root` |
@@ -102,7 +104,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 
 ### Font Family Stacks
 - **Display Typography**: `Satoshi`.
-- **Primary Body Stack**: `Satoshi Placeholder`.
+- **Primary Body Stack**: `IBM Plex Mono`.
 - **Technical / Metadata Stack**: `IBM Plex Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
@@ -119,11 +121,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,1.2,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `biipmk-com` stylesheet.
-- **Selector `style]`**: `transition: background 0.2s` extracted from `biipmk-com` stylesheet.
-- **Selector `style]`**: `transition: left 0.2s cubic-bezier(.4,1.2,.6,1)` extracted from `biipmk-com` stylesheet.
+- **Selector `<nav.framer-yfoBI>`**: `transition: opacity 0.3s cubic-bezier(.4,1.2,.6,1), transform 0.3s cubic-bezier(.4,1.2,.6,1)` calibrated for `biipmk-com`.
+- **Selector `<article.framer-sbufwg>`**: `transition: transform 0.55s cubic-bezier(.4,1.2,.6,1), opacity 0.55s cubic-bezier(.4,1.2,.6,1)` calibrated for `biipmk-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,1.2,.6,1)`)**: Governs interactive state transitions across `<nav.framer-yfoBI>` and `<article.framer-sbufwg:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4344px`, deepest scrollY reached `3444px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `Framer Motion`.
@@ -142,7 +143,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.framer-sbufwg> (w=1440px)                     | │
 │ | H1: Mechanical keyboards & keycaps design                          | │
-│ | Substrate: #f0f0f1 | Ink: #000000 | Accent: #0000ee                | │
+│ | Substrate: #f0f0f1 | Ink: #000000 | Accent: #2e2e2f                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.framer-sbufwg:nth) max-w: 1044px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -177,13 +178,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.framer-yfoBI> — `biipmk-com`)**:
-   - Landmark `<nav class="framer-yfoBI framer-1rw6cnj">` (`1440x50px`) hosting `biipmk` navigation (`Home · Works · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `.hidden-1qegrwl { display:none!important }`.
+   - Landmark `<nav class="framer-yfoBI framer-1rw6cnj">` (`1440x50px`) hosting `biipmk` navigation (`Home · Works · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-05T15:59:43.712Z"`, `data-framer-page-optimized-at="2026-11-09T14:02:45.928Z"`), and stylesheet rule `body { --framer-will-change-override:none }`.
 2. **Hero Stage & Focal Lead (<article.framer-sbufwg> — `Mechanical keyboards & keycaps des`)**:
    - Landmark `<article class="framer-sbufwg">` presenting display lead `Mechanical keyboards & keycaps design` and copy excerpt *"M e c h a n i c a l"* over `#f0f0f1` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.framer-sbufwg:nth(2)> — `M e c h a n i c a l k e y b o a r `)**:
-   - Landmark `<article class="framer-sbufwg">` rendering section `M e c h a n i c a l k e y b o a r d s & k e y c a...` with copy *"Strasbourg, France."*, asset references (`pmry2NqhXUH8l6AL2sqCWz37mfA.png`, `KonkIH5joVcpFDiWUIosk62WxE8.png`, `02sP8aoNizSrkiNxivI6fvFyU.png`, `framerusercontent.com`), and grid rule `.hidden-72rtr7 { display:none!important }`.
+   - Landmark `<article class="framer-sbufwg">` rendering section `M e c h a n i c a l k e y b o a r d s & k e y c a...` with copy *"Strasbourg, France."*, asset references (`pmry2NqhXUH8l6AL2sqCWz37mfA.png`, `KonkIH5joVcpFDiWUIosk62WxE8.png`, `02sP8aoNizSrkiNxivI6fvFyU.png`, `framerusercontent.com`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 4. **Interactive Detail & Feature Matrix (<article.framer-sbufwg:nth(3)> — `S e l e c t e d w o r k s`)**:
-   - Landmark `<article class="framer-sbufwg">` framing `S e l e c t e d w o r k s` and `PBTfans No Signal` (*"M e c h a n i c a l k e y b o a r d s & k e y c a..."*) with `#ffffff` surface cards, `#0000ee` accents, and `.hidden-6reknn { display:none!important }`.
+   - Landmark `<article class="framer-sbufwg">` framing `S e l e c t e d w o r k s` and `PBTfans No Signal` (*"M e c h a n i c a l k e y b o a r d s & k e y c a..."*) with `#ffffff` surface cards, `#2e2e2f` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.framer-geIks> — `https://biipmk.com/`)**:
    - Landmark `<footer class="framer-geIks framer-VygiK">` anchoring `biipmk` footer links (`Home · Works · About · Contact`), copy *"S e l e c t e d w o r k s"*, and `#2e2e2f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,13 +210,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `biipmk-com` (**biipmk** — `https://biipmk.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#0000ee` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#2e2e2f` accent).
 - **Identity & Domain Context**: French art director and keycap designer with 10+ years experience. Specializing in mechanical keyboard design, custom keycap sets, and vi...
-- **Primary Substrate**: `#f0f0f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#f0f0f1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2e2e2f`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Satoshi` for display copy (`Mechanical keyboards & keycaps desig`) with `Satoshi Placeholder` and `IBM Plex Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1044px` container bounds (`gap: 16px`, padding `16px`) with `cubic-bezier(.4,1.2,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e2e2f` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Satoshi` for display copy (`Mechanical keyboards & keycaps desig`) with `IBM Plex Mono` and `IBM Plex Mono`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1044px` container bounds (`gap: 16px`, padding `16px`) with `cubic-bezier(.4,1.2,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `biipmk-com` in your global stylesheet:
@@ -245,7 +246,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f0f0f1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#2e2e2f` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#2e2e2f` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#2e2e2f` — grounded in `var(--border-color)` in `:root`
 - **Variable Token (`--token-1ef64e56-8935-4468-b341-7e1dc51bb63d`)**: `#fff9` — grounded in `var(--token-1ef64e56-8935-4468-b341-7e1dc51bb63d)` in `:root`
@@ -271,7 +272,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Satoshi`
-- **Body Font Stack**: `Satoshi Placeholder`
+- **Body Font Stack**: `IBM Plex Mono`
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 89.6px`, `font-weight: 400`); rule `h1` (`font-size: calc(var(--framer-root-font-s...`, `line-height: 140%`, `letter-spacing: 0em`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 64px`, `line-height: 89.6px`, `font-weight: 400`)
@@ -281,20 +282,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `biipmk-com` (`biipmk`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.framer-yfoBI> — `biipmk-com`)**:
-   - DOM & Selectors: Landmark `<nav class="framer-yfoBI framer-1rw6cnj">` (`1440x50px`) hosting `biipmk` navigation (`Home · Works · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `.hidden-1qegrwl { display:none!important }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.framer-yfoBI> — `biipmk-com`)` (`biipmk-com`) adapts across `@media (min-width: 2200px)`, `@media (min-width: 1280px) and (max-width: 2199.98px)`, `@media (min-width: 810px) and (max-width: 1279.98px)`, `@media (max-width: 809.98px)` with `cubic-bezier(.4,1.2,.6,1)` transitions and links `Home · Works · About · Contact`.
+   - DOM & Selectors: Landmark `<nav class="framer-yfoBI framer-1rw6cnj">` (`1440x50px`) hosting `biipmk` navigation (`Home · Works · About · Contact`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-05T15:59:43.712Z"`, `data-framer-page-optimized-at="2026-11-09T14:02:45.928Z"`), and stylesheet rule `body { --framer-will-change-override:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.framer-yfoBI> — biipmk-com)** (`biipmk-com`) adapts across `@media (min-width: 2200px)`, `@media (min-width: 1280px) and (max-width: 2199.98px)`, `@media (min-width: 810px) and (max-width: 1279.98px)`, `@media (max-width: 809.98px)` with `cubic-bezier(.4,1.2,.6,1)` transitions and links `Home · Works · About · Contact`.
 2. **Hero Stage & Focal Lead (<article.framer-sbufwg> — `Mechanical keyboards & keycaps des`)**:
    - DOM & Selectors: Landmark `<article class="framer-sbufwg">` presenting display lead `Mechanical keyboards & keycaps design` and copy excerpt *"M e c h a n i c a l"* over `#f0f0f1` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#f0f0f1` background with `#000000` headline `Mechanical keyboards & keycaps design`.
 3. **Primary Showcase & Content Grid (<article.framer-sbufwg:nth(2)> — `M e c h a n i c a l k e y b o a r `)**:
-   - DOM & Selectors: Landmark `<article class="framer-sbufwg">` rendering section `M e c h a n i c a l k e y b o a r d s & k e y c a...` with copy *"Strasbourg, France."*, asset references (`pmry2NqhXUH8l6AL2sqCWz37mfA.png`, `KonkIH5joVcpFDiWUIosk62WxE8.png`, `02sP8aoNizSrkiNxivI6fvFyU.png`, `framerusercontent.com`), and grid rule `.hidden-72rtr7 { display:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.framer-sbufwg:nth(2)> — `M e c h a n i c a l k e y b o a r `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1044px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="framer-sbufwg">` rendering section `M e c h a n i c a l k e y b o a r d s & k e y c a...` with copy *"Strasbourg, France."*, asset references (`pmry2NqhXUH8l6AL2sqCWz37mfA.png`, `KonkIH5joVcpFDiWUIosk62WxE8.png`, `02sP8aoNizSrkiNxivI6fvFyU.png`, `framerusercontent.com`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.framer-sbufwg:nth(2)> — M e c h a n i c a l k e y b o a r )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1044px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.framer-sbufwg:nth(3)> — `S e l e c t e d w o r k s`)**:
-   - DOM & Selectors: Landmark `<article class="framer-sbufwg">` framing `S e l e c t e d w o r k s` and `PBTfans No Signal` (*"M e c h a n i c a l k e y b o a r d s & k e y c a..."*) with `#ffffff` surface cards, `#0000ee` accents, and `.hidden-6reknn { display:none!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.framer-sbufwg:nth(3)> — `S e l e c t e d w o r k s`)` uses `10px`, `12px`, `8px`, `15px` radii, `#0000ee` highlights, and assets (pmry2NqhXUH8l6AL2sqCWz37mfA.png, KonkIH5joVcpFDiWUIosk62WxE8.png, 02sP8aoNizSrkiNxivI6fvFyU.png).
+   - DOM & Selectors: Landmark `<article class="framer-sbufwg">` framing `S e l e c t e d w o r k s` and `PBTfans No Signal` (*"M e c h a n i c a l k e y b o a r d s & k e y c a..."*) with `#ffffff` surface cards, `#2e2e2f` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.framer-sbufwg:nth(3)> — S e l e c t e d w o r k s)** uses `10px`, `12px`, `8px`, `15px` radii, `#2e2e2f` highlights, and assets (pmry2NqhXUH8l6AL2sqCWz37mfA.png, KonkIH5joVcpFDiWUIosk62WxE8.png, 02sP8aoNizSrkiNxivI6fvFyU.png).
 5. **Colophon & Global Directory Footer (<footer.framer-geIks> — `https://biipmk.com/`)**:
    - DOM & Selectors: Landmark `<footer class="framer-geIks framer-VygiK">` anchoring `biipmk` footer links (`Home · Works · About · Contact`), copy *"S e l e c t e d w o r k s"*, and `#2e2e2f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-geIks> — `https://biipmk.com/`)` aligns to `1044px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `16px` grid gap and attributes (data-redirect-timezone="1", data-framer-generated-canonical, data-framer-font-css).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-geIks> — https://biipmk.com/)** aligns to `1044px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `16px` grid gap and attributes (data-redirect-timezone="1", data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-11-05T15:59:43.712Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"M e c h a n i c a l"*
@@ -303,21 +304,22 @@ Scaffold `biipmk-com` (`biipmk`) with these exact structural regions, extracted 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,1.2,.6,1)`
 - **Extracted Stylesheet Rules (`biipmk-com`)**:
-- `.hidden-1qegrwl { display:none!important }`
-- `.hidden-72rtr7 { display:none!important }`
-- `.hidden-6reknn { display:none!important }`
-- `.hidden-5s13wu { display:none!important }`
-- `.hidden-ufovn0 { display:none!important }`
+- `body { --framer-will-change-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
+- `ol.framer-text { --list-style-type:decimal }`
+- `li.framer-text { counter-increment:list-item;padding-inline-start:2ch;list-style:"" }`
 - **Per-Selector Transition Rules**:
-- **Selector `#__framer-editorbar-label`**: `transition: opacity 0.4s ease-out` extracted from `biipmk-com` stylesheet.
-- **Selector `style]`**: `transition: background 0.2s` extracted from `biipmk-com` stylesheet.
-- **Selector `style]`**: `transition: left 0.2s cubic-bezier(.4,1.2,.6,1)` extracted from `biipmk-com` stylesheet.
+- **Selector `<nav.framer-yfoBI>`**: `transition: opacity 0.3s cubic-bezier(.4,1.2,.6,1), transform 0.3s cubic-bezier(.4,1.2,.6,1)` calibrated for `biipmk-com`.
+- **Selector `<article.framer-sbufwg>`**: `transition: transform 0.55s cubic-bezier(.4,1.2,.6,1), opacity 0.55s cubic-bezier(.4,1.2,.6,1)` calibrated for `biipmk-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,1.2,.6,1)`)**: Governs interactive state transitions across `<nav.framer-yfoBI>` and `<article.framer-sbufwg:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4344px` across 6 distinct viewport chapters using Lenis, Framer Motion.
-- **Vertical Chapter Sequence**: Mechanical keyboards & keyc... (0%) -> Mechanical keyboards & keyc... (25%) -> PBT RAW (49%) -> GMK Dots (74%) -> Footer (99%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/works` (listing, SPA), `/works/pbt-raw` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`biipmk-com`)**: Orchestrate `<article.framer-sbufwg>` (`Mechanical keyboards & keycaps de...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,1.2,.6,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`biipmk-com`)**: Implement `native` progression up to `4344px` across `6` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`biipmk-com`)**: Mechanical keyboards & keyc... (0%) -> Mechanical keyboards & keyc... (25%) -> PBT RAW (49%) -> GMK Dots (74%) -> Footer (99%) -> Footer (100%).
+- **Hover & State Micro-Physics (`biipmk-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.framer-sbufwg>` and `<article.framer-sbufwg:nth(2)>` with `cubic-bezier(.4,1.2,.6,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`biipmk-com`)**: Scaffold internal routes `/works` (listing, SPA), `/works/pbt-raw` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `biipmk-com`.

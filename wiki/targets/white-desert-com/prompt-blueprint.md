@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: white-desert-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "white-desert-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1f2a44` ink, `#0000ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f2a44` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: white-desert-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Luxury Adventures in Antarctica · White Desert** (`https://white-desert.com/`). White Desert is the world’s leading luxury Antarctic expedition company, offering once-in-a-lifetime journeys to the South Pole and Emper...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1f2a44` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f2a44` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1f2a44` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f2a44` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Oswald` for display copy (`ANTARCTICA`) with `Inter Tight`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `1.5rem`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `1.5rem`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `20782px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (live computed `body` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `1.5rem` lateral canvas padding with `24px` grid gap.
-- **Border Radius Scale**: `2px`, `var(--radius-sm)`, `var(--radius-0125)`, `8px`.
+- **Border Radius Scale**: `2px`, `0.25em`, `0.125em`, `8px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`).
@@ -60,15 +60,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1f2a44` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f5f5f5` | `.global-flyout_content-item { background-color: #f5f5f5 }` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.nav-link { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#a8acb3` | `var(--muted)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f5f5f5` | `.dates-popup_scroll-wrap:after { background: #f5f5f5 }` |
+| **Interactive Accent / Highlight** | `#1f2a44` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#1f2a44` | live computed `main` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#1f2330` | `var(--border)` in `:root` |
 | **Variable Token (`--surface`)** | `#12141a` | `var(--surface)` in `:root` |
+| **Variable Token (`--muted`)** | `#a8acb3` | `var(--muted)` in `:root` |
 | **Variable Token (`--primary`)** | `#6aa5ff` | `var(--primary)` in `:root` |
 | **Variable Token (`--primary-contrast`)** | `#0b0c0f` | `var(--primary-contrast)` in `:root` |
-| **Variable Token (`--black`)** | `#000000` | `var(--black)` in `:root` |
 | **Variable Token (`--dark-bg`)** | `#090b10` | `var(--dark-bg)` in `:root` |
 | **Variable Token (`--wd_deep-blue`)** | `#0e1118` | `var(--wd_deep-blue)` in `:root` |
 
@@ -115,11 +115,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.5,1,.89,1)`, `cubic-bezier(.76,0,.24,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.cookie-banner`**: `transition: transform 1s cubic-bezier(.16,1,.3,1)` extracted from `white-desert-com` stylesheet.
-- **Selector `.cookie-banner .actions .consent-btn`**: `transition: var(--transition-ease-out)` extracted from `white-desert-com` stylesheet.
-- **Selector `.cookie-banner .actions .consent-...`**: `transition: var(--transition-ease-out)` extracted from `white-desert-com` stylesheet.
+- **Selector `.menu-component`**: `transition: visibility 0s .6s` extracted from `white-desert-com` stylesheet.
+- **Selector `.menu-bg`**: `transition: opacity .4s` extracted from `white-desert-com` stylesheet.
+- **Selector `.menu-arrow_svg`**: `transition: var(--transition-ease-out)` extracted from `white-desert-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.tall-parallax-banner>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `20782px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -139,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.padding-top-large-bottom-me (w=1440px)        | │
 │ | H1: ANTARCTICA                                                     | │
-│ | Substrate: #ffffff | Ink: #1f2a44 | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #1f2a44                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.tall-parallax-ban) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +174,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.lenis> — `white-desert-com`)**:
-   - Landmark `<nav class="lenis">` (`1440x80px`) hosting `Luxury Adventures in Antarctica · Wh` navigation (`Rates · Enquire · Home · Enquire now · Dates & Prices`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.cookie-banner { width:calc(100% - 30px);max-width:unset;flex-direction:column;gap:8px }`.
+   - Landmark `<nav class="lenis">` (`1440x80px`) hosting `Luxury Adventures in Antarctica · Wh` navigation (`Rates · Enquire · Home · Enquire now · Dates & Prices`), DOM attributes (`data-menu-open="false"`, `data-nimg="1"`, `data-reveal="true"`, `data-scroll-speed="-60svh"`), and stylesheet rule `.custom-cursor { pointer-events:none;z-index:10001;justify-content:center;align-items:cen... }`.
 2. **Hero Stage & Focal Lead (<section.padding-top-large-bottom-medium> — `ANTARCTICA`)**:
-   - Landmark `<section class="padding-top-large-bottom-medium m-pb-625">` presenting display lead `ANTARCTICA` and copy excerpt *"Luxury and adventure in the most remote place on Earth"* over `#ffffff` canvas and `#1f2a44` ink.
+   - Landmark `<section class="padding-top-large-bottom-medium m-pb-625">` presenting display lead `ANTARCTICA` and copy excerpt *"Luxury and adventure in the most remote place on Earth"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.tall-parallax-banner> — `Antarctica`)**:
-   - Landmark `<section class="tall-parallax-banner">` rendering section `Antarctica` with copy *"The Last Continent"*, asset references (`cabcbbbe485680be.css`, `7e7f4251c3582625.css`, `5dd7b716df5564d7.css`, `112bdbe21ebfd0e0.css`), and grid rule `.cookie-banner.visible { transform:translateY(0) }`.
+   - Landmark `<section class="tall-parallax-banner">` rendering section `Antarctica` with copy *"The Last Continent"*, asset references (`cabcbbbe485680be.css`, `7e7f4251c3582625.css`, `5dd7b716df5564d7.css`, `112bdbe21ebfd0e0.css`), and grid rule `.custom-cursor_dot { background-color:var(--wd_orange);width:.25rem;height:.25rem }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-white> — `Vast, majestic and unimaginably be`)**:
-   - Landmark `<section class="padding-top-large-bottom-medium bg-white">` framing `Vast, majestic and unimaginably beautiful — setti...` and `Baby Penguins & Blue Tunnels` (*"Between November and February, during the short polar summer, we "*) with `#f5f5f5` surface cards, `#0000ff` accents, and `.cookie-banner p { color:var(--wd_dark-blue);z-index:3;font-size:14px;line-height:1.4;posit... }`.
+   - Landmark `<section class="padding-top-large-bottom-medium bg-white">` framing `Vast, majestic and unimaginably beautiful — setti...` and `Baby Penguins & Blue Tunnels` (*"Between November and February, during the short polar summer, we "*) with `#f5f5f5` surface cards, `#1f2a44` accents, and `.custom-cursor_label.is-glass { padding:.3125rem var(--size-1);right:1rem }`.
 5. **Colophon & Global Directory Footer (<footer.custom-cursor_dot> — `https://white-desert.com/`)**:
    - Landmark `<footer class="custom-cursor_dot">` anchoring `Luxury Adventures in Antarctica ` footer links (`Rates · Enquire · Home · Enquire now · Dates & Prices`), copy *"Witness the Emperor chicks as they take their first steps an"*, and `#1f2330` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,13 +208,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `white-desert-com` (**Luxury Adventures in Antarctica · White Desert** — `https://white-desert.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1f2a44` ink, `#0000ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f2a44` accent).
 - **Identity & Domain Context**: White Desert is the world’s leading luxury Antarctic expedition company, offering once-in-a-lifetime journeys to the South Pole and Emper...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1f2a44`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1f2a44`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1f2a44` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f2a44` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Oswald` for display copy (`ANTARCTICA`) with `Inter Tight`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `1.5rem`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `1.5rem`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `white-desert-com` in your global stylesheet:
@@ -242,15 +242,15 @@ Declare and consume these exact custom properties extracted from `white-desert-c
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1f2a44` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f5f5f5` — grounded in `.global-flyout_content-item { background-color: #f5f5f5 }`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.nav-link { color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#a8acb3` — grounded in `var(--muted)` in `:root`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f5f5f5` — grounded in `.dates-popup_scroll-wrap:after { background: #f5f5f5 }`
+- **Interactive Accent / Highlight**: `#1f2a44` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#1f2a44` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#1f2330` — grounded in `var(--border)` in `:root`
 - **Variable Token (`--surface`)**: `#12141a` — grounded in `var(--surface)` in `:root`
+- **Variable Token (`--muted`)**: `#a8acb3` — grounded in `var(--muted)` in `:root`
 - **Variable Token (`--primary`)**: `#6aa5ff` — grounded in `var(--primary)` in `:root`
 - **Variable Token (`--primary-contrast`)**: `#0b0c0f` — grounded in `var(--primary-contrast)` in `:root`
-- **Variable Token (`--black`)**: `#000000` — grounded in `var(--black)` in `:root`
 - **Variable Token (`--dark-bg`)**: `#090b10` — grounded in `var(--dark-bg)` in `:root`
 - **Variable Token (`--wd_deep-blue`)**: `#0e1118` — grounded in `var(--wd_deep-blue)` in `:root`
 
@@ -262,7 +262,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding
 - **Media Queries**: `@media (max-width:768px)`, `@media (max-width:540px)`, `@media (max-width:767px)`, `@media (min-width:768px)`
-- **Corner Radii**: `2px`, `var(--radius-sm)`, `var(--radius-0125)`, `8px`
+- **Corner Radii**: `2px`, `0.25em`, `0.125em`, `8px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Oswald`
@@ -276,20 +276,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `white-desert-com` (`Luxury Adventures in Antarctica · White Desert`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.lenis> — `white-desert-com`)**:
-   - DOM & Selectors: Landmark `<nav class="lenis">` (`1440x80px`) hosting `Luxury Adventures in Antarctica · Wh` navigation (`Rates · Enquire · Home · Enquire now · Dates & Prices`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.cookie-banner { width:calc(100% - 30px);max-width:unset;flex-direction:column;gap:8px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.lenis> — `white-desert-com`)` (`white-desert-com`) adapts across `@media (max-width:768px)`, `@media (max-width:540px)`, `@media (max-width:767px)`, `@media (min-width:768px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.5,1,.89,1)`, `cubic-bezier(.76,0,.24,1)` transitions and links `Rates · Enquire · Home · Enquire now · Dates & Prices`.
+   - DOM & Selectors: Landmark `<nav class="lenis">` (`1440x80px`) hosting `Luxury Adventures in Antarctica · Wh` navigation (`Rates · Enquire · Home · Enquire now · Dates & Prices`), DOM attributes (`data-menu-open="false"`, `data-nimg="1"`, `data-reveal="true"`, `data-scroll-speed="-60svh"`), and stylesheet rule `.custom-cursor { pointer-events:none;z-index:10001;justify-content:center;align-items:cen... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.lenis> — white-desert-com)** (`white-desert-com`) adapts across `@media (max-width:768px)`, `@media (max-width:540px)`, `@media (max-width:767px)`, `@media (min-width:768px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.5,1,.89,1)`, `cubic-bezier(.76,0,.24,1)` transitions and links `Rates · Enquire · Home · Enquire now · Dates & Prices`.
 2. **Hero Stage & Focal Lead (<section.padding-top-large-bottom-medium> — `ANTARCTICA`)**:
-   - DOM & Selectors: Landmark `<section class="padding-top-large-bottom-medium m-pb-625">` presenting display lead `ANTARCTICA` and copy excerpt *"Luxury and adventure in the most remote place on Earth"* over `#ffffff` canvas and `#1f2a44` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#1f2a44` headline `ANTARCTICA`.
+   - DOM & Selectors: Landmark `<section class="padding-top-large-bottom-medium m-pb-625">` presenting display lead `ANTARCTICA` and copy excerpt *"Luxury and adventure in the most remote place on Earth"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `ANTARCTICA`.
 3. **Primary Showcase & Content Grid (<section.tall-parallax-banner> — `Antarctica`)**:
-   - DOM & Selectors: Landmark `<section class="tall-parallax-banner">` rendering section `Antarctica` with copy *"The Last Continent"*, asset references (`cabcbbbe485680be.css`, `7e7f4251c3582625.css`, `5dd7b716df5564d7.css`, `112bdbe21ebfd0e0.css`), and grid rule `.cookie-banner.visible { transform:translateY(0) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.tall-parallax-banner> — `Antarctica`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="tall-parallax-banner">` rendering section `Antarctica` with copy *"The Last Continent"*, asset references (`cabcbbbe485680be.css`, `7e7f4251c3582625.css`, `5dd7b716df5564d7.css`, `112bdbe21ebfd0e0.css`), and grid rule `.custom-cursor_dot { background-color:var(--wd_orange);width:.25rem;height:.25rem }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.tall-parallax-banner> — Antarctica)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.bg-white> — `Vast, majestic and unimaginably be`)**:
-   - DOM & Selectors: Landmark `<section class="padding-top-large-bottom-medium bg-white">` framing `Vast, majestic and unimaginably beautiful — setti...` and `Baby Penguins & Blue Tunnels` (*"Between November and February, during the short polar summer, we "*) with `#f5f5f5` surface cards, `#0000ff` accents, and `.cookie-banner p { color:var(--wd_dark-blue);z-index:3;font-size:14px;line-height:1.4;posit... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.bg-white> — `Vast, majestic and unimaginably be`)` uses `2px`, `var(--radius-sm)`, `var(--radius-0125)`, `8px` radii, `#0000ff` highlights, and assets (cabcbbbe485680be.css, 7e7f4251c3582625.css, 5dd7b716df5564d7.css).
+   - DOM & Selectors: Landmark `<section class="padding-top-large-bottom-medium bg-white">` framing `Vast, majestic and unimaginably beautiful — setti...` and `Baby Penguins & Blue Tunnels` (*"Between November and February, during the short polar summer, we "*) with `#f5f5f5` surface cards, `#1f2a44` accents, and `.custom-cursor_label.is-glass { padding:.3125rem var(--size-1);right:1rem }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-white> — Vast, majestic and unimaginably be)** uses `2px`, `0.25em`, `0.125em`, `8px` radii, `#1f2a44` highlights, and assets (cabcbbbe485680be.css, 7e7f4251c3582625.css, 5dd7b716df5564d7.css).
 5. **Colophon & Global Directory Footer (<footer.custom-cursor_dot> — `https://white-desert.com/`)**:
    - DOM & Selectors: Landmark `<footer class="custom-cursor_dot">` anchoring `Luxury Adventures in Antarctica ` footer links (`Rates · Enquire · Home · Enquire now · Dates & Prices`), copy *"Witness the Emperor chicks as they take their first steps an"*, and `#1f2330` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.custom-cursor_dot> — `https://white-desert.com/`)` aligns to `1440px` (live computed `body` `max-width`) with `1.5rem` lateral canvas padding with `24px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.custom-cursor_dot> — https://white-desert.com/)** aligns to `1440px` (live computed `body` `max-width`) with `1.5rem` lateral canvas padding with `24px` grid gap and attributes (data-menu-open="false", data-nimg="1", data-reveal="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Luxury and adventure in the most remote place on Earth"*
@@ -300,22 +300,23 @@ Scaffold `white-desert-com` (`Luxury Adventures in Antarctica · White Desert`) 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.5,1,.89,1)`, `cubic-bezier(.76,0,.24,1)`
 - **Extracted Stylesheet Rules (`white-desert-com`)**:
-- `.cookie-banner { width:calc(100% - 30px);max-width:unset;flex-direction:column;gap:8px }`
-- `.cookie-banner.visible { transform:translateY(0) }`
-- `.cookie-banner p { color:var(--wd_dark-blue);z-index:3;font-size:14px;line-height:1.4;posit... }`
-- `.cookie-banner a { text-decoration:underline }`
-- `.cookie-banner .actions { z-index:3;flex-wrap:wrap;flex-shrink:0;gap:18px;display:flex;position:re... }`
+- `.custom-cursor { pointer-events:none;z-index:10001;justify-content:center;align-items:cen... }`
+- `.custom-cursor_dot { background-color:var(--wd_orange);width:.25rem;height:.25rem }`
+- `.custom-cursor_label.is-glass { padding:.3125rem var(--size-1);right:1rem }`
+- `.menu-component.open { pointer-events:auto;visibility:visible;transition:visibility }`
+- `.menu-component.open .menu-bg { opacity:1;pointer-events:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.cookie-banner`**: `transition: transform 1s cubic-bezier(.16,1,.3,1)` extracted from `white-desert-com` stylesheet.
-- **Selector `.cookie-banner .actions .consent-btn`**: `transition: var(--transition-ease-out)` extracted from `white-desert-com` stylesheet.
-- **Selector `.cookie-banner .actions .consent-...`**: `transition: var(--transition-ease-out)` extracted from `white-desert-com` stylesheet.
+- **Selector `.menu-component`**: `transition: visibility 0s .6s` extracted from `white-desert-com` stylesheet.
+- **Selector `.menu-bg`**: `transition: opacity .4s` extracted from `white-desert-com` stylesheet.
+- **Selector `.menu-arrow_svg`**: `transition: var(--transition-ease-out)` extracted from `white-desert-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.tall-parallax-banner>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `20782px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: 1. Consultation (0%) -> ANTARCTICA (4%) -> 1. Consultation (17%) -> 1. Consultation (30%) -> 1. Consultation (43%) -> 1. Consultation (56%) -> 1. Consultation (68%) -> 1. Consultation (72%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `borderColor` with `0.3s cubic-bezier(0.5, 1, 0.89, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/itineraries/early-emperor-penguins` (detail, direct), `/itineraries/south-pole-emperor-penguins` (detail, direct), `/itineraries/south-pole-blue-rivers` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`white-desert-com`)**: Orchestrate `<section.padding-top-large-bottom-medium>` (`ANTARCTICA`, `256.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`white-desert-com`)**: Implement `native` progression up to `20782px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`white-desert-com`)**: 1. Consultation (0%) -> ANTARCTICA (4%) -> 1. Consultation (17%) -> 1. Consultation (30%) -> 1. Consultation (43%) -> 1. Consultation (56%) -> 1. Consultation (68%) -> 1. Consultation (72%).
+- **Hover Micro-Interaction (`white-desert-com` · `primary_cta`)**: Animate `borderColor` with `0.3s cubic-bezier(0.5, 1, 0.89, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`white-desert-com`)**: Scaffold internal routes `/itineraries/early-emperor-penguins` (detail, direct), `/itineraries/south-pole-emperor-penguins` (detail, direct), `/itineraries/south-pole-blue-rivers` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `white-desert-com`.

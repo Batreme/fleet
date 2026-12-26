@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-mdscollective-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-mdscollective-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ffa500` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ff3b3b` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-mdscollective-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MDS Collective · China Marketing Agency for Hotels & Tourism** (`https://www.mdscollective.com`). Award-winning China marketing agency for luxury hotels and tourism brands. RedNote, WeChat, Douyin, KOLs and AI search. Formerly Metric D...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ffa500` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ff3b3b` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101010` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101010` primary typography and `#ff3b3b` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Instrument Serif` for display copy (`Luxury Marketing targeting Chinese &`) with `Helvetica Neue` and `SF Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1384px` container bounds (`gap: 56px`, padding `72px`) with `cubic-bezier(.77,0,.18,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1384px` container bounds (`gap: 56px`, padding `72px`) with `cubic-bezier(.77,0,.18,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -62,11 +62,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#101010` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f3f1` | `var(--bg2)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffa500` | `.legal-doc a:hover { color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#8e8e89` | `var(--ink3-lg)` in `:root` |
+| **Interactive Accent / Highlight** | `#ff3b3b` | `.play-btn:focus-visible { background: #ff3b3b }` |
+| **Secondary / Muted Copy** | `#767671` | `var(--ink3)` in `:root` |
 | **Structural Hairline Border** | `#a3a39e` | `var(--rule)` in `:root` |
 | **Variable Token (`--ink2`)** | `#5f5f5b` | `var(--ink2)` in `:root` |
-| **Variable Token (`--ink3`)** | `#767671` | `var(--ink3)` in `:root` |
+| **Variable Token (`--ink3-lg`)** | `#8e8e89` | `var(--ink3-lg)` in `:root` |
 | **Variable Token (`--line`)** | `#e3e3df` | `var(--line)` in `:root` |
 | **Variable Token (`--gold`)** | `#1c486d` | `var(--gold)` in `:root` |
 | **Variable Token (`--orange`)** | `#e6872d` | `var(--orange)` in `:root` |
@@ -103,7 +103,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 141.12px`, `line-height: 143.942px`, `font-weight: 400`, `letter-spacing: -3.528px`); rule `h1` (`font-size: clamp(54px,9.8vw,156px)`, `line-height: 1.02`, `letter-spacing: -.025em`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 100.8px`, `line-height: 98.784px`, `font-weight: 400`, `letter-spacing: -3.024px`); rule `h2` (`font-size: clamp(38px,5.6vw,88px)`, `line-height: 1.02`, `letter-spacing: -.025em`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `p` (`font-size: 15px`).
+- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `)body` (`font-size: 15px`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `small` (`font-size: .5em`).
 
 ---
@@ -118,7 +118,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Selector `#loader .bar i`**: `transition: width .1s linear` extracted from `www-mdscollective-com` stylesheet.
 - **Selector `nav`**: `transition: background .45s,color .45s,padding .45s,border-color .45s` extracted from `www-mdscollective-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.77,0,.18,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.hero>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17018px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -138,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.brand-hero> (w=1440px)                        | │
 │ | H1: Luxury Marketing targeting Chinese & East Asian T...           | │
-│ | Substrate: #ffffff | Ink: #101010 | Accent: #ffa500                | │
+│ | Substrate: #ffffff | Ink: #101010 | Accent: #ff3b3b                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hero>) max-w: 1384px                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,13 +173,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.lenis> — `www-mdscollective-com`)**:
-   - Landmark `<nav class="lenis">` (`1440x79px`) hosting `MDS Collective · China Marketing Age` navigation (`About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`), DOM attributes (`data-u="hello"`, `data-d="mdscollective.com"`, `data-src-sm="/video/hero-720.mp4"`, `data-src-lg="/video/hero-1080.mp4"`), and stylesheet rule `selection { color:fff;background:e6872d }`.
+   - Landmark `<nav class="lenis">` (`1440x79px`) hosting `MDS Collective · China Marketing Age` navigation (`About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`), DOM attributes (`data-src-sm="/video/hero-720.mp4"`, `data-src-lg="/video/hero-1080.mp4"`, `data-speed="0.1"`, `data-speed="0.12"`), and stylesheet rule `html.lenis { height:auto }`.
 2. **Hero Stage & Focal Lead (<section.brand-hero> — `Luxury Marketing targeting Chinese`)**:
    - Landmark `<section class="brand-hero">` presenting display lead `Luxury Marketing targeting Chinese & East Asian T...` and copy excerpt *"ASIA'S TOP HOSPITALITY, TRAVEL AND TOURISM MARKETING COMPANY"* over `#ffffff` canvas and `#101010` ink.
 3. **Primary Showcase & Content Grid (<section.hero> — `FIT travelers have evolved. AI is `)**:
-   - Landmark `<section class="hero wrap">` rendering section `FIT travelers have evolved. AI is now where their...` with copy *"Asia's top hospitality, travel and tourism marketing company"*, asset references (`favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `hero-1080.mp4`), and grid rule `body { background:var(--bg);color:var(--ink);font-family:var(--sans);margin:0 }`.
+   - Landmark `<section class="hero wrap">` rendering section `FIT travelers have evolved. AI is now where their...` with copy *"Asia's top hospitality, travel and tourism marketing company"*, asset references (`hero-1080.mp4`, `Base.CRN5ZxaB.css`, `logo-white.BsLtnetQ_Zi2uKd.webp (MDS Collective)`, `logo-dark.Bd2zZGkq_bKTfE.webp (MDS Collective)`), and grid rule `body { font-size:15px;line-height:1.5;overflow-x:hidden }`.
 4. **Interactive Detail & Feature Matrix (<section.hero-media> — `We are your long-term East Asia ma`)**:
-   - Landmark `<section class="hero-media wrap">` framing `We are your long-term East Asia marketing partner.` and `Mandapa, a Ritz-Carlton Reserve` (*"targeting Chinese &"*) with `#f3f3f1` surface cards, `#ffa500` accents, and `html.lenis { height:auto }`.
+   - Landmark `<section class="hero-media wrap">` framing `We are your long-term East Asia marketing partner.` and `Mandapa, a Ritz-Carlton Reserve` (*"targeting Chinese &"*) with `#f3f3f1` surface cards, `#ff3b3b` accents, and `img { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.wrap> — `https://www.mdscollective.com`)**:
    - Landmark `<footer class="wrap">` anchoring `MDS Collective · China Marketing` footer links (`About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`), copy *"East Asian Travelers"*, and `#a3a39e` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,13 +207,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-mdscollective-com` (**MDS Collective · China Marketing Agency for Hotels & Tourism** — `https://www.mdscollective.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ffa500` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ff3b3b` accent).
 - **Identity & Domain Context**: Award-winning China marketing agency for luxury hotels and tourism brands. RedNote, WeChat, Douyin, KOLs and AI search. Formerly Metric D...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#101010`, **Accent / Highlight**: `#ffa500`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#101010`, **Accent / Highlight**: `#ff3b3b`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101010` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101010` primary typography and `#ff3b3b` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Instrument Serif` for display copy (`Luxury Marketing targeting Chinese &`) with `Helvetica Neue` and `SF Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1384px` container bounds (`gap: 56px`, padding `72px`) with `cubic-bezier(.77,0,.18,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1384px` container bounds (`gap: 56px`, padding `72px`) with `cubic-bezier(.77,0,.18,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-mdscollective-com` in your global stylesheet:
@@ -243,11 +243,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#101010` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f3f1` — grounded in `var(--bg2)` in `:root`
-- **Interactive Accent / Highlight**: `#ffa500` — grounded in `.legal-doc a:hover { color: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#8e8e89` — grounded in `var(--ink3-lg)` in `:root`
+- **Interactive Accent / Highlight**: `#ff3b3b` — grounded in `.play-btn:focus-visible { background: #ff3b3b }`
+- **Secondary / Muted Copy**: `#767671` — grounded in `var(--ink3)` in `:root`
 - **Structural Hairline Border**: `#a3a39e` — grounded in `var(--rule)` in `:root`
 - **Variable Token (`--ink2`)**: `#5f5f5b` — grounded in `var(--ink2)` in `:root`
-- **Variable Token (`--ink3`)**: `#767671` — grounded in `var(--ink3)` in `:root`
+- **Variable Token (`--ink3-lg`)**: `#8e8e89` — grounded in `var(--ink3-lg)` in `:root`
 - **Variable Token (`--line`)**: `#e3e3df` — grounded in `var(--line)` in `:root`
 - **Variable Token (`--gold`)**: `#1c486d` — grounded in `var(--gold)` in `:root`
 - **Variable Token (`--orange`)**: `#e6872d` — grounded in `var(--orange)` in `:root`
@@ -268,26 +268,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SF Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 141.12px`, `line-height: 143.942px`, `font-weight: 400`, `letter-spacing: -3.528px`); rule `h1` (`font-size: clamp(54px,9.8vw,156px)`, `line-height: 1.02`, `letter-spacing: -.025em`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 100.8px`, `line-height: 98.784px`, `font-weight: 400`, `letter-spacing: -3.024px`); rule `h2` (`font-size: clamp(38px,5.6vw,88px)`, `line-height: 1.02`, `letter-spacing: -.025em`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `p` (`font-size: 15px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `)body` (`font-size: 15px`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 400`); rule `small` (`font-size: .5em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-mdscollective-com` (`MDS Collective · China Marketing Agency for Hotels & Tourism`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.lenis> — `www-mdscollective-com`)**:
-   - DOM & Selectors: Landmark `<nav class="lenis">` (`1440x79px`) hosting `MDS Collective · China Marketing Age` navigation (`About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`), DOM attributes (`data-u="hello"`, `data-d="mdscollective.com"`, `data-src-sm="/video/hero-720.mp4"`, `data-src-lg="/video/hero-1080.mp4"`), and stylesheet rule `selection { color:fff;background:e6872d }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.lenis> — `www-mdscollective-com`)` (`www-mdscollective-com`) adapts across `@media (width<=820px)`, `@media (width>=821px)`, `@media (width<=800px)`, `@media (hover:none),(prefers-reduced-motion:reduce)` with `cubic-bezier(.77,0,.18,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,.7,.2,1)` transitions and links `About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`.
+   - DOM & Selectors: Landmark `<nav class="lenis">` (`1440x79px`) hosting `MDS Collective · China Marketing Age` navigation (`About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`), DOM attributes (`data-src-sm="/video/hero-720.mp4"`, `data-src-lg="/video/hero-1080.mp4"`, `data-speed="0.1"`, `data-speed="0.12"`), and stylesheet rule `html.lenis { height:auto }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.lenis> — www-mdscollective-com)** (`www-mdscollective-com`) adapts across `@media (width<=820px)`, `@media (width>=821px)`, `@media (width<=800px)`, `@media (hover:none),(prefers-reduced-motion:reduce)` with `cubic-bezier(.77,0,.18,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,.7,.2,1)` transitions and links `About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`.
 2. **Hero Stage & Focal Lead (<section.brand-hero> — `Luxury Marketing targeting Chinese`)**:
    - DOM & Selectors: Landmark `<section class="brand-hero">` presenting display lead `Luxury Marketing targeting Chinese & East Asian T...` and copy excerpt *"ASIA'S TOP HOSPITALITY, TRAVEL AND TOURISM MARKETING COMPANY"* over `#ffffff` canvas and `#101010` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#101010` headline `Luxury Marketing targeting Chinese & East Asian T...`.
 3. **Primary Showcase & Content Grid (<section.hero> — `FIT travelers have evolved. AI is `)**:
-   - DOM & Selectors: Landmark `<section class="hero wrap">` rendering section `FIT travelers have evolved. AI is now where their...` with copy *"Asia's top hospitality, travel and tourism marketing company"*, asset references (`favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `hero-1080.mp4`), and grid rule `body { background:var(--bg);color:var(--ink);font-family:var(--sans);margin:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero> — `FIT travelers have evolved. AI is `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1384px`, `gap: 56px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero wrap">` rendering section `FIT travelers have evolved. AI is now where their...` with copy *"Asia's top hospitality, travel and tourism marketing company"*, asset references (`hero-1080.mp4`, `Base.CRN5ZxaB.css`, `logo-white.BsLtnetQ_Zi2uKd.webp (MDS Collective)`, `logo-dark.Bd2zZGkq_bKTfE.webp (MDS Collective)`), and grid rule `body { font-size:15px;line-height:1.5;overflow-x:hidden }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero> — FIT travelers have evolved. AI is )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1384px`, `gap: 56px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.hero-media> — `We are your long-term East Asia ma`)**:
-   - DOM & Selectors: Landmark `<section class="hero-media wrap">` framing `We are your long-term East Asia marketing partner.` and `Mandapa, a Ritz-Carlton Reserve` (*"targeting Chinese &"*) with `#f3f3f1` surface cards, `#ffa500` accents, and `html.lenis { height:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hero-media> — `We are your long-term East Asia ma`)` uses `999px`, `14px`, `10px`, `9px` radii, `#ffa500` highlights, and assets (favicon.ico, favicon-32.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="hero-media wrap">` framing `We are your long-term East Asia marketing partner.` and `Mandapa, a Ritz-Carlton Reserve` (*"targeting Chinese &"*) with `#f3f3f1` surface cards, `#ff3b3b` accents, and `img { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hero-media> — We are your long-term East Asia ma)** uses `999px`, `14px`, `10px`, `9px` radii, `#ff3b3b` highlights, and assets (hero-1080.mp4, Base.CRN5ZxaB.css, logo-white.BsLtnetQ_Zi2uKd.webp (MDS Collective)).
 5. **Colophon & Global Directory Footer (<footer.wrap> — `https://www.mdscollective.com`)**:
    - DOM & Selectors: Landmark `<footer class="wrap">` anchoring `MDS Collective · China Marketing` footer links (`About · Hotels & Hospitality · Tourism Boards · Airlines & Cruises · Higher Education`), copy *"East Asian Travelers"*, and `#a3a39e` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wrap> — `https://www.mdscollective.com`)` aligns to `1384px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `72px` lateral canvas padding with `56px` grid gap and attributes (data-u="hello", data-d="mdscollective.com", data-src-sm="/video/hero-720.mp4").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wrap> — https://www.mdscollective.com)** aligns to `1384px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `72px` lateral canvas padding with `56px` grid gap and attributes (data-src-sm="/video/hero-720.mp4", data-src-lg="/video/hero-1080.mp4", data-speed="0.1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"ASIA'S TOP HOSPITALITY, TRAVEL AND TOURISM MARKETING COMPANY"*
@@ -298,22 +298,24 @@ Scaffold `www-mdscollective-com` (`MDS Collective · China Marketing Agency for 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.77,0,.18,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,.7,.2,1)`
 - **Extracted Stylesheet Rules (`www-mdscollective-com`)**:
-- `selection { color:fff;background:e6872d }`
-- `body { background:var(--bg);color:var(--ink);font-family:var(--sans);margin:0 }`
 - `html.lenis { height:auto }`
-- `.lenis.lenis-smooth { scroll-behavior:auto }`
+- `body { font-size:15px;line-height:1.5;overflow-x:hidden }`
 - `img { max-width:100%;height:auto;display:block }`
+- `.serif { font-family:var(--serif);letter-spacing:-.01em;font-weight:400 }`
+- `.muted { color:var(--ink2) }`
 - **Per-Selector Transition Rules**:
 - **Selector `#loader`**: `transition: opacity .8s,visibility .8s` extracted from `www-mdscollective-com` stylesheet.
 - **Selector `#loader .bar i`**: `transition: width .1s linear` extracted from `www-mdscollective-com` stylesheet.
 - **Selector `nav`**: `transition: background .45s,color .45s,padding .45s,border-color .45s` extracted from `www-mdscollective-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.77,0,.18,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.hero>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17018px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Hero (0%) -> Luxury Marketing targeting... (5%) -> #shift (21%) -> Visit Qatar (37%) -> Recognized as a top agency... (53%) -> Why choose us? (69%) -> Meet our team (84%) -> #contact (89%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`INDUSTRIES`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/about/` (about, MPA), `/team/` (about, direct), `/careers/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-mdscollective-com`)**: Orchestrate `<section.brand-hero>` (`Luxury Marketing targeting Chines...`, `141.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.77,0,.18,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`www-mdscollective-com`)**: Implement `native` progression up to `17018px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-mdscollective-com`)**: Hero (0%) -> Luxury Marketing targeting... (5%) -> #shift (21%) -> Visit Qatar (37%) -> Recognized as a top agency... (53%) -> Why choose us? (69%) -> Meet our team (84%) -> #contact (89%).
+- **Navigation Drawer / Menu State (`www-mdscollective-com`)**: Replicate interactive menu toggle (`INDUSTRIES`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-mdscollective-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.brand-hero>` and `<section.hero>` with `cubic-bezier(.77,0,.18,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-mdscollective-com`)**: Scaffold internal routes `/about/` (about, MPA), `/team/` (about, direct), `/careers/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-mdscollective-com`.

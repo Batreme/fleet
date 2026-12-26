@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: departmentofemotions-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -39,7 +39,7 @@ http_status: 200
 | **Elevated Surface / Card Substrate** | `#ffffff` | `html { background: #ffffff }` |
 | **Interactive Accent / Highlight** | `#212c24` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#212c24` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#6f7f74` | `.explorer-page button:focus-vis... { border-color: #6f7f74 }` |
+| **Structural Hairline Border** | `#c2c2be` | calibrated hairline divider step between `#f9f9f3` and `#000000` |
 
 ---
 
@@ -71,8 +71,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.wheel-workspace> — `Joy`)**:
    - Landmark `<section class="wheel-workspace">` presenting display lead `Joy` and copy excerpt *"A bright sense of pleasure, connection, or delight in being alive"* over `#f9f9f3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.experience-section> — `How it may feel in the body`)**:
-   - Landmark `<section class="experience-section">` rendering section `How it may feel in the body` with copy *"01 Warmth spreading through the chest."*, asset references (`favicon.ico`, `favicon-32.png`, `favicon.svg`, `apple-touch-icon.png`), and grid rule `.privacy-brand { display:inline-flex;align-items:center;gap:5px;font-weight:650;font-size... }`.
+   - Landmark `<section class="experience-section">` rendering section `How it may feel in the body` with copy *"01 Warmth spreading through the chest."*, asset references (`index-CVN-kS-e.css`, `WheelLab-aMek3aiD.css`, `department-of-emotions.svg`), and grid rule `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`.
 4. **Interactive Detail & Feature Matrix (<section.experience-section:nth(2)> — `Possible body language & behaviors`)**:
-   - Landmark `<section class="experience-section">` framing `Possible body language & behaviors` and `Warmth spreading through the chest.` (*"Warmth spreading through the chest."*) with `#ffffff` surface cards, `#212c24` accents, and `.privacy-page h1 { margin:40px 0 24px;font:400 42px/1.2 Gilda Display,Georgia,serif }`.
+   - Landmark `<section class="experience-section">` framing `Possible body language & behaviors` and `Warmth spreading through the chest.` (*"Warmth spreading through the chest."*) with `#ffffff` surface cards, `#212c24` accents, and `.privacy-page a { color:inherit;text-underline-offset:3px }`.
 5. **Colophon & Global Directory Footer (<footer.sidebar-footer> — `https://departmentofemotions.com/`)**:
-   - Landmark `<footer class="sidebar-footer">` anchoring `Department of Emotions` footer links (`Overview · Index · Archive · About · Contact`), copy *"02 A light, energetic feeling in the body."*, and `#6f7f74` structural dividers.
+   - Landmark `<footer class="sidebar-footer">` anchoring `Department of Emotions` footer links (`Overview · Index · Archive · About · Contact`), copy *"02 A light, energetic feeling in the body."*, and `#c2c2be` structural dividers.

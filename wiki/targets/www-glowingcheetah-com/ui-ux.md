@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-glowingcheetah-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-glowingcheetah-com` (**Glowing Cheetah Studios · Father & Son Indie Game Studio**)
 - **Production URL**: [https://www.glowingcheetah.com/](https://www.glowingcheetah.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)
 - **Summary**: Glowing Cheetah is a father and son indie studio making games, books and animation. Creators of Pigeon’s Mission, a pixel platformer on S...
 - **Total Clean CSS Variables Extracted**: `84` (curated live-grounded set below)
 
@@ -36,12 +36,12 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#131313` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#b00020` | `.sc-logic-error { background: #b00020 }` |
-| **Interactive Accent / Highlight** | `#ffff00` | `a:hover { color: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#1f1f1f` | live computed `p` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#262626` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffff00` | `.gc-menu__links a:active .gc-me... { color: yellow }` (`#ffff00`) |
+| **Secondary / Muted Copy** | `#fffdb8` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#2f2f2f` | `var(--line-1)` in `:root` (`rgba(255,255,255,.12)`) |
+| **Variable Token (`--night`)** | `#1f1f1f` | `var(--night)` in `:root` |
 | **Variable Token (`--night-2`)** | `#2a2a2a` | `var(--night-2)` in `:root` |
-| **Variable Token (`--yellow`)** | `#fffdb8` | `var(--yellow)` in `:root` |
 | **Variable Token (`--yellow-glow`)** | `#d5b123` | `var(--yellow-glow)` in `:root` |
 | **Variable Token (`--yellow-deep`)** | `#b8981c` | `var(--yellow-deep)` in `:root` |
 | **Variable Token (`--ember`)** | `#df7042` | `var(--ember)` in `:root` |
@@ -72,12 +72,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.gc-rv> — `www-glowingcheetah-com`)**:
-   - Landmark `<nav class="gc-rv">` (`1440x144px`) hosting `Glowing Cheetah Studios · Father & S` navigation (`Projects · Team · Contact`), DOM attributes (`data-dc-tpl="1"`, `data-sc-name="Root"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`), and stylesheet rule `l.sc-dc-streaming .sc-interp.sc-m... { position:relative; background:color-mix(in srgb,currentColor 5%,transpar... }`.
+   - Landmark `<nav class="gc-rv">` (`1440x144px`) hosting `Glowing Cheetah Studios · Father & S` navigation (`Projects · Team · Contact`), DOM attributes (`data-sc-name="Root"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-screen-label="Home"`), and stylesheet rule `.sc-host.sc-has-error { position:relative }`.
 2. **Hero Stage & Focal Lead (<section.sc-host> — `WE CRAFT STORIES`)**:
    - Landmark `<section class="sc-host">` presenting display lead `WE CRAFT STORIES` and copy excerpt *"We're a father and son creative studio bringing stories to life t"* over `#131313` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.gc-skip> — `We craft stories`)**:
-   - Landmark `<section class="gc-skip">` rendering section `We craft stories` with copy *"We're a father and son creative studio bringing stories to life t"*, asset references (`clarity.js`, `ylwyja15eg`, `icon.svg`, `favicon-32.png`), and grid rule `before { animation:none; background:color-mix(in srgb,currentColor 8%,transparent) }`.
-4. **Interactive Detail & Feature Matrix (<section.gc-intro__panel> — `An indie studio`)**:
-   - Landmark `<section class="gc-intro__panel">` framing `An indie studio` and `Pigeon's Mission` (*"Fly into a world of excitement as Archie embarks on a mission to "*) with `#b00020` surface cards, `#ffff00` accents, and `.sc-host.sc-has-error { position:relative }`.
-5. **Colophon & Global Directory Footer (<footer.gc-sr> — `https://www.glowingcheetah.com/`)**:
-   - Landmark `<footer class="gc-sr">` anchoring `Glowing Cheetah Studios · Father` footer links (`Projects · Team · Contact`), copy *"A sci-fi epic rooted in Afrofuturism about three interconnec"*, and `#2f2f2f` structural dividers.
+   - Landmark `<section class="gc-skip">` rendering section `We craft stories` with copy *"We're a father and son creative studio bringing stories to life t"*, asset references (`icon.svg`, `ojuju-latin-1.woff2`, `thanks.woff2`, `circularstd-book.woff2`), and grid rule `a:hover { color:var(--link-hover);text-shadow:var(--glow-sm) }`.
+4. **Interactive Detail & Feature Matrix (<section.gc-sr> — `An indie studio`)**:
+   - Landmark `<section class="gc-sr">` framing `An indie studio` and `Pigeon's Mission` (*"Fly into a world of excitement as Archie embarks on a mission to "*) with `#262626` surface cards, `#ffff00` accents, and `x-dc { display:none!important }`.
+5. **Colophon & Global Directory Footer (<footer.gc-title> — `https://www.glowingcheetah.com/`)**:
+   - Landmark `<footer class="gc-title">` anchoring `Glowing Cheetah Studios · Father` footer links (`Projects · Team · Contact`), copy *"A sci-fi epic rooted in Afrofuturism about three interconnec"*, and `#2f2f2f` structural dividers.

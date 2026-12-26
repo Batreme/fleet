@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aryabhangybuilders-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "aryabhangybuilders-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#222222` ink, `#375efb` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#000000` ink, `#375efb` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: aryabhangybuilders-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Premium Builders In Kochi · Flats & Apartments · Arya Bhangy** (`https://aryabhangybuilders.com/`). RERA-registered 2.5, 3 & 4 BHK apartments in Vyttila and Kumbalam, Kochi, from a family group building since 1969. Book a site visit.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#222222` ink, `#375efb` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#375efb` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `CS Alpha` for display copy (`Premium Apartments in Kochi, by Arya`) with `Segoe UI`.
   - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: var(--row-gap)`, padding `20px`) with `cubic-bezier(0,0,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8464px` / doc `9619px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `100vw` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `20px` lateral canvas padding with `var(--row-gap)` grid gap.
-- **Border Radius Scale**: `3px`, `var(--border-radius)`, `2px`, `4px`.
+- **Border Radius Scale**: `3px`, `2px`, `4px`, `5px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: var(--row-gap)`).
@@ -60,16 +60,19 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f7f8f9` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#222222` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#a4c639` | `.elementor-social-icon-android { background-color: #a4c639 }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#999999` | `.elementor-social-icon-apple { background-color: #999999 }` |
 | **Interactive Accent / Highlight** | `#375efb` | `.elementor .e-button-base { background-color: #375efb }` |
 | **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dedfe0` | `th { border: #dedfe0 }` |
+| **Variable Token (`--contrast`)** | `#222222` | `var(--contrast)` in `:root` |
 | **Variable Token (`--contrast-2`)** | `#575760` | `var(--contrast-2)` in `:root` |
 | **Variable Token (`--contrast-3`)** | `#b2b2be` | `var(--contrast-3)` in `:root` |
 | **Variable Token (`--base`)** | `#f0f0f0` | `var(--base)` in `:root` |
 | **Variable Token (`--base-3`)** | `#ffffff` | `var(--base-3)` in `:root` |
 | **Variable Token (`--accent`)** | `#1e73be` | `var(--accent)` in `:root` |
+| **Variable Token (`--e-gv-8cf9d23`)** | `#2e0000` | `var(--e-gv-8cf9d23)` in `:root` |
+| **Variable Token (`--e-gv-3621cd0`)** | `#400000` | `var(--e-gv-3621cd0)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -84,12 +87,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 | `--gp-search-modal-bg-color` | `var(--base-3)` | Canvas / Surface Token |
 | `--gp-search-modal-text-color` | `var(--contrast)` | Typography Ink Token |
 | `--gp-search-modal-overlay-bg-color` | `rgba(0,0,0,0.2)` | Canvas / Surface Token |
-| `--e-global-color-v4-white` | `var(--white)` | Canvas / Surface Token |
-| `--e-global-color-v4-black` | `var(--black)` | Canvas / Surface Token |
-| `--e-global-color-v4-cream-50` | `var(--cream-50)` | Brand / Palette Token |
-| `--e-global-color-v4-cream-100` | `var(--cream-100)` | Brand / Palette Token |
-| `--e-global-color-v4-cream-150` | `var(--cream-150)` | Brand / Palette Token |
-| `--e-global-color-v4-cream-200` | `var(--cream-200)` | Brand / Palette Token |
+| `--direction-multiplier` | `1` | Design System Custom Token |
+| `--page-title-display` | `block` | Design System Custom Token |
+| `--e-gv-b840467` | `CS Alpha` | Design System Custom Token |
+| `--e-gv-8cf9d23` | `#2E0000` | Color / Atmospheric Token |
+| `--e-gv-c0fa260` | `Roboto` | Design System Custom Token |
+| `--e-gv-3621cd0` | `#400000` | Color / Atmospheric Token |
 
 ---
 
@@ -101,10 +104,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); CSS variables `--page-title-display: block`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); rule `h2` (`font-size: 36px`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); CSS variables `--page-title-display: block`; rule `)h1` (`font-size: 42px`, `line-height: 1.2em`, `font-weight: 400`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); rule `)h2` (`font-size: 35px`, `line-height: 1.2em`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); rule `)small` (`font-size: 75%`).
 
 ---
 
@@ -116,9 +119,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `input`**: `transition: color .1s ease-in-out,background-color .1s ease-in-out` extracted from `aryabhangybuilders-com` stylesheet.
 - **Selector `.main-navigation ul ul`**: `transition: opacity 80ms linear` extracted from `aryabhangybuilders-com` stylesheet.
-- **Selector `.main-navigation.toggled .main-na...`**: `transition: 0s` extracted from `aryabhangybuilders-com` stylesheet.
+- **Selector `textarea`**: `transition: all 0s ease-in-out` extracted from `aryabhangybuilders-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,0.25,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<article.page>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9619px`, deepest scrollY reached `8464px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -138,7 +141,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.post-2414> (w=1440px)                         | │
 │ | H1: Premium Apartments in Kochi, by Arya Bhangy Builders           | │
-│ | Substrate: #f7f8f9 | Ink: #222222 | Accent: #375efb                | │
+│ | Substrate: #f7f8f9 | Ink: #000000 | Accent: #375efb                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.page>) max-w: 100vw                        | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,13 +176,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.elementor> — `aryabhangybuilders-com`)**:
-   - Landmark `<header class="elementor elementor-5070">` (`1440x0px`) hosting `Premium Builders In Kochi · Flats & ` navigation (`Home · Residential · Commercial · Our Legacy · Testimonials`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-opened="1"`, `data-elementor-type="header"`, `data-elementor-id="5070"`), and stylesheet rule `main { display:block }`.
+   - Landmark `<header class="elementor elementor-5070">` (`1440x0px`) hosting `Premium Builders In Kochi · Flats & ` navigation (`Home · Residential · Commercial · Our Legacy · Testimonials`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="5070"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `main { display:block }`.
 2. **Hero Stage & Focal Lead (<article.post-2414> — `Premium Apartments in Kochi, by Ar`)**:
-   - Landmark `<article class="post-2414 page">` presenting display lead `Premium Apartments in Kochi, by Arya Bhangy Builders` and copy excerpt *"Est. 1969 · Kochi, Kerala"* over `#f7f8f9` canvas and `#222222` ink.
+   - Landmark `<article class="post-2414 page">` presenting display lead `Premium Apartments in Kochi, by Arya Bhangy Builders` and copy excerpt *"Est. 1969 · Kochi, Kerala"* over `#f7f8f9` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.page> — `Years in Business`)**:
-   - Landmark `<article class="post-2414 page">` rendering section `Years in Business` with copy *"F o r u s , r e a l e s t a t e i s m o r e t h a n c o n s t r u"*, asset references (`1806948866520083`, `fbevents.js`, `gtm.js`, `embed`), and grid rule `progress { vertical-align:baseline }`.
+   - Landmark `<article class="post-2414 page">` rendering section `Years in Business` with copy *"F o r u s , r e a l e s t a t e i s m o r e t h a n c o n s t r u"*, asset references (`embed`, `main.min.css`, `style.css`, `design-system-sync.css`), and grid rule `html { box-sizing:border-box }`.
 4. **Interactive Detail & Feature Matrix (<article.type-page> — `sq.ft. Developed in Kochi`)**:
-   - Landmark `<article class="post-2414 page">` framing `sq.ft. Developed in Kochi` and `Transparent Transactions` (*"Apartments across Kochi, in the areas people are actually looking"*) with `#a4c639` surface cards, `#375efb` accents, and `html { box-sizing:border-box }`.
+   - Landmark `<article class="post-2414 page">` framing `sq.ft. Developed in Kochi` and `Transparent Transactions` (*"Apartments across Kochi, in the areas people are actually looking"*) with `#999999` surface cards, `#375efb` accents, and `blockquote { border-left:5px solid rgba(0,0,0,.05);padding:20px;font-size:1.2em;font-... }`.
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://aryabhangybuilders.com/`)**:
    - Landmark `<footer class="elementor elementor-6448">` anchoring `Premium Builders In Kochi · Flat` footer links (`Home · Residential · Commercial · Our Legacy · Testimonials`), copy *"Commercial spaces built for the businesses inside them. Prac"*, and `#dedfe0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,11 +210,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `aryabhangybuilders-com` (**Premium Builders In Kochi · Flats & Apartments · Arya Bhangy** — `https://aryabhangybuilders.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#222222` ink, `#375efb` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#000000` ink, `#375efb` accent).
 - **Identity & Domain Context**: RERA-registered 2.5, 3 & 4 BHK apartments in Vyttila and Kumbalam, Kochi, from a family group building since 1969. Book a site visit.
-- **Primary Substrate**: `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#222222`, **Accent / Highlight**: `#375efb`.
+- **Primary Substrate**: `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#375efb`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#375efb` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `CS Alpha` for display copy (`Premium Apartments in Kochi, by Arya`) with `Segoe UI`.
   - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: var(--row-gap)`, padding `20px`) with `cubic-bezier(0,0,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -230,27 +233,30 @@ Declare and consume these exact custom properties extracted from `aryabhangybuil
   --gp-search-modal-bg-color: var(--base-3); /* Canvas / Surface Token (aryabhangybuilders-com) */
   --gp-search-modal-text-color: var(--contrast); /* Typography Ink Token (aryabhangybuilders-com) */
   --gp-search-modal-overlay-bg-color: rgba(0,0,0,0.2); /* Canvas / Surface Token (aryabhangybuilders-com) */
-  --e-global-color-v4-white: var(--white); /* Canvas / Surface Token (aryabhangybuilders-com) */
-  --e-global-color-v4-black: var(--black); /* Canvas / Surface Token (aryabhangybuilders-com) */
-  --e-global-color-v4-cream-50: var(--cream-50); /* Brand / Palette Token (aryabhangybuilders-com) */
-  --e-global-color-v4-cream-100: var(--cream-100); /* Brand / Palette Token (aryabhangybuilders-com) */
-  --e-global-color-v4-cream-150: var(--cream-150); /* Brand / Palette Token (aryabhangybuilders-com) */
-  --e-global-color-v4-cream-200: var(--cream-200); /* Brand / Palette Token (aryabhangybuilders-com) */
+  --direction-multiplier: 1; /* Design System Custom Token (aryabhangybuilders-com) */
+  --page-title-display: block; /* Design System Custom Token (aryabhangybuilders-com) */
+  --e-gv-b840467: CS Alpha; /* Design System Custom Token (aryabhangybuilders-com) */
+  --e-gv-8cf9d23: #2E0000; /* Color / Atmospheric Token (aryabhangybuilders-com) */
+  --e-gv-c0fa260: Roboto; /* Design System Custom Token (aryabhangybuilders-com) */
+  --e-gv-3621cd0: #400000; /* Color / Atmospheric Token (aryabhangybuilders-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f7f8f9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#222222` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#a4c639` — grounded in `.elementor-social-icon-android { background-color: #a4c639 }`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#999999` — grounded in `.elementor-social-icon-apple { background-color: #999999 }`
 - **Interactive Accent / Highlight**: `#375efb` — grounded in `.elementor .e-button-base { background-color: #375efb }`
 - **Secondary / Muted Copy**: `#808080` — grounded in live computed `hr` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dedfe0` — grounded in `th { border: #dedfe0 }`
+- **Variable Token (`--contrast`)**: `#222222` — grounded in `var(--contrast)` in `:root`
 - **Variable Token (`--contrast-2`)**: `#575760` — grounded in `var(--contrast-2)` in `:root`
 - **Variable Token (`--contrast-3`)**: `#b2b2be` — grounded in `var(--contrast-3)` in `:root`
 - **Variable Token (`--base`)**: `#f0f0f0` — grounded in `var(--base)` in `:root`
 - **Variable Token (`--base-3`)**: `#ffffff` — grounded in `var(--base-3)` in `:root`
 - **Variable Token (`--accent`)**: `#1e73be` — grounded in `var(--accent)` in `:root`
+- **Variable Token (`--e-gv-8cf9d23`)**: `#2e0000` — grounded in `var(--e-gv-8cf9d23)` in `:root`
+- **Variable Token (`--e-gv-3621cd0`)**: `#400000` — grounded in `var(--e-gv-3621cd0)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -260,34 +266,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: var(--row-gap)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `20px` horizontal padding
 - **Media Queries**: `@media (max-width:768px)`, `@media (min-width:769px) and (max-width:1024px)`, `@media (min-width:1025px)`, `@media (min-width:-1)`
-- **Corner Radii**: `3px`, `var(--border-radius)`, `2px`, `4px`
+- **Corner Radii**: `3px`, `2px`, `4px`, `5px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `CS Alpha`
 - **Body Font Stack**: `Segoe UI`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); CSS variables `--page-title-display: block`
-- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); rule `h2` (`font-size: 36px`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); CSS variables `--page-title-display: block`; rule `)h1` (`font-size: 42px`, `line-height: 1.2em`, `font-weight: 400`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 46px`, `font-weight: 400`, `letter-spacing: -0.6px`); rule `)h2` (`font-size: 35px`, `line-height: 1.2em`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); rule `)small` (`font-size: 75%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `aryabhangybuilders-com` (`Premium Builders In Kochi · Flats & Apartments · Arya Bhangy`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `aryabhangybuilders-com`)**:
-   - DOM & Selectors: Landmark `<header class="elementor elementor-5070">` (`1440x0px`) hosting `Premium Builders In Kochi · Flats & ` navigation (`Home · Residential · Commercial · Our Legacy · Testimonials`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-opened="1"`, `data-elementor-type="header"`, `data-elementor-id="5070"`), and stylesheet rule `main { display:block }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `aryabhangybuilders-com`)` (`aryabhangybuilders-com`) adapts across `@media (max-width:768px)`, `@media (min-width:769px) and (max-width:1024px)`, `@media (min-width:1025px)`, `@media (min-width:-1)` with `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,0.61,0.36,1)` transitions and links `Home · Residential · Commercial · Our Legacy · Testimonials`.
+   - DOM & Selectors: Landmark `<header class="elementor elementor-5070">` (`1440x0px`) hosting `Premium Builders In Kochi · Flats & ` navigation (`Home · Residential · Commercial · Our Legacy · Testimonials`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="5070"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `main { display:block }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — aryabhangybuilders-com)** (`aryabhangybuilders-com`) adapts across `@media (max-width:768px)`, `@media (min-width:769px) and (max-width:1024px)`, `@media (min-width:1025px)`, `@media (min-width:-1)` with `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,0.61,0.36,1)` transitions and links `Home · Residential · Commercial · Our Legacy · Testimonials`.
 2. **Hero Stage & Focal Lead (<article.post-2414> — `Premium Apartments in Kochi, by Ar`)**:
-   - DOM & Selectors: Landmark `<article class="post-2414 page">` presenting display lead `Premium Apartments in Kochi, by Arya Bhangy Builders` and copy excerpt *"Est. 1969 · Kochi, Kerala"* over `#f7f8f9` canvas and `#222222` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f8f9` background with `#222222` headline `Premium Apartments in Kochi, by Arya Bhangy Builders`.
+   - DOM & Selectors: Landmark `<article class="post-2414 page">` presenting display lead `Premium Apartments in Kochi, by Arya Bhangy Builders` and copy excerpt *"Est. 1969 · Kochi, Kerala"* over `#f7f8f9` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f8f9` background with `#000000` headline `Premium Apartments in Kochi, by Arya Bhangy Builders`.
 3. **Primary Showcase & Content Grid (<article.page> — `Years in Business`)**:
-   - DOM & Selectors: Landmark `<article class="post-2414 page">` rendering section `Years in Business` with copy *"F o r u s , r e a l e s t a t e i s m o r e t h a n c o n s t r u"*, asset references (`1806948866520083`, `fbevents.js`, `gtm.js`, `embed`), and grid rule `progress { vertical-align:baseline }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.page> — `Years in Business`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: var(--row-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="post-2414 page">` rendering section `Years in Business` with copy *"F o r u s , r e a l e s t a t e i s m o r e t h a n c o n s t r u"*, asset references (`embed`, `main.min.css`, `style.css`, `design-system-sync.css`), and grid rule `html { box-sizing:border-box }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.page> — Years in Business)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: var(--row-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.type-page> — `sq.ft. Developed in Kochi`)**:
-   - DOM & Selectors: Landmark `<article class="post-2414 page">` framing `sq.ft. Developed in Kochi` and `Transparent Transactions` (*"Apartments across Kochi, in the areas people are actually looking"*) with `#a4c639` surface cards, `#375efb` accents, and `html { box-sizing:border-box }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.type-page> — `sq.ft. Developed in Kochi`)` uses `3px`, `var(--border-radius)`, `2px`, `4px` radii, `#375efb` highlights, and assets (1806948866520083, fbevents.js, gtm.js).
+   - DOM & Selectors: Landmark `<article class="post-2414 page">` framing `sq.ft. Developed in Kochi` and `Transparent Transactions` (*"Apartments across Kochi, in the areas people are actually looking"*) with `#999999` surface cards, `#375efb` accents, and `blockquote { border-left:5px solid rgba(0,0,0,.05);padding:20px;font-size:1.2em;font-... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.type-page> — sq.ft. Developed in Kochi)** uses `3px`, `2px`, `4px`, `5px` radii, `#375efb` highlights, and assets (embed, main.min.css, style.css).
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://aryabhangybuilders.com/`)**:
    - DOM & Selectors: Landmark `<footer class="elementor elementor-6448">` anchoring `Premium Builders In Kochi · Flat` footer links (`Home · Residential · Commercial · Our Legacy · Testimonials`), copy *"Commercial spaces built for the businesses inside them. Prac"*, and `#dedfe0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.elementor> — `https://aryabhangybuilders.com/`)` aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `var(--row-gap)` grid gap and attributes (data-elementor-device-mode="desktop", data-opened="1", data-elementor-type="header").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.elementor> — https://aryabhangybuilders.com/)** aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `var(--row-gap)` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="5070").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Est. 1969 · Kochi, Kerala"*
@@ -299,21 +305,22 @@ Scaffold `aryabhangybuilders-com` (`Premium Builders In Kochi · Flats & Apartme
 - **Primary Easing Functions**: `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,0.61,0.36,1)`
 - **Extracted Stylesheet Rules (`aryabhangybuilders-com`)**:
 - `main { display:block }`
-- `progress { vertical-align:baseline }`
 - `html { box-sizing:border-box }`
-- `before { box-sizing:inherit }`
-- `textarea { font-family:inherit;font-size:100%;margin:0 }`
+- `blockquote { border-left:5px solid rgba(0,0,0,.05);padding:20px;font-size:1.2em;font-... }`
+- `table { border-collapse:separate;border-spacing:0;border-width:1px 0 0 1px;margi... }`
+- `fieldset { padding:0;border:0;min-width:inherit }`
 - **Per-Selector Transition Rules**:
 - **Selector `input`**: `transition: color .1s ease-in-out,background-color .1s ease-in-out` extracted from `aryabhangybuilders-com` stylesheet.
 - **Selector `.main-navigation ul ul`**: `transition: opacity 80ms linear` extracted from `aryabhangybuilders-com` stylesheet.
-- **Selector `.main-navigation.toggled .main-na...`**: `transition: 0s` extracted from `aryabhangybuilders-com` stylesheet.
+- **Selector `textarea`**: `transition: all 0s ease-in-out` extracted from `aryabhangybuilders-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,0.25,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<article.page>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9619px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Premium Apartments in Kochi... (0%) -> Years in Business (10%) -> Section @ 30% (30%) -> Section @ 40% (40%) -> Section @ 59% (59%) -> Section @ 68% (68%) -> Curated Insights from Experts (88%) -> Why we build fewer projects... (97%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.1s, 0.1s ease-in-out, ease-in-out`.
-- **Multi-Page Routes**: Scaffold internal routes `/residential_project/rhinestone/` (detail, direct), `/about-us/` (about, direct), `/residential/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`aryabhangybuilders-com`)**: Orchestrate `<article.post-2414>` (`Premium Apartments in Kochi, by A...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,0.25,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`aryabhangybuilders-com`)**: Implement `native` progression up to `9619px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`aryabhangybuilders-com`)**: Premium Apartments in Kochi... (0%) -> Years in Business (10%) -> Section @ 30% (30%) -> Section @ 40% (40%) -> Section @ 59% (59%) -> Section @ 68% (68%) -> Curated Insights from Experts (88%) -> Why we build fewer projects... (97%).
+- **Hover Micro-Interaction (`aryabhangybuilders-com` · `primary_cta`)**: Animate `color, borderColor` with `0.1s, 0.1s ease-in-out, ease-in-out` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`aryabhangybuilders-com`)**: Scaffold internal routes `/residential_project/rhinestone/` (detail, direct), `/about-us/` (about, direct), `/residential/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `aryabhangybuilders-com`.

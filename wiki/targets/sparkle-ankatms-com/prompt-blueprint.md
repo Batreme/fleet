@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sparkle-ankatms-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "sparkle-ankatms-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Kids Reward Chart & Chore App · Sparkle** (`https://sparkle.ankatms.com`). Organize tasks, earn stars and choose rewards together. Sparkle is a private reward-chart app for families and groups on iPhone and iPad....
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#ff3b30`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#1c1736` primary typography and `#ff3b30` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff3b30` accents.
   - **Grounded Typographic Hierarchy**: Uses `SF Pro Display` across display (`Stars Today. Habits Tomorrow.`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 11.2px 19.2px`, padding `63.36px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 11.2px 19.2px`, padding `63.36px`) with `cubic-bezier(0.16,1,0.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -60,17 +60,18 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fbfaf6` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1c1736` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `p` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff3b30` | `.ctl-badge.is-hot { background: #ff3b30 }` |
-| **Secondary / Muted Copy** | `#b85f00` | `var(--amber-ink)` in `:root` |
-| **Structural Hairline Border** | `#e3dfef` | `.search-steps li { border: #e3dfef }` |
+| **Secondary / Muted Copy** | `#68637d` | `var(--ink-3)` in `:root` |
+| **Structural Hairline Border** | `#e3dfef` | `.search-article td { border-bottom: #e3dfef }` |
+| **Variable Token (`--ink`)** | `#1c1736` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-2`)** | `#48425f` | `var(--ink-2)` in `:root` |
-| **Variable Token (`--ink-3`)** | `#68637d` | `var(--ink-3)` in `:root` |
 | **Variable Token (`--violet`)** | `#6b4ff0` | `var(--violet)` in `:root` |
 | **Variable Token (`--violet-2`)** | `#8d75ff` | `var(--violet-2)` in `:root` |
 | **Variable Token (`--gold`)** | `#f5a623` | `var(--gold)` in `:root` |
 | **Variable Token (`--gold-2`)** | `#ffcf4a` | `var(--gold-2)` in `:root` |
+| **Variable Token (`--amber-ink`)** | `#b85f00` | `var(--amber-ink)` in `:root` |
 | **Variable Token (`--rose`)** | `#e2478f` | `var(--rose)` in `:root` |
 | **Variable Token (`--mint`)** | `#22c55e` | `var(--mint)` in `:root` |
 | **Variable Token (`--night-ink`)** | `#f5f2ff` | `var(--night-ink)` in `:root` |
@@ -122,7 +123,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 - **Selector `.nav::before`**: `transition: opacity 0.4s ease` extracted from `sparkle-ankatms-com` stylesheet.
 - **Selector `.nav__brand`**: `transition: background-color 0.4s ease, box-shadow 0.4s ease, color 0.4s ease` extracted from `sparkle-ankatms-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.scene>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native+wheel` (max document height `25386px`, deepest scrollY reached `6700px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -143,14 +144,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Stars Today. Habits Tomorrow.                                  | │
-│ | Substrate: #fbfaf6 | Ink: #1c1736 | Accent: #ff3b30                | │
+│ | Substrate: #fbfaf6 | Ink: #000000 | Accent: #ff3b30                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.scene>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | S t a r s T o d a y . H a b  |  | Everyday tasks become achiev | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<article.tcard>) — Write something                  | │
+│ | DETAIL MODULE (<section.scene--road>) — Progress you can actu      | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.foot>       ) | https://sparkle.ankatms.com          │
 └────────────────────────────────────────────────────────────────────────┘
@@ -170,7 +171,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 │ | [ Item 1: S t a r s T o d a y . H a b i t s T o m o r r o w .    ] | │
 │ | [ Item 2: Everyday tasks become achievements.                    ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<article.tcard>) — 1-Col (Write something)           | │
+│ | DETAIL STACK (<section.scene--road>) — 1-Col (Progress you can a)  | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.foot>       ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -178,13 +179,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `sparkle-ankatms-com`)**:
-   - Landmark `<header class="nav">` (`1440x76px`) hosting `Kids Reward Chart & Chore App · Spar` navigation (`English · Deutsch · Español · Français · Türkçe`), DOM attributes (`data-nav`, `data-logo`, `data-hud`, `data-hud-count`), and stylesheet rule `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`.
+   - Landmark `<header class="nav">` (`1440x76px`) hosting `Kids Reward Chart & Chore App · Spar` navigation (`English · Deutsch · Español · Français · Türkçe`), DOM attributes (`data-nav`, `data-logo`, `data-langs`, `data-sound`), and stylesheet rule `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Stars Today. Habits Tomorrow.`)**:
-   - Landmark `<section class="hero">` presenting display lead `Stars Today. Habits Tomorrow.` and copy excerpt *"A reward-chart app for families and groups"* over `#fbfaf6` canvas and `#1c1736` ink.
+   - Landmark `<section class="hero">` presenting display lead `Stars Today. Habits Tomorrow.` and copy excerpt *"A reward-chart app for families and groups"* over `#fbfaf6` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.scene> — `S t a r s T o d a y . H a b i t s `)**:
-   - Landmark `<section class="scene scene--tasks">` rendering section `S t a r s T o d a y . H a b i t s T o m o r r o w .` with copy *"Sparkle turns everyday tasks into stars children can see, collect"*, asset references (`favicon-32.png`, `apple-touch-icon.png`, `avatar-luca.jpg`, `sparkle-story.css`), and grid rule `.search-page img { display:block;max-width:100%;height:auto }`.
-4. **Interactive Detail & Feature Matrix (<article.tcard> — `Everyday tasks become achievements`)**:
-   - Landmark `<article class="tcard">` framing `Everyday tasks become achievements.` and `Write something` (*"Watch the film 0:30"*) with `#ffffff` surface cards, `#ff3b30` accents, and `.search-page a { color:4c3fba;text-underline-offset:.2em }`.
+   - Landmark `<section class="scene scene--tasks">` rendering section `S t a r s T o d a y . H a b i t s T o m o r r o w .` with copy *"Sparkle turns everyday tasks into stars children can see, collect"*, asset references (`avatar-luca.jpg`, `sparkle-story.css`, `sparkle-search.css`, `sparkle-icon-112.webp`), and grid rule `.search-page img { display:block;max-width:100%;height:auto }`.
+4. **Interactive Detail & Feature Matrix (<section.scene--road> — `Everyday tasks become achievements`)**:
+   - Landmark `<section class="scene scene--road">` framing `Everyday tasks become achievements.` and `Progress you can actually see.` (*"Watch the film 0:30"*) with `#ffffff` surface cards, `#ff3b30` accents, and `.search-page :focus-visible { outline:3px solid 1679d3;outline-offset:5px }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://sparkle.ankatms.com`)**:
    - Landmark `<footer class="foot">` anchoring `Kids Reward Chart & Chore App · ` footer links (`English · Deutsch · Español · Français · Türkçe`), copy *"Get Moving 30 minutes of movement. Sport, dance… 30 min 3 st"*, and `#e3dfef` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,11 +210,11 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#ff3b30`).
 - **Identity & Domain Context**: Organize tasks, earn stars and choose rewards together. Sparkle is a private reward-chart app for families and groups on iPhone and iPad....
-- **Primary Substrate**: `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1c1736`, **Accent / Highlight**: `#ff3b30`.
+- **Primary Substrate**: `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff3b30`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#1c1736` primary typography and `#ff3b30` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff3b30` accents.
   - **Grounded Typographic Hierarchy**: Uses `SF Pro Display` across display (`Stars Today. Habits Tomorrow.`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 11.2px 19.2px`, padding `63.36px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 11.2px 19.2px`, padding `63.36px`) with `cubic-bezier(0.16,1,0.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `sparkle-ankatms-com` in your global stylesheet:
@@ -241,17 +242,18 @@ Declare and consume these exact custom properties extracted from `sparkle-ankatm
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fbfaf6` — grounded in live computed `html` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1c1736` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `p` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff3b30` — grounded in `.ctl-badge.is-hot { background: #ff3b30 }`
-- **Secondary / Muted Copy**: `#b85f00` — grounded in `var(--amber-ink)` in `:root`
-- **Structural Hairline Border**: `#e3dfef` — grounded in `.search-steps li { border: #e3dfef }`
+- **Secondary / Muted Copy**: `#68637d` — grounded in `var(--ink-3)` in `:root`
+- **Structural Hairline Border**: `#e3dfef` — grounded in `.search-article td { border-bottom: #e3dfef }`
+- **Variable Token (`--ink`)**: `#1c1736` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--ink-2`)**: `#48425f` — grounded in `var(--ink-2)` in `:root`
-- **Variable Token (`--ink-3`)**: `#68637d` — grounded in `var(--ink-3)` in `:root`
 - **Variable Token (`--violet`)**: `#6b4ff0` — grounded in `var(--violet)` in `:root`
 - **Variable Token (`--violet-2`)**: `#8d75ff` — grounded in `var(--violet-2)` in `:root`
 - **Variable Token (`--gold`)**: `#f5a623` — grounded in `var(--gold)` in `:root`
 - **Variable Token (`--gold-2`)**: `#ffcf4a` — grounded in `var(--gold-2)` in `:root`
+- **Variable Token (`--amber-ink`)**: `#b85f00` — grounded in `var(--amber-ink)` in `:root`
 - **Variable Token (`--rose`)**: `#e2478f` — grounded in `var(--rose)` in `:root`
 - **Variable Token (`--mint`)**: `#22c55e` — grounded in `var(--mint)` in `:root`
 - **Variable Token (`--night-ink`)**: `#f5f2ff` — grounded in `var(--night-ink)` in `:root`
@@ -278,20 +280,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `sparkle-ankatms-com` (`Kids Reward Chart & Chore App · Sparkle`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `sparkle-ankatms-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1440x76px`) hosting `Kids Reward Chart & Chore App · Spar` navigation (`English · Deutsch · Español · Français · Türkçe`), DOM attributes (`data-nav`, `data-logo`, `data-hud`, `data-hud-count`), and stylesheet rule `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `sparkle-ankatms-com`)` (`sparkle-ankatms-com`) adapts across `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width: 1180px)`, `@media (max-width: 959px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.2,1.45,0.35,1)`, `cubic-bezier(0.25,1.25,0.4,1)` transitions and links `English · Deutsch · Español · Français · Türkçe`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`1440x76px`) hosting `Kids Reward Chart & Chore App · Spar` navigation (`English · Deutsch · Español · Français · Türkçe`), DOM attributes (`data-nav`, `data-logo`, `data-langs`, `data-sound`), and stylesheet rule `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — sparkle-ankatms-com)** (`sparkle-ankatms-com`) adapts across `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width: 1180px)`, `@media (max-width: 959px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.2,1.45,0.35,1)`, `cubic-bezier(0.25,1.25,0.4,1)` transitions and links `English · Deutsch · Español · Français · Türkçe`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Stars Today. Habits Tomorrow.`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Stars Today. Habits Tomorrow.` and copy excerpt *"A reward-chart app for families and groups"* over `#fbfaf6` canvas and `#1c1736` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fbfaf6` background with `#1c1736` headline `Stars Today. Habits Tomorrow.`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Stars Today. Habits Tomorrow.` and copy excerpt *"A reward-chart app for families and groups"* over `#fbfaf6` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fbfaf6` background with `#000000` headline `Stars Today. Habits Tomorrow.`.
 3. **Primary Showcase & Content Grid (<section.scene> — `S t a r s T o d a y . H a b i t s `)**:
-   - DOM & Selectors: Landmark `<section class="scene scene--tasks">` rendering section `S t a r s T o d a y . H a b i t s T o m o r r o w .` with copy *"Sparkle turns everyday tasks into stars children can see, collect"*, asset references (`favicon-32.png`, `apple-touch-icon.png`, `avatar-luca.jpg`, `sparkle-story.css`), and grid rule `.search-page img { display:block;max-width:100%;height:auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scene> — `S t a r s T o d a y . H a b i t s `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 11.2px 19.2px`) on desktop and Single-column vertical stack at `390px` viewport width with `63.36px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<article.tcard> — `Everyday tasks become achievements`)**:
-   - DOM & Selectors: Landmark `<article class="tcard">` framing `Everyday tasks become achievements.` and `Write something` (*"Watch the film 0:30"*) with `#ffffff` surface cards, `#ff3b30` accents, and `.search-page a { color:4c3fba;text-underline-offset:.2em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.tcard> — `Everyday tasks become achievements`)` uses `50%`, `12px`, `10px`, `100px` radii, `#ff3b30` highlights, and assets (favicon-32.png, apple-touch-icon.png, avatar-luca.jpg).
+   - DOM & Selectors: Landmark `<section class="scene scene--tasks">` rendering section `S t a r s T o d a y . H a b i t s T o m o r r o w .` with copy *"Sparkle turns everyday tasks into stars children can see, collect"*, asset references (`avatar-luca.jpg`, `sparkle-story.css`, `sparkle-search.css`, `sparkle-icon-112.webp`), and grid rule `.search-page img { display:block;max-width:100%;height:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scene> — S t a r s T o d a y . H a b i t s )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 11.2px 19.2px`) on desktop and Single-column vertical stack at `390px` viewport width with `63.36px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.scene--road> — `Everyday tasks become achievements`)**:
+   - DOM & Selectors: Landmark `<section class="scene scene--road">` framing `Everyday tasks become achievements.` and `Progress you can actually see.` (*"Watch the film 0:30"*) with `#ffffff` surface cards, `#ff3b30` accents, and `.search-page :focus-visible { outline:3px solid 1679d3;outline-offset:5px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.scene--road> — Everyday tasks become achievements)** uses `50%`, `12px`, `10px`, `100px` radii, `#ff3b30` highlights, and assets (avatar-luca.jpg, sparkle-story.css, sparkle-search.css).
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://sparkle.ankatms.com`)**:
    - DOM & Selectors: Landmark `<footer class="foot">` anchoring `Kids Reward Chart & Chore App · ` footer links (`English · Deutsch · Español · Français · Türkçe`), copy *"Get Moving 30 minutes of movement. Sport, dance… 30 min 3 st"*, and `#e3dfef` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://sparkle.ankatms.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `63.36px` lateral canvas padding with `11.2px 19.2px` grid gap and attributes (data-nav, data-logo, data-hud).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — https://sparkle.ankatms.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `63.36px` lateral canvas padding with `11.2px 19.2px` grid gap and attributes (data-nav, data-logo, data-langs).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A reward-chart app for families and groups"*
@@ -304,19 +306,20 @@ Scaffold `sparkle-ankatms-com` (`Kids Reward Chart & Chore App · Sparkle`) with
 - **Extracted Stylesheet Rules (`sparkle-ankatms-com`)**:
 - `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`
 - `.search-page img { display:block;max-width:100%;height:auto }`
-- `.search-page a { color:4c3fba;text-underline-offset:.2em }`
 - `.search-page :focus-visible { outline:3px solid 1679d3;outline-offset:5px }`
-- `.search-shell { width:min(1120px,calc(100% - 48px));margin-inline:auto }`
+- `.search-brand img { border-radius:10px }`
+- `.search-button:hover { background:352b89 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.skip-link`**: `transition: transform 0.2s ease` extracted from `sparkle-ankatms-com` stylesheet.
 - **Selector `.nav::before`**: `transition: opacity 0.4s ease` extracted from `sparkle-ankatms-com` stylesheet.
 - **Selector `.nav__brand`**: `transition: background-color 0.4s ease, box-shadow 0.4s ease, color 0.4s ease` extracted from `sparkle-ankatms-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.scene>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native+wheel` vertical progression up to `25386px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Stars Today. Habits Tomorrow. (0%) -> Everyday tasks become achie... (3%) -> Everyday tasks become achie... (7%) -> Everyday tasks become achie... (10%) -> Everyday tasks become achie... (14%) -> Progress you can actually see. (17%) -> Progress you can actually see. (21%) -> Progress you can actually see. (27%).
-- **Hover Micro-Interaction (`first_card`)**: Animate `boxShadow` with `0.6s ease`.
+- **Dynamic Hero Entry Choreography (`sparkle-ankatms-com`)**: Orchestrate `<section.hero>` (`Stars Today. Habits Tomorrow.`, `123.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`sparkle-ankatms-com`)**: Implement `native+wheel` progression up to `25386px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sparkle-ankatms-com`)**: Stars Today. Habits Tomorrow. (0%) -> Everyday tasks become achie... (3%) -> Everyday tasks become achie... (7%) -> Everyday tasks become achie... (10%) -> Everyday tasks become achie... (14%) -> Progress you can actually see. (17%) -> Progress you can actually see. (21%) -> Progress you can actually see. (27%).
+- **Hover Micro-Interaction (`sparkle-ankatms-com` · `first_card`)**: Animate `boxShadow` with `0.6s ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sparkle-ankatms-com`.

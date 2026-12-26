@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: 11moissanstoit-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Founders Grotesk X-Condensed`
 - **Body Font Stack**: `Founders Grotesk X-Condensed`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `120px`, `12px`, `1em`, `80%`
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 120px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `120px`, `12px`, `1em`, `80%`
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 20px`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 20px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -39,8 +39,7 @@ http_status: 200
 | **Elevated Surface / Card Substrate** | `#c7cedb` | `.img-wait-logo:after { background-color: #c7cedb }` |
 | **Interactive Accent / Highlight** | `#151723` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#151723` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#dbc522` | `15 { border-color: #dbc522 }` |
-| **Variable Token (`--white-clear`)** | `#ffffff` | `var(--white-clear)` in `:root` |
+| **Structural Hairline Border** | `#ffffff` | `.maplibregl-user-location-dot:a... { border: #ffffff }` |
 | **Variable Token (`--medium-blue-grey`)** | `#92939d` | `var(--medium-blue-grey)` in `:root` |
 | **Variable Token (`--hyper-light-blue-grey`)** | `#e8edf3` | `var(--hyper-light-blue-grey)` in `:root` |
 | **Variable Token (`--brown-yellow-bright`)** | `#d1c658` | `var(--brown-yellow-bright)` in `:root` |
@@ -60,24 +59,24 @@ http_status: 200
 | `--blue-notif` | `#3acfe1` | Color / Atmospheric Token |
 | `--background` | `#fee422` | Canvas / Surface Token |
 | `--foreground` | `#151723` | Typography Ink Token |
-| `--tw-border-spacing-x` | `0` | Layout / Spatial Grid Token |
-| `--tw-border-spacing-y` | `0` | Layout / Spatial Grid Token |
-| `--tw-translate-x` | `0` | Design System Custom Token |
-| `--tw-translate-y` | `0` | Design System Custom Token |
-| `--tw-rotate` | `0` | Design System Custom Token |
 | `--11moissanstoit-c-bg` | `#fee422` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--11moissanstoit-c-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--11moissanstoit-c-surface` | `#c7cedb` | Surface Substrate (computed-derived) |
+| `--11moissanstoit-c-accent` | `#151723` | Interactive Accent (computed-derived) |
+| `--11moissanstoit-c-muted` | `#151723` | Secondary Ink (computed-derived) |
+| `--11moissanstoit-c-border` | `#ffffff` | Structural Border (computed-derived) |
+| `--11moissanstoit-c-container` | `1180px` | Container Bound (computed-derived) |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.h-full> — `11moissanstoit-com`)**:
-   - Landmark `<header class="h-full">` (`1440px`) hosting `11 mois sans toi(t), le tour du mond` navigation (`MapLibre · EOxCloudless 2024 · CC BY-NC-SA · À propos`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`, `data-disable-auto-track="1"`), and stylesheet rule `after { box-sizing:border-box;border:0 solid e5e7eb }`.
+   - Landmark `<header class="h-full">` (`1440px`) hosting `11 mois sans toi(t), le tour du mond` navigation (`MapLibre · EOxCloudless 2024 · CC BY-NC-SA · À propos`), DOM attributes (`data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `body { line-height:inherit;margin:0 }`.
 2. **Hero Stage & Focal Lead (<section.font-condensed> — `11 mois sans toi(t), le tour du mo`)**:
    - Landmark `<section class="font-condensed font-medium">` presenting display lead `11 mois sans toi(t), le tour du monde de Josué &` and copy excerpt *"OCTOBER 2010. PHILIPPE AND JOSUÉ, TWO CHILDHOOD FRIENDS, MAKE THE"* over `#fee422` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.font-medium> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="font-condensed font-medium">` rendering section `Featured Work & Interactive Showcase` with copy *"October 2010. Philippe and Josué , two childhood friends, make th"*, asset references (`logo-vecto.svg`, `photoLogo_11moissanstoi.png`, `2_er3-xpipny2.css`, `3cwyw8ne2vg7_.js`), and grid rule `body { line-height:inherit;margin:0 }`.
+   - Landmark `<section class="font-condensed font-medium">` rendering section `Featured Work & Interactive Showcase` with copy *"October 2010. Philippe and Josué , two childhood friends, make th"*, asset references (`logo-vecto.svg`, `photoLogo_11moissanstoi.png`, `2_er3-xpipny2.css`, `live.staticflickr.com`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.uppercase> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="font-condensed font-medium">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"a journey told in real time through their digital footprints, on "*) with `#c7cedb` surface cards, `#151723` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="font-condensed font-medium">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"a journey told in real time through their digital footprints, on "*) with `#c7cedb` surface cards, `#151723` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.inset-0> — `https://11moissanstoit.com/`)**:
-   - Landmark `<footer class="inset-0">` anchoring `11 mois sans toi(t), le tour du ` footer links (`MapLibre · EOxCloudless 2024 · CC BY-NC-SA · À propos`), copy *"15 years later, for the anniversary of our return (August 24"*, and `#dbc522` structural dividers.
+   - Landmark `<footer class="inset-0">` anchoring `11 mois sans toi(t), le tour du ` footer links (`MapLibre · EOxCloudless 2024 · CC BY-NC-SA · À propos`), copy *"15 years later, for the anniversary of our return (August 24"*, and `#ffffff` structural dividers.

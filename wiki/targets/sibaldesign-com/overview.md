@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: sibaldesign-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 url: "https://sibaldesign.com/"
 final_url: "https://sibaldesign.com/"
 status: analyzed

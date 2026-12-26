@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: diseinuz-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `Univers LT Std`
 - **Body Font Stack**: `IBM Plex Mono`
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
-- **Hero Display (`H1`)**: rule `.title` (`font-size: 1.5rem`, `line-height: .91667`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 192px`, `line-height: 1.08`, `font-weight: 900`); rule `).title` (`letter-spacing: var(--title-letter-sp...`, `font-weight: 900`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 192px`, `line-height: 157.44px`, `font-weight: 900`, `letter-spacing: -13.44px`); rule `h2` (`font-size: max(20px,1.5rem)`, `line-height: .91667`, `letter-spacing: var(--title-letter-sp...`, `font-weight: 900`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); rule `p` (`font-size: max(12px,.875rem)`, `line-height: 1.3334`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); rule `)body` (`line-height: 0`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--title-letter-spacing: -.07em`
 
 ---
@@ -36,9 +36,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | live computed `footer` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2e01` | SVG/DOM `stop-color="#FF2E01"` attribute in `dom.html` |
-| **Secondary / Muted Copy** | `#ffffff` | secondary opacity step of live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#a6a6a6` | contrast-calibrated secondary step of live computed `main` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ffffff` | `var(--border)` in `:root` (`rgb(var(--color-white))`) |
 
 ---
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `diseinuz-com`)**:
-   - Landmark `<header class="header top">` (`1425x900px`) hosting `DISEINUZ — Bilbao Bizkaia Design Sum` navigation (`Aviso legal · Privacidad`), DOM attributes (`data-type="desktop"`, `data-url="/privacidad"`, `data-to="default__page"`, `data-lenis-prevent`), and stylesheet rule `root { --grid-columns:6;--context:402;--menu-width:calc(var(--grid-one-column)... }`.
+   - Landmark `<header class="header top">` (`1425x900px`) hosting `DISEINUZ — Bilbao Bizkaia Design Sum` navigation (`Aviso legal · Privacidad`), DOM attributes (`data-type="desktop"`, `data-history="/"`, `data-id="home"`, `data-type="page"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.home__hero> — `19-20 nov sala multibox eitb bilba`)**:
    - Landmark `<section class="home__hero">` presenting display lead `19-20 nov sala multibox eitb bilbao` and copy excerpt *"El uso de cookies tiene como objetivo el análisis del uso de este"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.home__intro> — `Ponentes`)**:
-   - Landmark `<section class="home__intro">` rendering section `Ponentes` with copy *"DISEINUZ nace como un nuevo espacio para situar el diseño en el c"*, asset references (`favicon-96x96.png`, `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `html.lenis body { height:auto }`.
+   - Landmark `<section class="home__intro">` rendering section `Ponentes` with copy *"DISEINUZ nace como un nuevo espacio para situar el diseño en el c"*, asset references (`site.webmanifest`, `MyWebfontsKit.css`, `UniversLTStd-XBlackEx.woff2`, `fonts.googleapis.com`), and grid rule `body { box-sizing:border-box;cursor:default;min-height:100%;margin:0;padding:0;... }`.
 4. **Interactive Detail & Feature Matrix (<section.home__featured> — `Contacto`)**:
-   - Landmark `<section class="home__featured shader__section">` framing `Contacto` and `Durante dos jornadas, DISEINUZ se convierte en e` (*"Durante dos jornadas, DISEINUZ se convierte en el punto de encuen"*) with `#ffffff` surface cards, `#ff2e01` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Landmark `<section class="home__featured shader__section">` framing `Contacto` and `Durante dos jornadas, DISEINUZ se convierte en e` (*"Durante dos jornadas, DISEINUZ se convierte en el punto de encuen"*) with `#141414` surface cards, `#ff2e01` accents, and `sup { vertical-align:super;font-size:64%;line-height:1 }`.
 5. **Colophon & Global Directory Footer (<footer.page__footer> — `https://diseinuz.com/`)**:
    - Landmark `<footer class="page__footer">` anchoring `DISEINUZ — Bilbao Bizkaia Design` footer links (`Aviso legal · Privacidad`), copy *"Conectar personas e ideas, compartir conocimiento, y activar"*, and `#ffffff` structural dividers.

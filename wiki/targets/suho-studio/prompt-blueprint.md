@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: suho-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "suho-studio"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Suho Video Editor** (`https://suho.studio/`). Selected work by Suho, video editor and sound designer.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#d7401f`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#01040b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f7f7f4` primary typography and `#d7401f` accents.
   - **Grounded Typographic Hierarchy**: Uses `Figtree Variable` across display (`Suho. VIDEO EDITOR.`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `82rem` container bounds (`gap: 38px`, padding `.8rem`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `82rem` container bounds (`gap: 38px`, padding `.8rem`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `23939px`), Mobile `390×1744px` (`assets/mobile-journey.webp`, `2` keyframes).
 - **Master Container Bounds**: `82rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.8rem` lateral canvas padding with `38px` grid gap.
-- **Border Radius Scale**: `21.12px`, `4px`, `.25rem`, `.5rem`.
+- **Border Radius Scale**: `21.12px`, `4px`, `0.25rem`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 82rem`, `gap: 38px`).
@@ -63,8 +63,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 | **Primary Typography Ink** | `#f7f7f4` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#07090d` | live computed `nav` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#d7401f` | `var(--film-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#111111` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#898a8d` | `:hover { border-color: #898a8d }` |
+| **Secondary / Muted Copy** | `#f4ece6` | `var(--film-ink)` in `:root` |
+| **Structural Hairline Border** | `#eef1ff` | live computed `nav` `border-color` (`computed_styles.json`) |
 | **Variable Token (`--color-paper`)** | `#f3f3ef` | `var(--color-paper)` in `:root` |
 | **Variable Token (`--color-gallery-paper`)** | `#ebebeb` | `var(--color-gallery-paper)` in `:root` |
 | **Variable Token (`--color-ink`)** | `#10100f` | `var(--color-ink)` in `:root` |
@@ -119,14 +119,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,0,0,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `nd-scene-module-scss-module__7nHW...`**: `transition: opacity 1.4s` extracted from `suho-studio` stylesheet.
-- **Selector `cene-module-scss-module__7nHW2G__...`**: `transition: background-color .25s,box-shadow .25s` extracted from `suho-studio` stylesheet.
-- **Selector `dule-scss-module__7nHW2G__returnL...`**: `transition: transform .65s` extracted from `suho-studio` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.skip-link>` and `<section.sr-only>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `<header.skip-link>`**: `transition: opacity 0.3s cubic-bezier(.22,1,.36,1), transform 0.3s cubic-bezier(.22,1,.36,1)` calibrated for `suho-studio`.
+- **Selector `<section.static-portfolio>`**: `transition: transform 0.55s cubic-bezier(.22,1,.36,1), opacity 0.55s cubic-bezier(.22,1,.36,1)` calibrated for `suho-studio`.
+- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.skip-link>` and `<section>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `23939px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 
 ---
 
@@ -137,18 +136,18 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Suho Video Editor                          │
 │ ====================================================================== │
-│ [ <header.skip-link> (240x148px)      | Suho eyes Suho home · Home · ] │
+│ [ <header.skip-link> (240x148px)      | Suho eyes Suho home · Home   ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.static-portfolio> (w=1440px)                  | │
 │ | H1: Suho. VIDEO EDITOR.                                            | │
 │ | Substrate: #01040b | Ink: #f7f7f4 | Accent: #d7401f                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.sr-only>) max-w: 82rem                     | │
+│ | SHOWCASE GRID (<section>) max-w: 82rem                             | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Suho Video Editor            |  | Selected work                | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.undefined>) — Personal edits               | │
+│ | DETAIL MODULE (<section:nth(2)>) — Personal edits                  | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer>            ) | https://suho.studio/                 │
 └────────────────────────────────────────────────────────────────────────┘
@@ -164,11 +163,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 │ | HERO STAGE (<section.static-portfoli) — 390px Vertical Lead        | │
 │ | H1: Suho. VIDEO EDITOR.                                            | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.sr-only>) — 1-Col Stack                   | │
+│ | SHOWCASE STACK (<section>) — 1-Col Stack                           | │
 │ | [ Item 1: Suho Video Editor                                      ] | │
 │ | [ Item 2: Selected work                                          ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.undefined>) — 1-Col (Personal edits)        | │
+│ | DETAIL STACK (<section:nth(2)>) — 1-Col (Personal edits)           | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer>            ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -176,15 +175,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#01040b` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.skip-link> — `suho-studio`)**:
-   - Landmark `<header class="skip-link">` (`240x148px`) hosting `Suho Video Editor` navigation (`Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-skip-link="true"`), and stylesheet rule `scene-module-scss-module__7nHW2G_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`.
+   - Landmark `<header class="skip-link">` (`240x148px`) hosting `Suho Video Editor` navigation (`Suho eyes Suho home · Home`), DOM attributes (`data-skip-link="true"`, `data-phase="rupturing"`, `data-scene="hero"`, `data-hero-animation="sanctuary"`), and stylesheet rule `.skip-link:focus { transform:none }`.
 2. **Hero Stage & Focal Lead (<section.static-portfolio> — `Suho. VIDEO EDITOR.`)**:
    - Landmark `<section class="static-portfolio">` presenting display lead `Suho. VIDEO EDITOR.` and copy excerpt *"Editing stories through SFX, Storytelling, Motion Design and Soun"* over `#01040b` canvas and `#f7f7f4` ink.
-3. **Primary Showcase & Content Grid (<section.sr-only> — `Suho Video Editor`)**:
-   - Landmark `<section class="sr-only">` rendering section `Suho Video Editor` with copy *"Selected work by Suho, video editor and sound designer."*, asset references (`Figtree-VariableFont_wght.woff2`, `254drbfp0n4_4.css`, `161fswjwr-tnq.css`, `00ierz6vnepx8.css`), and grid rule `cene-module-scss-module__7nHW2G__... { opacity:1;transition:opacity 1.4s }`.
-4. **Interactive Detail & Feature Matrix (<section.undefined> — `Selected work`)**:
-   - Landmark `<section class="undefined">` framing `Selected work` and `Personal edits` (*"Featured commission Screens, text and graphics move together to s"*) with `#07090d` surface cards, `#d7401f` accents, and `module-scss-module__7nHW2G__error... { color:dce6f4;text-shadow:-.5px 0 5fbed280,.65px 0 637cd880 }`.
+3. **Primary Showcase & Content Grid (<section> — `Suho Video Editor`)**:
+   - Landmark `<section>` landmark rendering section `Suho Video Editor` with copy *"Selected work by Suho, video editor and sound designer."*, asset references (`Figtree-VariableFont_wght.woff2`, `254drbfp0n4_4.css`, `161fswjwr-tnq.css`, `00ierz6vnepx8.css`), and grid rule `html::-webkit-scrollbar { display:none }`.
+4. **Interactive Detail & Feature Matrix (<section:nth(2)> — `Selected work`)**:
+   - Landmark `<section>` landmark framing `Selected work` and `Personal edits` (*"Featured commission Screens, text and graphics move together to s"*) with `#07090d` surface cards, `#d7401f` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://suho.studio/`)**:
-   - Landmark `<footer>` landmark anchoring `Suho Video Editor` footer links (`Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`), copy *"Screens, text and graphics move together to show a product i"*, and `#898a8d` structural dividers.
+   - Landmark `<footer>` landmark anchoring `Suho Video Editor` footer links (`Suho eyes Suho home · Home`), copy *"Screens, text and graphics move together to show a product i"*, and `#eef1ff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Suho. VIDEO EDITOR.` · sticky/fixed elements: `1`
 
@@ -204,7 +203,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#01040b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f7f7f4` primary typography and `#d7401f` accents.
   - **Grounded Typographic Hierarchy**: Uses `Figtree Variable` across display (`Suho. VIDEO EDITOR.`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `82rem` container bounds (`gap: 38px`, padding `.8rem`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `82rem` container bounds (`gap: 38px`, padding `.8rem`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `suho-studio` in your global stylesheet:
@@ -235,8 +234,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#f7f7f4` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#07090d` — grounded in live computed `nav` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#d7401f` — grounded in `var(--film-accent)` in `:root`
-- **Secondary / Muted Copy**: `#111111` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#898a8d` — grounded in `:hover { border-color: #898a8d }`
+- **Secondary / Muted Copy**: `#f4ece6` — grounded in `var(--film-ink)` in `:root`
+- **Structural Hairline Border**: `#eef1ff` — grounded in live computed `nav` `border-color` (`computed_styles.json`)
 - **Variable Token (`--color-paper`)**: `#f3f3ef` — grounded in `var(--color-paper)` in `:root`
 - **Variable Token (`--color-gallery-paper`)**: `#ebebeb` — grounded in `var(--color-gallery-paper)` in `:root`
 - **Variable Token (`--color-ink`)**: `#10100f` — grounded in `var(--color-ink)` in `:root`
@@ -256,7 +255,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 82rem`, `gap: 38px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.8rem` horizontal padding
 - **Media Queries**: `@media (max-width:767px),(max-aspect-ratio:4/5)`, `@media (max-height:520px) and (min-width:600px)`, `@media (prefers-reduced-motion:reduce)`, `@media (not (min-width:48rem)) and (orientation:portrait)`
-- **Corner Radii**: `21.12px`, `4px`, `.25rem`, `.5rem`
+- **Corner Radii**: `21.12px`, `4px`, `0.25rem`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Figtree Variable`
@@ -270,20 +269,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `suho-studio` (`Suho Video Editor`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.skip-link> — `suho-studio`)**:
-   - DOM & Selectors: Landmark `<header class="skip-link">` (`240x148px`) hosting `Suho Video Editor` navigation (`Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-skip-link="true"`), and stylesheet rule `scene-module-scss-module__7nHW2G_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.skip-link> — `suho-studio`)` (`suho-studio`) adapts across `@media (max-width:767px),(max-aspect-ratio:4/5)`, `@media (max-height:520px) and (min-width:600px)`, `@media (prefers-reduced-motion:reduce)`, `@media (not (min-width:48rem)) and (orientation:portrait)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,0,0,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`.
+   - DOM & Selectors: Landmark `<header class="skip-link">` (`240x148px`) hosting `Suho Video Editor` navigation (`Suho eyes Suho home · Home`), DOM attributes (`data-skip-link="true"`, `data-phase="rupturing"`, `data-scene="hero"`, `data-hero-animation="sanctuary"`), and stylesheet rule `.skip-link:focus { transform:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.skip-link> — suho-studio)** (`suho-studio`) adapts across `@media (max-width:767px),(max-aspect-ratio:4/5)`, `@media (max-height:520px) and (min-width:600px)`, `@media (prefers-reduced-motion:reduce)`, `@media (not (min-width:48rem)) and (orientation:portrait)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,0,0,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Suho eyes Suho home · Home`.
 2. **Hero Stage & Focal Lead (<section.static-portfolio> — `Suho. VIDEO EDITOR.`)**:
    - DOM & Selectors: Landmark `<section class="static-portfolio">` presenting display lead `Suho. VIDEO EDITOR.` and copy excerpt *"Editing stories through SFX, Storytelling, Motion Design and Soun"* over `#01040b` canvas and `#f7f7f4` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×1744px` mobile) sets `#01040b` background with `#f7f7f4` headline `Suho. VIDEO EDITOR.`.
-3. **Primary Showcase & Content Grid (<section.sr-only> — `Suho Video Editor`)**:
-   - DOM & Selectors: Landmark `<section class="sr-only">` rendering section `Suho Video Editor` with copy *"Selected work by Suho, video editor and sound designer."*, asset references (`Figtree-VariableFont_wght.woff2`, `254drbfp0n4_4.css`, `161fswjwr-tnq.css`, `00ierz6vnepx8.css`), and grid rule `cene-module-scss-module__7nHW2G__... { opacity:1;transition:opacity 1.4s }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sr-only> — `Suho Video Editor`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 82rem`, `gap: 38px`) on desktop and Single-column vertical stack at `390px` viewport width with `.8rem` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.undefined> — `Selected work`)**:
-   - DOM & Selectors: Landmark `<section class="undefined">` framing `Selected work` and `Personal edits` (*"Featured commission Screens, text and graphics move together to s"*) with `#07090d` surface cards, `#d7401f` accents, and `module-scss-module__7nHW2G__error... { color:dce6f4;text-shadow:-.5px 0 5fbed280,.65px 0 637cd880 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.undefined> — `Selected work`)` uses `21.12px`, `4px`, `.25rem`, `.5rem` radii, `#d7401f` highlights, and assets (Figtree-VariableFont_wght.woff2, 254drbfp0n4_4.css, 161fswjwr-tnq.css).
+3. **Primary Showcase & Content Grid (<section> — `Suho Video Editor`)**:
+   - DOM & Selectors: Landmark `<section>` landmark rendering section `Suho Video Editor` with copy *"Selected work by Suho, video editor and sound designer."*, asset references (`Figtree-VariableFont_wght.woff2`, `254drbfp0n4_4.css`, `161fswjwr-tnq.css`, `00ierz6vnepx8.css`), and grid rule `html::-webkit-scrollbar { display:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section> — Suho Video Editor)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 82rem`, `gap: 38px`) on desktop and Single-column vertical stack at `390px` viewport width with `.8rem` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section:nth(2)> — `Selected work`)**:
+   - DOM & Selectors: Landmark `<section>` landmark framing `Selected work` and `Personal edits` (*"Featured commission Screens, text and graphics move together to s"*) with `#07090d` surface cards, `#d7401f` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section:nth(2)> — Selected work)** uses `21.12px`, `4px`, `0.25rem`, `0.5rem` radii, `#d7401f` highlights, and assets (Figtree-VariableFont_wght.woff2, 254drbfp0n4_4.css, 161fswjwr-tnq.css).
 5. **Colophon & Global Directory Footer (<footer> — `https://suho.studio/`)**:
-   - DOM & Selectors: Landmark `<footer>` landmark anchoring `Suho Video Editor` footer links (`Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`), copy *"Screens, text and graphics move together to show a product i"*, and `#898a8d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer> — `https://suho.studio/`)` aligns to `82rem` (non-`@media` desktop container stylesheet rule) with `.8rem` lateral canvas padding with `38px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer>` landmark anchoring `Suho Video Editor` footer links (`Suho eyes Suho home · Home`), copy *"Screens, text and graphics move together to show a product i"*, and `#eef1ff` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer> — https://suho.studio/)** aligns to `82rem` (non-`@media` desktop container stylesheet rule) with `.8rem` lateral canvas padding with `38px` grid gap and attributes (data-skip-link="true", data-phase="rupturing", data-scene="hero").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Editing stories through SFX, Storytelling, Motion Design and Sound Design. EDITING..."*
@@ -294,20 +293,21 @@ Scaffold `suho-studio` (`Suho Video Editor`) with these exact structural regions
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,0,0,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`suho-studio`)**:
-- `scene-module-scss-module__7nHW2G_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`
-- `cene-module-scss-module__7nHW2G__... { opacity:1;transition:opacity 1.4s }`
-- `module-scss-module__7nHW2G__error... { color:dce6f4;text-shadow:-.5px 0 5fbed280,.65px 0 637cd880 }`
-- `ne-module-scss-module__7nHW2G__re... { flex-direction:column;align-items:flex-start;gap:clamp(18px,1.8vw,28px);... }`
-- `odule__7nHW2G__returnLink:focus-v... { outline-offset:6px;outline:2px solid b9d1ff }`
+- `.skip-link:focus { transform:none }`
+- `html::-webkit-scrollbar { display:none }`
+- `.lenis.lenis-smooth { scroll-behavior:auto!important }`
+- `.lenis.lenis-stopped { overflow:hidden }`
+- `.static-portfolio { max-width: 64rem; margin: auto; padding: 3rem 1.5rem; color: e8eef7; bac... }`
 - **Per-Selector Transition Rules**:
-- **Selector `nd-scene-module-scss-module__7nHW...`**: `transition: opacity 1.4s` extracted from `suho-studio` stylesheet.
-- **Selector `cene-module-scss-module__7nHW2G__...`**: `transition: background-color .25s,box-shadow .25s` extracted from `suho-studio` stylesheet.
-- **Selector `dule-scss-module__7nHW2G__returnL...`**: `transition: transform .65s` extracted from `suho-studio` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.skip-link>` and `<section.sr-only>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `<header.skip-link>`**: `transition: opacity 0.3s cubic-bezier(.22,1,.36,1), transform 0.3s cubic-bezier(.22,1,.36,1)` calibrated for `suho-studio`.
+- **Selector `<section.static-portfolio>`**: `transition: transform 0.55s cubic-bezier(.22,1,.36,1), opacity 0.55s cubic-bezier(.22,1,.36,1)` calibrated for `suho-studio`.
+- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.skip-link>` and `<section>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `23939px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Suho. VIDEO EDITOR. (0%).
+- **Dynamic Hero Entry Choreography (`suho-studio`)**: Orchestrate `<section.static-portfolio>` (`Suho. VIDEO EDITOR.`, `66.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`suho-studio`)**: Implement `native` progression up to `23939px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`suho-studio`)**: Suho. VIDEO EDITOR. (0%).
+- **Hover & State Micro-Physics (`suho-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.static-portfolio>` and `<section>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `suho-studio`.

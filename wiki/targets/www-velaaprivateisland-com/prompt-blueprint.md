@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-velaaprivateisland-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "www-velaaprivateisland-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `#000000` ink, `#0000ee` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `#000000` ink, `#040326` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-velaaprivateisland-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Velaa Private Island Maldives** (`https://www.velaaprivateisland.com/`). The World's Best Kept Secret
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `#000000` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `#000000` ink, `#040326` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e8e6df` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e8e6df` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#040326` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Canela Text LC Web Thin` for display copy (`A symphony of flavours & shared mome`) with `Instrument Sans`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 192px`, padding `24px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 192px`, padding `24px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=13655px` / doc `14555px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1600px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `24px` lateral canvas padding with `192px` grid gap.
-- **Border Radius Scale**: `1px`, `0px`.
+- **Border Radius Scale**: `1px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 192px`).
@@ -61,15 +61,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#e8e6df` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#dddddd` | `2lq7sn.rich-text-wrapper blockq... { background-color: #dddddd }` |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#dcdad4` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#040326` | `var(--token-63ce1974-4123-43fe-af3f-45583d0362a1)` in `:root` |
 | **Secondary / Muted Copy** | `#4b4335` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#8a8479` | `var(--border-color)` in `:root` (`var(--token-b2023aa5-98b5-447b-bf...`) |
 | **Variable Token (`--token-df8a0dff-7898-4597-93d1-7c8c4165687e`)** | `#ffffff` | `var(--token-df8a0dff-7898-4597-93d1-7c8c4165687e)` in `:root` |
 | **Variable Token (`--token-64804b58-d0c9-408c-8ef8-18e7c8c4fa42`)** | `#fffc` | `var(--token-64804b58-d0c9-408c-8ef8-18e7c8c4fa42)` in `:root` |
 | **Variable Token (`--token-c9cc39ca-b83c-4612-97b2-3b045f31b8b2`)** | `#fff9` | `var(--token-c9cc39ca-b83c-4612-97b2-3b045f31b8b2)` in `:root` |
 | **Variable Token (`--token-04acd034-cd76-4966-889c-0be31a7f0cd7`)** | `#010101` | `var(--token-04acd034-cd76-4966-889c-0be31a7f0cd7)` in `:root` |
-| **Variable Token (`--token-63ce1974-4123-43fe-af3f-45583d0362a1`)** | `#040326` | `var(--token-63ce1974-4123-43fe-af3f-45583d0362a1)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -114,12 +113,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `www-velaaprivateisland-com` stylesheet.
+- **Selector `<header.framer-Olafn>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-velaaprivateisland-com`.
+- **Selector `<div.framer-h13ff>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-velaaprivateisland-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `14555px`, deepest scrollY reached `13655px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: `Framer Motion`.
+- **Detected Scroll / Motion Libraries**: `Framer Motion`, `Lenis`.
 
 ---
 
@@ -134,7 +134,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.framer-h13ff> (w=1440px)                          | │
 │ | H1: A symphony of flavours & shared moments                        | │
-│ | Substrate: #e8e6df | Ink: #000000 | Accent: #0000ee                | │
+│ | Substrate: #e8e6df | Ink: #000000 | Accent: #040326                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.framer-sg5GW>) max-w: 1600px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +169,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.framer-Olafn> — `www-velaaprivateisland-com`)**:
-   - Landmark `<header class="framer-Olafn">` (`1440px`) hosting `Velaa Private Island Maldives` navigation (`Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-font-css`, `data-framer-breakpoint-css`, `data-framer-css-ssr-minified`), and stylesheet rule `html.lenis body { height:auto }`.
+   - Landmark `<header class="framer-Olafn">` (`1440px`) hosting `Velaa Private Island Maldives` navigation (`Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-27T16:00:13.417Z"`, `data-framer-page-optimized-at="2026-10-29T04:23:11.319Z"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<div.framer-h13ff> — `A symphony of flavours & shared mo`)**:
    - Landmark `<div class="framer-h13ff">` presenting display lead `A symphony of flavours & shared moments` and copy excerpt *"From the moment you arrive, the world outside fades. The air is l"* over `#e8e6df` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.framer-sg5GW> — `Velaa is a world of its own.`)**:
-   - Landmark `<div class="framer-sg5GW">` rendering section `Velaa is a world of its own.` with copy *"Discover Story of Velaa"*, asset references (`SeYxW6iTSKyLSDpsNhJ7cT1OhI.png`, `GXFdcLw3RCaSfwQY7YSTLdzO0Vk.png`, `fonts.gstatic.com`, `script`), and grid rule `.lenis-stopped { overflow:clip }`.
+   - Landmark `<div class="framer-sg5GW">` rendering section `Velaa is a world of its own.` with copy *"Discover Story of Velaa"*, asset references (`SeYxW6iTSKyLSDpsNhJ7cT1OhI.png`, `GXFdcLw3RCaSfwQY7YSTLdzO0Vk.png`, `fonts.gstatic.com`, `file.mp4%20%282160p%29.mp4`), and grid rule `body { --framer-will-change-filter-override:none }`.
 4. **Interactive Detail & Feature Matrix (<div.framer-oQS6D> — `T h e a r t o f c o m i n g h o m `)**:
-   - Landmark `<div class="framer-oQS6D">` framing `T h e a r t o f c o m i n g h o m e , w h e r e e...` and `More than paradise, it's the feeling of being exa...` (*"Your personal butler is the guardian of your peace. It’s beyond s"*) with `#dddddd` surface cards, `#0000ee` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Landmark `<div class="framer-oQS6D">` framing `T h e a r t o f c o m i n g h o m e , w h e r e e...` and `More than paradise, it's the feeling of being exa...` (*"Your personal butler is the guardian of your peace. It’s beyond s"*) with `#dcdad4` surface cards, `#040326` accents, and `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 5. **Colophon & Global Directory Footer (<footer.framer-RVHbs> — `https://www.velaaprivateisland.com/`)**:
    - Landmark `<footer class="framer-RVHbs">` anchoring `Velaa Private Island Maldives` footer links (`Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`), copy *"Everything at Velaa begins with majaa — the spirit of joy an"*, and `#8a8479` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -198,13 +198,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-velaaprivateisland-com` (**Velaa Private Island Maldives** — `https://www.velaaprivateisland.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `#000000` ink, `#0000ee` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e8e6df` canvas, `#000000` ink, `#040326` accent).
 - **Identity & Domain Context**: The World's Best Kept Secret
-- **Primary Substrate**: `#e8e6df` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#e8e6df` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#040326`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e8e6df` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e8e6df` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#040326` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Canela Text LC Web Thin` for display copy (`A symphony of flavours & shared mome`) with `Instrument Sans`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 192px`, padding `24px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1600px` container bounds (`gap: 192px`, padding `24px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-velaaprivateisland-com` in your global stylesheet:
@@ -233,15 +233,14 @@ Declare and consume these exact custom properties extracted from `www-velaapriva
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e8e6df` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `2lq7sn.rich-text-wrapper blockq... { background-color: #dddddd }`
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#dcdad4` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#040326` — grounded in `var(--token-63ce1974-4123-43fe-af3f-45583d0362a1)` in `:root`
 - **Secondary / Muted Copy**: `#4b4335` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#8a8479` — grounded in `var(--border-color)` in `:root` (`var(--token-b2023aa5-98b5-447b-bf...`)
 - **Variable Token (`--token-df8a0dff-7898-4597-93d1-7c8c4165687e`)**: `#ffffff` — grounded in `var(--token-df8a0dff-7898-4597-93d1-7c8c4165687e)` in `:root`
 - **Variable Token (`--token-64804b58-d0c9-408c-8ef8-18e7c8c4fa42`)**: `#fffc` — grounded in `var(--token-64804b58-d0c9-408c-8ef8-18e7c8c4fa42)` in `:root`
 - **Variable Token (`--token-c9cc39ca-b83c-4612-97b2-3b045f31b8b2`)**: `#fff9` — grounded in `var(--token-c9cc39ca-b83c-4612-97b2-3b045f31b8b2)` in `:root`
 - **Variable Token (`--token-04acd034-cd76-4966-889c-0be31a7f0cd7`)**: `#010101` — grounded in `var(--token-04acd034-cd76-4966-889c-0be31a7f0cd7)` in `:root`
-- **Variable Token (`--token-63ce1974-4123-43fe-af3f-45583d0362a1`)**: `#040326` — grounded in `var(--token-63ce1974-4123-43fe-af3f-45583d0362a1)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -251,7 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 192px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `24px` horizontal padding
 - **Media Queries**: `@media (min-width: 1920px)`, `@media (min-width: 1200px) and (max-width: 1919.98px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`
-- **Corner Radii**: `1px`, `0px`
+- **Corner Radii**: `1px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Canela Text LC Web Thin`
@@ -265,20 +264,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-velaaprivateisland-com` (`Velaa Private Island Maldives`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.framer-Olafn> — `www-velaaprivateisland-com`)**:
-   - DOM & Selectors: Landmark `<header class="framer-Olafn">` (`1440px`) hosting `Velaa Private Island Maldives` navigation (`Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-font-css`, `data-framer-breakpoint-css`, `data-framer-css-ssr-minified`), and stylesheet rule `html.lenis body { height:auto }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.framer-Olafn> — `www-velaaprivateisland-com`)` (`www-velaaprivateisland-com`) adapts across `@media (min-width: 1920px)`, `@media (min-width: 1200px) and (max-width: 1919.98px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`.
+   - DOM & Selectors: Landmark `<header class="framer-Olafn">` (`1440px`) hosting `Velaa Private Island Maldives` navigation (`Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-27T16:00:13.417Z"`, `data-framer-page-optimized-at="2026-10-29T04:23:11.319Z"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.framer-Olafn> — www-velaaprivateisland-com)** (`www-velaaprivateisland-com`) adapts across `@media (min-width: 1920px)`, `@media (min-width: 1200px) and (max-width: 1919.98px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`.
 2. **Hero Stage & Focal Lead (<div.framer-h13ff> — `A symphony of flavours & shared mo`)**:
    - DOM & Selectors: Landmark `<div class="framer-h13ff">` presenting display lead `A symphony of flavours & shared moments` and copy excerpt *"From the moment you arrive, the world outside fades. The air is l"* over `#e8e6df` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#e8e6df` background with `#000000` headline `A symphony of flavours & shared moments`.
 3. **Primary Showcase & Content Grid (<div.framer-sg5GW> — `Velaa is a world of its own.`)**:
-   - DOM & Selectors: Landmark `<div class="framer-sg5GW">` rendering section `Velaa is a world of its own.` with copy *"Discover Story of Velaa"*, asset references (`SeYxW6iTSKyLSDpsNhJ7cT1OhI.png`, `GXFdcLw3RCaSfwQY7YSTLdzO0Vk.png`, `fonts.gstatic.com`, `script`), and grid rule `.lenis-stopped { overflow:clip }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.framer-sg5GW> — `Velaa is a world of its own.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 192px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="framer-sg5GW">` rendering section `Velaa is a world of its own.` with copy *"Discover Story of Velaa"*, asset references (`SeYxW6iTSKyLSDpsNhJ7cT1OhI.png`, `GXFdcLw3RCaSfwQY7YSTLdzO0Vk.png`, `fonts.gstatic.com`, `file.mp4%20%282160p%29.mp4`), and grid rule `body { --framer-will-change-filter-override:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.framer-sg5GW> — Velaa is a world of its own.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 192px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.framer-oQS6D> — `T h e a r t o f c o m i n g h o m `)**:
-   - DOM & Selectors: Landmark `<div class="framer-oQS6D">` framing `T h e a r t o f c o m i n g h o m e , w h e r e e...` and `More than paradise, it's the feeling of being exa...` (*"Your personal butler is the guardian of your peace. It’s beyond s"*) with `#dddddd` surface cards, `#0000ee` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.framer-oQS6D> — `T h e a r t o f c o m i n g h o m `)` uses `1px`, `0px` radii, `#0000ee` highlights, and assets (SeYxW6iTSKyLSDpsNhJ7cT1OhI.png, GXFdcLw3RCaSfwQY7YSTLdzO0Vk.png, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<div class="framer-oQS6D">` framing `T h e a r t o f c o m i n g h o m e , w h e r e e...` and `More than paradise, it's the feeling of being exa...` (*"Your personal butler is the guardian of your peace. It’s beyond s"*) with `#dcdad4` surface cards, `#040326` accents, and `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.framer-oQS6D> — T h e a r t o f c o m i n g h o m )** uses `1px` radii, `#040326` highlights, and assets (SeYxW6iTSKyLSDpsNhJ7cT1OhI.png, GXFdcLw3RCaSfwQY7YSTLdzO0Vk.png, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.framer-RVHbs> — `https://www.velaaprivateisland.com/`)**:
    - DOM & Selectors: Landmark `<footer class="framer-RVHbs">` anchoring `Velaa Private Island Maldives` footer links (`Find your home · Step into adventure · Explore all dining · See what awaits · Villas Villas`), copy *"Everything at Velaa begins with majaa — the spirit of joy an"*, and `#8a8479` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-RVHbs> — `https://www.velaaprivateisland.com/`)` aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `24px` lateral canvas padding with `192px` grid gap and attributes (data-redirect-timezone="1", data-framer-font-css, data-framer-breakpoint-css).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-RVHbs> — https://www.velaaprivateisland.com/)** aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `24px` lateral canvas padding with `192px` grid gap and attributes (data-redirect-timezone="1", data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-10-27T16:00:13.417Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"From the moment you arrive, the world outside fades. The air is lighter here, and..."*
@@ -289,18 +288,21 @@ Scaffold `www-velaaprivateisland-com` (`Velaa Private Island Maldives`) with the
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`www-velaaprivateisland-com`)**:
-- `html.lenis body { height:auto }`
-- `.lenis-stopped { overflow:clip }`
 - `.lenis.lenis-smooth iframe { pointer-events:none }`
-- `.lenis.lenis-autoToggle { transition-property:overflow;transition-duration:1ms;transition-behavior... }`
-- `.hidden-7zscqu { display:none!important }`
+- `body { --framer-will-change-filter-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
+- `ol.framer-text { --list-style-type:decimal }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `www-velaaprivateisland-com` stylesheet.
+- **Selector `<header.framer-Olafn>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-velaaprivateisland-com`.
+- **Selector `<div.framer-h13ff>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-velaaprivateisland-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `14555px` across 8 distinct viewport chapters using Framer Motion.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 6% (6%) -> A place you don’t just visi... (25%) -> An invisible thread of care, (44%) -> "For the first time in year... (56%) -> The magic of the unexpected (75%) -> A secret held for you. (93%) -> Footer / Bottom (100%).
+- **Dynamic Hero Entry Choreography (`www-velaaprivateisland-com`)**: Orchestrate `<div.framer-h13ff>` (`A symphony of flavours & shared m...`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-velaaprivateisland-com`)**: Implement `native` progression up to `14555px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-velaaprivateisland-com`)**: Hero (0%) -> Section @ 6% (6%) -> A place you don’t just visi... (25%) -> An invisible thread of care, (44%) -> "For the first time in year... (56%) -> The magic of the unexpected (75%) -> A secret held for you. (93%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`www-velaaprivateisland-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.framer-h13ff>` and `<div.framer-sg5GW>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-velaaprivateisland-com`.

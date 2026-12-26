@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aestudio-studio_hozon"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "aestudio-studio_hozon"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hozon — Pickle & Fermented Food Recipe App** (`https://aestudio.studio/hozon`). Find Japanese pickle recipes and fermented food recipes in Hozon for iPhone. Explore quick pickles and nukazuke, track jars and discover...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#008000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#20221c` primary typography and `#008000` accents.
@@ -112,7 +112,6 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ### Per-Element Transition & Choreography Rules
 - **Selector `.scroll-link`**: `transition: background .2s,transform .2s` extracted from `aestudio-studio_hozon` stylesheet.
 - **Selector `.closing-cta`**: `transition: background .2s` extracted from `aestudio-studio_hozon` stylesheet.
-- **Selector `::after`**: `transition: none!important` extracted from `aestudio-studio_hozon` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -170,15 +169,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `aestudio-studio_hozon`)**:
-   - Landmark `<header class="header">` (`1440x98px`) hosting `Hozon — Pickle & Fermented Food Reci` navigation (`The app · The idea`), DOM attributes (`data-depth="-0.65"`, `data-depth="0.65"`, `data-depth="-0.3"`, `data-depth="0.4"`), and stylesheet rule `button { font:inherit;color:inherit }`.
+   - Landmark `<header class="header">` (`1440x98px`) hosting `Hozon — Pickle & Fermented Food Reci` navigation (`The app · The idea`), DOM attributes (`data-target="aestudio-studio_hozon"`), and stylesheet rule `button { font:inherit;color:inherit }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `HOZON`)**:
    - Landmark `<section class="hero">` presenting display lead `HOZON` and copy excerpt *"THE ART OF KEEPING."* over `#ffffff` canvas and `#20221c` ink.
 3. **Primary Showcase & Content Grid (<section.app-section> — `A little time. A lot of flavour.`)**:
-   - Landmark `<section class="app-section section-wrap">` rendering section `A little time. A lot of flavour.` with copy *"A pickling companion. A slower kind of good."*, asset references (`hozon`, `favicon.svg`, `jar-v1.webp`, `cucumber-v2.webp`), and grid rule `img { display:block;max-width:100%;height:auto }`.
+   - Landmark `<section class="app-section section-wrap">` rendering section `A little time. A lot of flavour.` with copy *"A pickling companion. A slower kind of good."*, asset references (`hozon`, `jar-v1.webp`, `cucumber-v2.webp`, `style-v4.css`), and grid rule `img { display:block;max-width:100%;height:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.idea-section> — `Pickle recipes. Fermented favourit`)**:
-   - Landmark `<section class="idea-section section-wrap">` framing `Pickle recipes. Fermented favourites.` and `Less waste. More wonder.` (*"FRESH TODAY. SAVOURED TOMORROW."*) with `#eef0e5` surface cards, `#008000` accents, and `focus-visible { outline:3px solid var(--green);outline-offset:6px }`.
+   - Landmark `<section class="idea-section section-wrap">` framing `Pickle recipes. Fermented favourites.` and `Less waste. More wonder.` (*"Turn everyday ingredients into something worth waiting for. Find "*) with `#eef0e5` surface cards, `#008000` accents, and `.skip { position:fixed;top:8px;left:8px;z-index:100;background:fff;padding:14px;... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://aestudio.studio/hozon`)**:
-   - Landmark `<footer class="footer">` anchoring `Hozon — Pickle & Fermented Food ` footer links (`The app · The idea`), copy *"Turn everyday ingredients into something worth waiting for. "*, and `#dedfd7` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Hozon — Pickle & Fermented Food ` footer links (`The app · The idea`), copy *"01 / THE COMPANION"*, and `#dedfd7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `HOZON` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `33%`): Active landmark `Pickle recipes. Fermented favourites.` · sticky/fixed elements: `1`
@@ -261,45 +260,46 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `aestudio-studio_hozon` (`Hozon — Pickle & Fermented Food Recipe App`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `aestudio-studio_hozon`)**:
-   - DOM & Selectors: Landmark `<header class="header">` (`1440x98px`) hosting `Hozon — Pickle & Fermented Food Reci` navigation (`The app · The idea`), DOM attributes (`data-depth="-0.65"`, `data-depth="0.65"`, `data-depth="-0.3"`, `data-depth="0.4"`), and stylesheet rule `button { font:inherit;color:inherit }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `aestudio-studio_hozon`)` (`aestudio-studio_hozon`) adapts across `@media (min-width:1600px)`, `@media (max-width:1000px)`, `@media (max-width:700px)`, `@media (max-width:370px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `The app · The idea`.
+   - DOM & Selectors: Landmark `<header class="header">` (`1440x98px`) hosting `Hozon — Pickle & Fermented Food Reci` navigation (`The app · The idea`), DOM attributes (`data-target="aestudio-studio_hozon"`), and stylesheet rule `button { font:inherit;color:inherit }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — aestudio-studio_hozon)** (`aestudio-studio_hozon`) adapts across `@media (min-width:1600px)`, `@media (max-width:1000px)`, `@media (max-width:700px)`, `@media (max-width:370px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `The app · The idea`.
 2. **Hero Stage & Focal Lead (<section.hero> — `HOZON`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `HOZON` and copy excerpt *"THE ART OF KEEPING."* over `#ffffff` canvas and `#20221c` ink.
    - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#20221c` headline `HOZON`.
 3. **Primary Showcase & Content Grid (<section.app-section> — `A little time. A lot of flavour.`)**:
-   - DOM & Selectors: Landmark `<section class="app-section section-wrap">` rendering section `A little time. A lot of flavour.` with copy *"A pickling companion. A slower kind of good."*, asset references (`hozon`, `favicon.svg`, `jar-v1.webp`, `cucumber-v2.webp`), and grid rule `img { display:block;max-width:100%;height:auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.app-section> — `A little time. A lot of flavour.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="app-section section-wrap">` rendering section `A little time. A lot of flavour.` with copy *"A pickling companion. A slower kind of good."*, asset references (`hozon`, `jar-v1.webp`, `cucumber-v2.webp`, `style-v4.css`), and grid rule `img { display:block;max-width:100%;height:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.app-section> — A little time. A lot of flavour.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.idea-section> — `Pickle recipes. Fermented favourit`)**:
-   - DOM & Selectors: Landmark `<section class="idea-section section-wrap">` framing `Pickle recipes. Fermented favourites.` and `Less waste. More wonder.` (*"FRESH TODAY. SAVOURED TOMORROW."*) with `#eef0e5` surface cards, `#008000` accents, and `focus-visible { outline:3px solid var(--green);outline-offset:6px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.idea-section> — `Pickle recipes. Fermented favourit`)` uses `50%`, `3px`, `40px`, `2px` radii, `#008000` highlights, and assets (hozon, favicon.svg, jar-v1.webp).
+   - DOM & Selectors: Landmark `<section class="idea-section section-wrap">` framing `Pickle recipes. Fermented favourites.` and `Less waste. More wonder.` (*"Turn everyday ingredients into something worth waiting for. Find "*) with `#eef0e5` surface cards, `#008000` accents, and `.skip { position:fixed;top:8px;left:8px;z-index:100;background:fff;padding:14px;... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.idea-section> — Pickle recipes. Fermented favourit)** uses `50%`, `3px`, `40px`, `2px` radii, `#008000` highlights, and assets (hozon, jar-v1.webp, cucumber-v2.webp).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://aestudio.studio/hozon`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Hozon — Pickle & Fermented Food ` footer links (`The app · The idea`), copy *"Turn everyday ingredients into something worth waiting for. "*, and `#dedfd7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://aestudio.studio/hozon`)` aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `72px` lateral canvas padding with `24px` grid gap and attributes (data-depth="-0.65", data-depth="0.65", data-depth="-0.3").
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Hozon — Pickle & Fermented Food ` footer links (`The app · The idea`), copy *"01 / THE COMPANION"*, and `#dedfd7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://aestudio.studio/hozon)** aligns to `1600px` (non-`@media` desktop container stylesheet rule) with `72px` lateral canvas padding with `24px` grid gap and attributes (aestudio-studio_hozon).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"THE ART OF KEEPING."*
 - Copy Excerpt 2: *"A pickling companion. A slower kind of good."*
-- Copy Excerpt 3: *"FRESH TODAY. SAVOURED TOMORROW."*
-- Copy Excerpt 4: *"Turn everyday ingredients into something worth waiting for. Find your recipe. Star..."*
+- Copy Excerpt 3: *"Turn everyday ingredients into something worth waiting for. Find your recipe. Star..."*
+- Copy Excerpt 4: *"01 / THE COMPANION"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`aestudio-studio_hozon`)**:
 - `button { font:inherit;color:inherit }`
 - `img { display:block;max-width:100%;height:auto }`
-- `focus-visible { outline:3px solid var(--green);outline-offset:6px }`
 - `.skip { position:fixed;top:8px;left:8px;z-index:100;background:fff;padding:14px;... }`
-- `.skip:focus { transform:none }`
+- `.brand { font-size:22px;font-weight:900;letter-spacing:-1.2px;display:inline-flex... }`
+- `.header nav { display:flex;gap:36px;font-size:14px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.scroll-link`**: `transition: background .2s,transform .2s` extracted from `aestudio-studio_hozon` stylesheet.
 - **Selector `.closing-cta`**: `transition: background .2s` extracted from `aestudio-studio_hozon` stylesheet.
-- **Selector `::after`**: `transition: none!important` extracted from `aestudio-studio_hozon` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `3448px` across 4 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: HOZON (0%) -> Pickle recipes. Fermented f... (33%) -> Less waste. More wonder. (67%) -> Make a little room for good. (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/hozon/ja` (detail, MPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`aestudio-studio_hozon`)**: Orchestrate `<section.hero>` (`HOZON`, `324.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`aestudio-studio_hozon`)**: Implement `native` progression up to `3448px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`aestudio-studio_hozon`)**: HOZON (0%) -> Pickle recipes. Fermented f... (33%) -> Less waste. More wonder. (67%) -> Make a little room for good. (100%).
+- **Hover & State Micro-Physics (`aestudio-studio_hozon`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.app-section>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`aestudio-studio_hozon`)**: Scaffold internal routes `/hozon/ja` (detail, MPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `aestudio-studio_hozon`.

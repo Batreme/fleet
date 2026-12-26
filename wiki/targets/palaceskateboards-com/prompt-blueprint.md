@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: palaceskateboards-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "palaceskateboards-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#b47c57` accent)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#b47c57`)"
 ---
 
 # UI Design System & Master Generation Blueprint: palaceskateboards-com
@@ -31,12 +31,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 - **Brand Essence & Persona**: **PALACE SKATEBOARDS** (`https://palaceskateboards.com/`). GULLY SH*T
 - **Final Redirected URL**: [https://eu.palaceskateboards.com/](https://eu.palaceskateboards.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#b47c57` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#b47c57`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#b47c57` accents.
   - **Grounded Typographic Hierarchy**: Uses `Neue Helvetica W01` across display (`PALACE LIVING PROOFPALACE HOLIDAY 20`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--spacing)`, padding `20px`) with `cubic-bezier(0,0,.2,1)` easing.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--spacing)`, padding `20px`) with `cubic-bezier(0,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -46,7 +46,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `1276px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `20px` lateral canvas padding with `var(--spacing)` grid gap.
-- **Border Radius Scale**: `.25rem`, `var(--radius-4xl)`, `5px`, `10px`.
+- **Border Radius Scale**: `0.25rem`, `2rem`, `5px`, `10px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`).
@@ -62,10 +62,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffa500` | `.bg-orange { background-color: orange }` (`#ffa500`) |
+| **Elevated Surface / Card Substrate** | `#b47c57` | `var(--color-button-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#b47c57` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#b47c57` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#808080` | `.border-grey-100 { border-color: #808080 }` |
+| **Secondary / Muted Copy** | `#656565` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#000000` | `.border-black { border-color: #000000 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -100,7 +100,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 24px`, `line-height: 24px`, `font-weight: 700`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-size: 2.25rem`, `font-weight: 700`).
 - **Section Heading (`H2`)**: CSS variables `--text-2xl: 60px`, `--text-2xl--line-height: 60px`, `--text-3xl: 72px`; rule `h2` (`font-size: 1.5rem`, `font-weight: 700`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 16px`, `--text-base--line-height: 16px`; rule `p` (`font-size: .875rem`, `line-height: 1.625`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 10px`, `--text-xs--line-height: 10px`, `--text-sm: 12px`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 10px`, `--text-xs--line-height: 10px`, `--text-sm: 12px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.65,0,.35,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `palaceskateboards-com` stylesheet.
-- **Selector `layer utilities`**: `transition: opacity .3s` extracted from `palaceskateboards-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `palaceskateboards-com` stylesheet.
+- **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `palaceskateboards-com`.
+- **Selector `<main.min-h-dvh>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `palaceskateboards-com`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<main.flex>`.
-- **State & Hover Choreography**: Opacity and transform transitions on `<main.min-h-dvh>` and `<main.flex>` interactive targets.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `1276px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -138,10 +137,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.flex>) max-w: 96rem                           | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | PALACE HOLIDAY 2026 LOOKBOOK |  | PALACE LONDON                | | │
+│ | | PALACE LIVING PROOF          |  | PALACE HOLIDAY 2026 LOOKBOOK | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<main.flex-col>) — PALACE LIVING PROOF              | │
+│ | DETAIL MODULE (<main.flex-col>) — PALACE LONDON                    | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.z-1>        ) | https://palaceskateboards.com/       │
 └────────────────────────────────────────────────────────────────────────┘
@@ -158,10 +157,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ | H1: PALACE LIVING PROOFPALACE HOLIDAY 2026 LOOKBOOKPA...           | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<main.flex>) — 1-Col Stack                         | │
-│ | [ Item 1: PALACE HOLIDAY 2026 LOOKBOOK                           ] | │
-│ | [ Item 2: PALACE LONDON                                          ] | │
+│ | [ Item 1: PALACE LIVING PROOF                                    ] | │
+│ | [ Item 2: PALACE HOLIDAY 2026 LOOKBOOK                           ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<main.flex-col>) — 1-Col (PALACE LIVING PROO)        | │
+│ | DETAIL STACK (<main.flex-col>) — 1-Col (PALACE LONDON)             | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.z-1>        ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -169,15 +168,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.pointer-events-none> — `palaceskateboards-com`)**:
-   - Landmark `<header class="pointer-events-none left-0">` (`1440x80px`) hosting `PALACE SKATEBOARDS` navigation (`Web Shop · Shops · Advice`), DOM attributes (`data-application="hydrogen"`, `data-shop-id="26755399868"`, `data-storefront-id="2163011"`, `data-monorail-region="global"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="pointer-events-none left-0">` (`1440x80px`) hosting `PALACE SKATEBOARDS` navigation (`Web Shop · Shops · Advice`), DOM attributes (`data-testid="layout"`, `data-testid="header-pill-desktop"`, `data-nav-location="logo"`, `data-testid="header-logo"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<main.min-h-dvh> — `PALACE LIVING PROOFPALACE HOLIDAY `)**:
    - Landmark `<main class="min-h-dvh flex">` presenting display lead `PALACE LIVING PROOFPALACE HOLIDAY 2026 LOOKBOOKPA...` and copy excerpt *"© PALACE SKATEBOARDS LIMITED 2026"* over `#ffffff` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<main.flex> — `PALACE HOLIDAY 2026 LOOKBOOK`)**:
-   - Landmark `<main class="min-h-dvh flex">` rendering section `PALACE HOLIDAY 2026 LOOKBOOK` with copy *"PALACE HOLIDAY 2026 LOOKBOOK"*, asset references (`favicon.svg`, `neue-helvetica-w01-v2-Del-pFKJ.woff2`, `neue-helvetica-w01-CykExj90.woff2`, `cdn.shopify.com`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-4. **Interactive Detail & Feature Matrix (<main.flex-col> — `PALACE LONDON`)**:
-   - Landmark `<main class="min-h-dvh flex">` framing `PALACE LONDON` and `PALACE LIVING PROOF` (*"PALACE LIVING PROOF"*) with `#ffa500` surface cards, `#b47c57` accents, and `strong { font-weight:bolder }`.
+3. **Primary Showcase & Content Grid (<main.flex> — `PALACE LIVING PROOF`)**:
+   - Landmark `<main class="min-h-dvh flex">` rendering section `PALACE LIVING PROOF` with copy *"PALACE LIVING PROOF"*, asset references (`neue-helvetica-w01-v2-Del-pFKJ.woff2`, `neue-helvetica-w01-CykExj90.woff2`, `cdn.shopify.com`, `www.datocms-assets.com`), and grid rule `sub { bottom:-.25em }`.
+4. **Interactive Detail & Feature Matrix (<main.flex-col> — `PALACE HOLIDAY 2026 LOOKBOOK`)**:
+   - Landmark `<main class="min-h-dvh flex">` framing `PALACE HOLIDAY 2026 LOOKBOOK` and `PALACE LONDON` (*"PALACE HOLIDAY 2026 LOOKBOOK"*) with `#b47c57` surface cards, `#b47c57` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.z-1> — `https://palaceskateboards.com/`)**:
-   - Landmark `<footer class="z-1 pt-20">` anchoring `PALACE SKATEBOARDS` footer links (`Web Shop · Shops · Advice`), copy *"Delivery Information"*, and `#808080` structural dividers.
+   - Landmark `<footer class="z-1 pt-20">` anchoring `PALACE SKATEBOARDS` footer links (`Web Shop · Shops · Advice`), copy *"Delivery Information"*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `PALACE HOLIDAY 2026 LOOKBOOK` · sticky/fixed elements: `2`
 
@@ -196,13 +195,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `palaceskateboards-com` (**PALACE SKATEBOARDS** — `https://palaceskateboards.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#b47c57` accent).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#b47c57`).
 - **Identity & Domain Context**: GULLY SH*T
 - **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#b47c57`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#b47c57` accents.
   - **Grounded Typographic Hierarchy**: Uses `Neue Helvetica W01` across display (`PALACE LIVING PROOFPALACE HOLIDAY 20`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--spacing)`, padding `20px`) with `cubic-bezier(0,0,.2,1)` easing.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--spacing)`, padding `20px`) with `cubic-bezier(0,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `palaceskateboards-com` in your global stylesheet:
@@ -231,10 +230,10 @@ Declare and consume these exact custom properties extracted from `palaceskateboa
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffa500` — grounded in `.bg-orange { background-color: orange }` (`#ffa500`)
+- **Elevated Surface / Card Substrate**: `#b47c57` — grounded in `var(--color-button-bg)` in `:root`
 - **Interactive Accent / Highlight**: `#b47c57` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#b47c57` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#808080` — grounded in `.border-grey-100 { border-color: #808080 }`
+- **Secondary / Muted Copy**: `#656565` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#000000` — grounded in `.border-black { border-color: #000000 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -244,7 +243,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `20px` horizontal padding
 - **Media Queries**: `@media (width>=767px)`, `@media (width>=768px)`, `@media (width>=1024px)`, `@media (width>=1025px)`
-- **Corner Radii**: `.25rem`, `var(--radius-4xl)`, `5px`, `10px`
+- **Corner Radii**: `0.25rem`, `2rem`, `5px`, `10px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Neue Helvetica W01`
@@ -253,50 +252,51 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 24px`, `line-height: 24px`, `font-weight: 700`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-size: 2.25rem`, `font-weight: 700`)
 - **H2 Section Rule**: CSS variables `--text-2xl: 60px`, `--text-2xl--line-height: 60px`, `--text-3xl: 72px`; rule `h2` (`font-size: 1.5rem`, `font-weight: 700`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 16px`, `--text-base--line-height: 16px`; rule `p` (`font-size: .875rem`, `line-height: 1.625`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 10px`, `--text-xs--line-height: 10px`, `--text-sm: 12px`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 10px`, `--text-xs--line-height: 10px`, `--text-sm: 12px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `palaceskateboards-com` (`PALACE SKATEBOARDS`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.pointer-events-none> — `palaceskateboards-com`)**:
-   - DOM & Selectors: Landmark `<header class="pointer-events-none left-0">` (`1440x80px`) hosting `PALACE SKATEBOARDS` navigation (`Web Shop · Shops · Advice`), DOM attributes (`data-application="hydrogen"`, `data-shop-id="26755399868"`, `data-storefront-id="2163011"`, `data-monorail-region="global"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.pointer-events-none> — `palaceskateboards-com`)` (`palaceskateboards-com`) adapts across `@media (width>=767px)`, `@media (width>=768px)`, `@media (width>=1024px)`, `@media (width>=1025px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `Web Shop · Shops · Advice`.
+   - DOM & Selectors: Landmark `<header class="pointer-events-none left-0">` (`1440x80px`) hosting `PALACE SKATEBOARDS` navigation (`Web Shop · Shops · Advice`), DOM attributes (`data-testid="layout"`, `data-testid="header-pill-desktop"`, `data-nav-location="logo"`, `data-testid="header-logo"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.pointer-events-none> — palaceskateboards-com)** (`palaceskateboards-com`) adapts across `@media (width>=767px)`, `@media (width>=768px)`, `@media (width>=1024px)`, `@media (width>=1025px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `Web Shop · Shops · Advice`.
 2. **Hero Stage & Focal Lead (<main.min-h-dvh> — `PALACE LIVING PROOFPALACE HOLIDAY `)**:
    - DOM & Selectors: Landmark `<main class="min-h-dvh flex">` presenting display lead `PALACE LIVING PROOFPALACE HOLIDAY 2026 LOOKBOOKPA...` and copy excerpt *"© PALACE SKATEBOARDS LIMITED 2026"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `PALACE LIVING PROOFPALACE HOLIDAY 2026 LOOKBOOKPA...`.
-3. **Primary Showcase & Content Grid (<main.flex> — `PALACE HOLIDAY 2026 LOOKBOOK`)**:
-   - DOM & Selectors: Landmark `<main class="min-h-dvh flex">` rendering section `PALACE HOLIDAY 2026 LOOKBOOK` with copy *"PALACE HOLIDAY 2026 LOOKBOOK"*, asset references (`favicon.svg`, `neue-helvetica-w01-v2-Del-pFKJ.woff2`, `neue-helvetica-w01-CykExj90.woff2`, `cdn.shopify.com`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.flex> — `PALACE HOLIDAY 2026 LOOKBOOK`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<main.flex-col> — `PALACE LONDON`)**:
-   - DOM & Selectors: Landmark `<main class="min-h-dvh flex">` framing `PALACE LONDON` and `PALACE LIVING PROOF` (*"PALACE LIVING PROOF"*) with `#ffa500` surface cards, `#b47c57` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.flex-col> — `PALACE LONDON`)` uses `.25rem`, `var(--radius-4xl)`, `5px`, `10px` radii, `#b47c57` highlights, and assets (favicon.svg, neue-helvetica-w01-v2-Del-pFKJ.woff2, neue-helvetica-w01-CykExj90.woff2).
+3. **Primary Showcase & Content Grid (<main.flex> — `PALACE LIVING PROOF`)**:
+   - DOM & Selectors: Landmark `<main class="min-h-dvh flex">` rendering section `PALACE LIVING PROOF` with copy *"PALACE LIVING PROOF"*, asset references (`neue-helvetica-w01-v2-Del-pFKJ.woff2`, `neue-helvetica-w01-CykExj90.woff2`, `cdn.shopify.com`, `www.datocms-assets.com`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.flex> — PALACE LIVING PROOF)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.flex-col> — `PALACE HOLIDAY 2026 LOOKBOOK`)**:
+   - DOM & Selectors: Landmark `<main class="min-h-dvh flex">` framing `PALACE HOLIDAY 2026 LOOKBOOK` and `PALACE LONDON` (*"PALACE HOLIDAY 2026 LOOKBOOK"*) with `#b47c57` surface cards, `#b47c57` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.flex-col> — PALACE HOLIDAY 2026 LOOKBOOK)** uses `0.25rem`, `2rem`, `5px`, `10px` radii, `#b47c57` highlights, and assets (neue-helvetica-w01-v2-Del-pFKJ.woff2, neue-helvetica-w01-CykExj90.woff2, cdn.shopify.com).
 5. **Colophon & Global Directory Footer (<footer.z-1> — `https://palaceskateboards.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="z-1 pt-20">` anchoring `PALACE SKATEBOARDS` footer links (`Web Shop · Shops · Advice`), copy *"Delivery Information"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.z-1> — `https://palaceskateboards.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-application="hydrogen", data-shop-id="26755399868", data-storefront-id="2163011").
+   - DOM & Selectors: Landmark `<footer class="z-1 pt-20">` anchoring `PALACE SKATEBOARDS` footer links (`Web Shop · Shops · Advice`), copy *"Delivery Information"*, and `#000000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.z-1> — https://palaceskateboards.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-testid="layout", data-testid="header-pill-desktop", data-nav-location="logo").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"© PALACE SKATEBOARDS LIMITED 2026"*
-- Copy Excerpt 2: *"PALACE HOLIDAY 2026 LOOKBOOK"*
-- Copy Excerpt 3: *"PALACE LIVING PROOF"*
+- Copy Excerpt 2: *"PALACE LIVING PROOF"*
+- Copy Excerpt 3: *"PALACE HOLIDAY 2026 LOOKBOOK"*
 - Copy Excerpt 4: *"Delivery Information"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.65,0,.35,1)`
 - **Extracted Stylesheet Rules (`palaceskateboards-com`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `palaceskateboards-com` stylesheet.
-- **Selector `layer utilities`**: `transition: opacity .3s` extracted from `palaceskateboards-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `palaceskateboards-com` stylesheet.
+- **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `palaceskateboards-com`.
+- **Selector `<main.min-h-dvh>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `palaceskateboards-com`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<main.flex>`.
-- **State & Hover Choreography**: Opacity and transform transitions on `<main.min-h-dvh>` and `<main.flex>` interactive targets.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `1276px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: PALACE HOLIDAY 2026 LOOKBOOK (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/collections/all` (detail, direct), `/advice/palace-bape` (detail, direct), `/lookbooks/holiday-2026` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`palaceskateboards-com`)**: Orchestrate `<main.min-h-dvh>` (`PALACE LIVING PROOFPALACE HOLIDAY...`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`palaceskateboards-com`)**: Implement `wheel` progression up to `1276px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`palaceskateboards-com`)**: PALACE HOLIDAY 2026 LOOKBOOK (0%).
+- **Hover & State Micro-Physics (`palaceskateboards-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.min-h-dvh>` and `<main.flex>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`palaceskateboards-com`)**: Scaffold internal routes `/collections/all` (detail, direct), `/advice/palace-bape` (detail, direct), `/lookbooks/holiday-2026` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `palaceskateboards-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: johnhardy-com_collections-billie-eilish-and-finneas"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-23
+captured_at: 2026-12-23
 target: "johnhardy-com_collections-billie-eilish-and-finneas"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Billie Eilish and FINNEAS – John Hardy** (`https://johnhardy.com/collections/billie-eilish-and-finneas`). John Hardy fine luxury jewelry. Made in Bali since 1975. Enjoy complimentary shipping and returns on all orders. Bracelets, Rings, Neckla...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ff5c1d`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff5c1d` accents.
   - **Grounded Typographic Hierarchy**: Uses `General Sans` across display (`Billie Eilish & FINNEAS`) and body copy, paired with `Source Code Pro` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `90rem` container bounds (`gap: 16px`, padding `var(--spacing-s)`) with `cubic-bezier(0.22,0.61,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `90rem` container bounds (`gap: 16px`, padding `var(--spacing-s)`) with `cubic-bezier(0.22,0.61,0.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ---
 
@@ -99,9 +99,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 - **Technical / Metadata Stack**: `Source Code Pro`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`, `--x-shell-content-display: grid`; rule `h1` (`font-size: 1.5rem`, `line-height: 1.2`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`, `--x-shell-content-display: grid`; rule `h1` (`font-size: 1.5rem`, `line-height: 1.2`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 32px`, `line-height: 48px`, `font-weight: 500`, `letter-spacing: 0.5px`); rule `h2` (`font-size: var(--hero-title-size-mobile,...`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--bonsai-font-body: var(--font-family-general-sans)`, `--bonsai-agent-body-bold-weight: 550`; rule `,p` (`font-size: var(--font-size-3)`, `line-height: var(--line-height-0)`, `letter-spacing: var(--letter-spacing-0)`, `font-weight: var(--font-we...`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--bonsai-font-body: var(--font-family-general-sans)`, `--bonsai-agent-body-bold-weight: 550`; rule `p` (`font-size: var(--font-size-3)`, `line-height: var(--line-height-0)`, `letter-spacing: var(--letter-spacing-0)`, `font-weight: var(--font-we...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--letter-spacing-0: 0.5px`, `--letter-spacing-1: 1px`, `--letter-spacing-2: 1px`; rule `small` (`font-size: calc(var(--kl-reviews-reviews...`, `font-weight: var(--kl-revi...`).
 
 ---
@@ -114,9 +114,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ### Per-Element Transition & Choreography Rules
 - **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
 - **Selector `.fade-leave-active`**: `transition: opacity var(--timing-normal) var(--easing-normal)` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
-- **Selector `.fade-up-leave-active`**: `transition: opacity var(--timing-normal) var(--easing-normal),translate va...` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
+- **Selector `.slide-left-leave-active`**: `transition: translate var(--timing-normal) var(--easing-normal)` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,0.61,0.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.hero-banner-section>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17026px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -143,9 +143,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 │ | | Two Expressions of One Creat |  | “Jewelry has always been an  | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.template-collecti) — Two years in the maki | │
+│ | DETAIL MODULE (<section.usablenet>) — Two years in the maki        | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.usablenet>  ) | https://johnhardy.com/collections/b  │
+│ [ FOOTER (<footer.UsableNetAss) | https://johnhardy.com/collections/b  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -163,23 +163,23 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 │ | [ Item 1: Two Expressions of One Creative Vision Two Expres...   ] | │
 │ | [ Item 2: “Jewelry has always been an enormous part of how...    ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.template-collec) — 1-Col (Two years in the m) │
+│ | DETAIL STACK (<section.usablenet>) — 1-Col (Two years in the m)    | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.usablenet>  ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.UsableNetAss) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `johnhardy-com_collections-billie-eilish-and-finneas`)**:
-   - Landmark `<header class="site-header">` (`1440x87px`) hosting `Billie Eilish and FINNEAS – John Har` navigation (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-rapid="true"`, `data-shop-id="72737456428"`, `data-venmo-supported="true"`), and stylesheet rule `.shopify-payment-button__button--... { visibility:hidden }`.
+   - Landmark `<header class="site-header">` (`1440x87px`) hosting `Billie Eilish and FINNEAS – John Har` navigation (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), DOM attributes (`data-event="load"`, `data-v-app`, `data-component-handle="promo-banner"`, `data-component-type="load"`), and stylesheet rule `.shopify-payment-button__button--... { visibility:hidden }`.
 2. **Hero Stage & Focal Lead (<section.site-header-offset> — `Billie Eilish & FINNEAS`)**:
    - Landmark `<section class="site-header-offset">` presenting display lead `Billie Eilish & FINNEAS` and copy excerpt *"Hard meets soft in two distinct design languages: delicate, roman"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hero-banner-section> — `Two Expressions of One Creative Vi`)**:
-   - Landmark `<section class="hero-banner-section">` rendering section `Two Expressions of One Creative Vision Two Expres...` with copy *"Billie Eilish & FINNEAS"*, asset references (`rebuy.js`, `loader.js`, `01HNXAYFWDBE125P1ZK44ZZ829`, `117791.ct.js`), and grid rule `opify-payment-button__button--unb... { background-color:1990c6;padding:1em 2em }`.
-4. **Interactive Detail & Feature Matrix (<section.template-collection> — `“Jewelry has always been an enormo`)**:
-   - Landmark `<section class="template-collection">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `ptions.shopify-payment-button__sk... { width:50%;margin-left:25%;margin-right:25%;border-radius:4px!important;h... }`.
-5. **Colophon & Global Directory Footer (<footer.usablenet> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
-   - Landmark `<footer class="usablenet">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
+   - Landmark `<section class="hero-banner-section">` rendering section `Two Expressions of One Creative Vision Two Expres...` with copy *"Billie Eilish & FINNEAS"*, asset references (`billie-eilish-and-finneas`, `site.webmanifest`, `MicrosoftTeams-image_1.jpg`, `billie-eilish-and-finneas.atom`), and grid rule `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`.
+4. **Interactive Detail & Feature Matrix (<section.usablenet> — `“Jewelry has always been an enormo`)**:
+   - Landmark `<section class="usablenet">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`.
+5. **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
+   - Landmark `<footer class="UsableNetAssistive">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=1px`, `0%`): Active landmark `Billie Eilish & FINNEAS` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Two Expressions of One Creative Vision` · sticky/fixed elements: `0`
@@ -211,7 +211,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff5c1d` accents.
   - **Grounded Typographic Hierarchy**: Uses `General Sans` across display (`Billie Eilish & FINNEAS`) and body copy, paired with `Source Code Pro` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `90rem` container bounds (`gap: 16px`, padding `var(--spacing-s)`) with `cubic-bezier(0.22,0.61,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `90rem` container bounds (`gap: 16px`, padding `var(--spacing-s)`) with `cubic-bezier(0.22,0.61,0.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `johnhardy-com_collections-billie-eilish-and-finneas` in your global stylesheet:
@@ -262,28 +262,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `General Sans`
 - **Body Font Stack**: `General Sans`
 - **Monospace / Technical Font Stack**: `Source Code Pro`
-- **H1 Display Rule**: CSS variables `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`, `--x-shell-content-display: grid`; rule `h1` (`font-size: 1.5rem`, `line-height: 1.2`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`, `--x-shell-content-display: grid`; rule `h1` (`font-size: 1.5rem`, `line-height: 1.2`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 32px`, `line-height: 48px`, `font-weight: 500`, `letter-spacing: 0.5px`); rule `h2` (`font-size: var(--hero-title-size-mobile,...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--bonsai-font-body: var(--font-family-general-sans)`, `--bonsai-agent-body-bold-weight: 550`; rule `,p` (`font-size: var(--font-size-3)`, `line-height: var(--line-height-0)`, `letter-spacing: var(--letter-spacing-0)`, `font-weight: var(--font-we...`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--bonsai-font-body: var(--font-family-general-sans)`, `--bonsai-agent-body-bold-weight: 550`; rule `p` (`font-size: var(--font-size-3)`, `line-height: var(--line-height-0)`, `letter-spacing: var(--letter-spacing-0)`, `font-weight: var(--font-we...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--letter-spacing-0: 0.5px`, `--letter-spacing-1: 1px`, `--letter-spacing-2: 1px`; rule `small` (`font-size: calc(var(--kl-reviews-reviews...`, `font-weight: var(--kl-revi...`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `johnhardy-com_collections-billie-eilish-and-finneas` (`Billie Eilish and FINNEAS – John Hardy`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `johnhardy-com_collections-billie-eilish-and-finneas`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x87px`) hosting `Billie Eilish and FINNEAS – John Har` navigation (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-rapid="true"`, `data-shop-id="72737456428"`, `data-venmo-supported="true"`), and stylesheet rule `.shopify-payment-button__button--... { visibility:hidden }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `johnhardy-com_collections-billie-eilish-and-finneas`)` (`johnhardy-com_collections-billie-eilish-and-finneas`) adapts across `@media screen and (forced-colors:active)`, `@media screen and (width<=750px)`, `@media (min-width:64em)`, `@media (max-width:63.99em)` with `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)` transitions and links `Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x87px`) hosting `Billie Eilish and FINNEAS – John Har` navigation (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), DOM attributes (`data-event="load"`, `data-v-app`, `data-component-handle="promo-banner"`, `data-component-type="load"`), and stylesheet rule `.shopify-payment-button__button--... { visibility:hidden }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — johnhardy-com_collections-billie-eilish-and-finneas)** (`johnhardy-com_collections-billie-eilish-and-finneas`) adapts across `@media screen and (forced-colors:active)`, `@media screen and (width<=750px)`, `@media (min-width:64em)`, `@media (max-width:63.99em)` with `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)` transitions and links `Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`.
 2. **Hero Stage & Focal Lead (<section.site-header-offset> — `Billie Eilish & FINNEAS`)**:
    - DOM & Selectors: Landmark `<section class="site-header-offset">` presenting display lead `Billie Eilish & FINNEAS` and copy excerpt *"Hard meets soft in two distinct design languages: delicate, roman"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Billie Eilish & FINNEAS`.
 3. **Primary Showcase & Content Grid (<section.hero-banner-section> — `Two Expressions of One Creative Vi`)**:
-   - DOM & Selectors: Landmark `<section class="hero-banner-section">` rendering section `Two Expressions of One Creative Vision Two Expres...` with copy *"Billie Eilish & FINNEAS"*, asset references (`rebuy.js`, `loader.js`, `01HNXAYFWDBE125P1ZK44ZZ829`, `117791.ct.js`), and grid rule `opify-payment-button__button--unb... { background-color:1990c6;padding:1em 2em }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero-banner-section> — `Two Expressions of One Creative Vi`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 90rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing-s)` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.template-collection> — `“Jewelry has always been an enormo`)**:
-   - DOM & Selectors: Landmark `<section class="template-collection">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `ptions.shopify-payment-button__sk... { width:50%;margin-left:25%;margin-right:25%;border-radius:4px!important;h... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.template-collection> — `“Jewelry has always been an enormo`)` uses `4px`, `100%`, `50%`, `2px` radii, `#ff5c1d` highlights, and assets (rebuy.js, loader.js, 01HNXAYFWDBE125P1ZK44ZZ829).
-5. **Colophon & Global Directory Footer (<footer.usablenet> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
-   - DOM & Selectors: Landmark `<footer class="usablenet">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.usablenet> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)` aligns to `90rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing-s)` lateral canvas padding with `16px` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-rapid="true", data-shop-id="72737456428").
+   - DOM & Selectors: Landmark `<section class="hero-banner-section">` rendering section `Two Expressions of One Creative Vision Two Expres...` with copy *"Billie Eilish & FINNEAS"*, asset references (`billie-eilish-and-finneas`, `site.webmanifest`, `MicrosoftTeams-image_1.jpg`, `billie-eilish-and-finneas.atom`), and grid rule `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero-banner-section> — Two Expressions of One Creative Vi)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 90rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing-s)` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.usablenet> — `“Jewelry has always been an enormo`)**:
+   - DOM & Selectors: Landmark `<section class="usablenet">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.usablenet> — “Jewelry has always been an enormo)** uses `4px`, `100%`, `50%`, `2px` radii, `#ff5c1d` highlights, and assets (billie-eilish-and-finneas, site.webmanifest, MicrosoftTeams-image_1.jpg).
+5. **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
+   - DOM & Selectors: Landmark `<footer class="UsableNetAssistive">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — https://johnhardy.com/collections/billie-eilish-and-finneas)** aligns to `90rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing-s)` lateral canvas padding with `16px` grid gap and attributes (data-event="load", data-v-app, data-component-handle="promo-banner").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Hard meets soft in two distinct design languages: delicate, romantic Wildflower an..."*
@@ -295,20 +295,22 @@ Scaffold `johnhardy-com_collections-billie-eilish-and-finneas` (`Billie Eilish a
 - **Primary Easing Functions**: `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)`
 - **Extracted Stylesheet Rules (`johnhardy-com_collections-billie-eilish-and-finneas`)**:
 - `.shopify-payment-button__button--... { visibility:hidden }`
-- `opify-payment-button__button--unb... { background-color:1990c6;padding:1em 2em }`
-- `ptions.shopify-payment-button__sk... { width:50%;margin-left:25%;margin-right:25%;border-radius:4px!important;h... }`
-- `shopify-payment-button__button--b... { z-index:1;flex-direction:column;display:flex;position:relative }`
-- `on__button--branded .shopify-clea... { flex-direction:column!important;flex:1!important;display:flex!important }`
+- `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`
+- `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`
+- `.accessibility__sign-post--main.b... { top:calc(var(--header-visible-height) + var(--spacing-s)) }`
+- `.text-heading-m { font-size:var(--font-size-7);font-weight:var(--font-weight-medium) }`
 - **Per-Selector Transition Rules**:
 - **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
 - **Selector `.fade-leave-active`**: `transition: opacity var(--timing-normal) var(--easing-normal)` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
-- **Selector `.fade-up-leave-active`**: `transition: opacity var(--timing-normal) var(--easing-normal),translate va...` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
+- **Selector `.slide-left-leave-active`**: `transition: translate var(--timing-normal) var(--easing-normal)` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,0.61,0.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.hero-banner-section>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17026px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Billie Eilish & FINNEAS (0%) -> Two Expressions of One Crea... (5%) -> #site-header (21%) -> #site-header (37%) -> Two years in the making (47%) -> Two years in the making (63%) -> Two years in the making (84%) -> Two years in the making (89%).
-- **Multi-Page Routes**: Scaffold internal routes `/en-eu/pages/wishlist` (detail, direct), `/collections/new-arrivals` (detail, direct), `/en-eu/collections/womens-best-sellers` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Orchestrate `<section.site-header-offset>` (`Billie Eilish & FINNEAS`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,0.61,0.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Implement `native` progression up to `17026px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Billie Eilish & FINNEAS (0%) -> Two Expressions of One Crea... (5%) -> #site-header (21%) -> #site-header (37%) -> Two years in the making (47%) -> Two years in the making (63%) -> Two years in the making (84%) -> Two years in the making (89%).
+- **Hover & State Micro-Physics (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.site-header-offset>` and `<section.hero-banner-section>` with `cubic-bezier(0.22,0.61,0.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Scaffold internal routes `/en-eu/pages/wishlist` (detail, direct), `/collections/new-arrivals` (detail, direct), `/en-eu/collections/womens-best-sellers` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `johnhardy-com_collections-billie-eilish-and-finneas`.
