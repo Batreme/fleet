@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: 100yearsmonet-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "100yearsmonet-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Monet 100 — A century without Claude Monet · 3D gallery** (`https://100yearsmonet.com`). A hundred years after Claude Monet’s death: walk on water through his paintings into the room of Water Lilies. An immersive 3D tribute wi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#fbf3c6`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fbf3c6` accents.
@@ -287,7 +287,7 @@ Scaffold `100yearsmonet-com` (`Monet 100 — A century without Claude Monet · 3
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`100yearsmonet-com`)**: Orchestrate `<section.mui-hero>` (`100 years without Monet`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.3,.6,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`100yearsmonet-com`)**: Implement `wheel` progression up to `18000px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`100yearsmonet-com`)**: Implement `wheel` progression up to `18000px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`100yearsmonet-com`)**: “I perhaps owe having becom... (0%).
 - **Hover & State Micro-Physics (`100yearsmonet-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mui-hero>` and `<article.mui-card>` with `cubic-bezier(.3,.6,.2,1)` and `layoutId` active indicators.
 

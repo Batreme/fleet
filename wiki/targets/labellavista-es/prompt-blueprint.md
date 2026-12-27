@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: labellavista-es"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "labellavista-es"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LABELLAVISTA — Creative production co.** (`https://labellavista.es/`). LABELLAVISTA is a creative production co. based in Galicia and Madrid: music videos, commercials and films, shot wherever the story is.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas, `#ffffff` ink, `#e2d6c0` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2f4a8a` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e2d6c0` accents.
@@ -308,7 +308,7 @@ Scaffold `labellavista-es` (`LABELLAVISTA — Creative production co.`) with the
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`labellavista-es`)**: Orchestrate `<section.reel>` (`LABELLAVISTA`, `31.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`labellavista-es`)**: Implement `native+wheel` progression up to `6685px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`labellavista-es`)**: Implement `native+wheel` progression up to `6685px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`labellavista-es`)**: Showreel (0%) -> Showreel (15%) -> Section @ 28% (28%) -> Section @ 41% (41%) -> Section @ 54% (54%) -> Section @ 67% (67%) -> Section @ 80% (80%) -> Section @ 92% (92%).
 - **Hover & State Micro-Physics (`labellavista-es`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.reel>` and `<section.reel:nth(2)>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`labellavista-es`)**: Scaffold internal routes `/work/christian-nodal-se-feliz-x-mi` (detail, direct), `/studio` (about, direct), `/work/the-rapants-ft-joe-crepusculo-non-sei-como` (detail, direct) sharing the global header/footer shell and design tokens.

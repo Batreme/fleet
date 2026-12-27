@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-offforum-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#808080` | `.button-basic-primary:disabled { background-color: grey }` (`#808080`) |
 | **Secondary / Muted Copy** | `#808080` | `.button-basic-secondary:disabled { color: grey }` (`#808080`) |
 | **Structural Hairline Border** | `#808080` | `.button-basic-primary:disabled { border-color: #808080 }` |

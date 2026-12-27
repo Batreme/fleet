@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-honeyquote-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -53,7 +53,7 @@ http_status: 200
 | `--_typography---body--line-height` | `var(--_typography---font-height--large)` | Typography / Scale Token |
 | `--_typography---body--font-weight` | `var(--_typography---font-weight--medium)` | Typography / Scale Token |
 | `--_typography---body--letter-spacing` | `var(--_typography---letter-spacing--tight)` | Typography / Scale Token |
-| `--_typography---font-family--primary` | `"Instrument Serif",sans-serif` | Brand / Palette Token |
+| `--_typography---font-family--primary` | `"Instrument Serif", sans-serif` | Brand / Palette Token |
 | `--_typography---h1--font-size` | `5rem` | Typography / Scale Token |
 | `--_typography---h1--line-height` | `var(--_typography---font-height--small)` | Typography / Scale Token |
 | `--_typography---h1--font-weight` | `var(--_typography---font-weight--normal)` | Typography / Scale Token |

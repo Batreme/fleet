@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: altamedfoundation-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4140px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#242029` accent)
 - **Summary**: AltaMed ensures everyone in our community has access to quality health care, enabling them to live healthy, happy lives.
-- **Total Clean CSS Variables Extracted**: `175` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `176` (curated live-grounded set below)
 
 ---
 

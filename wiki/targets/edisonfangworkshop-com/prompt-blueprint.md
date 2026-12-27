@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: edisonfangworkshop-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "edisonfangworkshop-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#a
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Edison Fang Workshop** (`https://edisonfangworkshop.com`). Edison Fang Workshop is a spatial design practice in Taichung, Taiwan, working across interiors, exhibitions, visual identity and spatial...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=3.32)
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ad573f`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -306,7 +306,7 @@ Scaffold `edisonfangworkshop-com` (`Edison Fang Workshop`) with these exact stru
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`edisonfangworkshop-com`)**: Orchestrate `<section.unreleased-home-intro>` (`Let’s give it form.`, `144.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`edisonfangworkshop-com`)**: Implement `native` progression up to `2526px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`edisonfangworkshop-com`)**: Implement `native` progression up to `2526px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`edisonfangworkshop-com`)**: Hero (0%) -> #home-practice (56%) -> Contact (100%).
 - **Hover & State Micro-Physics (`edisonfangworkshop-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.unreleased-home-intro>` and `<section.home-form-poster>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`edisonfangworkshop-com`)**: Scaffold internal routes `/work` (listing, direct), `/about` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

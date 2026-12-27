@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tengilemalamala-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tengilemalamala-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Luxury Safari Experiences in Greater Kruger & Sabi Sand · Tengile MalaMa...** (`https://tengilemalamala.com/`). Discover luxury safari experiences in Greater Kruger and Sabi Sand. Wildlife, luxury accommodation and unforgettable Big Five encounters....
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#000000` ink, `#373f1d` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#373f1d` accents.
@@ -304,7 +304,7 @@ Scaffold `tengilemalamala-com` (`Luxury Safari Experiences in Greater Kruger & S
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`tengilemalamala-com`)**: Orchestrate `<section.no-loader>` (`UNMATCHED ABUNDANCE`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`tengilemalamala-com`)**: Implement `native` progression up to `11566px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`tengilemalamala-com`)**: Implement `native` progression up to `11566px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`tengilemalamala-com`)**: UNMATCHED ABUNDANCE (0%) -> A THRIVING WILDERNESS (8%) -> ACCOMMODATION (24%) -> Khensani River Lodge (40%) -> Khensani River Lodge (64%) -> COMMUNITY (80%) -> PLAN A TRIP (96%) -> Khensani River Lodge (100%).
 - **Navigation Drawer / Menu State (`tengilemalamala-com`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`tengilemalamala-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.no-loader>` and `<section.site-header>` with `cubic-bezier(.19,1,.22,1)` and `layoutId` active indicators.

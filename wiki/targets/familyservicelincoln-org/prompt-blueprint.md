@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: familyservicelincoln-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "familyservicelincoln-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Family Service Lincoln: Everyone Deserves the Chance to Thrive** (`https://familyservicelincoln.org`). For over 135 years, we have adapted to meet the needs of families, serving as Lincoln's first charitable organization.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#044ad3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#044ad3` accents.
@@ -307,7 +307,7 @@ Scaffold `familyservicelincoln-org` (`Family Service Lincoln: Everyone Deserves 
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`familyservicelincoln-org`)**: Orchestrate `<div.left-0>` (`Everyone Deserves the Chance to T...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`familyservicelincoln-org`)**: Implement `native` progression up to `4922px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`familyservicelincoln-org`)**: Implement `native` progression up to `4922px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`familyservicelincoln-org`)**: Everyone Deserves the Chanc... (0%) -> Serving Thousands of Househ... (21%) -> Together, Our Efforts Make... (42%) -> Strong Families Build Stron... (63%) -> Winter WONDERland Lab (85%) -> Footer (100%).
 - **Hover Micro-Interaction (`familyservicelincoln-org` · `primary_cta`)**: Animate `color, backgroundColor` with `0.2s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`familyservicelincoln-org`)**: Scaffold internal routes `/programs/behavioral-health/` (detail, direct), `/about/` (about, direct), `/programs/child-care-food-program/` (detail, direct) sharing the global header/footer shell and design tokens.

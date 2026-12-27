@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: explorajourneys-com_int-en-explora-journal"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "explorajourneys-com_int-en-explora-journal"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Explora Journal, A Magazine by Explora Journeys** (`https://explorajourneys.com/int/en/explora-journal`). Step aboard The Explora Journal for stories of ships and destinations, from wellness and dining to ports and cultures, told through the O...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#e24a4a` accents.
@@ -300,7 +300,7 @@ Scaffold `explorajourneys-com_int-en-explora-journal` (`The Explora Journal, A M
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`explorajourneys-com_int-en-explora-journal`)**: Orchestrate `<section.emag-home-hero>` (`The Explora Journal`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`explorajourneys-com_int-en-explora-journal`)**: Implement `native` progression up to `9321px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`explorajourneys-com_int-en-explora-journal`)**: Implement `native` progression up to `9321px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`explorajourneys-com_int-en-explora-journal`)**: The Explora Journal (0%) -> Section @ 10% (10%) -> Anna Nash: "The Best Is Yet... (30%) -> Section @ 40% (40%) -> Best Mediterranean Cruise P... (61%) -> Jannik Sinner: Our Global B... (71%) -> Amazon River Travel Guide:... (91%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`explorajourneys-com_int-en-explora-journal`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.emag-home-hero>` and `<section.emag-home-grid>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`explorajourneys-com_int-en-explora-journal`)**: Scaffold internal routes `/int/en/find-your-journey` (detail, MPA), `/int/en/destinations-globe` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: konkelectrical-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "konkelectrical-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0b0c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Konk Electrical · Eastern Suburbs Electricians, Sydney** (`https://konkelectrical.com/`). Electrical and automation specialists for high-end homes across Sydney's Eastern Suburbs. Lighting, smart home, data and audio visual, wi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0b0b0c` canvas, `#f6f3ec` ink, `#0068a0` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0b0b0c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f3ec` primary typography and `#0068a0` accents.
@@ -317,7 +317,7 @@ Scaffold `konkelectrical-com` (`Konk Electrical · Eastern Suburbs Electricians,
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.tf>` and `<section.bk>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`konkelectrical-com`)**: Orchestrate `<section.tf>` (`ELECTRICAL AND AUTOMATION`, `96.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`konkelectrical-com`)**: Implement `native` progression up to `20749px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`konkelectrical-com`)**: Implement `native` progression up to `20749px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`konkelectrical-com`)**: ELECTRICAL AND AUTOMATION (0%) -> ELECTRICAL AND AUTOMATION (4%) -> ELECTRICAL AND AUTOMATION (17%) -> ELECTRICAL AND AUTOMATION (30%) -> THE WORK YOU DON’T SEE MATT... (43%) -> RECENT PROJECTS (56%) -> RECENT PROJECTS (69%) -> FOUR TRADES, ONE CREW (73%).
 - **Hover Micro-Interaction (`konkelectrical-com` · `primary_cta`)**: Animate `backgroundColor` with `0.25s, 0.25s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`konkelectrical-com`)**: Scaffold internal routes `/work/` (listing, MPA), `/work/tamarama-house/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

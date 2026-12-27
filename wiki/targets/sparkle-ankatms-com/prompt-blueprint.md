@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sparkle-ankatms-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sparkle-ankatms-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Kids Reward Chart & Chore App · Sparkle** (`https://sparkle.ankatms.com`). Organize tasks, earn stars and choose rewards together. Sparkle is a private reward-chart app for families and groups on iPhone and iPad....
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fbfaf6` / `#ff3b30`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf6` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff3b30` accents.
@@ -317,7 +317,7 @@ Scaffold `sparkle-ankatms-com` (`Kids Reward Chart & Chore App · Sparkle`) with
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`sparkle-ankatms-com`)**: Orchestrate `<section.hero>` (`Stars Today. Habits Tomorrow.`, `123.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`sparkle-ankatms-com`)**: Implement `native+wheel` progression up to `25386px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`sparkle-ankatms-com`)**: Implement `native+wheel` progression up to `25386px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`sparkle-ankatms-com`)**: Stars Today. Habits Tomorrow. (0%) -> Everyday tasks become achie... (3%) -> Everyday tasks become achie... (7%) -> Everyday tasks become achie... (10%) -> Everyday tasks become achie... (14%) -> Progress you can actually see. (17%) -> Progress you can actually see. (21%) -> Progress you can actually see. (27%).
 - **Hover Micro-Interaction (`sparkle-ankatms-com` · `first_card`)**: Animate `boxShadow` with `0.6s ease` (`whileHover` / `whileTap`).
 

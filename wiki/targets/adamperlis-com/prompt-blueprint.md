@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: adamperlis-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "adamperlis-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Adam Perlis — I design and build apps** (`https://adamperlis.com`). Founder of Academy, formerly Head of Design at TIME and Head of UX at AKQA. I help founders and teams design, build and ship their apps.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#9b4bdb`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#161615` primary typography and `#9b4bdb` accents.
@@ -298,7 +298,7 @@ Scaffold `adamperlis-com` (`Adam Perlis — I design and build apps`) with these
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`adamperlis-com`)**: Orchestrate `<section.wrap>` (`Hello, I'm Adam. I design and bui...`, `41px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`adamperlis-com`)**: Implement `native` progression up to `11986px` across `2` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`adamperlis-com`)**: Implement `native` progression up to `11986px` across `2` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`adamperlis-com`)**: Hero (0%) -> Footer (100%).
 - **Hover Micro-Interaction (`adamperlis-com` · `primary_cta`)**: Animate `transform` with `0.2s cubic-bezier(0, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`adamperlis-com`)**: Scaffold internal routes `/work/` (listing, direct), `/work/walkie/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: inherited-band"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#eee2c5` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#d50305` | live computed `header` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#131210` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#fcfffe` | `<meta name="theme-color" content="#FCFFFE">` in `dom.html` |
 | **Secondary / Muted Copy** | `#9b9380` | contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#34322b` | calibrated hairline divider step between `#000000` and `#eee2c5` |
@@ -53,7 +53,7 @@ http_status: 200
 | `--right-height` | `692px` | Layout / Spatial Grid Token |
 | `--inherited-band-bg` | `#000000` | Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) |
 | `--inherited-band-ink` | `#eee2c5` | Primary Typography Ink (computed-derived) |
-| `--inherited-band-surface` | `#d50305` | Surface Substrate (computed-derived) |
+| `--inherited-band-surface` | `#131210` | Surface Substrate (computed-derived) |
 | `--inherited-band-accent` | `#fcfffe` | Interactive Accent (computed-derived) |
 | `--inherited-band-muted` | `#9b9380` | Secondary Ink (computed-derived) |
 | `--inherited-band-border` | `#34322b` | Structural Border (computed-derived) |
@@ -73,6 +73,6 @@ http_status: 200
 3. **Primary Showcase & Content Grid (<section.no-transition> — `2016 Deathcore Metalcore`)**:
    - Landmark `<section class="member no-transition">` rendering section `2016 Deathcore Metalcore` with copy *"Guitarist Producer"*, asset references (`fav.ico`, `fav.svg`, `fav-mask.svg`, `apple-touch.png`), and grid rule `.h1 { font-size:115rem }`.
 4. **Interactive Detail & Feature Matrix (<section.member:nth(2)> — `E d e r A n a y a`)**:
-   - Landmark `<section class="member no-transition">` framing `E d e r A n a y a` and `( Me, Myself, and Sam )` (*"( Me, Myself, and Sam )"*) with `#d50305` surface cards, `#fcfffe` accents, and `.h3 { font-size:25rem;font-weight:400 }`.
+   - Landmark `<section class="member no-transition">` framing `E d e r A n a y a` and `( Me, Myself, and Sam )` (*"( Me, Myself, and Sam )"*) with `#131210` surface cards, `#fcfffe` accents, and `.h3 { font-size:25rem;font-weight:400 }`.
 5. **Colophon & Global Directory Footer (<footer.items> — `https://inherited.band/`)**:
    - Landmark `<footer class="items">` anchoring `INHERITED` footer links (`INHERITED · Spotify · Instagram · Tik Tok · Contact us`), copy *"E d e r A n a y a"*, and `#34322b` structural dividers.

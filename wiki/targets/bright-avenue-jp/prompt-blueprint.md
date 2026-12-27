@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bright-avenue-jp"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bright-avenue-jp"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#3
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **株式会社ブライトアベニュー · 不動産買取再販事業・リノベーション事業** (`https://bright-avenue.jp/`). 株式会社ブライトアベニューは、関東エリアを中心に不動産買取再販サービスを展開しています。
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#609aae` / `#333333`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#609aae` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
@@ -302,7 +302,7 @@ Scaffold `bright-avenue-jp` (`株式会社ブライトアベニュー · 不動�
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`bright-avenue-jp`)**: Orchestrate `<section.p-top-fv>` (`断熱リノベーションで 中古マンションの価値を塗り替える`, `38.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.55,.05,.22,.99)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`bright-avenue-jp`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`bright-avenue-jp`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`bright-avenue-jp`)**: Viewport (0%).
 - **Hover & State Micro-Physics (`bright-avenue-jp`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.p-top-fv>` and `<section.p-top-message>` with `cubic-bezier(.55,.05,.22,.99)` and `layoutId` active indicators.
 - **Multi-Page Routes (`bright-avenue-jp`)**: Scaffold internal routes `/news/` (listing, MPA) sharing the global header/footer shell and design tokens.

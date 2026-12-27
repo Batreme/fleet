@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: almirakho-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "almirakho-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Almira Kho - Photographer and Director** (`https://almirakho.com/`). Almira Kho is a photographer and director based in Paris/London. Specialized in music industry and fashion. Film and digital.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fafafa` canvas, `#000000` ink, `#ef4444` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafafa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ef4444` accents.
@@ -298,7 +298,7 @@ Scaffold `almirakho-com` (`Almira Kho - Photographer and Director`) with these e
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`almirakho-com`)**: Orchestrate `<main.header>` (`ALMIRA KHO`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.455,.03,.515,.955)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`almirakho-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`almirakho-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`almirakho-com`)**: ALMIRA KHO (0%) -> ALMIRA KHO (8%) -> ALMIRA KHO (17%) -> ALMIRA KHO (25%) -> ALMIRA KHO (33%) -> ALMIRA KHO (42%) -> ALMIRA KHO (50%) -> ALMIRA KHO (58%).
 - **Hover & State Micro-Physics (`almirakho-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.header>` and `<main.home-link>` with `cubic-bezier(.455,.03,.515,.955)` and `layoutId` active indicators.
 - **Multi-Page Routes (`almirakho-com`)**: Scaffold internal routes `/about` (about, SPA) sharing the global header/footer shell and design tokens.

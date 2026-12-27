@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: layrmedia-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#f8f7f6` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ecebea` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ecebea` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#171717` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#171717` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#171717` | live computed `hr` `border-color` (`computed_styles.json`) |

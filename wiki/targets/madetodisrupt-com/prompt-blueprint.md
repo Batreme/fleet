@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: madetodisrupt-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "madetodisrupt-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Disrupt · Creative Brand Experience Agency** (`https://madetodisrupt.com`). Disrupt is a creative brand experience agency shaping strategy, identity, events and activations into ideas people can see, feel and expe...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#1863dc`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#1863dc` accents.
@@ -305,7 +305,7 @@ Scaffold `madetodisrupt-com` (`Disrupt · Creative Brand Experience Agency`) wit
 - **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`madetodisrupt-com`)**: Orchestrate `<article.post-10>` (`BRANDS IN SESSION`, `98.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.58,.3,.005,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`madetodisrupt-com`)**: Implement `native` progression up to `13647px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`madetodisrupt-com`)**: Implement `native` progression up to `13647px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`madetodisrupt-com`)**: BRANDS IN SESSION (0%) -> BRANDS IN SESSION (7%) -> Services (27%) -> BRAND STRATEGY (40%) -> BRANDS IN SESSION (60%) -> BOLD IDEAS (73%) -> READY TO DISRUPT THE ORDINARY? (93%) -> BRANDS IN SESSION (100%).
 - **Hover Micro-Interaction (`madetodisrupt-com` · `primary_cta`)**: Animate `color, borderColor` with `0.2s linear` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`madetodisrupt-com`)**: Scaffold internal routes `/services-brand-strategy/` (other, direct), `/services-brand-identity/` (other, direct), `/services-event-experiences/` (other, direct) sharing the global header/footer shell and design tokens.

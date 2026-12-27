@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thetiebreak-merci-michel-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "thetiebreak-merci-michel-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Tie-break!** (`https://thetiebreak.merci-michel.com/`). Play the game and discover the latest New Balance X Miu Miu collection with Coco Gauff.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#142a48`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#142a48` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | `::selection { color: #000000 }` |
-| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#142a48` | `var(--ui-color-blue)` in `:root` |
 | **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of `::selection { color: #000000 }` |
 | **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
@@ -224,7 +224,7 @@ Declare and consume these exact custom properties extracted from `thetiebreak-me
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in `::selection { color: #000000 }`
-- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#142a48` — grounded in `var(--ui-color-blue)` in `:root`
 - **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of `::selection { color: #000000 }`
 - **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
@@ -286,7 +286,7 @@ Scaffold `thetiebreak-merci-michel-com` (`The Tie-break!`) with these exact stru
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`thetiebreak-merci-michel-com`)**: Orchestrate `<section.view>` (`The Tie-break!`, `112.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`thetiebreak-merci-michel-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`thetiebreak-merci-michel-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`thetiebreak-merci-michel-com`)**: Hero (0%).
 - **Hover & State Micro-Physics (`thetiebreak-merci-michel-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.view>` and `<section.view-home>` with `cubic-bezier(.19,1,.22,1)` and `layoutId` active indicators.
 

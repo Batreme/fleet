@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: nakagawa-corp-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "nakagawa-corp-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **久留米・うきはで注文住宅を建てるなら株式会社ナカガワ（ナカガワホーム）** (`https://nakagawa-corp.com/`). 【1963年創業、久留米・うきはで60年以上】株式会社ナカガワ(本社:福岡県久留米市)は、真っ白な図面から一邸ずつ設計する完全自由設計の工務店です。注文住宅・分譲住宅・土地探しまで、暮らしに合わせてご提案します。
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e24a4a` accents.
@@ -310,7 +310,7 @@ Scaffold `nakagawa-corp-com` (`久留米・うきはで注文住宅を建てる�
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.home-intro>` and `<section.home-works>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`nakagawa-corp-com`)**: Orchestrate `<section.home-intro>` (`あなたは出会う。 思い描く、その先の暮らしに。`, `30.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`nakagawa-corp-com`)**: Implement `native` progression up to `11332px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`nakagawa-corp-com`)**: Implement `native` progression up to `11332px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`nakagawa-corp-com`)**: お問い合わせ CONTACT US (0%) -> 「応える」だけでなく、 「提案する」。 (8%) -> お問い合わせ CONTACT US (24%) -> お問い合わせ CONTACT US (41%) -> お問い合わせ CONTACT US (65%) -> お問い合わせ CONTACT US (81%) -> お問い合わせ CONTACT US (98%) -> お問い合わせ CONTACT US (100%).
 - **Navigation Drawer / Menu State (`nakagawa-corp-com`)**: Replicate interactive menu toggle (`メニューを開閉`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`nakagawa-corp-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-intro>` and `<section.home-works>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.

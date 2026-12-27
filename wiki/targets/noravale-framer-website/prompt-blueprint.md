@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: noravale-framer-website"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "noravale-framer-website"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Blankit – Ultimate Portfolio System for Framer** (`https://noravale.framer.website/`). The ultimate portfolio system for Framer. Build premium portfolio websites with components, templates and design foundations.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0099ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0099ff` accents.
@@ -61,7 +61,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#0099ff` | `.framer-RrLH2 .framer-upxis6 { color: #0099ff }` |
 | **Secondary / Muted Copy** | `#0099ff` | `.framer-RrLH2 .framer-upxis6 { color: #0099ff }` |
 | **Structural Hairline Border** | `#181818` | `var(--border-color)` in `:root` (`var(--token-41c38424-a6db-4bde-b2...`) |
@@ -235,7 +235,7 @@ Declare and consume these exact custom properties extracted from `noravale-frame
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#0099ff` — grounded in `.framer-RrLH2 .framer-upxis6 { color: #0099ff }`
 - **Secondary / Muted Copy**: `#0099ff` — grounded in `.framer-RrLH2 .framer-upxis6 { color: #0099ff }`
 - **Structural Hairline Border**: `#181818` — grounded in `var(--border-color)` in `:root` (`var(--token-41c38424-a6db-4bde-b2...`)
@@ -305,7 +305,7 @@ Scaffold `noravale-framer-website` (`Blankit – Ultimate Portfolio System for F
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`noravale-framer-website`)**: Orchestrate `<main.framer-17y96vw>` (`Blankit – Ultimate Portfolio Syst...`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`noravale-framer-website`)**: Implement `wheel` progression up to `900px` across `2` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`noravale-framer-website`)**: Implement `wheel` progression up to `900px` across `2` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`noravale-framer-website`)**: Hero (0%) -> Hero (8%).
 - **Hover & State Micro-Physics (`noravale-framer-website`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.framer-17y96vw>` and `<main.framer-17y96vw:nth(2)>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`noravale-framer-website`)**: Scaffold internal routes `/work/kindred` (detail, SPA), `/work/luma` (detail, direct) sharing the global header/footer shell and design tokens.

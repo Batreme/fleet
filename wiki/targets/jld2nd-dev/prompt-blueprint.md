@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: jld2nd-dev"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "jld2nd-dev"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **JLD'2nd – Designer & Developer** (`https://jld2nd.dev`). I believe web design should be as expressive as the ideas behind it. Driven by curiosity, I explore new possibilities at the intersection...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#121212` canvas, `#ffffff` ink, `#f6c53a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f6c53a` accents.
@@ -301,7 +301,7 @@ Scaffold `jld2nd-dev` (`JLD'2nd – Designer & Developer`) with these exact stru
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.section>` and `<section.p-relative>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`jld2nd-dev`)**: Orchestrate `<section.section>` (`T u r n i n g P i x e l s i n t o...`, `71.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`jld2nd-dev`)**: Implement `native` progression up to `24450px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`jld2nd-dev`)**: Implement `native` progression up to `24450px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`jld2nd-dev`)**: Turning Pixels into Memorab... (0%) -> The Creator Behind the Code... (4%) -> This is where ideas take sh... (18%) -> Concept (29%) -> From this strand, everythin... (40%) -> More than just function. (51%) -> Creator (58%) -> Form follows function, but... (61%).
 - **Hover & State Micro-Physics (`jld2nd-dev`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.p-relative>` with `cubic-bezier(.65,0,.35,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`jld2nd-dev`)**: Scaffold internal routes `/projects` (listing, MPA), `/game` (other, direct) sharing the global header/footer shell and design tokens.

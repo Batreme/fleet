@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: plastic-audio_dot"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 88px`, `line-height: 89.76px`, `font-weight: 400`, `letter-spacing: -1.76px`); CSS variables `--listItemCheckMobileDisplay: none`, `--listItemCheckDesktopDisplay: block`; rule `h1` (`font-size: 36px`, `line-height: 48px`, `letter-spacing: -.025em`, `font-weight: 500`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 73.44px`, `font-weight: 400`, `letter-spacing: -1.44px`); rule `h2` (`font-size: 30px`, `line-height: 39px`, `letter-spacing: -.025em`, `font-weight: 500`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--linkBrandedRoot-fontSizeBodyLg: clamp(14px,1.143em,20px)`, `--linkBrandedRoot-fontLineHeightBodyLg: clamp(17px,1.43em,25px)`, `--linkBrandedRoot-fontSizeBodyMd: clamp(12px,1em,20px)`; rule `p` (`font-size: calc(var(--u)*16/18)`, `line-height: calc(var(--u)*24/18)`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--linkBrandedRoot-fontSizeBodyLg: clamp(14px, 1.143em, 20px)`, `--linkBrandedRoot-fontLineHeightBodyLg: clamp(17px, 1.43em, 25px)`, `--linkBrandedRoot-fontSizeBodyMd: clamp(12px, 1em, 20px)`; rule `p` (`font-size: calc(var(--u)*16/18)`, `line-height: calc(var(--u)*24/18)`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 19px`, `font-weight: 400`); CSS variables `--linkUi-fontSizeLabelLg: var(--linkUi-fontSizeBodyLg)`, `--linkUi-fontSizeLabelMd: var(--linkUi-fontSizeBodyMd)`, `--linkUi-fontSizeLabelSm: var(--linkUi-fontSizeBodySm)`; rule `.label` (`font-size: calc(var(--u)*12/18)`, `line-height: calc(var(--u)*20/18)`, `letter-spacing: .1em`)
 
 ---

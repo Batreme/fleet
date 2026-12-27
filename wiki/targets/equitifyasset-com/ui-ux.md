@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: equitifyasset-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#fbfbfb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#eeeeee` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#eeeeee` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#c83e07` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#0077c6` | contrast-calibrated muted step derived from `.framer-ebH8S .framer-1kgve6p { color: #0099ff }` |
 | **Structural Hairline Border** | `#e2e2e2` | `var(--border-color)` in `:root` |

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: almadalabel-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "almadalabel-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ALMADA LABEL - A modern take on a seasonless wardrobe** (`https://almadalabel.com/`). Seasonless modern wardrobe staples designed with Scandinavian minimalism, resonating beyond trends. Responsibly crafted from high-quality...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0077b3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0077b3` accents.
@@ -308,7 +308,7 @@ Scaffold `almadalabel-com` (`ALMADA LABEL - A modern take on a seasonless wardro
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`almadalabel-com`)**: Orchestrate `<div.header-mobile-group>` (`ALMADA`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`almadalabel-com`)**: Implement `native` progression up to `4008px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`almadalabel-com`)**: Implement `native` progression up to `4008px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`almadalabel-com`)**: Hero (0%) -> Section @ 27% (27%) -> Silk, lustrous satin and de... (55%) -> Section @ 82% (82%) -> Join our mailing list (100%).
 - **Hover & State Micro-Physics (`almadalabel-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.header-mobile-group>` and `<div.not_desktop>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`almadalabel-com`)**: Scaffold internal routes `/blogs/journal` (detail, direct), `/collections/new-arrivals` (detail, direct), `/collections/coming-soon` (detail, direct) sharing the global header/footer shell and design tokens.

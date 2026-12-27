@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: pinreply-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "pinreply-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Website Feedback Tool for Chrome · PinReply** (`https://pinreply.com/`). Pin visual comments on websites, share screenshot reviews, and collect client replies without accounts. A free-at-launch website feedback...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#5b4cee` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#5b4cee` accents.
@@ -310,7 +310,7 @@ Scaffold `pinreply-com` (`Website Feedback Tool for Chrome · PinReply`) with th
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`pinreply-com`)**: Orchestrate `<section.hero>` (`Website feedback. Without the bac...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`pinreply-com`)**: Implement `native` progression up to `4640px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`pinreply-com`)**: Implement `native` progression up to `4640px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`pinreply-com`)**: Website feedback. Without t... (0%) -> Point. Explain. Move forward. (23%) -> The conversation. Not anoth... (45%) -> Clear feedback starts here. (68%) -> A few useful answers. (91%) -> Make the next comment clear. (100%).
 - **Hover Micro-Interaction (`pinreply-com` · `primary_cta`)**: Animate `backgroundColor` with `0.15s, 0.15s ease, ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`pinreply-com`)**: Scaffold internal routes `/guides/how-to-give-website-feedback/` (detail, direct), `/guides/website-feedback-checklist/` (detail, direct), `/guides/annotate-a-website-in-chrome/` (detail, direct) sharing the global header/footer shell and design tokens.

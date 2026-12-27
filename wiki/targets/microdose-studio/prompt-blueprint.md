@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: microdose-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "microdose-studio"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Microdose Studio - Design & Development Agency for Startups** (`https://microdose.studio/`). Microdose Studio helps tech startups turn ideas into products through strategy, brand and product design, React/Next.js development, and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0c152a`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0c152a` accents.
@@ -312,7 +312,7 @@ Scaffold `microdose-studio` (`Microdose Studio - Design & Development Agency for
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`microdose-studio`)**: Orchestrate `<section.hero>` (`We build AI-first products for st...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.87,0.45,0.33,0.88)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`microdose-studio`)**: Implement `native` progression up to `15031px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`microdose-studio`)**: Implement `native` progression up to `15031px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`microdose-studio`)**: We build AI-first products... (0%) -> #about (6%) -> Unifying a Global GTM Analy... (30%) -> Designing modern experience... (42%) -> Ready for another dose? (60%) -> Capabilities that scale wit... (72%) -> Got a project in mind? (96%) -> Got a project in mind? (100%).
 - **Hover & State Micro-Physics (`microdose-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.portfolio-carousel>` with `cubic-bezier(0.87,0.45,0.33,0.88)` and `layoutId` active indicators.
 - **Multi-Page Routes (`microdose-studio`)**: Scaffold internal routes `/case-studies` (listing, MPA), `/about` (about, direct), `/services` (listing, direct) sharing the global header/footer shell and design tokens.

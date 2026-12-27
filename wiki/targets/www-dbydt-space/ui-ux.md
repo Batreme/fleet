@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-dbydt-space"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#eeebe4` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | `.bento-hello-nav-socials { color: #000000 }` |
-| **Elevated Surface / Card Substrate** | `#e2dfd9` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e2dfd9` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#2b2b2b` | `.bento-hello-open-btn.is-active { background: #2b2b2b }` |
 | **Secondary / Muted Copy** | `#2b2b2b` | `.bento-hello-card { color: #2b2b2b }` |
 | **Structural Hairline Border** | `#dbd8d2` | `.bento-skills-grid-row.is-group... { border-top: #dbd8d2 }` |

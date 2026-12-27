@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ieqtechnology-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ieqtechnology-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **IEQ Technology · Innovation. Experience. Quality.** (`https://ieqtechnology.com/`). Managed IT, legacy system modernization, custom software and custom websites from a 100% U.S.-based team in Springfield, Oregon. Since 2011.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d91d0` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0d91d0` accents.
@@ -74,9 +74,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif` | Typography / Scale Token |
-| `--font-display` | `"Cabin","Geist",ui-sans-serif,system-ui,sans-serif` | Typography / Scale Token |
-| `--font-mono` | `"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace` | Typography / Scale Token |
+| `--font-sans` | `"Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif` | Typography / Scale Token |
+| `--font-display` | `"Cabin", "Geist", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `"Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace` | Typography / Scale Token |
 | `--r-sm` | `6px` | Dimension / Scale Token |
 | `--r-lg` | `16px` | Dimension / Scale Token |
 | `--ease` | `cubic-bezier(.2,.7,.1,1)` | Motion / Easing Token |
@@ -101,10 +101,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin", "Geist", ui-sans-serif, system-ui, sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `).h2` (`font-size: clamp(34px,4.6vw,60px)`, `letter-spacing: -.035em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 15px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`).
 
 ---
 
@@ -223,9 +223,9 @@ Declare and consume these exact custom properties extracted from `ieqtechnology-
 
 :root {
   /* IEQ Technology · Innovation. Experience. Quality. (ieqtechnology-com) — Live-Grounded CSS Variables */
-  --font-sans: "Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; /* Typography / Scale Token (ieqtechnology-com) */
-  --font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif; /* Typography / Scale Token (ieqtechnology-com) */
-  --font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace; /* Typography / Scale Token (ieqtechnology-com) */
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; /* Typography / Scale Token (ieqtechnology-com) */
+  --font-display: "Cabin", "Geist", ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (ieqtechnology-com) */
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace; /* Typography / Scale Token (ieqtechnology-com) */
   --r-sm: 6px; /* Dimension / Scale Token (ieqtechnology-com) */
   --r-lg: 16px; /* Dimension / Scale Token (ieqtechnology-com) */
   --ease: cubic-bezier(.2,.7,.1,1); /* Motion / Easing Token (ieqtechnology-com) */
@@ -269,10 +269,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Cabin`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin", "Geist", ui-sans-serif, system-ui, sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `).h2` (`font-size: clamp(34px,4.6vw,60px)`, `letter-spacing: -.035em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 15px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ieqtechnology-com` (`IEQ Technology · Innovation. Experience. Quality.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -314,7 +314,7 @@ Scaffold `ieqtechnology-com` (`IEQ Technology · Innovation. Experience. Quality
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.block>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`ieqtechnology-com`)**: Orchestrate `<section.hero>` (`Innovation. Experience. Quality....`, `108.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.1,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`ieqtechnology-com`)**: Implement `native` progression up to `9051px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`ieqtechnology-com`)**: Implement `native` progression up to `9051px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`ieqtechnology-com`)**: Innovation. Experience. Qua... (0%) -> Four core services. One ded... (10%) -> AIMS Mobile Nursing and Vas... (31%) -> Built for the way your fiel... (42%) -> Over ten years of award-win... (63%) -> Don't take our word for it. (73%) -> Give us a try. (94%) -> Footer (100%).
 - **Hover Micro-Interaction (`ieqtechnology-com` · `primary_cta`)**: Animate `borderColor` with `0.2s ease` (`whileHover` / `whileTap`).
 - **Hover Micro-Interaction (`ieqtechnology-com` · `first_card`)**: Animate `boxShadow` with `0.3s, 0.4s, 0.3s ease, cubic-bezier(0.2, 0.7, 0.1, 1), ease` (`whileHover` / `whileTap`).

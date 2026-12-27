@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: phin-helenadang-work"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "phin-helenadang-work"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffd23f` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **PHIN PHIN · Saigon coffee, stirred by you** (`https://phin.helenadang.work/`). PHIN PHIN is a made-up Saigon coffee shop. Watch your coffee drip, then stir it yourself. A concept by Helena Dang.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffd23f` / `#111111`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffd23f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111111` accents.
@@ -319,7 +319,7 @@ Scaffold `phin-helenadang-work` (`PHIN PHIN · Saigon coffee, stirred by you`) w
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`phin-helenadang-work`)**: Orchestrate `<section.beat>` (`PHIN PHIN`, `207.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`phin-helenadang-work`)**: Implement `native` progression up to `8473px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`phin-helenadang-work`)**: Implement `native` progression up to `8473px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`phin-helenadang-work`)**: PHIN PHIN (0%) -> #brew (11%) -> GOOD COFFEE TAKES FOUR MINU... (22%) -> GOOD COFFEE TAKES FOUR MINU... (34%) -> GOOD COFFEE TAKES FOUR MINU... (45%) -> NOW STIR. LIKE YOU MEAN IT. (56%).
 - **Hover Micro-Interaction (`phin-helenadang-work` · `primary_cta`)**: Animate `transform` with `0.2s cubic-bezier(0.22, 1, 0.36, 1)` (`whileHover` / `whileTap`).
 

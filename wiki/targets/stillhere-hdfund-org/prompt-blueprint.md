@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: stillhere-hdfund-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "stillhere-hdfund-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **STILL HERE. · Three Years in Gaza · HDF** (`https://stillhere.hdfund.org/`). Three years. One story. Experience three years of HDF’s work in Gaza from 2023–2026.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#111111` canvas, `#ffffff` ink, `#ffff00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#111111` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffff00` accents.
@@ -306,7 +306,7 @@ Scaffold `stillhere-hdfund-org` (`STILL HERE. · Three Years in Gaza · HDF`) wi
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.intro>` and `<section.first-days>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`stillhere-hdfund-org`)**: Orchestrate `<section.intro>` (`THE WORLD WATCHED.`, `126.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`stillhere-hdfund-org`)**: Implement `native` progression up to `50997px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`stillhere-hdfund-org`)**: Implement `native` progression up to `50997px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`stillhere-hdfund-org`)**: THE WORLD WATCHED. (0%) -> THE WORLD WATCHED. (2%) -> THE WORLD WATCHED. (7%) -> BUILDING A RESPONSE THAT CO... (12%) -> MOVING AGAIN BEFORE WINTER (17%) -> #year-2023 (22%) -> HOLDING STEADY THROUGH THE... (27%) -> #year-2024 (29%).
 - **Hover & State Micro-Physics (`stillhere-hdfund-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.intro>` and `<section.first-days>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 

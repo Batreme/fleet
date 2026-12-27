@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-miljofyrtarn-no"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-miljofyrtarn-no"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hjem · Miljøfyrtårn** (`https://www.miljofyrtarn.no/`). Miljøfyrtårn er Norges ledende miljøsertifisering. Kom i gang med sertifisering og miljøledelse i LUMA – et verktøy som gjør arbeidet enk...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#474747` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#474747` accents.
@@ -301,7 +301,7 @@ Scaffold `www-miljofyrtarn-no` (`Hjem · Miljøfyrtårn`) with these exact struc
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-miljofyrtarn-no`)**: Orchestrate `<section.stage>` (`Norges mest brukte miljøsertifise...`, `88.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-miljofyrtarn-no`)**: Implement `native` progression up to `17284px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-miljofyrtarn-no`)**: Implement `native` progression up to `17284px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-miljofyrtarn-no`)**: Norges mest brukte miljøser... (0%) -> Fordi bærekraft er konkurra... (5%) -> Fornøyde kunder sier (21%) -> Hvorfor bli Miljøfyrtårn (36%) -> Kundehistorier (52%) -> Aktuelt (67%) -> Kurs og webinarer (83%) -> Kurs og webinarer (88%).
 - **Hover & State Micro-Physics (`www-miljofyrtarn-no`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.stage>` and `<section.image-fullscreen>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-miljofyrtarn-no`)**: Scaffold internal routes `/om-oss/bli-kjent-med-vare-ansatte` (detail, direct), `/bli-miljofyrtarn/baerekraftsverktoyet-luma` (detail, direct), `/bli-miljofyrtarn/miljofyrtarn-og-anbud` (detail, direct) sharing the global header/footer shell and design tokens.

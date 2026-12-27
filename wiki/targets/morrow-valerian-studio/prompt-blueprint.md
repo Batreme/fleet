@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: morrow-valerian-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "morrow-valerian-studio"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MORROW** (`https://morrow.valerian.studio`). FALL26’ KNITWEAR PORCELAIN
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff2357` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2357` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2357` | `var(--color-rose-500)` in `:root` |
 | **Secondary / Muted Copy** | `#737373` | `.cart-item-size { color: #737373 }` |
 | **Structural Hairline Border** | `#e5e5e5` | `.cart-header { border-bottom: #e5e5e5 }` |
@@ -242,7 +242,7 @@ Declare and consume these exact custom properties extracted from `morrow-valeria
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff2357` — grounded in `var(--color-rose-500)` in `:root`
 - **Secondary / Muted Copy**: `#737373` — grounded in `.cart-item-size { color: #737373 }`
 - **Structural Hairline Border**: `#e5e5e5` — grounded in `.cart-header { border-bottom: #e5e5e5 }`
@@ -312,7 +312,7 @@ Scaffold `morrow-valerian-studio` (`MORROW`) with these exact structural regions
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`morrow-valerian-studio`)**: Orchestrate `<section.h-svh>` (`Pace Base Layer`, `43.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`morrow-valerian-studio`)**: Implement `native` progression up to `5154px` across `7` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`morrow-valerian-studio`)**: Implement `native` progression up to `5154px` across `7` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`morrow-valerian-studio`)**: MORROW (0%) -> New Arrival (20%) -> Categories (40%) -> FALL26’ KNITWEAR PORCELAIN (60%) -> Beyond the everyday. (80%) -> SAME STREETS, NEW MILES. (100%) -> SAME STREETS, NEW MILES. (100%).
 - **Hover & State Micro-Physics (`morrow-valerian-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.h-svh>` and `<section.grid-cols-12>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`morrow-valerian-studio`)**: Scaffold internal routes `/shop` (listing, direct), `/shop/clothes/pace-base-layer` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

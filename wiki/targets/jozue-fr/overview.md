@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: jozue-fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://jozue.fr"
 final_url: "https://jozue.fr/"
 status: analyzed

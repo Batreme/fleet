@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-unimaticwatches-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-unimaticwatches-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **UNIMATIC Watches** (`https://www.unimaticwatches.com/?srsltid=AfmBOor1S-k1GXW2WUlgmQd-YbKuDQWHeKBxyRjTFNyURmTvXoeNJXHD`). Discover UNIMATIC watches, an independent Italian watch brand creating minimalist, functional watches made in Italy. Explore our Classic...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f6f6f6` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f6f6f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -294,8 +294,8 @@ Scaffold `www-unimaticwatches-com` (`UNIMATIC Watches`) with these exact structu
 - `html { font-size:10px;-webkit-text-size-adjust:100%;text-size-adjust:100% }`
 - `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`
 - `.video-bg { position:absolute;top:0;right:0;bottom:0;left:0;display:block;overflow:h... }`
+- `.container { width:100%;max-width:var(--page-content-width);margin-inline:auto;paddin... }`
 - `.media-frame { position:relative;background-color:var(--color-media) }`
-- `.media-cover { inline-size:100%;block-size:100%;object-fit:cover }`
 - **Per-Selector Transition Rules**:
 - **Selector `.slider__ctrl`**: `transition: background-color var(--transition),color var(--transition)` extracted from `www-unimaticwatches-com` stylesheet.
 - **Selector `body:after`**: `transition: opacity var(--transition)` extracted from `www-unimaticwatches-com` stylesheet.
@@ -304,7 +304,7 @@ Scaffold `www-unimaticwatches-com` (`UNIMATIC Watches`) with these exact structu
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.product-carousel-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-unimaticwatches-com`)**: Orchestrate `<section.shopify-section>` (`New Langhe Collection`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-unimaticwatches-com`)**: Implement `native` progression up to `4841px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-unimaticwatches-com`)**: Implement `native` progression up to `4841px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-unimaticwatches-com`)**: New Langhe Collection (0%) -> The ICON collection (22%) -> #shopify-section-template--... (43%) -> #shopify-section-template--... (65%) -> Waterproof checked (86%) -> Waterproof checked (100%).
 - **Hover & State Micro-Physics (`www-unimaticwatches-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.product-carousel-section>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-unimaticwatches-com`)**: Scaffold internal routes `/collections/new-in` (detail, MPA), `/collections/bracelets` (detail, direct), `/apps/wishlist-1` (detail, direct) sharing the global header/footer shell and design tokens.

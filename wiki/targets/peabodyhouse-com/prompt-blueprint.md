@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: peabodyhouse-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "peabodyhouse-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Peabody House • Digital Brand World Implementation Studio** (`https://peabodyhouse.com`). Peabody House is a Milwaukee-based digital studio that turns brand aspirations into elevated, scalable design systems. Led by human expre...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#008080`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf6f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008080` accents.
@@ -300,7 +300,7 @@ Scaffold `peabodyhouse-com` (`Peabody House • Digital Brand World Implementati
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`peabodyhouse-com`)**: Orchestrate `<section.hero>` (`Peabody House is a digital brand...`, `68.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.45,0,.55,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`peabodyhouse-com`)**: Implement `native` progression up to `6542px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`peabodyhouse-com`)**: Implement `native` progression up to `6542px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`peabodyhouse-com`)**: Peabod.?[;*=/<+ :·]-(/,)=<[... (0%) -> Viewport (100%).
 - **Navigation Drawer / Menu State (`peabodyhouse-com`)**: Replicate interactive menu toggle (`Open player`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`peabodyhouse-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.subhero>` with `cubic-bezier(.45,0,.55,1)` and `layoutId` active indicators.

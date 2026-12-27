@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: residences-loamhouse-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "residences-loamhouse-com-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Loam House — Sandringham** (`https://residences.loamhouse.com.au`). Loam House — house-sized residences in Sandringham. Final release now selling.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#000000` ink, `#1e211d` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e211d` accents.
@@ -306,7 +306,7 @@ Scaffold `residences-loamhouse-com-au` (`Loam House — Sandringham`) with these
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`residences-loamhouse-com-au`)**: Orchestrate `<section.hero>` (`House-sized. Bayside living.`, `122.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`residences-loamhouse-com-au`)**: Implement `native` progression up to `9000px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`residences-loamhouse-com-au`)**: Implement `native` progression up to `9000px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`residences-loamhouse-com-au`)**: House-sized. Bayside living. (0%) -> Leave the upkeep. Keep the... (10%) -> Everything you need. Nothin... (31%) -> Above the treetops. Beyond... (42%) -> A place for everything. (63%) -> Details you feel before you... (73%) -> Your life, still yours. (94%) -> Register your interest. (100%).
 - **Hover Micro-Interaction (`residences-loamhouse-com-au` · `primary_cta`)**: Animate `color` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`residences-loamhouse-com-au`)**: Scaffold internal routes `/privacy-policy.html` (other, direct), `/disclaimer.html` (other, direct) sharing the global header/footer shell and design tokens.

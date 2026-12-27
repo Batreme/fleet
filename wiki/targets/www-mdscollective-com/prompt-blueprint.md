@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-mdscollective-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-mdscollective-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MDS Collective · China Marketing Agency for Hotels & Tourism** (`https://www.mdscollective.com`). Award-winning China marketing agency for luxury hotels and tourism brands. RedNote, WeChat, Douyin, KOLs and AI search. Formerly Metric D...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101010` ink, `#ff3b3b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101010` primary typography and `#ff3b3b` accents.
@@ -311,7 +311,7 @@ Scaffold `www-mdscollective-com` (`MDS Collective · China Marketing Agency for 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-mdscollective-com`)**: Orchestrate `<section.brand-hero>` (`Luxury Marketing targeting Chines...`, `141.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.77,0,.18,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`www-mdscollective-com`)**: Implement `native` progression up to `17018px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-mdscollective-com`)**: Implement `native` progression up to `17018px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-mdscollective-com`)**: Hero (0%) -> Luxury Marketing targeting... (5%) -> #shift (21%) -> Visit Qatar (37%) -> Recognized as a top agency... (53%) -> Why choose us? (69%) -> Meet our team (84%) -> #contact (89%).
 - **Navigation Drawer / Menu State (`www-mdscollective-com`)**: Replicate interactive menu toggle (`INDUSTRIES`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-mdscollective-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.brand-hero>` and `<section.hero>` with `cubic-bezier(.77,0,.18,1)` and `layoutId` active indicators.

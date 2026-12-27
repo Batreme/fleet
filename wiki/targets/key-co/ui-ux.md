@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: key-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -46,7 +46,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-geist-sans` | `"GeistSans","GeistSans Fallback"` | Typography / Scale Token |
+| `--font-geist-sans` | `"GeistSans", "GeistSans Fallback"` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-100` | `oklch(93.6% .032 17.717)` | Brand / Palette Token |
 | `--color-red-200` | `oklch(88.5% .062 18.334)` | Brand / Palette Token |

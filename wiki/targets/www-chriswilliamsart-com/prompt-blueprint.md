@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-chriswilliamsart-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-chriswilliamsart-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Chris Williams Art Gallery · Contemporary painting in London** (`https://www.chriswilliamsart.com/`). Chris Williams Art Gallery shows contemporary painting in Bethnal Green, East London. Explore the work of seven artists online or visit W...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=3.49)
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#282828`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -307,7 +307,7 @@ Scaffold `www-chriswilliamsart-com` (`Chris Williams Art Gallery · Contemporary
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-chriswilliamsart-com`)**: Orchestrate `<section.about-intro>` (`Chris Williams Art Gallery shows...`, `66.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-chriswilliamsart-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-chriswilliamsart-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-chriswilliamsart-com`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
 - **Hover Micro-Interaction (`www-chriswilliamsart-com` · `primary_cta`)**: Animate `transform` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-chriswilliamsart-com`)**: Scaffold internal routes `/work/wolfstein/before-the-squall` (detail, direct), `/about` (about, direct), `/work/wolfstein/heavy-weather` (detail, direct) sharing the global header/footer shell and design tokens.

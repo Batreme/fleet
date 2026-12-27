@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-jarnket-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-jarnket-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **JarnKet · Ketsadaphone Boutpanyda, web engineer in Vientiane** (`https://www.jarnket.com/`). Software engineer in Vientiane, Laos and WorldSkills ASEAN 2025 Web Technologies Expert, building fast, accessible React and Next.js inte...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2563eb`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2563eb` accents.
@@ -300,7 +300,7 @@ Scaffold `www-jarnket-com` (`JarnKet · Ketsadaphone Boutpanyda, web engineer in
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-jarnket-com`)**: Orchestrate `<section.relative>` (`JARN KET`, `151.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-jarnket-com`)**: Implement `native` progression up to `10631px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-jarnket-com`)**: Implement `native` progression up to `10631px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-jarnket-com`)**: JARN KET (0%) -> Section @ 9% (9%) -> TOOLKIT (26%) -> LAOSWAY (44%) -> VANGUARD AI (61%) -> PHAPAY HACKATHON 2024 (79%) -> HAVE SOMETHING TO BUILD? (96%) -> HAVE SOMETHING TO BUILD? (100%).
 - **Navigation Drawer / Menu State (`www-jarnket-com`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-jarnket-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.jk-flood>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.

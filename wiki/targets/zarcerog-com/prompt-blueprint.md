@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: zarcerog-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "zarcerog-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e8b3a9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Nicolás Zarcero — Box Office** (`https://zarcerog.com`). Two shows tonight: a portfolio in five acts, with an intermission; and a picture about a church that is running late. Nicolás Zarcero, en...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e8b3a9` canvas, `#000000` ink, `#241417` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e8b3a9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#241417` accents.
@@ -292,7 +292,7 @@ Scaffold `zarcerog-com` (`Nicolás Zarcero — Box Office`) with these exact str
 - **State & Hover Choreography**: Opacity and transform transitions on `<main.bx-root>` and `<main.bx-root:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`zarcerog-com`)**: Orchestrate `<main.bx-root>` (`Nicolás Zarcero: box office. Two...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`zarcerog-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`zarcerog-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`zarcerog-com`)**: Hero (0%).
 - **Hover Micro-Interaction (`zarcerog-com` · `primary_cta`)**: Animate `transform` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`zarcerog-com`)**: Scaffold internal routes `/works` (listing, MPA) sharing the global header/footer shell and design tokens.

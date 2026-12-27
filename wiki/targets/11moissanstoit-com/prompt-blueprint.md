@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: 11moissanstoit-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "11moissanstoit-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fee422` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **11 mois sans toi(t), le tour du monde de Josué & Philippe** (`https://11moissanstoit.com/`). Tour du monde autobiographique 2010-2011 de Josué & Philippe. 11 mois, des dizaines d'étapes, des milliers de tweets, de photos et de sou...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fee422` / `#151723`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fee422` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#151723` accents.
@@ -113,6 +113,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fee422` / `#1
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,1,1)`.
 
 ### Per-Element Transition & Choreography Rules
+- **Selector `.intro-mode .maplibregl-control-container`**: `transition: opacity .6s cubic-bezier(.4,0,.6,1)` extracted from `11moissanstoit-com` stylesheet.
 - **Selector `.maplibregl-marker`**: `transition: opacity .2s` extracted from `11moissanstoit-com` stylesheet.
 - **Selector `.maplibregl-cooperative-gesture-screen`**: `transition: opacity 1s 1s` extracted from `11moissanstoit-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.h-full>` and `<section.font-medium>`.
@@ -287,13 +288,14 @@ Scaffold `11moissanstoit-com` (`11 mois sans toi(t), le tour du monde de Josué 
 - `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
 - `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
+- **Selector `.intro-mode .maplibregl-control-container`**: `transition: opacity .6s cubic-bezier(.4,0,.6,1)` extracted from `11moissanstoit-com` stylesheet.
 - **Selector `.maplibregl-marker`**: `transition: opacity .2s` extracted from `11moissanstoit-com` stylesheet.
 - **Selector `.maplibregl-cooperative-gesture-screen`**: `transition: opacity 1s 1s` extracted from `11moissanstoit-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.h-full>` and `<section.font-medium>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`11moissanstoit-com`)**: Orchestrate `<section.font-condensed>` (`11 mois sans toi(t), le tour du m...`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`11moissanstoit-com`)**: Implement `native` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`11moissanstoit-com`)**: Implement `native` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`11moissanstoit-com`)**: Hero (0%).
 - **Hover & State Micro-Physics (`11moissanstoit-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.font-condensed>` and `<section.font-medium>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
 

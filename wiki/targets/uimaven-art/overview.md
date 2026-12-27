@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: uimaven-art"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://uimaven.art"
 final_url: "https://uimaven.art/"
 status: analyzed

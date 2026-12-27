@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ladolfinajumping-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ladolfinajumping-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **La Dolfina Jumping. World class genetics, breed in Argentina** (`https://ladolfinajumping.com/`). We are dedicated to create the finest show jumping horses through our cutting-edge breeding program in Argentina by sourcing and importin...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#162638` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#162638` accents.
@@ -181,7 +181,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 3. **Primary Showcase & Content Grid (<section.record__header> — `La Dolfina Balouna`)**:
    - Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `alpine-script.woff`), and grid rule `html.lenis { height:auto;scroll-behavior:initial }`.
 4. **Interactive Detail & Feature Matrix (<section.record__title> — `Premium studs`)**:
-   - Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `body { user-select:none;margin:0;padding:0 }`.
+   - Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `.scroll-container { height:100vh;overflow-y:scroll }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ladolfinajumping.com/`)**:
    - Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#dddddd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -286,7 +286,7 @@ Scaffold `ladolfinajumping-com` (`La Dolfina Jumping. World class genetics, bree
    - DOM & Selectors: Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `alpine-script.woff`), and grid rule `html.lenis { height:auto;scroll-behavior:initial }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.record__header> — La Dolfina Balouna)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `45vw` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.record__title> — `Premium studs`)**:
-   - DOM & Selectors: Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `body { user-select:none;margin:0;padding:0 }`.
+   - DOM & Selectors: Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `.scroll-container { height:100vh;overflow-y:scroll }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.record__title> — Premium studs)** uses `100px`, `99px`, `50px`, `100%` radii, `#162638` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ladolfinajumping.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#dddddd` structural dividers.
@@ -303,9 +303,9 @@ Scaffold `ladolfinajumping-com` (`La Dolfina Jumping. World class genetics, bree
 - **Extracted Stylesheet Rules (`ladolfinajumping-com`)**:
 - `html { height:auto;font-size:16px }`
 - `html.lenis { height:auto;scroll-behavior:initial }`
+- `.scroll-container { height:100vh;overflow-y:scroll }`
 - `body { user-select:none;margin:0;padding:0 }`
 - `section { overflow:hidden }`
-- `h2 span { display:block }`
 - **Per-Selector Transition Rules**:
 - **Selector `.o-btn`**: `transition: .35s` extracted from `ladolfinajumping-com` stylesheet.
 - **Selector `.o-btn:before`**: `transition: .35s` extracted from `ladolfinajumping-com` stylesheet.
@@ -314,7 +314,7 @@ Scaffold `ladolfinajumping-com` (`La Dolfina Jumping. World class genetics, bree
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`ladolfinajumping-com`)**: Orchestrate `<article.modal__wrapper>` (`DELIVERING ACCESS TO EXCEPTIONAL...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`ladolfinajumping-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`ladolfinajumping-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`ladolfinajumping-com`)**: DELIVERING ACCESS TO EXCEPT... (0%) -> AN EXCLUSIVE BRAND (8%) -> Adolfo Cambiaso (17%) -> Adolfo Cambiaso (25%) -> BREEDING (33%) -> 2026 (42%) -> STALLIONS (50%) -> #jumping-stud (58%).
 - **Hover & State Micro-Physics (`ladolfinajumping-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.modal__wrapper>` and `<section.record__header>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`ladolfinajumping-com`)**: Scaffold internal routes `/index-es.html` (other, MPA), `/index.html` (other, direct) sharing the global header/footer shell and design tokens.

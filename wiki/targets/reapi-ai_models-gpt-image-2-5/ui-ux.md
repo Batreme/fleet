@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: reapi-ai_models-gpt-image-2-5"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f1` / `#4a55cf`)
 - **Summary**: GPT Image 2.5 is OpenAI's image generation and editing model with precision edits, reference fidelity and two speed tiers. Pay per image...
-- **Total Clean CSS Variables Extracted**: `426` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `427` (curated live-grounded set below)
 
 ---
 
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `TASA Orbiter`
 - **Body Font Stack**: `TASA Orbiter`
 - **Monospace / Technical Font Stack**: `Space Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 30px`, `line-height: 37.5px`, `font-weight: 600`); CSS variables `--font-display-family: "Source Serif 4",Georgia,Times New Roman,serif`, `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 30px`, `line-height: 37.5px`, `font-weight: 600`); CSS variables `--font-display-family: "Source Serif 4", Georgia, Times New Roman, serif`, `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 64px`, `line-height: 65.28px`, `font-weight: 600`, `letter-spacing: -1.92px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.75rem`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--cpk-text-base: 1rem`
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono-family: "Space Mono",ui-monospace,Menlo,monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono-family: "Space Mono", ui-monospace, Menlo, monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ---
 

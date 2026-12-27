@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-norddeutscher-figuralchor-de"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-norddeutscher-figuralchor-de"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Norddeutscher Figuralchor Hannover — Kammerchor seit 1981** (`https://www.norddeutscher-figuralchor.de`). Norddeutscher Figuralchor Hannover — semiprofessioneller Kammerchor seit 1981 unter Jörg Straube. Konzerte, CD-Einspielungen und Mitsinge...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#191915` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#191915` accents.
@@ -73,8 +73,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",` | Typography / Scale Token |
-| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",` | Typography / Scale Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"` | Typography / Scale Token |
 | `--color-white` | `#ffffff` | Canvas / Surface Token |
 | `--font-weight-medium` | `500` | Typography / Scale Token |
 | `--font-weight-bold` | `700` | Typography / Scale Token |
@@ -103,7 +103,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 123.8px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--font-display: "Playfair Display", Georgia, serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 123.84px`, `line-height: 185.76px`, `font-weight: 400`); rule `h2` (`font-size: 8.6vw`, `letter-spacing: 0`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--font-body: "Syne", system-ui, sans-serif`; rule `body` (`font-size: 0`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`).
 
 ---
 
@@ -218,8 +218,8 @@ Declare and consume these exact custom properties extracted from `www-norddeutsc
 
 :root {
   /* Norddeutscher Figuralchor Hannover — Kammerchor seit 1981 (www-norddeutscher-figuralchor-de) — Live-Grounded CSS Variables */
-  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
   --color-white: #ffffff; /* Canvas / Surface Token (www-norddeutscher-figuralchor-de) */
   --font-weight-medium: 500; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
   --font-weight-bold: 700; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
@@ -266,7 +266,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 123.8px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--font-display: "Playfair Display", Georgia, serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 123.84px`, `line-height: 185.76px`, `font-weight: 400`); rule `h2` (`font-size: 8.6vw`, `letter-spacing: 0`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--font-body: "Syne", system-ui, sans-serif`; rule `body` (`font-size: 0`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-norddeutscher-figuralchor-de` (`Norddeutscher Figuralchor Hannover — Kammerchor seit 1981`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -308,7 +308,7 @@ Scaffold `www-norddeutscher-figuralchor-de` (`Norddeutscher Figuralchor Hannover
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-norddeutscher-figuralchor-de`)**: Orchestrate `<section.bg-white>` (`Norddeutscher Figuralchor — Kamme...`, `123.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-norddeutscher-figuralchor-de`)**: Implement `native+wheel` progression up to `4112px` across `7` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-norddeutscher-figuralchor-de`)**: Implement `native+wheel` progression up to `4112px` across `7` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-norddeutscher-figuralchor-de`)**: D e r M a ẞ s t a b (0%) -> Section @ 42% (42%) -> Section @ 70% (70%) -> Footer (93%) -> Footer (100%) -> Footer (100%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`www-norddeutscher-figuralchor-de`)**: Replicate interactive menu toggle (`Navigation öffnen`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-norddeutscher-figuralchor-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.bg-white>` and `<section.bg-white:nth(2)>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.

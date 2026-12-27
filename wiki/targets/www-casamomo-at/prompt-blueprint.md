@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-casamomo-at"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-casamomo-at"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Casa Momo • Boutique Apartments in Graz** (`https://www.casamomo.at/`). Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft an...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0e1201` canvas, `#fff0ca` ink, `#ffffff` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -309,7 +309,7 @@ Scaffold `www-casamomo-at` (`Casa Momo • Boutique Apartments in Graz`) with th
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-casamomo-at`)**: Orchestrate `<section.framer-1xtxml1>` (`Casa Momo – Designer Apartments i...`, `135.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.66,0,0,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-casamomo-at`)**: Implement `native` progression up to `19336px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-casamomo-at`)**: Implement `native` progression up to `19336px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-casamomo-at`)**: Hero (0%) -> Section @ 5% (5%) -> Boutique N°1 (18%) -> Garden N°1 (32%) -> Feel at Home. Beautifully. (46%) -> Feel at Home. Beautifully. (60%) -> Section @ 74% (74%) -> My Philosophy (78%).
 - **Hover & State Micro-Physics (`www-casamomo-at`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-1xtxml1>` and `<section.framer-chahzh>` with `cubic-bezier(0.66,0,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-casamomo-at`)**: Scaffold internal routes `/apartments/boutique-n1` (detail, direct), `/about` (about, direct), `/apartments/boutique-n2` (detail, direct) sharing the global header/footer shell and design tokens.

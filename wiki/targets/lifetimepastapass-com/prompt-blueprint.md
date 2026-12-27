@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lifetimepastapass-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lifetimepastapass-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LIFETIME PASTA PASS · BRADEN'S INFINITE TOUR OF ITALY** (`https://lifetimepastapass.com`). Braden is an Olive Garden Lifetime Pasta Pass holder. Now the internet votes on what he eats next. Live results, vote history, and the fu...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ffff00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#ffff00` accents.
@@ -314,7 +314,7 @@ Scaffold `lifetimepastapass-com` (`LIFETIME PASTA PASS · BRADEN'S INFINITE TOUR
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`lifetimepastapass-com`)**: Orchestrate `<section.poll-section>` (`Vote on what a LIFETIME PASTA PAS...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`lifetimepastapass-com`)**: Implement `native` progression up to `5316px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`lifetimepastapass-com`)**: Implement `native` progression up to `5316px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`lifetimepastapass-com`)**: THINGS ARE HEATING UP! (0%) -> THINGS ARE HEATING UP! (100%).
 - **Navigation Drawer / Menu State (`lifetimepastapass-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`lifetimepastapass-com` · `primary_cta`)**: Animate `transform, boxShadow` with `0s ease` (`whileHover` / `whileTap`).

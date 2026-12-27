@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: gracefashion-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "gracefashion-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **KI-Fotostudio für Mode: Bilder ohne Shooting · grace ai** (`https://gracefashion.ai`). KI-Modefotografie aus deinen eigenen Teilen: On-Model-Bilder, Kampagnen und Videos. Als Software oder als Service, rund 80 Prozent unter...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
@@ -305,7 +305,7 @@ Scaffold `gracefashion-ai` (`KI-Fotostudio für Mode: Bilder ohne Shooting · gr
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.page-surface>` and `<section.bg-black>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`gracefashion-ai`)**: Orchestrate `<section.page-surface>` (`KI-Fotostudio für Modemarken: Sof...`, `66.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`gracefashion-ai`)**: Implement `native` progression up to `13101px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`gracefashion-ai`)**: Implement `native` progression up to `13101px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`gracefashion-ai`)**: Hero (0%) -> Du entscheidest, was die We... (7%) -> Du entscheidest, was die We... (21%) -> Section @ 42% (42%) -> Jedes Detail sitzt. (56%) -> Dein Team erstellt die Bilder. (77%) -> Software: Dein Team erstell... (98%) -> Footer (100%).
 - **Hover & State Micro-Physics (`gracefashion-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.page-surface>` and `<section.bg-black>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`gracefashion-ai`)**: Scaffold internal routes `/blog` (listing, direct), `/service/e-commerce` (detail, direct), `/team` (about, direct) sharing the global header/footer shell and design tokens.

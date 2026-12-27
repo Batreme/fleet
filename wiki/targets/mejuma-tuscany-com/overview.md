@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: mejuma-tuscany-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://mejuma-tuscany.com/"
 final_url: "https://www.mejuma-tuscany.com/"
 status: analyzed

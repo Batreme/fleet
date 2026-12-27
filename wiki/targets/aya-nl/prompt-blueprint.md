@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aya-nl"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "aya-nl"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Danstheater AYA - eigenzinnige voorstellingen voor jong publiek** (`https://aya.nl`). AYA voorstellingen voor kinderen en jongeren spelen in theaters en op scholen. Met een spannende mix van dans, spel, zang en livemuziek u...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ff2f11` canvas, `#000000` ink, `#f1ead8` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ff2f11` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f1ead8` accents.
@@ -325,7 +325,7 @@ Scaffold `aya-nl` (`Danstheater AYA - eigenzinnige voorstellingen voor jong publ
 - **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`aya-nl`)**: Orchestrate `<section.framer-Z9U3S>` (`BRRROTHERS 6+`, `104.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.44,0,.56,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`aya-nl`)**: Implement `native` progression up to `8166px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`aya-nl`)**: Implement `native` progression up to `8166px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`aya-nl`)**: BRRROTHERS 6+ (0%) -> Section @ 12% (12%) -> EIGENZINNIG DANSTHEATER VOO... (23%) -> VOLG AYA (47%) -> BRUTAAL (58%) -> WE HOREN GRAAG VAN JE (82%) -> NIKS MISSEN? (94%) -> DANS MET ONS MEE (100%).
 - **Hover & State Micro-Physics (`aya-nl`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-Z9U3S>` and `<section.framer-NxIXs>` with `cubic-bezier(.44,0,.56,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`aya-nl`)**: Scaffold internal routes `/voorstelling/brrrothers-6` (detail, direct), `/contact` (about, direct), `/voorstelling/up-next-stilzitten-is-voor-stoelen-7` (detail, direct) sharing the global header/footer shell and design tokens.

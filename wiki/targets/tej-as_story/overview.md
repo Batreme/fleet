@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: tej-as_story"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://tej.as/story"
 final_url: "https://tej.as/story"
 status: analyzed

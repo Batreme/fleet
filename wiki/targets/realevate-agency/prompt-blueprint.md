@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: realevate-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "realevate-agency"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Realevate · Exceptional Real Estate Investments in Cyprus, Montenegro &...** (`https://realevate.agency/`). Realevate is a global real estate agency specializing in unique properties and exceptional developments in high-demand markets, offering...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1f2b5e` ink, `#000080` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1f2b5e` primary typography and `#000080` accents.
@@ -311,7 +311,7 @@ Scaffold `realevate-agency` (`Realevate · Exceptional Real Estate Investments i
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`realevate-agency`)**: Orchestrate `<main.is-ready>` (`Invest in Exceptional Real Estate...`, `45px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.7,.6,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`realevate-agency`)**: Implement `wheel` progression up to `900px` across `3` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`realevate-agency`)**: Implement `wheel` progression up to `900px` across `3` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`realevate-agency`)**: Invest in Exceptional Real... (0%) -> Hero (8%) -> Hero (17%).
 - **Hover & State Micro-Physics (`realevate-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.is-ready>` and `<main.rotate-phone-overlay>` with `cubic-bezier(.7,.6,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`realevate-agency`)**: Scaffold internal routes `/about` (about, SPA), `/contact` (about, direct), `/bythesea` (other, direct) sharing the global header/footer shell and design tokens.

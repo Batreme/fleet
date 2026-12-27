@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-baseline-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-baseline-agency"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Baseline · Brand identity systems, designed and built** (`https://www.baseline.agency/`). Brand identity studio in Cluj-Napoca led by Victor Deaconu. Positioning, identity, rules and guidelines in 3 to 4 weeks, for brands that...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
@@ -61,7 +61,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of live computed `body` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#000000` | `.border-black { border-color: #000000 }` |
@@ -236,7 +236,7 @@ Declare and consume these exact custom properties extracted from `www-baseline-a
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of live computed `body` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#000000` — grounded in `.border-black { border-color: #000000 }`
@@ -300,7 +300,7 @@ Scaffold `www-baseline-agency` (`Baseline · Brand identity systems, designed an
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-baseline-agency`)**: Orchestrate `<section.hero-drift>` (`You got here with your brand work...`, `46.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-baseline-agency`)**: Implement `native` progression up to `17185px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-baseline-agency`)**: Implement `native` progression up to `17185px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-baseline-agency`)**: You got here with your bran... (0%) -> Section @ 5% (5%) -> Section @ 16% (16%) -> Section @ 26% (26%) -> Section @ 31% (31%) -> #about (42%) -> We rebuild it as one system (52%) -> People get it before you ex... (57%).
 - **Hover & State Micro-Physics (`www-baseline-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero-drift>` and `<section.relative>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-baseline-agency`)**: Scaffold internal routes `/case-study/v21` (detail, direct), `/about` (about, direct), `/case-study/somnia` (detail, direct) sharing the global header/footer shell and design tokens.

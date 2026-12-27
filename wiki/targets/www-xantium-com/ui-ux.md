@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-xantium-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas, `#f5f5f2` ink, `#c9ff8b` accent)
 - **Summary**: Xantium
-- **Total Clean CSS Variables Extracted**: `43` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `44` (curated live-grounded set below)
 
 ---
 
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Space Mono`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`
-- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui,sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono","Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
+- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui, sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono", "Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -47,8 +47,9 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-inter` | `"Inter","Inter Fallback"` | Typography / Scale Token |
-| `--font-space-mono` | `"Space Mono","Space Mono Fallback"` | Typography / Scale Token |
+| `--font-inter` | `"Inter", "Inter Fallback"` | Typography / Scale Token |
+| `--font-space-mono` | `"Space Mono", "Space Mono Fallback"` | Typography / Scale Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
 | `--container-sm` | `24rem` | Layout / Spatial Grid Token |
@@ -62,7 +63,6 @@ http_status: 200
 | `--text-sm--line-height` | `calc(1.25/.875)` | Typography Ink Token |
 | `--text-base` | `1rem` | Typography Ink Token |
 | `--text-base--line-height` | `calc(1.5/1)` | Typography Ink Token |
-| `--text-xl` | `1.25rem` | Typography Ink Token |
 
 ---
 

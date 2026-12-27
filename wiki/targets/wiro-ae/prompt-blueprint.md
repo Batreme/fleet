@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: wiro-ae"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "wiro-ae"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Wiro · Operating System for All Agencies** (`https://wiro.ae/`). Projects, clients, invoices, social, ads, influencers and PR in one place. The operating system for marketing agencies and in-house marke...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#efacd4`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f0e4` primary typography and `#efacd4` accents.
@@ -74,8 +74,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-heading` | `var(--font-bricolage),"Bricolage Grotesque",sans-serif` | Typography Ink Token |
-| `--font-ui` | `var(--font-dmsans),"DM Sans",Arial,Helvetica,sans-serif` | Typography / Scale Token |
+| `--font-heading` | `var(--font-bricolage), "Bricolage Grotesque", sans-serif` | Typography Ink Token |
+| `--font-ui` | `var(--font-dmsans), "DM Sans", Arial, Helvetica, sans-serif` | Typography / Scale Token |
 | `--solar-stroke-width` | `2.5` | Layout / Spatial Grid Token |
 | `--wiro-ink` | `#10100f` | Typography Ink Token |
 | `--wiro-muted` | `rgba(16,16,15,.52)` | Color / Atmospheric Token |
@@ -221,8 +221,8 @@ Declare and consume these exact custom properties extracted from `wiro-ae` in yo
 
 :root {
   /* Wiro · Operating System for All Agencies (wiro-ae) — Live-Grounded CSS Variables */
-  --font-heading: var(--font-bricolage),"Bricolage Grotesque",sans-serif; /* Typography Ink Token (wiro-ae) */
-  --font-ui: var(--font-dmsans),"DM Sans",Arial,Helvetica,sans-serif; /* Typography / Scale Token (wiro-ae) */
+  --font-heading: var(--font-bricolage), "Bricolage Grotesque", sans-serif; /* Typography Ink Token (wiro-ae) */
+  --font-ui: var(--font-dmsans), "DM Sans", Arial, Helvetica, sans-serif; /* Typography / Scale Token (wiro-ae) */
   --solar-stroke-width: 2.5; /* Layout / Spatial Grid Token (wiro-ae) */
   --wiro-ink: #10100f; /* Typography Ink Token (wiro-ae) */
   --wiro-muted: rgba(16,16,15,.52); /* Color / Atmospheric Token (wiro-ae) */
@@ -312,7 +312,7 @@ Scaffold `wiro-ae` (`Wiro · Operating System for All Agencies`) with these exac
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`wiro-ae`)**: Orchestrate `<section.lp-hero>` (`Organize Your Chaos`, `62.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`wiro-ae`)**: Implement `native` progression up to `8894px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`wiro-ae`)**: Implement `native` progression up to `8894px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`wiro-ae`)**: Hero (0%) -> Section @ 13% (13%) -> Section @ 24% (24%) -> Organize Your Chaos (32%) -> One system for every page y... (53%) -> One system for every page y... (64%) -> Projects (74%) -> #waitlist (85%).
 - **Hover Micro-Interaction (`wiro-ae` · `primary_cta`)**: Animate `transform` with `0.16s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`wiro-ae`)**: Scaffold internal routes `/articles` (listing, direct), `/features/projects` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

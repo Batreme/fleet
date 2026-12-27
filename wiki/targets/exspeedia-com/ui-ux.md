@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: exspeedia-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -17,7 +17,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
 - **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#005aeb`)
 - **Summary**: The official IShowSpeed travel website powered by Expedia. Book trips inspired by Speed’s real travels, enter sweepstakes, and earn rewards.
-- **Total Clean CSS Variables Extracted**: `397` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `398` (curated live-grounded set below)
 
 ---
 
@@ -47,6 +47,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `"Centra No2", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--font-serif` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-100` | `oklch(93.6% .032 17.717)` | Brand / Palette Token |
@@ -62,7 +63,6 @@ http_status: 200
 | `--color-orange-50` | `oklch(98% .016 73.684)` | Brand / Palette Token |
 | `--color-orange-100` | `oklch(95.4% .038 75.164)` | Brand / Palette Token |
 | `--color-orange-200` | `oklch(90.1% .076 70.697)` | Brand / Palette Token |
-| `--color-orange-300` | `oklch(83.7% .128 66.29)` | Brand / Palette Token |
 
 ---
 

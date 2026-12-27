@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: productionportugal-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,12 +36,13 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ff0080` | `var(--base-bg)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#001eff` | `.typography-body-bold.wip { background-color: #001eff }` |
 | **Interactive Accent / Highlight** | `#ff0063` | `var(--_colours---brand)` in `:root` |
 | **Secondary / Muted Copy** | `#808080` | `.current-project-text-grey { color: grey }` (`#808080`) |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--_colours---color--grey--grey-100`)** | `#6b6d79` | `var(--_colours---color--grey--grey-100)` in `:root` |
 | **Variable Token (`--home__about__links-edge`)** | `#ff1972` | `var(--home__about__links-edge)` in `:root` |
+| **Variable Token (`--base-bg`)** | `#ff0080` | `var(--base-bg)` in `:root` |
 | **Variable Token (`--blob-1`)** | `#ff126f` | `var(--blob-1)` in `:root` |
 | **Variable Token (`--blob-2`)** | `#a3003f` | `var(--blob-2)` in `:root` |
 | **Variable Token (`--vignette`)** | `#590224` | `var(--vignette)` in `:root` |
@@ -78,6 +79,6 @@ http_status: 200
 3. **Primary Showcase & Content Grid (<section.home__about> — `Featured Work & Interactive Showca`)**:
    - Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.home__brands> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
+   - Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#001eff` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://productionportugal.com/`)**:
    - Landmark `<footer class="footer">` anchoring `Production Portugal: Your truste` footer links (`[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`), copy *"Volkswagen Abt E-Line"*, and `#3898ec` structural dividers.

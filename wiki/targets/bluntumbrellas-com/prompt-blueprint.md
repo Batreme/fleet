@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bluntumbrellas-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bluntumbrellas-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 
 - **Brand Essence & Persona**: **BLUNT Umbrellas · Built to Resist Every Weather** (`https://bluntumbrellas.com`). Discover Blunt Umbrellas: premium stormproof umbrellas designed to withstand extreme weather. Innovative design, superior durability, and...
 - **Final Redirected URL**: [https://bluntumbrellas.eu/](https://bluntumbrellas.eu/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -303,7 +303,7 @@ Scaffold `bluntumbrellas-com` (`BLUNT Umbrellas · Built to Resist Every Weather
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`bluntumbrellas-com`)**: Orchestrate `<section.shopify-section>` (`BLUNT Umbrellas EU`, `28.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`bluntumbrellas-com`)**: Implement `native` progression up to `11748px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`bluntumbrellas-com`)**: Implement `native` progression up to `11748px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`bluntumbrellas-com`)**: BLUNT Umbrellas EU (0%) -> BLUNT Umbrellas EU (8%) -> BLUNT Umbrellas EU (24%) -> BLUNT Umbrellas EU (39%) -> BLUNT Umbrellas EU (63%) -> BLUNT Umbrellas EU (79%) -> BLUNT Umbrellas EU (94%) -> BLUNT Umbrellas EU (100%).
 - **Hover Micro-Interaction (`bluntumbrellas-com` · `primary_cta`)**: Animate `color, borderColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`bluntumbrellas-com`)**: Scaffold internal routes `/pages/all-collections` (detail, direct), `/collections/limited-editions` (detail, direct), `/collections/uv-umbrellas` (detail, direct) sharing the global header/footer shell and design tokens.

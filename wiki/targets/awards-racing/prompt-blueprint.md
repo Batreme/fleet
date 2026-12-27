@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: awards-racing"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "awards-racing"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#5
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Awards Racing** (`https://awards.racing`). Customize your car and race through parody award shows and galleries in Awards Racing (also known as Versus Racing and Versus: Design Gra...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#587332`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#2c2c2c` primary typography and `#587332` accents.
@@ -75,7 +75,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#5
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-primary` | `"Druk Wide Cy TT",sans-serif` | Brand / Palette Token |
+| `--font-primary` | `"Druk Wide Cy TT", sans-serif` | Brand / Palette Token |
 | `--base-font-size` | `16px` | Typography / Scale Token |
 | `--color-theme` | `#f00000` | Brand / Palette Token |
 | `--color-theme-dark` | `#c00000` | Canvas / Surface Token |
@@ -214,7 +214,7 @@ Declare and consume these exact custom properties extracted from `awards-racing`
 
 :root {
   /* Awards Racing (awards-racing) — Live-Grounded CSS Variables */
-  --font-primary: "Druk Wide Cy TT",sans-serif; /* Brand / Palette Token (awards-racing) */
+  --font-primary: "Druk Wide Cy TT", sans-serif; /* Brand / Palette Token (awards-racing) */
   --base-font-size: 16px; /* Typography / Scale Token (awards-racing) */
   --color-theme: #f00000; /* Brand / Palette Token (awards-racing) */
   --color-theme-dark: #c00000; /* Canvas / Surface Token (awards-racing) */
@@ -303,7 +303,7 @@ Scaffold `awards-racing` (`Awards Racing`) with these exact structural regions, 
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`awards-racing`)**: Orchestrate `<div.desktop>` (`AWARDS RACING`, `138.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.33,1,.68,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`awards-racing`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`awards-racing`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`awards-racing`)**: AWARDS RACING (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
 - **Hover & State Micro-Physics (`awards-racing`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.desktop>` and `<div.landscape>` with `cubic-bezier(.33,1,.68,1)` and `layoutId` active indicators.
 

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: rialto-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "rialto-com-au"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Rialto · The icon of Melbourne's skyline** (`https://rialto.com.au/`). With the prestige of Melbourne's Collins Street address. Rialto hosts world-class amenity, dining and retail, offering unique experiences.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas, `#ffffff` ink, `#004bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -313,7 +313,7 @@ Scaffold `rialto-com-au` (`Rialto · The icon of Melbourne's skyline`) with thes
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`rialto-com-au`)**: Orchestrate `<section.module>` (`CELEBRATING 40 YEARS`, `200.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.165,.84,.44,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`rialto-com-au`)**: Implement `native` progression up to `13080px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`rialto-com-au`)**: Implement `native` progression up to `13080px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`rialto-com-au`)**: CELEBRATING 40 YEARS (0%) -> 40 YEARS OF RIALTO (14%) -> HEALTH AND WELLBEING AMENITIES (28%) -> DINING AT RIALTO (42%) -> Section @ 63% (63%) -> Section @ 84% (84%) -> Footer (98%) -> Footer (100%).
 - **Hover & State Micro-Physics (`rialto-com-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.module>` and `<section.module--hero>` with `cubic-bezier(.165,.84,.44,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`rialto-com-au`)**: Scaffold internal routes `/whats-on/rialto-run-up/` (detail, direct), `/about/` (about, direct), `/whats-on/daffodil-day-at-rialto/` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: articles-gamcare-org-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "articles-gamcare-org-uk"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff8ef` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Gamification of Everything · GamCare** (`https://articles.gamcare.org.uk/`). Gambling-like mechanics are becoming part of everyday digital life. Explore how gamification can shape behaviour and why prevention needs...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fff8ef` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff8ef` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -69,14 +69,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff8ef` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-family--body` | `Outfit,Arial,sans-serif` | Typography / Scale Token |
+| `--font-family--body` | `Outfit, Arial, sans-serif` | Typography / Scale Token |
 | `--_theme---text--primary` | `var(--neutral--black)` | Typography Ink Token |
 | `--_typography---body--body-font-size` | `1rem` | Typography / Scale Token |
 | `--_typography---body--body-line-height` | `var(--font-height--xlarge)` | Typography / Scale Token |
 | `--_typography---body--body-font-weight` | `var(--font-weight--normal)` | Typography / Scale Token |
 | `--_typography---body--body-letter-spacing` | `var(--letter-spacing--default)` | Typography / Scale Token |
 | `--_layout---spacing--none` | `0rem` | Layout / Spatial Grid Token |
-| `--font-family--heading` | `Outfit,Arial,sans-serif` | Typography Ink Token |
+| `--font-family--heading` | `Outfit, Arial, sans-serif` | Typography Ink Token |
 | `--_typography---h1--h1-font-size` | `5rem` | Typography / Scale Token |
 | `--_typography---h1--h1-line-height` | `var(--font-height--small)` | Typography / Scale Token |
 | `--_typography---h1--h1-font-weight` | `var(--font-weight--bold)` | Typography / Scale Token |
@@ -98,7 +98,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff8ef` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--_typography---h1--h1-font-size: 5rem`, `--_typography---h1--h1-line-height: var(--font-height--small)`, `--_typography---h1--h1-font-weight: var(--font-weight--bold)`; rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--_typography---h2--h2-font-size: 3.75rem`, `--_typography---h2--h2-line-height: var(--font-height--medium)`, `--_typography---h2--h2-font-weight: var(--font-weight--bold)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: Outfit,Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: Outfit, Arial, sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: -.1rem`, `--_typography---h2--h2-letter-spacing: -.1125rem`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -209,14 +209,14 @@ Declare and consume these exact custom properties extracted from `articles-gamca
 
 :root {
   /* The Gamification of Everything · GamCare (articles-gamcare-org-uk) — Live-Grounded CSS Variables */
-  --font-family--body: Outfit,Arial,sans-serif; /* Typography / Scale Token (articles-gamcare-org-uk) */
+  --font-family--body: Outfit, Arial, sans-serif; /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_theme---text--primary: var(--neutral--black); /* Typography Ink Token (articles-gamcare-org-uk) */
   --_typography---body--body-font-size: 1rem; /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_typography---body--body-line-height: var(--font-height--xlarge); /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_typography---body--body-font-weight: var(--font-weight--normal); /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_typography---body--body-letter-spacing: var(--letter-spacing--default); /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_layout---spacing--none: 0rem; /* Layout / Spatial Grid Token (articles-gamcare-org-uk) */
-  --font-family--heading: Outfit,Arial,sans-serif; /* Typography Ink Token (articles-gamcare-org-uk) */
+  --font-family--heading: Outfit, Arial, sans-serif; /* Typography Ink Token (articles-gamcare-org-uk) */
   --_typography---h1--h1-font-size: 5rem; /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_typography---h1--h1-line-height: var(--font-height--small); /* Typography / Scale Token (articles-gamcare-org-uk) */
   --_typography---h1--h1-font-weight: var(--font-weight--bold); /* Typography / Scale Token (articles-gamcare-org-uk) */
@@ -252,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Inconsolata`
 - **H1 Display Rule**: live computed `h1` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--_typography---h1--h1-font-size: 5rem`, `--_typography---h1--h1-line-height: var(--font-height--small)`, `--_typography---h1--h1-font-weight: var(--font-weight--bold)`; rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--_typography---h2--h2-font-size: 3.75rem`, `--_typography---h2--h2-line-height: var(--font-height--medium)`, `--_typography---h2--h2-font-weight: var(--font-weight--bold)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: Outfit,Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: Outfit, Arial, sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: -.1rem`, `--_typography---h2--h2-letter-spacing: -.1125rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -295,7 +295,7 @@ Scaffold `articles-gamcare-org-uk` (`The Gamification of Everything · GamCare`)
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`articles-gamcare-org-uk`)**: Orchestrate `<section.section>` (`The gamification of everything`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.165,.84,.44,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`articles-gamcare-org-uk`)**: Implement `native` progression up to `24130px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`articles-gamcare-org-uk`)**: Implement `native` progression up to `24130px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`articles-gamcare-org-uk`)**: The gamification of everything (0%) -> #familiar-patterns (4%) -> The signal (15%) -> The concern is not The conc... (26%) -> Section @ 37% (37%) -> Section @ 48% (48%) -> Gambling harm is changing s... (59%) -> If we look only at products... (62%).
 - **Hover Micro-Interaction (`articles-gamcare-org-uk` · `primary_cta`)**: Animate `opacity` with `0.4s cubic-bezier(0.165, 0.84, 0.44, 1)` (`whileHover` / `whileTap`).
 

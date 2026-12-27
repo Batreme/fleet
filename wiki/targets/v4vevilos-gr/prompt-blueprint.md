@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: v4vevilos-gr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "v4vevilos-gr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050507` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Βέβηλος • Once dead twice alive** (`https://v4vevilos.gr`). Επίσημο hub του Βέβηλου • μουσική, live, δισκογραφία & σύνδεσμοι σε ένα σημείο.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#050507` / `#ff6a00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#050507` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff6a00` accents.
@@ -142,7 +142,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050507` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.support-banner>) — Η επόμενη σελίδα γράφ   | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.reveal>     ) | https://v4vevilos.gr                 │
+│ [ FOOTER (<footer.topbar>     ) | https://v4vevilos.gr                 │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -162,7 +162,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050507` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.support-banner>) — 1-Col (Η επόμενη σελίδα γ) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.reveal>     ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.topbar>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -175,8 +175,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050507` / `#
    - Landmark `<section class="gig-banner hero-gig">` rendering section `Βέβηλος Β έ β η λ ο ς` with copy *"Ιδρυτικό μέλος των Βαβυλώνα και Omerta. Rap και hip-hop με βάθος,"*, asset references (`advent-pro-100-700-greek.woff2`, `advent-pro-100-700-latin.woff2`, `logo-224.png`, `nekri-zoni-poster-640.webp (Αφίσα: Βέβηλος, Νεκρή Ζώνη V, Secret...)`), and grid rule `img { max-width:100%;display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.support-banner> — `Νεκρή Ζώνη V`)**:
    - Landmark `<section class="support-banner col-12">` framing `Νεκρή Ζώνη V` and `Η επόμενη σελίδα γράφεται και από σένα.` (*"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.. Αυτή τη φορά, θα σε "*) with `#050506` surface cards, `#ff6a00` accents, and `preloader.pl-quick { --pl-beat: .45s }`.
-5. **Colophon & Global Directory Footer (<footer.reveal> — `https://v4vevilos.gr`)**:
-   - Landmark `<footer class="reveal">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.topbar> — `https://v4vevilos.gr`)**:
+   - Landmark `<footer class="topbar">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Βέβηλος Βέβηλος` · sticky/fixed elements: `4`
 - **Step 02** (`y=1500px`, `39%`): Active landmark `Η επόμενη σελίδα γράφεται και από σένα.` · sticky/fixed elements: `4`
@@ -267,9 +267,9 @@ Scaffold `v4vevilos-gr` (`Βέβηλος • Once dead twice alive`) with these 
 4. **Interactive Detail & Feature Matrix (<section.support-banner> — `Νεκρή Ζώνη V`)**:
    - DOM & Selectors: Landmark `<section class="support-banner col-12">` framing `Νεκρή Ζώνη V` and `Η επόμενη σελίδα γράφεται και από σένα.` (*"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.. Αυτή τη φορά, θα σε "*) with `#050506` surface cards, `#ff6a00` accents, and `preloader.pl-quick { --pl-beat: .45s }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.support-banner> — Νεκρή Ζώνη V)** uses `999px`, `12px`, `50%`, `18px` radii, `#ff6a00` highlights, and assets (advent-pro-100-700-greek.woff2, advent-pro-100-700-latin.woff2, logo-224.png).
-5. **Colophon & Global Directory Footer (<footer.reveal> — `https://v4vevilos.gr`)**:
-   - DOM & Selectors: Landmark `<footer class="reveal">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.
-   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.reveal> — https://v4vevilos.gr)** aligns to `1192px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `24px` lateral canvas padding with `20px` grid gap and attributes (data-state="off", data-engine="assets/sound-engine.m...", data-zap="Βέβηλος·Vevilos·V4").
+5. **Colophon & Global Directory Footer (<footer.topbar> — `https://v4vevilos.gr`)**:
+   - DOM & Selectors: Landmark `<footer class="topbar">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.topbar> — https://v4vevilos.gr)** aligns to `1192px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `24px` lateral canvas padding with `20px` grid gap and attributes (data-state="off", data-engine="assets/sound-engine.m...", data-zap="Βέβηλος·Vevilos·V4").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Rap • Hip-hop • Αθήνα"*
@@ -293,7 +293,7 @@ Scaffold `v4vevilos-gr` (`Βέβηλος • Once dead twice alive`) with these 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`v4vevilos-gr`)**: Orchestrate `<section.hero>` (`Βέβηλος Βέβηλος`, `168.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.76,0,.24,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`v4vevilos-gr`)**: Implement `wheel` progression up to `4771px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`v4vevilos-gr`)**: Implement `wheel` progression up to `4771px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`v4vevilos-gr`)**: Βέβηλος Βέβηλος (0%) -> Η επόμενη σελίδα γράφεται κ... (39%) -> Live Timeline (56%) -> Συχνές ερωτήσεις (72%).
 - **Hover & State Micro-Physics (`v4vevilos-gr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.gig-banner>` with `cubic-bezier(.76,0,.24,1)` and `layoutId` active indicators.
 

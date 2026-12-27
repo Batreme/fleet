@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: davidcata-com_en-musica"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "davidcata-com_en-musica"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#f2eee7` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Music — “Queridos todos:” and “Origen”, by David Catá** (`https://davidcata.com/en/musica/`). The music of David Catá: his new album “Queridos todos:” (20 November 2026), pre-order signed and dedicated, and the instrumental album “...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#f2eee7` / `#18110b`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f2eee7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#18110b` accents.
@@ -300,7 +300,7 @@ Scaffold `davidcata-com_en-musica` (`Music — “Queridos todos:” and “Orig
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`davidcata-com_en-musica`)**: Orchestrate `<section.h-hero>` (`Queridos todos:`, `168.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`davidcata-com_en-musica`)**: Implement `native` progression up to `15937px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`davidcata-com_en-musica`)**: Implement `native` progression up to `15937px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`davidcata-com_en-musica`)**: Queridos todos: (0%) -> His theme in “Arriba Tutto” (6%) -> #escuchar (23%) -> Section @ 40% (40%) -> Queridos todos: (57%) -> Origen (73%) -> Let’s talk (90%) -> Hear about concerts and new... (96%).
 - **Hover & State Micro-Physics (`davidcata-com_en-musica`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.h-hero>` and `<section.overflow-clip>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`davidcata-com_en-musica`)**: Scaffold internal routes `/en/musica/arriba-tutto/` (detail, MPA), `/en/musica/conciertos/` (detail, direct), `/en/musica/cine/` (detail, direct) sharing the global header/footer shell and design tokens.

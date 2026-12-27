@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: mindofakira-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "http://mindofakira.com"
 final_url: "https://mindofakira.com/"
 status: analyzed

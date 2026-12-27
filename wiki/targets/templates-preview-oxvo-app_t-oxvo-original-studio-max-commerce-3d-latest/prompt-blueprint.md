@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **SOLARA HALO S1 · Sound with presence.** (`https://templates-preview.oxvo.app/t/oxvo-original-studio-max-commerce-3d/latest/#/`). Explore SOLARA HALO S1: a portable spatial speaker with a tactile acoustic shell. Choose a finish and try the local reservation preview.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=2.33)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0b0c0f` canvas, `#f9f6ef` ink, `#b29af3` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -298,7 +298,7 @@ Scaffold `templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-late
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.immersive-hero>` and `<section.content-band>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: Orchestrate `<section.immersive-hero>` (`SOUND THAT HOLDS THE ROOM.`, `69.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: Implement `native` progression up to `8834px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: Implement `native` progression up to `8834px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest`)**: #top (0%) -> HALO S1. CARRIED SOUND. (32%) -> The shell, controls, and se... (43%) -> Three finishes. One acousti... (54%) -> Made to belong. Built to move. (75%) -> Construction (86%) -> READY TO CARRY SOUND? (96%) -> Footer (100%).
 - **Hover Micro-Interaction (`templates-preview-oxvo-app_t-oxvo-original-studio-max-commerce-3d-latest` · `primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.22s, 0.18s, 0.18s, 0.22s cubic-bezier(0.22, 1, 0.36, 1), ease, ease, ease` (`whileHover` / `whileTap`).
 

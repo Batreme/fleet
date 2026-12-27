@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: m3-pg-de"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "m3-pg-de"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **M3 Planungsgruppe** (`https://m3-pg.de`). Nachhaltigkeit. Ästhetik. Wirtschaftlichkeit.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#6b6b6b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#6b6b6b` accents.
@@ -303,7 +303,7 @@ Scaffold `m3-pg-de` (`M3 Planungsgruppe`) with these exact structural regions, e
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.wp-singular>` and `<section.page-template>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`m3-pg-de`)**: Orchestrate `<section.wp-singular>` (`M3 Planungsgruppe`, `155.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`m3-pg-de`)**: Implement `native` progression up to `4731px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`m3-pg-de`)**: Implement `native` progression up to `4731px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`m3-pg-de`)**: #intro (0%) -> Planung, die Bestand hat. (22%) -> #logo-middle (44%) -> Labwerk (67%) -> WIR DENKEN BAUPROJEKTE ALS... (89%) -> M3 Planungsgruppe (100%).
 - **Hover & State Micro-Physics (`m3-pg-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.wp-singular>` and `<section.page-template>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`m3-pg-de`)**: Scaffold internal routes `/blog/` (listing, MPA), `/project/labwerk/` (detail, direct), `/project/hanghaus/` (detail, direct) sharing the global header/footer shell and design tokens.

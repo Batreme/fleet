@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: traced-life"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 400`); rule `).h1` (`font-size: 2.5rem`, `line-height: 100%`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 28px`, `line-height: 30.8px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: 1.5rem`, `line-height: 110%`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--oke-bodyText-fontWeight: 400`; rule `p` (`font-size: 1rem`, `line-height: 120%`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--oke-text-small: 12px`, `--font-mono: "Saans Semi Mono",monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--oke-text-small: 12px`, `--font-mono: "Saans Semi Mono", monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ---
 

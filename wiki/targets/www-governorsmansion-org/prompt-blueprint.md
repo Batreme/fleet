@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-governorsmansion-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-governorsmansion-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#002b59` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Louisiana's House · Louisiana Governor's Mansion** (`https://www.governorsmansion.org/`). Step inside the Louisiana Governor’s Mansion and discover a rich blend of history, culture, and civic pride. Take a virtual tour, explore...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#002b59` canvas, `#ffffff` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#002b59` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0082f3` accents.
@@ -301,7 +301,7 @@ Scaffold `www-governorsmansion-org` (`Louisiana's House · Louisiana Governor's 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-governorsmansion-org`)**: Orchestrate `<section.u-section>` (`LOUISIANA GOVERNOR'S MANSION`, `86.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.49,.78,.46,1.34)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-governorsmansion-org`)**: Implement `native` progression up to `8320px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-governorsmansion-org`)**: Implement `native` progression up to `8320px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-governorsmansion-org`)**: LOUISIANA GOVERNOR'S MANSION (0%) -> The Legacy of the Governor'... (11%) -> Meet Our Governor (23%) -> Meet Our First Family (46%) -> Section @ 57% (57%) -> Section @ 80% (80%) -> Sign the Guest Book (92%) -> Footer (100%).
 - **Hover & State Micro-Physics (`www-governorsmansion-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.u-section>` and `<section.u-width-full>` with `cubic-bezier(.49,.78,.46,1.34)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-governorsmansion-org`)**: Scaffold internal routes `/tour/foyer` (detail, direct), `/contact` (about, direct), `/tour` (other, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: 1stdecember-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "1stdecember-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **First December Films · Ad Film Production House in India** (`https://1stdecember.com`). Mumbai advertising film production house with 150+ international awards. TVCs, brand films and digital campaigns for brands across India...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#efece7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -70,14 +70,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--brand--white-light` | `#efece7` | Canvas / Surface Token |
-| `--font-family--body` | `"Pp neue montreal Medium",Arial,sans-serif` | Typography / Scale Token |
+| `--font-family--body` | `"Pp neue montreal Medium", Arial, sans-serif` | Typography / Scale Token |
 | `--_theme---text--primary` | `var(--brand--black-dark)` | Typography Ink Token |
 | `--_typography---body--body-font-size` | `1rem` | Typography / Scale Token |
 | `--_typography---body--body-line-height` | `var(--font-height--xlarge)` | Typography / Scale Token |
 | `--_typography---body--body-font-weight` | `var(--font-weight--normal)` | Typography / Scale Token |
 | `--_typography---body--body-letter-spacing` | `var(--letter-spacing--default)` | Typography / Scale Token |
 | `--_layout---spacing--none` | `0rem` | Layout / Spatial Grid Token |
-| `--font-family--heading` | `"Tartuffo Trial Regular",Arial,sans-serif` | Typography Ink Token |
+| `--font-family--heading` | `"Tartuffo Trial Regular", Arial, sans-serif` | Typography Ink Token |
 | `--_typography---h1--h1-font-size` | `7.5rem` | Typography / Scale Token |
 | `--_typography---h1--h1-line-height` | `var(--font-height--tiny)` | Typography / Scale Token |
 | `--_typography---h1--h1-font-weight` | `var(--font-weight--normal)` | Typography / Scale Token |
@@ -98,7 +98,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#efece7` / `#0
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 120px`, `line-height: 120px`, `font-weight: 400`, `letter-spacing: -2.4px`); CSS variables `--_typography---h1--h1-font-size: 7.5rem`, `--_typography---h1--h1-line-height: var(--font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--normal)`; rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 299.52px`, `line-height: 254.592px`, `font-weight: 400`, `letter-spacing: -5.9904px`); CSS variables `--_typography---h2--h2-font-size: 5rem`, `--_typography---h2--h2-line-height: var(--font-height--tiny)`, `--_typography---h2--h2-font-weight: var(--font-weight--normal)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium",Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium", Arial, sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--letter-spacing--tighter)`, `--_typography---h2--h2-letter-spacing: var(--letter-spacing--tighter)`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -216,14 +216,14 @@ Declare and consume these exact custom properties extracted from `1stdecember-co
 :root {
   /* First December Films · Ad Film Production House in India (1stdecember-com) — Live-Grounded CSS Variables */
   --brand--white-light: #efece7; /* Canvas / Surface Token (1stdecember-com) */
-  --font-family--body: "Pp neue montreal Medium",Arial,sans-serif; /* Typography / Scale Token (1stdecember-com) */
+  --font-family--body: "Pp neue montreal Medium", Arial, sans-serif; /* Typography / Scale Token (1stdecember-com) */
   --_theme---text--primary: var(--brand--black-dark); /* Typography Ink Token (1stdecember-com) */
   --_typography---body--body-font-size: 1rem; /* Typography / Scale Token (1stdecember-com) */
   --_typography---body--body-line-height: var(--font-height--xlarge); /* Typography / Scale Token (1stdecember-com) */
   --_typography---body--body-font-weight: var(--font-weight--normal); /* Typography / Scale Token (1stdecember-com) */
   --_typography---body--body-letter-spacing: var(--letter-spacing--default); /* Typography / Scale Token (1stdecember-com) */
   --_layout---spacing--none: 0rem; /* Layout / Spatial Grid Token (1stdecember-com) */
-  --font-family--heading: "Tartuffo Trial Regular",Arial,sans-serif; /* Typography Ink Token (1stdecember-com) */
+  --font-family--heading: "Tartuffo Trial Regular", Arial, sans-serif; /* Typography Ink Token (1stdecember-com) */
   --_typography---h1--h1-font-size: 7.5rem; /* Typography / Scale Token (1stdecember-com) */
   --_typography---h1--h1-line-height: var(--font-height--tiny); /* Typography / Scale Token (1stdecember-com) */
   --_typography---h1--h1-font-weight: var(--font-weight--normal); /* Typography / Scale Token (1stdecember-com) */
@@ -258,7 +258,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `DM Mono Medium`
 - **H1 Display Rule**: live computed `h1` (`font-size: 120px`, `line-height: 120px`, `font-weight: 400`, `letter-spacing: -2.4px`); CSS variables `--_typography---h1--h1-font-size: 7.5rem`, `--_typography---h1--h1-line-height: var(--font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--normal)`; rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 299.52px`, `line-height: 254.592px`, `font-weight: 400`, `letter-spacing: -5.9904px`); CSS variables `--_typography---h2--h2-font-size: 5rem`, `--_typography---h2--h2-line-height: var(--font-height--tiny)`, `--_typography---h2--h2-font-weight: var(--font-weight--normal)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium",Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: "Pp neue montreal Medium", Arial, sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--letter-spacing--tighter)`, `--_typography---h2--h2-letter-spacing: var(--letter-spacing--tighter)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -301,7 +301,7 @@ Scaffold `1stdecember-com` (`First December Films · Ad Film Production House in
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`1stdecember-com`)**: Orchestrate `<section.section_about>` (`1st December Films`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(1,0,0,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`1stdecember-com`)**: Implement `native` progression up to `19767px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`1stdecember-com`)**: Implement `native` progression up to `19767px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`1stdecember-com`)**: 1st December Films (0%) -> INDIA'S MOST AWARDED AD FIL... (5%) -> #Work (18%) -> #Work (32%) -> INDIA'S MOST AWARDED DIRECT... (45%) -> IGP: Amazing Gifts, Samay P... (59%) -> Manu (72%) -> Manu (76%).
 - **Hover & State Micro-Physics (`1stdecember-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section_about>` and `<section.section_work>` with `cubic-bezier(1,0,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`1stdecember-com`)**: Scaffold internal routes `/work` (listing, direct), `/work/malaysia-airlines` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

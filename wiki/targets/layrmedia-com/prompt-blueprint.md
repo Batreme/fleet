@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: layrmedia-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "layrmedia-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#f8f7f6` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LAYR Media · Creative Photography & Videography Studio** (`https://layrmedia.com/`). A Toronto-based photography and video production studio creating high-quality commercial, brand, corporate and social content from concep...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#f8f7f6` / `#171717`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f7f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#171717` accents.
@@ -61,7 +61,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#f8f7f6` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#f8f7f6` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ecebea` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ecebea` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#171717` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#171717` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#171717` | live computed `hr` `border-color` (`computed_styles.json`) |
@@ -227,7 +227,7 @@ Declare and consume these exact custom properties extracted from `layrmedia-com`
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f8f7f6` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ecebea` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ecebea` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#171717` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#171717` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#171717` — grounded in live computed `hr` `border-color` (`computed_styles.json`)
@@ -295,7 +295,7 @@ Scaffold `layrmedia-com` (`LAYR Media · Creative Photography & Videography Stud
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`layrmedia-com`)**: Orchestrate `<section.relative>` (`LAYR. MEDIA`, `172.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`layrmedia-com`)**: Implement `native` progression up to `11113px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`layrmedia-com`)**: Implement `native` progression up to `11113px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`layrmedia-com`)**: LAYR. MEDIA (0%).
 - **Hover & State Micro-Physics (`layrmedia-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.h-fit>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 

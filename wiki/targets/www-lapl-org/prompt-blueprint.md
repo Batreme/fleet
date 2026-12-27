@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-lapl-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-lapl-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Homepage · Los Angeles Public Library** (`https://www.lapl.org/`). The Library will be closed on Thursday, November 26 & Friday, November 27, 2026, in observance of Thanksgiving.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#eb4646` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#eb4646` accents.
@@ -321,7 +321,7 @@ Scaffold `www-lapl-org` (`Homepage · Los Angeles Public Library`) with these ex
 - `.text-align-center { text-align:center; }`
 - `.align-left { float:left; }`
 - `.align-center { display:block;margin-right:auto;margin-left:auto; }`
-- `.nowrap { white-space:nowrap; }`
+- `.container-inline .details-wrapper { display:block; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.e-button`**: `transition: all .25s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
 - **Selector `.e-button__text`**: `transition: background-size .35s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
@@ -330,7 +330,7 @@ Scaffold `www-lapl-org` (`Homepage · Los Angeles Public Library`) with these ex
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.p-homepage>` and `<section.p-homepage__actions>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-lapl-org`)**: Orchestrate `<article.p-homepage>` (`WELCOME TO THE Los Angeles Public...`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.45,0,0.55,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-lapl-org`)**: Implement `native` progression up to `7437px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-lapl-org`)**: Implement `native` progression up to `7437px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-lapl-org`)**: WELCOME TO THE Los Angeles... (0%) -> What can we help you find? (13%) -> #NotYourPrincess: Voices of... (26%) -> Central Library is 100 (39%) -> Events (65%) -> Events for Seniors (78%) -> Points of Pride (91%) -> Points of Pride (100%).
 - **Hover Micro-Interaction (`www-lapl-org` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.25s, 0.25s cubic-bezier(0.45, 0, 0.55, 1), cubic-bezier(0.45, 0, 0.55, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-lapl-org`)**: Scaffold internal routes `/library-card/borrowing-policies-and-information` (detail, direct), `/es/homepage` (detail, direct), `/fil/homepage` (detail, direct) sharing the global header/footer shell and design tokens.

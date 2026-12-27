@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: powa-snp-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "powa-snp-agency"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f6f4f2` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Donate to POWA & Stand for Women's Equality · Help End Gender-Based Viol...** (`https://powa.snp.agency/`). Join POWA's campaign to stand against gender-based violence. Donate and create a symbol for women's equality. Together, we can make a dif...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f6f4f2` canvas, `#242424` ink, `#a133ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f6f4f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#242424` primary typography and `#a133ff` accents.
@@ -297,7 +297,7 @@ Scaffold `powa-snp-agency` (`Donate to POWA & Stand for Women's Equality · Help
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`powa-snp-agency`)**: Orchestrate `<section.Land_root__Wp6AW>` (`CREATE + DONATE`, `131.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.55,0.085,0.68,0.53)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`powa-snp-agency`)**: Implement `native` progression up to `8138px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`powa-snp-agency`)**: Implement `native` progression up to `8138px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`powa-snp-agency`)**: CREATE + DONATE (0%) -> TOGETHER WE CAN MAKE A DIFF... (12%) -> TOGETHER WE CAN MAKE A DIFF... (23%) -> TOGETHER WE CAN MAKE A DIFF... (25%) -> TOGETHER WE CAN MAKE A DIFF... (25%) -> TOGETHER WE CAN MAKE A DIFF... (59%) -> TOGETHER WE CAN MAKE A DIFF... (61%) -> TOGETHER WE CAN MAKE A DIFF... (62%).
 - **Hover Micro-Interaction (`powa-snp-agency` · `primary_cta`)**: Animate `backgroundColor` with `0.38s cubic-bezier(0.215, 0.61, 0.355, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`powa-snp-agency`)**: Scaffold internal routes `/donate-&-create` (other, SPA) sharing the global header/footer shell and design tokens.

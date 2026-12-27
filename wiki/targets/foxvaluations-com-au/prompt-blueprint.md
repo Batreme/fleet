@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: foxvaluations-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "foxvaluations-com-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Property valuations Brisbane · Fox Valuations** (`https://foxvaluations.com.au`). Independent property valuations across Brisbane and South East Queensland by registered valuer Sebastian Fox. Fixed fee, quoted free.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#000000` ink, `#d96b3f` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#d96b3f` accents.
@@ -319,7 +319,7 @@ Scaffold `foxvaluations-com-au` (`Property valuations Brisbane · Fox Valuations
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.landing>` and `<section.cred-strip>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`foxvaluations-com-au`)**: Orchestrate `<section.landing>` (`What is your property worth?`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`foxvaluations-com-au`)**: Implement `native` progression up to `4367px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`foxvaluations-com-au`)**: Implement `native` progression up to `4367px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`foxvaluations-com-au`)**: What is your property worth? (0%) -> A figure you can act on. (25%) -> Meet the director (49%) -> Talk to a valuer (74%) -> Footer (98%) -> Footer (100%).
 - **Hover Micro-Interaction (`foxvaluations-com-au` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.25s, 0.25s, 0.25s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`foxvaluations-com-au`)**: Scaffold internal routes `/valuations/residential/` (detail, direct), `/about/` (about, direct), `/valuations/commercial/` (detail, direct) sharing the global header/footer shell and design tokens.

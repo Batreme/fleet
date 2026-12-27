@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tribeofgiants-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tribeofgiants-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0c1018` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mindset Coaching & Personal Growth — The Tribe of Giants** (`https://tribeofgiants.com/`). Name the pattern that's been running your life — then outgrow it. 12 guided journeys, Rimi your AI guide, the Mirror, and a tribe that wa...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0c1018` / `#ffa500`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0c1018` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#e9e5db` primary typography and `#ffa500` accents.
@@ -329,7 +329,7 @@ Scaffold `tribeofgiants-com` (`Mindset Coaching & Personal Growth — The Tribe 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`tribeofgiants-com`)**: Orchestrate `<article.fbk-card>` (`Name the pattern that's been runn...`, `41.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.3,.6,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`tribeofgiants-com`)**: Implement `native` progression up to `16736px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`tribeofgiants-com`)**: Implement `native` progression up to `16736px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`tribeofgiants-com`)**: Name the pattern that's bee... (0%) -> A day inside the Tribe (5%) -> Reach the self you keep pos... (21%) -> One membership. Four kinds... (38%) -> Shoots · Grow toward the light (54%) -> Connect with a 12 Journeys... (70%) -> Coaches & therapists — brin... (86%) -> Asked honestly, answered ho... (91%).
 - **Hover Micro-Interaction (`tribeofgiants-com` · `primary_cta`)**: Animate `transform` with `0.12s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`tribeofgiants-com`)**: Scaffold internal routes `/blog` (listing, SPA), `/books/the-giants-and-the-smalls` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

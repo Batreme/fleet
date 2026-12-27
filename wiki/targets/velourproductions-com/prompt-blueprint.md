@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: velourproductions-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "velourproductions-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f4f0e5` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Velour Productions · Vancouver Video & Photography** (`https://velourproductions.com/`). Velour Productions is a Vancouver production studio creating cinematic video, photography, social content and creative direction for brands.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f4f0e5` canvas, `#1a1a1a` ink, `#fe2f00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#fe2f00` accents.
@@ -303,7 +303,7 @@ Scaffold `velourproductions-com` (`Velour Productions · Vancouver Video & Photo
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.brand-opening>` and `<section.work>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`velourproductions-com`)**: Orchestrate `<section.brand-opening>` (`WE GIVE YOU A POINT OF VIEW`, `252.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.76,0,.24,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`velourproductions-com`)**: Implement `native` progression up to `5154px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`velourproductions-com`)**: Implement `native` progression up to `5154px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`velourproductions-com`)**: WE GIVE YOU A POINT OF VIEW (0%) -> SELECTED WORK (20%) -> #services (40%) -> #services (60%) -> GOOD COMPANY. GREAT STORIES. (80%) -> Footer (100%) -> Footer (100%).
 - **Hover & State Micro-Physics (`velourproductions-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.brand-opening>` and `<section.work>` with `cubic-bezier(.76,0,.24,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`velourproductions-com`)**: Scaffold internal routes `/our-work/smartsweets` (detail, SPA), `/about-us` (about, direct), `/our-work/rugby-bricks` (detail, direct) sharing the global header/footer shell and design tokens.

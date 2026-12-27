@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mejuma-tuscany-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "mejuma-tuscany-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `
 
 - **Brand Essence & Persona**: **Mejuma Tuscany** (`https://mejuma-tuscany.com/`). Find your dream home in Tuscany with expert guidance. We handle property search, purchase, renovation & local coordination. Trusted turnk...
 - **Final Redirected URL**: [https://www.mejuma-tuscany.com/](https://www.mejuma-tuscany.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1f1f1` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f1f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -307,7 +307,7 @@ Scaffold `mejuma-tuscany-com` (`Mejuma Tuscany`) with these exact structural reg
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`mejuma-tuscany-com`)**: Orchestrate `<section.js>` (`mejuma`, `411.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.77,0,.175,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`mejuma-tuscany-com`)**: Implement `native` progression up to `9010px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`mejuma-tuscany-com`)**: Implement `native` progression up to `9010px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`mejuma-tuscany-com`)**: mejuma (0%) -> We guide the search, purcha... (10%) -> Tuscan Farmhouse Portion in... (31%) -> Leave the complexity to us. (42%) -> Buying in Italy is romantic... (63%) -> Section @ 73% (73%) -> Thinking about Tuscany? (94%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`mejuma-tuscany-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.js>` and `<section.wf-golostext-n4-active>` with `cubic-bezier(.77,0,.175,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`mejuma-tuscany-com`)**: Scaffold internal routes `/solutions` (listing, direct), `/properties/la-valle-di-semifonte` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.

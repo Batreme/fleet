@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seedjewelry-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "seedjewelry-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Seed Jewelry · Lab-Grown Diamond High Jewelry, Dubai** (`https://seedjewelry.com/`). Lab-grown diamond jewelry and transformable designs, crafted in the UAE. Explore Be Free, Kohana, Be True and Always Be, with a tree plan...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -111,7 +111,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.accordion :is(svg)`**: `transition: transform .2s` extracted from `seedjewelry-com` stylesheet.
 - **Selector `.page-dots>*:after`**: `transition: opacity .25s,background .25s` extracted from `seedjewelry-com` stylesheet.
-- **Selector `.popover__value-list>*`**: `transition: color .2s ease-in-out` extracted from `seedjewelry-com` stylesheet.
+- **Selector `.floating-controls-container__control`**: `transition: opacity .2s,transform .2s` extracted from `seedjewelry-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.785,.135,.15,.86)`)**: Governs interactive state transitions across `<header.features--button-transition>` and `<section.seed-hero>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.seed-hero>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -296,12 +296,12 @@ Scaffold `seedjewelry-com` (`Seed Jewelry · Lab-Grown Diamond High Jewelry, Dub
 - **Per-Selector Transition Rules**:
 - **Selector `.accordion :is(svg)`**: `transition: transform .2s` extracted from `seedjewelry-com` stylesheet.
 - **Selector `.page-dots>*:after`**: `transition: opacity .25s,background .25s` extracted from `seedjewelry-com` stylesheet.
-- **Selector `.popover__value-list>*`**: `transition: color .2s ease-in-out` extracted from `seedjewelry-com` stylesheet.
+- **Selector `.floating-controls-container__control`**: `transition: opacity .2s,transform .2s` extracted from `seedjewelry-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.785,.135,.15,.86)`)**: Governs interactive state transitions across `<header.features--button-transition>` and `<section.seed-hero>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.seed-hero>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`seedjewelry-com`)**: Orchestrate `<section.shopify-section>` (`Born from the earth, refined by art`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.785,.135,.15,.86)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`seedjewelry-com`)**: Implement `native` progression up to `7802px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`seedjewelry-com`)**: Implement `native` progression up to `7802px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`seedjewelry-com`)**: Seed Jewelry (0%) -> Best Sellers (12%) -> Seed Jewelry (25%) -> Seed Jewelry (49%) -> Seed Jewelry (62%) -> Seed Jewelry (86%) -> Seed Jewelry (99%) -> Seed Jewelry (100%).
 - **Hover Micro-Interaction (`seedjewelry-com` · `primary_cta`)**: Animate `color` with `0.45s, 0.45s, 0.45s, 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), steps(1), cubic-bezier(0.785, 0.135, 0.15, 0.86), cubic-bezier(0.785, 0.135, 0.15, 0.86)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`seedjewelry-com`)**: Scaffold internal routes `/collections` (listing, direct), `/pages/wishlist` (detail, direct), `/collections/be-free` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-east64films-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-east64films-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#222222` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **EAST 64 Films · Tokyo-Based International Production Company** (`https://www.east64films.com/`). EAST 64 Films is a Tokyo-based production company working across Japan and abroad. From commercials, music videos, and branded content to...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#222222` canvas, `#ece9e2` ink, `#3498db` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#222222` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ece9e2` primary typography and `#3498db` accents.
@@ -318,7 +318,7 @@ Scaffold `www-east64films-com` (`EAST 64 Films · Tokyo-Based International Prod
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-east64films-com`)**: Orchestrate `<section.p-works>` (`EAST 64 Films · Tokyo-Based Inter...`, `44.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.61,1,0.88,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-east64films-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-east64films-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-east64films-com`)**: #works (0%) -> HODINKEE × G-SHOCK G-SHOCK (8%) -> GLOVO (17%) -> Gone Away Five Finger Death... (25%) -> L’OFFICIEL JAPAN 2026 May I... (33%) -> MINI Paul Smith Edition MINI (42%) -> Orange × Google Pixel 8 Goo... (50%) -> Best Part Of The Journey Or... (58%).
 - **Hover & State Micro-Physics (`www-east64films-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.p-works>` and `<section.p-works:nth(2)>` with `cubic-bezier(0.61,1,0.88,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-east64films-com`)**: Scaffold internal routes `/works/` (listing, SPA), `/works/best_part_of_the_journey/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

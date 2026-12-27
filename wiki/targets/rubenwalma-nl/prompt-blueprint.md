@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: rubenwalma-nl"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "rubenwalma-nl"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ruben Walma – Filmmaker & videoproductie Groningen** (`https://rubenwalma.nl/`). Filmmaker uit Groningen voor aftermovies, campagnes en creatieve videoproducties. Dynamische video’s met tempo, sfeer en een eigen stijl.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#25d366`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#25d366` accents.
@@ -306,7 +306,7 @@ Scaffold `rubenwalma-nl` (`Ruben Walma – Filmmaker & videoproductie Groningen`
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`rubenwalma-nl`)**: Orchestrate `<main.logo>` (`Videoproductie Groningen`, `65.3px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.33,1,.68,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`rubenwalma-nl`)**: Implement `native` progression up to `4844px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`rubenwalma-nl`)**: Implement `native` progression up to `4844px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`rubenwalma-nl`)**: Videoproductie Groningen (0%) -> Filmmaker uit Groningen uut... (22%) -> Over Ruben (43%) -> Section @ 65% (65%) -> Section @ 87% (87%) -> Footer (100%).
 - **Hover & State Micro-Physics (`rubenwalma-nl`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.logo>` and `<main.menu-toggle>` with `cubic-bezier(.33,1,.68,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`rubenwalma-nl`)**: Scaffold internal routes `/projecten/my-year-2025` (detail, direct), `/contact` (about, direct), `/projecten/groningen-stad-regiofilm` (detail, direct) sharing the global header/footer shell and design tokens.

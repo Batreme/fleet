@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: vivmgmt-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -71,8 +71,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.c-home__gallery> — `ViV — artist management + producti`)**:
    - Landmark `<section class="c-home__gallery">` presenting display lead `ViV — artist management + production` and copy excerpt *"Artist management + production."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — `ARTURO TORRES x MARINE LAYER`)**:
-   - Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.row { display:flex;flex-wrap:wrap;margin-right:-5px;margin-left:-5px }`.
+   - Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
 4. **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — `DANIELLE MOORE x OLD NAVY BTS`)**:
-   - Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.u-component-nomargin-bottom { margin-bottom:0!important }`.
+   - Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://vivmgmt.com/`)**:
    - Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"ViV is production ."*, and `#c7c7c7` structural dividers.

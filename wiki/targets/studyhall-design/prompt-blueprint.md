@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: studyhall-design"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "studyhall-design"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 
 - **Brand Essence & Persona**: **Home · Study Hall ✶ Built to move you.** (`https://studyhall.design/`). A creative agency based in Oakland and partnering globally. We craft brand, motion, and interactive to help businesses resonate now and r...
 - **Final Redirected URL**: [https://www.studyhall.design/](https://www.studyhall.design/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8b8c64`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#8b8c64` accents.
@@ -296,7 +296,7 @@ Scaffold `studyhall-design` (`Home · Study Hall ✶ Built to move you.`) with t
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`studyhall-design`)**: Orchestrate `<section.pb-gy>` (`We're in the business of making t...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`studyhall-design`)**: Implement `native` progression up to `5085px` across `5` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`studyhall-design`)**: Implement `native` progression up to `5085px` across `5` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`studyhall-design`)**: We're in the business of ma... (0%) -> We're in the business of ma... (20%) -> RECENT WORK (41%) -> Section @ 61% (61%) -> SITE (100%).
 - **Hover & State Micro-Physics (`studyhall-design`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.pb-gy>` and `<section.py-gy>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`studyhall-design`)**: Scaffold internal routes `/work` (listing, MPA), `/work/sfrc` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

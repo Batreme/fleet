@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: untitledfilm-framer-website"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "untitledfilm-framer-website"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **“Untitled.”** (`https://untitledfilm.framer.website/`). Discover our premium Framer template built for filmmakers and filmmaking agencies specializing in narrative and commercial production. Ci...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0099ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0099ff` accents.
@@ -170,13 +170,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — `untitledfilm-framer-website`)**:
-   - Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
+   - Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-1r68l3m-con... { mix-blend-mode:difference;flex:none;width:auto;height:auto;position:rela... }`.
 2. **Hero Stage & Focal Lead (<section.framer-1czbuyf> — `Golden Static`)**:
    - Landmark `<section class="framer-1czbuyf">` presenting display lead `Golden Static` and copy excerpt *"New York, Brooklyn"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.framer-qdz5y> — `Aurelia Studios`)**:
-   - Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
+   - Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — `Ultraviolet Bloom`)**:
-   - Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `body { --framer-will-change-filter-override:none }`.
+   - Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
 5. **Colophon & Global Directory Footer (<footer.framer-yk3ex1> — `https://untitledfilm.framer.website/`)**:
    - Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#383838` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -270,16 +270,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `untitledfilm-framer-website` (`“Untitled.”`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — `untitledfilm-framer-website`)**:
-   - DOM & Selectors: Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
+   - DOM & Selectors: Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-1r68l3m-con... { mix-blend-mode:difference;flex:none;width:auto;height:auto;position:rela... }`.
    - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — untitledfilm-framer-website)** (`untitledfilm-framer-website`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `“Untitled.” · [view work]`.
 2. **Hero Stage & Focal Lead (<section.framer-1czbuyf> — `Golden Static`)**:
    - DOM & Selectors: Landmark `<section class="framer-1czbuyf">` presenting display lead `Golden Static` and copy excerpt *"New York, Brooklyn"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Golden Static`.
 3. **Primary Showcase & Content Grid (<section.framer-qdz5y> — `Aurelia Studios`)**:
-   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
+   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-qdz5y> — Aurelia Studios)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — `Ultraviolet Bloom`)**:
-   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `body { --framer-will-change-filter-override:none }`.
+   - DOM & Selectors: Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — Ultraviolet Bloom)** uses `10px`, `8px`, `15px` radii, `#0099ff` highlights, and assets (fvHWptZ6qmlvCKfCMpUD3xRGR0.png, e3TdWqBmA0UQeUI4Q2TUBUkHWw.png, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.framer-yk3ex1> — `https://untitledfilm.framer.website/`)**:
    - DOM & Selectors: Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#383838` structural dividers.
@@ -294,11 +294,11 @@ Scaffold `untitledfilm-framer-website` (`“Untitled.”`) with these exact stru
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`untitledfilm-framer-website`)**:
+- `.framer-M7AN0 .framer-1r68l3m-con... { mix-blend-mode:difference;flex:none;width:auto;height:auto;position:rela... }`
 - `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`
 - `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`
 - `body { --framer-will-change-filter-override:none }`
 - `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
-- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
 - **Per-Selector Transition Rules**:
 - **Selector `<nav.framer-yk3ex1>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `untitledfilm-framer-website`.
 - **Selector `<section.framer-1czbuyf>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `untitledfilm-framer-website`.
@@ -306,7 +306,7 @@ Scaffold `untitledfilm-framer-website` (`“Untitled.”`) with these exact stru
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`untitledfilm-framer-website`)**: Orchestrate `<section.framer-1czbuyf>` (`Golden Static`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`untitledfilm-framer-website`)**: Implement `native` progression up to `8820px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`untitledfilm-framer-website`)**: Implement `native` progression up to `8820px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`untitledfilm-framer-website`)**: Golden Static (0%) -> Golden Static (11%) -> The Quiet Parade (32%) -> Cobalt Season (43%) -> Marble Echoes (64%) -> Saltwind Motel (75%) -> Director & (97%) -> Cinematographer (100%).
 - **Hover & State Micro-Physics (`untitledfilm-framer-website`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-1czbuyf>` and `<section.framer-qdz5y>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`untitledfilm-framer-website`)**: Scaffold internal routes `/works-main/square` (detail, SPA), `/about` (about, direct), `/works-main/ultraviolet-bloom` (detail, direct) sharing the global header/footer shell and design tokens.

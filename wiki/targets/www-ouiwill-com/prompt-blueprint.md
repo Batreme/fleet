@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-ouiwill-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-ouiwill-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Oui Will · Brand Transformation & Digital Experiences** (`https://www.ouiwill.com/`). Oui Will is an independent digital agency shaping ambitious brands through strategy, identity, digital experiences, and technology.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.28)
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#878787`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -302,7 +302,7 @@ Scaffold `www-ouiwill-com` (`Oui Will · Brand Transformation & Digital Experien
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-ouiwill-com`)**: Orchestrate `<section.home_intro>` (`Shaping the next generation of br...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.771,.029,.189,1.007)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-ouiwill-com`)**: Implement `native` progression up to `8258px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-ouiwill-com`)**: Implement `native` progression up to `8258px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-ouiwill-com`)**: Shaping the next generation... (0%) -> Section @ 12% (12%) -> About (23%) -> Oura Oura (46%) -> Pebble Pebble (58%) -> Section @ 81% (81%) -> Locations Locations Locations (92%) -> Locations Locations Locations (100%).
 - **Hover & State Micro-Physics (`www-ouiwill-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home_intro>` and `<section.home_reel>` with `cubic-bezier(.771,.029,.189,1.007)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-ouiwill-com`)**: Scaffold internal routes `/work` (listing, SPA), `/about` (about, direct), `/careers` (about, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: twohalves-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "twohalves-co"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Two Halves — design & development studio, Cairo** (`https://twohalves.co/`). We design and build websites people remember — motion, 3D and stories — for brands in Egypt and everywhere.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#fff5ee`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#fff5ee` primary typography and `#fff5ee` accents.
@@ -61,7 +61,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fff5ee` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#141413` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141413` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#fff5ee` | live computed `h1` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#ffffff` | `.cs-tag { color: #ffffff }` |
 | **Structural Hairline Border** | `#292726` | `var(--line)` in `:root` (`fff5ee29`) |
@@ -118,7 +118,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Selector `.nav`**: `transition: color .4s var(--ease), transform .6s var(--ease)` extracted from `twohalves-co` stylesheet.
 - **Selector `.nav-cta:after`**: `transition: transform .5s var(--ease)` extracted from `twohalves-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.st>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `14239px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -228,7 +228,7 @@ Declare and consume these exact custom properties extracted from `twohalves-co` 
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#fff5ee` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#141413` — grounded in calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141413` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#fff5ee` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#ffffff` — grounded in `.cs-tag { color: #ffffff }`
 - **Structural Hairline Border**: `#292726` — grounded in `var(--line)` in `:root` (`fff5ee29`)
@@ -294,10 +294,10 @@ Scaffold `twohalves-co` (`Two Halves — design & development studio, Cairo`) wi
 - **Selector `.nav`**: `transition: color .4s var(--ease), transform .6s var(--ease)` extracted from `twohalves-co` stylesheet.
 - **Selector `.nav-cta:after`**: `transition: transform .5s var(--ease)` extracted from `twohalves-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.st>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Dynamic Hero Entry Choreography (`twohalves-co`)**: Orchestrate `<section.hero>` (`You build it Physically, Two Halv...`, `123.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`twohalves-co`)**: Implement `wheel` progression up to `14239px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Dynamic Hero Entry Choreography (`twohalves-co`)**: Orchestrate `<section.hero>` (`You build it Physically, Two Halv...`, `123.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`twohalves-co`)**: Implement `wheel` progression up to `14239px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`twohalves-co`)**: You build it Physically, Tw... (0%).
 - **Hover & State Micro-Physics (`twohalves-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.st>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 

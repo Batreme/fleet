@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sotz-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sotz-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Shout out to Zanzibar** (`https://sotz.org/`). S h o u t o u t t o Z a n z i b a r :
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#3e3a31` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#3e3a31` accents.
@@ -297,7 +297,7 @@ Scaffold `sotz-org` (`Shout out to Zanzibar`) with these exact structural region
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.story-panel>` and `<article.story-panel:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`sotz-org`)**: Orchestrate `<article.story-panel>` (`SHOUT OUT TO ZANZIBAR:`, `54.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.9,.35,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`sotz-org`)**: Implement `wheel` progression up to `1064px` across `4` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`sotz-org`)**: Implement `wheel` progression up to `1064px` across `4` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`sotz-org`)**: SHOUT OUT TO ZANZIBAR: (0%) -> SHOUT OUT TO ZANZIBAR: (100%) -> SHOUT OUT TO ZANZIBAR: (100%) -> SHOUT OUT TO ZANZIBAR: (100%).
 - **Hover Micro-Interaction (`sotz-org` · `primary_cta`)**: Animate `transform, boxShadow` with `0.25s, 0.25s ease, ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`sotz-org`)**: Scaffold internal routes `/index.html` (other, direct), `/about_us.html` (other, direct), `/picture.html` (other, direct) sharing the global header/footer shell and design tokens.

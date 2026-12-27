@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: wiro-ae"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://wiro.ae/"
 final_url: "https://wiro.ae/"
 status: analyzed

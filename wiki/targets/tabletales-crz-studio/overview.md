@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: tabletales-crz-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://tabletales.crz.studio/"
 final_url: "https://tabletales.crz.studio/"
 status: analyzed

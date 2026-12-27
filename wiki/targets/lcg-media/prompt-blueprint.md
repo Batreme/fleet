@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lcg-media"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lcg-media"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LCG · The Agency That Fights for American Families** (`https://lcg.media`). LCG provides hands-on consulting and creative solutions to support conservative campaigns and drive results for American Families.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#de204e`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#de204e` accents.
@@ -301,7 +301,7 @@ Scaffold `lcg-media` (`LCG · The Agency That Fights for American Families`) wit
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`lcg-media`)**: Orchestrate `<section.header>` (`The Agency That Fights for Americ...`, `74.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.47,0,0.745,0.715)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`lcg-media`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`lcg-media`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`lcg-media`)**: The Agency That Fights for... (0%) -> Hero (8%) -> Hero (17%) -> Fathers Wanted (25%) -> Hero (33%) -> Fueled by a commitment to s... (42%) -> Fueled by a commitment to s... (50%) -> Fueled by a commitment to s... (58%).
 - **Hover & State Micro-Physics (`lcg-media`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.header>` and `<section.logo-video>` with `cubic-bezier(0.47,0,0.745,0.715)` and `layoutId` active indicators.
 - **Multi-Page Routes (`lcg-media`)**: Scaffold internal routes `/cases/` (listing, direct), `/cases/fathers-wanted/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.

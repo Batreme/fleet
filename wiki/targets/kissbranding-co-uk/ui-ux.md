@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: kissbranding-co-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 72px`, `line-height: 1.08`, `font-weight: 600`)
 - **Section Heading (`H2`)**: rule `h2` (`font-size: var(--text-24)`, `line-height: 120%`, `letter-spacing: 0`, `font-weight: var(--font-we...`)
-- **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "tt-commons-pro","TT Commons Pro",sans-serif`, `--font-body-condensed: "tt-commons-pro-condensed","TT Commons Pro Condensed",sans-serif`; rule `p` (`font-size: var(--text-14)`, `line-height: 140%`, `letter-spacing: 0`, `font-weight: var(--font-we...`)
+- **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "tt-commons-pro", "TT Commons Pro", sans-serif`, `--font-body-condensed: "tt-commons-pro-condensed", "TT Commons Pro Condensed", sans-serif`; rule `p` (`font-size: var(--text-14)`, `line-height: 140%`, `letter-spacing: 0`, `font-weight: var(--font-we...`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 72px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: -1px`); rule `)small` (`font-size: 80%`)
 
 ---
@@ -54,9 +54,9 @@ http_status: 200
 | `--spacing-grid` | `1rem` | Layout / Spatial Grid Token |
 | `--spacing-0` | `0` | Layout / Spatial Grid Token |
 | `--spacing` | `.1rem` | Layout / Spatial Grid Token |
-| `--font-body` | `"tt-commons-pro","TT Commons Pro",sans-serif` | Typography / Scale Token |
-| `--font-body-condensed` | `"tt-commons-pro-condensed","TT Commons Pro Condensed",sans-serif` | Typography / Scale Token |
-| `--font-heading` | `"PP Migra",serif` | Typography Ink Token |
+| `--font-body` | `"tt-commons-pro", "TT Commons Pro", sans-serif` | Typography / Scale Token |
+| `--font-body-condensed` | `"tt-commons-pro-condensed", "TT Commons Pro Condensed", sans-serif` | Typography / Scale Token |
+| `--font-heading` | `"PP Migra", serif` | Typography Ink Token |
 | `--font-weight-normal` | `400` | Typography / Scale Token |
 | `--font-weight-bold` | `700` | Typography / Scale Token |
 | `--font-weight-extrabold` | `800` | Typography / Scale Token |

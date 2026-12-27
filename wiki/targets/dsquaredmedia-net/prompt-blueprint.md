@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dsquaredmedia-net"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "dsquaredmedia-net"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#07090d` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **South Florida Marketing Agency · Branding, Web & AI · Dsquared Media** (`https://dsquaredmedia.net`). Dsquared Media is a boutique West Palm Beach marketing agency serving South Florida. Branding, web design, growth, and AI, built as one s...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#07090d` / `#ff006d`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#07090d` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#f1f1f1` primary typography and `#ff006d` accents.
@@ -109,7 +109,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#07090d` / `#
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 76px`, `line-height: 1.08`, `font-weight: 500`); rule `h1` (`font-size: 62px`, `line-height: 1.05`, `letter-spacing: -.03em`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 76px`, `line-height: 74.48px`, `font-weight: 500`, `letter-spacing: -2.66px`); rule `h2` (`font-size: clamp(32px,4vw,56px)`, `line-height: 1.04`, `letter-spacing: -.025em`, `font-weight: 500`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 16px`, `line-height: 1.65`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-victor),ui-monospace,monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-victor), ui-monospace, monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -281,7 +281,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 76px`, `line-height: 1.08`, `font-weight: 500`); rule `h1` (`font-size: 62px`, `line-height: 1.05`, `letter-spacing: -.03em`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 76px`, `line-height: 74.48px`, `font-weight: 500`, `letter-spacing: -2.66px`); rule `h2` (`font-size: clamp(32px,4vw,56px)`, `line-height: 1.04`, `letter-spacing: -.025em`, `font-weight: 500`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 16px`, `line-height: 1.65`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-victor),ui-monospace,monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-victor), ui-monospace, monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `dsquaredmedia-net` (`South Florida Marketing Agency · Branding, Web & AI · Dsquared Media`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -323,7 +323,7 @@ Scaffold `dsquaredmedia-net` (`South Florida Marketing Agency · Branding, Web &
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`dsquaredmedia-net`)**: Orchestrate `<section.hero>` (`A SOUTH FLORIDA MARKETING AGENCY...`, `76.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`dsquaredmedia-net`)**: Implement `native` progression up to `11984px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`dsquaredmedia-net`)**: Implement `native` progression up to `11984px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`dsquaredmedia-net`)**: A SOUTH FLORIDA MARKETING A... (0%) -> Branding, web, growth and A... (8%) -> Web Design & Development (23%) -> Artificial Intelligence (46%) -> We tackle every project lik... (61%) -> Based in West Palm Beach. B... (84%) -> Perception is everything. M... (100%) -> Perception is everything. M... (100%).
 - **Navigation Drawer / Menu State (`dsquaredmedia-net`)**: Replicate interactive menu toggle (`Chat with us — Whats up! 👋`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`dsquaredmedia-net` · `primary_cta`)**: Animate `transform, boxShadow` with `0.3s, 0.3s cubic-bezier(0.22, 0.8, 0.35, 1), cubic-bezier(0.22, 0.8, 0.35, 1)` (`whileHover` / `whileTap`).

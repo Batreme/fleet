@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: dsquaredmedia-net"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 76px`, `line-height: 1.08`, `font-weight: 500`); rule `h1` (`font-size: 62px`, `line-height: 1.05`, `letter-spacing: -.03em`, `font-weight: 600`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 76px`, `line-height: 74.48px`, `font-weight: 500`, `letter-spacing: -2.66px`); rule `h2` (`font-size: clamp(32px,4vw,56px)`, `line-height: 1.04`, `letter-spacing: -.025em`, `font-weight: 500`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 16px`, `line-height: 1.65`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-victor),ui-monospace,monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-victor), ui-monospace, monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-photiu-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-photiu-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Remove Background, Upscale & Erase Objects – Photiu.ai** (`https://www.photiu.ai`). Discover Photiu.ai's AI tools: remove backgrounds, upscale images, and erase unwanted objects. Achieve stunning photo edits online quickl...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#111827` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111827` accents.
@@ -303,7 +303,7 @@ Scaffold `www-photiu-ai` (`Remove Background, Upscale & Erase Objects – Photiu
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.w-full>` and `<section.w-full:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-photiu-ai`)**: Orchestrate `<section.w-full>` (`Remove background`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-photiu-ai`)**: Implement `native` progression up to `6211px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-photiu-ai`)**: Implement `native` progression up to `6211px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-photiu-ai`)**: Remove background (0%) -> Remove backgrounds instantl... (16%) -> All-in-One AI Photo Editing... (32%) -> Everything You Need to Upgr... (48%) -> AI Tools for Creators, Sell... (64%) -> Frequently Asked Questions: (80%) -> Do I need any technical ski... (96%) -> Why should I use this onlin... (100%).
 - **Hover Micro-Interaction (`www-photiu-ai` · `primary_cta`)**: Animate `color, backgroundColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-photiu-ai`)**: Scaffold internal routes `/pricing` (listing, MPA), `/tools/image-resizer` (detail, direct), `/tools/compress-image` (detail, direct) sharing the global header/footer shell and design tokens.

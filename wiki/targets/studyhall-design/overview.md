@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: studyhall-design"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://studyhall.design/"
 final_url: "https://www.studyhall.design/"
 status: analyzed

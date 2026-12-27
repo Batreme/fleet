@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-thecandyvault-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-thecandyvault-com-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Candy Vault · Buy Sweets Online · Australia** (`https://www.thecandyvault.com.au/`). Shop delicious lollies, chocolates and sweet treats online at The Candy Vault. Discover a colourful range of favourites delivered across...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#7200f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#7200f3` accents.
@@ -301,7 +301,7 @@ Scaffold `www-thecandyvault-com-au` (`The Candy Vault · Buy Sweets Online · Au
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.ke5pl1>` and `<section.comp-mu19a2q3>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-thecandyvault-com-au`)**: Orchestrate `<section.ke5pl1>` (`Fancy a sweet raid?`, `112.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.83,0,.17,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-thecandyvault-com-au`)**: Implement `native` progression up to `6419px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-thecandyvault-com-au`)**: Implement `native` progression up to `6419px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-thecandyvault-com-au`)**: Explore our collection of o... (0%) -> What Are You Craving? (15%) -> Nothing but Your Favourites. (31%) -> Everyone’s Favourites (46%) -> #comp-kbgakxea_r_comp-kbgajy18 (62%) -> It’s Treat Time! (77%) -> The Lolly Shop That Comes t... (92%) -> Footer (100%).
 - **Hover Micro-Interaction (`www-thecandyvault-com-au` · `primary_cta`)**: Animate `borderColor, boxShadow` with `0.4s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-thecandyvault-com-au`)**: Scaffold internal routes `/category/all-products` (detail, direct), `/about` (about, direct), `/category/gummies-jellies` (detail, direct) sharing the global header/footer shell and design tokens.

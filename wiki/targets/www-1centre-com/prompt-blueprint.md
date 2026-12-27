@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-1centre-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-1centre-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafbfa` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **1Centre — Trade Credit Software for NZ & Australia** (`https://www.1centre.com/`). Trade credit software for suppliers in New Zealand and Australia: digital account applications, ID checks, credit decisions, 24/7 monitor...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fafbfa` / `#101112`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafbfa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#101112` accents.
@@ -309,7 +309,7 @@ Scaffold `www-1centre-com` (`1Centre — Trade Credit Software for NZ & Australi
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-1centre-com`)**: Orchestrate `<section.relative>` (`Trade credit at scale, so you can...`, `55.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-1centre-com`)**: Implement `native` progression up to `18757px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-1centre-com`)**: Implement `native` progression up to `18757px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-1centre-com`)**: Trade credit at scale, so y... (0%) -> Build trade credit workflow... (5%) -> Open trade accounts from th... (10%) -> External API and Webhook in... (14%) -> Section @ 24% (24%) -> Every sales channel, one flow (29%) -> Open the account while they... (33%) -> Policy as a workflow (38%).
 - **Navigation Drawer / Menu State (`www-1centre-com`)**: Replicate interactive menu toggle (`Product`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`www-1centre-com` · `primary_cta`)**: Animate `borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).

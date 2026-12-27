@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-spectup-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-spectup-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#121212` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Private Capital Advisory: Capital Raising and M&A · spectup** (`https://www.spectup.com/`). Private capital advisory with $760M+ advised, raised or placed since 2022: capital raising for companies and funds, fund placement and M&...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#121212` / `#f8f32b`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fafafa` primary typography and `#f8f32b` accents.
@@ -306,7 +306,7 @@ Scaffold `www-spectup-com` (`Private Capital Advisory: Capital Raising and M&A �
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-spectup-com`)**: Orchestrate `<section.kh>` (`PRIVATE CAPITAL ADVISORY : Access...`, `196.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-spectup-com`)**: Implement `native` progression up to `22284px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-spectup-com`)**: Implement `native` progression up to `22284px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-spectup-com`)**: PRIVATE CAPITAL ADVISORY :... (0%) -> private capital. (4%) -> #pull (16%) -> The relationships behind ou... (28%) -> #media (40%) -> 2M+ impressions (52%) -> How LPs pick emerging managers (64%) -> Selected capital raising an... (67%).
 - **Hover Micro-Interaction (`www-spectup-com` · `primary_cta`)**: Animate `transform` with `0.32s, 0.32s, 0.32s cubic-bezier(0.16, 1, 0.3, 1), ease, ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-spectup-com`)**: Scaffold internal routes `/research/lp-sentiment-2026` (detail, direct), `/careers` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

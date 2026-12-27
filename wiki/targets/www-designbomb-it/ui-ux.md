@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-designbomb-it"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#141414` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f7f6eb` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#262625` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#262625` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffffff` | `#__framer-editorbar-button { color: #ffffff }` |
 | **Secondary / Muted Copy** | `#ffffff` | `#__framer-editorbar-button { color: #ffffff }` |
 | **Structural Hairline Border** | `#f7f6eb` | `var(--border-color)` in `:root` |

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: seemecreative-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -63,9 +63,9 @@ http_status: 200
 | `--unit-gap` | `25px` | Layout / Spatial Grid Token |
 | `--unit-max-width` | `1800px` | Layout / Spatial Grid Token |
 | `--unit-header-height` | `66px` | Layout / Spatial Grid Token |
-| `--font-primary` | `"ABC Favorit",sans-serif` | Brand / Palette Token |
-| `--font-secondary` | `"Cardinal Fruit Web",serif` | Brand / Palette Token |
-| `--font-tertiary` | `"ABC Favorit Mono",monospace` | Typography / Scale Token |
+| `--font-primary` | `"ABC Favorit", sans-serif` | Brand / Palette Token |
+| `--font-secondary` | `"Cardinal Fruit Web", serif` | Brand / Palette Token |
+| `--font-tertiary` | `"ABC Favorit Mono", monospace` | Typography / Scale Token |
 | `--easing-motion` | `cubic-bezier(0.4,0,0.2,1)` | Motion / Easing Token |
 
 ---

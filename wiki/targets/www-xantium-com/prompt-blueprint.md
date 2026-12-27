@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-xantium-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-xantium-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Xantium** (`https://www.xantium.com`). Xantium
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas, `#f5f5f2` ink, `#c9ff8b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#221f25` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f2` primary typography and `#c9ff8b` accents.
@@ -70,8 +70,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-inter` | `"Inter","Inter Fallback"` | Typography / Scale Token |
-| `--font-space-mono` | `"Space Mono","Space Mono Fallback"` | Typography / Scale Token |
+| `--font-inter` | `"Inter", "Inter Fallback"` | Typography / Scale Token |
+| `--font-space-mono` | `"Space Mono", "Space Mono Fallback"` | Typography / Scale Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
 | `--container-sm` | `24rem` | Layout / Spatial Grid Token |
@@ -85,7 +86,6 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 | `--text-sm--line-height` | `calc(1.25/.875)` | Typography Ink Token |
 | `--text-base` | `1rem` | Typography Ink Token |
 | `--text-base--line-height` | `calc(1.5/1)` | Typography Ink Token |
-| `--text-xl` | `1.25rem` | Typography Ink Token |
 
 ---
 
@@ -99,8 +99,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`.
-- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui,sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono","Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`).
+- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui, sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono", "Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -216,8 +216,9 @@ Declare and consume these exact custom properties extracted from `www-xantium-co
 
 :root {
   /* Xantium (www-xantium-com) — Live-Grounded CSS Variables */
-  --font-inter: "Inter","Inter Fallback"; /* Typography / Scale Token (www-xantium-com) */
-  --font-space-mono: "Space Mono","Space Mono Fallback"; /* Typography / Scale Token (www-xantium-com) */
+  --font-inter: "Inter", "Inter Fallback"; /* Typography / Scale Token (www-xantium-com) */
+  --font-space-mono: "Space Mono", "Space Mono Fallback"; /* Typography / Scale Token (www-xantium-com) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-xantium-com) */
   --color-white: #fff; /* Canvas / Surface Token (www-xantium-com) */
   --spacing: .25rem; /* Layout / Spatial Grid Token (www-xantium-com) */
   --container-sm: 24rem; /* Layout / Spatial Grid Token (www-xantium-com) */
@@ -231,7 +232,6 @@ Declare and consume these exact custom properties extracted from `www-xantium-co
   --text-sm--line-height: calc(1.25/.875); /* Typography Ink Token (www-xantium-com) */
   --text-base: 1rem; /* Typography Ink Token (www-xantium-com) */
   --text-base--line-height: calc(1.5/1); /* Typography Ink Token (www-xantium-com) */
-  --text-xl: 1.25rem; /* Typography Ink Token (www-xantium-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -260,8 +260,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Space Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`
-- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui,sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono","Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
+- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui, sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono", "Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-xantium-com` (`Xantium`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -302,7 +302,7 @@ Scaffold `www-xantium-com` (`Xantium`) with these exact structural regions, extr
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.z-3>` and `<section.py-16>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-xantium-com`)**: Orchestrate `<section.z-3>` (`WE BUILD TECHNOLOGY ENHANCED BY H...`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-xantium-com`)**: Implement `native` progression up to `6423px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-xantium-com`)**: Implement `native` progression up to `6423px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-xantium-com`)**: WE BUILD TECHNOLOGY ENHANCE... (0%) -> WHAT WE DO (15%) -> AT A GLANCE (31%) -> 250+ PEOPLE ACROSS 4 OFFICES (46%) -> Section @ 62% (62%) -> NEWS & INSIGHTS (77%) -> Footer (92%) -> Footer (100%).
 - **Hover Micro-Interaction (`www-xantium-com` · `primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-xantium-com`)**: Scaffold internal routes `/news-insights/xantium-training-week-2026` (detail, direct), `/careers` (about, direct), `/news-insights/xantiums-jacqueline-petts-recognized-among-50-leading-women-in-hedge-funds` (detail, direct) sharing the global header/footer shell and design tokens.

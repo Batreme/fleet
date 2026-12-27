@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: preymaker-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f1f3f5` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#131314` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#131314` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f1f3f5` | live computed `h1` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#859099` | `.news_news__vWCE1 .news_article... { color: #859099 }` |
 | **Structural Hairline Border** | `#353536` | calibrated hairline divider step between `#000000` and `#f1f3f5` |

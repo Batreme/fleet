@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-easyseller-it"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-easyseller-it"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **EASYSELLER · Sales Digital Agency** (`https://www.easyseller.it/`). Aiutiamo i brand e retail multibrand a crescere online attraverso percorsi completi di consulenza · digitalizzazione · gestione · promozi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1811ff`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1811ff` accents.
@@ -169,13 +169,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.py-4> — `www-easyseller-it`)**:
-   - Landmark `<header class="py-4 ready">` (`1440x76px`) hosting `EASYSELLER · Sales Digital Agency` navigation (`Instagram · LinkedIn · Facebook · Youtube · Servizi`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-bs-toggle="collapse"`), and stylesheet rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - Landmark `<header class="py-4 ready">` (`1440x76px`) hosting `EASYSELLER · Sales Digital Agency` navigation (`Instagram · LinkedIn · Facebook · Youtube · Servizi`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-bs-toggle="collapse"`), and stylesheet rule `.wpcf7 .hidden-fields-container { display: none; }`.
 2. **Hero Stage & Focal Lead (<section.hero_section> — `Elevate Your Sales`)**:
    - Landmark `<section class="hero_section">` presenting display lead `Elevate Your Sales` and copy excerpt *"Dal 2013 il nostro obiettivo è aiutarti a vendere di più, acquisi"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.py-5> — `E l e v a t e Y o u r S a l e s`)**:
-   - Landmark `<section class="py-5">` rendering section `E l e v a t e Y o u r S a l e s` with copy *"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi ris"*, asset references (`embed`, `styles.css`, `bootstrap.min.css`, `icomoon.css`), and grid rule `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - Landmark `<section class="py-5">` rendering section `E l e v a t e Y o u r S a l e s` with copy *"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi ris"*, asset references (`embed`, `styles.css`, `bootstrap.min.css`, `icomoon.css`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
 4. **Interactive Detail & Feature Matrix (<section.py-5:nth(2)> — `Aiutiamo i brand e retail multibra`)**:
-   - Landmark `<section class="py-5">` framing `Aiutiamo i brand e retail multibrand a crescere o...` and `Operatività concreta.` (*"Woman · Man · Kids Beachwear"*) with `#dddddd` surface cards, `#1811ff` accents, and `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`.
+   - Landmark `<section class="py-5">` framing `Aiutiamo i brand e retail multibrand a crescere o...` and `Operatività concreta.` (*"Woman · Man · Kids Beachwear"*) with `#dddddd` surface cards, `#1811ff` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
 5. **Colophon & Global Directory Footer (<footer.py-5> — `https://www.easyseller.it/`)**:
    - Landmark `<footer class="py-5">` anchoring `EASYSELLER · Sales Digital Agenc` footer links (`Instagram · LinkedIn · Facebook · Youtube · Servizi`), copy *"Woman · Man Beachwear"*, and `#86b7fe` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -263,16 +263,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-easyseller-it` (`EASYSELLER · Sales Digital Agency`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.py-4> — `www-easyseller-it`)**:
-   - DOM & Selectors: Landmark `<header class="py-4 ready">` (`1440x76px`) hosting `EASYSELLER · Sales Digital Agency` navigation (`Instagram · LinkedIn · Facebook · Youtube · Servizi`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-bs-toggle="collapse"`), and stylesheet rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - DOM & Selectors: Landmark `<header class="py-4 ready">` (`1440x76px`) hosting `EASYSELLER · Sales Digital Agency` navigation (`Instagram · LinkedIn · Facebook · Youtube · Servizi`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-bs-toggle="collapse"`), and stylesheet rule `.wpcf7 .hidden-fields-container { display: none; }`.
    - Responsive Contract: Header **Brand Header & Navigation Bar (<header.py-4> — www-easyseller-it)** (`www-easyseller-it`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:992px)` with `cubic-bezier(.6,0,.2,1)` transitions and links `Instagram · LinkedIn · Facebook · Youtube · Servizi`.
 2. **Hero Stage & Focal Lead (<section.hero_section> — `Elevate Your Sales`)**:
    - DOM & Selectors: Landmark `<section class="hero_section">` presenting display lead `Elevate Your Sales` and copy excerpt *"Dal 2013 il nostro obiettivo è aiutarti a vendere di più, acquisi"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `Elevate Your Sales`.
 3. **Primary Showcase & Content Grid (<section.py-5> — `E l e v a t e Y o u r S a l e s`)**:
-   - DOM & Selectors: Landmark `<section class="py-5">` rendering section `E l e v a t e Y o u r S a l e s` with copy *"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi ris"*, asset references (`embed`, `styles.css`, `bootstrap.min.css`, `icomoon.css`), and grid rule `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - DOM & Selectors: Landmark `<section class="py-5">` rendering section `E l e v a t e Y o u r S a l e s` with copy *"Alcuni dei brand che abbiamo supportato nel raggiungere nuovi ris"*, asset references (`embed`, `styles.css`, `bootstrap.min.css`, `icomoon.css`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.py-5> — E l e v a t e Y o u r S a l e s)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 97vw`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `1px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.py-5:nth(2)> — `Aiutiamo i brand e retail multibra`)**:
-   - DOM & Selectors: Landmark `<section class="py-5">` framing `Aiutiamo i brand e retail multibrand a crescere o...` and `Operatività concreta.` (*"Woman · Man · Kids Beachwear"*) with `#dddddd` surface cards, `#1811ff` accents, and `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`.
+   - DOM & Selectors: Landmark `<section class="py-5">` framing `Aiutiamo i brand e retail multibrand a crescere o...` and `Operatività concreta.` (*"Woman · Man · Kids Beachwear"*) with `#dddddd` surface cards, `#1811ff` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.py-5:nth(2)> — Aiutiamo i brand e retail multibra)** uses `100%`, `50%`, `10px`, `1.5rem` radii, `#1811ff` highlights, and assets (embed, styles.css, bootstrap.min.css).
 5. **Colophon & Global Directory Footer (<footer.py-5> — `https://www.easyseller.it/`)**:
    - DOM & Selectors: Landmark `<footer class="py-5">` anchoring `EASYSELLER · Sales Digital Agenc` footer links (`Instagram · LinkedIn · Facebook · Youtube · Servizi`), copy *"Woman · Man Beachwear"*, and `#86b7fe` structural dividers.
@@ -287,11 +287,11 @@ Scaffold `www-easyseller-it` (`EASYSELLER · Sales Digital Agency`) with these e
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.6,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-easyseller-it`)**:
+- `.wpcf7 .hidden-fields-container { display: none; }`
 - `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`
 - `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`
 - `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`
 - `form.submitting .wpcf7-spinner { visibility: visible; }`
-- `.wpcf7 .wpcf7-submit:disabled { cursor: not-allowed; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `www-easyseller-it` stylesheet.
 - **Selector `a:visited`**: `transition: all .7s` extracted from `www-easyseller-it` stylesheet.
@@ -300,7 +300,7 @@ Scaffold `www-easyseller-it` (`EASYSELLER · Sales Digital Agency`) with these e
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-easyseller-it`)**: Orchestrate `<section.hero_section>` (`Elevate Your Sales`, `172.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.6,0,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-easyseller-it`)**: Implement `wheel` progression up to `900px` across `5` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-easyseller-it`)**: Implement `wheel` progression up to `900px` across `5` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-easyseller-it`)**: Elevate Your Sales (0%) -> Elevate Your Sales (8%) -> Elevate Your Sales (17%) -> Elevate Your Sales (25%) -> Elevate Your Sales (33%).
 - **Hover & State Micro-Physics (`www-easyseller-it`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero_section>` and `<section.py-5>` with `cubic-bezier(.6,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-easyseller-it`)**: Scaffold internal routes `/servizi/e-commerce-by-shopify/` (detail, direct), `/about/` (about, direct), `/servizi/digital-advertising-meta-google/` (detail, direct) sharing the global header/footer shell and design tokens.

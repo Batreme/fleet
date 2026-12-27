@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bcgbuildingdesign-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bcgbuildingdesign-com-au"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3efe8` canvas, `
 
 - **Brand Essence & Persona**: **Building Designer Gold Coast · BCG Building Design** (`https://bcgbuildingdesign.com.au/`). Boutique building design studio in Gold Coast crafting high-end custom homes and major renovations, personally led from concept to constr...
 - **Final Redirected URL**: [https://www.bcgbuildingdesign.com.au/](https://www.bcgbuildingdesign.com.au/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3efe8` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3efe8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -71,12 +71,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3efe8` canvas, `
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--brand--beige` | `#f3efe8` | Brand / Palette Token |
-| `--font-family--body` | `"NeueHaasDisplay Pro",Arial,sans-serif` | Typography / Scale Token |
+| `--font-family--body` | `"NeueHaasDisplay Pro", Arial, sans-serif` | Typography / Scale Token |
 | `--_theme---text-color--primary` | `var(--neutral--black)` | Typography Ink Token |
 | `--_typography---body--body-line-height` | `var(--_typography---font-height--medium)` | Typography / Scale Token |
 | `--font-weight--semi-bold` | `600` | Typography / Scale Token |
 | `--_typography---body--body-letter-spacing` | `var(--_typography---letter-spacing--default)` | Typography / Scale Token |
-| `--font-family--heading` | `"NeueHaasDisplay Pro",Arial,sans-serif` | Typography Ink Token |
+| `--font-family--heading` | `"NeueHaasDisplay Pro", Arial, sans-serif` | Typography Ink Token |
 | `--_typography---h1--h1-font-size` | `3.5rem` | Typography / Scale Token |
 | `--_typography---h1--h1-line-height` | `var(--_typography---font-height--tiny)` | Typography / Scale Token |
 | `--_typography---h1--h1-font-weight` | `var(--font-weight--semi-bold)` | Typography / Scale Token |
@@ -99,7 +99,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3efe8` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--_typography---h1--h1-font-size: 3.5rem`, `--_typography---h1--h1-line-height: var(--_typography---font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--semi-bold)`; rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 600`); CSS variables `--_typography---h2--h2-font-size: 3em`, `--_typography---h2--h2-line-height: var(--_typography---font-height--medium)`, `--_typography---h2--h2-font-weight: var(--font-weight--bold)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 600`); CSS variables `--font-family--body: "NeueHaasDisplay Pro",Arial,sans-serif`, `--_typography---body--body-line-height: var(--_typography---font-height--medium)`, `--_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 600`); CSS variables `--font-family--body: "NeueHaasDisplay Pro", Arial, sans-serif`, `--_typography---body--body-line-height: var(--_typography---font-height--medium)`, `--_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default)`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 600`); CSS variables `--_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--_typography---letter-spacing--default)`, `--_typography---h2--h2-letter-spacing: var(--_typography---letter-spacing--default)`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -216,12 +216,12 @@ Declare and consume these exact custom properties extracted from `bcgbuildingdes
 :root {
   /* Building Designer Gold Coast · BCG Building Design (bcgbuildingdesign-com-au) — Live-Grounded CSS Variables */
   --brand--beige: #f3efe8; /* Brand / Palette Token (bcgbuildingdesign-com-au) */
-  --font-family--body: "NeueHaasDisplay Pro",Arial,sans-serif; /* Typography / Scale Token (bcgbuildingdesign-com-au) */
+  --font-family--body: "NeueHaasDisplay Pro", Arial, sans-serif; /* Typography / Scale Token (bcgbuildingdesign-com-au) */
   --_theme---text-color--primary: var(--neutral--black); /* Typography Ink Token (bcgbuildingdesign-com-au) */
   --_typography---body--body-line-height: var(--_typography---font-height--medium); /* Typography / Scale Token (bcgbuildingdesign-com-au) */
   --font-weight--semi-bold: 600; /* Typography / Scale Token (bcgbuildingdesign-com-au) */
   --_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default); /* Typography / Scale Token (bcgbuildingdesign-com-au) */
-  --font-family--heading: "NeueHaasDisplay Pro",Arial,sans-serif; /* Typography Ink Token (bcgbuildingdesign-com-au) */
+  --font-family--heading: "NeueHaasDisplay Pro", Arial, sans-serif; /* Typography Ink Token (bcgbuildingdesign-com-au) */
   --_typography---h1--h1-font-size: 3.5rem; /* Typography / Scale Token (bcgbuildingdesign-com-au) */
   --_typography---h1--h1-line-height: var(--_typography---font-height--tiny); /* Typography / Scale Token (bcgbuildingdesign-com-au) */
   --_typography---h1--h1-font-weight: var(--font-weight--semi-bold); /* Typography / Scale Token (bcgbuildingdesign-com-au) */
@@ -258,7 +258,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--_typography---h1--h1-font-size: 3.5rem`, `--_typography---h1--h1-line-height: var(--_typography---font-height--tiny)`, `--_typography---h1--h1-font-weight: var(--font-weight--semi-bold)`; rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 600`); CSS variables `--_typography---h2--h2-font-size: 3em`, `--_typography---h2--h2-line-height: var(--_typography---font-height--medium)`, `--_typography---h2--h2-font-weight: var(--font-weight--bold)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 600`); CSS variables `--font-family--body: "NeueHaasDisplay Pro",Arial,sans-serif`, `--_typography---body--body-line-height: var(--_typography---font-height--medium)`, `--_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 600`); CSS variables `--font-family--body: "NeueHaasDisplay Pro", Arial, sans-serif`, `--_typography---body--body-line-height: var(--_typography---font-height--medium)`, `--_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 600`); CSS variables `--_typography---body--body-letter-spacing: var(--_typography---letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: var(--_typography---letter-spacing--default)`, `--_typography---h2--h2-letter-spacing: var(--_typography---letter-spacing--default)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -301,7 +301,7 @@ Scaffold `bcgbuildingdesign-com-au` (`Building Designer Gold Coast · BCG Buildi
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`bcgbuildingdesign-com-au`)**: Orchestrate `<section.section>` (`Building Designer Gold Coast`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.46,0.45,0.94)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`bcgbuildingdesign-com-au`)**: Implement `native` progression up to `7922px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`bcgbuildingdesign-com-au`)**: Implement `native` progression up to `7922px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`bcgbuildingdesign-com-au`)**: Designing beautiful homes t... (0%) -> Every considered home begin... (13%) -> Every considered home begin... (24%) -> Every considered home begin... (36%) -> Every considered home begin... (61%) -> Thoughtful home design requ... (73%) -> Client Words (85%) -> Every considered home begin... (93%).
 - **Hover & State Micro-Physics (`bcgbuildingdesign-com-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.is-sticky>` with `cubic-bezier(0.25,0.46,0.45,0.94)` and `layoutId` active indicators.
 - **Multi-Page Routes (`bcgbuildingdesign-com-au`)**: Scaffold internal routes `/projects/keppel` (detail, direct), `/studio` (about, direct), `/projects/the-breeze-house` (detail, direct) sharing the global header/footer shell and design tokens.

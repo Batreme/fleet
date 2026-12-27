@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: zenobasi-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "zenobasi-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Zen Obasi — Art Director** (`https://zenobasi.com`). Art director and visual strategist working across identity, campaign and editorial for brands worldwide.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffffff`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffffff` accents.
@@ -127,16 +127,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ====================================================================== │
 │ [ <nav.lenis> (1440x111px)            | Index Index · Work Work · Ab ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <main.menu-toggle> (w=1440px)                          | │
+│ | HERO STAGE: <main.container> (w=1440px)                            | │
 │ | H1: Zen Obasi, Art Director                                        | │
 │ | Substrate: #000000 | Ink: #ffffff | Accent: #ffffff                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<main.nav-mask>) max-w: 1440px                      | │
+│ | SHOWCASE GRID (<main.menu-toggle>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | ART DIRECTION / VISUAL IDENT |  | Art Direction / Visual Ident | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<main.nav-line>) — Accepting Briefs for             | │
+│ | DETAIL MODULE (<main.nav-mask>) — Accepting Briefs for             | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer-pinne) | https://zenobasi.com                 │
 └────────────────────────────────────────────────────────────────────────┘
@@ -149,14 +149,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ====================================================================== │
 │ [ HEADER BAR (<nav.lenis>             ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<main.menu-toggle>) — 390px Vertical Lead              | │
+│ | HERO STAGE (<main.container>) — 390px Vertical Lead                | │
 │ | H1: Zen Obasi, Art Director                                        | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<main.nav-mask>) — 1-Col Stack                     | │
+│ | SHOWCASE STACK (<main.menu-toggle>) — 1-Col Stack                  | │
 │ | [ Item 1: ART DIRECTION / VISUAL IDENTITY                        ] | │
 │ | [ Item 2: Art Direction / Visual Identity                        ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<main.nav-line>) — 1-Col (Accepting Briefs f)        | │
+│ | DETAIL STACK (<main.nav-mask>) — 1-Col (Accepting Briefs f)        | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer-pinne) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -165,12 +165,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.lenis> — `zenobasi-com`)**:
    - Landmark `<nav class="lenis">` (`1440x111px`) hosting `Zen Obasi — Art Director` navigation (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), DOM attributes (`data-copy="lines"`, `data-copy="lines"`, `data-copy="lines"`), and stylesheet rule `body { font-family:var(--font-sans),sans-serif;background-color:var(--base-300)... }`.
-2. **Hero Stage & Focal Lead (<main.menu-toggle> — `Zen Obasi, Art Director`)**:
-   - Landmark `<main class="menu-toggle">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<main.nav-mask> — `ART DIRECTION / VISUAL IDENTITY`)**:
-   - Landmark `<main class="nav-mask">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
-4. **Interactive Detail & Feature Matrix (<main.nav-line> — `Art Direction / Visual Identity`)**:
-   - Landmark `<main class="nav-line">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
+2. **Hero Stage & Focal Lead (<main.container> — `Zen Obasi, Art Director`)**:
+   - Landmark `<main class="container">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.menu-toggle> — `ART DIRECTION / VISUAL IDENTITY`)**:
+   - Landmark `<main class="menu-toggle">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
+4. **Interactive Detail & Feature Matrix (<main.nav-mask> — `Art Direction / Visual Identity`)**:
+   - Landmark `<main class="nav-mask">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
 5. **Colophon & Global Directory Footer (<footer.footer-pinned> — `https://zenobasi.com`)**:
    - Landmark `<footer class="footer-pinned footer-simple">` anchoring `Zen Obasi — Art Director` footer links (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), copy *"Zen Obasi Zen Obasi"*, and `#383838` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -251,15 +251,15 @@ Scaffold `zenobasi-com` (`Zen Obasi — Art Director`) with these exact structur
 1. **Brand Header & Navigation Bar (<nav.lenis> — `zenobasi-com`)**:
    - DOM & Selectors: Landmark `<nav class="lenis">` (`1440x111px`) hosting `Zen Obasi — Art Director` navigation (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), DOM attributes (`data-copy="lines"`, `data-copy="lines"`, `data-copy="lines"`), and stylesheet rule `body { font-family:var(--font-sans),sans-serif;background-color:var(--base-300)... }`.
    - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.lenis> — zenobasi-com)** (`zenobasi-com`) adapts across `@media (max-width:600px)`, `@media (hover:none) and (pointer:coarse),(max-width:1024px)`, `@media (max-width:1000px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`.
-2. **Hero Stage & Focal Lead (<main.menu-toggle> — `Zen Obasi, Art Director`)**:
-   - DOM & Selectors: Landmark `<main class="menu-toggle">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
+2. **Hero Stage & Focal Lead (<main.container> — `Zen Obasi, Art Director`)**:
+   - DOM & Selectors: Landmark `<main class="container">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×872px` mobile) sets `#000000` background with `#ffffff` headline `Zen Obasi, Art Director`.
-3. **Primary Showcase & Content Grid (<main.nav-mask> — `ART DIRECTION / VISUAL IDENTITY`)**:
-   - DOM & Selectors: Landmark `<main class="nav-mask">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
-   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.nav-mask> — ART DIRECTION / VISUAL IDENTITY)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18rem`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--edge)` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<main.nav-line> — `Art Direction / Visual Identity`)**:
-   - DOM & Selectors: Landmark `<main class="nav-line">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
-   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.nav-line> — Art Direction / Visual Identity)** uses `0.5rem`, `0.375rem` radii, `#ffffff` highlights, and assets (2adbc45882a5a7c5.p.woff2, zenobasi.com, manifest.json).
+3. **Primary Showcase & Content Grid (<main.menu-toggle> — `ART DIRECTION / VISUAL IDENTITY`)**:
+   - DOM & Selectors: Landmark `<main class="menu-toggle">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.menu-toggle> — ART DIRECTION / VISUAL IDENTITY)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18rem`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--edge)` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.nav-mask> — `Art Direction / Visual Identity`)**:
+   - DOM & Selectors: Landmark `<main class="nav-mask">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.nav-mask> — Art Direction / Visual Identity)** uses `0.5rem`, `0.375rem` radii, `#ffffff` highlights, and assets (2adbc45882a5a7c5.p.woff2, zenobasi.com, manifest.json).
 5. **Colophon & Global Directory Footer (<footer.footer-pinned> — `https://zenobasi.com`)**:
    - DOM & Selectors: Landmark `<footer class="footer-pinned footer-simple">` anchoring `Zen Obasi — Art Director` footer links (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), copy *"Zen Obasi Zen Obasi"*, and `#383838` structural dividers.
    - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer-pinned> — https://zenobasi.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--edge)` lateral canvas padding with `18rem` grid gap and attributes (data-copy="lines", data-copy="lines", data-copy="lines").
@@ -283,10 +283,10 @@ Scaffold `zenobasi-com` (`Zen Obasi — Art Director`) with these exact structur
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Dynamic Hero Entry Choreography (`zenobasi-com`)**: Orchestrate `<main.menu-toggle>` (`Zen Obasi, Art Director`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`zenobasi-com`)**: Implement `wheel` progression up to `900px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Dynamic Hero Entry Choreography (`zenobasi-com`)**: Orchestrate `<main.container>` (`Zen Obasi, Art Director`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`zenobasi-com`)**: Implement `wheel` progression up to `900px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`zenobasi-com`)**: Hero (0%) -> Hero (20%).
-- **Hover & State Micro-Physics (`zenobasi-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.menu-toggle>` and `<main.nav-mask>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Hover & State Micro-Physics (`zenobasi-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.container>` and `<main.menu-toggle>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `zenobasi-com`.

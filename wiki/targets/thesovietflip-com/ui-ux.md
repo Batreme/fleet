@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: thesovietflip-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 36px`, `line-height: 45px`, `font-weight: 700`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 20px`, `line-height: 22px`, `font-weight: 800`); rule `h2` (`font-size: 27px`, `line-height: 1.08`, `font-weight: 800`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--map-body-font: "Jost",sans-serif`; rule `p` (`line-height: 1.2`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--map-body-font: "Jost", sans-serif`; rule `p` (`line-height: 1.2`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`); rule `small` (`font-size: 12px`, `font-weight: 400`)
 
 ---
@@ -52,9 +52,9 @@ http_status: 200
 | `--red` | `#903c32` | Color / Atmospheric Token |
 | `--site-cursor` | `url(/cursors/arrow.png),auto` | Design System Custom Token |
 | `--link-cursor` | `url(/cursors/magnifier.png),pointer` | Typography Ink Token |
-| `--map-heading-font` | `"Russo One",sans-serif` | Typography Ink Token |
+| `--map-heading-font` | `"Russo One", sans-serif` | Typography Ink Token |
 | `--map-heading-weight` | `400` | Typography Ink Token |
-| `--map-body-font` | `"Jost",sans-serif` | Typography / Scale Token |
+| `--map-body-font` | `"Jost", sans-serif` | Typography / Scale Token |
 | `--drawer-side` | `1` | Design System Custom Token |
 | `--drawer-progress` | `0` | Design System Custom Token |
 | `--peek` | `0px` | Dimension / Scale Token |

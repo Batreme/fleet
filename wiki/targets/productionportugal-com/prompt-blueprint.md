@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: productionportugal-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "productionportugal-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Production Portugal: Your trusted film production company in Portugal an...** (`https://productionportugal.com/`). Dive into cinematic excellence with expert location scouting. Explore possibilities with Production Portugal - Your Trusted film producti...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#ff0063`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff0063` accents.
@@ -61,12 +61,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#f
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ff0080` | `var(--base-bg)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#001eff` | `.typography-body-bold.wip { background-color: #001eff }` |
 | **Interactive Accent / Highlight** | `#ff0063` | `var(--_colours---brand)` in `:root` |
 | **Secondary / Muted Copy** | `#808080` | `.current-project-text-grey { color: grey }` (`#808080`) |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--_colours---color--grey--grey-100`)** | `#6b6d79` | `var(--_colours---color--grey--grey-100)` in `:root` |
 | **Variable Token (`--home__about__links-edge`)** | `#ff1972` | `var(--home__about__links-edge)` in `:root` |
+| **Variable Token (`--base-bg`)** | `#ff0080` | `var(--base-bg)` in `:root` |
 | **Variable Token (`--blob-1`)** | `#ff126f` | `var(--blob-1)` in `:root` |
 | **Variable Token (`--blob-2`)** | `#a3003f` | `var(--blob-2)` in `:root` |
 | **Variable Token (`--vignette`)** | `#590224` | `var(--vignette)` in `:root` |
@@ -179,7 +180,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#f
 3. **Primary Showcase & Content Grid (<section.home__about> — `Featured Work & Interactive Showca`)**:
    - Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.home__brands> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
+   - Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#001eff` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://productionportugal.com/`)**:
    - Landmark `<footer class="footer">` anchoring `Production Portugal: Your truste` footer links (`[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`), copy *"Volkswagen Abt E-Line"*, and `#3898ec` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -242,12 +243,13 @@ Declare and consume these exact custom properties extracted from `productionport
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ff0080` — grounded in `var(--base-bg)` in `:root`
+- **Elevated Surface / Card Substrate**: `#001eff` — grounded in `.typography-body-bold.wip { background-color: #001eff }`
 - **Interactive Accent / Highlight**: `#ff0063` — grounded in `var(--_colours---brand)` in `:root`
 - **Secondary / Muted Copy**: `#808080` — grounded in `.current-project-text-grey { color: grey }` (`#808080`)
 - **Structural Hairline Border**: `#3898ec` — grounded in `.w-select:focus { border-color: #3898ec }`
 - **Variable Token (`--_colours---color--grey--grey-100`)**: `#6b6d79` — grounded in `var(--_colours---color--grey--grey-100)` in `:root`
 - **Variable Token (`--home__about__links-edge`)**: `#ff1972` — grounded in `var(--home__about__links-edge)` in `:root`
+- **Variable Token (`--base-bg`)**: `#ff0080` — grounded in `var(--base-bg)` in `:root`
 - **Variable Token (`--blob-1`)**: `#ff126f` — grounded in `var(--blob-1)` in `:root`
 - **Variable Token (`--blob-2`)**: `#a3003f` — grounded in `var(--blob-2)` in `:root`
 - **Variable Token (`--vignette`)**: `#590224` — grounded in `var(--vignette)` in `:root`
@@ -283,7 +285,7 @@ Scaffold `productionportugal-com` (`Production Portugal: Your trusted film produ
    - DOM & Selectors: Landmark `<section class="home__about">` rendering section `Featured Work & Interactive Showcase` with copy *"Hinge Can't Believe We Met on Hinge"*, asset references (`cdn.prod.website-files.com`, `psp-6eb01f.webflow.shared.c80d7d9...`, `6a68884496439a79375f31d1_PSP-Logo...`, `6a688844292fe50b266154c7_PSP-Logo...`), and grid rule `dfn { font-style: italic; }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home__about> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home__brands> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#ff0080` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
+   - DOM & Selectors: Landmark `<section class="home__brands">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Xfinity - We Love To Update"*) with `#001eff` surface cards, `#ff0063` accents, and `mark { color: 000; background: ff0; }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home__brands> — Technical Architecture & Narrative)** uses `3px`, `100%`, `50%`, `2px` radii, `#ff0063` highlights, and assets (cdn.prod.website-files.com, psp-6eb01f.webflow.shared.c80d7d9..., 6a68884496439a79375f31d1_PSP-Logo...).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://productionportugal.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Production Portugal: Your truste` footer links (`[ WORK ] · [ Commercials ] · [ Long Format ] · [ DIRECTORS ] · [ CLIENTS ]`), copy *"Volkswagen Abt E-Line"*, and `#3898ec` structural dividers.
@@ -311,7 +313,7 @@ Scaffold `productionportugal-com` (`Production Portugal: Your trusted film produ
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`productionportugal-com`)**: Orchestrate `<section.home__hero>` (`Production Portugal: Your trusted...`, `96.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`productionportugal-com`)**: Implement `native` progression up to `7800px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`productionportugal-com`)**: Implement `native` progression up to `7800px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`productionportugal-com`)**: Hero (0%) -> Section @ 12% (12%) -> ®WE’RE A LEADING PREMIUM FU... (25%) -> ®WE’RE A LEADING PREMIUM FU... (49%) -> ®WE’RE A LEADING PREMIUM FU... (62%) -> ®WE’RE A LEADING PREMIUM FU... (86%) -> ®WE’RE A LEADING PREMIUM FU... (99%) -> ®WE’RE A LEADING PREMIUM FU... (100%).
 - **Hover & State Micro-Physics (`productionportugal-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home__hero>` and `<section.home__about>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`productionportugal-com`)**: Scaffold internal routes `/work` (listing, direct), `/about-us` (about, direct), `/long-format` (other, direct) sharing the global header/footer shell and design tokens.

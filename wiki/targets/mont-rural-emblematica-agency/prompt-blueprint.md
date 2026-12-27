@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mont-rural-emblematica-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "mont-rural-emblematica-agency"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#37482f` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MontRural — Private Masia Among the Vineyards of Penedès** (`https://mont-rural.emblematica.agency`). Rent a masia for a peaceful and cozy getaway just an hour's drive from Barcelona. Perfect for nature retreats, family gatherings, and int...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#37482f` canvas, `#f8e8c5` ink, `#f95d51` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#37482f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f8e8c5` primary typography and `#f95d51` accents.
@@ -78,12 +78,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#37482f` canvas, `
 | `--line-height` | `1` | Typography / Scale Token |
 | `--dot` | `calc(var(--size)/2)` | Design System Custom Token |
 | `--offset-y` | `calc((1em*var(--line-height) - var(--size))/2)` | Dimension / Scale Token |
-| `--t-headline-font` | `'Playfair',Arial,sans-serif` | Typography / Scale Token |
-| `--t-text-font` | `'Arial',Arial,sans-serif` | Typography Ink Token |
+| `--t-headline-font` | `'Playfair', Arial, sans-serif` | Typography / Scale Token |
+| `--t-text-font` | `'Arial', Arial, sans-serif` | Typography Ink Token |
 | `--uc-typo-fontsize-Bi2HZBV1z` | `82px` | Typography / Scale Token |
 | `--uc-typo-fontweight-Bi2HZBV1z` | `400` | Typography / Scale Token |
 | `--uc-typo-letterspacing-Bi2HZBV1z` | `-6.5px` | Layout / Spatial Grid Token |
-| `--uc-typo-fontfamily-Bi2HZBV1z` | `var(--t-headline-font,Arial)` | Typography / Scale Token |
+| `--uc-typo-fontfamily-Bi2HZBV1z` | `var(--t-headline-font, Arial)` | Typography / Scale Token |
 | `--uc-typo-lineheight-Bi2HZBV1z` | `.9` | Layout / Spatial Grid Token |
 
 ---
@@ -218,12 +218,12 @@ Declare and consume these exact custom properties extracted from `mont-rural-emb
   --line-height: 1; /* Typography / Scale Token (mont-rural-emblematica-agency) */
   --dot: calc(var(--size)/2); /* Design System Custom Token (mont-rural-emblematica-agency) */
   --offset-y: calc((1em*var(--line-height) - var(--size))/2); /* Dimension / Scale Token (mont-rural-emblematica-agency) */
-  --t-headline-font: 'Playfair',Arial,sans-serif; /* Typography / Scale Token (mont-rural-emblematica-agency) */
-  --t-text-font: 'Arial',Arial,sans-serif; /* Typography Ink Token (mont-rural-emblematica-agency) */
+  --t-headline-font: 'Playfair', Arial, sans-serif; /* Typography / Scale Token (mont-rural-emblematica-agency) */
+  --t-text-font: 'Arial', Arial, sans-serif; /* Typography Ink Token (mont-rural-emblematica-agency) */
   --uc-typo-fontsize-Bi2HZBV1z: 82px; /* Typography / Scale Token (mont-rural-emblematica-agency) */
   --uc-typo-fontweight-Bi2HZBV1z: 400; /* Typography / Scale Token (mont-rural-emblematica-agency) */
   --uc-typo-letterspacing-Bi2HZBV1z: -6.5px; /* Layout / Spatial Grid Token (mont-rural-emblematica-agency) */
-  --uc-typo-fontfamily-Bi2HZBV1z: var(--t-headline-font,Arial); /* Typography / Scale Token (mont-rural-emblematica-agency) */
+  --uc-typo-fontfamily-Bi2HZBV1z: var(--t-headline-font, Arial); /* Typography / Scale Token (mont-rural-emblematica-agency) */
   --uc-typo-lineheight-Bi2HZBV1z: .9; /* Layout / Spatial Grid Token (mont-rural-emblematica-agency) */
 }
 
@@ -295,7 +295,7 @@ Scaffold `mont-rural-emblematica-agency` (`MontRural — Private Masia Among the
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`mont-rural-emblematica-agency`)**: Orchestrate `<div.t-records>` (`MontRural — Private Masia Among t...`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5,0,.75,0)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`mont-rural-emblematica-agency`)**: Implement `native` progression up to `13077px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`mont-rural-emblematica-agency`)**: Implement `native` progression up to `13077px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`mont-rural-emblematica-agency`)**: Hero (0%) -> Section @ 7% (7%) -> Section @ 28% (28%) -> Section @ 42% (42%) -> Section @ 63% (63%) -> Section @ 77% (77%) -> Footer / Bottom (98%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`mont-rural-emblematica-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.t-records>` and `<div.t-records_animated>` with `cubic-bezier(.5,0,.75,0)` and `layoutId` active indicators.
 

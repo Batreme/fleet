@@ -30,18 +30,19 @@ This playbook synthesizes verified telemetry from top live `behavioral_journey_v
   - [www-gravelleduparc-com](../targets/www-gravelleduparc-com/overview.md) — Editorial event showcase (`Lenis` + `GSAP/ScrollTrigger` + `Framer Motion`).
   - [equitifyasset-com](../targets/equitifyasset-com/overview.md) — Financial platform (`Lenis` + `Framer Motion`, crisp structured section reveals).
   - [untitledfilm-framer-website](../targets/untitledfilm-framer-website/overview.md) — Dark film/director showcase (`Lenis` + `Framer Motion`, optical framing).
-- **Cross-Engine Hero, Scroll & Spatial Craft References**:
+- **Cross-Engine Hero, Scroll & Spatial Craft References (Live `behavioral_journey_v2`)**:
   - [twohalves-co](../targets/twohalves-co/overview.md) — Dual-tone split hero, `cubic-bezier(0.22, 1, 0.36, 1)` settle curve.
-  - [stillform-homes](../targets/stillform-homes/overview.md) — Full-bleed optical frame with `mix-blend-mode: difference` header.
   - [microdose-studio](../targets/microdose-studio/overview.md) — Kinetic studio pacing (`Lenis` + `GSAP/ScrollTrigger`, `cubic-bezier(0.22, 1, 0.36, 1)`).
   - [preymaker-com](../targets/preymaker-com/overview.md) — Cinematic VFX grid (`cubic-bezier(0.19, 1, 0.22, 1)`, 12-column editorial rhythm).
   - [arcteryx-com_us-en-explore-system0](../targets/arcteryx-com_us-en-explore-system0/overview.md) — Pinned scroll track math & intro replay-fatigue suppression.
   - [www-anduril-com](../targets/www-anduril-com/overview.md) — WebGL spatial cockpit under `pointer-events: none` telemetry HUD.
   - [pda-archi_en](../targets/pda-archi_en/overview.md) — `Lenis` architectural cadence (`cubic-bezier(0.23, 1, 0.32, 1)`), dual Grid/Tabular archive.
-  - [www-romainavalle-dev](../targets/www-romainavalle-dev/overview.md) — Floating bottom pill navigation dock & canvas footer stage.
-  - [recurziv-com](../targets/recurziv-com/overview.md) — `55vw` slide-over case-study inspection drawer.
   - [errormade-tech](../targets/errormade-tech/overview.md) — Dark mathematical grid + `Lenis` + `cubic-bezier(0.22, 1, 0.36, 1)`.
   - [www-plugandplaydesign-co-uk](../targets/www-plugandplaydesign-co-uk/overview.md) — Strict `prefers-reduced-motion: reduce` discipline & chunked hero media.
+- **Historical Qualitative Dossiers *(archived structural references; currently `status: blocked` and excluded from live retrieval)***:
+  - [stillform-homes](../targets/stillform-homes/overview.md) — Full-bleed optical frame with `mix-blend-mode: difference` header.
+  - [www-romainavalle-dev](../targets/www-romainavalle-dev/overview.md) — Floating bottom pill navigation dock & canvas footer stage.
+  - [recurziv-com](../targets/recurziv-com/overview.md) — `55vw` slide-over case-study inspection drawer.
 
 ---
 
@@ -57,7 +58,7 @@ Never collapse unrelated verticals into a generic centered headline + subcopy + 
 | **`dual-tone-split-hero`** | Brand Studio, Editorial, Architecture | `50/50` or `58/42` vertical tectonic split (`--canvas-bg` vs inverted `--ink-primary` or `--surface-elevated`) divided by a `1px` animated seam; opposing typographic lead and focal visual frame that counter-translate subtly (`±4%` Y) on scroll. |
 | **`webgl-spatial-cockpit`** | AI, Robotics, Hardware, Experimental | Multi-plane spatial layering: `z-0` full-bleed interactive Three.js / Canvas stage, `z-10 pointer-events-none` monospace telemetry HUD with corner reticles & live coordinate/FPS readout, `z-20 pointer-events-auto` mode switcher & primary CTA. |
 | **`atelier-product-spotlight`** | Luxury E-Commerce, Fashion, Ceramics, Hospitality | Asymmetric `min-h-[90svh]` showcase pairing serene editorial serif display with an aspect-ratio-locked (`3:4` or `4:5`) tactile hero frame, floating material/edition spec tag, subtle hover optical zoom (`scale: 1 -> 1.035`), and a single high-contrast primary action. |
-| **`full-bleed-optical-frame`** | Photography, Film, Culture & Art | Edge-to-edge `100svh` visual plate under a transparent `mix-blend-mode: difference` floating header, bottom monospace plate index (`01 / 06`, location/medium, scroll scrub bar), and cross-fading focal frame switcher. |
+| **`full-bleed-optical-frame`** | Photography, Film, Culture & Art | Edge-to-edge `100svh` visual plate under a transparent `mix-blend-mode: difference` floating header backed by a calibrated top gradient scrim (`linear-gradient(to bottom, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0) 22%)`, `pointer-events: none`) for `>= 4.5:1` header contrast, bottom monospace plate index (`01 / 06`, location/medium, scroll scrub bar), and cross-fading focal frame switcher. |
 | **`interactive-telemetry-stage`** | SaaS, Developer Tools, Fintech | Structured 12-col split/bento hero: crisp value-proposition `H1` + primary/secondary actions on cols `1–6` paired with a live, stateful interactive mini-workbench on cols `7–12` (`layoutId` mode tabs, tabular-nums metrics — zero static screenshot mockups). |
 
 ### 1.2 Decoupling Visual Minimalism from Motion Tier (4-Tier Physics Model)
@@ -79,7 +80,7 @@ Every `refined`, `expressive`, and `cinematic` hero must obey an explicit beat-b
 | :--- | :--- | :--- | :--- |
 | **`0ms–120ms`** | Canvas & Hairline Guides | Immediate `--canvas-bg` paint (zero white flash); `1px` structural guide rules draw via `scaleX: 0 -> 1` (`transformOrigin: "left"`, `0.55s`, `[0.22, 1, 0.36, 1]`). | Instant substrate and static hairlines (zero entrance delay). |
 | **`100ms–320ms`** | Header & Index Eyebrow | Single-row fixed header (`64px`) & monospace coordinate eyebrow lift in (`opacity: 0 -> 1`, `y: 10px -> 0`). | Gentle opacity fade (`0.35s`, `y: 6px -> 0`). |
-| **`180ms–720ms`** | Kinetic Display `H1` | Masked line-by-line reveal inside `overflow: hidden` wrappers: `y: "105%" -> "0%"` (or `clipPath: "inset(0 0 100% 0)" -> "inset(0 0 0% 0)"`), stagger `0.07s` per line, `0.72s`, ease `[0.22, 1, 0.36, 1]`. **LCP Guard**: first line is rendered immediately in DOM (never `display: none` or hydration-blocked splash preloader). | Soft masked lift (`y: "35%" -> "0%"`, `opacity: 0 -> 1`, stagger `0.05s`, `0.55s`). |
+| **`180ms–720ms`** | Kinetic Display `H1` | Masked line-by-line reveal inside `overflow: hidden` wrappers: `y: "105%" -> "0%"` (or `clipPath: "inset(0 0 100% 0)" -> "inset(0 0 0% 0)"`), `delayChildren: 0.14`, stagger `0.07s` per line, `0.72s`, ease `[0.22, 1, 0.36, 1]`. **LCP Guard**: first line is rendered immediately in DOM (never `display: none` or hydration-blocked splash preloader). | Calm masked lift (`180ms–680ms` beat: `y: "44%" -> "0%"`, `opacity: 0 -> 1`, `delayChildren: 0.18`, stagger `0.05s`, `0.56s`, settling within `950ms`). |
 | **`340ms–900ms`** | Focal Media / Canvas Stage | Curtain reveal `clipPath: "inset(6% 0 0 0)" -> "inset(0% 0 0 0)"` paired with optical settle `scale: 1.06 -> 1.0` (`0.85s`, `[0.22, 1, 0.36, 1]`) inside an explicit aspect-ratio-locked container (zero CLS). | Smooth opacity & subtle settle (`scale: 1.025 -> 1.0`, `0.65s`). |
 | **`520ms–1020ms`** | Primary CTA & Subcopy / Telemetry | Staggered entrance (`y: 16px -> 0`, `opacity: 0 -> 1`, calibrated spring `{ stiffness: 260, damping: 28 }`). | Opacity + `8px` lift (`0.4s`, `SPRING_SILK`). |
 | **`900ms–1200ms`** | Idle → Scroll Handoff | Fine-pointer idle interactions activate (magnetic CTA `±8px` via `useSpring`, subtle focal pointer tilt/drift `±10px`, or slow shader drift). Once `scrollY > 24px`, idle offset yields smoothly to scroll-linked exit transforms. | No ambient idle loop; motion responds solely to direct hover, focus, or click. |
@@ -89,7 +90,7 @@ Every `refined`, `expressive`, and `cinematic` hero must obey an explicit beat-b
 - **Hero Exit Mechanics (`expressive` / `cinematic`)**: Bind `useScroll({ target: heroRef, offset: ["start start", "end start"] })` strictly to GPU-composited properties:
   - Focal media/stage inside `overflow-hidden`: `y: [0, 72]` (`px`) and `scale: [1, 1.05]`.
   - Headline column: upward drift `y: [0, -32]` and `opacity: [1, 0.25]`.
-  - Fixed header: past `scrollY > 40px`, reveal `1px solid var(--hairline-border)` bottom rule and subtle translucent backdrop tint (except `full-bleed-optical-frame` / `tectonic-architectural-grid`, which preserve transparent `mix-blend-mode: difference`).
+  - Fixed header: past `scrollY > 40px`, reveal `1px solid var(--hairline-border)` bottom rule and subtle translucent backdrop tint (except `full-bleed-optical-frame` / `tectonic-architectural-grid`, which preserve transparent `mix-blend-mode: difference` backed on full-bleed plates by a calibrated top gradient scrim `rgba(0,0,0,0.32) → transparent` over the top `22%` with `pointer-events: none`).
 - **Intro Replay-Fatigue Guard**: For long cinematic intros (pattern from `arcteryx-com_us-en-explore-system0`), store `sessionStorage.setItem("hero-intro-seen", "1")` and fast-forward entry delays (`0.2×`) on in-session back-navigation.
 
 ---
@@ -121,34 +122,40 @@ export const SPRING_PLAYFUL = { type: "spring", stiffness: 380, damping: 20, mas
 
 ### 2.2 Global Root Accessibility & Typed Hero Masked Line-Stagger `variants`
 
-Wrap the application shell once in `<MotionConfig reducedMotion="user">` so every descendant `motion.*` node honors OS accessibility settings automatically:
+Wrap the application shell once in `<MotionConfig reducedMotion="user">` so every descendant `motion.*` node neutralizes positional travel automatically. Because `<MotionConfig>` alone preserves `delayChildren`, `staggerChildren`, and opacity durations, **always pair it with `useReducedMotion()`** to swap hero/variant transitions to `{ delay: 0, duration: 0.15 }` with zero stagger:
 
 ```tsx
 "use client";
-import { MotionConfig, motion, type Variants } from "motion/react";
+import { MotionConfig, motion, useReducedMotion, type Variants } from "motion/react";
 import { EASE_OUT_QUART } from "@/lib/motion";
 
 export function MotionRoot({ children }: { children: React.ReactNode }) {
   return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
 }
 
-export const heroContainerVariants: Variants = {
-  hidden: {},
-  visible: {
-    transition: { staggerChildren: 0.07, delayChildren: 0.15 },
-  },
-};
-
-export const maskedLineVariants: Variants = {
-  hidden: { y: "105%", opacity: 0 },
-  visible: {
-    y: "0%",
-    opacity: 1,
-    transition: { duration: 0.72, ease: EASE_OUT_QUART },
-  },
-};
-
 export function KineticHeroHeadline({ lines }: { lines: string[] }) {
+  const reduce = useReducedMotion();
+
+  const heroContainerVariants: Variants = {
+    hidden: {},
+    visible: {
+      transition: reduce
+        ? { staggerChildren: 0, delayChildren: 0 }
+        : { staggerChildren: 0.07, delayChildren: 0.14 },
+    },
+  };
+
+  const maskedLineVariants: Variants = {
+    hidden: { y: reduce ? "0%" : "105%", opacity: 0 },
+    visible: {
+      y: "0%",
+      opacity: 1,
+      transition: reduce
+        ? { delay: 0, duration: 0.15 }
+        : { duration: 0.72, ease: EASE_OUT_QUART },
+    },
+  };
+
   return (
     <motion.h1
       variants={heroContainerVariants}
@@ -270,7 +277,7 @@ flowchart TD
 
 ### 4.2 Strict `prefers-reduced-motion: reduce` Guarantee
 
-- Root `<MotionConfig reducedMotion="user">` disables positional transforms while keeping opacity state clarity.
+- Root `<MotionConfig reducedMotion="user">` disables positional transforms while keeping opacity state clarity; **mandatorily pair with `useReducedMotion()`** so reduced-motion users receive `{ delay: 0, duration: 0.15 }` with zero `delayChildren` / `staggerChildren` wait.
 - Pair with a CSS fallback rule disabling non-essential keyframe loops and smooth-scroll inertia:
 
 ```css
@@ -344,7 +351,7 @@ Every generated application must invent **one domain-authentic Signature Interac
 2. **Scroll-Linked Delta Verified**: Scrolling `0% → 25% → 50% → 75% → 100%` updates the progress indicator / sticky header / bounded transforms smoothly with zero stuck `opacity: 0` chapters.
 3. **Interactive State Verified**: Clicking `layoutId` tabs/filters and opening/closing drawers (`click` + `Escape`) mutates DOM state cleanly with zero console errors or layout shift.
 4. **Desktop & Mobile Geometry Verified**: Zero horizontal overflow (`scrollWidth <= innerWidth`) at both `1440×900` and `390×844`; all touch targets `>= 44×44px`; magnetic/pointer effects strictly gated to `(hover: hover) and (pointer: fine)`.
-5. **Reduced-Motion Verified**: Under `prefers-reduced-motion: reduce`, all content renders immediately visible at `opacity: 1` with zero broken masks or active scroll-jacking.
+5. **Reduced-Motion Verified**: Under `prefers-reduced-motion: reduce`, `<MotionConfig reducedMotion="user">` paired with `useReducedMotion()` (`{ delay: 0, duration: 0.15 }`, zero stagger) renders 100% of content immediately visible at `opacity: 1` with zero broken masks or active scroll-jacking.
 
 ---
 
@@ -355,3 +362,4 @@ Every generated application must invent **one domain-authentic Signature Interac
 - [Technology & Experimental Patterns](tech-and-experimental-patterns.md) — Multi-plane WebGL spatial cockpits, `pointer-events-none` telemetry HUDs, PBR shader pipelines, and obsidian phosphor tokens.
 - [Agent Harness Principles](agent-harness-principles.md) — Strict repository boundary (`fleet` holds skills & wiki only; all generated apps live in isolated external repositories).
 - [UI Prompt Composer Venture](../ventures/2026-12-04-ui-prompt-composer.md) — Hybrid retrieval & deterministic validation pipeline over 435 live `behavioral_journey_v2` blueprints.
+- [Catalog v3 Hygiene, Dynamic Hero Motion Backfill & 9.5+ Framer Motion Composer Loop](../ventures/2026-12-26-catalog-v3-motion-composer-9-5-loop.md) — 575-target audit, 435-blueprint v3 backfill, live Next.js 15 + Framer Motion feedback loop (`useReducedMotion()`, optical top gradient scrim, refined-tier H1 calibration).

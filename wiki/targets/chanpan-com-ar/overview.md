@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: chanpan-com-ar"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://chanpan.com.ar"
 final_url: "https://chanpan.com.ar/CH/"
 status: analyzed

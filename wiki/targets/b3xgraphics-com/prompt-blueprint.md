@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: b3xgraphics-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "b3xgraphics-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **B3X Graphics · Freelance Sports Art Director & Designer** (`https://b3xgraphics.com/`). B3X Graphics: freelance art direction and design specialising in sport. Branding, campaign design and socials content for some of the big...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#04b5ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#02132c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#04b5ff` accents.
@@ -310,7 +310,7 @@ Scaffold `b3xgraphics-com` (`B3X Graphics · Freelance Sports Art Director & Des
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.b3xr-feat>` and `<section.b3xt>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`b3xgraphics-com`)**: Orchestrate `<section.b3xr-feat>` (`B3X GRAPHICS STUDIO`, `110.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`b3xgraphics-com`)**: Implement `native` progression up to `5914px` across `6` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`b3xgraphics-com`)**: Implement `native` progression up to `5914px` across `6` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`b3xgraphics-com`)**: B3X GRAPHICS STUDIO (0%) -> FEATURED PROJECTS (17%) -> AI Policy (34%) -> AI Policy (51%) -> AI Policy (68%) -> AI Policy (85%).
 - **Navigation Drawer / Menu State (`b3xgraphics-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`b3xgraphics-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.b3xr-feat>` and `<section.b3xt>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.

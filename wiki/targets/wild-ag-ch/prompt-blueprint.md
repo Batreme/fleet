@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: wild-ag-ch"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "wild-ag-ch"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf9f4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Wild AG – Entwicklung von Liegenschaften & Immobilien** (`https://wild-ag.ch/`). Die Wild AG analysiert und entwickelt Grundstücke mit Potenzial. Wir bewerten Areale strategisch und mit dem Ziel, Eigentümer eine nachha...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf9f4` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf9f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -306,7 +306,7 @@ Scaffold `wild-ag-ch` (`Wild AG – Entwicklung von Liegenschaften & Immobilien`
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`wild-ag-ch`)**: Orchestrate `<section.hero>` (`EXKLUSIVE BAUPROJEKTE, VON DER ER...`, `56.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.25,.46,.45,.94)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`wild-ag-ch`)**: Implement `native` progression up to `9480px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`wild-ag-ch`)**: Implement `native` progression up to `9480px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`wild-ag-ch`)**: PLANUNG & AUSFÜHRUNG. (0%) -> PLANUNG & AUSFÜHRUNG. (10%) -> PLANUNG & AUSFÜHRUNG. (30%) -> PLANUNG & AUSFÜHRUNG. (50%) -> PLANUNG & AUSFÜHRUNG. (59%) -> PLANUNG & AUSFÜHRUNG. (79%) -> PLANUNG & AUSFÜHRUNG. (99%) -> PLANUNG & AUSFÜHRUNG. (100%).
 - **Hover Micro-Interaction (`wild-ag-ch` · `primary_cta`)**: Animate `color, backgroundColor` with `0.3s, 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), cubic-bezier(0.25, 0.46, 0.45, 0.94)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`wild-ag-ch`)**: Scaffold internal routes `/rychenberg-winterthur` (other, direct), `/cholhoelzli-im-limmattal` (other, direct) sharing the global header/footer shell and design tokens.

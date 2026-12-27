@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: digitalofthings-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "digitalofthings-studio"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **digital of things · user experience digital studio** (`https://digitalofthings.studio/`). digital of things is an independent user experience digital studio based in Barcelona. We design and build websites, e-commerce and digit...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#9ca3af`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#9ca3af` accents.
@@ -138,7 +138,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ | | Selected projects            |  | or know more about us        | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.liquid-drop>) — User experience digit      | │
+│ | DETAIL MODULE (<section.app-container>) — User experience digit    | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.app-footer> ) | https://digitalofthings.studio/      │
 └────────────────────────────────────────────────────────────────────────┘
@@ -158,7 +158,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ | [ Item 1: Selected projects                                      ] | │
 │ | [ Item 2: or know more about us                                  ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.liquid-drop>) — 1-Col (User experience di)  | │
+│ | DETAIL STACK (<section.app-container>) — 1-Col (User experience di)  │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.app-footer> ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -171,8 +171,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
    - Landmark `<section class="has-bar">` presenting display lead `digital of things — user experience digital studi...` and copy excerpt *"Explore our projects"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.antialiased> — `Selected projects`)**:
    - Landmark `<section class="antialiased">` rendering section `Selected projects` with copy *"or know more about us"*, asset references (`manifest.webmanifest`, `digitalofthings.studio`, `icon-512.png`, `site.css`), and grid rule `html { scroll-behavior:smooth }`.
-4. **Interactive Detail & Feature Matrix (<section.liquid-drop> — `or know more about us`)**:
-   - Landmark `<section class="liquid-drop">` framing `or know more about us` and `User experience digital studio` (*"User experience digital studio"*) with `#212121` surface cards, `#9ca3af` accents, and `.seo-content { max-width:720px;margin:0 auto;padding:2rem 1.5rem }`.
+4. **Interactive Detail & Feature Matrix (<section.app-container> — `or know more about us`)**:
+   - Landmark `<section class="app-container">` framing `or know more about us` and `User experience digital studio` (*"User experience digital studio"*) with `#212121` surface cards, `#9ca3af` accents, and `.seo-content { max-width:720px;margin:0 auto;padding:2rem 1.5rem }`.
 5. **Colophon & Global Directory Footer (<footer.app-footer> — `https://digitalofthings.studio/`)**:
    - Landmark `<footer class="app-footer">` anchoring `digital of things · user experie` footer links (`Projects · Pet Projects · Contact · Easter Eggs · Clients`), copy *"Turning ideas into digital experiences."*, and `#383838` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -262,9 +262,9 @@ Scaffold `digitalofthings-studio` (`digital of things · user experience digital
 3. **Primary Showcase & Content Grid (<section.antialiased> — `Selected projects`)**:
    - DOM & Selectors: Landmark `<section class="antialiased">` rendering section `Selected projects` with copy *"or know more about us"*, asset references (`manifest.webmanifest`, `digitalofthings.studio`, `icon-512.png`, `site.css`), and grid rule `html { scroll-behavior:smooth }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.antialiased> — Selected projects)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.liquid-drop> — `or know more about us`)**:
-   - DOM & Selectors: Landmark `<section class="liquid-drop">` framing `or know more about us` and `User experience digital studio` (*"User experience digital studio"*) with `#212121` surface cards, `#9ca3af` accents, and `.seo-content { max-width:720px;margin:0 auto;padding:2rem 1.5rem }`.
-   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.liquid-drop> — or know more about us)** uses `9999px`, `10px`, `2px`, `5px` radii, `#9ca3af` highlights, and assets (manifest.webmanifest, digitalofthings.studio, icon-512.png).
+4. **Interactive Detail & Feature Matrix (<section.app-container> — `or know more about us`)**:
+   - DOM & Selectors: Landmark `<section class="app-container">` framing `or know more about us` and `User experience digital studio` (*"User experience digital studio"*) with `#212121` surface cards, `#9ca3af` accents, and `.seo-content { max-width:720px;margin:0 auto;padding:2rem 1.5rem }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.app-container> — or know more about us)** uses `9999px`, `10px`, `2px`, `5px` radii, `#9ca3af` highlights, and assets (manifest.webmanifest, digitalofthings.studio, icon-512.png).
 5. **Colophon & Global Directory Footer (<footer.app-footer> — `https://digitalofthings.studio/`)**:
    - DOM & Selectors: Landmark `<footer class="app-footer">` anchoring `digital of things · user experie` footer links (`Projects · Pet Projects · Contact · Easter Eggs · Clients`), copy *"Turning ideas into digital experiences."*, and `#383838` structural dividers.
    - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.app-footer> — https://digitalofthings.studio/)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `2rem` lateral canvas padding with `10px` grid gap and attributes (data-prefix, data-home-title="digital of things · u...", data-ga="G-WW56TNJ6LL").
@@ -291,7 +291,7 @@ Scaffold `digitalofthings-studio` (`digital of things · user experience digital
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`digitalofthings-studio`)**: Orchestrate `<section.has-bar>` (`digital of things — user experien...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`digitalofthings-studio`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`digitalofthings-studio`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`digitalofthings-studio`)**: User experience digital studio (0%).
 - **Hover & State Micro-Physics (`digitalofthings-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.has-bar>` and `<section.antialiased>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`digitalofthings-studio`)**: Scaffold internal routes `/projects` (listing, direct), `/contact` (about, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

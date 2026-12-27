@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: senawastudio-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "senawastudio-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f6f2eb` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Senawa · Architecture & Interior Design Studio in Jakarta** (`https://senawastudio.com`). Architecture made for how people actually live. An architecture, interior, and furniture design studio in the Greater Jakarta area.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=5.7)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f6f2eb` canvas, `#000000` ink, `#302620` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -63,7 +63,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f6f2eb` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#f6f2eb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#eae6df` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#eae6df` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#302620` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#302620` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dcd2bf` | `var(--rule-light)` in `:root` |
@@ -245,7 +245,7 @@ Declare and consume these exact custom properties extracted from `senawastudio-c
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f6f2eb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#eae6df` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#eae6df` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#302620` — grounded in live computed `a` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#302620` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dcd2bf` — grounded in `var(--rule-light)` in `:root`
@@ -315,7 +315,7 @@ Scaffold `senawastudio-com` (`Senawa · Architecture & Interior Design Studio in
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.antialiased>` and `<section.skip-link>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`senawastudio-com`)**: Orchestrate `<section.antialiased>` (`Senawa, Architecture & Interior D...`, `31.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`senawastudio-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`senawastudio-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`senawastudio-com`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
 - **Hover & State Micro-Physics (`senawastudio-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.antialiased>` and `<section.skip-link>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`senawastudio-com`)**: Scaffold internal routes `/work` (listing, direct), `/work/aa-house` (detail, direct), `/studio` (about, direct) sharing the global header/footer shell and design tokens.

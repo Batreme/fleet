@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: yumlog-dev"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "yumlog-dev"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **YumLog — the calorie tracker you can talk to, for Apple Watch and iPhone** (`https://yumlog.dev/`). Say what you ate and YumLog logs the calories, protein, carbs and fat. Voice logging on Apple Watch, chat and photos on iPhone, restauran...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#f2533a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f2533a` accents.
@@ -320,7 +320,7 @@ Scaffold `yumlog-dev` (`YumLog — the calorie tracker you can talk to, for Appl
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.facts>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`yumlog-dev`)**: Orchestrate `<section.hero>` (`The calorie tracker you can talk to`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,0.7,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`yumlog-dev`)**: Implement `native` progression up to `8717px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`yumlog-dev`)**: Implement `native` progression up to `8717px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`yumlog-dev`)**: The calorie tracker you can... (0%) -> Like texting someone what y... (11%) -> Two eggs and toast with but... (33%) -> Can I fit a burger and frie... (43%) -> Log my weight, 172.4. (65%) -> Every meal takes a bite of... (76%) -> Why I made it (98%) -> Why I made it (100%).
 - **Hover Micro-Interaction (`yumlog-dev` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`yumlog-dev`)**: Scaffold internal routes `/support` (other, direct) sharing the global header/footer shell and design tokens.

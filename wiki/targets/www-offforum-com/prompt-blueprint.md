@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-offforum-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-offforum-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **A WEEK OF DESIGN, ART & DIGITAL CULTURE · FORUM · SEPT 15, 2027 · OFFF S...** (`https://www.offforum.com/`). A one-week festival convening designers, artists, and digital culture practitioners.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#808080` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#808080` accents.
@@ -61,7 +61,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#808080` | `.button-basic-primary:disabled { background-color: grey }` (`#808080`) |
 | **Secondary / Muted Copy** | `#808080` | `.button-basic-secondary:disabled { color: grey }` (`#808080`) |
 | **Structural Hairline Border** | `#808080` | `.button-basic-primary:disabled { border-color: #808080 }` |
@@ -230,7 +230,7 @@ Declare and consume these exact custom properties extracted from `www-offforum-c
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#808080` — grounded in `.button-basic-primary:disabled { background-color: grey }` (`#808080`)
 - **Secondary / Muted Copy**: `#808080` — grounded in `.button-basic-secondary:disabled { color: grey }` (`#808080`)
 - **Structural Hairline Border**: `#808080` — grounded in `.button-basic-primary:disabled { border-color: #808080 }`
@@ -291,7 +291,7 @@ Scaffold `www-offforum-com` (`A WEEK OF DESIGN, ART & DIGITAL CULTURE · FORUM �
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-offforum-com`)**: Orchestrate `<main.min-h-screen>` (`A WEEK OF DESIGN, ART & DIGITAL C...`, `45.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`www-offforum-com`)**: Implement `native` progression up to `1397px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-offforum-com`)**: Implement `native` progression up to `1397px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-offforum-com`)**: A WEEK OF DESIGN, ART & DIG... (0%) -> A WEEK OF DESIGN, ART & DIG... (100%).
 - **Hover Micro-Interaction (`www-offforum-com` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.1s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-offforum-com`)**: Scaffold internal routes `/about/` (about, MPA), `/fr/` (other, direct), `/media-room/` (other, direct) sharing the global header/footer shell and design tokens.

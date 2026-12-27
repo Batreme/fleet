@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bettr-academy"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bettr-academy"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f4ed` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Bettr Academy · World-Class Barista & Coffee Training** (`https://bettr.academy/`). Bettr Academy offers SCA-certified and WSQ-accredited coffee courses in Singapore — real, hands-on training with up to 70% SkillsFuture f...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f4ed` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f4ed` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -312,7 +312,7 @@ Scaffold `bettr-academy` (`Bettr Academy · World-Class Barista & Coffee Trainin
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`bettr-academy`)**: Orchestrate `<section.notice-banner_component>` (`Bettr Coffee. Bettr World.`, `155.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`bettr-academy`)**: Implement `native` progression up to `8261px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`bettr-academy`)**: Implement `native` progression up to `8261px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`bettr-academy`)**: Bettr Coffee. Bettr World. (0%) -> Yourself (12%) -> Your Coffee Career, Curated. (24%) -> A way that’s 100% Better. B... (46%) -> The Gold Standard in Global... (58%) -> 100% Reviews Straight from... (81%) -> Footer (92%) -> Footer (98%).
 - **Hover & State Micro-Physics (`bettr-academy`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.notice-banner_component>` and `<section.section_journey>` with `cubic-bezier(.34,1.56,.64,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`bettr-academy`)**: Scaffold internal routes `/courses/course-category/coffee-automation` (detail, direct), `/about-us` (about, direct), `/courses/course-category/barista-courses` (detail, direct) sharing the global header/footer shell and design tokens.

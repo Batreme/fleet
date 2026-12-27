@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: senawastudio-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://senawastudio.com"
 final_url: "https://senawastudio.com/"
 status: analyzed

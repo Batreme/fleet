@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-gianpaolotucci-com_work-html"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.gianpaolotucci.com/work.html"
 final_url: "https://www.gianpaolotucci.com/work.html"
 status: analyzed

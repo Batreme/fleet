@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: serus-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "serus-ai"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 
 - **Brand Essence & Persona**: **Serus — Agentic Privacy & Intelligence** (`https://serus.ai/`). Your own privacy agent: finds what's exposed, removes it, watches for more and lets you check who you're dealing with. Protection and int...
 - **Final Redirected URL**: [https://www.serus.ai/](https://www.serus.ai/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#f5f5f5`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f5f5f5` accents.
@@ -307,7 +307,7 @@ Scaffold `serus-ai` (`Serus — Agentic Privacy & Intelligence`) with these exac
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`serus-ai`)**: Orchestrate `<section.bg-background-canvas>` (`Meet your personal security assis...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`serus-ai`)**: Implement `native+wheel` progression up to `8557px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`serus-ai`)**: Implement `native+wheel` progression up to `8557px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`serus-ai`)**: Meet your personal security... (0%) -> Other AI waits to be asked.... (11%) -> Most AI stops at advice. Se... (44%) -> A threat intelligence engin... (54%) -> Get started today Get start... (63%) -> Get started today Get start... (73%) -> Frequently asked (83%) -> 300,000 registered users (93%).
 - **Hover Micro-Interaction (`serus-ai` · `primary_cta`)**: Animate `color, borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`serus-ai`)**: Scaffold internal routes `/blog/` (listing, direct), `/blog/serus-announces-fundraising/` (detail, direct), `/manifesto/` (about, direct) sharing the global header/footer shell and design tokens.

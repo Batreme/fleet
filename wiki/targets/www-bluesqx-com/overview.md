@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-bluesqx-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.bluesqx.com/"
 final_url: "https://www.bluesqx.com/"
 status: analyzed

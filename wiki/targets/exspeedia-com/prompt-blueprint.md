@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: exspeedia-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "exspeedia-com"
 status: analyzed
 capture: live
@@ -32,7 +32,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 
 - **Brand Essence & Persona**: **Official IShowSpeed Travel Site Powered by Expedia** (`https://exspeedia.com`). The official IShowSpeed travel website powered by Expedia. Book trips inspired by Speed’s real travels, enter sweepstakes, and earn rewards.
 - **Final Redirected URL**: [https://speed.expedia.com/](https://speed.expedia.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: preloader text observed during capture (preloader text 'loading' (25 chars visible))
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#005aeb`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -72,6 +72,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `"Centra No2", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--font-serif` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-100` | `oklch(93.6% .032 17.717)` | Brand / Palette Token |
@@ -87,7 +88,6 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 | `--color-orange-50` | `oklch(98% .016 73.684)` | Brand / Palette Token |
 | `--color-orange-100` | `oklch(95.4% .038 75.164)` | Brand / Palette Token |
 | `--color-orange-200` | `oklch(90.1% .076 70.697)` | Brand / Palette Token |
-| `--color-orange-300` | `oklch(83.7% .128 66.29)` | Brand / Palette Token |
 
 ---
 
@@ -204,6 +204,7 @@ Declare and consume these exact custom properties extracted from `exspeedia-com`
 
 :root {
   /* Official IShowSpeed Travel Site Powered by Expedia (exspeedia-com) — Live-Grounded CSS Variables */
+  --font-sans: "Centra No2", ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (exspeedia-com) */
   --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; /* Typography / Scale Token (exspeedia-com) */
   --color-red-50: oklch(97.1% .013 17.38); /* Brand / Palette Token (exspeedia-com) */
   --color-red-100: oklch(93.6% .032 17.717); /* Brand / Palette Token (exspeedia-com) */
@@ -219,7 +220,6 @@ Declare and consume these exact custom properties extracted from `exspeedia-com`
   --color-orange-50: oklch(98% .016 73.684); /* Brand / Palette Token (exspeedia-com) */
   --color-orange-100: oklch(95.4% .038 75.164); /* Brand / Palette Token (exspeedia-com) */
   --color-orange-200: oklch(90.1% .076 70.697); /* Brand / Palette Token (exspeedia-com) */
-  --color-orange-300: oklch(83.7% .128 66.29); /* Brand / Palette Token (exspeedia-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -287,7 +287,7 @@ Scaffold `exspeedia-com` (`Official IShowSpeed Travel Site Powered by Expedia`) 
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`exspeedia-com`)**: Orchestrate `<div.clouds-layer>` (`GO PLACES LIKE`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`exspeedia-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`exspeedia-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`exspeedia-com`)**: GO PLACES LIKE (0%).
 - **Hover & State Micro-Physics (`exspeedia-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.clouds-layer>` and `<div.pointer-events-none>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 

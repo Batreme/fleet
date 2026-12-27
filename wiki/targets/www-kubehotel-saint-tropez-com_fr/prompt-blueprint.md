@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-kubehotel-saint-tropez-com_fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-kubehotel-saint-tropez-com_fr"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 
 - **Brand Essence & Persona**: **Layne Saint-Tropez, hôtel 5 étoiles : ouverture le 1er mai 2027** (`https://www.kubehotel-saint-tropez.com/fr`). Face au golfe de Saint-Tropez, découvrez Layne, un nouvel hôtel 5 étoiles à Gassin. Ouverture le 1er mai 2027. Contact : info@layne-saint...
 - **Final Redirected URL**: [https://www.layne-sainttropez.com/fr](https://www.layne-sainttropez.com/fr)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdf9f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -296,7 +296,7 @@ Scaffold `www-kubehotel-saint-tropez-com_fr` (`Layne Saint-Tropez, hôtel 5 éto
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-kubehotel-saint-tropez-com_fr`)**: Orchestrate `<section.hero_wrap>` (`LES PLUS BELLES VACANCES ONT LE G...`, `30.3px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.175,.885,.32,1.275)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-kubehotel-saint-tropez-com_fr`)**: Implement `wheel` progression up to `900px` across `1` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-kubehotel-saint-tropez-com_fr`)**: Implement `wheel` progression up to `900px` across `1` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-kubehotel-saint-tropez-com_fr`)**: LES PLUS BELLES VACANCES ON... (0%).
 - **Hover & State Micro-Physics (`www-kubehotel-saint-tropez-com_fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero_wrap>` and `<section.u-section>` with `cubic-bezier(.175,.885,.32,1.275)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-kubehotel-saint-tropez-com_fr`)**: Scaffold internal routes `/en` (other, direct), `/it` (other, direct), `/ru` (other, direct) sharing the global header/footer shell and design tokens.

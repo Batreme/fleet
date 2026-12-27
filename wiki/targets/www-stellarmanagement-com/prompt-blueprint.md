@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-stellarmanagement-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-stellarmanagement-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Stellar Management · NYC Real Estate Developer & No Fee Rentals** (`https://www.stellarmanagement.com`). Stellar is a leading New York real estate developer and manager providing a wide range of apartments and commercial properties. Browse no...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#181513` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#181513` accents.
@@ -328,7 +328,7 @@ Scaffold `www-stellarmanagement-com` (`Stellar Management · NYC Real Estate Dev
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-stellarmanagement-com`)**: Orchestrate `<section.first>` (`We help New Yorkers find home`, `81.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.28,.11,.32,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-stellarmanagement-com`)**: Implement `native` progression up to `12360px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-stellarmanagement-com`)**: Implement `native` progression up to `12360px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-stellarmanagement-com`)**: We help New Yorkers find home (0%) -> From historic blocks to new... (7%) -> Where numbers reflect peopl... (22%) -> Viewport (0%) -> We don’t just invest in pro... (59%) -> L (74%) -> Let’s talk Real Estate (89%) -> Footer (96%).
 - **Hover & State Micro-Physics (`www-stellarmanagement-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.first>` and `<section.block>` with `cubic-bezier(.28,.11,.32,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-stellarmanagement-com`)**: Scaffold internal routes `/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings` (detail, direct), `/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings` (detail, direct), `/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings` (detail, direct) sharing the global header/footer shell and design tokens.

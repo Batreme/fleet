@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: explore-auravinyl-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -82,5 +82,5 @@ http_status: 200
    - Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`180.png`, `152.png`, `167.png`, `manifest.json`), and grid rule `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
 4. **Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)**:
    - Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog.on .panel { transform:none }`.
-5. **Colophon & Global Directory Footer (<footer.intro> — `https://explore.auravinyl.com`)**:
-   - Landmark `<footer class="intro">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)**:
+   - Landmark `<footer class="shell">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.

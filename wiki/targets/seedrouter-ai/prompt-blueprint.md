@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seedrouter-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "seedrouter-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f7f5f1` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **SeedRouter · One API for Image, Video, LLM and Audio Models** (`https://seedrouter.ai`). SeedRouter puts image, video, language and audio models behind one API key with pay-per-request billing. Failed requests cost nothing. Ge...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f7f5f1` canvas, `#000000` ink, `#e1002d` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
@@ -318,7 +318,7 @@ Scaffold `seedrouter-ai` (`SeedRouter · One API for Image, Video, LLM and Audio
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.sr-hero>` and `<section.pb-16>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`seedrouter-ai`)**: Orchestrate `<section.sr-hero>` (`SeedRouter: one API for every mod...`, `44.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`seedrouter-ai`)**: Implement `native` progression up to `10641px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`seedrouter-ai`)**: Implement `native` progression up to `10641px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`seedrouter-ai`)**: SeedRouter: one API for eve... (0%) -> Models you can call on Seed... (9%) -> Choose your integration (26%) -> AI Image, Video and Text Mo... (44%) -> Pay per use. No subscription. (61%) -> Latest from the blog (79%) -> Footer (96%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`seedrouter-ai`)**: Replicate interactive menu toggle (`Tools`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`seedrouter-ai` · `primary_cta`)**: Animate `boxShadow` with `0.2s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).

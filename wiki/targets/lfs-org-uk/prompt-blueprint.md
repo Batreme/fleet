@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lfs-org-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lfs-org-uk"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **London Film School** (`https://lfs.org.uk/`). The oldest film school in the UK, dedicated to the education of filmmakers.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e24a4a` accents.
@@ -173,13 +173,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `lfs-org-uk`)**:
-   - Landmark `<header class="header js-header">` (`1440x40px`) hosting `London Film School` navigation (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), DOM attributes (`data-page="home"`, `data-device="desktop"`, `data-site="https://lfs.org.uk"`, `data-index="0"`), and stylesheet rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - Landmark `<header class="header js-header">` (`1440x40px`) hosting `London Film School` navigation (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), DOM attributes (`data-page="home"`, `data-device="desktop"`, `data-site="https://lfs.org.uk"`, `data-index="0"`), and stylesheet rule `.wpcf7 .hidden-fields-container { display: none; }`.
 2. **Hero Stage & Focal Lead (<section.homepage-courses> — `Find your voice in film`)**:
    - Landmark `<section class="homepage-courses background-grey">` presenting display lead `Find your voice in film` and copy excerpt *"A 17-year-old Ada spends the school vacation helping her father s"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.featured-film> — `Training the world’s next great fi`)**:
-   - Landmark `<section class="featured-film js-featured-film">` rendering section `Training the world’s next great filmmakers and st...` with copy *"Explore London Film School from anywhere"*, asset references (`site.webmanifest`, `i0.wp.com`, `c0.wp.com`, `styles.css`), and grid rule `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - Landmark `<section class="featured-film js-featured-film">` rendering section `Training the world’s next great filmmakers and st...` with copy *"Explore London Film School from anywhere"*, asset references (`site.webmanifest`, `i0.wp.com`, `c0.wp.com`, `styles.css`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
 4. **Interactive Detail & Feature Matrix (<section.latest-news> — `MA Filmmaking`)**:
-   - Landmark `<section class="latest-news grid-container">` framing `MA Filmmaking` and `Film spotlight` (*"Elísabet Ronaldsdóttir"*) with `#222222` surface cards, `#e24a4a` accents, and `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`.
+   - Landmark `<section class="latest-news grid-container">` framing `MA Filmmaking` and `Film spotlight` (*"Elísabet Ronaldsdóttir"*) with `#222222` surface cards, `#e24a4a` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://lfs.org.uk/`)**:
    - Landmark `<footer class="footer grid-container">` anchoring `London Film School` footer links (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), copy *"LFS is the UK's oldest dedicated film school. Based in the c"*, and `#d4dae0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -273,16 +273,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `lfs-org-uk` (`London Film School`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `lfs-org-uk`)**:
-   - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x40px`) hosting `London Film School` navigation (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), DOM attributes (`data-page="home"`, `data-device="desktop"`, `data-site="https://lfs.org.uk"`, `data-index="0"`), and stylesheet rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x40px`) hosting `London Film School` navigation (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), DOM attributes (`data-page="home"`, `data-device="desktop"`, `data-site="https://lfs.org.uk"`, `data-index="0"`), and stylesheet rule `.wpcf7 .hidden-fields-container { display: none; }`.
    - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — lfs-org-uk)** (`lfs-org-uk`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media screen and (width>=640px)`, `@media (prefers-reduced-motion)`, `@media screen and (width<=640px)` with `cubic-bezier(0,.658,.203,1.005)`, `cubic-bezier(.49,.78,.46,1.34)` transitions and links `Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`.
 2. **Hero Stage & Focal Lead (<section.homepage-courses> — `Find your voice in film`)**:
    - DOM & Selectors: Landmark `<section class="homepage-courses background-grey">` presenting display lead `Find your voice in film` and copy excerpt *"A 17-year-old Ada spends the school vacation helping her father s"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Find your voice in film`.
 3. **Primary Showcase & Content Grid (<section.featured-film> — `Training the world’s next great fi`)**:
-   - DOM & Selectors: Landmark `<section class="featured-film js-featured-film">` rendering section `Training the world’s next great filmmakers and st...` with copy *"Explore London Film School from anywhere"*, asset references (`site.webmanifest`, `i0.wp.com`, `c0.wp.com`, `styles.css`), and grid rule `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - DOM & Selectors: Landmark `<section class="featured-film js-featured-film">` rendering section `Training the world’s next great filmmakers and st...` with copy *"Explore London Film School from anywhere"*, asset references (`site.webmanifest`, `i0.wp.com`, `c0.wp.com`, `styles.css`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.featured-film> — Training the world’s next great fi)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 74em`, `gap: 20px 5px`) on desktop and Single-column vertical stack at `390px` viewport width with `50px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.latest-news> — `MA Filmmaking`)**:
-   - DOM & Selectors: Landmark `<section class="latest-news grid-container">` framing `MA Filmmaking` and `Film spotlight` (*"Elísabet Ronaldsdóttir"*) with `#222222` surface cards, `#e24a4a` accents, and `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`.
+   - DOM & Selectors: Landmark `<section class="latest-news grid-container">` framing `MA Filmmaking` and `Film spotlight` (*"Elísabet Ronaldsdóttir"*) with `#222222` surface cards, `#e24a4a` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.latest-news> — MA Filmmaking)** uses `100%`, `0.5rem`, `0.4rem`, `4em` radii, `#e24a4a` highlights, and assets (site.webmanifest, i0.wp.com, c0.wp.com).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://lfs.org.uk/`)**:
    - DOM & Selectors: Landmark `<footer class="footer grid-container">` anchoring `London Film School` footer links (`Full time courses · MA Filmmaking · MA Screenwriting · MA Film Marketing · MA Film Producing`), copy *"LFS is the UK's oldest dedicated film school. Based in the c"*, and `#d4dae0` structural dividers.
@@ -297,11 +297,11 @@ Scaffold `lfs-org-uk` (`London Film School`) with these exact structural regions
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,.658,.203,1.005)`, `cubic-bezier(.49,.78,.46,1.34)`
 - **Extracted Stylesheet Rules (`lfs-org-uk`)**:
+- `.wpcf7 .hidden-fields-container { display: none; }`
 - `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`
 - `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`
 - `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`
 - `form.submitting .wpcf7-spinner { visibility: visible; }`
-- `.wpcf7 .wpcf7-submit:disabled { cursor: not-allowed; }`
 - **Per-Selector Transition Rules**:
 - **Selector `#cc-main a`**: `transition: background-size .25s,color .25s` extracted from `lfs-org-uk` stylesheet.
 - **Selector `#cc-main .cm__btn--close svg`**: `transition: stroke .15s` extracted from `lfs-org-uk` stylesheet.
@@ -310,7 +310,7 @@ Scaffold `lfs-org-uk` (`London Film School`) with these exact structural regions
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.homepage-courses>` and `<section.featured-film>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`lfs-org-uk`)**: Orchestrate `<section.homepage-courses>` (`Find your voice in film`, `160.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,.658,.203,1.005)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`lfs-org-uk`)**: Implement `native` progression up to `6895px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`lfs-org-uk`)**: Implement `native` progression up to `6895px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`lfs-org-uk`)**: Courses (0%) -> Courses (14%) -> Courses (28%) -> Courses (43%) -> Courses (71%) -> Who we are (85%) -> Courses (99%) -> Courses (100%).
 - **Hover & State Micro-Physics (`lfs-org-uk`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.homepage-courses>` and `<section.featured-film>` with `cubic-bezier(0,.658,.203,1.005)` and `layoutId` active indicators.
 - **Multi-Page Routes (`lfs-org-uk`)**: Scaffold internal routes `/news/` (listing, direct), `/course/ma-filmmaking/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-emblematica-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-emblematica-agency"
 status: analyzed
 capture: live
@@ -32,7 +32,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 
 - **Brand Essence & Persona**: **emblematica — concept-led brand & web design agency in barcelona** (`https://www.emblematica.agency`). emblematica is a concept-led design agency in Barcelona creating brand identities and websites that help businesses stand out in competit...
 - **Final Redirected URL**: [https://emblematica.agency/](https://emblematica.agency/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#323232` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -78,8 +78,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 | `--paper` | `#dadada` | Canvas / Surface Token |
 | `--white` | `#fbfbfb` | Canvas / Surface Token |
 | `--acid` | `#d5ff69` | Color / Atmospheric Token |
-| `--t-headline-font` | `'InterTight',Arial,sans-serif` | Typography / Scale Token |
-| `--t-text-font` | `'InterTight',Arial,sans-serif` | Typography Ink Token |
+| `--t-headline-font` | `'InterTight', Arial, sans-serif` | Typography / Scale Token |
+| `--t-text-font` | `'InterTight', Arial, sans-serif` | Typography Ink Token |
 | `--menu-edge-gap` | `calc(12 * var(--u))` | Layout / Spatial Grid Token |
 | `--menu-anchor-left` | `calc(50vw - (45 * var(--u)))` | Dimension / Scale Token |
 | `--menu-anchor-top` | `var(--menu-edge-gap)` | Design System Custom Token |
@@ -225,8 +225,8 @@ Declare and consume these exact custom properties extracted from `www-emblematic
   --paper: #dadada; /* Canvas / Surface Token (www-emblematica-agency) */
   --white: #fbfbfb; /* Canvas / Surface Token (www-emblematica-agency) */
   --acid: #d5ff69; /* Color / Atmospheric Token (www-emblematica-agency) */
-  --t-headline-font: 'InterTight',Arial,sans-serif; /* Typography / Scale Token (www-emblematica-agency) */
-  --t-text-font: 'InterTight',Arial,sans-serif; /* Typography Ink Token (www-emblematica-agency) */
+  --t-headline-font: 'InterTight', Arial, sans-serif; /* Typography / Scale Token (www-emblematica-agency) */
+  --t-text-font: 'InterTight', Arial, sans-serif; /* Typography Ink Token (www-emblematica-agency) */
   --menu-edge-gap: calc(12 * var(--u)); /* Layout / Spatial Grid Token (www-emblematica-agency) */
   --menu-anchor-left: calc(50vw - (45 * var(--u))); /* Dimension / Scale Token (www-emblematica-agency) */
   --menu-anchor-top: var(--menu-edge-gap); /* Design System Custom Token (www-emblematica-agency) */
@@ -309,7 +309,7 @@ Scaffold `www-emblematica-agency` (`emblematica — concept-led brand & web desi
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.manifesto>` and `<section.services>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-emblematica-agency`)**: Orchestrate `<section.manifesto>` (`WE CREATE DESIGN, IDENTITIES AND...`, `70.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-emblematica-agency`)**: Implement `native` progression up to `47561px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-emblematica-agency`)**: Implement `native` progression up to `47561px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-emblematica-agency`)**: WE CREATE DESIGN, IDENTITIE... (0%) -> #manifesto (2%) -> RE- BRANDS (7%) -> Section @ 13% (13%) -> #loopHero (18%) -> WE CREATE DESIGN, IDENTITIE... (0%) -> WE CREATE DESIGN, IDENTITIE... (0%) -> WE CREATE DESIGN, IDENTITIE... (100%).
 - **Navigation Drawer / Menu State (`www-emblematica-agency`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`www-emblematica-agency` · `primary_cta`)**: Animate `backgroundColor` with `0.42s, 0.22s cubic-bezier(0.18, 1, 0.36, 1), ease` (`whileHover` / `whileTap`).

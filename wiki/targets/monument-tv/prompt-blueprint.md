@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: monument-tv"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "monument-tv"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#760000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Homepage - Monument** (`https://monument.tv/`). Monument is an independent creative production company specializing in unscripted television, documentary, and reality tv. We deliver inn...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#760000` / `#ffffff`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#760000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#eee3d1` primary typography and `#ffffff` accents.
@@ -61,12 +61,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#760000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#760000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#eee3d1` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#3b758b` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#020202` | `html body .root .wrapper .foote... { background-color: #020202 }` |
 | **Interactive Accent / Highlight** | `#ffffff` | `.wp-block-button__link { color: #ffffff }` |
 | **Secondary / Muted Copy** | `#f85e34` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#90322e` | calibrated hairline divider step between `#760000` and `#eee3d1` |
-| **Variable Token (`--black`)** | `#020202` | `var(--black)` in `:root` |
 | **Variable Token (`--thunderbird`)** | `#ce1f1a` | `var(--thunderbird)` in `:root` |
+| **Variable Token (`--ming`)** | `#3b758b` | `var(--ming)` in `:root` |
 | **Variable Token (`--tan-hide`)** | `#f8a351` | `var(--tan-hide)` in `:root` |
 | **Variable Token (`--piper`)** | `#bd6623` | `var(--piper)` in `:root` |
 
@@ -178,7 +178,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#760000` / `#
 3. **Primary Showcase & Content Grid (<article.hero__content__texts> — `Ready for monumental tv?`)**:
    - Landmark `<article class="hero__content__texts">` rendering section `Ready for monumental tv?` with copy *"From script to screen, we believe storytelling isn’t just an art—"*, asset references (`essential.css`, `xmlrpc.php`, `IMG_0216-scaled-e1778796461264-14...`, `Monument-Sizzle_15s-Loop-2.mp4`), and grid rule `.enable { pointer-events:all }`.
 4. **Interactive Detail & Feature Matrix (<section.clients> — `Monument is where great stories me`)**:
-   - Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#3b758b` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
+   - Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#020202` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://monument.tv/`)**:
    - Landmark `<footer class="footer sticky-root">` anchoring `Homepage - Monument` footer links (`Work · About · Team · Casting · Press`), copy *"1 Marty Patch President"*, and `#90322e` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -241,12 +241,12 @@ Declare and consume these exact custom properties extracted from `monument-tv` i
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#760000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#eee3d1` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#3b758b` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#020202` — grounded in `html body .root .wrapper .foote... { background-color: #020202 }`
 - **Interactive Accent / Highlight**: `#ffffff` — grounded in `.wp-block-button__link { color: #ffffff }`
 - **Secondary / Muted Copy**: `#f85e34` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#90322e` — grounded in calibrated hairline divider step between `#760000` and `#eee3d1`
-- **Variable Token (`--black`)**: `#020202` — grounded in `var(--black)` in `:root`
 - **Variable Token (`--thunderbird`)**: `#ce1f1a` — grounded in `var(--thunderbird)` in `:root`
+- **Variable Token (`--ming`)**: `#3b758b` — grounded in `var(--ming)` in `:root`
 - **Variable Token (`--tan-hide`)**: `#f8a351` — grounded in `var(--tan-hide)` in `:root`
 - **Variable Token (`--piper`)**: `#bd6623` — grounded in `var(--piper)` in `:root`
 
@@ -281,7 +281,7 @@ Scaffold `monument-tv` (`Homepage - Monument`) with these exact structural regio
    - DOM & Selectors: Landmark `<article class="hero__content__texts">` rendering section `Ready for monumental tv?` with copy *"From script to screen, we believe storytelling isn’t just an art—"*, asset references (`essential.css`, `xmlrpc.php`, `IMG_0216-scaled-e1778796461264-14...`, `Monument-Sizzle_15s-Loop-2.mp4`), and grid rule `.enable { pointer-events:all }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.hero__content__texts> — Ready for monumental tv?)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1263px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--global-padding)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.clients> — `Monument is where great stories me`)**:
-   - DOM & Selectors: Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#3b758b` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
+   - DOM & Selectors: Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#020202` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.clients> — Monument is where great stories me)** uses `50%`, `9999px` radii, `#ffffff` highlights, and assets (essential.css, xmlrpc.php, IMG_0216-scaled-e1778796461264-14...).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://monument.tv/`)**:
    - DOM & Selectors: Landmark `<footer class="footer sticky-root">` anchoring `Homepage - Monument` footer links (`Work · About · Team · Casting · Press`), copy *"1 Marty Patch President"*, and `#90322e` structural dividers.
@@ -299,8 +299,8 @@ Scaffold `monument-tv` (`Homepage - Monument`) with these exact structural regio
 - `.disable { pointer-events:none }`
 - `.enable { pointer-events:all }`
 - `.play-cursor__ic { height:.84375rem;width:.84375rem }`
+- `.part-container .word { padding-bottom:0;padding-bottom:var(--fix-margin,0) }`
 - `.underline-def.split-text { --underline-width:0% }`
-- `iframe { pointer-events:auto }`
 - **Per-Selector Transition Rules**:
 - **Selector `.underline-hover>span`**: `transition: background-size .5s cubic-bezier(.45,0,.55,1)` extracted from `monument-tv` stylesheet.
 - **Selector `.cursor .pointer .circle-path`**: `transition: scale .25s cubic-bezier(.45,0,.55,1)` extracted from `monument-tv` stylesheet.
@@ -309,7 +309,7 @@ Scaffold `monument-tv` (`Homepage - Monument`) with these exact structural regio
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`monument-tv`)**: Orchestrate `<section.hero>` (`READY FOR MONUMENTAL TV?`, `180.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.45,0,.55,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`monument-tv`)**: Implement `native` progression up to `17145px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`monument-tv`)**: Implement `native` progression up to `17145px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`monument-tv`)**: READY FOR MONUMENTAL TV? (0%) -> MAJOR STORIES WELL-TOLD. (7%) -> MAJOR STORIES WELL-TOLD. (17%) -> IMAGINED IN UTAH (42%) -> IMAGINED IN UTAH (52%) -> GREAT STORIES REQUIRE GREAT... (73%) -> BIG STORIES. BIG BUZZ. (84%) -> The latest on Monument (89%).
 - **Hover & State Micro-Physics (`monument-tv`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<article.hero__content__texts>` with `cubic-bezier(.45,0,.55,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`monument-tv`)**: Scaffold internal routes `/work/` (listing, direct), `/about/` (about, direct), `/team/` (about, direct) sharing the global header/footer shell and design tokens.

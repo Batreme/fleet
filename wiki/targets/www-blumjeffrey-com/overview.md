@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-blumjeffrey-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.blumjeffrey.com"
 final_url: "https://blumjeffrey.com/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thestudiobyjuliegranger-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "thestudiobyjuliegranger-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Studio by Julie Granger** (`https://thestudiobyjuliegranger.com/`). Une méthode unique alliant barre, yoga et renforcement, développée depuis plus de 12 ans et déjà adoptée par des milliers de femmes à tra...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#489235` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#489235` accents.
@@ -310,7 +310,7 @@ Scaffold `thestudiobyjuliegranger-com` (`The Studio by Julie Granger`) with thes
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`thestudiobyjuliegranger-com`)**: Orchestrate `<section.hero>` (`Un corps sculpté avec élégance`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`thestudiobyjuliegranger-com`)**: Implement `native` progression up to `14258px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`thestudiobyjuliegranger-com`)**: Implement `native` progression up to `14258px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`thestudiobyjuliegranger-com`)**: Un corps sculpté avec élégance (0%) -> Une méthode complète pour s... (6%) -> Exigeante avec votre corps (25%) -> Section @ 45% (45%) -> The Studio est bien plus qu... (57%) -> The Studio par Julie Granger (76%) -> Footer (95%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`thestudiobyjuliegranger-com`)**: Replicate interactive menu toggle (`La méthode`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`thestudiobyjuliegranger-com` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.2s, 0.2s, 0.2s, 0.2s ease, ease, ease, ease` (`whileHover` / `whileTap`).

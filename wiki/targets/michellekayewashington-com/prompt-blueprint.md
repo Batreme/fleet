@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: michellekayewashington-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "michellekayewashington-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Michelle Kaye — Fine Arts · Contemporary Artist, Charleston SC** (`https://michellekayewashington.com/`). Michelle Kaye is a contemporary artist in Charleston, SC, exploring humanity’s relationship with the natural world. See Against the Grain...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#000000` ink, `#7a6560` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#7a6560` accents.
@@ -301,7 +301,7 @@ Scaffold `michellekayewashington-com` (`Michelle Kaye — Fine Arts · Contempor
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`michellekayewashington-com`)**: Orchestrate `<section.home>` (`Michelle Kaye`, `115.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`michellekayewashington-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`michellekayewashington-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`michellekayewashington-com`)**: Michelle Kaye (0%).
 - **Hover & State Micro-Physics (`michellekayewashington-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home>` and `<section.home:nth(2)>` with `cubic-bezier(0.22,1,0.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`michellekayewashington-com`)**: Scaffold internal routes `/gallery` (other, SPA), `/connect` (other, direct) sharing the global header/footer shell and design tokens.

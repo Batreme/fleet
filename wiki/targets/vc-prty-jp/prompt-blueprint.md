@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vc-prty-jp"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "vc-prty-jp"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **PARTY STARTUP STUDIO FUND** (`https://vc.prty.jp/`). 起業家とともに「未来の体験」をつくる創業・シード特化型VC
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#202020`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#202020` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `browser-default` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#202020` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#737373` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#e5e5e5` | `var(--border)` in `:root` |
@@ -226,7 +226,7 @@ Declare and consume these exact custom properties extracted from `vc-prty-jp` in
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `browser-default` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#202020` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#737373` — grounded in `var(--muted-foreground)` in `:root`
 - **Structural Hairline Border**: `#e5e5e5` — grounded in `var(--border)` in `:root`
@@ -292,7 +292,7 @@ Scaffold `vc-prty-jp` (`PARTY STARTUP STUDIO FUND`) with these exact structural 
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`vc-prty-jp`)**: Orchestrate `<section.absolute>` (`PARTY STARTUP STUDIO FUND`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`vc-prty-jp`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`vc-prty-jp`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`vc-prty-jp`)**: Viewport (0%).
 - **Hover & State Micro-Physics (`vc-prty-jp`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.absolute>` and `<section.h-dvh>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 

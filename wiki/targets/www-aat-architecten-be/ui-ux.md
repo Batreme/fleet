@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-aat-architecten-be"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e24a4a` accent)
 - **Summary**: Architectenbureau uit Turnhout (Antwerpen), actief in een ruimer gebied. Architectuurprojecten voor openbare besturen, scholen en bedrijv...
-- **Total Clean CSS Variables Extracted**: `148` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `149` (curated live-grounded set below)
 
 ---
 
@@ -61,7 +61,7 @@ http_status: 200
 | `--h4-size` | `clamp(20px, 1.3vw + .8rem, 32px)` | Layout / Spatial Grid Token |
 | `--h5-size` | `clamp(18px, .5vw + 1rem, 20px)` | Layout / Spatial Grid Token |
 | `--h6-size` | `clamp(16px, .4vw + .9rem, 18px)` | Layout / Spatial Grid Token |
-| `--color-red-400` | `oklch(70.4% .191 22.216)` | Brand / Palette Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 
 ---
 

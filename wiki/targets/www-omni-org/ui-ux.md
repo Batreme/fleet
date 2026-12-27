@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-omni-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Sometype Mono`
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 80px`, `line-height: 1.08`, `font-weight: 700`); CSS variables `--sds-g-sizing-heading-1: 20ch`, `--slds-g-sizing-heading-1: 20ch`; rule `)h1` (`font-size: 2em`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 80px`, `font-weight: 700`); CSS variables `--sds-g-sizing-heading-2: 25ch`, `--slds-g-sizing-heading-2: 25ch`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: neue-haas-grotesk-display,sans-serif`, `--sds-g-font-size-base: 1rem`, `--slds-g-font-size-base: 0.8125rem`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 8px`, `--sds-g-font-family-monospace: Consolas,Menlo,Monaco,Courier,monospace`, `--slds-g-font-family-monospace: Consolas,Menlo,Monaco,Courier,monospace`; rule `)small` (`font-size: 80%`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: neue-haas-grotesk-display, sans-serif`, `--sds-g-font-size-base: 1rem`, `--slds-g-font-size-base: 0.8125rem`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 8px`, `--sds-g-font-family-monospace: Consolas, Menlo, Monaco, Courier, monospace`, `--slds-g-font-family-monospace: Consolas, Menlo, Monaco, Courier, monospace`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -53,10 +53,10 @@ http_status: 200
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--color-scheme-1--background` | `var(--_primitives---colors--white)` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `neue-haas-grotesk-display,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `neue-haas-grotesk-display, sans-serif` | Typography / Scale Token |
 | `--color-scheme-1--headers` | `var(--_primitives---colors--navy)` | Brand / Palette Token |
-| `--_typography---font-styles--heading` | `neue-haas-grotesk-display,sans-serif` | Typography Ink Token |
-| `--_typography---font-styles--eyebrows` | `"Sometype Mono",sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--heading` | `neue-haas-grotesk-display, sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--eyebrows` | `"Sometype Mono", sans-serif` | Typography / Scale Token |
 | `--color-scheme-1--paragraphs` | `var(--_primitives---colors--steel-blue-400)` | Brand / Palette Token |
 | `--_primitives---colors--periwinkle-600` | `#5776b2` | Typography Ink Token |
 | `--_primitives---colors--steel-blue-200` | `#bfcbd3` | Brand / Palette Token |

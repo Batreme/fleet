@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: palominoprod-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×2484px`, Mobile `390×2616px`)
 - **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffa500`)
 - **Summary**: Cinematic sports and branded films—from global campaigns to athlete documentaries and live events—with strategy, premium production & edi...
-- **Total Clean CSS Variables Extracted**: `68` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `69` (curated live-grounded set below)
 
 ---
 
@@ -42,7 +42,6 @@ http_status: 200
 | **Structural Hairline Border** | `#ffffff` | `.stroke-white { stroke: #ffffff }` |
 | **Variable Token (`--color-red-400`)** | `#ff6568` | `var(--color-red-400)` in `:root` |
 | **Variable Token (`--color-red-500`)** | `#fb2c36` | `var(--color-red-500)` in `:root` |
-| **Variable Token (`--color-orange-400`)** | `#ff8b1a` | `var(--color-orange-400)` in `:root` |
 
 ---
 
@@ -62,9 +61,9 @@ http_status: 200
 | `--media-control-background` | `transparent` | Canvas / Surface Token |
 | `--media-control-hover-background` | `transparent` | Canvas / Surface Token |
 | `--media-button-icon-width` | `100%` | Layout / Spatial Grid Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-red-400` | `#ff6568` | Brand / Palette Token |
 | `--color-red-500` | `#fb2c36` | Brand / Palette Token |
-| `--color-orange-400` | `#ff8b1a` | Brand / Palette Token |
 
 ---
 

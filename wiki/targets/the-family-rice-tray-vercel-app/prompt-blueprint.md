@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: the-family-rice-tray-vercel-app"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "the-family-rice-tray-vercel-app"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mâm Cơm — the Vietnamese family rice tray** (`https://the-family-rice-tray.vercel.app`). A love letter to mâm cơm, the round tray of shared dishes at the centre of every Vietnamese home — laid out on the face of a Đông Sơn bro...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#ffffff` ink, `#f0be6b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f0be6b` accents.
@@ -314,7 +314,7 @@ Scaffold `the-family-rice-tray-vercel-app` (`Mâm Cơm — the Vietnamese family
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`the-family-rice-tray-vercel-app`)**: Orchestrate `<section.hero>` (`MÂM CƠM THE FAMILY RICE TRAY`, `134.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,0.61,0.36,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`the-family-rice-tray-vercel-app`)**: Implement `native` progression up to `10547px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`the-family-rice-tray-vercel-app`)**: Implement `native` progression up to `10547px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`the-family-rice-tray-vercel-app`)**: MÂM CƠM THE FAMILY RICE TRAY (0%) -> THREE THOUSAND YEARS ON A C... (9%) -> THIS IS DINNER. ALL OF IT,... (26%) -> TONIGHT (44%) -> THỊT KHO TRỨNG (62%) -> MỜI CƠM (79%) -> Footer (97%) -> Footer (100%).
 - **Hover Micro-Interaction (`the-family-rice-tray-vercel-app` · `primary_cta`)**: Animate `backgroundColor` with `0.2s, 0.2s, 0.2s, 0.2s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1)` (`whileHover` / `whileTap`).
 

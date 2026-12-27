@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-gerd-web-de"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-gerd-web-de"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Gerd Web 3 Second - Design** (`https://www.gerd-web.de`). Design ist unsere Leidenschaft. Wir begleiten Ihr Webprojekt ganzheitlich – vom prägnanten Logo über ausdrucksstarke Bildwelten bis hin z...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas, `#f5edff` ink, `#00f0ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080c16` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5edff` primary typography and `#00f0ff` accents.
@@ -295,8 +295,8 @@ Scaffold `www-gerd-web-de` (`Gerd Web 3 Second - Design`) with these exact struc
 - `custom-cursor.hovering { box-shadow: 0 0 18px var(--active-glow), 0 0 28px rgba(168, 85, 247, 0.6); }`
 - `cursor-logo.rotated { transform: rotate(90deg); }`
 - `body.page-fading-out { opacity: 0.15; }`
+- `banner-container.scrolled .banner... { top: 10px; }`
 - `.banner-logo.spin-click { animation: none !important; transform: rotate(360deg); }`
-- `.nav-btn.current-page:hover { border-color: d8b4fe; box-shadow: 0 0 24px rgba(168, 85, 247, 0.85); }`
 - **Per-Selector Transition Rules**:
 - **Selector `#cursor-logo`**: `transition: opacity 0.15s ease, transform 0.65s cubic-bezier(0.4,0,0.2,1)` extracted from `www-gerd-web-de` stylesheet.
 - **Selector `html`**: `transition: opacity 0.35s ease` extracted from `www-gerd-web-de` stylesheet.
@@ -305,7 +305,7 @@ Scaffold `www-gerd-web-de` (`Gerd Web 3 Second - Design`) with these exact struc
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.impressum-section>` and `<section.impressum-section:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-gerd-web-de`)**: Orchestrate `<section.impressum-section>` (`Webdesign mit Charakter`, `30.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-gerd-web-de`)**: Implement `wheel` progression up to `2574px` across `4` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-gerd-web-de`)**: Implement `wheel` progression up to `2574px` across `4` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-gerd-web-de`)**: Webdesign mit Charakter (0%) -> Design für Werbung und Unte... (7%) -> Über mich (14%) -> Impressum (21%).
 - **Hover & State Micro-Physics (`www-gerd-web-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.impressum-section>` and `<section.impressum-section:nth(2)>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-gerd-web-de`)**: Scaffold internal routes `/index.html` (other, MPA), `/webseiten.html` (other, direct), `/plakate.html` (other, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-killstar-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-killstar-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f5f5f5` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **KILLSTAR** (`https://www.killstar.com/`). Clothing & Lifestyle company with a twist of darkness, channeling emotional power and raw energy into every thread.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f5f5f5` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -125,7 +125,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f5f5f5` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `.button`**: `transition: all .3s ease-in-out` extracted from `www-killstar-com` stylesheet.
 - **Selector `button.route-continue-without-coverage-link`**: `transition: all .3s ease-in-out` extracted from `www-killstar-com` stylesheet.
-- **Selector `.drawer`**: `transition: right .25s linear` extracted from `www-killstar-com` stylesheet.
+- **Selector `.header-group-container`**: `transition: transform .3s ease-in-out` extracted from `www-killstar-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.shopify-section>` and `<section.section-model-image-blocks>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -323,12 +323,12 @@ Scaffold `www-killstar-com` (`KILLSTAR`) with these exact structural regions, ex
 - **Per-Selector Transition Rules**:
 - **Selector `.button`**: `transition: all .3s ease-in-out` extracted from `www-killstar-com` stylesheet.
 - **Selector `button.route-continue-without-coverage-link`**: `transition: all .3s ease-in-out` extracted from `www-killstar-com` stylesheet.
-- **Selector `.drawer`**: `transition: right .25s linear` extracted from `www-killstar-com` stylesheet.
+- **Selector `.header-group-container`**: `transition: transform .3s ease-in-out` extracted from `www-killstar-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.shopify-section>` and `<section.section-model-image-blocks>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-killstar-com`)**: Orchestrate `<section.shopify-section>` (`Dark Haven Coat`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-killstar-com`)**: Implement `native` progression up to `3745px` across `5` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-killstar-com`)**: Implement `native` progression up to `3745px` across `5` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-killstar-com`)**: HOW WE USE YOUR DATA (0%) -> DARK HAVEN COAT (30%) -> HOW WE USE YOUR DATA (60%) -> Footer (90%) -> Footer (100%).
 - **Hover & State Micro-Physics (`www-killstar-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.section-model-image-blocks>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-killstar-com`)**: Scaffold internal routes `/pages/black-friday` (detail, direct), `/collections/new` (detail, direct), `/collections/womens-dresses` (detail, direct) sharing the global header/footer shell and design tokens.

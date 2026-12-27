@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: wiro-ae"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -51,8 +51,8 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-heading` | `var(--font-bricolage),"Bricolage Grotesque",sans-serif` | Typography Ink Token |
-| `--font-ui` | `var(--font-dmsans),"DM Sans",Arial,Helvetica,sans-serif` | Typography / Scale Token |
+| `--font-heading` | `var(--font-bricolage), "Bricolage Grotesque", sans-serif` | Typography Ink Token |
+| `--font-ui` | `var(--font-dmsans), "DM Sans", Arial, Helvetica, sans-serif` | Typography / Scale Token |
 | `--solar-stroke-width` | `2.5` | Layout / Spatial Grid Token |
 | `--wiro-ink` | `#10100f` | Typography Ink Token |
 | `--wiro-muted` | `rgba(16,16,15,.52)` | Color / Atmospheric Token |

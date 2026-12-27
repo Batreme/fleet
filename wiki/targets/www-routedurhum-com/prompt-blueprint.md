@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-routedurhum-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-routedurhum-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Route du Rhum 2026 – Destination Guadeloupe · Site Officiel** (`https://www.routedurhum.com/`). Suivez la Route du Rhum, course légendaire entre Saint-Malo et la Guadeloupe. Skippers, actualités, villages de Saint-Malo à la Guadeloupe.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008080` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008080` accents.
@@ -303,7 +303,7 @@ Scaffold `www-routedurhum-com` (`Route du Rhum 2026 – Destination Guadeloupe �
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.ke5pl1>` and `<section.em>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-routedurhum-com`)**: Orchestrate `<section.ke5pl1>` (`Route du Rhum, Destination Guadel...`, `63.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.83,0,.17,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-routedurhum-com`)**: Implement `native` progression up to `11876px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-routedurhum-com`)**: Implement `native` progression up to `11876px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-routedurhum-com`)**: JEAN LE CAM, LE RETOUR DU ROI (0%) -> LA COURSE EN DIRECT (8%) -> 🎥 LES NOUVELLES DU BORD EN... (23%) -> VIVEZ VOTRE RHUM (39%) -> TYMAL EST SUR LE VILLAGE (62%) -> #comp-mmxzg4ms_r_comp-mm3m1ky0 (77%) -> Footer (93%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`www-routedurhum-com`)**: Replicate interactive menu toggle (`Plus de pages Actualités`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-routedurhum-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.ke5pl1>` and `<section.em>` with `cubic-bezier(.83,0,.17,1)` and `layoutId` active indicators.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-thefriedegg-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -59,7 +59,7 @@ http_status: 200
 | `--size--2rem` | `2rem` | Layout / Spatial Grid Token |
 | `--size--1-5rem` | `1.5rem` | Layout / Spatial Grid Token |
 | `--size--1rem` | `1rem` | Layout / Spatial Grid Token |
-| `--_typography---font--secondary-family` | `Stanley,Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font--secondary-family` | `Stanley, Arial, sans-serif` | Brand / Palette Token |
 | `--_typography---font-size--text-medium` | `1.125rem` | Typography Ink Token |
 | `--_typography---line-height--1-6` | `1.6` | Typography / Scale Token |
 

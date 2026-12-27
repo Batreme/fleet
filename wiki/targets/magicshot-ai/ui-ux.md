@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: magicshot-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
 - **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas, `#ffffff` ink, `#a22bff` accent)
 - **Summary**: Generate images, video, and audio with top AI models and countless tools under one subscription. No five tabs, no five invoices, one plan...
-- **Total Clean CSS Variables Extracted**: `159` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `160` (curated live-grounded set below)
 
 ---
 
@@ -46,6 +46,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `"Archivo", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--font-serif` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` | Typography / Scale Token |
 | `--font-mono` | `"Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` | Typography / Scale Token |
 | `--color-red-300` | `oklch(80.8% .114 19.571)` | Brand / Palette Token |
@@ -61,7 +62,6 @@ http_status: 200
 | `--color-gray-100` | `oklch(96.7% .003 264.542)` | Brand / Palette Token |
 | `--color-gray-200` | `oklch(92.8% .006 264.531)` | Brand / Palette Token |
 | `--color-gray-300` | `oklch(87.2% .01 258.338)` | Brand / Palette Token |
-| `--color-gray-400` | `oklch(70.7% .022 261.325)` | Brand / Palette Token |
 
 ---
 

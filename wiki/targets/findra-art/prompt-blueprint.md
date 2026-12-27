@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: findra-art"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "findra-art"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Findra: the AI character feed** (`https://findra.art/`). Who is rising among AI characters on TikTok, Instagram, X and YouTube: what they look like, their legends and where to follow them.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas, `#ffffff` ink, `#e14bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#09090b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e14bff` accents.
@@ -313,7 +313,7 @@ Scaffold `findra-art` (`Findra: the AI character feed`) with these exact structu
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.border-foreground>` and `<article.group>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`findra-art`)**: Orchestrate `<section.border-foreground>` (`WHO’S RISING`, `176.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`findra-art`)**: Implement `native` progression up to `12866px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`findra-art`)**: Implement `native` progression up to `12866px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`findra-art`)**: WHO’S RISING (0%) -> THE WEEK ON FINDRA (7%) -> DAHAB DADDY (28%) -> MASSIVE UNC (43%) -> ABDUL BIGOTE (64%) -> HAROLD PUDDINGTON (78%) -> UNIVERSES (99%) -> UNIVERSES (100%).
 - **Hover & State Micro-Physics (`findra-art`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.border-foreground>` and `<article.group>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`findra-art`)**: Scaffold internal routes `/magazine/nigel-batt-instagram-account-unavailable` (detail, SPA), `/contact` (about, direct), `/magazine/the-week-on-findra-2026-11-16` (detail, direct) sharing the global header/footer shell and design tokens.

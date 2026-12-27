@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: southandstonestudio-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "southandstonestudio-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **South & Stone Studio · Web Design & Brand Identity** (`http://southandstonestudio.com`). Websites written and built by Kelli Covey, a novelist and designer. Custom sites and brand identities for small businesses, with prices p...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e59016`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e59016` accents.
@@ -318,7 +318,7 @@ Scaffold `southandstonestudio-com` (`South & Stone Studio · Web Design & Brand 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`southandstonestudio-com`)**: Orchestrate `<section.sx-hero>` (`Every website has a better version.`, `80.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`southandstonestudio-com`)**: Implement `native` progression up to `15190px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`southandstonestudio-com`)**: Implement `native` progression up to `15190px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`southandstonestudio-com`)**: Every website has a better... (0%) -> Drag the red line. Watch a... (6%) -> Four ways in. Every one pri... (24%) -> A mark for your business, r... (42%) -> Five trades. Forty concept... (59%) -> Asked. Answered. No fine pr... (77%) -> You heard the pitch. Now se... (95%) -> Studio (100%).
 - **Hover Micro-Interaction (`southandstonestudio-com` · `primary_cta`)**: Animate `color, borderColor` with `0.2s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`southandstonestudio-com`)**: Scaffold internal routes `/services/` (listing, MPA), `/downloads/custom-logo/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

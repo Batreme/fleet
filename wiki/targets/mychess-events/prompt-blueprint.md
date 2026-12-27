@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mychess-events"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "mychess-events"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#000000` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Find Chess Tournaments Worldwide · MyChess.Events** (`https://mychess.events/`). Find chess tournaments worldwide. Explore FIDE-rated classical, rapid and blitz events, schedules, venues and registration details.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#000000` canvas, `#ffffff` ink, `#0096ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0096ff` accents.
@@ -304,7 +304,7 @@ Scaffold `mychess-events` (`Find Chess Tournaments Worldwide · MyChess.Events`)
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`mychess-events`)**: Orchestrate `<article.mced-home-card>` (`Manage your data`, `50.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.58,.3,.005,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`mychess-events`)**: Implement `native` progression up to `8073px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`mychess-events`)**: Implement `native` progression up to `8073px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`mychess-events`)**: FIDE-RATED EVENTS (0%) -> FIND YOUR NEXT CHESS TOURNA... (12%) -> Frederic Friedel (24%) -> Salesforce FIDE World Champ... (47%) -> 3rd International Chess Pon... (59%) -> 51st Styrian Senior Chess C... (83%) -> Hillerød Open November 2026 (95%) -> Hillerød Open November 2026 (100%).
 - **Hover & State Micro-Physics (`mychess-events`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.mced-home-card>` and `<article.mced-home-card:nth(2)>` with `cubic-bezier(.58,.3,.005,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`mychess-events`)**: Scaffold internal routes `/event/fide-world-junior-u20-championships-2026/` (detail, direct), `/contact/` (about, direct), `/event/jordan-aqaba-red-sea-chess-seminar-tournament-2026/` (detail, direct) sharing the global header/footer shell and design tokens.

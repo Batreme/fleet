@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mrcresidencesbocaraton-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "mrcresidencesbocaraton-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#a73c38` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mr. C Residences Boca Raton · New Luxury Residences for Sale** (`https://mrcresidencesbocaraton.com`). 133 impeccably designed two- and three-bedroom residences in Downtown Boca Raton, featuring elevated design and a lifestyle defined by Mr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#a73c38` canvas, `#ffffff` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#000000` accents.
@@ -311,7 +311,7 @@ Scaffold `mrcresidencesbocaraton-com` (`Mr. C Residences Boca Raton · New Luxur
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`mrcresidencesbocaraton-com`)**: Orchestrate `<section.patern_text>` (`COME HOME TO MR. C`, `42.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`mrcresidencesbocaraton-com`)**: Implement `native` progression up to `7365px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`mrcresidencesbocaraton-com`)**: Implement `native` progression up to `7365px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`mrcresidencesbocaraton-com`)**: COME HOME TO MR. C (0%) -> COME HOME TO MR. C (13%) -> COME HOME TO MR. C (26%) -> COME HOME TO MR. C (39%) -> COME HOME TO MR. C (66%) -> COME HOME TO MR. C (79%) -> Section @ 92% (92%) -> Footer (100%).
 - **Hover Micro-Interaction (`mrcresidencesbocaraton-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.5s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`mrcresidencesbocaraton-com`)**: Scaffold internal routes `/news/` (listing, MPA), `/team/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.

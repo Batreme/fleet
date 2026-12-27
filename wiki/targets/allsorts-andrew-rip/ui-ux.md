@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: allsorts-andrew-rip"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#dddddd` | `.panel.svelte-1yxt74e button { color: #dddddd }` |
 | **Secondary / Muted Copy** | `#999999` | `.quiet.svelte-1yxt74e { color: #999999 }` |
 | **Structural Hairline Border** | `#262626` | `.total.svelte-qxof8p { border-top: #262626 }` |

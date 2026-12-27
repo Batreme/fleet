@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: gallery-play-be"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://gallery-play.be/"
 final_url: "https://gallery-play.be/"
 status: analyzed

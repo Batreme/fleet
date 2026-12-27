@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-designbomb-it"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-designbomb-it"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#141414` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Design Bomb Festival** (`https://www.designbomb.it/`). The Wave presenta la nuova edizione di Design Bomb, che cresce e diventa festival. 22-23-24 Maggio, Catania.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=1.58); mobile hero step-01 frame low-signal/fade-in (std=1.62)
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#141414` / `#ffffff`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#141414` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#141414` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f7f6eb` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#262625` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#262625` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffffff` | `#__framer-editorbar-button { color: #ffffff }` |
 | **Secondary / Muted Copy** | `#ffffff` | `#__framer-editorbar-button { color: #ffffff }` |
 | **Structural Hairline Border** | `#f7f6eb` | `var(--border-color)` in `:root` |
@@ -235,7 +235,7 @@ Declare and consume these exact custom properties extracted from `www-designbomb
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#141414` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f7f6eb` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#262625` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#262625` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ffffff` — grounded in `#__framer-editorbar-button { color: #ffffff }`
 - **Secondary / Muted Copy**: `#ffffff` — grounded in `#__framer-editorbar-button { color: #ffffff }`
 - **Structural Hairline Border**: `#f7f6eb` — grounded in `var(--border-color)` in `:root`
@@ -302,7 +302,7 @@ Scaffold `www-designbomb-it` (`Design Bomb Festival`) with these exact structura
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics, HTML5 `<canvas>` Interactive Viewport Surface, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-designbomb-it`)**: Orchestrate `<section.framer-hw4kQ>` (`Design Bomb Festival`, `128.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-designbomb-it`)**: Implement `native` progression up to `10601px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-designbomb-it`)**: Implement `native` progression up to `10601px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-designbomb-it`)**: Hero (0%) -> Section @ 18% (18%) -> Section @ 35% (35%) -> Section @ 53% (53%) -> Section @ 61% (61%) -> Section @ 79% (79%) -> Footer / Bottom (96%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`www-designbomb-it`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-hw4kQ>` and `<section.framer-6q1hH>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 

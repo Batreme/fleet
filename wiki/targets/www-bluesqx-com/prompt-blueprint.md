@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-bluesqx-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-bluesqx-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Blue Square X – Premium LED Displays & Immersive Digital Experiences** (`https://www.bluesqx.com/`). We design and deliver high-end LED display systems and immersive digital experiences for luxury brands, retail spaces, and iconic environ...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -72,9 +72,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--_primitives---colors--white` | `#fff` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `"Beausite Classic",Arial,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `"Beausite Classic", Arial, sans-serif` | Typography / Scale Token |
 | `--_primitives---colors--neutral-darkest` | `#1b1e24` | Canvas / Surface Token |
-| `--_typography---font-styles--heading` | `"Beausite Classic",Arial,sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--heading` | `"Beausite Classic", Arial, sans-serif` | Typography Ink Token |
 | `--outline-button--text` | `var(--_primitives---colors--neutral-darkest)` | Typography Ink Token |
 | `--header--link-color-hover` | `var(--_primitives---colors--blue-accent)` | Typography Ink Token |
 | `--_primitives---colors--neutral` | `#7d8086` | Brand / Palette Token |
@@ -100,7 +100,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic",Arial,sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -219,9 +219,9 @@ Declare and consume these exact custom properties extracted from `www-bluesqx-co
 :root {
   /* Blue Square X – Premium LED Displays & Immersive Digital Experiences (www-bluesqx-com) — Live-Grounded CSS Variables */
   --_primitives---colors--white: #fff; /* Canvas / Surface Token (www-bluesqx-com) */
-  --_typography---font-styles--body: "Beausite Classic",Arial,sans-serif; /* Typography / Scale Token (www-bluesqx-com) */
+  --_typography---font-styles--body: "Beausite Classic", Arial, sans-serif; /* Typography / Scale Token (www-bluesqx-com) */
   --_primitives---colors--neutral-darkest: #1b1e24; /* Canvas / Surface Token (www-bluesqx-com) */
-  --_typography---font-styles--heading: "Beausite Classic",Arial,sans-serif; /* Typography Ink Token (www-bluesqx-com) */
+  --_typography---font-styles--heading: "Beausite Classic", Arial, sans-serif; /* Typography Ink Token (www-bluesqx-com) */
   --outline-button--text: var(--_primitives---colors--neutral-darkest); /* Typography Ink Token (www-bluesqx-com) */
   --header--link-color-hover: var(--_primitives---colors--blue-accent); /* Typography Ink Token (www-bluesqx-com) */
   --_primitives---colors--neutral: #7d8086; /* Brand / Palette Token (www-bluesqx-com) */
@@ -263,7 +263,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Fira Sans`
 - **H1 Display Rule**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic",Arial,sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -306,7 +306,7 @@ Scaffold `www-bluesqx-com` (`Blue Square X – Premium LED Displays & Immersive 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-bluesqx-com`)**: Orchestrate `<section.banner_component>` (`Immersive Experiences. Lasting Im...`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.165,.84,.44,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-bluesqx-com`)**: Implement `native` progression up to `12177px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-bluesqx-com`)**: Implement `native` progression up to `12177px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-bluesqx-com`)**: Immersive Experiences. Last... (0%) -> Vision + Experience (8%) -> Experiences + Impact (23%) -> Experiences + Impact (45%) -> Vivid X (60%) -> Trusted by Visionary Brands (83%) -> Footer (98%) -> Footer (100%).
 - **Hover Micro-Interaction (`www-bluesqx-com` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-bluesqx-com`)**: Scaffold internal routes `/work` (listing, MPA), `/events/vision-x-cinema-private-demo` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

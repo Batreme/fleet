@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tochi-sanwa-jp"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tochi-sanwa-jp"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f2eee9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **岐阜県美濃加茂市でおしゃれな新築一戸建てはサンワ｜ワガママ採用率100%の工務店** (`https://tochi-sanwa.jp/`). サンワ（SANWA）は岐阜県美濃加茂市で注文住宅・建売分譲・規格住宅を手がけています。自社土地×自社一貫施工を活かしたコストパフォーマンス◎のおしゃれな住まいをご提案。どんな難しいご要望にも「どうすれば実現できるか」を本気で考えます。
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f2eee9` canvas, `#000000` ink, `#b25722` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f2eee9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#b25722` accents.
@@ -178,9 +178,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f2eee9` canvas, `
 2. **Hero Stage & Focal Lead (<section.hero> — `岐阜で注文住宅、規格、分譲を手掛ける工務店`)**:
    - Landmark `<section class="hero scroll_active">` presenting display lead `岐阜で注文住宅、規格、分譲を手掛ける工務店` and copy excerpt *"1,000万円後半〜の家づくり。注文も、規格・セミオーダーも、分譲建売も。"* over `#f2eee9` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home_event> — `EVENT LIST イベント情報`)**:
-   - Landmark `<section class="home_event section_pdg-sm">` rendering section `EVENT LIST イベント情報` with copy *"1,000万円後半〜 の家づくり。 注文も、規格・セミオーダーも、分譲建売も。"*, asset references (`embed`, `styles.css`, `cf7msm.css`, `leap-project.css`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - Landmark `<section class="home_event section_pdg-sm">` rendering section `EVENT LIST イベント情報` with copy *"1,000万円後半〜 の家づくり。 注文も、規格・セミオーダーも、分譲建売も。"*, asset references (`embed`, `styles.css`, `cf7msm.css`, `leap-project.css`), and grid rule `.wpcf7 .hidden-fields-container { display: none; }`.
 4. **Interactive Detail & Feature Matrix (<article.post> — `THANKS CAMPAIGN 開催！！`)**:
-   - Landmark `<article class="post">` framing `THANKS CAMPAIGN 開催！！` and `おうちづくり応援！10000円分ギフトカードがもらえる【予約制】` (*"サンワは背伸びしない価格で、家族のうち色をカタチにします。"*) with `#5bb2d0` surface cards, `#b25722` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - Landmark `<article class="post">` framing `THANKS CAMPAIGN 開催！！` and `おうちづくり応援！10000円分ギフトカードがもらえる【予約制】` (*"サンワは背伸びしない価格で、家族のうち色をカタチにします。"*) with `#5bb2d0` surface cards, `#b25722` accents, and `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tochi-sanwa.jp/`)**:
    - Landmark `<footer class="footer">` anchoring `岐阜県美濃加茂市でおしゃれな新築一戸建てはサンワ｜ワガママ採用率` footer links (`サンワの家づくり · ローコストができる理由 · 家づくりの流れ · コンセプト・約束 · サンワの住宅性能`), copy *"CONCEPT サンワの家づくりのコンセプト"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -282,10 +282,10 @@ Scaffold `tochi-sanwa-jp` (`岐阜県美濃加茂市でおしゃれな新築一�
    - DOM & Selectors: Landmark `<section class="hero scroll_active">` presenting display lead `岐阜で注文住宅、規格、分譲を手掛ける工務店` and copy excerpt *"1,000万円後半〜の家づくり。注文も、規格・セミオーダーも、分譲建売も。"* over `#f2eee9` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f2eee9` background with `#000000` headline `岐阜で注文住宅、規格、分譲を手掛ける工務店`.
 3. **Primary Showcase & Content Grid (<section.home_event> — `EVENT LIST イベント情報`)**:
-   - DOM & Selectors: Landmark `<section class="home_event section_pdg-sm">` rendering section `EVENT LIST イベント情報` with copy *"1,000万円後半〜 の家づくり。 注文も、規格・セミオーダーも、分譲建売も。"*, asset references (`embed`, `styles.css`, `cf7msm.css`, `leap-project.css`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - DOM & Selectors: Landmark `<section class="home_event section_pdg-sm">` rendering section `EVENT LIST イベント情報` with copy *"1,000万円後半〜 の家づくり。 注文も、規格・セミオーダーも、分譲建売も。"*, asset references (`embed`, `styles.css`, `cf7msm.css`, `leap-project.css`), and grid rule `.wpcf7 .hidden-fields-container { display: none; }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home_event> — EVENT LIST イベント情報)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.post> — `THANKS CAMPAIGN 開催！！`)**:
-   - DOM & Selectors: Landmark `<article class="post">` framing `THANKS CAMPAIGN 開催！！` and `おうちづくり応援！10000円分ギフトカードがもらえる【予約制】` (*"サンワは背伸びしない価格で、家族のうち色をカタチにします。"*) with `#5bb2d0` surface cards, `#b25722` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - DOM & Selectors: Landmark `<article class="post">` framing `THANKS CAMPAIGN 開催！！` and `おうちづくり応援！10000円分ギフトカードがもらえる【予約制】` (*"サンワは背伸びしない価格で、家族のうち色をカタチにします。"*) with `#5bb2d0` surface cards, `#b25722` accents, and `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.post> — THANKS CAMPAIGN 開催！！)** uses `100%`, `50%`, `10px`, `999px` radii, `#b25722` highlights, and assets (embed, styles.css, cf7msm.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tochi-sanwa.jp/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `岐阜県美濃加茂市でおしゃれな新築一戸建てはサンワ｜ワガママ採用率` footer links (`サンワの家づくり · ローコストができる理由 · 家づくりの流れ · コンセプト・約束 · サンワの住宅性能`), copy *"CONCEPT サンワの家づくりのコンセプト"*, and `#cccccc` structural dividers.
@@ -301,10 +301,10 @@ Scaffold `tochi-sanwa-jp` (`岐阜県美濃加茂市でおしゃれな新築一�
 - **Primary Easing Functions**: `cubic-bezier(0.175,0.885,0.32,1.275)`
 - **Extracted Stylesheet Rules (`tochi-sanwa-jp`)**:
 - `.wpcf7-back { float:left;margin-top:5px;position:relative;width:70px }`
+- `.wpcf7 .hidden-fields-container { display: none; }`
 - `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`
 - `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`
 - `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`
-- `form.submitting .wpcf7-spinner { visibility: visible; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `tochi-sanwa-jp` stylesheet.
 - **Selector `body`**: `transition: all .4s ease-out` extracted from `tochi-sanwa-jp` stylesheet.
@@ -313,7 +313,7 @@ Scaffold `tochi-sanwa-jp` (`岐阜県美濃加茂市でおしゃれな新築一�
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`tochi-sanwa-jp`)**: Orchestrate `<section.hero>` (`岐阜で注文住宅、規格、分譲を手掛ける工務店`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.175,0.885,0.32,1.275)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`tochi-sanwa-jp`)**: Implement `native` progression up to `17137px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`tochi-sanwa-jp`)**: Implement `native` progression up to `17137px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`tochi-sanwa-jp`)**: 岐阜で注文住宅、規格、分譲を手掛ける工務店 (0%) -> EVENT LIST イベント情報 (5%) -> 岐阜で注文住宅、規格、分譲を手掛ける工務店 (21%) -> 岐阜で注文住宅、規格、分譲を手掛ける工務店 (37%) -> 知られざる暮らしの舞台裏。 みんなの“うち色”物語を覗... (52%) -> 「とことん要望、聞いちゃいました」 (68%) -> 岐阜で注文住宅、規格、分譲を手掛ける工務店 (84%) -> 岐阜で注文住宅、規格、分譲を手掛ける工務店 (89%).
 - **Hover & State Micro-Physics (`tochi-sanwa-jp`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.home_event>` with `cubic-bezier(0.175,0.885,0.32,1.275)` and `layoutId` active indicators.
 - **Multi-Page Routes (`tochi-sanwa-jp`)**: Scaffold internal routes `/works/` (listing, direct), `/event/campaign/p11509/` (detail, direct), `/company/` (about, direct) sharing the global header/footer shell and design tokens.

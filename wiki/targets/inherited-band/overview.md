@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: inherited-band"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://inherited.band/"
 final_url: "https://inherited.band/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-future-human-de"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -70,12 +70,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.framer-1m76co> — `www-future-human-de`)**:
-   - Landmark `<nav class="framer-1m76co">` (`152x24px`) hosting `FUTURE HUMAN · A Shared Year of Co-C` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-09-25T13:06:17.901Z"`, `data-framer-page-optimized-at="2026-09-25T15:32:53.926Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-S82Lr .framer-1jxmars { height:100%;overflow:var(--overflow-clip-fallback,clip);flex:none;place-... }`.
+   - Landmark `<nav class="framer-1m76co">` (`152x24px`) hosting `FUTURE HUMAN · A Shared Year of Co-C` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-09-25T13:06:17.901Z"`, `data-framer-page-optimized-at="2026-09-25T15:32:53.926Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-S82Lr .framer-w1xfmz-cont... { z-index:1;flex:none;width:auto;height:auto;position:absolute;top:19%;lef... }`.
 2. **Hero Stage & Focal Lead (<section.framer-16vyecu> — `THE FUTURE IS HUMAN.`)**:
    - Landmark `<section class="framer-16vyecu sct-room">` presenting display lead `THE FUTURE IS HUMAN.` and copy excerpt *"Die Welt braucht deine einzigartige Gabe."* over `#fff9ea` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.framer-1omsice> — `T H E F U T U R E I S H U M A N .`)**:
-   - Landmark `<section class="framer-1omsice sct-room">` rendering section `T H E F U T U R E I S H U M A N .` with copy *"D i e W e l t b r a u c h t d e i n e e i n z i g a r t i g e G a"*, asset references (`GAHKwEi2fQdp0x0qCbx0ph5tnCs.png`, `fonts.gstatic.com`, `4388d67a-9d28-4994-bed1-13eb91e510f8`, `861f0eae-4d0b-4bbd-8bcc-7520d2460671`), and grid rule `.ssr-variant { display:contents }`.
+   - Landmark `<section class="framer-1omsice sct-room">` rendering section `T H E F U T U R E I S H U M A N .` with copy *"D i e W e l t b r a u c h t d e i n e e i n z i g a r t i g e G a"*, asset references (`GAHKwEi2fQdp0x0qCbx0ph5tnCs.png`, `fonts.gstatic.com`, `4388d67a-9d28-4994-bed1-13eb91e510f8`, `861f0eae-4d0b-4bbd-8bcc-7520d2460671`), and grid rule `.framer-S82Lr .framer-k9zkuq-cont... { z-index:1;flex:none;width:auto;height:auto;position:absolute;top:55%;lef... }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-i64cag> — `T h e M u l t i d i m e n s i o n `)**:
-   - Landmark `<section class="framer-i64cag sct-room">` framing `T h e M u l t i d i m e n s i o n a l H u m a n` and `T h e C o l l e c t i v e F i e l d` (*"e i n z i g a r t i g e"*) with `#f2edde` surface cards, `#008eec` accents, and `body { --framer-will-change-filter-override:none }`.
+   - Landmark `<section class="framer-i64cag sct-room">` framing `T h e M u l t i d i m e n s i o n a l H u m a n` and `T h e C o l l e c t i v e F i e l d` (*"e i n z i g a r t i g e"*) with `#f2edde` surface cards, `#008eec` accents, and `.framer-S82Lr .framer-19c9b8w-con... { z-index:1;flex:none;width:auto;height:auto;position:absolute;top:39%;lef... }`.
 5. **Colophon & Global Directory Footer (<footer.framer-1818ei9> — `https://www.future-human.de/`)**:
    - Landmark `<footer class="framer-1818ei9">` anchoring `FUTURE HUMAN · A Shared Year of ` footer links (`Overview · Index · Archive · About · Contact`), copy *"M u l t i d i m e n s i o n a l"*, and `#c7c2b7` structural dividers.

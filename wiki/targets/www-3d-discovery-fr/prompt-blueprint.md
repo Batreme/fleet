@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-3d-discovery-fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-3d-discovery-fr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#5
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **3D Discovery · Exploring New Dimensions** (`https://www.3d-discovery.fr/`). Turn your spaces, projects and products into immersive web experiences: 3D exploration, content and interaction in one place to showcase,...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#525252`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#525252` accents.
@@ -306,7 +306,7 @@ Scaffold `www-3d-discovery-fr` (`3D Discovery · Exploring New Dimensions`) with
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-3d-discovery-fr`)**: Orchestrate `<section.sg-section>` (`TURN YOUR SPACES INTO IMMERSIVE E...`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.8,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-3d-discovery-fr`)**: Implement `native+wheel` progression up to `11299px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-3d-discovery-fr`)**: Implement `native+wheel` progression up to `11299px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-3d-discovery-fr`)**: TURN YOUR SPACES INTO IMMER... (0%) -> Section @ 8% (8%) -> Section @ 25% (25%) -> Section @ 33% (33%) -> Section @ 41% (41%) -> Section @ 50% (50%) -> Section @ 58% (58%) -> CHOOSE YOUR FIELD (66%).
 - **Hover & State Micro-Physics (`www-3d-discovery-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.sg-section>` and `<section.sg-section--seq>` with `cubic-bezier(.8,0,1,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-3d-discovery-fr`)**: Scaffold internal routes `/en/solutions` (listing, SPA), `/en/about` (about, direct), `/en/features` (listing, direct) sharing the global header/footer shell and design tokens.

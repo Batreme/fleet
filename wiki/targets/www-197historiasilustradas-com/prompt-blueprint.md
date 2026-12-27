@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-197historiasilustradas-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-197historiasilustradas-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **197 Historias Ilustradas** (`https://www.197historiasilustradas.com/`). 197 historias ilustradas es un proyecto que busca dar a conocer la vida de cada una de las personas detenidas desaparecidas nacidas en Ur...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#171717` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#171717` accents.
@@ -82,11 +82,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--ease-overshoot` | `cubic-bezier(.175,.885,.43,1.6)` | Motion / Easing Token |
 | `--ease-anticipate` | `cubic-bezier(1,-.4,.35,.95)` | Motion / Easing Token |
 | `--scrollbar-gutter` | `0px` | Layout / Spatial Grid Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-neutral-300` | `#d4d4d4` | Brand / Palette Token |
 | `--color-neutral-400` | `#a1a1a1` | Brand / Palette Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
-| `--spacing` | `.25rem` | Layout / Spatial Grid Token |
 
 ---
 
@@ -218,11 +218,11 @@ Declare and consume these exact custom properties extracted from `www-197histori
   --ease-overshoot: cubic-bezier(.175,.885,.43,1.6); /* Motion / Easing Token (www-197historiasilustradas-com) */
   --ease-anticipate: cubic-bezier(1,-.4,.35,.95); /* Motion / Easing Token (www-197historiasilustradas-com) */
   --scrollbar-gutter: 0px; /* Layout / Spatial Grid Token (www-197historiasilustradas-com) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-197historiasilustradas-com) */
   --color-neutral-300: #d4d4d4; /* Brand / Palette Token (www-197historiasilustradas-com) */
   --color-neutral-400: #a1a1a1; /* Brand / Palette Token (www-197historiasilustradas-com) */
   --color-black: #000; /* Canvas / Surface Token (www-197historiasilustradas-com) */
   --color-white: #fff; /* Canvas / Surface Token (www-197historiasilustradas-com) */
-  --spacing: .25rem; /* Layout / Spatial Grid Token (www-197historiasilustradas-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -293,7 +293,7 @@ Scaffold `www-197historiasilustradas-com` (`197 Historias Ilustradas`) with thes
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-197historiasilustradas-com`)**: Orchestrate `<div.is-ready>` (`197 Historias Ilustradas`, `47px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`www-197historiasilustradas-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-197historiasilustradas-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-197historiasilustradas-com`)**: Hero (0%).
 - **Hover & State Micro-Physics (`www-197historiasilustradas-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.is-ready>` and `<div.px-global>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-197historiasilustradas-com`)**: Scaffold internal routes `/archivo` (other, SPA), `/galeria` (other, direct), `/sobre-nosotros` (other, direct) sharing the global header/footer shell and design tokens.

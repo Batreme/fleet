@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ads-apple-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ads-apple-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Apple Ads** (`http://ads.apple.com`). Reach customers where only Apple Ads can take you. Learn how to grow your business with ads on the App Store, Apple Maps, Apple News, MLS...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0066cc` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0066cc` accents.
@@ -301,7 +301,7 @@ Scaffold `ads-apple-com` (`Apple Ads`) with these exact structural regions, extr
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-panel-cb>` and `<section.heroPanel-video-v1>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`ads-apple-com`)**: Orchestrate `<section.hero-panel-cb>` (`Advertising that works for everyone.`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`ads-apple-com`)**: Implement `native` progression up to `7027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`ads-apple-com`)**: Implement `native` progression up to `7027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`ads-apple-com`)**: Run ads on Apple Maps. The... (0%) -> Advertising that works for... (14%) -> Experiences only Apple can... (28%) -> Over 850 million people vis... (42%) -> Brands count on Apple Ads. (69%) -> Find your next advertising... (83%) -> Footer (97%) -> Advertising with Apple (100%).
 - **Hover Micro-Interaction (`ads-apple-com` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`ads-apple-com`)**: Scaffold internal routes `/app-store` (other, MPA), `/maps` (other, direct), `/apple-news` (other, direct) sharing the global header/footer shell and design tokens.

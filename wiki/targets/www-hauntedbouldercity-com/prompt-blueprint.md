@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-hauntedbouldercity-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-hauntedbouldercity-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Boulder City Ghost & UFO Walking Tour · Haunted Boulder City** (`https://www.hauntedbouldercity.com/`). Meet the stranger side of Boulder City. Discover local ghost stories, desert mysteries and UFO folklore on a one-hour walking tour with B...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#090f0e` canvas, `#e7e9d8` ink, `#b9cbb7` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#090f0e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#e7e9d8` primary typography and `#b9cbb7` accents.
@@ -301,7 +301,7 @@ Scaffold `www-hauntedbouldercity-com` (`Boulder City Ghost & UFO Walking Tour ·
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.intro>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-hauntedbouldercity-com`)**: Orchestrate `<section.hero>` (`HAUNTED BOULDER CITY`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.75,.25,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-hauntedbouldercity-com`)**: Implement `native` progression up to `12505px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-hauntedbouldercity-com`)**: Implement `native` progression up to `12505px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-hauntedbouldercity-com`)**: HAUNTED BOULDER CITY (0%) -> NICE LITTLE TOWN. STRANGE L... (7%) -> SOMETHING IS OUT THERE. (22%) -> SOMETHING IS OUT THERE. (44%) -> BURIED BODIES (59%) -> BEFORE YOU HEAD OUT. (81%) -> LET’S GET STRANGE. (95%) -> JOSHUA P. WARREN (100%).
 - **Navigation Drawer / Menu State (`www-hauntedbouldercity-com`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-hauntedbouldercity-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.intro>` with `cubic-bezier(.2,.75,.25,1)` and `layoutId` active indicators.

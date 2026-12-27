@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: ksenpanchenko-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: normal`, `font-weight: 400`); CSS variables `--type-display-size: 220px`, `--type-display-line-height: 198px`, `--type-display-letter-spacing: -6.6px`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 38px`, `font-weight: 400`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--type-body-lead-size: 24px`, `--type-body-lead-line-height: 31.2px`, `--type-body-lead-letter-spacing: 0px`; rule `p` (`font-size: 14px`, `line-height: 20px`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-family-mono: "JetBrains Mono",ui-monospace,monospace`, `--type-display-letter-spacing: -6.6px`, `--type-heading-large-letter-spacing: 0px`
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-family-mono: "JetBrains Mono", ui-monospace, monospace`, `--type-display-letter-spacing: -6.6px`, `--type-heading-large-letter-spacing: 0px`
 
 ---
 
@@ -63,9 +63,9 @@ http_status: 200
 | `--color-orange-500` | `#ff5c2e` | Brand / Palette Token |
 | `--color-orange-600` | `#e8461a` | Brand / Palette Token |
 | `--color-green-500` | `#4dd973` | Brand / Palette Token |
-| `--font-family-serif` | `var(--font-serif-loaded,"Instrument Serif"),Georgia,serif` | Typography / Scale Token |
-| `--font-family-sans` | `"Geist",system-ui,sans-serif` | Typography / Scale Token |
-| `--font-family-mono` | `"JetBrains Mono",ui-monospace,monospace` | Typography / Scale Token |
+| `--font-family-serif` | `var(--font-serif-loaded, "Instrument Serif"), Georgia, serif` | Typography / Scale Token |
+| `--font-family-sans` | `"Geist", system-ui, sans-serif` | Typography / Scale Token |
+| `--font-family-mono` | `"JetBrains Mono", ui-monospace, monospace` | Typography / Scale Token |
 | `--space-0` | `0px` | Layout / Spatial Grid Token |
 | `--space-4` | `4px` | Layout / Spatial Grid Token |
 | `--space-8` | `8px` | Layout / Spatial Grid Token |

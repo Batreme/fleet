@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: aikissfiy-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -52,7 +52,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `Inter,system-ui,sans-serif` | Typography / Scale Token |
+| `--font-sans` | `Inter, system-ui, sans-serif` | Typography / Scale Token |
 | `--default-font-family` | `var(--font-sans)` | Typography / Scale Token |
 | `--aikiss-section-bg` | `transparent` | Canvas / Surface Token |
 | `--aikiss-surface-solid` | `#fff` | Canvas / Surface Token |

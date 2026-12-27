@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: runtimewire-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "runtimewire-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **RuntimeWire: Breaking tech news. Before everyone else.** (`https://runtimewire.com`). Breaking tech news. Before everyone else. Independent investigations, original reporting and a continuous news feed covering startups and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#1a73e8` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171a26` primary typography and `#1a73e8` accents.
@@ -303,7 +303,7 @@ Scaffold `runtimewire-com` (`RuntimeWire: Breaking tech news. Before everyone el
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.border-border>` and `<article.gap-4>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`runtimewire-com`)**: Orchestrate `<section.border-border>` (`Nvidia's board reinstated Jensen...`, `44.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`runtimewire-com`)**: Implement `native` progression up to `13383px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`runtimewire-com`)**: Implement `native` progression up to `13383px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`runtimewire-com`)**: Nvidia's board reinstated J... (0%) -> OX Security finds prompt in... (7%) -> Listen when you’re too busy... (28%) -> Cloudflare uses DNS probes... (42%) -> Edmund McMillen says he had... (63%) -> MIT lab is running Ferveret... (77%) -> Join RuntimeWire — it’s free. (95%) -> EXPLORE (97%).
 - **Navigation Drawer / Menu State (`runtimewire-com`)**: Replicate interactive menu toggle (`PRO`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`runtimewire-com` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).

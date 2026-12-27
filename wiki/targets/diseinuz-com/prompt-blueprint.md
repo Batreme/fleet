@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: diseinuz-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "diseinuz-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **DISEINUZ — Bilbao Bizkaia Design Summit** (`https://diseinuz.com/`). Un encuentro para impulsar el diseño como herramienta de transformación económica, empresarial y social. 19 y 20 de noviembre de 2026 en...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#ff2e01` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff2e01` accents.
@@ -300,7 +300,7 @@ Scaffold `diseinuz-com` (`DISEINUZ — Bilbao Bizkaia Design Summit`) with these
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`diseinuz-com`)**: Orchestrate `<section.home__hero>` (`19-20 nov sala multibox eitb bilbao`, `192.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.48,.1,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`diseinuz-com`)**: Implement `native` progression up to `11606px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`diseinuz-com`)**: Implement `native` progression up to `11606px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`diseinuz-com`)**: Hero (0%) -> Section @ 8% (8%) -> Section @ 24% (24%) -> Section @ 40% (40%) -> 19-20 NOV SALA MULTIBOX EIT... (64%) -> CONTACTO (79%) -> Footer (95%) -> Footer (100%).
 - **Hover & State Micro-Physics (`diseinuz-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home__hero>` and `<section.home__intro>` with `cubic-bezier(.48,.1,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`diseinuz-com`)**: Scaffold internal routes `/summit/` (other, direct), `/ponentes/` (other, direct), `/programa/` (other, direct) sharing the global header/footer shell and design tokens.

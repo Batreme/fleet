@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: houseofgiants-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "houseofgiants-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **House of Giants · Product engineering partner** (`https://houseofgiants.com`). House of Giants designs and builds software products. We help you work out what to build, build it, and keep improving it.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
@@ -302,7 +302,7 @@ Scaffold `houseofgiants-com` (`House of Giants · Product engineering partner`) 
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.home-hero>` and `<section.home-selected-work>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`houseofgiants-com`)**: Orchestrate `<section.home-hero>` (`BIG IDEAS. SERIOUS SOFTWARE.`, `111.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`houseofgiants-com`)**: Implement `native` progression up to `6415px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`houseofgiants-com`)**: Implement `native` progression up to `6415px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`houseofgiants-com`)**: BIG IDEAS. SERIOUS SOFTWARE. (0%) -> THE LIVING PROOF (15%) -> HOW WE START (31%) -> YOU'RE NOT SURE WHAT TO BUI... (46%) -> WE BUILD IT, YOU OWN IT (62%) -> Testimonial (77%) -> Footer (92%) -> SEE IF WE’RE THE RIGHT FIT (100%).
 - **Hover Micro-Interaction (`houseofgiants-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.16s, 0.16s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`houseofgiants-com`)**: Scaffold internal routes `/work` (listing, SPA), `/work/pebblespaces` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

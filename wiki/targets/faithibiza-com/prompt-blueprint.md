@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: faithibiza-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "faithibiza-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Faith Ibiza · VIP Ibiza Concierge Services** (`https://faithibiza.com/`). Travelling to Ibiza and looking for a VIP experience? Our concierge services will ensure you experience all that the White Isle has to of...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#000000` ink, `#204ce5` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#204ce5` accents.
@@ -303,7 +303,7 @@ Scaffold `faithibiza-com` (`Faith Ibiza · VIP Ibiza Concierge Services`) with t
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`faithibiza-com`)**: Orchestrate `<main.site-main>` (`unforgettable`, `150.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.25,.25,.75,.75)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`faithibiza-com`)**: Implement `native` progression up to `19768px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`faithibiza-com`)**: Implement `native` progression up to `19768px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`faithibiza-com`)**: ENSURE YOUR STAY IN IBIZA IS (0%) -> ENSURE YOUR STAY IN IBIZA IS (5%) -> ENSURE YOUR STAY IN IBIZA IS (18%) -> ENSURE YOUR STAY IN IBIZA IS (32%) -> ENSURE YOUR STAY IN IBIZA IS (45%) -> ENSURE YOUR STAY IN IBIZA IS (59%) -> ENSURE YOUR STAY IN IBIZA IS (72%) -> ENSURE YOUR STAY IN IBIZA IS (76%).
 - **Hover & State Micro-Physics (`faithibiza-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.site-main>` and `<main.site-main:nth(2)>` with `cubic-bezier(.25,.25,.75,.75)` and `layoutId` active indicators.
 - **Multi-Page Routes (`faithibiza-com`)**: Scaffold internal routes `/about/destination-management/` (detail, direct), `/contact/` (about, direct), `/about/corporate-experiences/` (detail, direct) sharing the global header/footer shell and design tokens.

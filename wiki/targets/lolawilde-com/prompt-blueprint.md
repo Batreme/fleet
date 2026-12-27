@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lolawilde-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lolawilde-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LOLA WILDE — Learning Me** (`https://lolawilde.com/`). Learning Me, the new album by LOLA WILDE. Listen on Spotify and read the lyrics.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas, `#f3eee7` ink, `#1ed760` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0b0a09` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f3eee7` primary typography and `#1ed760` accents.
@@ -306,7 +306,7 @@ Scaffold `lolawilde-com` (`LOLA WILDE — Learning Me`) with these exact structu
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.blk>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`lolawilde-com`)**: Orchestrate `<section.hero>` (`LOLA WILDE — LEARNING ME`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.3,0,0,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`lolawilde-com`)**: Implement `native` progression up to `5252px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`lolawilde-com`)**: Implement `native` progression up to `5252px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`lolawilde-com`)**: LOLA WILDE — LEARNING ME (0%) -> Learning Me (20%) -> #about (39%) -> The girl in the front row,... (59%) -> Lipstick Confessions on vinyl. (78%) -> Writing about Learning Me? (98%) -> Writing about Learning Me? (100%).
 - **Hover & State Micro-Physics (`lolawilde-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.blk>` with `cubic-bezier(0.3,0,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`lolawilde-com`)**: Scaffold internal routes `/press.html` (other, MPA) sharing the global header/footer shell and design tokens.

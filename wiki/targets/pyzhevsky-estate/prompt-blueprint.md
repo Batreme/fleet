@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: pyzhevsky-estate"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "pyzhevsky-estate"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f2e8` / `#7
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Pyzhevsky — official website of a deluxe residence five minutes from the...** (`https://pyzhevsky.estate/`). An intimate residential project. Apartments in the historic centre. Panoramic views and original architecture.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f7f2e8` / `#75736d`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f2e8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#75736d` accents.
@@ -303,7 +303,7 @@ Scaffold `pyzhevsky-estate` (`Pyzhevsky — official website of a deluxe residen
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`pyzhevsky-estate`)**: Orchestrate `<section.section>` (`PYZHEVSKY`, `107.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.25,.74,.22,.99)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`pyzhevsky-estate`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`pyzhevsky-estate`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`pyzhevsky-estate`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
 - **Hover & State Micro-Physics (`pyzhevsky-estate`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.ui-dark>` with `cubic-bezier(.25,.74,.22,.99)` and `layoutId` active indicators.
 - **Multi-Page Routes (`pyzhevsky-estate`)**: Scaffold internal routes `/flats` (other, direct) sharing the global header/footer shell and design tokens.

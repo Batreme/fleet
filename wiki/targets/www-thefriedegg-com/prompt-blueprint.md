@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-thefriedegg-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-thefriedegg-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Fried Egg Golf** (`https://www.thefriedegg.com/`). Visit Fried Egg Golf for in-depth golf course profiles, entertaining podcasts, premium event access, and all of the merch you never knew...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -82,7 +82,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--size--2rem` | `2rem` | Layout / Spatial Grid Token |
 | `--size--1-5rem` | `1.5rem` | Layout / Spatial Grid Token |
 | `--size--1rem` | `1rem` | Layout / Spatial Grid Token |
-| `--_typography---font--secondary-family` | `Stanley,Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font--secondary-family` | `Stanley, Arial, sans-serif` | Brand / Palette Token |
 | `--_typography---font-size--text-medium` | `1.125rem` | Typography Ink Token |
 | `--_typography---line-height--1-6` | `1.6` | Typography / Scale Token |
 
@@ -230,7 +230,7 @@ Declare and consume these exact custom properties extracted from `www-thefriedeg
   --size--2rem: 2rem; /* Layout / Spatial Grid Token (www-thefriedegg-com) */
   --size--1-5rem: 1.5rem; /* Layout / Spatial Grid Token (www-thefriedegg-com) */
   --size--1rem: 1rem; /* Layout / Spatial Grid Token (www-thefriedegg-com) */
-  --_typography---font--secondary-family: Stanley,Arial,sans-serif; /* Brand / Palette Token (www-thefriedegg-com) */
+  --_typography---font--secondary-family: Stanley, Arial, sans-serif; /* Brand / Palette Token (www-thefriedegg-com) */
   --_typography---font-size--text-medium: 1.125rem; /* Typography Ink Token (www-thefriedegg-com) */
   --_typography---line-height--1-6: 1.6; /* Typography / Scale Token (www-thefriedegg-com) */
 }
@@ -303,7 +303,7 @@ Scaffold `www-thefriedegg-com` (`Fried Egg Golf`) with these exact structural re
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-thefriedegg-com`)**: Orchestrate `<section.explore_content_wrap>` (`A deeper level of golf`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-thefriedegg-com`)**: Implement `native` progression up to `13591px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-thefriedegg-com`)**: Implement `native` progression up to `13591px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-thefriedegg-com`)**: Hero (0%) -> A deeper level of golf (7%) -> The insights and entertainm... (27%) -> Managing 36 Holes of Pure F... (40%) -> 2027 FEGC Trip to The Tree... (60%) -> Pioneering the Bay Area's P... (74%) -> Get full access to exclusiv... (94%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`www-thefriedegg-com`)**: Replicate interactive menu toggle (`Toggle navigation menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-thefriedegg-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.explore_content_wrap>` and `<section.latest_wrap>` with `cubic-bezier(.645,.045,.355,1)` and `layoutId` active indicators.

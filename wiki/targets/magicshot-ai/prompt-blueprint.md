@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: magicshot-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "magicshot-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI Image, Video & Audio Generator all in One Plan** (`https://magicshot.ai`). Generate images, video, and audio with top AI models and countless tools under one subscription. No five tabs, no five invoices, one plan...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas, `#ffffff` ink, `#a22bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#a22bff` accents.
@@ -69,6 +69,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `"Archivo", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--font-serif` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` | Typography / Scale Token |
 | `--font-mono` | `"Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` | Typography / Scale Token |
 | `--color-red-300` | `oklch(80.8% .114 19.571)` | Brand / Palette Token |
@@ -84,7 +85,6 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0f` canvas
 | `--color-gray-100` | `oklch(96.7% .003 264.542)` | Brand / Palette Token |
 | `--color-gray-200` | `oklch(92.8% .006 264.531)` | Brand / Palette Token |
 | `--color-gray-300` | `oklch(87.2% .01 258.338)` | Brand / Palette Token |
-| `--color-gray-400` | `oklch(70.7% .022 261.325)` | Brand / Palette Token |
 
 ---
 
@@ -218,6 +218,7 @@ Declare and consume these exact custom properties extracted from `magicshot-ai` 
 
 :root {
   /* AI Image, Video & Audio Generator all in One Plan (magicshot-ai) — Live-Grounded CSS Variables */
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (magicshot-ai) */
   --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; /* Typography / Scale Token (magicshot-ai) */
   --font-mono: "Martian Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; /* Typography / Scale Token (magicshot-ai) */
   --color-red-300: oklch(80.8% .114 19.571); /* Brand / Palette Token (magicshot-ai) */
@@ -233,7 +234,6 @@ Declare and consume these exact custom properties extracted from `magicshot-ai` 
   --color-gray-100: oklch(96.7% .003 264.542); /* Brand / Palette Token (magicshot-ai) */
   --color-gray-200: oklch(92.8% .006 264.531); /* Brand / Palette Token (magicshot-ai) */
   --color-gray-300: oklch(87.2% .01 258.338); /* Brand / Palette Token (magicshot-ai) */
-  --color-gray-400: oklch(70.7% .022 261.325); /* Brand / Palette Token (magicshot-ai) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -304,7 +304,7 @@ Scaffold `magicshot-ai` (`AI Image, Video & Audio Generator all in One Plan`) wi
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.section-y>` and `<section.section-y:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`magicshot-ai`)**: Orchestrate `<section.section-y>` (`Every AI model. One plan. Endless...`, `51.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`magicshot-ai`)**: Implement `native` progression up to `14489px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`magicshot-ai`)**: Implement `native` progression up to `14489px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`magicshot-ai`)**: Every AI model. One plan. E... (0%) -> Thanksgiving Feast Challeng... (6%) -> AI Headshot Generator (25%) -> Section @ 44% (44%) -> One tab. Every tool. (56%) -> Plans for every creator (75%) -> Start with a sentence. (94%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`magicshot-ai`)**: Replicate interactive menu toggle (`Show AI Image Generation Tools`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`magicshot-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section-y>` and `<section.section-y:nth(2)>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.

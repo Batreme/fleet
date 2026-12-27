@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: andreas-vision"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "andreas-vision"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Andreas Kruszakin, growth-focused design engineer in Europe** (`https://andreas.vision`). I'm Andreas, a growth-focused design engineer who is design first and builds the system underneath. I make founders' products easy to get...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#2e3342`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e3342` accents.
@@ -294,7 +294,7 @@ Scaffold `andreas-vision` (`Andreas Kruszakin, growth-focused design engineer in
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`andreas-vision`)**: Orchestrate `<section.e5sioty0>` (`Designer who ships with vision De...`, `132.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`andreas-vision`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`andreas-vision`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`andreas-vision`)**: Designer who ships with vis... (0%) -> Designer who ships with vis... (8%) -> Hero (17%) -> Hero (25%) -> Built to move (33%) -> Built to move (42%) -> Built to move (50%) -> Built to move (58%).
 - **Hover & State Micro-Physics (`andreas-vision`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.e5sioty0>` and `<section.swap>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`andreas-vision`)**: Scaffold internal routes `/work/design-studio` (detail, direct), `/about` (about, direct), `/work/schneider` (detail, direct) sharing the global header/footer shell and design tokens.

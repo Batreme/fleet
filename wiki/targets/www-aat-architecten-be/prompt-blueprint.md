@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-aat-architecten-be"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-aat-architecten-be"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AAT Architecten** (`https://www.aat-architecten.be/`). Architectenbureau uit Turnhout (Antwerpen), actief in een ruimer gebied. Architectuurprojecten voor openbare besturen, scholen en bedrijv...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e24a4a` accents.
@@ -84,7 +84,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--h4-size` | `clamp(20px, 1.3vw + .8rem, 32px)` | Layout / Spatial Grid Token |
 | `--h5-size` | `clamp(18px, .5vw + 1rem, 20px)` | Layout / Spatial Grid Token |
 | `--h6-size` | `clamp(16px, .4vw + .9rem, 18px)` | Layout / Spatial Grid Token |
-| `--color-red-400` | `oklch(70.4% .191 22.216)` | Brand / Palette Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 
 ---
 
@@ -230,7 +230,7 @@ Declare and consume these exact custom properties extracted from `www-aat-archit
   --h4-size: clamp(20px, 1.3vw + .8rem, 32px); /* Layout / Spatial Grid Token (www-aat-architecten-be) */
   --h5-size: clamp(18px, .5vw + 1rem, 20px); /* Layout / Spatial Grid Token (www-aat-architecten-be) */
   --h6-size: clamp(16px, .4vw + .9rem, 18px); /* Layout / Spatial Grid Token (www-aat-architecten-be) */
-  --color-red-400: oklch(70.4% .191 22.216); /* Brand / Palette Token (www-aat-architecten-be) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-aat-architecten-be) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -301,7 +301,7 @@ Scaffold `www-aat-architecten-be` (`AAT Architecten`) with these exact structura
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-aat-architecten-be`)**: Orchestrate `<section.home-intro-block>` (`Wij ontwerpen gebouwen die werken...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-aat-architecten-be`)**: Implement `wheel` progression up to `4660px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-aat-architecten-be`)**: Implement `wheel` progression up to `4660px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-aat-architecten-be`)**: Wij ontwerpen gebouwen die... (0%) -> Wij ontwerpen gebouwen die... (12%) -> Projecten (24%) -> Section @ 36% (36%) -> Section @ 48% (48%) -> Section @ 61% (61%) -> Section @ 73% (73%) -> Section @ 85% (85%).
 - **Hover & State Micro-Physics (`www-aat-architecten-be`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-intro-block>` and `<section.block-featured-projects>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-aat-architecten-be`)**: Scaffold internal routes `/projecten/van-raak-l-ravels` (detail, direct), `/contact` (about, direct), `/projecten/schooltje-van-de-hei-mol` (detail, direct) sharing the global header/footer shell and design tokens.

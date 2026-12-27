@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: turismo-gov-st_fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `gyst-variable`
 - **Body Font Stack**: `Outfit`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 50px`, `line-height: 55px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--font-display: gyst-variable,serif`
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 50px`, `line-height: 55px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--font-display: gyst-variable, serif`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 35px`, `line-height: 38.5px`, `font-weight: 400`, `letter-spacing: 0.35px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: Outfit,Arial,Helvetica,sans-serif`, `--paragraph-max-width: 100%`, `--paragraph-margin-bottom: 0`; rule `)body` (`font-size: 1.6rem`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: Outfit, Arial, Helvetica, sans-serif`, `--paragraph-max-width: 100%`, `--paragraph-margin-bottom: 0`; rule `)body` (`font-size: 1.6rem`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 300`); rule `)small` (`font-size: 75%`)
 
 ---

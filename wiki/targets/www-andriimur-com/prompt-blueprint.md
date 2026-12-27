@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-andriimur-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-andriimur-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Andrii Mur** (`https://www.andriimur.com/`). Andrii Mur – Ukrainian street & documentary photographer in Tallinn, Estonia. From the information mess to how it feels to be Alive in an...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas, `#ffffff` ink, `#829f62` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#262626` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#829f62` accents.
@@ -318,7 +318,7 @@ Scaffold `www-andriimur-com` (`Andrii Mur`) with these exact structural regions,
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.dark>` and `<section.snap-showcase>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-andriimur-com`)**: Orchestrate `<section.dark>` (`Andrii Mur`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-andriimur-com`)**: Implement `native` progression up to `8019px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-andriimur-com`)**: Implement `native` progression up to `8019px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-andriimur-com`)**: Monochrome (0%) -> Drops of Melancholy (9%) -> After Dusk (28%) -> 35mm (46%) -> The Look From Silence (60%) -> We are Ukrainians (83%) -> Imaginary Friend (92%) -> Colour Street (100%).
 - **Navigation Drawer / Menu State (`www-andriimur-com`)**: Replicate interactive menu toggle (`Projects`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`www-andriimur-com` · `primary_cta`)**: Animate `color, borderColor` with `0s ease` (`whileHover` / `whileTap`).

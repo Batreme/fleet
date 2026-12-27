@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-agrumeafarm-it_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×3312px`, Mobile `390×872px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fdf3eb` / `#e94e1b`)
 - **Summary**: Agrumea Farm transforms Sicilian citrus fruits, other fruits and produce into artisanal jams, pestos and preserves with an authentic flavour
-- **Total Clean CSS Variables Extracted**: `66` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `65` (curated live-grounded set below)
 
 ---
 
@@ -61,8 +61,8 @@ http_status: 200
 | `--header-pad-y` | `30px` | Layout / Spatial Grid Token |
 | `--header-brand-width` | `135px` | Brand / Palette Token |
 | `--header-safe-top` | `calc(var(--header-pad-y) + var(--header-brand-width)*130/151)` | Layout / Spatial Grid Token |
-| `--font-sans` | `"ivystyle-sans","Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif` | Typography / Scale Token |
 | `--text-small` | `.875rem` | Typography Ink Token |
+| `--text-base` | `1rem` | Typography Ink Token |
 
 ---
 

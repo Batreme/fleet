@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: palominoprod-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "palominoprod-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Palomino — Cinematic Sports & Brand Films** (`https://palominoprod.com/`). Cinematic sports and branded films—from global campaigns to athlete documentaries and live events—with strategy, premium production & edi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffa500`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffa500` accents.
@@ -67,7 +67,6 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Structural Hairline Border** | `#ffffff` | `.stroke-white { stroke: #ffffff }` |
 | **Variable Token (`--color-red-400`)** | `#ff6568` | `var(--color-red-400)` in `:root` |
 | **Variable Token (`--color-red-500`)** | `#fb2c36` | `var(--color-red-500)` in `:root` |
-| **Variable Token (`--color-orange-400`)** | `#ff8b1a` | `var(--color-orange-400)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -85,9 +84,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--media-control-background` | `transparent` | Canvas / Surface Token |
 | `--media-control-hover-background` | `transparent` | Canvas / Surface Token |
 | `--media-button-icon-width` | `100%` | Layout / Spatial Grid Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-red-400` | `#ff6568` | Brand / Palette Token |
 | `--color-red-500` | `#fb2c36` | Brand / Palette Token |
-| `--color-orange-400` | `#ff8b1a` | Brand / Palette Token |
 
 ---
 
@@ -225,9 +224,9 @@ Declare and consume these exact custom properties extracted from `palominoprod-c
   --media-control-background: transparent; /* Canvas / Surface Token (palominoprod-com) */
   --media-control-hover-background: transparent; /* Canvas / Surface Token (palominoprod-com) */
   --media-button-icon-width: 100%; /* Layout / Spatial Grid Token (palominoprod-com) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (palominoprod-com) */
   --color-red-400: #ff6568; /* Brand / Palette Token (palominoprod-com) */
   --color-red-500: #fb2c36; /* Brand / Palette Token (palominoprod-com) */
-  --color-orange-400: #ff8b1a; /* Brand / Palette Token (palominoprod-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -240,7 +239,6 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Structural Hairline Border**: `#ffffff` — grounded in `.stroke-white { stroke: #ffffff }`
 - **Variable Token (`--color-red-400`)**: `#ff6568` — grounded in `var(--color-red-400)` in `:root`
 - **Variable Token (`--color-red-500`)**: `#fb2c36` — grounded in `var(--color-red-500)` in `:root`
-- **Variable Token (`--color-orange-400`)**: `#ff8b1a` — grounded in `var(--color-orange-400)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×2484px` (multi-frame vertical journey filmstrip (2484px), `1440px` standard desktop width).
@@ -299,7 +297,7 @@ Scaffold `palominoprod-com` (`Palomino — Cinematic Sports & Brand Films`) with
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`palominoprod-com`)**: Orchestrate `<section.top-0>` (`SPORTS INTO STORIES`, `172.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`palominoprod-com`)**: Implement `native` progression up to `8375px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`palominoprod-com`)**: Implement `native` progression up to `8375px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`palominoprod-com`)**: SPORTS INTO STORIES (0%) -> OUR CLIENTS (11%) -> KEY FIGURES (23%).
 - **Hover & State Micro-Physics (`palominoprod-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.top-0>` and `<section.pt-y-default>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`palominoprod-com`)**: Scaffold internal routes `/en/work` (listing, SPA), `/en/work/running-fw26-decathlon` (detail, direct), `/en/about` (about, direct) sharing the global header/footer shell and design tokens.

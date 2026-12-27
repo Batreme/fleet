@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: citadelgroup-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "citadelgroup-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Citadel National Construction Group · Nationwide Construction** (`https://citadelgroup.org/`). Citadel connects leading regional construction firms into one nationwide network, combining local expertise with national resources to de...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#a3394b`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#a3394b` accents.
@@ -308,7 +308,7 @@ Scaffold `citadelgroup-org` (`Citadel National Construction Group · Nationwide 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`citadelgroup-org`)**: Orchestrate `<section.citadel-hero>` (`NATIONAL REACH. LOCAL EXPERTISE.`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`citadelgroup-org`)**: Implement `native` progression up to `10119px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`citadelgroup-org`)**: Implement `native` progression up to `10119px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`citadelgroup-org`)**: NATIONAL REACH. LOCAL EXPER... (0%) -> NATIONAL REACH. LOCAL EXPER... (9%) -> Seven firms. One connected... (28%) -> #map (47%) -> MEET THE LEADERSHIP (57%) -> MATT BREWER (76%) -> WE ARE CITADEL (95%) -> WE ARE CITADEL (100%).
 - **Hover & State Micro-Physics (`citadelgroup-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.citadel-hero>` and `<section.citadel-about>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: digitalofthings-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -71,7 +71,7 @@ http_status: 200
    - Landmark `<section class="has-bar">` presenting display lead `digital of things — user experience digital studi...` and copy excerpt *"Explore our projects"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.antialiased> — `Selected projects`)**:
    - Landmark `<section class="antialiased">` rendering section `Selected projects` with copy *"or know more about us"*, asset references (`manifest.webmanifest`, `digitalofthings.studio`, `icon-512.png`, `site.css`), and grid rule `html { scroll-behavior:smooth }`.
-4. **Interactive Detail & Feature Matrix (<section.liquid-drop> — `or know more about us`)**:
-   - Landmark `<section class="liquid-drop">` framing `or know more about us` and `User experience digital studio` (*"User experience digital studio"*) with `#212121` surface cards, `#9ca3af` accents, and `.seo-content { max-width:720px;margin:0 auto;padding:2rem 1.5rem }`.
+4. **Interactive Detail & Feature Matrix (<section.app-container> — `or know more about us`)**:
+   - Landmark `<section class="app-container">` framing `or know more about us` and `User experience digital studio` (*"User experience digital studio"*) with `#212121` surface cards, `#9ca3af` accents, and `.seo-content { max-width:720px;margin:0 auto;padding:2rem 1.5rem }`.
 5. **Colophon & Global Directory Footer (<footer.app-footer> — `https://digitalofthings.studio/`)**:
    - Landmark `<footer class="app-footer">` anchoring `digital of things · user experie` footer links (`Projects · Pet Projects · Contact · Easter Eggs · Clients`), copy *"Turning ideas into digital experiences."*, and `#383838` structural dividers.

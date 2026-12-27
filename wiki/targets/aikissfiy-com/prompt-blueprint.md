@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aikissfiy-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "aikissfiy-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Free AI Kissing Video Generator: Create AI Kiss Videos Online - AIKissfiy** (`https://aikissfiy.com`). Description: AIKissfiy creates realistic AI kissing videos from your photos. Choose different kiss styles, keep faces recognizable, and e...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#4f46e5` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#4f46e5` accents.
@@ -75,7 +75,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `Inter,system-ui,sans-serif` | Typography / Scale Token |
+| `--font-sans` | `Inter, system-ui, sans-serif` | Typography / Scale Token |
 | `--default-font-family` | `var(--font-sans)` | Typography / Scale Token |
 | `--aikiss-section-bg` | `transparent` | Canvas / Surface Token |
 | `--aikiss-surface-solid` | `#fff` | Canvas / Surface Token |
@@ -221,7 +221,7 @@ Declare and consume these exact custom properties extracted from `aikissfiy-com`
 
 :root {
   /* Free AI Kissing Video Generator: Create AI Kiss Videos Online - AIKissfiy (aikissfiy-com) — Live-Grounded CSS Variables */
-  --font-sans: Inter,system-ui,sans-serif; /* Typography / Scale Token (aikissfiy-com) */
+  --font-sans: Inter, system-ui, sans-serif; /* Typography / Scale Token (aikissfiy-com) */
   --default-font-family: var(--font-sans); /* Typography / Scale Token (aikissfiy-com) */
   --aikiss-section-bg: transparent; /* Canvas / Surface Token (aikissfiy-com) */
   --aikiss-surface-solid: #fff; /* Canvas / Surface Token (aikissfiy-com) */
@@ -313,7 +313,7 @@ Scaffold `aikissfiy-com` (`Free AI Kissing Video Generator: Create AI Kiss Video
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.home-section>` and `<article.gap-3>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`aikissfiy-com`)**: Orchestrate `<section.home-section>` (`Free AI Kissing Video Generator`, `50.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`aikissfiy-com`)**: Implement `native` progression up to `8743px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`aikissfiy-com`)**: Implement `native` progression up to `8743px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`aikissfiy-com`)**: Free AI Kissing Video Gener... (0%) -> What Else Can You Create wi... (11%) -> Create More Photos with You... (33%) -> Explore More Romantic AI Tools (43%) -> What Users Say About AIKiss... (65%) -> Frequently Asked Questions... (76%) -> Footer (98%) -> Footer (100%).
 - **Hover & State Micro-Physics (`aikissfiy-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-section>` and `<article.gap-3>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`aikissfiy-com`)**: Scaffold internal routes `/pricing` (listing, direct), `/characters/create` (detail, direct), `/ai-kissing-generator` (other, direct) sharing the global header/footer shell and design tokens.

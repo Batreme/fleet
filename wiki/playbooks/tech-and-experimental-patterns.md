@@ -92,7 +92,7 @@ In traditional web design, the DOM is a rigid document tree. In high-craft exper
     <button class="hud-btn glass-panel px-4 py-2 text-xs font-mono border border-white/10 hover:border-[#ff5c00] transition-colors">
       [01] OPTICAL SENSORS
     </button>
-    <button class="hud-btn glass-panel px-4 py-2 text-xs font-mono border border-white/10 hover:border-[#2e44ff] transition-colors">
+    <button class="hud-btn glass-panel px-4 py-2 text-xs font-mono border border-white/10 hover:border-[#5b7cfa] transition-colors">
       [02] KINEMATIC SIM
     </button>
   </aside>
@@ -221,12 +221,12 @@ graph LR
         S4["#1a1a1e (Tactile Basalt / Clinia)"]
     end
 
-    subgraph Phosphors ["Neon Phosphor Accents (80-100% Saturation)"]
+    subgraph Phosphors ["Neon Phosphor Accents (WCAG-Verified on Obsidian)"]
         P1["#ff5c00 (Safety Phosphor Orange / Clinia & Avilus)"]
-        P2["#0000ff / #2e44ff (Cobalt Laser Blue / Boolean & Fontsight)"]
+        P2["#38bdf8 / #5b7cfa (Telemetry Cyan & Accessible Cobalt Blue)"]
         P3["#5be38a (Nominal Signal Green / Fontsight)"]
         P4["#cca44f (Military Armor Gold / Clinia)"]
-        P5["#ff0000 / #ff5a36 (Critical Alert Tomato / Boolean & Fontsight)"]
+        P5["#ff5a36 (Critical Alert Vermilion / Fontsight)"]
     end
 
     Substrates -->|High Dynamic Range Contrast| Phosphors
@@ -313,7 +313,7 @@ export class CockpitViewport {
   private renderer: THREE.WebGLRenderer;
   private scene: THREE.Scene;
   private camera: THREE.PerspectiveCamera;
-  private lenis: Lenis;
+  private lenis: Lenis | null = null;
 
   constructor(canvas: HTMLCanvasElement) {
     this.canvas = canvas;
@@ -331,11 +331,13 @@ export class CockpitViewport {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.setSize(window.innerWidth, window.innerHeight);
 
-    // Initialize Lenis inertial scroll physics
-    this.lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))
-    });
+    // Initialize Lenis inertial scroll physics (disabled under prefers-reduced-motion)
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      this.lenis = new Lenis({
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))
+      });
+    }
 
     this.bindEvents();
     this.render();
@@ -350,7 +352,7 @@ export class CockpitViewport {
   }
 
   private render = (time: number = 0) => {
-    this.lenis.raf(time);
+    this.lenis?.raf(time);
     this.renderer.render(this.scene, this.camera);
     requestAnimationFrame(this.render);
   };

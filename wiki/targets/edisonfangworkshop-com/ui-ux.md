@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: edisonfangworkshop-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×2484px`, Mobile `390×1744px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ad573f`)
 - **Summary**: Edison Fang Workshop is a spatial design practice in Taichung, Taiwan, working across interiors, exhibitions, visual identity and spatial...
-- **Total Clean CSS Variables Extracted**: `144` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `145` (curated live-grounded set below)
 
 ---
 

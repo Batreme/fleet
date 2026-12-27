@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: peaches-world"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://peaches.world/"
 final_url: "https://peaches.world/"
 status: analyzed

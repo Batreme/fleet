@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: heirest-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0d57ef` accent)
 - **Summary**: Fine jewellery for those who choose to author what others inherit. Configured by you and crafted to last.
-- **Total Clean CSS Variables Extracted**: `1464` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `1465` (curated live-grounded set below)
 
 ---
 
@@ -71,9 +71,9 @@ http_status: 200
    - Landmark `<nav class="mobile-menu__default-nav">` (`1440x0px`) hosting `HEIREST · Fine Jewellery, Authored B` navigation (`Bespoke · Engagement · Our Standards`), DOM attributes (`data-swym-guest-login-bound="1"`, `data-swym-drawer-close-bound="1"`, `data-swym-evt-bound="1"`, `data-swym-save-click-bound="1"`), and stylesheet rule `img { width:100%;height:auto }`.
 2. **Hero Stage & Focal Lead (<section.search__recommendations> — `HEIREST · Fine Jewellery, Authored`)**:
    - Landmark `<section class="search__recommendations">` presenting display lead `HEIREST · Fine Jewellery, Authored By You` and copy excerpt *"cookies are used on this site. Privacy Policy"* over `#ffffff` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<section.navbar-main--mobile-left> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="navbar-main--mobile-left">` rendering section `Featured Work & Interactive Showcase` with copy *"Every decision yours. Every step visible."*, asset references (`cdn.shopify.com`, `heirest-fav-burg.png`, `overflow-list.css`, `base.css`), and grid rule `select { background-color:var(--color-background);color:currentcolor }`.
-4. **Interactive Detail & Feature Matrix (<section.navbar-main__logo> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="navbar-main__logo">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Clarity and transparency at every step"*) with `#fefdfc` surface cards, `#0d57ef` accents, and `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`.
-5. **Colophon & Global Directory Footer (<footer.navbar-main__grid> — `https://heirest.com/`)**:
-   - Landmark `<footer class="navbar-main__grid">` anchoring `HEIREST · Fine Jewellery, Author` footer links (`Bespoke · Engagement · Our Standards`), copy *"Complimentary worldwide shipping"*, and `#dfdfdf` structural dividers.
+3. **Primary Showcase & Content Grid (<section.container-padding> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="container-padding">` rendering section `Featured Work & Interactive Showcase` with copy *"Every decision yours. Every step visible."*, asset references (`cdn.shopify.com`, `heirest-fav-burg.png`, `overflow-list.css`, `base.css`), and grid rule `select { background-color:var(--color-background);color:currentcolor }`.
+4. **Interactive Detail & Feature Matrix (<section.navbar-main--mobile-left> — `Technical Architecture & Narrative`)**:
+   - Landmark `<section class="navbar-main--mobile-left">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Clarity and transparency at every step"*) with `#fefdfc` surface cards, `#0d57ef` accents, and `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`.
+5. **Colophon & Global Directory Footer (<footer.navbar-main__logo> — `https://heirest.com/`)**:
+   - Landmark `<footer class="navbar-main__logo">` anchoring `HEIREST · Fine Jewellery, Author` footer links (`Bespoke · Engagement · Our Standards`), copy *"Complimentary worldwide shipping"*, and `#dfdfdf` structural dividers.

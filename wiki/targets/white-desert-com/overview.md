@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: white-desert-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://white-desert.com/"
 final_url: "https://white-desert.com/"
 status: analyzed

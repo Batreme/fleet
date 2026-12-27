@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: milledollars-fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "milledollars-fr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#e0dee1` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MilleDollars** (`https://milledollars.fr/`). Creative bureau focused on high-end video production. Working worldwide.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#e0dee1` / `#875be5`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#875be5` accents.
@@ -298,7 +298,7 @@ Scaffold `milledollars-fr` (`MilleDollars`) with these exact structural regions,
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`milledollars-fr`)**: Orchestrate `<main.lenis-stopped>` (`MilleDollars`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.55,.085,.68,.53)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`milledollars-fr`)**: Implement `wheel` progression up to `900px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`milledollars-fr`)**: Implement `wheel` progression up to `900px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`milledollars-fr`)**: Hero (0%) -> NEURAL OVERDRIVE (8%) -> Viewport (17%) -> NEURAL OVERDRIVE (25%) -> NEURAL OVERDRIVE (33%) -> NEURAL OVERDRIVE (42%).
 - **Hover & State Micro-Physics (`milledollars-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.lenis-stopped>` and `<main.c-preloader>` with `cubic-bezier(.55,.085,.68,.53)` and `layoutId` active indicators.
 - **Multi-Page Routes (`milledollars-fr`)**: Scaffold internal routes `/works` (listing, SPA), `/works/the-dazzling-division` (detail, direct), `/info` (about, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: structureengineering-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "structureengineering-com-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Structure Consulting Engineers · Structural Engineering Sydney** (`https://structureengineering.com.au/`). Specialists in structural engineering in Sydney, we work across a range of industries from residential to commercial, remedial, governmen...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#444444` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#444444` accents.
@@ -305,7 +305,7 @@ Scaffold `structureengineering-com-au` (`Structure Consulting Engineers · Struc
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`structureengineering-com-au`)**: Orchestrate `<section.section>` (`A different approach to tradition...`, `81.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.015,0.791,0.757,1.024)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`structureengineering-com-au`)**: Implement `native` progression up to `9912px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`structureengineering-com-au`)**: Implement `native` progression up to `9912px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`structureengineering-com-au`)**: A different approach to tra... (0%) -> Northbridge House II (9%) -> Section @ 28% (28%) -> Do it once. Do it right. (47%) -> TAHMOOR SPORTS COMPLEX (57%) -> SPIN (75%) -> NORTHBRIDGE HOUSE II (95%) -> BONDI HOUSE II (100%).
 - **Hover Micro-Interaction (`structureengineering-com-au` · `primary_cta`)**: Animate `color, backgroundColor` with `0.25s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`structureengineering-com-au`)**: Scaffold internal routes `/journal/` (listing, MPA), `/sectors/residential-structural-engineers/` (detail, direct), `/people/` (about, direct) sharing the global header/footer shell and design tokens.

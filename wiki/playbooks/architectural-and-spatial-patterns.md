@@ -85,7 +85,7 @@ Architectural web layouts reject floating drop-shadow "cards." Instead, structur
     pointer-events: auto;
   }
   ```
-  Text dynamically inverts—appearing white over dark stone/timber imagery and jet-black over stark white daylight renderings—without JavaScript scroll listeners or background calculations.
+  Text dynamically inverts—appearing white over dark stone/timber imagery and jet-black over stark white daylight renderings—without JavaScript scroll listeners or background calculations. Over bright full-bleed photography or high-key sky plates, layer a calibrated top gradient scrim (`linear-gradient(to bottom, rgba(0, 0, 0, 0.32) 0%, rgba(0, 0, 0, 0) 22%)`, `pointer-events: none`) inside the hero stage so navigation links maintain `>= 4.5:1` WCAG AA legibility.
 - **Physical Depth & Cabinetry Tokens**: In `edisonfangworkshop-com`, spatial objects are housed within mechanical container units governed by physical dimension tokens:
   ```css
   :root {
@@ -281,7 +281,7 @@ Define root CSS custom properties containing:
 ### Step 2: Implement the Floating Optical Inversion Header
 1. Anchor `<header>` fixed at the top with `width: 100%`, `z-index: 50`.
 2. Apply `mix-blend-mode: difference` and `color: #ffffff`.
-3. Keep the header transparent (no background color or backdrop filter).
+3. Keep the header transparent (no background color or backdrop filter), and back full-bleed bright photography hero stages with a subtle top gradient scrim (`rgba(0,0,0,0.32) → transparent` over the top `22%`, `pointer-events: none`) to guarantee `>= 4.5:1` link contrast.
 4. Use monoline or monospace styling for brand identifier and navigation links.
 
 ### Step 3: Construct the Technical Case Study Title Block
@@ -426,7 +426,7 @@ export function ProjectCatalog({ projects }: { projects: ArchitecturalProject[] 
         </div>
 
         <div className="flex items-center gap-3 self-end md:self-auto uppercase tracking-wider">
-          <span className="text-zinc-400">View:</span>
+          <span className="text-[#56595b]">View:</span>
           <button
             onClick={() => setViewMode('grid')}
             className={`px-2 py-1 ${viewMode === 'grid' ? 'bg-black text-white' : 'bg-transparent text-black border border-black/20'}`}
@@ -475,7 +475,7 @@ export function ProjectCatalog({ projects }: { projects: ArchitecturalProject[] 
         <div className="w-full overflow-x-auto pt-8">
           <table className="w-full text-left font-mono text-xs border-collapse">
             <thead>
-              <tr className="border-b border-black/20 text-zinc-400 uppercase tracking-widest pb-3">
+              <tr className="border-b border-black/20 text-[#56595b] uppercase tracking-widest pb-3">
                 <th className="py-3 px-2">Code</th>
                 <th className="py-3 px-2">Project Name</th>
                 <th className="py-3 px-2">Location</th>

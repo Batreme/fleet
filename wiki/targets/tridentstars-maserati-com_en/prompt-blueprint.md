@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tridentstars-maserati-com_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tridentstars-maserati-com_en"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Discover Maserati’s Trident Constellation in the Sky** (`https://tridentstars.maserati.com/en/`). A real constellation of stars created to celebrate 100 years of vision, performance and iconic design.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffc845`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffc845` accents.
@@ -73,6 +73,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--tl-border-color` | `#2d2d2d` | Brand / Palette Token |
 | `--tl-thumb-bg` | `#2d2d2d` | Canvas / Surface Token |
 | `--spin` | `0deg` | Design System Custom Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -84,7 +85,6 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--text-xl--line-height` | `1.4` | Typography Ink Token |
 | `--text-2xl` | `1.5rem` | Typography Ink Token |
 | `--text-2xl--line-height` | `1.33333` | Typography Ink Token |
-| `--font-weight-medium` | `500` | Typography / Scale Token |
 
 ---
 
@@ -211,6 +211,7 @@ Declare and consume these exact custom properties extracted from `tridentstars-m
   --tl-border-color: #2d2d2d; /* Brand / Palette Token (tridentstars-maserati-com_en) */
   --tl-thumb-bg: #2d2d2d; /* Canvas / Surface Token (tridentstars-maserati-com_en) */
   --spin: 0deg; /* Design System Custom Token (tridentstars-maserati-com_en) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (tridentstars-maserati-com_en) */
   --color-black: #000; /* Canvas / Surface Token (tridentstars-maserati-com_en) */
   --color-white: #fff; /* Canvas / Surface Token (tridentstars-maserati-com_en) */
   --spacing: .25rem; /* Layout / Spatial Grid Token (tridentstars-maserati-com_en) */
@@ -222,7 +223,6 @@ Declare and consume these exact custom properties extracted from `tridentstars-m
   --text-xl--line-height: 1.4; /* Typography Ink Token (tridentstars-maserati-com_en) */
   --text-2xl: 1.5rem; /* Typography Ink Token (tridentstars-maserati-com_en) */
   --text-2xl--line-height: 1.33333; /* Typography Ink Token (tridentstars-maserati-com_en) */
-  --font-weight-medium: 500; /* Typography / Scale Token (tridentstars-maserati-com_en) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -293,7 +293,7 @@ Scaffold `tridentstars-maserati-com_en` (`Discover Maserati’s Trident Constell
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`tridentstars-maserati-com_en`)**: Orchestrate `<main.h-full>` (`100 YEARS OF THE TRIDENT LOGO 1 0...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`tridentstars-maserati-com_en`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`tridentstars-maserati-com_en`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`tridentstars-maserati-com_en`)**: 100 YEARS OF THE TRIDENT LO... (0%).
 - **Hover & State Micro-Physics (`tridentstars-maserati-com_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.h-full>` and `<main.w-full>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`tridentstars-maserati-com_en`)**: Scaffold internal routes `/en/manifest` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: continuance-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#343849`)
 - **Summary**: A near-future thriller about the people we'd do anything to keep — and what it costs when we succeed.
-- **Total Clean CSS Variables Extracted**: `46` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `43` (curated live-grounded set below)
 
 ---
 
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Roboto Mono`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 187.864px`, `line-height: 216.044px`, `font-weight: 400`, `letter-spacing: -3px`); rule `)h1` (`font-size: 2em`)
 - **Section Heading (`H2`)**: rule `).h2` (`font-size: var(--font-size-3xl)`, `line-height: .875`, `letter-spacing: calc(-3px/var(--font-...`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); CSS variables `--font-family-body: "Roboto Mono","Roboto Mono Fallback"`
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); CSS variables `--font-family-body: "Roboto Mono", "Roboto Mono Fallback"`
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: pixlpin-com_designs"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "pixlpin-com_designs"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Pixlpin: 64K+ Free UI Designs, App Screens, Motion & Graphics** (`https://pixlpin.com/designs`). Join free. Browse 64K+ real app screens, user flows, websites, motion, logos & 3D, curated from the internet and updated daily.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0844` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0844` accents.
@@ -321,7 +321,7 @@ Scaffold `pixlpin-com_designs` (`Pixlpin: 64K+ Free UI Designs, App Screens, Mot
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.tile>` and `<article.tile--video>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`pixlpin-com_designs`)**: Orchestrate `<article.tile>` (`Featured Designs`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.45,0,.55,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`pixlpin-com_designs`)**: Implement `native` progression up to `7027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`pixlpin-com_designs`)**: Implement `native` progression up to `7027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`pixlpin-com_designs`)**: Featured Designs (0%) -> Section @ 14% (14%) -> Section @ 28% (28%) -> Section @ 42% (42%) -> Section @ 69% (69%) -> Section @ 83% (83%) -> Footer (97%) -> Footer (100%).
 - **Hover & State Micro-Physics (`pixlpin-com_designs`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.tile>` and `<article.tile--video>` with `cubic-bezier(.45,0,.55,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`pixlpin-com_designs`)**: Scaffold internal routes `/blog` (listing, direct), `/designs/app` (detail, direct), `/info` (about, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: newminds-studio_concept-elune"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "newminds-studio_concept-elune"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ELUNE — A Private Symptom Diary · New Minds Product Case** (`https://newminds.studio/concept-elune`). Inside ELUNE by New Minds: a calm daily check-in, a searchable symptom diary and privacy by design. Explore the iOS and Android product i...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#000000` ink, `#2e48bf` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf7f3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e48bf` accents.
@@ -318,7 +318,7 @@ Scaffold `newminds-studio_concept-elune` (`ELUNE — A Private Symptom Diary · 
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.ec-hero>` and `<section.ec-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`newminds-studio_concept-elune`)**: Orchestrate `<section.ec-hero>` (`A little space to understand your...`, `99.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.65,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`newminds-studio_concept-elune`)**: Implement `native` progression up to `5063px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`newminds-studio_concept-elune`)**: Implement `native` progression up to `5063px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`newminds-studio_concept-elune`)**: A little space to understan... (0%) -> Less to navigate. More room... (20%) -> Leave and come back (41%) -> A personal diary. That stay... (61%) -> Soft in tone. Clear in use. (82%) -> Built. Being tested. Gettin... (100%).
 - **Hover Micro-Interaction (`newminds-studio_concept-elune` · `primary_cta`)**: Animate `backgroundColor` with `0.15s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`newminds-studio_concept-elune`)**: Scaffold internal routes `/` (other, MPA), `/concepts` (other, direct) sharing the global header/footer shell and design tokens.

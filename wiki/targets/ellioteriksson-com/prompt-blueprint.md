@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ellioteriksson-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ellioteriksson-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Elliot Eriksson — UI/UX, web & brand design, Stockholm & Åland** (`https://ellioteriksson.com/`). Elliot Eriksson is a design technologist in Stockholm, designing clear, accessible websites and interfaces from first sketch to final pol...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#6b6b6b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0c0c` primary typography and `#6b6b6b` accents.
@@ -79,8 +79,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--kind-agency` | `var(--highlight)` | Design System Custom Token |
 | `--kind-client` | `#ff6fae` | Color / Atmospheric Token |
 | `--kind-personal` | `#ff5a36` | Color / Atmospheric Token |
-| `--font-wordmark` | `var(--font-wordmark-face,"Gossip"), Georgia, serif` | Typography / Scale Token |
-| `--font-mono` | `var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace` | Typography / Scale Token |
+| `--font-wordmark` | `var(--font-wordmark-face, "Gossip"), Georgia, serif` | Typography / Scale Token |
+| `--font-mono` | `var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace` | Typography / Scale Token |
 | `--gutter` | `3vw` | Layout / Spatial Grid Token |
 | `--gap` | `11px` | Layout / Spatial Grid Token |
 | `--header-h` | `52px` | Layout / Spatial Grid Token |
@@ -102,7 +102,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 37.44px`, `line-height: 38.9376px`, `font-weight: 400`, `letter-spacing: -1.3104px`); CSS variables `--fs-display: clamp(36px, 4vw, 72px)`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 57.6px`, `line-height: 59.904px`, `font-weight: 400`, `letter-spacing: -2.592px`); CSS variables `--fs-lg: clamp(24px, 2.4vw, 40px)`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.45`, `letter-spacing: -.01em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`).
 
 ---
 
@@ -226,8 +226,8 @@ Declare and consume these exact custom properties extracted from `ellioteriksson
   --kind-agency: var(--highlight); /* Design System Custom Token (ellioteriksson-com) */
   --kind-client: #ff6fae; /* Color / Atmospheric Token (ellioteriksson-com) */
   --kind-personal: #ff5a36; /* Color / Atmospheric Token (ellioteriksson-com) */
-  --font-wordmark: var(--font-wordmark-face,"Gossip"), Georgia, serif; /* Typography / Scale Token (ellioteriksson-com) */
-  --font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace; /* Typography / Scale Token (ellioteriksson-com) */
+  --font-wordmark: var(--font-wordmark-face, "Gossip"), Georgia, serif; /* Typography / Scale Token (ellioteriksson-com) */
+  --font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace; /* Typography / Scale Token (ellioteriksson-com) */
   --gutter: 3vw; /* Layout / Spatial Grid Token (ellioteriksson-com) */
   --gap: 11px; /* Layout / Spatial Grid Token (ellioteriksson-com) */
   --header-h: 52px; /* Layout / Spatial Grid Token (ellioteriksson-com) */
@@ -266,7 +266,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 37.44px`, `line-height: 38.9376px`, `font-weight: 400`, `letter-spacing: -1.3104px`); CSS variables `--fs-display: clamp(36px, 4vw, 72px)`
 - **H2 Section Rule**: live computed `h2` (`font-size: 57.6px`, `line-height: 59.904px`, `font-weight: 400`, `letter-spacing: -2.592px`); CSS variables `--fs-lg: clamp(24px, 2.4vw, 40px)`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.45`, `letter-spacing: -.01em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ellioteriksson-com` (`Elliot Eriksson — UI/UX, web & brand design, Stockholm & Åland`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -308,7 +308,7 @@ Scaffold `ellioteriksson-com` (`Elliot Eriksson — UI/UX, web & brand design, S
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`ellioteriksson-com`)**: Orchestrate `<section.hero>` (`I’m elliot, an award winning desi...`, `37.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`ellioteriksson-com`)**: Implement `native` progression up to `7424px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`ellioteriksson-com`)**: Implement `native` progression up to `7424px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`ellioteriksson-com`)**: I’m elliot, an award winnin... (0%) -> Selected work Selected work (13%) -> MORE PROJECTS (26%) -> Pilates Plus (39%) -> Brand & identity (65%) -> Portfolio (78%) -> LET’S TALK LET’S TALK (91%) -> Footer (100%).
 - **Hover Micro-Interaction (`ellioteriksson-com` · `first_card`)**: Animate `transform, opacity` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`ellioteriksson-com`)**: Scaffold internal routes `/cases` (listing, SPA), `/case/the-stash` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

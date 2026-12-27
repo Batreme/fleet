@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-eladiodieste-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#a55f2d`)
 - **Summary**: Eladio Dieste (1917–2000), ingeniero uruguayo. Biografía, trayectoria y obras: bóvedas de ladrillo, estructuras de cascarón y la revoluci...
-- **Total Clean CSS Variables Extracted**: `46` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `47` (curated live-grounded set below)
 
 ---
 
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f1ece8` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#131313` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#131313` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#a55f2d` | live computed `main` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#eadfd2` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#353433` | calibrated hairline divider step between `#000000` and `#f1ece8` |
@@ -50,6 +50,7 @@ http_status: 200
 | `--background` | `#eadfd2` | Canvas / Surface Token |
 | `--foreground` | `#a55f2d` | Typography Ink Token |
 | `--off-white` | `#f1ece8` | Canvas / Surface Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -62,7 +63,6 @@ http_status: 200
 | `--text-lg--line-height` | `calc(1.75/1.125)` | Typography Ink Token |
 | `--text-xl` | `1.25rem` | Typography Ink Token |
 | `--text-xl--line-height` | `calc(1.75/1.25)` | Typography Ink Token |
-| `--text-2xl` | `1.5rem` | Typography Ink Token |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: duda-works"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "duda-works"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060403` canvas
 
 - **Brand Essence & Persona**: **Duda Lima** (`http://duda.works`). Production web application and digital experience at http://duda.works.
 - **Final Redirected URL**: [https://www.duda.works/](https://www.duda.works/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#060403` canvas, `#ffffff` ink, `#ffffff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#060403` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffffff` accents.
@@ -297,7 +297,7 @@ Scaffold `duda-works` (`Duda Lima`) with these exact structural regions, extract
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`duda-works`)**: Orchestrate `<section.mwg_effect107>` (`Duda Lima`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`duda-works`)**: Implement `wheel` progression up to `900px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`duda-works`)**: Implement `wheel` progression up to `900px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`duda-works`)**: Interactive photo gallery (0%) -> Interactive photo gallery (8%) -> Interactive photo gallery (17%) -> Interactive photo gallery (25%) -> Interactive photo gallery (33%) -> Interactive photo gallery (42%) -> Interactive photo gallery (50%) -> Interactive photo gallery (58%).
 - **Hover & State Micro-Physics (`duda-works`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mwg_effect107>` and `<section.mwg_effect107:nth(2)>` with `cubic-bezier(0.22,1,0.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`duda-works`)**: Scaffold internal routes `/about/` (about, MPA) sharing the global header/footer shell and design tokens.

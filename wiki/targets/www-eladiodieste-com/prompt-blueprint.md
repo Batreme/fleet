@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-eladiodieste-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-eladiodieste-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Eladio Dieste** (`https://www.eladiodieste.com/`). Eladio Dieste (1917–2000), ingeniero uruguayo. Biografía, trayectoria y obras: bóvedas de ladrillo, estructuras de cascarón y la revoluci...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#a55f2d`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f1ece8` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#131313` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#131313` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#a55f2d` | live computed `main` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#eadfd2` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#353433` | calibrated hairline divider step between `#000000` and `#f1ece8` |
@@ -75,6 +75,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--background` | `#eadfd2` | Canvas / Surface Token |
 | `--foreground` | `#a55f2d` | Typography Ink Token |
 | `--off-white` | `#f1ece8` | Canvas / Surface Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -87,7 +88,6 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--text-lg--line-height` | `calc(1.75/1.125)` | Typography Ink Token |
 | `--text-xl` | `1.25rem` | Typography Ink Token |
 | `--text-xl--line-height` | `calc(1.75/1.25)` | Typography Ink Token |
-| `--text-2xl` | `1.5rem` | Typography Ink Token |
 
 ---
 
@@ -219,6 +219,7 @@ Declare and consume these exact custom properties extracted from `www-eladiodies
   --background: #eadfd2; /* Canvas / Surface Token (www-eladiodieste-com) */
   --foreground: #a55f2d; /* Typography Ink Token (www-eladiodieste-com) */
   --off-white: #f1ece8; /* Canvas / Surface Token (www-eladiodieste-com) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-eladiodieste-com) */
   --color-black: #000; /* Canvas / Surface Token (www-eladiodieste-com) */
   --color-white: #fff; /* Canvas / Surface Token (www-eladiodieste-com) */
   --spacing: .25rem; /* Layout / Spatial Grid Token (www-eladiodieste-com) */
@@ -231,14 +232,13 @@ Declare and consume these exact custom properties extracted from `www-eladiodies
   --text-lg--line-height: calc(1.75/1.125); /* Typography Ink Token (www-eladiodieste-com) */
   --text-xl: 1.25rem; /* Typography Ink Token (www-eladiodieste-com) */
   --text-xl--line-height: calc(1.75/1.25); /* Typography Ink Token (www-eladiodieste-com) */
-  --text-2xl: 1.5rem; /* Typography Ink Token (www-eladiodieste-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f1ece8` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#131313` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#131313` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#a55f2d` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#eadfd2` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#353433` — grounded in calibrated hairline divider step between `#000000` and `#f1ece8`
@@ -303,7 +303,7 @@ Scaffold `www-eladiodieste-com` (`Eladio Dieste`) with these exact structural re
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-eladiodieste-com`)**: Orchestrate `<section.text-background>` (`Eladio Dieste`, `122.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-eladiodieste-com`)**: Implement `native` progression up to `14025px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-eladiodieste-com`)**: Implement `native` progression up to `14025px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-eladiodieste-com`)**: Hero (0%) -> Section @ 6% (6%) -> Iglesia de Atlántida Cristo... (26%) -> Gimnasio Polideportivo (Pró... (45%) -> → 1917-2000 Artigas, Uruguay (58%) -> #carrera (78%) -> Footer (97%) -> Footer (100%).
 - **Hover & State Micro-Physics (`www-eladiodieste-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.text-background>` and `<section.px-global>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-eladiodieste-com`)**: Scaffold internal routes `/en` (other, SPA) sharing the global header/footer shell and design tokens.

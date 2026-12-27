@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-bluesqx-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Fira Sans`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h1` (`font-size: 2em`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic",Arial,sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `)small` (`font-size: 80%`)
 
 ---
@@ -49,9 +49,9 @@ http_status: 200
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--_primitives---colors--white` | `#fff` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `"Beausite Classic",Arial,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `"Beausite Classic", Arial, sans-serif` | Typography / Scale Token |
 | `--_primitives---colors--neutral-darkest` | `#1b1e24` | Canvas / Surface Token |
-| `--_typography---font-styles--heading` | `"Beausite Classic",Arial,sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--heading` | `"Beausite Classic", Arial, sans-serif` | Typography Ink Token |
 | `--outline-button--text` | `var(--_primitives---colors--neutral-darkest)` | Typography Ink Token |
 | `--header--link-color-hover` | `var(--_primitives---colors--blue-accent)` | Typography Ink Token |
 | `--_primitives---colors--neutral` | `#7d8086` | Brand / Palette Token |

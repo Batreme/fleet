@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dwell-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "dwell-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Dwell · A new way home** (`https://dwell.au/`). Dwell is a third housing option that lets you have a home and build wealth without a deposit or mortgage. Discover a new way home.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#c32e2e`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161605` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f4ed` primary typography and `#c32e2e` accents.
@@ -80,7 +80,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 | `--n-cut-w` | `min(calc(360*max(1px,min(.0661376vw,.124069svh))),var(--n-cut))` | Dimension / Scale Token |
 | `--n-cut-x` | `calc(-58*max(1px,min(.0661376vw,.124069svh)))` | Dimension / Scale Token |
 | `--n-cut-y` | `calc(143*max(1px,min(.0661376vw,.124069svh)))` | Dimension / Scale Token |
-| `--n-font` | `calc(40.06*max(1px,min(.0661376vw,.124069svh)))` | Typography / Scale Token |
+| `--n-font` | `calc(40.06*max(1px, min(.0661376vw, .124069svh)))` | Typography / Scale Token |
 | `--n-photo` | `min(calc(400*max(1px,min(.0661376vw,.124069svh))),var(--n-img))` | Dimension / Scale Token |
 | `--n-font-s` | `9.25vw` | Typography / Scale Token |
 | `--n-art-y` | `126.5vw` | Dimension / Scale Token |
@@ -99,7 +99,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 160px`, `line-height: 147.2px`, `font-weight: 360`, `letter-spacing: -4.80001px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 140.849px`, `line-height: 108.454px`, `font-weight: 359`, `letter-spacing: -8.45094px`); rule `h2` (`font-size: calc(34*max(1px,min(.0661376v...`, `line-height: 1.02`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 360`); CSS variables `--font-weight-body: 359`, `--font-width-body: 95%`; rule `p` (`line-height: 1.05`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr",monospace`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr", monospace`.
 
 ---
 
@@ -222,7 +222,7 @@ Declare and consume these exact custom properties extracted from `dwell-au` in y
   --n-cut-w: min(calc(360*max(1px,min(.0661376vw,.124069svh))),var(--n-cut)); /* Dimension / Scale Token (dwell-au) */
   --n-cut-x: calc(-58*max(1px,min(.0661376vw,.124069svh))); /* Dimension / Scale Token (dwell-au) */
   --n-cut-y: calc(143*max(1px,min(.0661376vw,.124069svh))); /* Dimension / Scale Token (dwell-au) */
-  --n-font: calc(40.06*max(1px,min(.0661376vw,.124069svh))); /* Typography / Scale Token (dwell-au) */
+  --n-font: calc(40.06*max(1px, min(.0661376vw, .124069svh))); /* Typography / Scale Token (dwell-au) */
   --n-photo: min(calc(400*max(1px,min(.0661376vw,.124069svh))),var(--n-img)); /* Dimension / Scale Token (dwell-au) */
   --n-font-s: 9.25vw; /* Typography / Scale Token (dwell-au) */
   --n-art-y: 126.5vw; /* Dimension / Scale Token (dwell-au) */
@@ -255,7 +255,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 160px`, `line-height: 147.2px`, `font-weight: 360`, `letter-spacing: -4.80001px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 140.849px`, `line-height: 108.454px`, `font-weight: 359`, `letter-spacing: -8.45094px`); rule `h2` (`font-size: calc(34*max(1px,min(.0661376v...`, `line-height: 1.02`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 360`); CSS variables `--font-weight-body: 359`, `--font-width-body: 95%`; rule `p` (`line-height: 1.05`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr",monospace`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr", monospace`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `dwell-au` (`Dwell · A new way home`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -297,7 +297,7 @@ Scaffold `dwell-au` (`Dwell · A new way home`) with these exact structural regi
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`dwell-au`)**: Orchestrate `<section.hero-scroll>` (`a new a n e w way w a y home h o m e`, `160.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`dwell-au`)**: Implement `wheel` progression up to `900px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`dwell-au`)**: Implement `wheel` progression up to `900px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`dwell-au`)**: a new a n e w way w a y hom... (0%) -> a new a n e w way w a y hom... (8%) -> #home-overview (17%) -> meet m e e t Dwell D w e l l (25%).
 - **Hover & State Micro-Physics (`dwell-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero-scroll>` and `<section.scroll>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`dwell-au`)**: Scaffold internal routes `/how-it-works/video` (detail, direct), `/about` (about, direct), `/about/video` (detail, direct) sharing the global header/footer shell and design tokens.

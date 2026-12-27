@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-rosshalfin-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-rosshalfin-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#161618` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ross Halfin Photography · Music Images + Fine Art Prints** (`https://www.rosshalfin.com`). Unparalleled music photography by Ross Halfin - Limited edition Fine-Art prints, signed & embossed. Worldwide shipping
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#161618` canvas, `#c1c5cb` ink, `#dc9814` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161618` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#c1c5cb` primary typography and `#dc9814` accents.
@@ -306,7 +306,7 @@ Scaffold `www-rosshalfin-com` (`Ross Halfin Photography · Music Images + Fine A
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-rosshalfin-com`)**: Orchestrate `<section.pageSection>` (`Welcome To Ross Halfin Photography`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.33,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-rosshalfin-com`)**: Implement `native` progression up to `5728px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-rosshalfin-com`)**: Implement `native` progression up to `5728px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-rosshalfin-com`)**: Hero (0%) -> WELCOME TO ROSS HALFIN PHOT... (18%) -> Section @ 35% (35%) -> MOST POPULAR PRINTS (53%) -> AC/DC (70%) -> Section @ 88% (88%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`www-rosshalfin-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.pageSection>` and `<section.home__sec__latest_news>` with `cubic-bezier(.33,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-rosshalfin-com`)**: Scaffold internal routes `/shop/travel/` (detail, MPA), `/about/` (about, direct), `/shop/prints/` (detail, direct) sharing the global header/footer shell and design tokens.

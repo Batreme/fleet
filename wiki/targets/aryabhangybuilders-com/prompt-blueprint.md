@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: aryabhangybuilders-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "aryabhangybuilders-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Premium Builders In Kochi · Flats & Apartments · Arya Bhangy** (`https://aryabhangybuilders.com/`). RERA-registered 2.5, 3 & 4 BHK apartments in Vyttila and Kumbalam, Kochi, from a family group building since 1969. Book a site visit.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f8f9` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f8f9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
@@ -317,7 +317,7 @@ Scaffold `aryabhangybuilders-com` (`Premium Builders In Kochi · Flats & Apartme
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`aryabhangybuilders-com`)**: Orchestrate `<article.post-2414>` (`Premium Apartments in Kochi, by A...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,0.25,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`aryabhangybuilders-com`)**: Implement `native` progression up to `9619px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`aryabhangybuilders-com`)**: Implement `native` progression up to `9619px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`aryabhangybuilders-com`)**: Premium Apartments in Kochi... (0%) -> Years in Business (10%) -> Section @ 30% (30%) -> Section @ 40% (40%) -> Section @ 59% (59%) -> Section @ 68% (68%) -> Curated Insights from Experts (88%) -> Why we build fewer projects... (97%).
 - **Hover Micro-Interaction (`aryabhangybuilders-com` · `primary_cta`)**: Animate `color, borderColor` with `0.1s, 0.1s ease-in-out, ease-in-out` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`aryabhangybuilders-com`)**: Scaffold internal routes `/residential_project/rhinestone/` (detail, direct), `/about-us/` (about, direct), `/residential/` (other, direct) sharing the global header/footer shell and design tokens.

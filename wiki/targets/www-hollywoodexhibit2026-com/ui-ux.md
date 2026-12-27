@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-hollywoodexhibit2026-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
 - **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffffff`)
 - **Summary**: Hearst Galleries presented a joint photography exhibition for ELLE and Esquire, ELLE: The New Hollywood and Esquire Goes to Hollywood, fe...
-- **Total Clean CSS Variables Extracted**: `44` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `46` (curated live-grounded set below)
 
 ---
 

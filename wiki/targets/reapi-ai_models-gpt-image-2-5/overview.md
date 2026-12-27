@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: reapi-ai_models-gpt-image-2-5"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://reapi.ai/models/gpt-image-2-5"
 final_url: "https://reapi.ai/models/gpt-image-2-5"
 status: analyzed

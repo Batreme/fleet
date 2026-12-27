@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: noravale-framer-website"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://noravale.framer.website/"
 final_url: "https://noravale.framer.website/"
 status: analyzed

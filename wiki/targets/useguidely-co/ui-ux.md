@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: useguidely-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Geist`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia,"Times New Roman",serif`
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia, "Times New Roman", serif`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 55.2px`, `font-weight: 600`, `letter-spacing: -2.1px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif`; rule `)body` (`line-height: inherit`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace,SFMono-Regular,Menlo,monospace`; rule `)small` (`font-size: 80%`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`; rule `)body` (`line-height: inherit`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, monospace`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -54,12 +54,12 @@ http_status: 200
 | `--ink` | `#222` | Typography Ink Token |
 | `--muted` | `#6f6f6f` | Color / Atmospheric Token |
 | `--line` | `rgba(0,0,0,.08)` | Color / Atmospheric Token |
-| `--font-display` | `Georgia,"Times New Roman",serif` | Typography / Scale Token |
+| `--font-display` | `Georgia, "Times New Roman", serif` | Typography / Scale Token |
 | `--vintage-filter` | `sepia(0.24) saturate(1.1) contrast(1.04) brightness(1.02)` | Design System Custom Token |
 | `--hop` | `center 42%` | Dimension / Scale Token |
-| `--font-name` | `system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif` | Typography / Scale Token |
-| `--font-body` | `system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif` | Typography / Scale Token |
-| `--font-mono` | `ui-monospace,SFMono-Regular,Menlo,monospace` | Typography / Scale Token |
+| `--font-name` | `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` | Typography / Scale Token |
+| `--font-body` | `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` | Typography / Scale Token |
+| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, monospace` | Typography / Scale Token |
 | `--hero-ready` | `0` | Design System Custom Token |
 | `--reveal-delay` | `0ms` | Motion / Easing Token |
 | `--useguidely-co-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: yaas-energy-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#0b0a09` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e43a6c` | `var(--card-color)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#1f1e1d` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#e53a6b` | `.screen2-h2-accent { color: #e53a6b }` |
 | **Secondary / Muted Copy** | `#e53a6b` | `.screen2-h2-accent { color: #e53a6b }` |
 | **Structural Hairline Border** | `#41403f` | calibrated hairline divider step between `#0b0a09` and `#ffffff` |
@@ -74,6 +74,6 @@ http_status: 200
 3. **Primary Showcase & Content Grid (<section.screen2> — `5 Flavors. 1 Energy.`)**:
    - Landmark `<section class="screen2 is-arc-running">` rendering section `5 Flavors. 1 Energy.` with copy *"Zero-sugar energy for people who move at their own speed. Flavor "*, asset references (`site.webmanifest`, `Soledago.woff2`, `Bounded-Medium.woff2`, `can.glb`), and grid rule `button { font-family:inherit;color:inherit;background:none;border:none;cursor:poi... }`.
 4. **Interactive Detail & Feature Matrix (<section.screen2-arc> — `Zero-sugar energy for people who m`)**:
-   - Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#e43a6c` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
+   - Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#1f1e1d` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://yaas-energy.com/`)**:
    - Landmark `<footer class="site-footer is-reveal">` anchoring `YAAS Energy — Zero-Sugar Energy ` footer links (`Flavors · About us · FAQ · Contacts`), copy *"When the night's just getting started and your battery isn't"*, and `#41403f` structural dividers.

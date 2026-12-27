@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-blumjeffrey-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-blumjeffrey-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas
 
 - **Brand Essence & Persona**: **Jeffrey Blum — AI Digital Creative Director** (`https://www.blumjeffrey.com`). Jeffrey Blum is a New York-based AI Digital Creative Director building creative systems, intelligent workflows, brand platforms, and digi...
 - **Final Redirected URL**: [https://blumjeffrey.com/](https://blumjeffrey.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#080808` canvas, `#f5f5f0` ink, `#378ef0` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f0` primary typography and `#378ef0` accents.
@@ -302,7 +302,7 @@ Scaffold `www-blumjeffrey-com` (`Jeffrey Blum — AI Digital Creative Director`)
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-blumjeffrey-com`)**: Orchestrate `<section.home>` (`SHAPE VISION. BUILD SYSTEMS.`, `138.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`www-blumjeffrey-com`)**: Implement `native` progression up to `20823px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-blumjeffrey-com`)**: Implement `native` progression up to `20823px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-blumjeffrey-com`)**: LET'S BUILD SOMETHING (0%) -> SHAPE VISION. BUILD SYSTEMS. (4%) -> LET'S BUILD SOMETHING (17%) -> LET'S BUILD SOMETHING (30%) -> LET'S BUILD SOMETHING (43%) -> LET'S BUILD SOMETHING (55%) -> LET'S BUILD SOMETHING (68%) -> LET'S BUILD SOMETHING (72%).
 - **Hover & State Micro-Physics (`www-blumjeffrey-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home>` and `<section.home-v2>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-blumjeffrey-com`)**: Scaffold internal routes `/work` (listing, MPA), `/lab/taste-index` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

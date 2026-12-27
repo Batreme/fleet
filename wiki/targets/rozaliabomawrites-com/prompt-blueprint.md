@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: rozaliabomawrites-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "rozaliabomawrites-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5dafb` / `#e
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Rozalia Boma — Multicultural Romance Author** (`https://rozaliabomawrites.com/`). Official site of Rozalia Boma, author of multicultural YA romance. Books, diary entries, guestbook and newsletter.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f5dafb` / `#e1002d`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5dafb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
@@ -301,7 +301,7 @@ Scaffold `rozaliabomawrites-com` (`Rozalia Boma — Multicultural Romance Author
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`rozaliabomawrites-com`)**: Orchestrate `<section.fixed>` (`Rozalia Boma — writing multicultu...`, `96.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`rozaliabomawrites-com`)**: Implement `native` progression up to `6121px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`rozaliabomawrites-com`)**: Implement `native` progression up to `6121px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`rozaliabomawrites-com`)**: writing multicultural romances (0%) -> WE USE COOKIES (16%) -> Hi! I'm Rozalia Boma. (33%) -> The Book (49%) -> WE USE COOKIES (66%) -> GIRL, LET ME INTERVIEW MYSE... (82%) -> Sign up to the newsletter (99%) -> Sign up to the newsletter (100%).
 - **Hover & State Micro-Physics (`rozaliabomawrites-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.fixed>` and `<section.top-0>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`rozaliabomawrites-com`)**: Scaffold internal routes `/blog` (listing, direct), `/about` (about, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

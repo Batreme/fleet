@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-dbydt-space"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-dbydt-space"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#eeebe4` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Deebak Tamilmani · Design Portfolio** (`https://www.dbydt.space`). Design portfolio of Deebak Tamilmani. Fragments of architecture and design projects, held as memory rather than archive, drawn in real ti...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#eeebe4` / `#2b2b2b`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeebe4` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2b2b2b` accents.
@@ -61,7 +61,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#eeebe4` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#eeebe4` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | `.bento-hello-nav-socials { color: #000000 }` |
-| **Elevated Surface / Card Substrate** | `#e2dfd9` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e2dfd9` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#2b2b2b` | `.bento-hello-open-btn.is-active { background: #2b2b2b }` |
 | **Secondary / Muted Copy** | `#2b2b2b` | `.bento-hello-card { color: #2b2b2b }` |
 | **Structural Hairline Border** | `#dbd8d2` | `.bento-skills-grid-row.is-group... { border-top: #dbd8d2 }` |
@@ -223,7 +223,7 @@ Declare and consume these exact custom properties extracted from `www-dbydt-spac
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#eeebe4` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in `.bento-hello-nav-socials { color: #000000 }`
-- **Elevated Surface / Card Substrate**: `#e2dfd9` — grounded in calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#e2dfd9` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#2b2b2b` — grounded in `.bento-hello-open-btn.is-active { background: #2b2b2b }`
 - **Secondary / Muted Copy**: `#2b2b2b` — grounded in `.bento-hello-card { color: #2b2b2b }`
 - **Structural Hairline Border**: `#dbd8d2` — grounded in `.bento-skills-grid-row.is-group... { border-top: #dbd8d2 }`
@@ -287,7 +287,7 @@ Scaffold `www-dbydt-space` (`Deebak Tamilmani · Design Portfolio`) with these e
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-dbydt-space`)**: Orchestrate `<main#seo-content>` (`Deebak Tamilmani · Design Portfolio`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-dbydt-space`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-dbydt-space`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-dbydt-space`)**: Hero (0%).
 - **Hover & State Micro-Physics (`www-dbydt-space`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main#seo-content>` and `<main#seo-content:nth(3)>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 

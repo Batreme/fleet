@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: jetalto-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://jetalto.com/"
 final_url: "https://jetalto.com/"
 status: analyzed

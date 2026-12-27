@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-3moons-it"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `DM Sans`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `h1` (`line-height: 0`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `h1` (`line-height: 0`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 34px`, `line-height: 39.1px`, `font-weight: 700`, `letter-spacing: -0.68px`); rule `h2` (`font-size: clamp(24px,3.2vw,36px)`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
 
 ---
 
@@ -64,9 +64,9 @@ http_status: 200
 | `--mustard` | `#FFCC00` | Color / Atmospheric Token |
 | `--chip` | `rgba(255,255,255,.05)` | Color / Atmospheric Token |
 | `--line` | `rgba(255,255,255,.10)` | Color / Atmospheric Token |
-| `--font-display` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
-| `--font-body` | `"DM Sans","Segoe UI",system-ui,-apple-system,sans-serif` | Typography / Scale Token |
-| `--font-mono` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
+| `--font-display` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
+| `--font-body` | `"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
 | `--gutter` | `clamp(16px,4vw,40px)` | Layout / Spatial Grid Token |
 
 ---

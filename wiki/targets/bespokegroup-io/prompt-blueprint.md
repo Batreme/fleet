@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bespokegroup-io"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bespokegroup-io"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Bespoke Group · Private Wealth & Estate Planning Advisory** (`https://bespokegroup.io/`). Bespoke Group provides expert wealth management, estate planning, and advisory services for HNWIs and families. Tailored strategies for a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
@@ -323,7 +323,7 @@ Scaffold `bespokegroup-io` (`Bespoke Group · Private Wealth & Estate Planning A
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.acf_hero-scene>` and `<section.acf_text-animation>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`bespokegroup-io`)**: Orchestrate `<section.acf_hero-scene>` (`Bespoke Wealth Operating Systems`, `78.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.215,0.61,0.355,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`bespokegroup-io`)**: Implement `native` progression up to `7737px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`bespokegroup-io`)**: Implement `native` progression up to `7737px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`bespokegroup-io`)**: Bespoke Wealth Operating Sy... (0%) -> We help the world’s most su... (12%) -> Tailored and Integrated Wea... (25%) -> ASSET MANAGEMENT (50%) -> Your Queue (62%) -> Don’t Sell the Family Business (87%) -> We welcome thoughtful conve... (99%) -> We welcome thoughtful conve... (100%).
 - **Hover & State Micro-Physics (`bespokegroup-io`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.acf_hero-scene>` and `<section.acf_text-animation>` with `cubic-bezier(0.215,0.61,0.355,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`bespokegroup-io`)**: Scaffold internal routes `/services/` (listing, MPA), `/resource/a-better-way-to-prepare-the-rising-gen/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

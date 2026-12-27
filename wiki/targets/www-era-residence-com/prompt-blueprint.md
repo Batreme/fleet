@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-era-residence-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-era-residence-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f3ec` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ERA Residence — Contemporary Mediterranean Residences in Estepona** (`https://www.era-residence.com/`). Boutique residences on the New Golden Mile combining contemporary architecture, natural materials and resort-style living near Marbella a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3f3ec` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f3ec` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -69,9 +69,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f3ec` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--_fonts---font-body` | `"Maison Neue Extended",Arial,sans-serif` | Typography / Scale Token |
+| `--_fonts---font-body` | `"Maison Neue Extended", Arial, sans-serif` | Typography / Scale Token |
 | `--_colors---base-1000--primary` | `var(--_global-colors---base-1000--100)` | Brand / Palette Token |
-| `--_fonts---font-display` | `ambroise-francois-std,sans-serif` | Typography / Scale Token |
+| `--_fonts---font-display` | `ambroise-francois-std, sans-serif` | Typography / Scale Token |
 | `--_fonts---h1--size` | `calc(192rem/var(--_special-units---scale-ratio))` | Typography / Scale Token |
 | `--_fonts---h1--line-height` | `87.5%` | Typography / Scale Token |
 | `--_fonts---h1--letter-spacing` | `-.024em` | Typography / Scale Token |
@@ -96,9 +96,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f3ec` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 172.8px`, `line-height: 150.336px`, `font-weight: 400`, `letter-spacing: -4.1472px`); CSS variables `--_fonts---font-display: ambroise-francois-std,sans-serif`, `--_fonts---h1--size: calc(192rem/var(--_special-units---scale-ratio))`, `--_fonts---h1--line-height: 87.5%`; rule `)h1` (`font-size: 2em`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 172.8px`, `line-height: 150.336px`, `font-weight: 400`, `letter-spacing: -4.1472px`); CSS variables `--_fonts---font-display: ambroise-francois-std, sans-serif`, `--_fonts---h1--size: calc(192rem/var(--_special-units---scale-ratio))`, `--_fonts---h1--line-height: 87.5%`; rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 349.211px`, `line-height: 303.813px`, `font-weight: 400`, `letter-spacing: -8.38106px`); CSS variables `--_fonts---h2--size: calc(136rem/var(--_special-units---scale-ratio))`, `--_fonts---h2--line-height: 88.235%`, `--_fonts---h2--letter-spacing: -.024em`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 14.4px`, `line-height: 14.4px`, `font-weight: 400`); CSS variables `--_fonts---font-body: "Maison Neue Extended",Arial,sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Body Copy**: live computed `body` (`font-size: 14.4px`, `line-height: 14.4px`, `font-weight: 400`); CSS variables `--_fonts---font-body: "Maison Neue Extended", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14.4px`, `line-height: 14.4px`, `font-weight: 400`); CSS variables `--_fonts---h1--letter-spacing: -.024em`, `--_fonts---h2--letter-spacing: -.024em`, `--_fonts---h3--letter-spacing: -.024em`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -214,9 +214,9 @@ Declare and consume these exact custom properties extracted from `www-era-reside
 
 :root {
   /* ERA Residence — Contemporary Mediterranean Residences in Estepona (www-era-residence-com) — Live-Grounded CSS Variables */
-  --_fonts---font-body: "Maison Neue Extended",Arial,sans-serif; /* Typography / Scale Token (www-era-residence-com) */
+  --_fonts---font-body: "Maison Neue Extended", Arial, sans-serif; /* Typography / Scale Token (www-era-residence-com) */
   --_colors---base-1000--primary: var(--_global-colors---base-1000--100); /* Brand / Palette Token (www-era-residence-com) */
-  --_fonts---font-display: ambroise-francois-std,sans-serif; /* Typography / Scale Token (www-era-residence-com) */
+  --_fonts---font-display: ambroise-francois-std, sans-serif; /* Typography / Scale Token (www-era-residence-com) */
   --_fonts---h1--size: calc(192rem/var(--_special-units---scale-ratio)); /* Typography / Scale Token (www-era-residence-com) */
   --_fonts---h1--line-height: 87.5%; /* Typography / Scale Token (www-era-residence-com) */
   --_fonts---h1--letter-spacing: -.024em; /* Typography / Scale Token (www-era-residence-com) */
@@ -255,9 +255,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `ambroise-francois-std`
 - **Body Font Stack**: `Maison Neue Extended`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 172.8px`, `line-height: 150.336px`, `font-weight: 400`, `letter-spacing: -4.1472px`); CSS variables `--_fonts---font-display: ambroise-francois-std,sans-serif`, `--_fonts---h1--size: calc(192rem/var(--_special-units---scale-ratio))`, `--_fonts---h1--line-height: 87.5%`; rule `)h1` (`font-size: 2em`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 172.8px`, `line-height: 150.336px`, `font-weight: 400`, `letter-spacing: -4.1472px`); CSS variables `--_fonts---font-display: ambroise-francois-std, sans-serif`, `--_fonts---h1--size: calc(192rem/var(--_special-units---scale-ratio))`, `--_fonts---h1--line-height: 87.5%`; rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 349.211px`, `line-height: 303.813px`, `font-weight: 400`, `letter-spacing: -8.38106px`); CSS variables `--_fonts---h2--size: calc(136rem/var(--_special-units---scale-ratio))`, `--_fonts---h2--line-height: 88.235%`, `--_fonts---h2--letter-spacing: -.024em`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 14.4px`, `line-height: 14.4px`, `font-weight: 400`); CSS variables `--_fonts---font-body: "Maison Neue Extended",Arial,sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 14.4px`, `line-height: 14.4px`, `font-weight: 400`); CSS variables `--_fonts---font-body: "Maison Neue Extended", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14.4px`, `line-height: 14.4px`, `font-weight: 400`); CSS variables `--_fonts---h1--letter-spacing: -.024em`, `--_fonts---h2--letter-spacing: -.024em`, `--_fonts---h3--letter-spacing: -.024em`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -300,7 +300,7 @@ Scaffold `www-era-residence-com` (`ERA Residence — Contemporary Mediterranean 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-era-residence-com`)**: Orchestrate `<section.section>` (`ERA RESIDENCE`, `172.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.76,0,0.24,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-era-residence-com`)**: Implement `native` progression up to `24605px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-era-residence-com`)**: Implement `native` progression up to `24605px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-era-residence-com`)**: Estepona (0%) -> A PLACE BY DAY BY DAY BY NI... (4%) -> #hero (11%) -> #hero (14%) -> REAL-LIFE LOCATION (18%) -> BUILT TO STAY (18%) -> GROUND FLOOR + BASEMENT (50%) -> GROUND FLOOR + BASEMENT (51%).
 - **Hover & State Micro-Physics (`www-era-residence-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section>` and `<section.arch>` with `cubic-bezier(0.76,0,0.24,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-era-residence-com`)**: Scaffold internal routes `/contact` (about, SPA), `/apartments` (other, direct) sharing the global header/footer shell and design tokens.

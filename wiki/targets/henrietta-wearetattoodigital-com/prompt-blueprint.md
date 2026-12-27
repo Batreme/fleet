@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: henrietta-wearetattoodigital-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "henrietta-wearetattoodigital-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#3
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Henrietta Said : Scandalously Spicy** (`https://henrietta.wearetattoodigital.com/`). It’s hard to contain this kind of spiciness. That’s why we’re bringing our scandalously spicy selves to the mainstream with bold wing-fla...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#333333`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
@@ -317,7 +317,7 @@ Scaffold `henrietta-wearetattoodigital-com` (`Henrietta Said : Scandalously Spic
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`henrietta-wearetattoodigital-com`)**: Orchestrate `<div.preloader>` (`KIMCHI`, `403.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.68,-.55,.265,1.55)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`henrietta-wearetattoodigital-com`)**: Implement `native` progression up to `19740px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`henrietta-wearetattoodigital-com`)**: Implement `native` progression up to `19740px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`henrietta-wearetattoodigital-com`)**: SCANDALOUSLY SPICY SNACKS (0%) -> KIMCHI (5%) -> KIMCHI (18%) -> SOME CALL US SPICY (32%) -> SOME CALL US SPICY (45%) -> SOME CALL US SPICY (59%) -> DON’T JUST TAKE OUR WORD FO... (72%) -> DON’T JUST TAKE OUR WORD FO... (76%).
 - **Hover & State Micro-Physics (`henrietta-wearetattoodigital-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.preloader>` and `<div.preloader:nth(2)>` with `cubic-bezier(.68,-.55,.265,1.55)` and `layoutId` active indicators.
 - **Multi-Page Routes (`henrietta-wearetattoodigital-com`)**: Scaffold internal routes `/ancho-kimchi` (other, direct), `/nashville-hot-chicken` (other, direct), `/original-buffalo` (other, direct) sharing the global header/footer shell and design tokens.

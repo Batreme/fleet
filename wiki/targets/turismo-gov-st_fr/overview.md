@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: turismo-gov-st_fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://turismo.gov.st/fr"
 final_url: "https://turismo.gov.st/fr"
 status: analyzed

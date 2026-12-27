@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: johnhardy-com_collections-billie-eilish-and-finneas"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -77,5 +77,5 @@ http_status: 200
    - Landmark `<section class="hero-banner-section">` rendering section `Two Expressions of One Creative Vision Two Expres...` with copy *"Billie Eilish & FINNEAS"*, asset references (`billie-eilish-and-finneas`, `site.webmanifest`, `MicrosoftTeams-image_1.jpg`, `billie-eilish-and-finneas.atom`), and grid rule `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`.
 4. **Interactive Detail & Feature Matrix (<section.usablenet> — `“Jewelry has always been an enormo`)**:
    - Landmark `<section class="usablenet">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`.
-5. **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
-   - Landmark `<footer class="UsableNetAssistive">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.container> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
+   - Landmark `<footer class="container">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.

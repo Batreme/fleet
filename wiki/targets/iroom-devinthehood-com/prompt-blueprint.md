@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: iroom-devinthehood-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "iroom-devinthehood-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **iRoom framework 3 · Get started** (`https://iroom.devinthehood.com/`). iRoom, the flex CSS framework: a twelve columns grid, 30+ components, light and dark themes driven by CSS custom properties, parallax, a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f72c7` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f72c7` accents.
@@ -308,7 +308,7 @@ Scaffold `iroom-devinthehood-com` (`iRoom framework 3 · Get started`) with thes
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.demo-hero>` and `<section.demo-section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`iroom-devinthehood-com`)**: Orchestrate `<section.demo-hero>` (`The flex one, in a flex world.`, `76.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,0.7,0.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`iroom-devinthehood-com`)**: Implement `native` progression up to `3944px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`iroom-devinthehood-com`)**: Implement `native` progression up to `3944px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`iroom-devinthehood-com`)**: The flex one, in a flex world. (0%) -> Everything a page needs, no... (28%) -> One variable, a whole new look (56%) -> Download (84%) -> Build from the sources opti... (100%).
 - **Hover Micro-Interaction (`iroom-devinthehood-com` · `primary_cta`)**: Animate `backgroundColor` with `0.18s, 0.18s, 0.18s, 0.18s cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1), cubic-bezier(0.2, 0.7, 0.3, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`iroom-devinthehood-com`)**: Scaffold internal routes `/index.html` (other, MPA), `/components.html` (other, direct), `/css.html` (other, direct) sharing the global header/footer shell and design tokens.

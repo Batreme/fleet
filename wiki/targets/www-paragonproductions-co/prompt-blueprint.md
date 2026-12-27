@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-paragonproductions-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-paragonproductions-co"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#100f0f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **PARAGON · Creative Production Studio** (`https://www.paragonproductions.co/`). PARAGON is a production partner driven by pursuit. We team up with brands and agencies to craft commercials, branded films, and campaigns...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#100f0f` canvas, `#f8f8f8` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#100f0f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f8f8f8` primary typography and `#0082f3` accents.
@@ -77,12 +77,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#100f0f` canvas
 | `--_text-style---line-height` | `var(--_typography---line-height--131-5)` | Typography Ink Token |
 | `--_text-style---font-weight` | `var(--_typography---font-weight--normal)` | Typography Ink Token |
 | `--_text-style---letter-spacing` | `var(--_typography---letter-spacing--0em)` | Typography Ink Token |
-| `--_typography---font-family--secondary` | `"Review Condensed",Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font-family--secondary` | `"Review Condensed", Arial, sans-serif` | Brand / Palette Token |
 | `--_typography---font-weight--medium` | `500` | Typography / Scale Token |
 | `--_text-style---margin-top` | `var(--_spacing---space--4)` | Typography Ink Token |
 | `--_text-style---margin-bottom` | `var(--_spacing---space--5)` | Typography Ink Token |
 | `--_color---swatch--red` | `#ff5b4b` | Brand / Palette Token |
-| `--_typography---font-family--primary` | `"Proxima Nova",Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font-family--primary` | `"Proxima Nova", Arial, sans-serif` | Brand / Palette Token |
 | `--_theme---text--secondary` | `var(--_color---swatch--grey-500)` | Typography Ink Token |
 | `--_typography---font-weight--thin` | `100` | Typography / Scale Token |
 | `--_typography---font-weight--extra-light` | `200` | Canvas / Surface Token |
@@ -223,12 +223,12 @@ Declare and consume these exact custom properties extracted from `www-paragonpro
   --_text-style---line-height: var(--_typography---line-height--131-5); /* Typography Ink Token (www-paragonproductions-co) */
   --_text-style---font-weight: var(--_typography---font-weight--normal); /* Typography Ink Token (www-paragonproductions-co) */
   --_text-style---letter-spacing: var(--_typography---letter-spacing--0em); /* Typography Ink Token (www-paragonproductions-co) */
-  --_typography---font-family--secondary: "Review Condensed",Arial,sans-serif; /* Brand / Palette Token (www-paragonproductions-co) */
+  --_typography---font-family--secondary: "Review Condensed", Arial, sans-serif; /* Brand / Palette Token (www-paragonproductions-co) */
   --_typography---font-weight--medium: 500; /* Typography / Scale Token (www-paragonproductions-co) */
   --_text-style---margin-top: var(--_spacing---space--4); /* Typography Ink Token (www-paragonproductions-co) */
   --_text-style---margin-bottom: var(--_spacing---space--5); /* Typography Ink Token (www-paragonproductions-co) */
   --_color---swatch--red: #ff5b4b; /* Brand / Palette Token (www-paragonproductions-co) */
-  --_typography---font-family--primary: "Proxima Nova",Arial,sans-serif; /* Brand / Palette Token (www-paragonproductions-co) */
+  --_typography---font-family--primary: "Proxima Nova", Arial, sans-serif; /* Brand / Palette Token (www-paragonproductions-co) */
   --_theme---text--secondary: var(--_color---swatch--grey-500); /* Typography Ink Token (www-paragonproductions-co) */
   --_typography---font-weight--thin: 100; /* Typography / Scale Token (www-paragonproductions-co) */
   --_typography---font-weight--extra-light: 200; /* Canvas / Surface Token (www-paragonproductions-co) */
@@ -303,7 +303,7 @@ Scaffold `www-paragonproductions-co` (`PARAGON · Creative Production Studio`) w
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-paragonproductions-co`)**: Orchestrate `<section.home-hero_wrap>` (`ALWAYS IN PURSUIT`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-paragonproductions-co`)**: Implement `native` progression up to `13961px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-paragonproductions-co`)**: Implement `native` progression up to `13961px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-paragonproductions-co`)**: ALWAYS IN PURSUIT (0%) -> WHAT WE DO (7%) -> Section @ 26% (26%) -> FUEL FOR TOMORROW'S BRANDS (46%) -> FUEL FOR TOMORROW'S BRANDS (59%) -> BEHIND THE SPOT: VISIT FREN... (78%) -> ALWAYS IN PURSUIT. (98%) -> ALWAYS IN PURSUIT. (98%).
 - **Hover & State Micro-Physics (`www-paragonproductions-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-hero_wrap>` and `<section.home-services_wrap>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-paragonproductions-co`)**: Scaffold internal routes `/work` (listing, direct), `/works/i-am-ready-karts-to-cars` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

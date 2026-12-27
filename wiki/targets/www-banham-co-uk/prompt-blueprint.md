@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-banham-co-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-banham-co-uk"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Banham · Experts in Security Services Since 1926** (`https://www.banham.co.uk/`). Welcome to Banham, market-leaders in the security industry since 1926, and the perfect people to help secure your property
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1069f9` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1069f9` accents.
@@ -178,9 +178,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 2. **Hero Stage & Focal Lead (<section.message> — `Protect What You Cherish`)**:
    - Landmark `<section class="message global">` presenting display lead `Protect What You Cherish` and copy excerpt *"Prefer to call? Reach us on 020 7819 3730"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.storyblok-home> — `Handcrafted in Britain Since 1926`)**:
-   - Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Stronger_Together_-_Desktop_Compr...`), and grid rule `.chosen-disabled { opacity:.5!important;cursor:default }`.
+   - Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Stronger_Together_-_Desktop_Compr...`), and grid rule `.chosen-container a { cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<section.fixed> — `Cherished Burgundy`)**:
-   - Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#1069f9` accents, and `.chosen-rtl { text-align:right }`.
+   - Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#1069f9` accents, and `.chosen-container-single .chosen-... { color:999 }`.
 5. **Colophon & Global Directory Footer (<footer.footer-container> — `https://www.banham.co.uk/`)**:
    - Landmark `<footer class="footer-container">` anchoring `Banham · Experts in Security Ser` footer links (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), copy *"Introducing Cherished Burgundy, a colour created to celebrat"*, and `#cbcccd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -281,10 +281,10 @@ Scaffold `www-banham-co-uk` (`Banham · Experts in Security Services Since 1926`
    - DOM & Selectors: Landmark `<section class="message global">` presenting display lead `Protect What You Cherish` and copy excerpt *"Prefer to call? Reach us on 020 7819 3730"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Protect What You Cherish`.
 3. **Primary Showcase & Content Grid (<section.storyblok-home> — `Handcrafted in Britain Since 1926`)**:
-   - DOM & Selectors: Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Stronger_Together_-_Desktop_Compr...`), and grid rule `.chosen-disabled { opacity:.5!important;cursor:default }`.
+   - DOM & Selectors: Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Stronger_Together_-_Desktop_Compr...`), and grid rule `.chosen-container a { cursor:pointer }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.storyblok-home> — Handcrafted in Britain Since 1926)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .375rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.fixed> — `Cherished Burgundy`)**:
-   - DOM & Selectors: Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#1069f9` accents, and `.chosen-rtl { text-align:right }`.
+   - DOM & Selectors: Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#1069f9` accents, and `.chosen-container-single .chosen-... { color:999 }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.fixed> — Cherished Burgundy)** uses `4px`, `5px`, `3px`, `100%` radii, `#1069f9` highlights, and assets (styles.min.css, chosen.min.css, trustpilot.min.css).
 5. **Colophon & Global Directory Footer (<footer.footer-container> — `https://www.banham.co.uk/`)**:
    - DOM & Selectors: Landmark `<footer class="footer-container">` anchoring `Banham · Experts in Security Ser` footer links (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), copy *"Introducing Cherished Burgundy, a colour created to celebrat"*, and `#cbcccd` structural dividers.
@@ -300,10 +300,10 @@ Scaffold `www-banham-co-uk` (`Banham · Experts in Security Services Since 1926`
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.8,0,1,1)`
 - **Extracted Stylesheet Rules (`www-banham-co-uk`)**:
 - `.warning-icon { width:20%;max-width:30px;font-size:21px;display:inline-block;vertical-al... }`
-- `.chosen-disabled { opacity:.5!important;cursor:default }`
-- `.chosen-rtl { text-align:right }`
-- `.chosen-rtl .chosen-single span { margin-right:0;margin-left:26px;direction:rtl }`
-- `.chosen-rtl .chosen-single div { right:auto;left:3px }`
+- `.chosen-container a { cursor:pointer }`
+- `.chosen-container-single .chosen-... { color:999 }`
+- `.chosen-container .chosen-results li { display:none;margin:0;padding:5px 6px;list-style:none;line-height:15px;w... }`
+- `.chosen-container .chosen-results... { font-style:normal;text-decoration:underline }`
 - **Per-Selector Transition Rules**:
 - **Selector `.amblog-categories .block-content`**: `transition: all .3s ease-in-out linear .1s` extracted from `www-banham-co-uk` stylesheet.
 - **Selector `.js .m-statistics__side`**: `transition: all .5s ease,opacity .5s ease-in` extracted from `www-banham-co-uk` stylesheet.
@@ -312,7 +312,7 @@ Scaffold `www-banham-co-uk` (`Banham · Experts in Security Services Since 1926`
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.message>` and `<section.storyblok-home>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-banham-co-uk`)**: Orchestrate `<section.message>` (`Protect What You Cherish`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-banham-co-uk`)**: Implement `native` progression up to `8349px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-banham-co-uk`)**: Implement `native` progression up to `8349px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-banham-co-uk`)**: Protect What You Cherish (0%) -> Handcrafted in Britain Sinc... (11%) -> Which Banham products are y... (23%) -> Which Banham products are y... (46%) -> Which Banham products are y... (57%) -> Banham Journal (80%) -> Which Banham products are y... (91%) -> CUSTOMER SUPPORT (100%).
 - **Navigation Drawer / Menu State (`www-banham-co-uk`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`www-banham-co-uk` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).

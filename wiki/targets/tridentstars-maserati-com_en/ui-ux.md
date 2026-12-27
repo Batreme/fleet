@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: tridentstars-maserati-com_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
 - **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffc845`)
 - **Summary**: A real constellation of stars created to celebrate 100 years of vision, performance and iconic design.
-- **Total Clean CSS Variables Extracted**: `89` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `90` (curated live-grounded set below)
 
 ---
 
@@ -50,6 +50,7 @@ http_status: 200
 | `--tl-border-color` | `#2d2d2d` | Brand / Palette Token |
 | `--tl-thumb-bg` | `#2d2d2d` | Canvas / Surface Token |
 | `--spin` | `0deg` | Design System Custom Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -61,7 +62,6 @@ http_status: 200
 | `--text-xl--line-height` | `1.4` | Typography Ink Token |
 | `--text-2xl` | `1.5rem` | Typography Ink Token |
 | `--text-2xl--line-height` | `1.33333` | Typography Ink Token |
-| `--font-weight-medium` | `500` | Typography / Scale Token |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: drshabri-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "drshabri-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Cosmetic Dentist & Facial Aesthetics, Marylebone** (`https://drshabri.com/`). Cosmetic dentist and facial aesthetics in Marylebone and Beaconsfield. Dr Shabri treats the smile, skin and facial proportions as one con...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
@@ -303,7 +303,7 @@ Scaffold `drshabri-com` (`Cosmetic Dentist & Facial Aesthetics, Marylebone`) wit
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`drshabri-com`)**: Orchestrate `<main.site-main>` (`Dr Shabri creates transformations...`, `63.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.36,.07,.19,.97)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`drshabri-com`)**: Implement `native` progression up to `6727px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`drshabri-com`)**: Implement `native` progression up to `6727px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`drshabri-com`)**: Dr Shabri creates transform... (0%) -> ABOUT (16%) -> PHILOSOPHY (31%) -> ABOUT (47%) -> ABOUT (58%) -> ABOUT (73%) -> ABOUT (88%) -> Marylebone (94%).
 - **Hover Micro-Interaction (`drshabri-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.3s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`drshabri-com`)**: Scaffold internal routes `/category/insights/` (detail, MPA), `/about/` (about, direct), `/treatments/dental-treatments/dental-consultation/` (detail, direct) sharing the global header/footer shell and design tokens.

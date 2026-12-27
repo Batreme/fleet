@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: senawastudio-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#f6f2eb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#eae6df` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#eae6df` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#302620` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#302620` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dcd2bf` | `var(--rule-light)` in `:root` |

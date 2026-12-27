@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-3moons-it"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-3moons-it"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **3Moons Studio · App mobile, software enterprise e AI su misura** (`https://www.3moons.it`). Creiamo soluzioni software su misura per aziende e startup tecnologiche, dall’ideazione al prodotto finito: prototipi rapidi, costi conte...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas, `#ffffff` ink, `#2563eb` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#060a14` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#2563eb` accents.
@@ -87,9 +87,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 | `--mustard` | `#FFCC00` | Color / Atmospheric Token |
 | `--chip` | `rgba(255,255,255,.05)` | Color / Atmospheric Token |
 | `--line` | `rgba(255,255,255,.10)` | Color / Atmospheric Token |
-| `--font-display` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
-| `--font-body` | `"DM Sans","Segoe UI",system-ui,-apple-system,sans-serif` | Typography / Scale Token |
-| `--font-mono` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
+| `--font-display` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
+| `--font-body` | `"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
 | `--gutter` | `clamp(16px,4vw,40px)` | Layout / Spatial Grid Token |
 
 ---
@@ -102,10 +102,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 - **Technical / Metadata Stack**: `JetBrains Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `h1` (`line-height: 0`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `h1` (`line-height: 0`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 34px`, `line-height: 39.1px`, `font-weight: 700`, `letter-spacing: -0.68px`); rule `h2` (`font-size: clamp(24px,3.2vw,36px)`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`).
 
 ---
 
@@ -233,9 +233,9 @@ Declare and consume these exact custom properties extracted from `www-3moons-it`
   --mustard: #FFCC00; /* Color / Atmospheric Token (www-3moons-it) */
   --chip: rgba(255,255,255,.05); /* Color / Atmospheric Token (www-3moons-it) */
   --line: rgba(255,255,255,.10); /* Color / Atmospheric Token (www-3moons-it) */
-  --font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace; /* Typography / Scale Token (www-3moons-it) */
-  --font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif; /* Typography / Scale Token (www-3moons-it) */
-  --font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace; /* Typography / Scale Token (www-3moons-it) */
+  --font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace; /* Typography / Scale Token (www-3moons-it) */
+  --font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif; /* Typography / Scale Token (www-3moons-it) */
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace; /* Typography / Scale Token (www-3moons-it) */
   --gutter: clamp(16px,4vw,40px); /* Layout / Spatial Grid Token (www-3moons-it) */
 }
 
@@ -268,10 +268,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `DM Sans`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `h1` (`line-height: 0`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `h1` (`line-height: 0`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 34px`, `line-height: 39.1px`, `font-weight: 700`, `letter-spacing: -0.68px`); rule `h2` (`font-size: clamp(24px,3.2vw,36px)`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-3moons-it` (`3Moons Studio · App mobile, software enterprise e AI su misura`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -313,7 +313,7 @@ Scaffold `www-3moons-it` (`3Moons Studio · App mobile, software enterprise e AI
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.panel>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-3moons-it`)**: Orchestrate `<section.hero>` (`Dal desiderio alla realizzazione`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-3moons-it`)**: Implement `native` progression up to `7272px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-3moons-it`)**: Implement `native` progression up to `7272px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-3moons-it`)**: #moonshot (0%) -> Dal desiderio alla realizza... (13%) -> Qualità senza compromessi (27%) -> Tecnologia allo stato dell’... (40%) -> Diritti e proprietà intelle... (67%) -> Progetti in cantiere (80%) -> Un’idea da realizzare? (93%) -> Il racconto di #MICIA (100%).
 - **Hover & State Micro-Physics (`www-3moons-it`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.panel>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-3moons-it`)**: Scaffold internal routes `/app/micia_storia` (detail, direct), `/index_sun.html` (other, direct), `/index.html` (other, direct) sharing the global header/footer shell and design tokens.

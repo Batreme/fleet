@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-tedxportland-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 36px`, `line-height: 45px`, `font-weight: 700`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 45px`, `font-weight: 700`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.5rem`)
 - **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `body` (`font-size: clamp(1.05rem, 0.95rem + 0.35...`, `line-height: 1.45`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--text-xs: 0.75rem`, `--text-xs--line-height: calc(1 / 0.75)`; rule `small` (`font-size: 80%`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 29px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--text-xs: 0.75rem`, `--text-xs--line-height: calc(1 / 0.75)`; rule `small` (`font-size: 80%`)
 
 ---
 
@@ -47,7 +47,7 @@ http_status: 200
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--font-sans` | `'Helvetica Neue', Helvetica, Inter, Arial, sans-serif` | Typography / Scale Token |
-| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",` | Typography / Scale Token |
+| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"` | Typography / Scale Token |
 | `--color-amber-50` | `oklch(98.7% 0.022 95.277)` | Brand / Palette Token |
 | `--color-amber-300` | `oklch(87.9% 0.169 91.605)` | Brand / Palette Token |
 | `--color-amber-800` | `oklch(47.3% 0.137 46.201)` | Brand / Palette Token |

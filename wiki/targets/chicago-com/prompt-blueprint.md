@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: chicago-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "chicago-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **chicago.com** (`https://chicago.com/`). Local guides, community conversation, and news from every Chicago newsroom, gathered in one place.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf0eb` canvas, `#000000` ink, `#0552ea` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf0eb` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0552ea` accents.
@@ -303,7 +303,7 @@ Scaffold `chicago-com` (`chicago.com`) with these exact structural regions, extr
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.fixed>` and `<section.left-5>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`chicago-com`)**: Orchestrate `<section.fixed>` (`Join the conversation on your block`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`chicago-com`)**: Implement `native` progression up to `5254px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`chicago-com`)**: Implement `native` progression up to `5254px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`chicago-com`)**: Join the conversation on yo... (0%) -> Birthday Freebies in Edgewa... (20%) -> How-tos (39%) -> Latest news (59%) -> Coach Tiago Splitter making... (78%) -> Got a few favorite spots? (98%) -> Got a few favorite spots? (100%).
 - **Hover Micro-Interaction (`chicago-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.2s, 0.2s ease-in-out, ease-in-out` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`chicago-com`)**: Scaffold internal routes `/news` (listing, SPA), `/guides/search` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

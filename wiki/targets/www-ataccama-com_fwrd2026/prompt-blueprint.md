@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-ataccama-com_fwrd2026"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-ataccama-com_fwrd2026"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ataccama FWRD 2026: Press play on what's next in data trust · Ataccama** (`https://www.ataccama.com/fwrd2026`). Rewind through the shifts in data quality, agentic data management, and governed context that shaped trusted AI in 2026, then fast-forwar...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f31c9c`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f31c9c` accents.
@@ -299,7 +299,7 @@ Scaffold `www-ataccama-com_fwrd2026` (`Ataccama FWRD 2026: Press play on what's 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-ataccama-com_fwrd2026`)**: Orchestrate `<section.py-56>` (`Press play on what’s next in data...`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.455,.03,.515,.955)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-ataccama-com_fwrd2026`)**: Implement `native` progression up to `5116px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-ataccama-com_fwrd2026`)**: Implement `native` progression up to `5116px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-ataccama-com_fwrd2026`)**: Press play on what’s next i... (0%) -> Hear from the leaders movin... (20%) -> Event highlights (40%) -> of data leaders don't fully... (60%) -> Rewind through 2026 (81%) -> #registration (100%).
 - **Hover & State Micro-Physics (`www-ataccama-com_fwrd2026`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.py-56>` and `<section.pb-56>` with `cubic-bezier(.455,.03,.515,.955)` and `layoutId` active indicators.
 

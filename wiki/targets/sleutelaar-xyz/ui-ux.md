@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: sleutelaar-xyz"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#009dd8`)
 - **Summary**: Digitaal archief over dichter, journalist en Nieuwe Stijl-oprichter Hans Sleutelaar (1935–2020). Gedichten, essays, foto's en bibliografie.
-- **Total Clean CSS Variables Extracted**: `11` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `12` (curated live-grounded set below)
 
 ---
 
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#0d0d0d` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f3f3f3` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f3f3f3` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#009dd8` | `var(--color-blue)` in `:root` |
 | **Secondary / Muted Copy** | `#000000` | `html.blue { color: black }` (`#000000`) |
 | **Structural Hairline Border** | `#cacaca` | calibrated hairline divider step between `#ffffff` and `#0d0d0d` |
@@ -47,6 +47,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#0d0d0d` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -62,7 +63,6 @@ http_status: 200
 | `--sleutelaar-xyz-ink` | `#0d0d0d` | Primary Typography Ink (computed-derived) |
 | `--sleutelaar-xyz-surface` | `#f3f3f3` | Surface Substrate (computed-derived) |
 | `--sleutelaar-xyz-accent` | `#009dd8` | Interactive Accent (computed-derived) |
-| `--sleutelaar-xyz-muted` | `#000000` | Secondary Ink (computed-derived) |
 
 ---
 

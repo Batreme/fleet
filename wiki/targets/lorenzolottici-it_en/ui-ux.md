@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: lorenzolottici-it_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#070707` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#1b1b1b` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#1b1b1b` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f0ede8` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#f0ede8` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#f0ede8` | live computed `header` `border-color` (`computed_styles.json`) |

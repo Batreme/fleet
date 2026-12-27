@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: estudioniksen-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "estudioniksen-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Estudio Niksen** (`https://estudioniksen.com/`). We are an independent lifestyle brand presenting elevated garments and living-space goods through a mix of influences.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -304,7 +304,7 @@ Scaffold `estudioniksen-com` (`Estudio Niksen`) with these exact structural regi
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`estudioniksen-com`)**: Orchestrate `<section.shopify-pc__banner__dialog>` (`Fall Winter '26`, `42.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.22,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`estudioniksen-com`)**: Implement `native` progression up to `11215px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`estudioniksen-com`)**: Implement `native` progression up to `11215px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`estudioniksen-com`)**: Fall Winter '26 (0%) -> Fall Winter '26 (8%) -> Shop the Look (25%) -> Join the family (41%) -> Niksen Selvedge Denim (66%) -> Join the family (82%) -> Niksen Sounds (99%) -> Join the family (100%).
 - **Hover & State Micro-Physics (`estudioniksen-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-pc__banner__dialog>` and `<section.shopify-pc__banner__dialog:nth(2)>` with `cubic-bezier(.4,0,.22,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`estudioniksen-com`)**: Scaffold internal routes `/pages/projects` (detail, MPA), `/pages/about-us` (detail, direct), `/collections/all-products` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: trek-cards"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://trek.cards/"
 final_url: "https://trek.cards/"
 status: analyzed

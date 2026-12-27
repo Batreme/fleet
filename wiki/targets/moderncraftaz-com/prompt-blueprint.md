@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: moderncraftaz-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "moderncraftaz-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Select A Location · AllHaus** (`https://moderncraftaz.com/`). Crafting exceptional residences with unmatched service in Arizona, Montana, and beyond.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0074db` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0074db` accents.
@@ -177,7 +177,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 3. **Primary Showcase & Content Grid (<section.ct-section:nth(2)> — `Unparallelled Service For Exceptio`)**:
    - Landmark `<section class="ct-section">` rendering section `Unparallelled Service For Exceptional Homes` with copy *"UNPARALLELLED SERVICE FOR EXCEPTIONAL HOMES"*, asset references (`cdn.jsdelivr.net`, `embed`, `ma-customfonts.css`, `styles.css`), and grid rule `.has-helveticaneue-font-family { font-family:"helveticaneue"; }`.
 4. **Interactive Detail & Feature Matrix (<section.ct-section:nth(3)> — `moderncraftaz-com Interactive Matr`)**:
-   - Landmark `<section class="ct-section">` framing `moderncraftaz-com Interactive Matrix` and `moderncraftaz-com Archive & Directory` (*"Unparallelled Service For Exceptional Homes"*) with `#dddddd` surface cards, `#0074db` accents, and `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - Landmark `<section class="ct-section">` framing `moderncraftaz-com Interactive Matrix` and `moderncraftaz-com Archive & Directory` (*"Unparallelled Service For Exceptional Homes"*) with `#dddddd` surface cards, `#0074db` accents, and `.wpcf7 .hidden-fields-container { display: none; }`.
 5. **Colophon & Global Directory Footer (<footer.page-id-27> — `https://moderncraftaz.com/`)**:
    - Landmark `<footer class="page-id-27">` anchoring `Select A Location · AllHaus` footer links (`AZ AZ AZ · CO CO CO · MT MT MT`), copy *"moderncraftaz-com Interactive Matrix"*, and `#d3d3d3` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -280,7 +280,7 @@ Scaffold `moderncraftaz-com` (`Select A Location · AllHaus`) with these exact s
    - DOM & Selectors: Landmark `<section class="ct-section">` rendering section `Unparallelled Service For Exceptional Homes` with copy *"UNPARALLELLED SERVICE FOR EXCEPTIONAL HOMES"*, asset references (`cdn.jsdelivr.net`, `embed`, `ma-customfonts.css`, `styles.css`), and grid rule `.has-helveticaneue-font-family { font-family:"helveticaneue"; }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.ct-section:nth(2)> — Unparallelled Service For Exceptio)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.ct-section:nth(3)> — `moderncraftaz-com Interactive Matr`)**:
-   - DOM & Selectors: Landmark `<section class="ct-section">` framing `moderncraftaz-com Interactive Matrix` and `moderncraftaz-com Archive & Directory` (*"Unparallelled Service For Exceptional Homes"*) with `#dddddd` surface cards, `#0074db` accents, and `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - DOM & Selectors: Landmark `<section class="ct-section">` framing `moderncraftaz-com Interactive Matrix` and `moderncraftaz-com Archive & Directory` (*"Unparallelled Service For Exceptional Homes"*) with `#dddddd` surface cards, `#0074db` accents, and `.wpcf7 .hidden-fields-container { display: none; }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.ct-section:nth(3)> — moderncraftaz-com Interactive Matr)** uses `100%`, `50%`, `2px`, `0.03em` radii, `#0074db` highlights, and assets (cdn.jsdelivr.net, embed, ma-customfonts.css).
 5. **Colophon & Global Directory Footer (<footer.page-id-27> — `https://moderncraftaz.com/`)**:
    - DOM & Selectors: Landmark `<footer class="page-id-27">` anchoring `Select A Location · AllHaus` footer links (`AZ AZ AZ · CO CO CO · MT MT MT`), copy *"moderncraftaz-com Interactive Matrix"*, and `#d3d3d3` structural dividers.
@@ -294,9 +294,9 @@ Scaffold `moderncraftaz-com` (`Select A Location · AllHaus`) with these exact s
 - **Extracted Stylesheet Rules (`moderncraftaz-com`)**:
 - `.has-didot-01-font-family { font-family:"didot-01"; }`
 - `.has-helveticaneue-font-family { font-family:"helveticaneue"; }`
+- `.wpcf7 .hidden-fields-container { display: none; }`
 - `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`
 - `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`
-- `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.link-underline-anim:after`**: `transition: .3s` extracted from `moderncraftaz-com` stylesheet.
 - **Selector `.oxel_dropdown_buttonv2 a`**: `transition: .3s` extracted from `moderncraftaz-com` stylesheet.
@@ -305,7 +305,7 @@ Scaffold `moderncraftaz-com` (`Select A Location · AllHaus`) with these exact s
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`moderncraftaz-com`)**: Orchestrate `<section.ct-section>` (`UNPARALLELLED SERVICE FOR EXCEPTI...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.84,.05,.31,.93)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`moderncraftaz-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`moderncraftaz-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`moderncraftaz-com`)**: UNPARALLELLED SERVICE FOR E... (0%) -> UNPARALLELLED SERVICE FOR E... (8%) -> UNPARALLELLED SERVICE FOR E... (17%) -> UNPARALLELLED SERVICE FOR E... (25%) -> UNPARALLELLED SERVICE FOR E... (33%) -> UNPARALLELLED SERVICE FOR E... (42%) -> UNPARALLELLED SERVICE FOR E... (50%) -> UNPARALLELLED SERVICE FOR E... (58%).
 - **Hover & State Micro-Physics (`moderncraftaz-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.ct-section>` and `<section.ct-section:nth(2)>` with `cubic-bezier(.84,.05,.31,.93)` and `layoutId` active indicators.
 - **Multi-Page Routes (`moderncraftaz-com`)**: Scaffold internal routes `/home-az/` (other, MPA), `/home-co/` (other, direct), `/home-mt/` (other, direct) sharing the global header/footer shell and design tokens.

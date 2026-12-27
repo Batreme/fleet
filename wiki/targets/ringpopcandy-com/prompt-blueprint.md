@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ringpopcandy-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ringpopcandy-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ring Pop® — Candy for Every Celebration** (`https://ringpopcandy.com/`). Ring Pop turns any occasion into a celebration: birthdays, weddings, game days, wins. Shop the collections and find Ring Pop at a store n...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#000000` ink, `#ff2b0f` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2b0f` accents.
@@ -322,7 +322,7 @@ Scaffold `ringpopcandy-com` (`Ring Pop® — Candy for Every Celebration`) with 
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`ringpopcandy-com`)**: Orchestrate `<section.mfr-core__hero-section>` (`RING POP`, `250.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5,0,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`ringpopcandy-com`)**: Implement `native` progression up to `12337px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`ringpopcandy-com`)**: Implement `native` progression up to `12337px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`ringpopcandy-com`)**: A LITTLE BLING TO CELEBRATE... (0%) -> THE SWEETEST WAY TO SAY YES! (7%) -> PARTY PACK (21%) -> PARTY PACK (45%) -> SEASONAL (60%) -> STAY IN THE LOOP (83%) -> Footer (98%) -> Footer (100%).
 - **Hover Micro-Interaction (`ringpopcandy-com` · `primary_cta`)**: Animate `transform, boxShadow` with `0.2s cubic-bezier(0.5, 0, 0, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`ringpopcandy-com`)**: Scaffold internal routes `/pages/weddings` (detail, MPA), `/pages/shop` (detail, direct), `/pages/content-hub` (detail, direct) sharing the global header/footer shell and design tokens.

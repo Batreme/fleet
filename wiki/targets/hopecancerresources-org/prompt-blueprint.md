@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: hopecancerresources-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "hopecancerresources-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hope Cancer Resources - Support. Educate. Prevent.** (`https://hopecancerresources.org/`). Providing free cancer support services through counseling, transportation, financial assistance, personal training, tobacco treatment, &...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0866ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0866ff` accents.
@@ -311,7 +311,7 @@ Scaffold `hopecancerresources-org` (`Hope Cancer Resources - Support. Educate. P
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`hopecancerresources-org`)**: Orchestrate `<article.post-type-page>` (`Support. Educate. Prevent.`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5,0,.5,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`hopecancerresources-org`)**: Implement `native` progression up to `6007px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`hopecancerresources-org`)**: Implement `native` progression up to `6007px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`hopecancerresources-org`)**: Support. Educate. Prevent. (0%) -> At Hope Cancer Resources, w... (17%) -> Stories of Hope (33%) -> Get Involved (50%) -> Upcoming Events (67%) -> Our Story (83%) -> Visit Us (100%).
 - **Hover & State Micro-Physics (`hopecancerresources-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.post-type-page>` and `<section.page_heading>` with `cubic-bezier(.5,0,.5,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`hopecancerresources-org`)**: Scaffold internal routes `/about/` (about, direct), `/services/` (listing, direct) sharing the global header/footer shell and design tokens.

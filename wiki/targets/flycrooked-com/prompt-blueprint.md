@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: flycrooked-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "flycrooked-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Crow · Trip planner and flight finder for iPhone** (`https://flycrooked.com/`). Your iPhone travel companion. Plan a trip, compare flight routes, track delays and gate changes, and carry a blunt local guide when you l...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#c9cdd4`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff5f8` primary typography and `#c9cdd4` accents.
@@ -109,9 +109,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 - **Technical / Metadata Stack**: `mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display","display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display", "display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); rule `h2` (`letter-spacing: -.005em`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body","body Fallback"`; rule `)body` (`font-size: 15px`, `line-height: 1.5`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body", "body Fallback"`; rule `)body` (`font-size: 15px`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 500`); CSS variables `--mono: var(--font-mono),ui-monospace,"SF Mono",Menlo,monospace`, `--font-mono: "mono"`, `--default-mono-font-family: var(--font-mono)`; rule `nav` (`font-size: 15px`, `font-weight: 500`).
 
 ---
@@ -279,9 +279,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Barlow Condensed`
 - **Body Font Stack**: `Barlow`
 - **Monospace / Technical Font Stack**: `mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display","display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display", "display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); rule `h2` (`letter-spacing: -.005em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body","body Fallback"`; rule `)body` (`font-size: 15px`, `line-height: 1.5`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body", "body Fallback"`; rule `)body` (`font-size: 15px`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 500`); CSS variables `--mono: var(--font-mono),ui-monospace,"SF Mono",Menlo,monospace`, `--font-mono: "mono"`, `--default-mono-font-family: var(--font-mono)`; rule `nav` (`font-size: 15px`, `font-weight: 500`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -324,7 +324,7 @@ Scaffold `flycrooked-com` (`Crow · Trip planner and flight finder for iPhone`) 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`flycrooked-com`)**: Orchestrate `<section.hero>` (`FLY CROOKED.`, `262.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`flycrooked-com`)**: Implement `native` progression up to `48600px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`flycrooked-com`)**: Implement `native` progression up to `48600px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`flycrooked-com`)**: FLY CROOKED. (0%) -> FLY CROOKED. (2%) -> Section @ 7% (7%) -> Section @ 12% (12%) -> Section @ 18% (18%) -> Section @ 23% (23%) -> Section @ 29% (29%) -> Section @ 30% (30%).
 - **Hover & State Micro-Physics (`flycrooked-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.one>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`flycrooked-com`)**: Scaffold internal routes `/guides` (other, direct) sharing the global header/footer shell and design tokens.

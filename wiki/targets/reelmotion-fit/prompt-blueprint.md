@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: reelmotion-fit"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "reelmotion-fit"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Reel Motion: Turn Workout Videos Into Exercise Routines** (`https://reelmotion.fit/`). Paste a link from YouTube, Instagram, or TikTok and Reel Motion creates an illustrated, step-by-step workout you can follow on iPhone and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
@@ -319,7 +319,7 @@ Scaffold `reelmotion-fit` (`Reel Motion: Turn Workout Videos Into Exercise Routi
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`reelmotion-fit`)**: Orchestrate `<section.elementor-element>` (`Any workout video becomes a routi...`, `66.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.47,0,.74,.71)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`reelmotion-fit`)**: Implement `native` progression up to `4938px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`reelmotion-fit`)**: Implement `native` progression up to `4938px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`reelmotion-fit`)**: Any workout video becomes a... (0%) -> Read once, run hands-free (21%) -> How it works (42%) -> Every plan unlocks the whol... (63%) -> Your next workout is one li... (84%) -> Footer (100%).
 - **Hover Micro-Interaction (`reelmotion-fit` · `primary_cta`)**: Animate `backgroundColor, boxShadow` with `0.2s, 0.2s ease, ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`reelmotion-fit`)**: Scaffold internal routes `/support/` (other, MPA) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: johnhardy-com_collections-billie-eilish-and-finneas"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "johnhardy-com_collections-billie-eilish-and-finneas"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Billie Eilish and FINNEAS – John Hardy** (`https://johnhardy.com/collections/billie-eilish-and-finneas`). John Hardy fine luxury jewelry. Made in Bali since 1975. Enjoy complimentary shipping and returns on all orders. Bracelets, Rings, Neckla...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ff5c1d`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff5c1d` accents.
@@ -145,7 +145,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.usablenet>) — Two years in the maki        | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.UsableNetAss) | https://johnhardy.com/collections/b  │
+│ [ FOOTER (<footer.container>  ) | https://johnhardy.com/collections/b  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -165,7 +165,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.usablenet>) — 1-Col (Two years in the m)    | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.UsableNetAss) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.container>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -178,8 +178,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
    - Landmark `<section class="hero-banner-section">` rendering section `Two Expressions of One Creative Vision Two Expres...` with copy *"Billie Eilish & FINNEAS"*, asset references (`billie-eilish-and-finneas`, `site.webmanifest`, `MicrosoftTeams-image_1.jpg`, `billie-eilish-and-finneas.atom`), and grid rule `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`.
 4. **Interactive Detail & Feature Matrix (<section.usablenet> — `“Jewelry has always been an enormo`)**:
    - Landmark `<section class="usablenet">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`.
-5. **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
-   - Landmark `<footer class="UsableNetAssistive">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.container> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
+   - Landmark `<footer class="container">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=1px`, `0%`): Active landmark `Billie Eilish & FINNEAS` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Two Expressions of One Creative Vision` · sticky/fixed elements: `0`
@@ -281,9 +281,9 @@ Scaffold `johnhardy-com_collections-billie-eilish-and-finneas` (`Billie Eilish a
 4. **Interactive Detail & Feature Matrix (<section.usablenet> — `“Jewelry has always been an enormo`)**:
    - DOM & Selectors: Landmark `<section class="usablenet">` framing `“Jewelry has always been an enormous part of how...` and `Two years in the making` (*"Two Expressions of One Creative Vision"*) with `#e5e5e5` surface cards, `#ff5c1d` accents, and `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.usablenet> — “Jewelry has always been an enormo)** uses `4px`, `100%`, `50%`, `2px` radii, `#ff5c1d` highlights, and assets (billie-eilish-and-finneas, site.webmanifest, MicrosoftTeams-image_1.jpg).
-5. **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
-   - DOM & Selectors: Landmark `<footer class="UsableNetAssistive">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.UsableNetAssistive> — https://johnhardy.com/collections/billie-eilish-and-finneas)** aligns to `90rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing-s)` lateral canvas padding with `16px` grid gap and attributes (data-event="load", data-v-app, data-component-handle="promo-banner").
+5. **Colophon & Global Directory Footer (<footer.container> — `https://johnhardy.com/collections/billie-eilish-and-finneas`)**:
+   - DOM & Selectors: Landmark `<footer class="container">` anchoring `Billie Eilish and FINNEAS – John` footer links (`Wishlist · Featured · New Arrivals · Best Sellers · Holiday Gifting`), copy *"Wildflower Pendant Necklace, Sterling Silver, Lab Grown Diam"*, and `#cccccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.container> — https://johnhardy.com/collections/billie-eilish-and-finneas)** aligns to `90rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing-s)` lateral canvas padding with `16px` grid gap and attributes (data-event="load", data-v-app, data-component-handle="promo-banner").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Hard meets soft in two distinct design languages: delicate, romantic Wildflower an..."*
@@ -297,8 +297,8 @@ Scaffold `johnhardy-com_collections-billie-eilish-and-finneas` (`Billie Eilish a
 - `.shopify-payment-button__button--... { visibility:hidden }`
 - `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`
 - `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`
-- `.accessibility__sign-post--main.b... { top:calc(var(--header-visible-height) + var(--spacing-s)) }`
-- `.text-heading-m { font-size:var(--font-size-7);font-weight:var(--font-weight-medium) }`
+- `.wallet-cart-button-container { margin:0 5px 5px;position:relative }`
+- `.wallet-cart-button-container:fir... { margin:8px 0 0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
 - **Selector `.fade-leave-active`**: `transition: opacity var(--timing-normal) var(--easing-normal)` extracted from `johnhardy-com_collections-billie-eilish-and-finneas` stylesheet.
@@ -307,7 +307,7 @@ Scaffold `johnhardy-com_collections-billie-eilish-and-finneas` (`Billie Eilish a
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Orchestrate `<section.site-header-offset>` (`Billie Eilish & FINNEAS`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,0.61,0.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Implement `native` progression up to `17026px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Implement `native` progression up to `17026px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Billie Eilish & FINNEAS (0%) -> Two Expressions of One Crea... (5%) -> #site-header (21%) -> #site-header (37%) -> Two years in the making (47%) -> Two years in the making (63%) -> Two years in the making (84%) -> Two years in the making (89%).
 - **Hover & State Micro-Physics (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.site-header-offset>` and `<section.hero-banner-section>` with `cubic-bezier(0.22,0.61,0.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`johnhardy-com_collections-billie-eilish-and-finneas`)**: Scaffold internal routes `/en-eu/pages/wishlist` (detail, direct), `/collections/new-arrivals` (detail, direct), `/en-eu/collections/womens-best-sellers` (detail, direct) sharing the global header/footer shell and design tokens.

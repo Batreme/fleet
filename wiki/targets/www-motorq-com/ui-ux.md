@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-motorq-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -53,7 +53,7 @@ http_status: 200
 | `--_typography---base--line-height` | `1.4` | Typography / Scale Token |
 | `--_typography---base--weight` | `var(--_typography---weights--400-normal)` | Design System Custom Token |
 | `--_typography---base--letter-spacing` | `0rem` | Typography / Scale Token |
-| `--_typography---primary-font` | `Manrope,Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---primary-font` | `Manrope, Arial, sans-serif` | Brand / Palette Token |
 | `--_themes---typography--heading` | `var(--_color-palette---black)` | Typography Ink Token |
 | `--_typography---h1--size` | `3.5rem` | Typography / Scale Token |
 | `--_typography---h1--line-height` | `1.1` | Typography / Scale Token |

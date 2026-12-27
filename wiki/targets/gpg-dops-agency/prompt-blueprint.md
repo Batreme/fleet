@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: gpg-dops-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "gpg-dops-agency"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Garvinpromo** (`https://gpg.dops.agency/`). Welcome to Garvin Promotion Group, a leading provider of rebate management, spiffs, and loyalty incentive programs
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#003c97` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#003c97` accents.
@@ -303,7 +303,7 @@ Scaffold `gpg-dops-agency` (`Garvinpromo`) with these exact structural regions, 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`gpg-dops-agency`)**: Orchestrate `<section.carousel>` (`Welcome to Garvin Promotion Group...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.37,0,.63,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`gpg-dops-agency`)**: Implement `native` progression up to `18850px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`gpg-dops-agency`)**: Implement `native` progression up to `18850px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`gpg-dops-agency`)**: Welcome to Garvin Promotion... (0%) -> Section @ 5% (5%) -> Section @ 21% (21%) -> Rebate fulfillment (31%) -> Section @ 52% (52%) -> Section @ 68% (68%) -> Clients Success (76%) -> Liquor Importer Runs Consum... (80%).
 - **Hover & State Micro-Physics (`gpg-dops-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.carousel>` and `<section.carousel:nth(2)>` with `cubic-bezier(.37,0,.63,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`gpg-dops-agency`)**: Scaffold internal routes `/services` (listing, SPA), `/clients-success/liquor-importer-runs-consumer-rebate-with-charity-component-1` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.

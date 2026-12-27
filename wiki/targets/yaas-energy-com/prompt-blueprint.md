@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: yaas-energy-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "yaas-energy-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **YAAS Energy — Zero-Sugar Energy Drink in 5 Bold Flavors** (`https://yaas-energy.com/`). YAAS — zero-sugar, 5-calorie energy drink in 5 bold flavors: Citrus Lemon, Blueberry Rush, Wild Strawberry, Solar Orange, Green Apple. No...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas, `#ffffff` ink, `#e53a6b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0b0a09` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e53a6b` accents.
@@ -61,7 +61,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#0b0a09` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e43a6c` | `var(--card-color)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#1f1e1d` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#e53a6b` | `.screen2-h2-accent { color: #e53a6b }` |
 | **Secondary / Muted Copy** | `#e53a6b` | `.screen2-h2-accent { color: #e53a6b }` |
 | **Structural Hairline Border** | `#41403f` | calibrated hairline divider step between `#0b0a09` and `#ffffff` |
@@ -174,7 +174,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas
 3. **Primary Showcase & Content Grid (<section.screen2> — `5 Flavors. 1 Energy.`)**:
    - Landmark `<section class="screen2 is-arc-running">` rendering section `5 Flavors. 1 Energy.` with copy *"Zero-sugar energy for people who move at their own speed. Flavor "*, asset references (`site.webmanifest`, `Soledago.woff2`, `Bounded-Medium.woff2`, `can.glb`), and grid rule `button { font-family:inherit;color:inherit;background:none;border:none;cursor:poi... }`.
 4. **Interactive Detail & Feature Matrix (<section.screen2-arc> — `Zero-sugar energy for people who m`)**:
-   - Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#e43a6c` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
+   - Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#1f1e1d` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://yaas-energy.com/`)**:
    - Landmark `<footer class="site-footer is-reveal">` anchoring `YAAS Energy — Zero-Sugar Energy ` footer links (`Flavors · About us · FAQ · Contacts`), copy *"When the night's just getting started and your battery isn't"*, and `#41403f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -226,7 +226,7 @@ Declare and consume these exact custom properties extracted from `yaas-energy-co
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0b0a09` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#e43a6c` — grounded in `var(--card-color)` in `:root`
+- **Elevated Surface / Card Substrate**: `#1f1e1d` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#e53a6b` — grounded in `.screen2-h2-accent { color: #e53a6b }`
 - **Secondary / Muted Copy**: `#e53a6b` — grounded in `.screen2-h2-accent { color: #e53a6b }`
 - **Structural Hairline Border**: `#41403f` — grounded in calibrated hairline divider step between `#0b0a09` and `#ffffff`
@@ -263,7 +263,7 @@ Scaffold `yaas-energy-com` (`YAAS Energy — Zero-Sugar Energy Drink in 5 Bold F
    - DOM & Selectors: Landmark `<section class="screen2 is-arc-running">` rendering section `5 Flavors. 1 Energy.` with copy *"Zero-sugar energy for people who move at their own speed. Flavor "*, asset references (`site.webmanifest`, `Soledago.woff2`, `Bounded-Medium.woff2`, `can.glb`), and grid rule `button { font-family:inherit;color:inherit;background:none;border:none;cursor:poi... }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.screen2> — 5 Flavors. 1 Energy.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--detail-pad)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.screen2-arc> — `Zero-sugar energy for people who m`)**:
-   - DOM & Selectors: Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#e43a6c` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
+   - DOM & Selectors: Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#1f1e1d` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.screen2-arc> — Zero-sugar energy for people who m)** uses `50%`, `100px`, `18px`, `20px` radii, `#e53a6b` highlights, and assets (site.webmanifest, Soledago.woff2, Bounded-Medium.woff2).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://yaas-energy.com/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer is-reveal">` anchoring `YAAS Energy — Zero-Sugar Energy ` footer links (`Flavors · About us · FAQ · Contacts`), copy *"When the night's just getting started and your battery isn't"*, and `#41403f` structural dividers.
@@ -291,7 +291,7 @@ Scaffold `yaas-energy-com` (`YAAS Energy — Zero-Sugar Energy Drink in 5 Bold F
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`yaas-energy-com`)**: Orchestrate `<section.intro-wrap>` (`YAAS. That feeling when everythin...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`yaas-energy-com`)**: Implement `native` progression up to `20100px` across `2` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`yaas-energy-com`)**: Implement `native` progression up to `20100px` across `2` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`yaas-energy-com`)**: 5 Flavors. 1 Energy. (0%) -> Viewport (100%).
 - **Hover & State Micro-Physics (`yaas-energy-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.intro-wrap>` and `<section.screen2>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 

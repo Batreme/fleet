@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-motorq-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-motorq-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0ec` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Motorq · Turn Connected Vehicle Data Into Decisions** (`https://www.motorq.com/`). More than telematics. Motorq turns data from 25+ automaker brands into decisions, with no hardware to install. Run safer, leaner, more pr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3f0ec` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f0ec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -76,7 +76,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0ec` canvas, `
 | `--_typography---base--line-height` | `1.4` | Typography / Scale Token |
 | `--_typography---base--weight` | `var(--_typography---weights--400-normal)` | Design System Custom Token |
 | `--_typography---base--letter-spacing` | `0rem` | Typography / Scale Token |
-| `--_typography---primary-font` | `Manrope,Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---primary-font` | `Manrope, Arial, sans-serif` | Brand / Palette Token |
 | `--_themes---typography--heading` | `var(--_color-palette---black)` | Typography Ink Token |
 | `--_typography---h1--size` | `3.5rem` | Typography / Scale Token |
 | `--_typography---h1--line-height` | `1.1` | Typography / Scale Token |
@@ -224,7 +224,7 @@ Declare and consume these exact custom properties extracted from `www-motorq-com
   --_typography---base--line-height: 1.4; /* Typography / Scale Token (www-motorq-com) */
   --_typography---base--weight: var(--_typography---weights--400-normal); /* Design System Custom Token (www-motorq-com) */
   --_typography---base--letter-spacing: 0rem; /* Typography / Scale Token (www-motorq-com) */
-  --_typography---primary-font: Manrope,Arial,sans-serif; /* Brand / Palette Token (www-motorq-com) */
+  --_typography---primary-font: Manrope, Arial, sans-serif; /* Brand / Palette Token (www-motorq-com) */
   --_themes---typography--heading: var(--_color-palette---black); /* Typography Ink Token (www-motorq-com) */
   --_typography---h1--size: 3.5rem; /* Typography / Scale Token (www-motorq-com) */
   --_typography---h1--line-height: 1.1; /* Typography / Scale Token (www-motorq-com) */
@@ -303,7 +303,7 @@ Scaffold `www-motorq-com` (`Motorq · Turn Connected Vehicle Data Into Decisions
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-motorq-com`)**: Orchestrate `<section.hero>` (`Turn vehicle intelligence into ac...`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.32,0.72,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-motorq-com`)**: Implement `native` progression up to `13691px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-motorq-com`)**: Implement `native` progression up to `13691px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-motorq-com`)**: Turn vehicle intelligence i... (0%) -> Skip telematics devices. Co... (7%) -> Start at the source (27%) -> Proven results across the m... (40%) -> Who we serve (60%) -> A simpler, smarter, and mor... (73%) -> See what connected vehicles... (93%) -> Footer (96%).
 - **Hover Micro-Interaction (`www-motorq-com` · `first_card`)**: Animate `color, borderColor` with `0.3s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-motorq-com`)**: Scaffold internal routes `/blog` (listing, direct), `/solutions/commercial-fleets` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: chandebootcamp-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "chandebootcamp-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#f4f3eb` / `#
 
 - **Brand Essence & Persona**: **Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam** (`http://chandebootcamp.com/`). Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Ha...
 - **Final Redirected URL**: [https://www.chandebootcamp.com/](https://www.chandebootcamp.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2c3a38`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2c3a38` accents.
@@ -317,7 +317,7 @@ Scaffold `chandebootcamp-com` (`Chande Bootcamp 2026 by Mingg Patreon - Design C
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`chandebootcamp-com`)**: Orchestrate `<section.hero>` (`CHANDE BOOTCAMP BY. MINGG`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`chandebootcamp-com`)**: Implement `native` progression up to `15611px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`chandebootcamp-com`)**: Implement `native` progression up to `15611px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`chandebootcamp-com`)**: CHANDE BOOTCAMP BY. MINGG (0%) -> AN EVENT FOR ALL DESIGNERS... (6%) -> Section @ 23% (23%) -> Section @ 40% (40%) -> (12) EVENTS AT BOOTCAMP (58%) -> WAKE UP JOIN ME IN NATURE W... (75%) -> Section @ 92% (92%) -> Footer (98%).
 - **Navigation Drawer / Menu State (`chandebootcamp-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`chandebootcamp-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.hs>` with `cubic-bezier(.65,0,.25,1)` and `layoutId` active indicators.

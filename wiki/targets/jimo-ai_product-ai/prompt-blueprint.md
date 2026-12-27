@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: jimo-ai_product-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "jimo-ai_product-ai"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI Agent for User Onboarding in SaaS · Jimo** (`https://jimo.ai/product/ai`). Jimo's Adoption Agent lives inside your SaaS. It guides users step by step, answers questions from your docs, and takes actions for them....
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#7ab1fe`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#7ab1fe` accents.
@@ -310,7 +310,7 @@ Scaffold `jimo-ai_product-ai` (`AI Agent for User Onboarding in SaaS · Jimo`) w
 - **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`jimo-ai_product-ai`)**: Orchestrate `<section.text-center>` (`An agent in your SaaS that makes...`, `86.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`jimo-ai_product-ai`)**: Implement `native` progression up to `23805px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`jimo-ai_product-ai`)**: Implement `native` progression up to `23805px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`jimo-ai_product-ai`)**: An agent in your SaaS that... (0%) -> Every user gets a guide (4%) -> One agent. Three modes. (19%) -> Answers contextual questions (26%) -> Interface Context (37%) -> Interface Context (45%) -> Call Jimo Agent from anywhere. (59%) -> Call Jimo Agent from anywhere. (63%).
 - **Hover Micro-Interaction (`jimo-ai_product-ai` · `primary_cta`)**: Animate `backgroundColor` with `0.18s, 0.18s ease, ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`jimo-ai_product-ai`)**: Scaffold internal routes `/pricing` (listing, MPA), `/solutions/user-onboarding` (detail, direct), `/blog` (listing, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: loopsii-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×1744px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#547354`)
 - **Summary**: Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation. 14-day f...
-- **Total Clean CSS Variables Extracted**: `159` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `160` (curated live-grounded set below)
 
 ---
 

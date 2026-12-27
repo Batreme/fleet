@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: lolawilde-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×5796px`, Mobile `390×2616px`)
 - **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0b0a09` canvas, `#f3eee7` ink, `#1ed760` accent)
 - **Summary**: Learning Me, the new album by LOLA WILDE. Listen on Spotify and read the lyrics.
-- **Total Clean CSS Variables Extracted**: `183` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `182` (curated live-grounded set below)
 
 ---
 

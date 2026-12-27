@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: grail-app-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "grail-app-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Grail: Real-world quests, every day** (`https://grail-app.com/`). Grail pulls you out of autopilot with one real-world quest a day. Grow four stats: Strength, Intellect, Charisma, Wisdom. When you gradua...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#c9a24a`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#c9a24a` accents.
@@ -312,7 +312,7 @@ Scaffold `grail-app-com` (`Grail: Real-world quests, every day`) with these exac
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`grail-app-com`)**: Orchestrate `<section.home-root>` (`RECLAIMYOURLIFE`, `145.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.32,.72,0,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`grail-app-com`)**: Implement `native` progression up to `11728px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`grail-app-com`)**: Implement `native` progression up to `11728px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`grail-app-com`)**: RECLAIMYOURLIFE (0%) -> QUEST ACCEPTED. CLOCK’S RUN... (8%) -> QUEST ACCEPTED. CLOCK’S RUN... (24%) -> WHAT WAS THAT LIKE? (39%) -> THEKNIGHT (63%) -> EVERY QUEST LANDS SOMEWHERE. (79%) -> QUEST ACCEPTED. CLOCK’S RUN... (94%) -> QUEST ACCEPTED. CLOCK’S RUN... (100%).
 - **Hover Micro-Interaction (`grail-app-com` · `primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.15s, 0.15s ease, ease` (`whileHover` / `whileTap`).
 

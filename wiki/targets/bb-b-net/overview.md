@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: bb-b-net"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://bb-b.net"
 final_url: "https://www.bb-b.net/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: theperformancelab-ca"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "theperformancelab-ca"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Performance Lab — Sports Science & Athletic Testing in Toronto** (`https://theperformancelab.ca/`). The Performance Lab is a Toronto sports science centre offering 3D motion-capture testing, performance training, and sports therapy — tru...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas, `#f2f2f2` ink, `#ff350d` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2f2` primary typography and `#ff350d` accents.
@@ -61,7 +61,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#171717` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f2f2f2` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#292929` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#292929` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff350d` | `var(--color-performance-red)` in `:root` |
 | **Secondary / Muted Copy** | `#bbbbbb` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#474747` | calibrated hairline divider step between `#171717` and `#f2f2f2` |
@@ -87,7 +87,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 | `--ease-in-out-quart` | `cubic-bezier(.76,0,.24,1)` | Motion / Easing Token |
 | `--background` | `var(--color-core-black)` | Canvas / Surface Token |
 | `--foreground` | `var(--color-base-white)` | Typography Ink Token |
-| `--font-display-family` | `"display","display Fallback"` | Typography / Scale Token |
+| `--font-display-family` | `"display", "display Fallback"` | Typography / Scale Token |
 
 ---
 
@@ -99,10 +99,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#171717` canvas
 - **Technical / Metadata Stack**: `mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 39px`, `line-height: 31.2px`, `font-weight: 500`, `letter-spacing: -1.56px`); CSS variables `--font-display: var(--font-display-family)`, `--font-display-family: "display","display Fallback"`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 39px`, `line-height: 31.2px`, `font-weight: 500`, `letter-spacing: -1.56px`); CSS variables `--font-display: var(--font-display-family)`, `--font-display-family: "display", "display Fallback"`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 135px`, `line-height: 108px`, `font-weight: 500`, `letter-spacing: -5.4px`).
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono","mono Fallback"`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono", "mono Fallback"`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -226,14 +226,14 @@ Declare and consume these exact custom properties extracted from `theperformance
   --ease-in-out-quart: cubic-bezier(.76,0,.24,1); /* Motion / Easing Token (theperformancelab-ca) */
   --background: var(--color-core-black); /* Canvas / Surface Token (theperformancelab-ca) */
   --foreground: var(--color-base-white); /* Typography Ink Token (theperformancelab-ca) */
-  --font-display-family: "display","display Fallback"; /* Typography / Scale Token (theperformancelab-ca) */
+  --font-display-family: "display", "display Fallback"; /* Typography / Scale Token (theperformancelab-ca) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#171717` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f2f2f2` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#292929` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#292929` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff350d` — grounded in `var(--color-performance-red)` in `:root`
 - **Secondary / Muted Copy**: `#bbbbbb` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#474747` — grounded in calibrated hairline divider step between `#171717` and `#f2f2f2`
@@ -255,10 +255,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `display`
 - **Body Font Stack**: `display`
 - **Monospace / Technical Font Stack**: `mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 39px`, `line-height: 31.2px`, `font-weight: 500`, `letter-spacing: -1.56px`); CSS variables `--font-display: var(--font-display-family)`, `--font-display-family: "display","display Fallback"`
+- **H1 Display Rule**: live computed `h1` (`font-size: 39px`, `line-height: 31.2px`, `font-weight: 500`, `letter-spacing: -1.56px`); CSS variables `--font-display: var(--font-display-family)`, `--font-display-family: "display", "display Fallback"`
 - **H2 Section Rule**: live computed `h2` (`font-size: 135px`, `line-height: 108px`, `font-weight: 500`, `letter-spacing: -5.4px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono","mono Fallback"`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono-family)`, `--font-mono-family: "mono", "mono Fallback"`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `theperformancelab-ca` (`The Performance Lab — Sports Science & Athletic Testing in Toronto`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -299,7 +299,7 @@ Scaffold `theperformancelab-ca` (`The Performance Lab — Sports Science & Athle
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`theperformancelab-ca`)**: Orchestrate `<section.mx-auto>` (`UNLOCKNEXT LEVELPERFORMANCE`, `39.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`theperformancelab-ca`)**: Implement `wheel` progression up to `10368px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`theperformancelab-ca`)**: Implement `wheel` progression up to `10368px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`theperformancelab-ca`)**: Hero (0%) -> Hero (7%).
 - **Hover & State Micro-Physics (`theperformancelab-ca`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mx-auto>` and `<section.hidden>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`theperformancelab-ca`)**: Scaffold internal routes `/blog` (listing, direct), `/about` (about, direct), `/services/testing` (listing, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: manifesto-blandina-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#edece8` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#1d150c` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e3e1dd` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e3e1dd` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#962a08` | `html.-at-foot { background-color: #962a08 }` |
 | **Secondary / Muted Copy** | `#a54d25` | live computed `h2` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#bfbdb8` | calibrated hairline divider step between `#edece8` and `#1d150c` |

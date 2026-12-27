@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-tokonoma-xyz"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-tokonoma-xyz"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Tokonoma Studio — Image Making, Art, AI & Creative Direction** (`https://www.tokonoma.xyz/`). Tokonoma is an image-making studio working across analogue and AI photography, animation, creative coding, art and digital experiences. C...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#111111` / `#baff00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#111111` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#baff00` accents.
@@ -295,7 +295,7 @@ Scaffold `www-tokonoma-xyz` (`Tokonoma Studio — Image Making, Art, AI & Creati
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-tokonoma-xyz`)**: Orchestrate `<main.entry-main>` (`Tokonoma Studio — Image Making, A...`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-tokonoma-xyz`)**: Implement `wheel` progression up to `900px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-tokonoma-xyz`)**: Implement `wheel` progression up to `900px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-tokonoma-xyz`)**: Hero (0%) -> Viewport (8%) -> Viewport (17%).
 - **Hover & State Micro-Physics (`www-tokonoma-xyz`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.entry-main>` and `<main.entry-main:nth(2)>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-tokonoma-xyz`)**: Scaffold internal routes `/quick/index.html` (detail, direct), `/about.html` (other, direct), `/shows.html` (other, direct) sharing the global header/footer shell and design tokens.

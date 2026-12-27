@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: concretaceramiche-it"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "concretaceramiche-it"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#2d0d01` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Concreta Ceramiche Artigianali Fatte a Mano** (`https://concretaceramiche.it/`). Ceramiche artigianali uniche, realizzate a mano nei Castelli Romani. Gres, stampa 3D e tradizione familiare in ogni pezzo. Scopri la coll...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#2d0d01` canvas, `#c0d2cc` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2d0d01` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#c0d2cc` primary typography and `#e24a4a` accents.
@@ -306,7 +306,7 @@ Scaffold `concretaceramiche-it` (`Concreta Ceramiche Artigianali Fatte a Mano`) 
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`concretaceramiche-it`)**: Orchestrate `<section.home>` (`ConCreta ceramiche artigianali Roma`, `171.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5856,.0703,.4143,.9297)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`concretaceramiche-it`)**: Implement `native` progression up to `9047px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`concretaceramiche-it`)**: Implement `native` progression up to `9047px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`concretaceramiche-it`)**: Hero (0%) -> #intro (10%) -> Section @ 31% (31%) -> Un luogo dove la terra dive... (42%) -> #projects (63%) -> Scopri la nostra collezione... (73%) -> Entra nel nostro mondo: wor... (94%) -> creta (100%).
 - **Hover & State Micro-Physics (`concretaceramiche-it`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home>` and `<section.logo>` with `cubic-bezier(.5856,.0703,.4143,.9297)` and `layoutId` active indicators.
 - **Multi-Page Routes (`concretaceramiche-it`)**: Scaffold internal routes `/shop/` (listing, MPA), `/prodotto/vaso-mod/` (detail, direct), `/prodotto/vaso-lica-m-in-gres-stampato-in-3d/` (detail, direct) sharing the global header/footer shell and design tokens.

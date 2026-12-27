@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: kissbranding-co-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "kissbranding-co-uk"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Kiss · Brands that Kiss** (`https://kissbranding.co.uk/`). Brand strategy and identity for founder-led and investor-backed businesses at the moments that matter. Transform Award-winning studio in...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#e70000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e70000` accents.
@@ -77,9 +77,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--spacing-grid` | `1rem` | Layout / Spatial Grid Token |
 | `--spacing-0` | `0` | Layout / Spatial Grid Token |
 | `--spacing` | `.1rem` | Layout / Spatial Grid Token |
-| `--font-body` | `"tt-commons-pro","TT Commons Pro",sans-serif` | Typography / Scale Token |
-| `--font-body-condensed` | `"tt-commons-pro-condensed","TT Commons Pro Condensed",sans-serif` | Typography / Scale Token |
-| `--font-heading` | `"PP Migra",serif` | Typography Ink Token |
+| `--font-body` | `"tt-commons-pro", "TT Commons Pro", sans-serif` | Typography / Scale Token |
+| `--font-body-condensed` | `"tt-commons-pro-condensed", "TT Commons Pro Condensed", sans-serif` | Typography / Scale Token |
+| `--font-heading` | `"PP Migra", serif` | Typography Ink Token |
 | `--font-weight-normal` | `400` | Typography / Scale Token |
 | `--font-weight-bold` | `700` | Typography / Scale Token |
 | `--font-weight-extrabold` | `800` | Typography / Scale Token |
@@ -98,7 +98,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 72px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: rule `h2` (`font-size: var(--text-24)`, `line-height: 120%`, `letter-spacing: 0`, `font-weight: var(--font-we...`).
-- **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "tt-commons-pro","TT Commons Pro",sans-serif`, `--font-body-condensed: "tt-commons-pro-condensed","TT Commons Pro Condensed",sans-serif`; rule `p` (`font-size: var(--text-14)`, `line-height: 140%`, `letter-spacing: 0`, `font-weight: var(--font-we...`).
+- **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "tt-commons-pro", "TT Commons Pro", sans-serif`, `--font-body-condensed: "tt-commons-pro-condensed", "TT Commons Pro Condensed", sans-serif`; rule `p` (`font-size: var(--text-14)`, `line-height: 140%`, `letter-spacing: 0`, `font-weight: var(--font-we...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 72px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: -1px`); rule `)small` (`font-size: 80%`).
 
 ---
@@ -212,9 +212,9 @@ Declare and consume these exact custom properties extracted from `kissbranding-c
   --spacing-grid: 1rem; /* Layout / Spatial Grid Token (kissbranding-co-uk) */
   --spacing-0: 0; /* Layout / Spatial Grid Token (kissbranding-co-uk) */
   --spacing: .1rem; /* Layout / Spatial Grid Token (kissbranding-co-uk) */
-  --font-body: "tt-commons-pro","TT Commons Pro",sans-serif; /* Typography / Scale Token (kissbranding-co-uk) */
-  --font-body-condensed: "tt-commons-pro-condensed","TT Commons Pro Condensed",sans-serif; /* Typography / Scale Token (kissbranding-co-uk) */
-  --font-heading: "PP Migra",serif; /* Typography Ink Token (kissbranding-co-uk) */
+  --font-body: "tt-commons-pro", "TT Commons Pro", sans-serif; /* Typography / Scale Token (kissbranding-co-uk) */
+  --font-body-condensed: "tt-commons-pro-condensed", "TT Commons Pro Condensed", sans-serif; /* Typography / Scale Token (kissbranding-co-uk) */
+  --font-heading: "PP Migra", serif; /* Typography Ink Token (kissbranding-co-uk) */
   --font-weight-normal: 400; /* Typography / Scale Token (kissbranding-co-uk) */
   --font-weight-bold: 700; /* Typography / Scale Token (kissbranding-co-uk) */
   --font-weight-extrabold: 800; /* Typography / Scale Token (kissbranding-co-uk) */
@@ -247,7 +247,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 72px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: rule `h2` (`font-size: var(--text-24)`, `line-height: 120%`, `letter-spacing: 0`, `font-weight: var(--font-we...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "tt-commons-pro","TT Commons Pro",sans-serif`, `--font-body-condensed: "tt-commons-pro-condensed","TT Commons Pro Condensed",sans-serif`; rule `p` (`font-size: var(--text-14)`, `line-height: 140%`, `letter-spacing: 0`, `font-weight: var(--font-we...`)
+- **Body Copy Rule**: live computed `body` (`font-size: 10px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: "tt-commons-pro", "TT Commons Pro", sans-serif`, `--font-body-condensed: "tt-commons-pro-condensed", "TT Commons Pro Condensed", sans-serif`; rule `p` (`font-size: var(--text-14)`, `line-height: 140%`, `letter-spacing: 0`, `font-weight: var(--font-we...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 72px`, `line-height: 72px`, `font-weight: 400`, `letter-spacing: -1px`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -286,7 +286,7 @@ Scaffold `kissbranding-co-uk` (`Kiss · Brands that Kiss`) with these exact stru
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`kissbranding-co-uk`)**: Orchestrate `<div.mobile-wrapper>` (`Kiss · Brands that Kiss`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`kissbranding-co-uk`)**: Implement `wheel` progression up to `900px` across `5` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`kissbranding-co-uk`)**: Implement `wheel` progression up to `900px` across `5` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`kissbranding-co-uk`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%).
 - **Hover & State Micro-Physics (`kissbranding-co-uk`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.mobile-wrapper>` and `<div.bg-white>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.
 

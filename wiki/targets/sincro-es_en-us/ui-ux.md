@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: sincro-es_en-us"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#081423` accent)
 - **Summary**: Navigating complexity together
-- **Total Clean CSS Variables Extracted**: `133` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `134` (curated live-grounded set below)
 
 ---
 
@@ -46,6 +46,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-gray-400` | `oklch(70.7% .022 261.325)` | Brand / Palette Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
@@ -61,7 +62,6 @@ http_status: 200
 | `--font-weight-semibold` | `600` | Typography / Scale Token |
 | `--tracking-wide` | `.025em` | Typography / Scale Token |
 | `--leading-tight` | `1.25` | Typography / Scale Token |
-| `--radius-xs` | `.125rem` | Elevation / Border Token |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: inherited-band"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "inherited-band"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **INHERITED** (`https://inherited.band/`). INHERITED BAND
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#eee2c5` ink, `#fcfffe` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#eee2c5` primary typography and `#fcfffe` accents.
@@ -61,7 +61,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#eee2c5` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#d50305` | live computed `header` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#131210` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#fcfffe` | `<meta name="theme-color" content="#FCFFFE">` in `dom.html` |
 | **Secondary / Muted Copy** | `#9b9380` | contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#34322b` | calibrated hairline divider step between `#000000` and `#eee2c5` |
@@ -76,7 +76,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | `--right-height` | `692px` | Layout / Spatial Grid Token |
 | `--inherited-band-bg` | `#000000` | Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) |
 | `--inherited-band-ink` | `#eee2c5` | Primary Typography Ink (computed-derived) |
-| `--inherited-band-surface` | `#d50305` | Surface Substrate (computed-derived) |
+| `--inherited-band-surface` | `#131210` | Surface Substrate (computed-derived) |
 | `--inherited-band-accent` | `#fcfffe` | Interactive Accent (computed-derived) |
 | `--inherited-band-muted` | `#9b9380` | Secondary Ink (computed-derived) |
 | `--inherited-band-border` | `#34322b` | Structural Border (computed-derived) |
@@ -172,7 +172,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 3. **Primary Showcase & Content Grid (<section.no-transition> — `2016 Deathcore Metalcore`)**:
    - Landmark `<section class="member no-transition">` rendering section `2016 Deathcore Metalcore` with copy *"Guitarist Producer"*, asset references (`fav.ico`, `fav.svg`, `fav-mask.svg`, `apple-touch.png`), and grid rule `.h1 { font-size:115rem }`.
 4. **Interactive Detail & Feature Matrix (<section.member:nth(2)> — `E d e r A n a y a`)**:
-   - Landmark `<section class="member no-transition">` framing `E d e r A n a y a` and `( Me, Myself, and Sam )` (*"( Me, Myself, and Sam )"*) with `#d50305` surface cards, `#fcfffe` accents, and `.h3 { font-size:25rem;font-weight:400 }`.
+   - Landmark `<section class="member no-transition">` framing `E d e r A n a y a` and `( Me, Myself, and Sam )` (*"( Me, Myself, and Sam )"*) with `#131210` surface cards, `#fcfffe` accents, and `.h3 { font-size:25rem;font-weight:400 }`.
 5. **Colophon & Global Directory Footer (<footer.items> — `https://inherited.band/`)**:
    - Landmark `<footer class="items">` anchoring `INHERITED` footer links (`INHERITED · Spotify · Instagram · Tik Tok · Contact us`), copy *"E d e r A n a y a"*, and `#34322b` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -213,7 +213,7 @@ Declare and consume these exact custom properties extracted from `inherited-band
   --right-height: 692px; /* Layout / Spatial Grid Token (inherited-band) */
   --inherited-band-bg: #000000; /* Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) (inherited-band) */
   --inherited-band-ink: #eee2c5; /* Primary Typography Ink (computed-derived) (inherited-band) */
-  --inherited-band-surface: #d50305; /* Surface Substrate (computed-derived) (inherited-band) */
+  --inherited-band-surface: #131210; /* Surface Substrate (computed-derived) (inherited-band) */
   --inherited-band-accent: #fcfffe; /* Interactive Accent (computed-derived) (inherited-band) */
   --inherited-band-muted: #9b9380; /* Secondary Ink (computed-derived) (inherited-band) */
   --inherited-band-border: #34322b; /* Structural Border (computed-derived) (inherited-band) */
@@ -228,7 +228,7 @@ Declare and consume these exact custom properties extracted from `inherited-band
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#eee2c5` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#d50305` — grounded in live computed `header` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#131210` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#fcfffe` — grounded in `<meta name="theme-color" content="#FCFFFE">` in `dom.html`
 - **Secondary / Muted Copy**: `#9b9380` — grounded in contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#34322b` — grounded in calibrated hairline divider step between `#000000` and `#eee2c5`
@@ -264,7 +264,7 @@ Scaffold `inherited-band` (`INHERITED`) with these exact structural regions, ext
    - DOM & Selectors: Landmark `<section class="member no-transition">` rendering section `2016 Deathcore Metalcore` with copy *"Guitarist Producer"*, asset references (`fav.ico`, `fav.svg`, `fav-mask.svg`, `apple-touch.png`), and grid rule `.h1 { font-size:115rem }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.no-transition> — 2016 Deathcore Metalcore)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.member:nth(2)> — `E d e r A n a y a`)**:
-   - DOM & Selectors: Landmark `<section class="member no-transition">` framing `E d e r A n a y a` and `( Me, Myself, and Sam )` (*"( Me, Myself, and Sam )"*) with `#d50305` surface cards, `#fcfffe` accents, and `.h3 { font-size:25rem;font-weight:400 }`.
+   - DOM & Selectors: Landmark `<section class="member no-transition">` framing `E d e r A n a y a` and `( Me, Myself, and Sam )` (*"( Me, Myself, and Sam )"*) with `#131210` surface cards, `#fcfffe` accents, and `.h3 { font-size:25rem;font-weight:400 }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.member:nth(2)> — E d e r A n a y a)** uses `0px` (sharp unrounded corners) radii, `#fcfffe` highlights, and assets (fav.ico, fav.svg, fav-mask.svg).
 5. **Colophon & Global Directory Footer (<footer.items> — `https://inherited.band/`)**:
    - DOM & Selectors: Landmark `<footer class="items">` anchoring `INHERITED` footer links (`INHERITED · Spotify · Instagram · Tik Tok · Contact us`), copy *"E d e r A n a y a"*, and `#34322b` structural dividers.
@@ -291,7 +291,7 @@ Scaffold `inherited-band` (`INHERITED`) with these exact structural regions, ext
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`inherited-band`)**: Orchestrate `<section.member>` (`I N H E R I T E D`, `103.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.6,.14,0,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`inherited-band`)**: Implement `native` progression up to `4747px` across `6` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`inherited-band`)**: Implement `native` progression up to `4747px` across `6` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`inherited-band`)**: I N H E R I T E D (0%) -> E D E R A N A Y A (22%) -> #diego (44%) -> #manuel (66%) -> #bats (88%) -> #bats (100%).
 - **Hover & State Micro-Physics (`inherited-band`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.member>` and `<section.no-transition>` with `cubic-bezier(.6,.14,0,1)` and `layoutId` active indicators.
 

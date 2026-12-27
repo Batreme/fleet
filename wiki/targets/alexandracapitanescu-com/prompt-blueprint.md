@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: alexandracapitanescu-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "alexandracapitanescu-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0b090a` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Alexandra Căpitănescu - Official Website** (`https://alexandracapitanescu.com/`). Romanian artist Alexandra Căpitănescu and her band blend alternative rock, raw emotion and explosive live energy.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0b090a` canvas, `#e2d9d0` ink, `#ba1818` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0b090a` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#e2d9d0` primary typography and `#ba1818` accents.
@@ -302,7 +302,7 @@ Scaffold `alexandracapitanescu-com` (`Alexandra Căpitănescu - Official Website
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.h-svh>` and `<section.px-2>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`alexandracapitanescu-com`)**: Orchestrate `<section.h-svh>` (`Alexandra Căpitănescu`, `149.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`alexandracapitanescu-com`)**: Implement `native` progression up to `11875px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`alexandracapitanescu-com`)**: Implement `native` progression up to `11875px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`alexandracapitanescu-com`)**: #music (0%) -> The Sound Of Our Story (8%) -> We Are Making “Noise” (23%) -> Made by you. (39%) -> I Have A Secret For You (62%) -> Contact Us! (77%) -> Latest News (93%) -> Footer (100%).
 - **Hover & State Micro-Physics (`alexandracapitanescu-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.h-svh>` and `<section.px-2>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`alexandracapitanescu-com`)**: Scaffold internal routes `/en/music` (detail, direct), `/en/tickets` (detail, direct), `/en/about` (detail, direct) sharing the global header/footer shell and design tokens.

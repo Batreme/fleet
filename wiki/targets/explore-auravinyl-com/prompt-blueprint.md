@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: explore-auravinyl-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "explore-auravinyl-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Aura Vinyl Color Explorer** (`https://explore.auravinyl.com`). Explore over 500 colors across matte, satin, and gloss finishes from Aura Premium Vinyl. Find vinyl wrap ideas and inspiration.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#e3fc02`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161616` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e3fc02` accents.
@@ -150,7 +150,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.sec>) — Show more / 741 left               | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.intro>      ) | https://explore.auravinyl.com        │
+│ [ FOOTER (<footer.shell>      ) | https://explore.auravinyl.com        │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -170,7 +170,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.sec>) — 1-Col (Show more / 741 le)          | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.intro>      ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.shell>      ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -183,8 +183,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
    - Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`180.png`, `152.png`, `167.png`, `manifest.json`), and grid rule `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
 4. **Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)**:
    - Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog.on .panel { transform:none }`.
-5. **Colophon & Global Directory Footer (<footer.intro> — `https://explore.auravinyl.com`)**:
-   - Landmark `<footer class="intro">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)**:
+   - Landmark `<footer class="shell">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 
@@ -279,9 +279,9 @@ Scaffold `explore-auravinyl-com` (`Aura Vinyl Color Explorer`) with these exact 
 4. **Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)**:
    - DOM & Selectors: Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog.on .panel { transform:none }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sec> — Please enable javascript)** uses `6px`, `999px`, `50%` radii, `#e3fc02` highlights, and assets (180.png, 152.png, 167.png).
-5. **Colophon & Global Directory Footer (<footer.intro> — `https://explore.auravinyl.com`)**:
-   - DOM & Selectors: Landmark `<footer class="intro">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
-   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.intro> — https://explore.auravinyl.com)** aligns to `1440px` (full-bleed `100%` viewport stage) with `16px` lateral canvas padding with `10px` grid gap and attributes (explore-auravinyl-com).
+5. **Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)**:
+   - DOM & Selectors: Landmark `<footer class="shell">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.shell> — https://explore.auravinyl.com)** aligns to `1440px` (full-bleed `100%` viewport stage) with `16px` lateral canvas padding with `10px` grid gap and attributes (explore-auravinyl-com).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"No colors match. Clear the hue or collection, or try another word."*
@@ -305,7 +305,7 @@ Scaffold `explore-auravinyl-com` (`Aura Vinyl Color Explorer`) with these exact 
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`explore-auravinyl-com`)**: Orchestrate `<section.mbar>` (`Arctic Fire`, `30.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`explore-auravinyl-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`explore-auravinyl-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`explore-auravinyl-com`)**: Hero (0%).
 - **Hover & State Micro-Physics (`explore-auravinyl-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mbar>` and `<section.card>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
 

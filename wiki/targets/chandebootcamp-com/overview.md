@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: chandebootcamp-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "http://chandebootcamp.com/"
 final_url: "https://www.chandebootcamp.com/"
 status: analyzed

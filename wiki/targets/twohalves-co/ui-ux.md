@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: twohalves-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fff5ee` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#141413` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141413` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#fff5ee` | live computed `h1` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#ffffff` | `.cs-tag { color: #ffffff }` |
 | **Structural Hairline Border** | `#292726` | `var(--line)` in `:root` (`fff5ee29`) |

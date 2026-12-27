@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: fondation-canadiens-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "fondation-canadiens-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Montreal Canadiens Children's Foundation - Play to thrive** (`https://fondation.canadiens.com/`). The Foundation encourages physical activity and the adoption of a healthy lifestyle among underprivileged youth from 4 to 17 years old.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#333ef0`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333ef0` accents.
@@ -69,7 +69,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f4f4` / `#3
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `"Poppins",sans-serif` | Typography / Scale Token |
+| `--font-sans` | `"Poppins", sans-serif` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-500` | `oklch(63.7% .237 25.331)` | Brand / Palette Token |
 | `--color-red-800` | `oklch(44.4% .177 26.899)` | Brand / Palette Token |
@@ -216,7 +216,7 @@ Declare and consume these exact custom properties extracted from `fondation-cana
 
 :root {
   /* Montreal Canadiens Children's Foundation - Play to thrive (fondation-canadiens-com) — Live-Grounded CSS Variables */
-  --font-sans: "Poppins",sans-serif; /* Typography / Scale Token (fondation-canadiens-com) */
+  --font-sans: "Poppins", sans-serif; /* Typography / Scale Token (fondation-canadiens-com) */
   --color-red-50: oklch(97.1% .013 17.38); /* Brand / Palette Token (fondation-canadiens-com) */
   --color-red-500: oklch(63.7% .237 25.331); /* Brand / Palette Token (fondation-canadiens-com) */
   --color-red-800: oklch(44.4% .177 26.899); /* Brand / Palette Token (fondation-canadiens-com) */
@@ -301,7 +301,7 @@ Scaffold `fondation-canadiens-com` (`Montreal Canadiens Children's Foundation - 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`fondation-canadiens-com`)**: Orchestrate `<article.pt-margin>` (`PLAY TO THRIVE`, `172.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.32,0,.67,0)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`fondation-canadiens-com`)**: Implement `native` progression up to `10725px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`fondation-canadiens-com`)**: Implement `native` progression up to `10725px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`fondation-canadiens-com`)**: PLAY TO THRIVE (0%) -> PLAY TO THRIVE (9%) -> Section @ 26% (26%) -> Section @ 43% (43%) -> Section @ 61% (61%) -> News & Stories (78%) -> Footer (95%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`fondation-canadiens-com`)**: Replicate interactive menu toggle (`header button[aria-expanded...`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`fondation-canadiens-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.pt-margin>` and `<article.space-y-gutter>` with `cubic-bezier(.32,0,.67,0)` and `layoutId` active indicators.

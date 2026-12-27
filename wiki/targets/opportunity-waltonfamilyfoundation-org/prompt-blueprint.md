@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: opportunity-waltonfamilyfoundation-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "opportunity-waltonfamilyfoundation-org"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Access to Opportunity: Gallup Research · Walton Family Foundation** (`https://opportunity.waltonfamilyfoundation.org/`). Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help oppor...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=6.53)
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#12110e`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -310,7 +310,7 @@ Scaffold `opportunity-waltonfamilyfoundation-org` (`Access to Opportunity: Gallu
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`opportunity-waltonfamilyfoundation-org`)**: Orchestrate `<section.lenis>` (`WHERE OPPORTUNITY TAKES ROOT`, `212.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`opportunity-waltonfamilyfoundation-org`)**: Implement `native` progression up to `39291px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`opportunity-waltonfamilyfoundation-org`)**: Implement `native` progression up to `39291px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`opportunity-waltonfamilyfoundation-org`)**: WHERE OPPORTUNITY TAKES ROOT (0%) -> Explore related content (2%) -> What does opportunity mean... (9%) -> Explore related content (15%) -> Lets go deeper... Lets go d... (20%) -> Lets go deeper... Lets go d... (27%) -> Lets go deeper... Lets go d... (33%) -> 50% of adults 50% of adults (38%).
 - **Navigation Drawer / Menu State (`opportunity-waltonfamilyfoundation-org`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`opportunity-waltonfamilyfoundation-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.lenis>` and `<section.bg-background>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.

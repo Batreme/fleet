@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-vanderhotel-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 112px`, `line-height: 134.4px`, `font-weight: 400`); rule `)h1` (`font-size: 7rem`, `line-height: 1.2`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 112px`, `line-height: 112px`, `font-weight: 400`); rule `)h2` (`font-size: 5rem`, `line-height: 1.2`, `font-weight: 400`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Sohne Buch",Arial,sans-serif`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Sohne Buch", Arial, sans-serif`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 0px`; rule `)small` (`font-size: 80%`)
 
 ---
@@ -51,9 +51,9 @@ http_status: 200
 | `--main-dark-color` | `#353230` | Canvas / Surface Token |
 | `--main-active-color` | `#353230` | Brand / Palette Token |
 | `--color-scheme-1--background-primary` | `var(--_primitives---colors--white)` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `"Sohne Buch",Arial,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `"Sohne Buch", Arial, sans-serif` | Typography / Scale Token |
 | `--color-scheme-1--text-primary` | `var(--_primitives---colors--dark)` | Typography Ink Token |
-| `--_typography---font-styles--heading` | `"Sohne Buch",Arial,sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--heading` | `"Sohne Buch", Arial, sans-serif` | Typography Ink Token |
 | `--_primitives---colors--neutral-darkest` | `black` | Canvas / Surface Token |
 | `--_primitives---colors--white` | `#f4f2f1` | Canvas / Surface Token |
 | `--color-scheme-1--text-secondary` | `var(--_primitives---colors--brown)` | Typography Ink Token |

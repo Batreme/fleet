@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-agencejacquesparis-fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-agencejacquesparis-fr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0dc` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Jacques Paris - Agence à impact positif** (`https://www.agencejacquesparis.fr/`). La créativité au service des marques qui veulent changer les choses et prendre soin de ce qui compte.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f0f0dc` canvas, `#000000` ink, `#001847` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0dc` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#001847` accents.
@@ -304,7 +304,7 @@ Scaffold `www-agencejacquesparis-fr` (`Jacques Paris - Agence à impact positif`
 - **State & Hover Choreography**: Opacity and transform transitions on `<main.ScrollEngine_viewport__JJVIB>` and `<main.PosterCanvas_canvas__BduZz>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-agencejacquesparis-fr`)**: Orchestrate `<main.ScrollEngine_viewport__JJVIB>` (`Jacques Paris - Agence à impact p...`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-agencejacquesparis-fr`)**: Implement `native` progression up to `5400px` across `3` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-agencejacquesparis-fr`)**: Implement `native` progression up to `5400px` across `3` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-agencejacquesparis-fr`)**: Hero (0%) -> Section @ 19% (19%) -> Footer / Bottom (100%).
 - **Navigation Drawer / Menu State (`www-agencejacquesparis-fr`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-agencejacquesparis-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.ScrollEngine_viewport__JJVIB>` and `<main.PosterCanvas_canvas__BduZz>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.

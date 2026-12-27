@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: thefwa-net"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `thefwa-net` (**FWA Wire — winners' newswire**)
 - **Production URL**: [https://thefwa.net/](https://thefwa.net/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4140px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffcc00`)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#ffcc00` accent)
 - **Summary**: News from FWA winners — hires, launches, talks and work in progress. One post per person per day, newest first. No algorithm, no ranking.
 - **Total Clean CSS Variables Extracted**: `13` (curated live-grounded set below)
 

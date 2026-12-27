@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: key-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "key-co"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **KEY.co · Luxury Vacation Home Rentals + Concierge Services** (`https://key.co/`). Find your perfect getaway with KEY.co. Explore curated vacation homes with in-home services like pre-arrival groceries and private chefs.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#020817` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#020817` accents.
@@ -69,7 +69,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-geist-sans` | `"GeistSans","GeistSans Fallback"` | Typography / Scale Token |
+| `--font-geist-sans` | `"GeistSans", "GeistSans Fallback"` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-100` | `oklch(93.6% .032 17.717)` | Brand / Palette Token |
 | `--color-red-200` | `oklch(88.5% .062 18.334)` | Brand / Palette Token |
@@ -109,6 +109,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
+- **Selector `.react-modal-sheet-container.card-in-focus`**: `transition: transform .2s ease-in-out` extracted from `key-co` stylesheet.
 - **Selector `.P1ekSe-ZMv3u`**: `transition: height .2s linear` extracted from `key-co` stylesheet.
 - **Selector `.nsm7Bb-HzV7m-LgbsSe`**: `transition: background-color .218s,border-color .218s` extracted from `key-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<nav.max-w-max>` and `<article.wf-proximanova-n5-active>`.
@@ -214,7 +215,7 @@ Declare and consume these exact custom properties extracted from `key-co` in you
 
 :root {
   /* KEY.co · Luxury Vacation Home Rentals + Concierge Services (key-co) — Live-Grounded CSS Variables */
-  --font-geist-sans: "GeistSans","GeistSans Fallback"; /* Typography / Scale Token (key-co) */
+  --font-geist-sans: "GeistSans", "GeistSans Fallback"; /* Typography / Scale Token (key-co) */
   --color-red-50: oklch(97.1% .013 17.38); /* Brand / Palette Token (key-co) */
   --color-red-100: oklch(93.6% .032 17.717); /* Brand / Palette Token (key-co) */
   --color-red-200: oklch(88.5% .062 18.334); /* Brand / Palette Token (key-co) */
@@ -293,13 +294,14 @@ Scaffold `key-co` (`KEY.co · Luxury Vacation Home Rentals + Concierge Services`
 - `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
 - `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
+- **Selector `.react-modal-sheet-container.card-in-focus`**: `transition: transform .2s ease-in-out` extracted from `key-co` stylesheet.
 - **Selector `.P1ekSe-ZMv3u`**: `transition: height .2s linear` extracted from `key-co` stylesheet.
 - **Selector `.nsm7Bb-HzV7m-LgbsSe`**: `transition: background-color .218s,border-color .218s` extracted from `key-co` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<nav.max-w-max>` and `<article.wf-proximanova-n5-active>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.navbar-section>` and `<article.wf-proximanova-n5-active>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`key-co`)**: Orchestrate `<section.navbar-section>` (`Pack your bags, we’ll do the rest`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`key-co`)**: Implement `native` progression up to `7509px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`key-co`)**: Implement `native` progression up to `7509px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`key-co`)**: Pack your bags, we’ll do th... (0%) -> Homes that inspire (13%) -> A portfolio that's small on... (26%) -> A team who obsesses over ev... (39%) -> As seen in (64%) -> Stop the endless scrolling (77%) -> Our trusted partners (90%) -> MONTANA (100%).
 - **Navigation Drawer / Menu State (`key-co`)**: Replicate interactive menu toggle (`HOME COLLECTIONS`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`key-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.navbar-section>` and `<article.wf-proximanova-n5-active>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.

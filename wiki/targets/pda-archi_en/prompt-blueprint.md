@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: pda-archi_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "pda-archi_en"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eceae5` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Architecture firm in Paris: renovation, refurbishment — PDA** (`https://pda.archi/en`). PDA, Partners & Dalous Architecture, transforms office, hospitality and residential buildings in Paris: renovation, refurbishment, vertic...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#eceae5` canvas, `#000000` ink, `#161616` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eceae5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#161616` accents.
@@ -101,7 +101,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eceae5` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 60px`, `font-weight: 600`); rule `h2` (`font-size: var(--text-24)`, `line-height: var(--spacing-full)`, `font-weight: var(--font-we...`).
-- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 16.5px`, `font-weight: 500`); CSS variables `--font-body: "SequelSans",sans-serif`; rule `)body` (`font-size: var(--text-15)`, `line-height: 110%`, `font-weight: var(--font-we...`).
+- **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 16.5px`, `font-weight: 500`); CSS variables `--font-body: "SequelSans", sans-serif`; rule `)body` (`font-size: var(--text-15)`, `line-height: 110%`, `font-weight: var(--font-we...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 16.5px`, `font-weight: 500`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: 1.33333`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -265,7 +265,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 60px`, `line-height: 60px`, `font-weight: 600`); rule `h2` (`font-size: var(--text-24)`, `line-height: var(--spacing-full)`, `font-weight: var(--font-we...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 15px`, `line-height: 16.5px`, `font-weight: 500`); CSS variables `--font-body: "SequelSans",sans-serif`; rule `)body` (`font-size: var(--text-15)`, `line-height: 110%`, `font-weight: var(--font-we...`)
+- **Body Copy Rule**: live computed `body` (`font-size: 15px`, `line-height: 16.5px`, `font-weight: 500`); CSS variables `--font-body: "SequelSans", sans-serif`; rule `)body` (`font-size: var(--text-15)`, `line-height: 110%`, `font-weight: var(--font-we...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 16.5px`, `font-weight: 500`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: 1.33333`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -308,7 +308,7 @@ Scaffold `pda-archi_en` (`Architecture firm in Paris: renovation, refurbishment 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`pda-archi_en`)**: Orchestrate `<section.h-screen-mobile>` (`PDA, Partners & Dalous Architectu...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`pda-archi_en`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`pda-archi_en`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`pda-archi_en`)**: Hero (0%) -> PDA, Partners & Dalous Arch... (8%) -> PDA, Partners & Dalous Arch... (17%) -> Refurbishment, transformati... (25%) -> 49 Champs-Élysées (33%) -> 68 Faubourg Saint-Honoré (42%) -> 118 Champs-Élysées (50%) -> Virtuose (58%).
 - **Navigation Drawer / Menu State (`pda-archi_en`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`pda-archi_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.h-screen-mobile>` and `<section.grid-w>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-barebonescollective-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-barebonescollective-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Bare Bones Collective** (`https://www.barebonescollective.com/`). We are a creative agency that believes great brands are built through audacious work
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -298,7 +298,7 @@ Scaffold `www-barebonescollective-com` (`Bare Bones Collective`) with these exac
 - **Runtime Interaction Engine**: Integrates Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-barebonescollective-com`)**: Orchestrate `<section.menu_element>` (`BARE`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.165,.84,.44,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-barebonescollective-com`)**: Implement `native` progression up to `11710px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-barebonescollective-com`)**: Implement `native` progression up to `11710px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-barebonescollective-com`)**: BARE (0%) -> CREATIVE AGENCY THAT BELIEV... (9%) -> WE BELIEVE IN BIG BRAND THI... (25%) -> WE SOLVE COMMUNICATION PROB... (39%) -> #work (55%) -> AWARDS (71%) -> LET'S COLLABORATE (86%) -> LET'S COLLABORATE (90%).
 - **Hover & State Micro-Physics (`www-barebonescollective-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.menu_element>` and `<section.logo_element>` with `cubic-bezier(.165,.84,.44,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-barebonescollective-com`)**: Scaffold internal routes `/work` (listing, direct), `/work/jaggu-dada-mode` (detail, direct), `/people` (about, direct) sharing the global header/footer shell and design tokens.

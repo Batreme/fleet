@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-glowingcheetah-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Ojuju`
 - **Body Font Stack**: `Circular Std`
 - **Monospace / Technical Font Stack**: `SF Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 153px`, `line-height: 137.7px`, `font-weight: 800`, `letter-spacing: 3.06px`); CSS variables `--font-display: "Thanks",Impact,"Arial Narrow",sans-serif`, `--text-display: clamp(56px,6.5vw,96px)`, `--text-h1: 56px`
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 153px`, `line-height: 137.7px`, `font-weight: 800`, `letter-spacing: 3.06px`); CSS variables `--font-display: "Thanks", Impact, "Arial Narrow", sans-serif`, `--text-display: clamp(56px,6.5vw,96px)`, `--text-h1: 56px`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 136.8px`, `line-height: 123.12px`, `font-weight: 800`, `letter-spacing: 1.368px`); CSS variables `--text-h2: 40px`
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-body: var(--fg-2)`, `--font-body: "Circular Std",system-ui,sans-serif`, `--leading-body: 1.5`; rule `body` (`font-size: var(--text-body)`, `line-height: var(--leading-body)`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-mono: "SF Mono",Menlo,Consolas,monospace`, `--text-small: 14px`, `--text-caption: 12px`
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-body: var(--fg-2)`, `--font-body: "Circular Std", system-ui, sans-serif`, `--leading-body: 1.5`; rule `body` (`font-size: var(--text-body)`, `line-height: var(--leading-body)`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-mono: "SF Mono", Menlo, Consolas, monospace`, `--text-small: 14px`, `--text-caption: 12px`
 
 ---
 
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#131313` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#262626` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#262626` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffff00` | `.gc-menu__links a:active .gc-me... { color: yellow }` (`#ffff00`) |
 | **Secondary / Muted Copy** | `#fffdb8` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#2f2f2f` | `var(--line-1)` in `:root` (`rgba(255,255,255,.12)`) |

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-feelreformed-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4968px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#1990c6` accent)
 - **Summary**: Reformed: Arabica coffee and ceremonial matcha, enriched with functionality: collagen or creatine, adaptogens and twenty-one vitamins.
-- **Total Clean CSS Variables Extracted**: `1258` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `1259` (curated live-grounded set below)
 
 ---
 

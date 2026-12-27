@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: loopsii-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "loopsii-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#5
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Loopsii: the all-in-one app for freelancers** (`https://loopsii.com/`). Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation. 14-day f...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f0f0f0` / `#547354`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f0f0f0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#547354` accents.
@@ -300,7 +300,7 @@ Scaffold `loopsii-com` (`Loopsii: the all-in-one app for freelancers`) with thes
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`loopsii-com`)**: Orchestrate `<section.intro>` (`Loopsii, the all-in-one app for f...`, `55.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.84,0,.16,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`loopsii-com`)**: Implement `native` progression up to `23868px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`loopsii-com`)**: Implement `native` progression up to `23868px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`loopsii-com`)**: The all-in-one app for free... (0%) -> Loopsii helps freelance des... (4%) -> Section @ 15% (15%) -> Your workflow shouldn’t cos... (26%) -> Everything around your work... (37%) -> Know where your money stands (48%) -> Dictation (59%) -> Pre-meeting briefs (63%).
 - **Hover & State Micro-Physics (`loopsii-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.intro>` and `<section.distraction>` with `cubic-bezier(.84,0,.16,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`loopsii-com`)**: Scaffold internal routes `/connect` (other, direct) sharing the global header/footer shell and design tokens.

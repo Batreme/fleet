@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: ieqtechnology-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Cabin`
 - **Body Font Stack**: `Geist`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin","Geist",ui-sans-serif,system-ui,sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 108px`, `line-height: 99.36px`, `font-weight: 600`, `letter-spacing: -3.24px`); CSS variables `--font-display: "Cabin", "Geist", ui-sans-serif, system-ui, sans-serif`; rule `).h1` (`font-size: clamp(50px,7.6vw,108px)`, `line-height: .92`, `letter-spacing: -.03em`, `font-weight: 600`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 68px`, `line-height: 69.36px`, `font-weight: 600`, `letter-spacing: -2.38px`); rule `).h2` (`font-size: clamp(34px,4.6vw,60px)`, `letter-spacing: -.035em`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 15px`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`; rule `).mono` (`font-size: 11.5px`, `letter-spacing: .08em`)
 
 ---
 
@@ -51,9 +51,9 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif` | Typography / Scale Token |
-| `--font-display` | `"Cabin","Geist",ui-sans-serif,system-ui,sans-serif` | Typography / Scale Token |
-| `--font-mono` | `"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace` | Typography / Scale Token |
+| `--font-sans` | `"Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif` | Typography / Scale Token |
+| `--font-display` | `"Cabin", "Geist", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `"Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace` | Typography / Scale Token |
 | `--r-sm` | `6px` | Dimension / Scale Token |
 | `--r-lg` | `16px` | Dimension / Scale Token |
 | `--ease` | `cubic-bezier(.2,.7,.1,1)` | Motion / Easing Token |

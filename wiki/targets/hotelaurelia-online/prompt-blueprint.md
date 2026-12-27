@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: hotelaurelia-online"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "hotelaurelia-online"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f8f5f2` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Villa Aurelia — Butik Lüks Otel & Rezervasyon** (`https://hotelaurelia.online/`). Villa Aurelia; sakin, sinematik bir kaçamak olarak tasarlanmış butik lüks otel. Odalar, gastronomi, deneyimler, düğünler ve doğrudan reze...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f8f5f2` canvas, `#252e37` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#252e37` primary typography and `#000000` accents.
@@ -295,7 +295,7 @@ Scaffold `hotelaurelia-online` (`Villa Aurelia — Butik Lüks Otel & Rezervasyo
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`hotelaurelia-online`)**: Orchestrate `<section.rune-revealed>` (`La dolce vita`, `187.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`hotelaurelia-online`)**: Implement `native` progression up to `10077px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`hotelaurelia-online`)**: Implement `native` progression up to `10077px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`hotelaurelia-online`)**: La dolce vita (0%) -> Özenle işlenmiş, titizlikle... (9%) -> Dinlenmek ve huzur bulmak i... (19%) -> Section @ 56% (56%) -> Zamansız bir zarafetle “Eve... (65%) -> #book (83%) -> Footer (93%) -> Footer (100%).
 - **Hover & State Micro-Physics (`hotelaurelia-online`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.rune-revealed>` and `<section.rune-reveal-up>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
 

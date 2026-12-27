@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-lingers-it_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-lingers-it_en"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f7f7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Lingers – your hotel in Girlan** (`https://www.lingers.it/en`). Lingers is more than a hotel in Girlan. It’s your hideaway that makes you want to stay a little longer. And we can’t wait to welcome you.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f7f7` canvas, `#222222` ink, `#777162` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f7f7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#777162` accents.
@@ -308,7 +308,7 @@ Scaffold `www-lingers-it_en` (`Lingers – your hotel in Girlan`) with these exa
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-lingers-it_en`)**: Orchestrate `<section.DNA-module>` (`LINGER A LITTLE LONGER. IN OUR CH...`, `177.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-lingers-it_en`)**: Implement `native` progression up to `13480px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-lingers-it_en`)**: Implement `native` progression up to `13480px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-lingers-it_en`)**: Hero (0%) -> LINGER A LITTLE LONGER. IN... (7%) -> c121 (14%) -> Culinary concept: morning &... (20%) -> Get active at our hotel in... (27%) -> Wellness at our hotel in Gi... (50%) -> c124 (57%) -> Footer (100%).
 - **Hover & State Micro-Physics (`www-lingers-it_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.DNA-module>` and `<section.DNA-module:nth(2)>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-lingers-it_en`)**: Scaffold internal routes `/en/lingers/picture-gallery` (detail, direct), `/en/stay/offers` (detail, direct), `/en/lingers` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-deathtorobots-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-deathtorobots-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#18181c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Death to Robots** (`https://www.deathtorobots.com/`). Death To Robots is a multi disciplinary creative agency working with brands to bring their stories to life.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#18181c` canvas, `#facfd7` ink, `#c99a99` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#18181c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#facfd7` primary typography and `#c99a99` accents.
@@ -169,13 +169,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#18181c` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.framer-cZUYc> — `www-deathtorobots-com`)**:
-   - Landmark `<header class="framer-cZUYc">` (`1440px`) hosting `Death to Robots` navigation (`View project · Privacy Policy`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-03-10T08:58:02.741Z"`, `data-framer-page-optimized-at="2026-03-11T12:56:48.479Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-cZUYc .framer-1deuimi { flex:1 0 0;gap:32px;width:100%;height:1px;position:relative }`.
+   - Landmark `<header class="framer-cZUYc">` (`1440px`) hosting `Death to Robots` navigation (`View project · Privacy Policy`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-03-10T08:58:02.741Z"`, `data-framer-page-optimized-at="2026-03-11T12:56:48.479Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-cZUYc .framer-1hj65ob-con... { z-index:2;flex:none;width:100%;height:auto;position:fixed;top:0;left:0 }`.
 2. **Hero Stage & Focal Lead (<section.framer-40HKB> — `CREATIVITY WITH THE HUMAN TOUCH`)**:
    - Landmark `<section class="framer-40HKB">` presenting display lead `CREATIVITY WITH THE HUMAN TOUCH` and copy excerpt *"Said the human to the robot. And the robot was sad. For it knew t"* over `#18181c` canvas and `#facfd7` ink.
 3. **Primary Showcase & Content Grid (<section.framer-MvPmZ> — `Said the human to the robot. And t`)**:
-   - Landmark `<section class="framer-MvPmZ">` rendering section `Said the human to the robot. And the robot was s` with copy *"We are seasoned individuals. Marketing aficionados driven by our "*, asset references (`C3gIWFd95Sm9nRAlHsGFIAHc.png`, `9ElfLHgpoirQvFUBxVdBZSXBbY.png`, `fonts.gstatic.com`, `HTrr0DiK3qhGifYLRssrIX1mUY.mp4`), and grid rule `.framer-cZUYc .framer-1k7u9w6 { place-content:flex-start flex-end;align-items:flex-start }`.
+   - Landmark `<section class="framer-MvPmZ">` rendering section `Said the human to the robot. And the robot was s` with copy *"We are seasoned individuals. Marketing aficionados driven by our "*, asset references (`C3gIWFd95Sm9nRAlHsGFIAHc.png`, `9ElfLHgpoirQvFUBxVdBZSXBbY.png`, `fonts.gstatic.com`, `HTrr0DiK3qhGifYLRssrIX1mUY.mp4`), and grid rule `.framer-cZUYc .framer-vz4lbp-cont... { opacity:.9;z-index:0;flex:none;position:absolute;inset:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-JsaAU> — `We are seasoned individuals. Marke`)**:
-   - Landmark `<section class="framer-JsaAU">` framing `We are seasoned individuals. Marketing aficionad` and `Each cohort operates under the direction of a se` (*"Each cohort operates under the direction of a senior partner. Our"*) with `#000000` surface cards, `#c99a99` accents, and `.framer-cZUYc .framer-1v97he4 { padding:148px 120px 160px 80px }`.
+   - Landmark `<section class="framer-JsaAU">` framing `We are seasoned individuals. Marketing aficionad` and `Each cohort operates under the direction of a se` (*"Each cohort operates under the direction of a senior partner. Our"*) with `#000000` surface cards, `#c99a99` accents, and `.framer-cZUYc .framer-lybuso-cont... { flex:none;width:100%;height:160px;position:relative }`.
 5. **Colophon & Global Directory Footer (<footer.framer-owpXO> — `https://www.deathtorobots.com/`)**:
    - Landmark `<footer class="framer-owpXO">` anchoring `Death to Robots` footer links (`View project · Privacy Policy`), copy *"Relationship + Insight + Creativity = Results with Purpose"*, and `#ffd4e7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -264,16 +264,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-deathtorobots-com` (`Death to Robots`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.framer-cZUYc> — `www-deathtorobots-com`)**:
-   - DOM & Selectors: Landmark `<header class="framer-cZUYc">` (`1440px`) hosting `Death to Robots` navigation (`View project · Privacy Policy`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-03-10T08:58:02.741Z"`, `data-framer-page-optimized-at="2026-03-11T12:56:48.479Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-cZUYc .framer-1deuimi { flex:1 0 0;gap:32px;width:100%;height:1px;position:relative }`.
+   - DOM & Selectors: Landmark `<header class="framer-cZUYc">` (`1440px`) hosting `Death to Robots` navigation (`View project · Privacy Policy`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-03-10T08:58:02.741Z"`, `data-framer-page-optimized-at="2026-03-11T12:56:48.479Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-cZUYc .framer-1hj65ob-con... { z-index:2;flex:none;width:100%;height:auto;position:fixed;top:0;left:0 }`.
    - Responsive Contract: Header **Brand Header & Navigation Bar (<header.framer-cZUYc> — www-deathtorobots-com)** (`www-deathtorobots-com`) adapts across `@media (max-width:1439px) and (min-width:810px)`, `@media (max-width:809px) and (min-width:0)`, `@media (max-width:1199px) and (min-width:810px)`, `@media (min-width:810px) and (max-width:1439.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `View project · Privacy Policy`.
 2. **Hero Stage & Focal Lead (<section.framer-40HKB> — `CREATIVITY WITH THE HUMAN TOUCH`)**:
    - DOM & Selectors: Landmark `<section class="framer-40HKB">` presenting display lead `CREATIVITY WITH THE HUMAN TOUCH` and copy excerpt *"Said the human to the robot. And the robot was sad. For it knew t"* over `#18181c` canvas and `#facfd7` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#18181c` background with `#facfd7` headline `CREATIVITY WITH THE HUMAN TOUCH`.
 3. **Primary Showcase & Content Grid (<section.framer-MvPmZ> — `Said the human to the robot. And t`)**:
-   - DOM & Selectors: Landmark `<section class="framer-MvPmZ">` rendering section `Said the human to the robot. And the robot was s` with copy *"We are seasoned individuals. Marketing aficionados driven by our "*, asset references (`C3gIWFd95Sm9nRAlHsGFIAHc.png`, `9ElfLHgpoirQvFUBxVdBZSXBbY.png`, `fonts.gstatic.com`, `HTrr0DiK3qhGifYLRssrIX1mUY.mp4`), and grid rule `.framer-cZUYc .framer-1k7u9w6 { place-content:flex-start flex-end;align-items:flex-start }`.
+   - DOM & Selectors: Landmark `<section class="framer-MvPmZ">` rendering section `Said the human to the robot. And the robot was s` with copy *"We are seasoned individuals. Marketing aficionados driven by our "*, asset references (`C3gIWFd95Sm9nRAlHsGFIAHc.png`, `9ElfLHgpoirQvFUBxVdBZSXBbY.png`, `fonts.gstatic.com`, `HTrr0DiK3qhGifYLRssrIX1mUY.mp4`), and grid rule `.framer-cZUYc .framer-vz4lbp-cont... { opacity:.9;z-index:0;flex:none;position:absolute;inset:0 }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-MvPmZ> — Said the human to the robot. And t)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `120px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-JsaAU> — `We are seasoned individuals. Marke`)**:
-   - DOM & Selectors: Landmark `<section class="framer-JsaAU">` framing `We are seasoned individuals. Marketing aficionad` and `Each cohort operates under the direction of a se` (*"Each cohort operates under the direction of a senior partner. Our"*) with `#000000` surface cards, `#c99a99` accents, and `.framer-cZUYc .framer-1v97he4 { padding:148px 120px 160px 80px }`.
+   - DOM & Selectors: Landmark `<section class="framer-JsaAU">` framing `We are seasoned individuals. Marketing aficionad` and `Each cohort operates under the direction of a se` (*"Each cohort operates under the direction of a senior partner. Our"*) with `#000000` surface cards, `#c99a99` accents, and `.framer-cZUYc .framer-lybuso-cont... { flex:none;width:100%;height:160px;position:relative }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-JsaAU> — We are seasoned individuals. Marke)** uses `50%` radii, `#c99a99` highlights, and assets (C3gIWFd95Sm9nRAlHsGFIAHc.png, 9ElfLHgpoirQvFUBxVdBZSXBbY.png, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.framer-owpXO> — `https://www.deathtorobots.com/`)**:
    - DOM & Selectors: Landmark `<footer class="framer-owpXO">` anchoring `Death to Robots` footer links (`View project · Privacy Policy`), copy *"Relationship + Insight + Creativity = Results with Purpose"*, and `#ffd4e7` structural dividers.
@@ -288,11 +288,11 @@ Scaffold `www-deathtorobots-com` (`Death to Robots`) with these exact structural
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`www-deathtorobots-com`)**:
+- `.framer-cZUYc .framer-1hj65ob-con... { z-index:2;flex:none;width:100%;height:auto;position:fixed;top:0;left:0 }`
+- `.framer-cZUYc .framer-vz4lbp-cont... { opacity:.9;z-index:0;flex:none;position:absolute;inset:0 }`
+- `.framer-cZUYc .framer-lybuso-cont... { flex:none;width:100%;height:160px;position:relative }`
 - `.framer-cZUYc .framer-1deuimi { flex:1 0 0;gap:32px;width:100%;height:1px;position:relative }`
 - `.framer-cZUYc .framer-1k7u9w6 { place-content:flex-start flex-end;align-items:flex-start }`
-- `.framer-cZUYc .framer-1v97he4 { padding:148px 120px 160px 80px }`
-- `.framer-cZUYc .framer-1jptrpf { height:var(--framer-aspect-ratio-supported,109px) }`
-- `.framer-cZUYc .framer-grhfnz { order:1;height:80vh;padding:40px 16px }`
 - **Per-Selector Transition Rules**:
 - **Selector `<header.framer-cZUYc>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-deathtorobots-com`.
 - **Selector `<section.framer-40HKB>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-deathtorobots-com`.
@@ -300,7 +300,7 @@ Scaffold `www-deathtorobots-com` (`Death to Robots`) with these exact structural
 - **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-deathtorobots-com`)**: Orchestrate `<section.framer-40HKB>` (`CREATIVITY WITH THE HUMAN TOUCH`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-deathtorobots-com`)**: Implement `native` progression up to `8825px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-deathtorobots-com`)**: Implement `native` progression up to `8825px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-deathtorobots-com`)**: CREATIVITY WITH THE HUMAN T... (0%) -> Section @ 11% (11%) -> Section @ 32% (32%) -> Section @ 43% (43%) -> Imitation is the sincerest... (64%) -> Section @ 75% (75%) -> Footer / Bottom (97%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`www-deathtorobots-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-40HKB>` and `<section.framer-MvPmZ>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 

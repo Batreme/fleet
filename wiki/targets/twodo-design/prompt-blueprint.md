@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: twodo-design"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "twodo-design"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Two-Do** (`https://twodo.design`). Two-Do case study: a voice-first, shared to-do app for couples, where an AI agent does the legwork and nothing happens until you both agree.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#ffffff` ink, `#b8842a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#b8842a` accents.
@@ -322,7 +322,7 @@ Scaffold `twodo-design` (`Two-Do`) with these exact structural regions, extracte
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.idea>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`twodo-design`)**: Orchestrate `<section.hero>` (`The to-do list built for two.`, `105.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`twodo-design`)**: Implement `wheel` progression up to `10990px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`twodo-design`)**: Implement `wheel` progression up to `10990px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`twodo-design`)**: The to-do list built for two. (0%) -> Motion means busy. Stillnes... (16%) -> Say it out loud. (23%) -> Busy, or your call. (31%) -> Nothing's booked until you... (38%) -> One of you marks it done. (46%) -> Projects, not piles. (53%) -> Same list, from the other s... (60%).
 - **Hover & State Micro-Physics (`twodo-design`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.idea>` with `cubic-bezier(.2,.7,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`twodo-design`)**: Scaffold internal routes `/app` (other, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: morphowater-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "morphowater-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MORPHO · Natural Spring Water from Costa Rica** (`https://morphowater.com`). Discover MORPHO natural spring water from Costa Rica. Explore our source, still water in 12 oz aluminum cans, and our upcoming sparkling...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#101820` canvas, `#ffffff` ink, `#d0edff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#101820` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#d0edff` accents.
@@ -299,7 +299,7 @@ Scaffold `morphowater-com` (`MORPHO · Natural Spring Water from Costa Rica`) wi
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.flow-journey>` and `<section.territory-journey>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`morphowater-com`)**: Orchestrate `<section.flow-journey>` (`A world within.`, `97.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`morphowater-com`)**: Implement `native` progression up to `24479px` across `2` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`morphowater-com`)**: Implement `native` progression up to `24479px` across `2` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`morphowater-com`)**: A world within. (0%) -> A world within. (4%).
 - **Hover & State Micro-Physics (`morphowater-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.flow-journey>` and `<section.territory-journey>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 

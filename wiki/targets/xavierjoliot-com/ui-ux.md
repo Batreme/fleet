@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: xavierjoliot-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
 - **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#1c1730` / `#ffd23f`)
 - **Summary**: Xavier Joliot, développeur créatif à Béziers : branding, UI/UX, stratégie, développement full-stack et mise en production. Disponible imm...
-- **Total Clean CSS Variables Extracted**: `37` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `38` (curated live-grounded set below)
 
 ---
 

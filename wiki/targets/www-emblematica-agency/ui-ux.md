@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-emblematica-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -53,8 +53,8 @@ http_status: 200
 | `--paper` | `#dadada` | Canvas / Surface Token |
 | `--white` | `#fbfbfb` | Canvas / Surface Token |
 | `--acid` | `#d5ff69` | Color / Atmospheric Token |
-| `--t-headline-font` | `'InterTight',Arial,sans-serif` | Typography / Scale Token |
-| `--t-text-font` | `'InterTight',Arial,sans-serif` | Typography Ink Token |
+| `--t-headline-font` | `'InterTight', Arial, sans-serif` | Typography / Scale Token |
+| `--t-text-font` | `'InterTight', Arial, sans-serif` | Typography Ink Token |
 | `--menu-edge-gap` | `calc(12 * var(--u))` | Layout / Spatial Grid Token |
 | `--menu-anchor-left` | `calc(50vw - (45 * var(--u)))` | Dimension / Scale Token |
 | `--menu-anchor-top` | `var(--menu-edge-gap)` | Design System Custom Token |

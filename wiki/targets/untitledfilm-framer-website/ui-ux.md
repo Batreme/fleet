@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: untitledfilm-framer-website"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -71,12 +71,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.framer-yk3ex1> — `untitledfilm-framer-website`)**:
-   - Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
+   - Landmark `<nav class="framer-yk3ex1">` (`1440x59px`) hosting `“Untitled.”` navigation (`“Untitled.” · [view work]`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-10-13T12:53:01.993Z"`, `data-framer-page-optimized-at="2026-10-13T21:55:53.659Z"`), and stylesheet rule `.framer-M7AN0 .framer-1r68l3m-con... { mix-blend-mode:difference;flex:none;width:auto;height:auto;position:rela... }`.
 2. **Hero Stage & Focal Lead (<section.framer-1czbuyf> — `Golden Static`)**:
    - Landmark `<section class="framer-1czbuyf">` presenting display lead `Golden Static` and copy excerpt *"New York, Brooklyn"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.framer-qdz5y> — `Aurelia Studios`)**:
-   - Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
+   - Landmark `<section class="framer-qdz5y framer-qt7BG">` rendering section `Aurelia Studios` with copy *"California, Big Sur"*, asset references (`fvHWptZ6qmlvCKfCMpUD3xRGR0.png`, `e3TdWqBmA0UQeUI4Q2TUBUkHWw.png`, `fonts.gstatic.com`, `rolldown-runtime.Dh6celcD.mjs`), and grid rule `.framer-M7AN0 .framer-11zwq2c { margin:0;background:0 0;flex-grow:1;width:0;height:0;margin-bottom:0;pos... }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-qt7BG> — `Ultraviolet Bloom`)**:
-   - Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `body { --framer-will-change-filter-override:none }`.
+   - Landmark `<section class="framer-qdz5y framer-qt7BG">` framing `Ultraviolet Bloom` and `Lumora Lab` (*"hello@untitled.com"*) with `#141414` surface cards, `#0099ff` accents, and `.framer-1BfjK .framer-371gbu { white-space:pre;flex:none;width:auto;height:auto;position:relative }`.
 5. **Colophon & Global Directory Footer (<footer.framer-yk3ex1> — `https://untitledfilm.framer.website/`)**:
    - Landmark `<footer class="framer-yk3ex1">` anchoring `“Untitled.”` footer links (`“Untitled.” · [view work]`), copy *"®2026 All Rights Reserved · “Untitled.”"*, and `#383838` structural dividers.

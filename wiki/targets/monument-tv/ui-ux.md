@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: monument-tv"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,12 +36,12 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#760000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#eee3d1` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#3b758b` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#020202` | `html body .root .wrapper .foote... { background-color: #020202 }` |
 | **Interactive Accent / Highlight** | `#ffffff` | `.wp-block-button__link { color: #ffffff }` |
 | **Secondary / Muted Copy** | `#f85e34` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#90322e` | calibrated hairline divider step between `#760000` and `#eee3d1` |
-| **Variable Token (`--black`)** | `#020202` | `var(--black)` in `:root` |
 | **Variable Token (`--thunderbird`)** | `#ce1f1a` | `var(--thunderbird)` in `:root` |
+| **Variable Token (`--ming`)** | `#3b758b` | `var(--ming)` in `:root` |
 | **Variable Token (`--tan-hide`)** | `#f8a351` | `var(--tan-hide)` in `:root` |
 | **Variable Token (`--piper`)** | `#bd6623` | `var(--piper)` in `:root` |
 
@@ -77,6 +77,6 @@ http_status: 200
 3. **Primary Showcase & Content Grid (<article.hero__content__texts> — `Ready for monumental tv?`)**:
    - Landmark `<article class="hero__content__texts">` rendering section `Ready for monumental tv?` with copy *"From script to screen, we believe storytelling isn’t just an art—"*, asset references (`essential.css`, `xmlrpc.php`, `IMG_0216-scaled-e1778796461264-14...`, `Monument-Sizzle_15s-Loop-2.mp4`), and grid rule `.enable { pointer-events:all }`.
 4. **Interactive Detail & Feature Matrix (<section.clients> — `Monument is where great stories me`)**:
-   - Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#3b758b` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
+   - Landmark `<section class="clients sticky-root">` framing `Monument is where great stories meet great storyt...` and `Major stories well-told.` (*"Utah isn’t just where we live — it’s how we think. Its contrast, "*) with `#020202` surface cards, `#ffffff` accents, and `.play-cursor__ic { height:.84375rem;width:.84375rem }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://monument.tv/`)**:
    - Landmark `<footer class="footer sticky-root">` anchoring `Homepage - Monument` footer links (`Work · About · Team · Casting · Press`), copy *"1 Marty Patch President"*, and `#90322e` structural dividers.

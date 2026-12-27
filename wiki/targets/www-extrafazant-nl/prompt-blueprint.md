@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-extrafazant-nl"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-extrafazant-nl"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Extrafazant · Social Content, Video's & Animatie** (`https://www.extrafazant.nl/`). Creatives die je merk in beweging brengen. Animatie, film en social content die blijft hangen. Snel schakelen, meedenken, geen lang burea...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#000000` ink, `#0038ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0038ff` accents.
@@ -302,7 +302,7 @@ Scaffold `www-extrafazant-nl` (`Extrafazant · Social Content, Video's & Animati
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-extrafazant-nl`)**: Orchestrate `<section.section_intro>` (`BRENGT JE MERK IN BEWEGING`, `144.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.509,.188,.041,.989)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-extrafazant-nl`)**: Implement `native` progression up to `9447px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-extrafazant-nl`)**: Implement `native` progression up to `9447px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-extrafazant-nl`)**: BRENGT JE MERK IN BEWEGING (0%) -> DE CREATIVES VAN EXTRAFAZANT (10%) -> RECENT WERK (30%) -> WILLEM II (50%) -> VIDEO (60%) -> Section @ 80% (80%) -> OOK IETS IN ‍BEWEGING BRENGEN? (99%) -> OOK IETS IN ‍BEWEGING BRENGEN? (100%).
 - **Hover & State Micro-Physics (`www-extrafazant-nl`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section_intro>` and `<section.section_featured>` with `cubic-bezier(.509,.188,.041,.989)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-extrafazant-nl`)**: Scaffold internal routes `/werk/p-van-der-niet` (detail, direct), `/contact` (about, direct), `/werk/odido` (detail, direct) sharing the global header/footer shell and design tokens.

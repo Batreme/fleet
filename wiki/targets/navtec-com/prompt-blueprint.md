@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: navtec-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "navtec-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ebe6d8` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Moab Adventure Tours · Navtec Expeditions Since 1896** (`https://navtec.com/`). Explore Moab's canyons with expert guides. Rafting, 4x4 tours, canyoneering & hiking in Arches & Canyonlands. Family-owned since 1896. Bo...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ebe6d8` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ebe6d8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -111,7 +111,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ebe6d8` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `navtec-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `navtec-com` stylesheet.
-- **Selector `.nav-list-link`**: `transition: color .3s linear` extracted from `navtec-com` stylesheet.
+- **Selector `.header-container`**: `transition: border-radius .3s linear` extracted from `navtec-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.45,0.45,0.4,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.section>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -295,12 +295,12 @@ Scaffold `navtec-com` (`Moab Adventure Tours · Navtec Expeditions Since 1896`) 
 - **Per-Selector Transition Rules**:
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `navtec-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `navtec-com` stylesheet.
-- **Selector `.nav-list-link`**: `transition: color .3s linear` extracted from `navtec-com` stylesheet.
+- **Selector `.header-container`**: `transition: border-radius .3s linear` extracted from `navtec-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.45,0.45,0.4,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.section>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`navtec-com`)**: Orchestrate `<section.header>` (`Wild Places, Thoughtfully Explored.`, `52.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.45,0.45,0.4,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`navtec-com`)**: Implement `native` progression up to `5273px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`navtec-com`)**: Implement `native` progression up to `5273px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`navtec-com`)**: Wild Places, Thoughtfully E... (0%) -> Wild Places, Thoughtfully E... (19%) -> Every Experience Is Persona... (39%) -> Experience Is An Understate... (58%) -> Where To Begin (78%) -> What People Are Saying (97%) -> Footer (100%).
 - **Hover Micro-Interaction (`navtec-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.3s, 0.3s, 0.3s linear, linear, linear` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`navtec-com`)**: Scaffold internal routes `/expeditions/moab-full-day-canyoneering` (detail, direct), `/expeditions/westwater-canyon-rafting` (detail, direct), `/expeditions/arches-half-day-backcountry` (detail, direct) sharing the global header/footer shell and design tokens.

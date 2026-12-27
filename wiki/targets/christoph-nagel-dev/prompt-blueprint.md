@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: christoph-nagel-dev"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "christoph-nagel-dev"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Christoph Nagel · Webentwickler, Fotograf & Videograf in Dorsten** (`https://christoph-nagel.dev/`). Christoph Nagel aus Dorsten: Webentwicklung mit WordPress, HTML, CSS und JavaScript. Einblicke in eigene Projekte, Fotografie und Videogr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#ff4b3e`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff4b3e` accents.
@@ -299,7 +299,7 @@ Scaffold `christoph-nagel-dev` (`Christoph Nagel · Webentwickler, Fotograf & Vi
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`christoph-nagel-dev`)**: Orchestrate `<section.panel>` (`CHRISTOPH NAGEL Webentwickler, Fo...`, `187.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.19,1,0.22,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`christoph-nagel-dev`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`christoph-nagel-dev`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`christoph-nagel-dev`)**: CHRISTOPH NAGEL Webentwickl... (0%) -> CHRISTOPH NAGEL Webentwickl... (8%) -> CHRISTOPH NAGEL Webentwickl... (17%) -> Digitale Lösungen mit Substanz (25%) -> #webentwicklung (33%) -> Ein klarer Blick für den ri... (42%) -> Ein klarer Blick für den ri... (50%) -> Bewegung mit Konzept (58%).
 - **Hover Micro-Interaction (`christoph-nagel-dev` · `primary_cta`)**: Animate `transform` with `0.2s, 0.2s, 0.2s ease, ease, ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`christoph-nagel-dev`)**: Scaffold internal routes `/seo-schnelltest/` (other, direct) sharing the global header/footer shell and design tokens.

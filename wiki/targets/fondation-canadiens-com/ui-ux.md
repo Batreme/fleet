@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: fondation-canadiens-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -46,7 +46,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `"Poppins",sans-serif` | Typography / Scale Token |
+| `--font-sans` | `"Poppins", sans-serif` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-500` | `oklch(63.7% .237 25.331)` | Brand / Palette Token |
 | `--color-red-800` | `oklch(44.4% .177 26.899)` | Brand / Palette Token |

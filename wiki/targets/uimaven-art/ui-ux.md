@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: uimaven-art"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -57,7 +57,7 @@ http_status: 200
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--site-header-h` | `60px` | Layout / Spatial Grid Token |
-| `--font-jost` | `"Jost","Jost Fallback"` | Typography / Scale Token |
+| `--font-jost` | `"Jost", "Jost Fallback"` | Typography / Scale Token |
 | `--type-weight` | `initial` | Typography / Scale Token |
 | `--color-red-100` | `#fb3748` | Brand / Palette Token |
 | `--color-red-500` | `#fb2c36` | Brand / Palette Token |

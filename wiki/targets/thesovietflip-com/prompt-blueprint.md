@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thesovietflip-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "thesovietflip-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0f0f0c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Soviet Flip** (`https://thesovietflip.com/`). A visual historical research project about the Cold War, Israel, the USSR, and the rise of modern Palestinian identity, with archival sou...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0f0f0c` canvas, `#ffffff` ink, `#b66a5b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0f0f0c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#b66a5b` accents.
@@ -75,9 +75,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0f0f0c` canvas
 | `--red` | `#903c32` | Color / Atmospheric Token |
 | `--site-cursor` | `url(/cursors/arrow.png),auto` | Design System Custom Token |
 | `--link-cursor` | `url(/cursors/magnifier.png),pointer` | Typography Ink Token |
-| `--map-heading-font` | `"Russo One",sans-serif` | Typography Ink Token |
+| `--map-heading-font` | `"Russo One", sans-serif` | Typography Ink Token |
 | `--map-heading-weight` | `400` | Typography Ink Token |
-| `--map-body-font` | `"Jost",sans-serif` | Typography / Scale Token |
+| `--map-body-font` | `"Jost", sans-serif` | Typography / Scale Token |
 | `--drawer-side` | `1` | Design System Custom Token |
 | `--drawer-progress` | `0` | Design System Custom Token |
 | `--peek` | `0px` | Dimension / Scale Token |
@@ -99,7 +99,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0f0f0c` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 36px`, `line-height: 45px`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 20px`, `line-height: 22px`, `font-weight: 800`); rule `h2` (`font-size: 27px`, `line-height: 1.08`, `font-weight: 800`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--map-body-font: "Jost",sans-serif`; rule `p` (`line-height: 1.2`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--map-body-font: "Jost", sans-serif`; rule `p` (`line-height: 1.2`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`); rule `small` (`font-size: 12px`, `font-weight: 400`).
 
 ---
@@ -215,9 +215,9 @@ Declare and consume these exact custom properties extracted from `thesovietflip-
   --red: #903c32; /* Color / Atmospheric Token (thesovietflip-com) */
   --site-cursor: url(/cursors/arrow.png),auto; /* Design System Custom Token (thesovietflip-com) */
   --link-cursor: url(/cursors/magnifier.png),pointer; /* Typography Ink Token (thesovietflip-com) */
-  --map-heading-font: "Russo One",sans-serif; /* Typography Ink Token (thesovietflip-com) */
+  --map-heading-font: "Russo One", sans-serif; /* Typography Ink Token (thesovietflip-com) */
   --map-heading-weight: 400; /* Typography Ink Token (thesovietflip-com) */
-  --map-body-font: "Jost",sans-serif; /* Typography / Scale Token (thesovietflip-com) */
+  --map-body-font: "Jost", sans-serif; /* Typography / Scale Token (thesovietflip-com) */
   --drawer-side: 1; /* Design System Custom Token (thesovietflip-com) */
   --drawer-progress: 0; /* Design System Custom Token (thesovietflip-com) */
   --peek: 0px; /* Dimension / Scale Token (thesovietflip-com) */
@@ -254,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 36px`, `line-height: 45px`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 20px`, `line-height: 22px`, `font-weight: 800`); rule `h2` (`font-size: 27px`, `line-height: 1.08`, `font-weight: 800`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--map-body-font: "Jost",sans-serif`; rule `p` (`line-height: 1.2`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--map-body-font: "Jost", sans-serif`; rule `p` (`line-height: 1.2`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`); rule `small` (`font-size: 12px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -297,7 +297,7 @@ Scaffold `thesovietflip-com` (`The Soviet Flip`) with these exact structural reg
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.reading-view>` and `<section.reading-block>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`thesovietflip-com`)**: Orchestrate `<section.reading-view>` (`The Soviet Flip`, `36.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`thesovietflip-com`)**: Implement `wheel` progression up to `968px` across `2` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`thesovietflip-com`)**: Implement `wheel` progression up to `968px` across `2` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`thesovietflip-com`)**: Hero (0%) -> Footer / Bottom (100%).
 - **Hover Micro-Interaction (`thesovietflip-com` · `primary_cta`)**: Animate `color, borderColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`thesovietflip-com`)**: Scaffold internal routes `/hebrew/` (other, direct), `/english/` (other, direct), `/russian/` (other, direct) sharing the global header/footer shell and design tokens.

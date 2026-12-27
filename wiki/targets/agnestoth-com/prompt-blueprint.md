@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: agnestoth-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "agnestoth-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AGNESTOTH · House of Luxurious Embroidery** (`https://agnestoth.com`). Discover one-of-a-kind luxury embroidered handbags by AGNESTOTH, created in Budapest from apple leather with original artist-led designs.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -293,8 +293,8 @@ Scaffold `agnestoth-com` (`AGNESTOTH · House of Luxurious Embroidery`) with the
 - `.shopify-payment-button__button--... { visibility:hidden }`
 - `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`
 - `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`
-- `.color-scheme-1 { --color-background: var(--agnes-cream-rgb);--color-foreground: var(--agn... }`
-- `body { -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale }`
+- `.wallet-cart-button-container { margin:0 5px 5px;position:relative }`
+- `.wallet-cart-button-container:fir... { margin:8px 0 0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `agnestoth-com` stylesheet.
 - **Selector `.inline-richtext a`**: `transition: text-decoration-thickness ease .1s` extracted from `agnestoth-com` stylesheet.
@@ -303,7 +303,7 @@ Scaffold `agnestoth-com` (`AGNESTOTH · House of Luxurious Embroidery`) with the
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`agnestoth-com`)**: Orchestrate `<section.shopify-section>` (`House of Luxurious Embroidery`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`agnestoth-com`)**: Implement `native` progression up to `14638px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`agnestoth-com`)**: Implement `native` progression up to `14638px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`agnestoth-com`)**: House of Luxurious Embroidery (0%) -> House of Luxurious Embroidery (6%) -> The Poppy Collection (19%) -> A piece made only for you. (31%) -> The finest things are quiet... (43%) -> Crafted, Not Manufactured (56%) -> Beautiful by principle, not... (68%) -> Three Worlds, One Brand (74%).
 - **Navigation Drawer / Menu State (`agnestoth-com`)**: Replicate interactive menu toggle (`Currency`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`agnestoth-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.agnes-hero>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.

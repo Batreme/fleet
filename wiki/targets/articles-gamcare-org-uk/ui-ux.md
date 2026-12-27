@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: articles-gamcare-org-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Inconsolata`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--_typography---h1--h1-font-size: 5rem`, `--_typography---h1--h1-line-height: var(--font-height--small)`, `--_typography---h1--h1-font-weight: var(--font-weight--bold)`; rule `)h1` (`font-size: 2em`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 88px`, `font-weight: 700`, `letter-spacing: -1.6px`); CSS variables `--_typography---h2--h2-font-size: 3.75rem`, `--_typography---h2--h2-line-height: var(--font-height--medium)`, `--_typography---h2--h2-font-weight: var(--font-weight--bold)`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: Outfit,Arial,sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-family--body: Outfit, Arial, sans-serif`, `--_typography---body--body-font-size: 1rem`, `--_typography---body--body-line-height: var(--font-height--xlarge)`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---body--body-letter-spacing: var(--letter-spacing--default)`, `--_typography---h1--h1-letter-spacing: -.1rem`, `--_typography---h2--h2-letter-spacing: -.1125rem`; rule `)small` (`font-size: 80%`)
 
 ---
@@ -46,14 +46,14 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-family--body` | `Outfit,Arial,sans-serif` | Typography / Scale Token |
+| `--font-family--body` | `Outfit, Arial, sans-serif` | Typography / Scale Token |
 | `--_theme---text--primary` | `var(--neutral--black)` | Typography Ink Token |
 | `--_typography---body--body-font-size` | `1rem` | Typography / Scale Token |
 | `--_typography---body--body-line-height` | `var(--font-height--xlarge)` | Typography / Scale Token |
 | `--_typography---body--body-font-weight` | `var(--font-weight--normal)` | Typography / Scale Token |
 | `--_typography---body--body-letter-spacing` | `var(--letter-spacing--default)` | Typography / Scale Token |
 | `--_layout---spacing--none` | `0rem` | Layout / Spatial Grid Token |
-| `--font-family--heading` | `Outfit,Arial,sans-serif` | Typography Ink Token |
+| `--font-family--heading` | `Outfit, Arial, sans-serif` | Typography Ink Token |
 | `--_typography---h1--h1-font-size` | `5rem` | Typography / Scale Token |
 | `--_typography---h1--h1-line-height` | `var(--font-height--small)` | Typography / Scale Token |
 | `--_typography---h1--h1-font-weight` | `var(--font-weight--bold)` | Typography / Scale Token |

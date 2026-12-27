@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: white-desert-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "white-desert-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Luxury Adventures in Antarctica · White Desert** (`https://white-desert.com/`). White Desert is the world’s leading luxury Antarctic expedition company, offering once-in-a-lifetime journeys to the South Pole and Emper...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f2a44` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f2a44` accents.
@@ -313,7 +313,7 @@ Scaffold `white-desert-com` (`Luxury Adventures in Antarctica · White Desert`) 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`white-desert-com`)**: Orchestrate `<section.padding-top-large-bottom-medium>` (`ANTARCTICA`, `256.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`white-desert-com`)**: Implement `native` progression up to `20782px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`white-desert-com`)**: Implement `native` progression up to `20782px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`white-desert-com`)**: 1. Consultation (0%) -> ANTARCTICA (4%) -> 1. Consultation (17%) -> 1. Consultation (30%) -> 1. Consultation (43%) -> 1. Consultation (56%) -> 1. Consultation (68%) -> 1. Consultation (72%).
 - **Hover Micro-Interaction (`white-desert-com` · `primary_cta`)**: Animate `borderColor` with `0.3s cubic-bezier(0.5, 1, 0.89, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`white-desert-com`)**: Scaffold internal routes `/itineraries/early-emperor-penguins` (detail, direct), `/itineraries/south-pole-emperor-penguins` (detail, direct), `/itineraries/south-pole-blue-rivers` (detail, direct) sharing the global header/footer shell and design tokens.

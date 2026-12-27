@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: web-smith-de"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "web-smith-de"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Internetagentur Ostwestfalen: Websites & SEO · Web Smith** (`https://web-smith.de`). Websites, SEO und individuelle Software: Web Smith ist deine Internetagentur aus Ostwestfalen – mit kostenlosem Website-Check und Konfigu...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#3478f6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#3478f6` accents.
@@ -320,7 +320,7 @@ Scaffold `web-smith-de` (`Internetagentur Ostwestfalen: Websites & SEO · Web Sm
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.mq>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`web-smith-de`)**: Orchestrate `<section.hero>` (`WIR ENTWICKELN DIGITALE LÖSUNGEN...`, `76.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`web-smith-de`)**: Implement `native` progression up to `6955px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`web-smith-de`)**: Implement `native` progression up to `6955px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`web-smith-de`)**: WIR ENTWICKELN DIGITALE LÖS... (0%) -> Webentwicklung (14%) -> NEUESTE ARBEITEN. (28%) -> WEBSITE-AUDIT IN 60 SEKUNDEN. (42%) -> AUS DER WERKSTATT. (70%) -> WERDE TEIL VOM TEAM. (84%) -> Footer (98%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`web-smith-de`)**: Replicate interactive menu toggle (`LEISTUNGEN`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`web-smith-de` · `primary_cta`)**: Animate `backgroundColor` with `0.2s, 0.2s, 0.2s, 0.2s, 0.2s ease, ease, ease, ease, ease` (`whileHover` / `whileTap`).

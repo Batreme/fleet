@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: crun-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#337ecc` accent)
 - **Summary**: One API to access all top AI models—video, image, audio, and text. Fast integration, 30–70% cost savings, high-performance, and developer...
-- **Total Clean CSS Variables Extracted**: `878` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `879` (curated live-grounded set below)
 
 ---
 

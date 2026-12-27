@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-esrbespoke-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)
 - **Summary**: Three decades of restoring excellence and reigniting the joy of the drive.
-- **Total Clean CSS Variables Extracted**: `8` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `7` (curated live-grounded set below)
 
 ---
 
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`); rule `)h1` (`font-size: 2.375rem`, `line-height: 1.1`, `letter-spacing: -.01em`, `font-weight: 500`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`); rule `)h2` (`font-size: 1.375rem`, `line-height: 1.3`, `font-weight: 500`)
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`; rule `)body` (`line-height: inherit`)
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); rule `)body` (`line-height: inherit`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`); rule `)small` (`font-size: 80%`)
 
 ---
@@ -50,7 +50,6 @@ http_status: 200
 | `--background-rgb` | `255,255,255` | Canvas / Surface Token |
 | `--border-rgb` | `0,0,0` | Elevation / Border Token |
 | `--scrollbarWidth` | `0px` | Layout / Spatial Grid Token |
-| `--body-font` | `"__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif` | Typography / Scale Token |
 | `--foreground` | `#fff` | Typography Ink Token |
 | `--background` | `#ffffff` | Canvas / Surface Token |
 | `--border` | `rgba(0,0,0,0.1)` | Elevation / Border Token |
@@ -62,6 +61,7 @@ http_status: 200
 | `--www-esrbespoke-a-border` | `#e6e6e6` | Structural Border (computed-derived) |
 | `--www-esrbespoke-a-container` | `1376px` | Container Bound (computed-derived) |
 | `--www-esrbespoke-a-gap` | `16px` | Grid Gutter (computed-derived) |
+| `--www-esrbespoke-a-pad` | `32px` | Lateral Padding (computed-derived) |
 
 ---
 

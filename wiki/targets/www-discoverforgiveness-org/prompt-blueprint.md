@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-discoverforgiveness-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-discoverforgiveness-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Discover Forgiveness · Templeton World Charity Foundation** (`https://www.discoverforgiveness.org/`). Explore the transformative power of forgiveness at Discover Forgiveness. Our experts, from psychologists to spiritual leaders, offer insi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fefefb` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fefefb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -322,7 +322,7 @@ Scaffold `www-discoverforgiveness-org` (`Discover Forgiveness · Templeton World
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-discoverforgiveness-org`)**: Orchestrate `<section.section_layout134>` (`Discover Forgiveness`, `89.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.445,.05,.55,.95)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-discoverforgiveness-org`)**: Implement `native` progression up to `6243px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-discoverforgiveness-org`)**: Implement `native` progression up to `6243px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-discoverforgiveness-org`)**: Discover Forgiveness (0%) -> WHAT IS DISCOVER FORGIVENESS? (16%) -> Forgiveness Tools (32%) -> Research (48%) -> Dialogues (64%) -> Templeton World Charity Fou... (80%) -> Featured Resources for Gett... (95%) -> Hope After Hurt: The Healin... (100%).
 - **Hover Micro-Interaction (`www-discoverforgiveness-org` · `primary_cta`)**: Animate `borderColor` with `0.25s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-discoverforgiveness-org`)**: Scaffold internal routes `/resources/hope-after-hurt-the-healing-power-of-forgiveness` (detail, direct), `/resources/forgiveness-updates-interpersonal-memories-to-be-less-negative` (detail, direct) sharing the global header/footer shell and design tokens.

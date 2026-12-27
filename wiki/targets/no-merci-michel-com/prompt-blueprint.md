@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: no-merci-michel-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "no-merci-michel-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#3ea0f1` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **No Mercy Michel** (`https://no.merci-michel.com`). You thought we were nice people...Step into the arena and fight! Spoiler: you'll lose.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#3ea0f1` / `#534420`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#3ea0f1` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#534420` accents.
@@ -276,7 +276,7 @@ Scaffold `no-merci-michel-com` (`No Mercy Michel`) with these exact structural r
 - `body { display:block }`
 - `button { cursor:pointer;-webkit-appearance:none;-moz-appearance:none;appearance:n... }`
 - `.webgl-wrapper { cursor:none }`
-- `.marquee p { margin:0 7px }`
+- `.old-browser .container p { width:70vw;max-width:600px;margin:1em auto;font-size:1.2vw;font-weight:4... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.icon-star[data-v-402cbbe5]`**: `transition: transform .25s cubic-bezier(.55,0,.1,1)` extracted from `no-merci-michel-com` stylesheet.
 - **Selector `.leaderboard[data-v-b298ed6a]`**: `transition: transform .9s cubic-bezier(.55,0,.1,1)` extracted from `no-merci-michel-com` stylesheet.
@@ -285,7 +285,7 @@ Scaffold `no-merci-michel-com` (`No Mercy Michel`) with these exact structural r
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`no-merci-michel-com`)**: Orchestrate `<main.ui>` (`No Mercy Michel`, `100.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.55,0,.1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`no-merci-michel-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`no-merci-michel-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`no-merci-michel-com`)**: Hero (0%).
 - **Hover & State Micro-Physics (`no-merci-michel-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.ui>` and `<main.ui:nth(2)>` with `cubic-bezier(.55,0,.1,1)` and `layoutId` active indicators.
 

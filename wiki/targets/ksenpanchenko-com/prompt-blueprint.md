@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ksenpanchenko-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ksenpanchenko-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ksen Panchenko — UX/UI & Product Designer in Dublin · FinTech & SaaS** (`https://ksenpanchenko.com/`). Ksen (Kseniia) Panchenko, independent UX/UI & Product Designer in Dublin: websites, products and design systems for FinTech and SaaS — pl...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c63a10`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1f0ec` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c63a10` accents.
@@ -86,9 +86,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c
 | `--color-orange-500` | `#ff5c2e` | Brand / Palette Token |
 | `--color-orange-600` | `#e8461a` | Brand / Palette Token |
 | `--color-green-500` | `#4dd973` | Brand / Palette Token |
-| `--font-family-serif` | `var(--font-serif-loaded,"Instrument Serif"),Georgia,serif` | Typography / Scale Token |
-| `--font-family-sans` | `"Geist",system-ui,sans-serif` | Typography / Scale Token |
-| `--font-family-mono` | `"JetBrains Mono",ui-monospace,monospace` | Typography / Scale Token |
+| `--font-family-serif` | `var(--font-serif-loaded, "Instrument Serif"), Georgia, serif` | Typography / Scale Token |
+| `--font-family-sans` | `"Geist", system-ui, sans-serif` | Typography / Scale Token |
+| `--font-family-mono` | `"JetBrains Mono", ui-monospace, monospace` | Typography / Scale Token |
 | `--space-0` | `0px` | Layout / Spatial Grid Token |
 | `--space-4` | `4px` | Layout / Spatial Grid Token |
 | `--space-8` | `8px` | Layout / Spatial Grid Token |
@@ -106,7 +106,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f1f0ec` / `#c
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: normal`, `font-weight: 400`); CSS variables `--type-display-size: 220px`, `--type-display-line-height: 198px`, `--type-display-letter-spacing: -6.6px`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 38px`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--type-body-lead-size: 24px`, `--type-body-lead-line-height: 31.2px`, `--type-body-lead-letter-spacing: 0px`; rule `p` (`font-size: 14px`, `line-height: 20px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-family-mono: "JetBrains Mono",ui-monospace,monospace`, `--type-display-letter-spacing: -6.6px`, `--type-heading-large-letter-spacing: 0px`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-family-mono: "JetBrains Mono", ui-monospace, monospace`, `--type-display-letter-spacing: -6.6px`, `--type-heading-large-letter-spacing: 0px`.
 
 ---
 
@@ -233,9 +233,9 @@ Declare and consume these exact custom properties extracted from `ksenpanchenko-
   --color-orange-500: #ff5c2e; /* Brand / Palette Token (ksenpanchenko-com) */
   --color-orange-600: #e8461a; /* Brand / Palette Token (ksenpanchenko-com) */
   --color-green-500: #4dd973; /* Brand / Palette Token (ksenpanchenko-com) */
-  --font-family-serif: var(--font-serif-loaded,"Instrument Serif"),Georgia,serif; /* Typography / Scale Token (ksenpanchenko-com) */
-  --font-family-sans: "Geist",system-ui,sans-serif; /* Typography / Scale Token (ksenpanchenko-com) */
-  --font-family-mono: "JetBrains Mono",ui-monospace,monospace; /* Typography / Scale Token (ksenpanchenko-com) */
+  --font-family-serif: var(--font-serif-loaded, "Instrument Serif"), Georgia, serif; /* Typography / Scale Token (ksenpanchenko-com) */
+  --font-family-sans: "Geist", system-ui, sans-serif; /* Typography / Scale Token (ksenpanchenko-com) */
+  --font-family-mono: "JetBrains Mono", ui-monospace, monospace; /* Typography / Scale Token (ksenpanchenko-com) */
   --space-0: 0px; /* Layout / Spatial Grid Token (ksenpanchenko-com) */
   --space-4: 4px; /* Layout / Spatial Grid Token (ksenpanchenko-com) */
   --space-8: 8px; /* Layout / Spatial Grid Token (ksenpanchenko-com) */
@@ -274,7 +274,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: normal`, `font-weight: 400`); CSS variables `--type-display-size: 220px`, `--type-display-line-height: 198px`, `--type-display-letter-spacing: -6.6px`
 - **H2 Section Rule**: live computed `h2` (`font-size: 36px`, `line-height: 38px`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--type-body-lead-size: 24px`, `--type-body-lead-line-height: 31.2px`, `--type-body-lead-letter-spacing: 0px`; rule `p` (`font-size: 14px`, `line-height: 20px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-family-mono: "JetBrains Mono",ui-monospace,monospace`, `--type-display-letter-spacing: -6.6px`, `--type-heading-large-letter-spacing: 0px`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-family-mono: "JetBrains Mono", ui-monospace, monospace`, `--type-display-letter-spacing: -6.6px`, `--type-heading-large-letter-spacing: 0px`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ksenpanchenko-com` (`Ksen Panchenko — UX/UI & Product Designer in Dublin · FinTech & SaaS`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -316,7 +316,7 @@ Scaffold `ksenpanchenko-com` (`Ksen Panchenko — UX/UI & Product Designer in Du
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`ksenpanchenko-com`)**: Orchestrate `<section.hero>` (`Ksen Panchenko — UX/UI & Product...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`ksenpanchenko-com`)**: Implement `native` progression up to `8165px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`ksenpanchenko-com`)**: Implement `native` progression up to `8165px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`ksenpanchenko-com`)**: Ksen Panchenko — UX/UI & Pr... (0%) -> Selected work (12%) -> Selected work (23%) -> Selected work (47%) -> Philosophy (58%) -> Social & Content (82%) -> Footer (94%) -> Have a question? Drop me a... (100%).
 - **Hover & State Micro-Physics (`ksenpanchenko-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.sw>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`ksenpanchenko-com`)**: Scaffold internal routes `/work` (listing, SPA), `/work/emerald24` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

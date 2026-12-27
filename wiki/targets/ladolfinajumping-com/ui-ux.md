@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: ladolfinajumping-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -80,6 +80,6 @@ http_status: 200
 3. **Primary Showcase & Content Grid (<section.record__header> — `La Dolfina Balouna`)**:
    - Landmark `<section class="record__header">` rendering section `La Dolfina Balouna` with copy *"La Dolfina Balouna"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `alpine-script.woff`), and grid rule `html.lenis { height:auto;scroll-behavior:initial }`.
 4. **Interactive Detail & Feature Matrix (<section.record__title> — `Premium studs`)**:
-   - Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `body { user-select:none;margin:0;padding:0 }`.
+   - Landmark `<section class="record__title main">` framing `Premium studs` and `Casallco` (*"Information & details are coming soon."*) with `#f3f3f3` surface cards, `#162638` accents, and `.scroll-container { height:100vh;overflow-y:scroll }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ladolfinajumping.com/`)**:
    - Landmark `<footer class="footer bg-white">` anchoring `La Dolfina Jumping. World class ` footer links (`Breeding Cría · Saddles · Bridles · Monturas · Cabezadas`), copy *"La Dolfina Jumping Balouna Gama Z Balou du Rouet Baloubet Du"*, and `#dddddd` structural dividers.

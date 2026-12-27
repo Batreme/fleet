@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: f-list-cleancreatives-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "f-list-cleancreatives-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **F-List 2026** (`https://f-list.cleancreatives.org/`). Search the F-List 2026 to uncover the 802 advertising and PR agencies behind 1,321 documented fossil fuel contracts worldwide.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
@@ -302,7 +302,7 @@ Scaffold `f-list-cleancreatives-org` (`F-List 2026`) with these exact structural
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.call-intro>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`f-list-cleancreatives-org`)**: Orchestrate `<section.hero>` (`THE CREATIVE COVER-UP`, `133.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`f-list-cleancreatives-org`)**: Implement `native` progression up to `9151px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`f-list-cleancreatives-org`)**: Implement `native` progression up to `9151px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`f-list-cleancreatives-org`)**: THE CREATIVE COVER-UP (0%) -> EVERY SHARE PUTS THE F-LIST... (10%) -> EVERY SHARE PUTS THE F-LIST... (31%) -> EVERY SHARE PUTS THE F-LIST... (41%) -> Agencies with the most dirt... (62%) -> EVERY SHARE PUTS THE F-LIST... (72%) -> Read the report (93%) -> EVERY SHARE PUTS THE F-LIST... (100%).
 - **Hover Micro-Interaction (`f-list-cleancreatives-org` · `primary_cta`)**: Animate `transform, boxShadow` with `0.15s, 0.15s ease-out, ease-out` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`f-list-cleancreatives-org`)**: Scaffold internal routes `/f-list/agencies/` (detail, direct), `/agency/knights-media-public-relations/` (detail, direct), `/agency/elite-monday-lovers/` (detail, direct) sharing the global header/footer shell and design tokens.

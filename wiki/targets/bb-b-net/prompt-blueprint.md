@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bb-b-net"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bb-b-net"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 - **Brand Essence & Persona**: **Agence de Communication b2b et Marketing Industriel- bb&b** (`https://bb-b.net`). bb&b agence conseil en marketing industriel et communication B2B, basée à Paris. Contactez-nous pour tous vos projets !
 - **Final Redirected URL**: [https://www.bb-b.net/](https://www.bb-b.net/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fa4500` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `main` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fa4500` accents.
@@ -300,7 +300,7 @@ Scaffold `bb-b-net` (`Agence de Communication b2b et Marketing Industriel- bb&b`
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.relative>` and `<section.w-full>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`bb-b-net`)**: Orchestrate `<section.relative>` (`MARKETING ET COMMUNICATION POUR L...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`bb-b-net`)**: Implement `native` progression up to `10222px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`bb-b-net`)**: Implement `native` progression up to `10222px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`bb-b-net`)**: MARKETING ET COMMUNICATION... (0%) -> INDUSTRIES, TECHNOLOGIES ET... (9%) -> CE QUI NOUS DIFFÉRENCIE (27%) -> CAMPAGNE MARKETING INTÉGRÉE (46%) -> DÉVELOPPEMENT WEB & MARKETI... (55%) -> NOS ACTUALITÉS (73%) -> PARLONS-EN (91%) -> Footer (100%).
 - **Hover & State Micro-Physics (`bb-b-net`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.w-full>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`bb-b-net`)**: Scaffold internal routes `/blog` (listing, SPA), `/references/zonegreen` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.

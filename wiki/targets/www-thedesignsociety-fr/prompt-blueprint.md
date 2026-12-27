@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-thedesignsociety-fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-thedesignsociety-fr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#350aff` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Design Society Lyon — la communauté des designers** (`https://www.thedesignsociety.fr/`). L'association qui réunit les designers de Lyon autour de talks et d'apéros. Une société secrète si mal gardée qu'on a fait un site. Proch...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#350aff` canvas, `#ffffff` ink, `#bcf015` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#350aff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#bcf015` accents.
@@ -306,7 +306,7 @@ Scaffold `www-thedesignsociety-fr` (`The Design Society Lyon — la communauté 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-thedesignsociety-fr`)**: Orchestrate `<section.mwg020>` (`The Design Society — La société s...`, `38.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.625,0.05,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-thedesignsociety-fr`)**: Implement `native` progression up to `8277px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-thedesignsociety-fr`)**: Implement `native` progression up to `8277px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-thedesignsociety-fr`)**: Hero (0%) -> Section @ 12% (12%) -> Section @ 23% (23%) -> Section @ 35% (35%) -> Section @ 69% (69%) -> Section @ 81% (81%) -> Footer (92%) -> Footer (100%).
 - **Hover & State Micro-Physics (`www-thedesignsociety-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mwg020>` and `<section.mwg005>` with `cubic-bezier(0.625,0.05,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-thedesignsociety-fr`)**: Scaffold internal routes `/contact` (about, direct), `/evenements` (other, direct), `/a-propos` (other, direct) sharing the global header/footer shell and design tokens.

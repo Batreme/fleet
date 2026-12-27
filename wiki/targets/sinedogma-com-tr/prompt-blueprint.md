@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sinedogma-com-tr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sinedogma-com-tr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **sinedogma** (`https://sinedogma.com.tr/`). sinedogma ve dogma yayın: dijital arşiv, dergiler, kitaplar, haberler ve satış noktaları.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e1002d` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
@@ -305,7 +305,7 @@ Scaffold `sinedogma-com-tr` (`sinedogma`) with these exact structural regions, e
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`sinedogma-com-tr`)**: Orchestrate `<section.hero>` (`iki yayın tek dolaşım`, `78.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.61,.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`sinedogma-com-tr`)**: Implement `native` progression up to `6895px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`sinedogma-com-tr`)**: Implement `native` progression up to `6895px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`sinedogma-com-tr`)**: iki yayın tek dolaşım (0%) -> sinedogma dijital arşiv (14%) -> dergiler (28%) -> ilkyaz 2024 thomas vinterbe... (43%) -> satış noktaları (71%) -> sizden gelenler (85%) -> Footer (99%) -> Footer (100%).
 - **Hover & State Micro-Physics (`sinedogma-com-tr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.section>` with `cubic-bezier(.22,.61,.36,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`sinedogma-com-tr`)**: Scaffold internal routes `/yazilar/bu-ben-degilim-yonetmenleri-ile-bir-soylesi` (detail, direct), `/yazilar/1-belgesel-jim-le-tanismak-kisa-incelemesi` (detail, direct), `/dergiler/guz-2026-bes-sayi-antoloji-koleksiyonu-ozel-sayi` (detail, direct) sharing the global header/footer shell and design tokens.

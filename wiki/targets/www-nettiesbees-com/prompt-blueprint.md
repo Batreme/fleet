@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-nettiesbees-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-nettiesbees-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9f3e3` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Raw Local Honey in Rochester, MA · Nettie's Bees** (`https://www.nettiesbees.com/`). Raw, unfiltered honey from South Coast Massachusetts hives. Visit our self-serve Honey House in Rochester, MA for seasonal honey, hot hon...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f9f3e3` / `#2b1a0e`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9f3e3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2b1a0e` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f9f3e3` / `#2
 |---|---|---|
 | **Primary Canvas Substrate** | `#f9f3e3` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ede7d8` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ede7d8` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#2b1a0e` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#2b1a0e` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dad2c3` | `var(--color-line)` in `:root` |
@@ -238,7 +238,7 @@ Declare and consume these exact custom properties extracted from `www-nettiesbee
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f9f3e3` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ede7d8` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ede7d8` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#2b1a0e` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#2b1a0e` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dad2c3` — grounded in `var(--color-line)` in `:root`
@@ -303,7 +303,7 @@ Scaffold `www-nettiesbees-com` (`Raw Local Honey in Rochester, MA · Nettie's Be
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-nettiesbees-com`)**: Orchestrate `<section.hairline>` (`Discover local honey`, `128.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-nettiesbees-com`)**: Implement `native` progression up to `14833px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-nettiesbees-com`)**: Implement `native` progression up to `14833px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-nettiesbees-com`)**: Discover local honey (0%) -> ALSO ON THE SHELF AT (6%) -> Your table (25%) -> Our products (43%) -> The dark honey months (56%) -> Join the hive (77%) -> Southcoast Massachusetts Ho... (96%) -> Join the hive (100%).
 - **Hover & State Micro-Physics (`www-nettiesbees-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hairline>` and `<section.stockists>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-nettiesbees-com`)**: Scaffold internal routes `/post/raw-honey-vs-processed-honey-the-essential-differences` (detail, direct), `/about-us` (about, direct), `/products/raw-honey` (detail, direct) sharing the global header/footer shell and design tokens.

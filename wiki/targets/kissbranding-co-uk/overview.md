@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: kissbranding-co-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://kissbranding.co.uk/"
 final_url: "https://kissbranding.co.uk/"
 status: analyzed

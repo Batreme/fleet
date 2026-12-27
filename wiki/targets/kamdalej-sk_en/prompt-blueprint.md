@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: kamdalej-sk_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "kamdalej-sk_en"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mastercard · Where Next** (`https://kamdalej.sk/en`). A digital tool helping people in Slovakia find better career opportunities by matching their skills with real labour market needs
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#882d00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#882d00` accents.
@@ -301,7 +301,7 @@ Scaffold `kamdalej-sk_en` (`Mastercard · Where Next`) with these exact structur
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.heroForm>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`kamdalej-sk_en`)**: Orchestrate `<section.hero>` (`WhereNext can you move forward pr...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`kamdalej-sk_en`)**: Implement `native` progression up to `5687px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`kamdalej-sk_en`)**: Implement `native` progression up to `5687px` across `7` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`kamdalej-sk_en`)**: WhereNext can you move forw... (0%) -> Powered by trusted partners (18%) -> Residency (36%) -> Helpful links for migrants (53%) -> We rely on verified data an... (71%) -> Frequently Asked Questions (89%) -> Ready to find your next car... (100%).
 - **Hover Micro-Interaction (`kamdalej-sk_en` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`kamdalej-sk_en`)**: Scaffold internal routes `/en/about-the-tool` (detail, SPA), `/en/heretostay` (detail, direct), `/en/faq` (detail, direct) sharing the global header/footer shell and design tokens.

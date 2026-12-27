@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-aaronbrimhall-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-aaronbrimhall-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#101010` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Aaron Brimhall · Action & Automotive Photographer** (`https://www.aaronbrimhall.com/`). Action and automotive photography by Aaron Brimhall: dynamic compositions, high-octane shoots and globe-trotting adventures. Fun fuels cr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#101010` / `#fe019a`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#101010` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fe019a` accents.
@@ -71,7 +71,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#101010` / `#
 |---|---|---|
 | `--black` | `#101010` | Canvas / Surface Token |
 | `--pink` | `#fe019a` | Typography Ink Token |
-| `--font-family` | `"IBM Plex Mono",sans-serif` | Typography / Scale Token |
+| `--font-family` | `"IBM Plex Mono", sans-serif` | Typography / Scale Token |
 | `--ab-pink` | `#fe019a` | Typography Ink Token |
 | `--ab-black` | `#101010` | Canvas / Surface Token |
 | `--ab-ease-osmo` | `cubic-bezier(0.625, 0.05, 0, 1)` | Motion / Easing Token |
@@ -211,7 +211,7 @@ Declare and consume these exact custom properties extracted from `www-aaronbrimh
   /* Aaron Brimhall · Action & Automotive Photographer (www-aaronbrimhall-com) — Live-Grounded CSS Variables */
   --black: #101010; /* Canvas / Surface Token (www-aaronbrimhall-com) */
   --pink: #fe019a; /* Typography Ink Token (www-aaronbrimhall-com) */
-  --font-family: "IBM Plex Mono",sans-serif; /* Typography / Scale Token (www-aaronbrimhall-com) */
+  --font-family: "IBM Plex Mono", sans-serif; /* Typography / Scale Token (www-aaronbrimhall-com) */
   --ab-pink: #fe019a; /* Typography Ink Token (www-aaronbrimhall-com) */
   --ab-black: #101010; /* Canvas / Surface Token (www-aaronbrimhall-com) */
   --ab-ease-osmo: cubic-bezier(0.625, 0.05, 0, 1); /* Motion / Easing Token (www-aaronbrimhall-com) */
@@ -295,7 +295,7 @@ Scaffold `www-aaronbrimhall-com` (`Aaron Brimhall · Action & Automotive Photogr
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-aaronbrimhall-com`)**: Orchestrate `<section.hero_section>` (`Aaron Brimhall · Action & Automot...`, `144.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.625,.05,0,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-aaronbrimhall-com`)**: Implement `native` progression up to `6239px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-aaronbrimhall-com`)**: Implement `native` progression up to `6239px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-aaronbrimhall-com`)**: Hero (0%) -> Section @ 16% (16%) -> #grain (32%).
 - **Hover & State Micro-Physics (`www-aaronbrimhall-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero_section>` and `<section.hero-section_wrapper>` with `cubic-bezier(.625,.05,0,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-aaronbrimhall-com`)**: Scaffold internal routes `/projects/bmw` (detail, direct), `/about` (about, direct), `/projects/aston-martin` (detail, direct) sharing the global header/footer shell and design tokens.

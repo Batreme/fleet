@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: arcteryx-com_us-en-explore-system0"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "arcteryx-com_us-en-explore-system0"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c0c0c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **System 0 · Arc’teryx** (`https://arcteryx.com/us/en/explore/system0`). System 0 is the Arc’teryx platform linking our products, services, and guest experience together in a committed, synchronized journey tow...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=7.84); mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0c0c0c` canvas, `#fdfdfd` ink, `#646464` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -302,7 +302,7 @@ Scaffold `arcteryx-com_us-en-explore-system0` (`System 0 · Arc’teryx`) with t
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`arcteryx-com_us-en-explore-system0`)**: Orchestrate `<section.ot-pur-vdr-count>` (`THE REVOLUTION IS CIRCULAR`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.42,0,.58,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`arcteryx-com_us-en-explore-system0`)**: Implement `wheel` progression up to `900px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`arcteryx-com_us-en-explore-system0`)**: Implement `wheel` progression up to `900px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`arcteryx-com_us-en-explore-system0`)**: THE REVOLUTION IS CIRCULAR (0%) -> THE REVOLUTION IS CIRCULAR (8%) -> THE REVOLUTION IS CIRCULAR (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%).
 - **Hover & State Micro-Physics (`arcteryx-com_us-en-explore-system0`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.ot-pur-vdr-count>` and `<section.ot-tgl>` with `cubic-bezier(.42,0,.58,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`arcteryx-com_us-en-explore-system0`)**: Scaffold internal routes `/us/en/explore/system0/mission/` (detail, direct), `/us/en/explore/system0/sperrosv/` (detail, direct), `/us/en/` (detail, direct) sharing the global header/footer shell and design tokens.

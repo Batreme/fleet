@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-terrenohotel-com_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-terrenohotel-com_en"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ecffb3` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Terreno Barrio Hotel · Boutique hotel in Palma de Mallorca** (`https://www.terrenohotel.com/en/`). Boutique hotel in Palma de Mallorca with Mediterranean design, local character, rooftop moments and direct booking benefits on the offici...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ecffb3` canvas, `#570007` ink, `#2574a9` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#570007` primary typography and `#2574a9` accents.
@@ -300,7 +300,7 @@ Scaffold `www-terrenohotel-com_en` (`Terreno Barrio Hotel · Boutique hotel in P
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-terrenohotel-com_en`)**: Orchestrate `<article.e-slide>` (`A HOTEL WITH A NEIGHBORHOOD SOUL`, `68.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.68,-.55,.27,1.55)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-terrenohotel-com_en`)**: Implement `native` progression up to `10842px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-terrenohotel-com_en`)**: Implement `native` progression up to `10842px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-terrenohotel-com_en`)**: A HOTEL WITH A NEIGHBORHOOD... (0%) -> TERRENO IS PART OF THE NEIG... (9%) -> Section @ 26% (26%) -> A DAY IN OUR NEIGHBOURHOOD (44%) -> FOOD, UNFILTERED (61%) -> WHATEVER YOUR BODY FEELS LIKE (77%) -> A HOTEL IN A NEIGHBOURHOOD.... (94%) -> Footer / Bottom (98%).
 - **Navigation Drawer / Menu State (`www-terrenohotel-com_en`)**: Replicate interactive menu toggle (`header [role="button"]`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-terrenohotel-com_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.e-slide>` and `<article.swiper-slide>` with `cubic-bezier(.68,-.55,.27,1.55)` and `layoutId` active indicators.

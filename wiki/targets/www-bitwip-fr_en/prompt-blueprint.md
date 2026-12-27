@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-bitwip-fr_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-bitwip-fr_en"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Communications consulting agency for Overseas France · Bitwip** (`https://www.bitwip.fr/en`). Communications consulting agency in Overseas France and Occitanie: strategy, branding, web and campaigns. French Guiana, Martinique, Guad...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#121414` canvas, `#ffffff` ink, `#fc622a` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121414` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fc622a` accents.
@@ -319,7 +319,7 @@ Scaffold `www-bitwip-fr_en` (`Communications consulting agency for Overseas Fran
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hh>` and `<section.sec>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-bitwip-fr_en`)**: Orchestrate `<section.hh>` (`Bitwip, tech and creative communi...`, `37.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-bitwip-fr_en`)**: Implement `native` progression up to `12242px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-bitwip-fr_en`)**: Implement `native` progression up to `12242px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-bitwip-fr_en`)**: Bitwip, tech and creative c... (0%) -> #hh (7%) -> #expertises (22%) -> Mobapi (45%) -> More than 100 clients trust us (60%) -> 14 stores, one territory: h... (82%) -> Footer (97%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`www-bitwip-fr_en`)**: Replicate interactive menu toggle (`Services submenu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-bitwip-fr_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hh>` and `<section.sec>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.

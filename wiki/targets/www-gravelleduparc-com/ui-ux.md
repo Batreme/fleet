@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-gravelleduparc-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -87,5 +87,5 @@ http_status: 200
    - Landmark `<section class="framer-1qtcgda">` rendering section `Ils seront là! Et toi?` with copy *"Découvrir l'événement"*, asset references (`iM7hUimGereN8t0VwJyHekeIY.png`, `kPdF8fyktsGL7BKiYVgEs0g8Ozg.png`, `BPKxeJbv6FMQXmeKTCEyN570iaI.png`, `lenis.css`), and grid rule `.icon-align-center-horizontal:before { content: "\eb1b"; }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-597gjk> — `Les expériences`)**:
    - Landmark `<section class="framer-597gjk">` framing `Les expériences` and `Commanditaire` (*"S'inscrire maintenant"*) with `#baf1c5` surface cards, `#15663c` accents, and `.icon-align-end-horizontal:before { content: "\eb1d"; }`.
-5. **Colophon & Global Directory Footer (<footer.ssr-variant> — `https://www.gravelleduparc.com/`)**:
-   - Landmark `<footer class="ssr-variant">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.framer-17xvneb-container> — `https://www.gravelleduparc.com/`)**:
+   - Landmark `<footer class="framer-17xvneb-container">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.

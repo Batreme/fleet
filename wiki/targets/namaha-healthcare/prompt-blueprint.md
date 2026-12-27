@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: namaha-healthcare"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "namaha-healthcare"
 status: analyzed
 capture: live
@@ -32,7 +32,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbf6` canvas, `
 
 - **Brand Essence & Persona**: **Namaha Healthcare** (`https://namaha.healthcare`). With over seventy years in healthcare, the Kapadia family has nurtured a legacy built on trust, compassion, and clinical integrity.
 - **Final Redirected URL**: [https://www.namaha.healthcare/](https://www.namaha.healthcare/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.83)
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffbf6` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -296,7 +296,7 @@ Scaffold `namaha-healthcare` (`Namaha Healthcare`) with these exact structural r
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`namaha-healthcare`)**: Orchestrate `<section.headersection>` (`Namaha Healthcare`, `42.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`namaha-healthcare`)**: Implement `native` progression up to `10366px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`namaha-healthcare`)**: Implement `native` progression up to `10366px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`namaha-healthcare`)**: Hero (0%) -> Section @ 9% (9%) -> Seven decades of service in... (27%) -> Because their health shapes... (45%) -> Section @ 54% (54%) -> Pioneers in Robotic Knee Re... (72%) -> We are here to help you. (90%) -> Footer / Bottom (98%).
 - **Hover & State Micro-Physics (`namaha-healthcare`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.headersection>` and `<section.header>` with `cubic-bezier(.645,.045,.355,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`namaha-healthcare`)**: Scaffold internal routes `/team` (about, direct), `/philosophy` (other, direct), `/departments` (other, direct) sharing the global header/footer shell and design tokens.

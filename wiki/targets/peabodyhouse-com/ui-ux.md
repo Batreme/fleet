@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: peabodyhouse-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×1656px`, Mobile `390×2616px`)
 - **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#faf6f3` / `#008080`)
 - **Summary**: Peabody House is a Milwaukee-based digital studio that turns brand aspirations into elevated, scalable design systems. Led by human expre...
-- **Total Clean CSS Variables Extracted**: `220` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `219` (curated live-grounded set below)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-paragonproductions-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -54,12 +54,12 @@ http_status: 200
 | `--_text-style---line-height` | `var(--_typography---line-height--131-5)` | Typography Ink Token |
 | `--_text-style---font-weight` | `var(--_typography---font-weight--normal)` | Typography Ink Token |
 | `--_text-style---letter-spacing` | `var(--_typography---letter-spacing--0em)` | Typography Ink Token |
-| `--_typography---font-family--secondary` | `"Review Condensed",Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font-family--secondary` | `"Review Condensed", Arial, sans-serif` | Brand / Palette Token |
 | `--_typography---font-weight--medium` | `500` | Typography / Scale Token |
 | `--_text-style---margin-top` | `var(--_spacing---space--4)` | Typography Ink Token |
 | `--_text-style---margin-bottom` | `var(--_spacing---space--5)` | Typography Ink Token |
 | `--_color---swatch--red` | `#ff5b4b` | Brand / Palette Token |
-| `--_typography---font-family--primary` | `"Proxima Nova",Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font-family--primary` | `"Proxima Nova", Arial, sans-serif` | Brand / Palette Token |
 | `--_theme---text--secondary` | `var(--_color---swatch--grey-500)` | Typography Ink Token |
 | `--_typography---font-weight--thin` | `100` | Typography / Scale Token |
 | `--_typography---font-weight--extra-light` | `200` | Canvas / Surface Token |

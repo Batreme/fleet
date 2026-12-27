@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-alexadevaney-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `Montserrat`
 - **Body Font Stack**: `Montserrat`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 84px`, `line-height: 89.04px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--display-font: "Montserrat",sans-serif`; rule `h1` (`font-size: clamp(38px,5.4vw,72px)`, `line-height: 1.02`, `letter-spacing: -1.4px`, `font-weight: 300`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 84px`, `line-height: 89.04px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--display-font: "Montserrat", sans-serif`; rule `h1` (`font-size: clamp(38px,5.4vw,72px)`, `line-height: 1.02`, `letter-spacing: -1.4px`, `font-weight: 300`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 49.68px`, `font-weight: 500`); rule `h2` (`font-size: 30px`, `letter-spacing: 1px`, `font-weight: 400`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: "Montserrat",sans-serif`; rule `p` (`font-size: 16px`, `line-height: 1.7`, `letter-spacing: 1px`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: "Montserrat", sans-serif`; rule `p` (`font-size: 16px`, `line-height: 1.7`, `letter-spacing: 1px`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 
 ---
@@ -56,9 +56,9 @@ http_status: 200
 | `--taupe-overlay` | `rgba(136,120,106,0.4)` | Color / Atmospheric Token |
 | `--cream` | `#FBF9F7` | Color / Atmospheric Token |
 | `--white` | `#FFFFFF` | Canvas / Surface Token |
-| `--heading-font` | `"Montserrat",sans-serif` | Typography Ink Token |
-| `--display-font` | `"Montserrat",sans-serif` | Typography / Scale Token |
-| `--body-font` | `"Montserrat",sans-serif` | Typography / Scale Token |
+| `--heading-font` | `"Montserrat", sans-serif` | Typography Ink Token |
+| `--display-font` | `"Montserrat", sans-serif` | Typography / Scale Token |
+| `--body-font` | `"Montserrat", sans-serif` | Typography / Scale Token |
 | `--rail-gutter` | `max(25px,calc((100% - 1370px) / 2 + 25px))` | Layout / Spatial Grid Token |
 | `--cat` | `#7fb0c4` | Color / Atmospheric Token |
 | `--ag-top` | `96px` | Dimension / Scale Token |

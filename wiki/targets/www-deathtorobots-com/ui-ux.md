@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-deathtorobots-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -71,12 +71,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.framer-cZUYc> — `www-deathtorobots-com`)**:
-   - Landmark `<header class="framer-cZUYc">` (`1440px`) hosting `Death to Robots` navigation (`View project · Privacy Policy`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-03-10T08:58:02.741Z"`, `data-framer-page-optimized-at="2026-03-11T12:56:48.479Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-cZUYc .framer-1deuimi { flex:1 0 0;gap:32px;width:100%;height:1px;position:relative }`.
+   - Landmark `<header class="framer-cZUYc">` (`1440px`) hosting `Death to Robots` navigation (`View project · Privacy Policy`), DOM attributes (`data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-03-10T08:58:02.741Z"`, `data-framer-page-optimized-at="2026-03-11T12:56:48.479Z"`, `data-framer-generated-page`), and stylesheet rule `.framer-cZUYc .framer-1hj65ob-con... { z-index:2;flex:none;width:100%;height:auto;position:fixed;top:0;left:0 }`.
 2. **Hero Stage & Focal Lead (<section.framer-40HKB> — `CREATIVITY WITH THE HUMAN TOUCH`)**:
    - Landmark `<section class="framer-40HKB">` presenting display lead `CREATIVITY WITH THE HUMAN TOUCH` and copy excerpt *"Said the human to the robot. And the robot was sad. For it knew t"* over `#18181c` canvas and `#facfd7` ink.
 3. **Primary Showcase & Content Grid (<section.framer-MvPmZ> — `Said the human to the robot. And t`)**:
-   - Landmark `<section class="framer-MvPmZ">` rendering section `Said the human to the robot. And the robot was s` with copy *"We are seasoned individuals. Marketing aficionados driven by our "*, asset references (`C3gIWFd95Sm9nRAlHsGFIAHc.png`, `9ElfLHgpoirQvFUBxVdBZSXBbY.png`, `fonts.gstatic.com`, `HTrr0DiK3qhGifYLRssrIX1mUY.mp4`), and grid rule `.framer-cZUYc .framer-1k7u9w6 { place-content:flex-start flex-end;align-items:flex-start }`.
+   - Landmark `<section class="framer-MvPmZ">` rendering section `Said the human to the robot. And the robot was s` with copy *"We are seasoned individuals. Marketing aficionados driven by our "*, asset references (`C3gIWFd95Sm9nRAlHsGFIAHc.png`, `9ElfLHgpoirQvFUBxVdBZSXBbY.png`, `fonts.gstatic.com`, `HTrr0DiK3qhGifYLRssrIX1mUY.mp4`), and grid rule `.framer-cZUYc .framer-vz4lbp-cont... { opacity:.9;z-index:0;flex:none;position:absolute;inset:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-JsaAU> — `We are seasoned individuals. Marke`)**:
-   - Landmark `<section class="framer-JsaAU">` framing `We are seasoned individuals. Marketing aficionad` and `Each cohort operates under the direction of a se` (*"Each cohort operates under the direction of a senior partner. Our"*) with `#000000` surface cards, `#c99a99` accents, and `.framer-cZUYc .framer-1v97he4 { padding:148px 120px 160px 80px }`.
+   - Landmark `<section class="framer-JsaAU">` framing `We are seasoned individuals. Marketing aficionad` and `Each cohort operates under the direction of a se` (*"Each cohort operates under the direction of a senior partner. Our"*) with `#000000` surface cards, `#c99a99` accents, and `.framer-cZUYc .framer-lybuso-cont... { flex:none;width:100%;height:160px;position:relative }`.
 5. **Colophon & Global Directory Footer (<footer.framer-owpXO> — `https://www.deathtorobots.com/`)**:
    - Landmark `<footer class="framer-owpXO">` anchoring `Death to Robots` footer links (`View project · Privacy Policy`), copy *"Relationship + Insight + Creativity = Results with Purpose"*, and `#ffd4e7` structural dividers.

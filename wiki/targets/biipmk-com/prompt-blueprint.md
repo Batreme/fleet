@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: biipmk-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "biipmk-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **biipmk** (`https://biipmk.com/`). French art director and keycap designer with 10+ years experience. Specializing in mechanical keyboard design, custom keycap sets, and vi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: desktop hero step-01 frame low-signal/fade-in (std=0.0); mobile hero step-01 frame low-signal/fade-in (std=0.0)
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f0f0f1` canvas, `#000000` ink, `#2e2e2f` accent)**.
 - **Anti-AI-Slop Differentiators**:
@@ -316,7 +316,7 @@ Scaffold `biipmk-com` (`biipmk`) with these exact structural regions, extracted 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`biipmk-com`)**: Orchestrate `<article.framer-sbufwg>` (`Mechanical keyboards & keycaps de...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,1.2,.6,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`biipmk-com`)**: Implement `native` progression up to `4344px` across `6` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`biipmk-com`)**: Implement `native` progression up to `4344px` across `6` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`biipmk-com`)**: Mechanical keyboards & keyc... (0%) -> Mechanical keyboards & keyc... (25%) -> PBT RAW (49%) -> GMK Dots (74%) -> Footer (99%) -> Footer (100%).
 - **Hover & State Micro-Physics (`biipmk-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.framer-sbufwg>` and `<article.framer-sbufwg:nth(2)>` with `cubic-bezier(.4,1.2,.6,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`biipmk-com`)**: Scaffold internal routes `/works` (listing, SPA), `/works/pbt-raw` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

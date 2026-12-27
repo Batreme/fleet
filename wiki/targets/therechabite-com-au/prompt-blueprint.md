@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: therechabite-com-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "therechabite-com-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0f0f0f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Rechabite • Multi-level Palace of Surprise and Delight** (`https://therechabite.com.au/`). M e e t M e A t T h e R e c h a b i t e
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0f0f0f` canvas, `#ffffff` ink, `#808080` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0f0f0f` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#808080` accents.
@@ -296,7 +296,7 @@ Scaffold `therechabite-com-au` (`The Rechabite • Multi-level Palace of Surpris
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`therechabite-com-au`)**: Orchestrate `<section.min-h-lvh>` (`MEET ME AT THE RECH A BITE`, `201.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`therechabite-com-au`)**: Implement `native` progression up to `16727px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`therechabite-com-au`)**: Implement `native` progression up to `16727px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`therechabite-com-au`)**: MEET ME AT THE RECH A BITE (0%) -> Section @ 5% (5%).
 - **Hover & State Micro-Physics (`therechabite-com-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.min-h-lvh>` and `<section.bg-light-black>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`therechabite-com-au`)**: Scaffold internal routes `/about/your-visit/` (about, direct), `/about/who-we-are/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.

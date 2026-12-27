@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: withwise-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "withwise-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#4e1c4f` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Compliance-First Onboarding Software · Wise** (`https://withwise.com/`). Wise is built for self-employed workforces. We protect you from compliance risks, help you onboard users digitally, and pay them securely.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#4e1c4f` canvas, `#ffffff` ink, `#00c2ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#4e1c4f` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#00c2ff` accents.
@@ -294,7 +294,7 @@ Scaffold `withwise-com` (`Compliance-First Onboarding Software · Wise`) with th
 - `.tablepress img { border:none;margin:0;max-width:none;padding:0 }`
 - `.dt-scroll { width:100% }`
 - `.tablepress thead th:active { outline:none }`
-- `.gform-theme--framework img { max-inline-size:100%;max-block-size:100% }`
+- `.dt-container { clear:both;margin-bottom:1rem;position:relative }`
 - **Per-Selector Transition Rules**:
 - **Selector `.dashicons-before:before`**: `transition: color .1s ease-in` extracted from `withwise-com` stylesheet.
 - **Selector `select`**: `transition: box-shadow .5s,border-color .25s ease-in-out` extracted from `withwise-com` stylesheet.
@@ -303,7 +303,7 @@ Scaffold `withwise-com` (`Compliance-First Onboarding Software · Wise`) with th
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`withwise-com`)**: Orchestrate `<div.cky-notice-des>` (`Stay compliant. Pay on time. Grow...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.47,0,0.74,0.71)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`withwise-com`)**: Implement `native` progression up to `14756px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`withwise-com`)**: Implement `native` progression up to `14756px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`withwise-com`)**: Stay compliant. Pay on time... (0%) -> WHY IT MATTERS (6%) -> ONE PLATFORM, END TO END (25%) -> THE PROOF (43%) -> We’re not just here for you... (61%) -> #flex-section-8 (80%) -> Footer (98%) -> Footer (100%).
 - **Hover Micro-Interaction (`withwise-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.2s ease-in-out` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`withwise-com`)**: Scaffold internal routes `/blog/` (listing, direct), `/talking/trust-id/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.

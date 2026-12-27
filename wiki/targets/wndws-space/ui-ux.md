@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: wndws-space"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast

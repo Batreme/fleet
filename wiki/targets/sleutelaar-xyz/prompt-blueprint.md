@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sleutelaar-xyz"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sleutelaar-xyz"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hans Sleutelaar · Officiële website** (`https://sleutelaar.xyz/`). Digitaal archief over dichter, journalist en Nieuwe Stijl-oprichter Hans Sleutelaar (1935–2020). Gedichten, essays, foto's en bibliografie.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#009dd8`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#0d0d0d` primary typography and `#009dd8` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#0d0d0d` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f3f3f3` | calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f3f3f3` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#009dd8` | `var(--color-blue)` in `:root` |
 | **Secondary / Muted Copy** | `#000000` | `html.blue { color: black }` (`#000000`) |
 | **Structural Hairline Border** | `#cacaca` | calibrated hairline divider step between `#ffffff` and `#0d0d0d` |
@@ -70,6 +70,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#0d0d0d` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -85,7 +86,6 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | `--sleutelaar-xyz-ink` | `#0d0d0d` | Primary Typography Ink (computed-derived) |
 | `--sleutelaar-xyz-surface` | `#f3f3f3` | Surface Substrate (computed-derived) |
 | `--sleutelaar-xyz-accent` | `#009dd8` | Interactive Accent (computed-derived) |
-| `--sleutelaar-xyz-muted` | `#000000` | Secondary Ink (computed-derived) |
 
 ---
 
@@ -212,6 +212,7 @@ Declare and consume these exact custom properties extracted from `sleutelaar-xyz
 
 :root {
   /* Hans Sleutelaar · Officiële website (sleutelaar-xyz) — Live-Grounded CSS Variables */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (sleutelaar-xyz) */
   --color-black: #0d0d0d; /* Canvas / Surface Token (sleutelaar-xyz) */
   --color-white: #fff; /* Canvas / Surface Token (sleutelaar-xyz) */
   --spacing: .25rem; /* Layout / Spatial Grid Token (sleutelaar-xyz) */
@@ -227,14 +228,13 @@ Declare and consume these exact custom properties extracted from `sleutelaar-xyz
   --sleutelaar-xyz-ink: #0d0d0d; /* Primary Typography Ink (computed-derived) (sleutelaar-xyz) */
   --sleutelaar-xyz-surface: #f3f3f3; /* Surface Substrate (computed-derived) (sleutelaar-xyz) */
   --sleutelaar-xyz-accent: #009dd8; /* Interactive Accent (computed-derived) (sleutelaar-xyz) */
-  --sleutelaar-xyz-muted: #000000; /* Secondary Ink (computed-derived) (sleutelaar-xyz) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#0d0d0d` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f3f3f3` — grounded in calibrated elevated surface tint over live computed `html` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f3f3f3` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#009dd8` — grounded in `var(--color-blue)` in `:root`
 - **Secondary / Muted Copy**: `#000000` — grounded in `html.blue { color: black }` (`#000000`)
 - **Structural Hairline Border**: `#cacaca` — grounded in calibrated hairline divider step between `#ffffff` and `#0d0d0d`
@@ -298,7 +298,7 @@ Scaffold `sleutelaar-xyz` (`Hans Sleutelaar · Officiële website`) with these e
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`sleutelaar-xyz`)**: Orchestrate `<section.grid-cols-12>` (`Uitgevers en instituties`, `36.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`sleutelaar-xyz`)**: Implement `native` progression up to `8455px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`sleutelaar-xyz`)**: Implement `native` progression up to `8455px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`sleutelaar-xyz`)**: Hero (0%) -> Section @ 23% (23%) -> Section @ 34% (34%) -> Section @ 45% (45%) -> Uitgevers en instituties (68%) -> Section @ 79% (79%) -> Section @ 90% (90%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`sleutelaar-xyz`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.grid-cols-12>` and `<section.gap-y-20>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`sleutelaar-xyz`)**: Scaffold internal routes `/index` (other, SPA) sharing the global header/footer shell and design tokens.

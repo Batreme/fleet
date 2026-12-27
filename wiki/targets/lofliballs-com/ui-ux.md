@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: lofliballs-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -89,6 +89,6 @@ http_status: 200
 3. **Primary Showcase & Content Grid (<section.gw-hero> — `Swing hard Fly low`)**:
    - Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`shop.app`, `accelerated-checkout-backwards-co...`, `albert-sans-var.woff2`, `alumni-sans-var.woff2`), and grid rule `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Less Chasing. More Hitting.`)**:
-   - Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-word { display:inline-block }`.
+   - Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`.
 5. **Colophon & Global Directory Footer (<footer.gw-footer> — `http://lofliballs.com`)**:
    - Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#108474` structural dividers.

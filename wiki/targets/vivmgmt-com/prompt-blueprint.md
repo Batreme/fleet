@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vivmgmt-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "vivmgmt-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Photographer Agency & Commercial Photo Production — ViV MGMT** (`https://vivmgmt.com/`). Representing commercial photographers, directors, and creatives while providing full-service photo and video production for brands nation...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#af8929` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#af8929` accents.
@@ -172,9 +172,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 2. **Hero Stage & Focal Lead (<section.c-home__gallery> — `ViV — artist management + producti`)**:
    - Landmark `<section class="c-home__gallery">` presenting display lead `ViV — artist management + production` and copy excerpt *"Artist management + production."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — `ARTURO TORRES x MARINE LAYER`)**:
-   - Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.row { display:flex;flex-wrap:wrap;margin-right:-5px;margin-left:-5px }`.
+   - Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
 4. **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — `DANIELLE MOORE x OLD NAVY BTS`)**:
-   - Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.u-component-nomargin-bottom { margin-bottom:0!important }`.
+   - Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://vivmgmt.com/`)**:
    - Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"ViV is production ."*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -270,10 +270,10 @@ Scaffold `vivmgmt-com` (`Photographer Agency & Commercial Photo Production — V
    - DOM & Selectors: Landmark `<section class="c-home__gallery">` presenting display lead `ViV — artist management + production` and copy excerpt *"Artist management + production."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `ViV — artist management + production`.
 3. **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — `ARTURO TORRES x MARINE LAYER`)**:
-   - DOM & Selectors: Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.row { display:flex;flex-wrap:wrap;margin-right:-5px;margin-left:-5px }`.
+   - DOM & Selectors: Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — ARTURO TORRES x MARINE LAYER)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--space-m)`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — `DANIELLE MOORE x OLD NAVY BTS`)**:
-   - DOM & Selectors: Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.u-component-nomargin-bottom { margin-bottom:0!important }`.
+   - DOM & Selectors: Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — DANIELLE MOORE x OLD NAVY BTS)** uses `0px` (sharp unrounded corners) radii, `#af8929` highlights, and assets (www.datocms-assets.com, image.mux.com, stream.mux.com).
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://vivmgmt.com/`)**:
    - DOM & Selectors: Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"ViV is production ."*, and `#c7c7c7` structural dividers.
@@ -289,10 +289,10 @@ Scaffold `vivmgmt-com` (`Photographer Agency & Commercial Photo Production — V
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.19,1,.22,1)`
 - **Extracted Stylesheet Rules (`vivmgmt-com`)**:
 - `html { box-sizing:border-box;-ms-overflow-style:scrollbar }`
+- `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`
+- `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`
 - `.row { display:flex;flex-wrap:wrap;margin-right:-5px;margin-left:-5px }`
 - `.u-component-nomargin-bottom { margin-bottom:0!important }`
-- `.u-component-nopadding-bottom { padding-bottom:0!important }`
-- `.u-text-hide { display:block;overflow:hidden;text-indent:-9000px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.cms-content a:before`**: `transition: transform .5s` extracted from `vivmgmt-com` stylesheet.
 - **Selector `.js-element-visibility .will-animate`**: `transition: transform .5s,opacity .5s` extracted from `vivmgmt-com` stylesheet.
@@ -301,7 +301,7 @@ Scaffold `vivmgmt-com` (`Photographer Agency & Commercial Photo Production — V
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`vivmgmt-com`)**: Orchestrate `<section.c-home__gallery>` (`ViV — artist management + production`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`vivmgmt-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`vivmgmt-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`vivmgmt-com`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> News (50%) -> News (58%).
 - **Hover & State Micro-Physics (`vivmgmt-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.c-home__gallery>` and `<section.c-home__gallery:nth(2)>` with `cubic-bezier(.65,0,.35,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`vivmgmt-com`)**: Scaffold internal routes `/news` (listing, SPA), `/news/arturo-torres-x-marine-layer` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.

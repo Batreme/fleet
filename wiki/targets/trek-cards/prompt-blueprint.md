@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: trek-cards"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "trek-cards"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#18001a` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Trek Cards - The AI-Powered TCG Where Every Card Has a Story** (`https://trek.cards/`). Trek Cards is the AI-powered trading card game (TCG). Craft UNIQUE character cards, battle players worldwide and track your cards around...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#18001a` / `#ff00ee`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#18001a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff00ee` accents.
@@ -316,7 +316,7 @@ Scaffold `trek-cards` (`Trek Cards - The AI-Powered TCG Where Every Card Has a S
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`trek-cards`)**: Orchestrate `<section.hero>` (`EVERY CARD HAS A STORY.`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`trek-cards`)**: Implement `native` progression up to `16713px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`trek-cards`)**: Implement `native` progression up to `16713px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`trek-cards`)**: EVERY CARD HAS A STORY. (0%) -> #prologue (5%) -> CARDS ARE CHOSEN (22%) -> YOUR CARDS LIVE ON (38%) -> YOUR CARDS LIVE ON (54%) -> LEVEL THROUGH LEGACY (70%) -> A LOOK INSIDE (86%) -> #world (91%).
 - **Hover Micro-Interaction (`trek-cards` · `primary_cta`)**: Animate `transform, boxShadow` with `0.25s, 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`trek-cards`)**: Scaffold internal routes `/terms.html` (other, direct), `/privacy.html` (other, direct) sharing the global header/footer shell and design tokens.

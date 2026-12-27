@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: v4vevilos-gr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -75,5 +75,5 @@ http_status: 200
    - Landmark `<section class="gig-banner hero-gig">` rendering section `Βέβηλος Β έ β η λ ο ς` with copy *"Ιδρυτικό μέλος των Βαβυλώνα και Omerta. Rap και hip-hop με βάθος,"*, asset references (`advent-pro-100-700-greek.woff2`, `advent-pro-100-700-latin.woff2`, `logo-224.png`, `nekri-zoni-poster-640.webp (Αφίσα: Βέβηλος, Νεκρή Ζώνη V, Secret...)`), and grid rule `img { max-width:100%;display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.support-banner> — `Νεκρή Ζώνη V`)**:
    - Landmark `<section class="support-banner col-12">` framing `Νεκρή Ζώνη V` and `Η επόμενη σελίδα γράφεται και από σένα.` (*"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.. Αυτή τη φορά, θα σε "*) with `#050506` surface cards, `#ff6a00` accents, and `preloader.pl-quick { --pl-beat: .45s }`.
-5. **Colophon & Global Directory Footer (<footer.reveal> — `https://v4vevilos.gr`)**:
-   - Landmark `<footer class="reveal">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.topbar> — `https://v4vevilos.gr`)**:
+   - Landmark `<footer class="topbar">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.

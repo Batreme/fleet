@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-honeyquote-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-honeyquote-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4ecde` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Compare Insurance Quotes Worth Trusting · HoneyQuote** (`https://www.honeyquote.com/`). Compare quotes from 20+ carriers. Real licensed agents get you the best insurance quotes, straight answers, zero spam, and your credit sc...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4ecde` canvas, `#000000` ink, `#004cff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4ecde` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#004cff` accents.
@@ -76,7 +76,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4ecde` canvas, `
 | `--_typography---body--line-height` | `var(--_typography---font-height--large)` | Typography / Scale Token |
 | `--_typography---body--font-weight` | `var(--_typography---font-weight--medium)` | Typography / Scale Token |
 | `--_typography---body--letter-spacing` | `var(--_typography---letter-spacing--tight)` | Typography / Scale Token |
-| `--_typography---font-family--primary` | `"Instrument Serif",sans-serif` | Brand / Palette Token |
+| `--_typography---font-family--primary` | `"Instrument Serif", sans-serif` | Brand / Palette Token |
 | `--_typography---h1--font-size` | `5rem` | Typography / Scale Token |
 | `--_typography---h1--line-height` | `var(--_typography---font-height--small)` | Typography / Scale Token |
 | `--_typography---h1--font-weight` | `var(--_typography---font-weight--normal)` | Typography / Scale Token |
@@ -221,7 +221,7 @@ Declare and consume these exact custom properties extracted from `www-honeyquote
   --_typography---body--line-height: var(--_typography---font-height--large); /* Typography / Scale Token (www-honeyquote-com) */
   --_typography---body--font-weight: var(--_typography---font-weight--medium); /* Typography / Scale Token (www-honeyquote-com) */
   --_typography---body--letter-spacing: var(--_typography---letter-spacing--tight); /* Typography / Scale Token (www-honeyquote-com) */
-  --_typography---font-family--primary: "Instrument Serif",sans-serif; /* Brand / Palette Token (www-honeyquote-com) */
+  --_typography---font-family--primary: "Instrument Serif", sans-serif; /* Brand / Palette Token (www-honeyquote-com) */
   --_typography---h1--font-size: 5rem; /* Typography / Scale Token (www-honeyquote-com) */
   --_typography---h1--line-height: var(--_typography---font-height--small); /* Typography / Scale Token (www-honeyquote-com) */
   --_typography---h1--font-weight: var(--_typography---font-weight--normal); /* Typography / Scale Token (www-honeyquote-com) */
@@ -300,7 +300,7 @@ Scaffold `www-honeyquote-com` (`Compare Insurance Quotes Worth Trusting · Honey
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-honeyquote-com`)**: Orchestrate `<section.section_home-hero>` (`Compare insurance quotes for cove...`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-honeyquote-com`)**: Implement `native` progression up to `10921px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-honeyquote-com`)**: Implement `native` progression up to `10921px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-honeyquote-com`)**: Compare insurance quotes fo... (0%) -> Compare insurance quotes fo... (8%) -> What we cover (25%) -> Find the right coverage wit... (42%) -> The no-spam promise (59%) -> Frequently Asked Questions (76%) -> Competitive prices on the c... (93%) -> Footer / Bottom (100%).
 - **Hover Micro-Interaction (`www-honeyquote-com` · `primary_cta`)**: Animate `backgroundColor` with `0.2s cubic-bezier(0.645, 0.045, 0.355, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-honeyquote-com`)**: Scaffold internal routes `/company/contact` (detail, MPA), `/about` (about, direct) sharing the global header/footer shell and design tokens.

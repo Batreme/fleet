@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sincro-es_en-us"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sincro-es_en-us"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Us - Sincro** (`https://sincro.es/en/us/`). Navigating complexity together
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#081423` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#081423` accents.
@@ -69,6 +69,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-gray-400` | `oklch(70.7% .022 261.325)` | Brand / Palette Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
@@ -84,7 +85,6 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--font-weight-semibold` | `600` | Typography / Scale Token |
 | `--tracking-wide` | `.025em` | Typography / Scale Token |
 | `--leading-tight` | `1.25` | Typography / Scale Token |
-| `--radius-xs` | `.125rem` | Elevation / Border Token |
 
 ---
 
@@ -213,6 +213,7 @@ Declare and consume these exact custom properties extracted from `sincro-es_en-u
 
 :root {
   /* Us - Sincro (sincro-es_en-us) — Live-Grounded CSS Variables */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (sincro-es_en-us) */
   --color-gray-400: oklch(70.7% .022 261.325); /* Brand / Palette Token (sincro-es_en-us) */
   --color-black: #000; /* Canvas / Surface Token (sincro-es_en-us) */
   --color-white: #fff; /* Canvas / Surface Token (sincro-es_en-us) */
@@ -228,7 +229,6 @@ Declare and consume these exact custom properties extracted from `sincro-es_en-u
   --font-weight-semibold: 600; /* Typography / Scale Token (sincro-es_en-us) */
   --tracking-wide: .025em; /* Typography / Scale Token (sincro-es_en-us) */
   --leading-tight: 1.25; /* Typography / Scale Token (sincro-es_en-us) */
-  --radius-xs: .125rem; /* Elevation / Border Token (sincro-es_en-us) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -298,7 +298,7 @@ Scaffold `sincro-es_en-us` (`Us - Sincro`) with these exact structural regions, 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`sincro-es_en-us`)**: Orchestrate `<main.flex-1>` (`20 years of being who we say we are`, `143.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
-- **Scroll & Motion Runtime (`sincro-es_en-us`)**: Implement `native` progression up to `19719px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`sincro-es_en-us`)**: Implement `native` progression up to `19719px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`sincro-es_en-us`)**: Us (0%) -> 20 years of being who we sa... (5%) -> 20 years of being who we sa... (9%) -> Section @ 18% (18%) -> Our values (23%) -> Section @ 68% (68%) -> Our people are our strength (72%) -> Section @ 77% (77%).
 - **Hover & State Micro-Physics (`sincro-es_en-us`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.flex-1>` and `<main.max-w-full>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`sincro-es_en-us`)**: Scaffold internal routes `/en/talent/` (detail, direct), `/en/technology/` (detail, direct), `/en/sdg/` (detail, direct) sharing the global header/footer shell and design tokens.

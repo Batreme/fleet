@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-197historiasilustradas-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
 - **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#171717` accent)
 - **Summary**: 197 historias ilustradas es un proyecto que busca dar a conocer la vida de cada una de las personas detenidas desaparecidas nacidas en Ur...
-- **Total Clean CSS Variables Extracted**: `32` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `33` (curated live-grounded set below)
 
 ---
 
@@ -59,11 +59,11 @@ http_status: 200
 | `--ease-overshoot` | `cubic-bezier(.175,.885,.43,1.6)` | Motion / Easing Token |
 | `--ease-anticipate` | `cubic-bezier(1,-.4,.35,.95)` | Motion / Easing Token |
 | `--scrollbar-gutter` | `0px` | Layout / Spatial Grid Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-neutral-300` | `#d4d4d4` | Brand / Palette Token |
 | `--color-neutral-400` | `#a1a1a1` | Brand / Palette Token |
 | `--color-black` | `#000` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
-| `--spacing` | `.25rem` | Layout / Spatial Grid Token |
 
 ---
 

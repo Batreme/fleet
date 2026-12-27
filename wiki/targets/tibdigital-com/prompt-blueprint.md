@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tibdigital-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tibdigital-com"
 status: analyzed
 capture: live
@@ -32,7 +32,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#
 
 - **Brand Essence & Persona**: **TIB Digital · Built by humans. Powered by AI.** (`https://tibdigital.com`). TIB Digital is an Austin and Hong Kong studio building AI-powered web, mobile and platform software for founders and agencies. Built by h...
 - **Final Redirected URL**: [https://www.tibdigital.com/](https://www.tibdigital.com/)
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.14)
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#00ff84`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -293,7 +293,7 @@ Scaffold `tibdigital-com` (`TIB Digital · Built by humans. Powered by AI.`) wit
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`tibdigital-com`)**: Orchestrate `<section.relative>` (`Built by Humans. Powered by AI. M...`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`tibdigital-com`)**: Implement `wheel` progression up to `11408px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`tibdigital-com`)**: Implement `wheel` progression up to `11408px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`tibdigital-com`)**: Viewport (0%) -> Hero (33%).
 - **Hover & State Micro-Physics (`tibdigital-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.bg-grey-light>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 

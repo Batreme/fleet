@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: henwoodcourt-co-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "henwoodcourt-co-uk"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Henwood Court · Where financial freedom meets fulfilment** (`https://henwoodcourt.co.uk`). You work hard for your money. At Henwood Court we work hard to turn your wealth into a life you love.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#000000` ink, `#48265f` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#48265f` accents.
@@ -302,7 +302,7 @@ Scaffold `henwoodcourt-co-uk` (`Henwood Court · Where financial freedom meets f
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.shadow-card>` and `<article.p-5>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`henwoodcourt-co-uk`)**: Orchestrate `<article.shadow-card>` (`Where financial freedom meets ful...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`henwoodcourt-co-uk`)**: Implement `native` progression up to `6820px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`henwoodcourt-co-uk`)**: Implement `native` progression up to `6820px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`henwoodcourt-co-uk`)**: Where financial freedom mee... (0%) -> Helping you live a rich lif... (14%) -> About us (29%) -> Section @ 43% (43%) -> Success stories (57%) -> News and Insights (72%) -> Take the first step to the... (86%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`henwoodcourt-co-uk`)**: Replicate interactive menu toggle (`Financial planning`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`henwoodcourt-co-uk` · `primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).

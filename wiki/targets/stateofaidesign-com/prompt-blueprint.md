@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: stateofaidesign-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "stateofaidesign-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI in Design Report 2026** (`https://stateofaidesign.com/`). The second annual report by Designer Fund and Foundation Capital on how design teams are adapting to AI across tooling, craft, and org.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#153250` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#153250` accents.
@@ -306,7 +306,7 @@ Scaffold `stateofaidesign-com` (`AI in Design Report 2026`) with these exact str
 - **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`stateofaidesign-com`)**: Orchestrate `<article.framer-1ti4ff8>` (`AI in Design Report 2026`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.44,0,.56,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`stateofaidesign-com`)**: Implement `native` progression up to `11209px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`stateofaidesign-com`)**: Implement `native` progression up to `11209px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`stateofaidesign-com`)**: Hero (0%) -> AI in Design Report 2026 (8%) -> Section @ 25% (25%) -> The great toolstack shakeup (41%) -> Teams (66%) -> Inside AI-native design teams (82%) -> METHODOLOGY (99%) -> Footer / Bottom (100%).
 - **Hover & State Micro-Physics (`stateofaidesign-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.framer-1ti4ff8>` and `<article.framer-HiGHW>` with `cubic-bezier(.44,0,.56,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`stateofaidesign-com`)**: Scaffold internal routes `/chapters/tools` (detail, direct), `/about` (about, direct), `/chapters/craft` (detail, direct) sharing the global header/footer shell and design tokens.

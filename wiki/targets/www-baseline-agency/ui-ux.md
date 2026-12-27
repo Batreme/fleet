@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-baseline-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of live computed `body` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#000000` | `.border-black { border-color: #000000 }` |

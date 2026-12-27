@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dailymoscow-ru_mirpay"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "dailymoscow-ru_mirpay"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Спорт без лишних действий — Mir Pay × Daily Moscow** (`https://dailymoscow.ru/mirpay`). Бокс, гольф, бассейн, падел, скалодром и йога — и ни одного лишнего движения, когда дело доходит до оплаты
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f7fc` canvas, `#000000` ink, `#ff3b43` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f7fc` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff3b43` accents.
@@ -313,7 +313,7 @@ Scaffold `dailymoscow-ru_mirpay` (`Спорт без лишних действи
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.m3-body>` and `<section.m3-sec>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`dailymoscow-ru_mirpay`)**: Orchestrate `<article.m3-body>` (`СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ`, `103.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`dailymoscow-ru_mirpay`)**: Implement `native` progression up to `13262px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`dailymoscow-ru_mirpay`)**: Implement `native` progression up to `13262px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`dailymoscow-ru_mirpay`)**: СПОРТ БЕЗ ЛИШНИХ ДЕЙСТВИЙ (0%) -> #box (7%) -> #box (28%) -> Дальше была вода, то есть а... (41%) -> #padel (62%) -> #yoga (76%) -> Footer (96%) -> РУБРИКИ (100%).
 - **Hover Micro-Interaction (`dailymoscow-ru_mirpay` · `primary_cta`)**: Animate `opacity` with `0.2s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`dailymoscow-ru_mirpay`)**: Scaffold internal routes `/cabinet/start` (detail, MPA), `/about` (about, direct), `/static/search` (detail, direct) sharing the global header/footer shell and design tokens.

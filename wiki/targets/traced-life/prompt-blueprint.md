@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: traced-life"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "traced-life"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#615e50` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **At-Home Environmental Exposure Test · Traced** (`https://traced.life/`). Trace 15 environmental elements from one strand of hair. A personal 30-day timeline, percentile rankings against a global database, and g...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#615e50` canvas, `#ffffff` ink, `#b2f9e9` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#615e50` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#b2f9e9` accents.
@@ -104,7 +104,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#615e50` canvas
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 400`); rule `).h1` (`font-size: 2.5rem`, `line-height: 100%`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 28px`, `line-height: 30.8px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: 1.5rem`, `line-height: 110%`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--oke-bodyText-fontWeight: 400`; rule `p` (`font-size: 1rem`, `line-height: 120%`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--oke-text-small: 12px`, `--font-mono: "Saans Semi Mono",monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--oke-text-small: 12px`, `--font-mono: "Saans Semi Mono", monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -259,7 +259,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 400`); rule `).h1` (`font-size: 2.5rem`, `line-height: 100%`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 28px`, `line-height: 30.8px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: 1.5rem`, `line-height: 110%`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--oke-bodyText-fontWeight: 400`; rule `p` (`font-size: 1rem`, `line-height: 120%`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--oke-text-small: 12px`, `--font-mono: "Saans Semi Mono",monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--oke-text-small: 12px`, `--font-mono: "Saans Semi Mono", monospace`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `traced-life` (`At-Home Environmental Exposure Test · Traced`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -291,8 +291,8 @@ Scaffold `traced-life` (`At-Home Environmental Exposure Test · Traced`) with th
 - `.shopify-payment-button__button--... { visibility:hidden }`
 - `.shopify-payment-button__button .... { animation:1.4s linear infinite shopify-rotator }`
 - `.wallet-button-wrapper { width:100%;container:wrapper/inline-size }`
-- `small { font-size:80% }`
-- `sub { bottom:-.25em }`
+- `.wallet-cart-button-container { margin:0 5px 5px;position:relative }`
+- `.wallet-cart-button-container:fir... { margin:8px 0 0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `traced-life` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `traced-life` stylesheet.
@@ -301,7 +301,7 @@ Scaffold `traced-life` (`At-Home Environmental Exposure Test · Traced`) with th
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`traced-life`)**: Orchestrate `<section.text-light-50>` (`Time leaves traces. Now you can r...`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`traced-life`)**: Implement `native` progression up to `12284px` across `2` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`traced-life`)**: Implement `native` progression up to `12284px` across `2` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`traced-life`)**: Time leaves traces. Now you... (0%) -> Time leaves traces. Now you... (7%).
 - **Navigation Drawer / Menu State (`traced-life`)**: Replicate interactive menu toggle (`Learn`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`traced-life` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.25s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).

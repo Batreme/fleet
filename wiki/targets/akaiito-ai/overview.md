@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: akaiito-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://akaiito.ai"
 final_url: "https://akaiito.ai/"
 status: analyzed

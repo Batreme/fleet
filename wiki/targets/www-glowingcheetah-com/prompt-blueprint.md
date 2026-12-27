@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-glowingcheetah-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-glowingcheetah-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Glowing Cheetah Studios · Father & Son Indie Game Studio** (`https://www.glowingcheetah.com/`). Glowing Cheetah is a father and son indie studio making games, books and animation. Creators of Pigeon’s Mission, a pixel platformer on S...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `#ffffff` ink, `#ffff00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#131313` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffff00` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#131313` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#262626` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#262626` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffff00` | `.gc-menu__links a:active .gc-me... { color: yellow }` (`#ffff00`) |
 | **Secondary / Muted Copy** | `#fffdb8` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#2f2f2f` | `var(--line-1)` in `:root` (`rgba(255,255,255,.12)`) |
@@ -101,10 +101,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#131313` canvas, `
 - **Technical / Metadata Stack**: `SF Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 153px`, `line-height: 137.7px`, `font-weight: 800`, `letter-spacing: 3.06px`); CSS variables `--font-display: "Thanks",Impact,"Arial Narrow",sans-serif`, `--text-display: clamp(56px,6.5vw,96px)`, `--text-h1: 56px`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 153px`, `line-height: 137.7px`, `font-weight: 800`, `letter-spacing: 3.06px`); CSS variables `--font-display: "Thanks", Impact, "Arial Narrow", sans-serif`, `--text-display: clamp(56px,6.5vw,96px)`, `--text-h1: 56px`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 136.8px`, `line-height: 123.12px`, `font-weight: 800`, `letter-spacing: 1.368px`); CSS variables `--text-h2: 40px`.
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-body: var(--fg-2)`, `--font-body: "Circular Std",system-ui,sans-serif`, `--leading-body: 1.5`; rule `body` (`font-size: var(--text-body)`, `line-height: var(--leading-body)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-mono: "SF Mono",Menlo,Consolas,monospace`, `--text-small: 14px`, `--text-caption: 12px`.
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-body: var(--fg-2)`, `--font-body: "Circular Std", system-ui, sans-serif`, `--leading-body: 1.5`; rule `body` (`font-size: var(--text-body)`, `line-height: var(--leading-body)`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-mono: "SF Mono", Menlo, Consolas, monospace`, `--text-small: 14px`, `--text-caption: 12px`.
 
 ---
 
@@ -236,7 +236,7 @@ Declare and consume these exact custom properties extracted from `www-glowingche
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#131313` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#262626` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#262626` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ffff00` — grounded in `.gc-menu__links a:active .gc-me... { color: yellow }` (`#ffff00`)
 - **Secondary / Muted Copy**: `#fffdb8` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#2f2f2f` — grounded in `var(--line-1)` in `:root` (`rgba(255,255,255,.12)`)
@@ -260,10 +260,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Ojuju`
 - **Body Font Stack**: `Circular Std`
 - **Monospace / Technical Font Stack**: `SF Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 153px`, `line-height: 137.7px`, `font-weight: 800`, `letter-spacing: 3.06px`); CSS variables `--font-display: "Thanks",Impact,"Arial Narrow",sans-serif`, `--text-display: clamp(56px,6.5vw,96px)`, `--text-h1: 56px`
+- **H1 Display Rule**: live computed `h1` (`font-size: 153px`, `line-height: 137.7px`, `font-weight: 800`, `letter-spacing: 3.06px`); CSS variables `--font-display: "Thanks", Impact, "Arial Narrow", sans-serif`, `--text-display: clamp(56px,6.5vw,96px)`, `--text-h1: 56px`
 - **H2 Section Rule**: live computed `h2` (`font-size: 136.8px`, `line-height: 123.12px`, `font-weight: 800`, `letter-spacing: 1.368px`); CSS variables `--text-h2: 40px`
-- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-body: var(--fg-2)`, `--font-body: "Circular Std",system-ui,sans-serif`, `--leading-body: 1.5`; rule `body` (`font-size: var(--text-body)`, `line-height: var(--leading-body)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-mono: "SF Mono",Menlo,Consolas,monospace`, `--text-small: 14px`, `--text-caption: 12px`
+- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-body: var(--fg-2)`, `--font-body: "Circular Std", system-ui, sans-serif`, `--leading-body: 1.5`; rule `body` (`font-size: var(--text-body)`, `line-height: var(--leading-body)`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-mono: "SF Mono", Menlo, Consolas, monospace`, `--text-small: 14px`, `--text-caption: 12px`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-glowingcheetah-com` (`Glowing Cheetah Studios · Father & Son Indie Game Studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -304,7 +304,7 @@ Scaffold `www-glowingcheetah-com` (`Glowing Cheetah Studios · Father & Son Indi
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.sc-host>` and `<section.gc-skip>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-glowingcheetah-com`)**: Orchestrate `<section.sc-host>` (`WE CRAFT STORIES`, `153.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-glowingcheetah-com`)**: Implement `native` progression up to `8559px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-glowingcheetah-com`)**: Implement `native` progression up to `8559px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-glowingcheetah-com`)**: WE CRAFT STORIES (0%) -> AN INDIE STUDIO (11%) -> #clip (33%) -> #team (44%) -> #team (67%) -> LOGAN SAUNDERS (78%) -> #contact (100%) -> WE'D LOVE TO HEAR FROM YOU! (100%).
 - **Hover Micro-Interaction (`www-glowingcheetah-com` · `primary_cta`)**: Animate `color, borderColor` with `0.12s cubic-bezier(0.2, 0.8, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Hover Micro-Interaction (`www-glowingcheetah-com` · `first_card`)**: Animate `color, borderColor` with `0.12s cubic-bezier(0.2, 0.8, 0.2, 1)` (`whileHover` / `whileTap`).

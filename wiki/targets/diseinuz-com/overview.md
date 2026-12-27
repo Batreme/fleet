@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: diseinuz-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://diseinuz.com/"
 final_url: "https://diseinuz.com/"
 status: analyzed

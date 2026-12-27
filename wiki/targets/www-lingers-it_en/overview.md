@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-lingers-it_en"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.lingers.it/en"
 final_url: "https://www.lingers.it/en"
 status: analyzed

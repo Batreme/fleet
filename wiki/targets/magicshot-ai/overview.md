@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: magicshot-ai"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://magicshot.ai"
 final_url: "https://magicshot.ai/"
 status: analyzed

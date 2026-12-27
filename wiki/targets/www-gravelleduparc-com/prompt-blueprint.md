@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-gravelleduparc-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-gravelleduparc-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Gravelle du Parc · Événement gravel bike — 2-4 octobre 2026** (`https://www.gravelleduparc.com/`). La Gravelle du Parc, c’est un week-end de gravel : vélo de gravelle le samedi, course à pied le dimanche. Plusieurs distances, expérience...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `#000000` ink, `#15663c` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffbf0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#15663c` accents.
@@ -155,7 +155,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.framer-597gjk>) — Commanditaire            | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.ssr-variant>) | https://www.gravelleduparc.com/      │
+│ [ FOOTER (<footer.framer-17xvn) | https://www.gravelleduparc.com/      │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -175,7 +175,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.framer-597gjk>) — 1-Col (Commanditaire)     | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.ssr-variant>) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.framer-17xvn) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -188,8 +188,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbf0` canvas, `
    - Landmark `<section class="framer-1qtcgda">` rendering section `Ils seront là! Et toi?` with copy *"Découvrir l'événement"*, asset references (`iM7hUimGereN8t0VwJyHekeIY.png`, `kPdF8fyktsGL7BKiYVgEs0g8Ozg.png`, `BPKxeJbv6FMQXmeKTCEyN570iaI.png`, `lenis.css`), and grid rule `.icon-align-center-horizontal:before { content: "\eb1b"; }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-597gjk> — `Les expériences`)**:
    - Landmark `<section class="framer-597gjk">` framing `Les expériences` and `Commanditaire` (*"S'inscrire maintenant"*) with `#baf1c5` surface cards, `#15663c` accents, and `.icon-align-end-horizontal:before { content: "\eb1d"; }`.
-5. **Colophon & Global Directory Footer (<footer.ssr-variant> — `https://www.gravelleduparc.com/`)**:
-   - Landmark `<footer class="ssr-variant">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.
+5. **Colophon & Global Directory Footer (<footer.framer-17xvneb-container> — `https://www.gravelleduparc.com/`)**:
+   - Landmark `<footer class="framer-17xvneb-container">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `GRAVELLE DU PARC` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `4%`): Active landmark `#video` · sticky/fixed elements: `2`
@@ -296,9 +296,9 @@ Scaffold `www-gravelleduparc-com` (`Gravelle du Parc · Événement gravel bike 
 4. **Interactive Detail & Feature Matrix (<section.framer-597gjk> — `Les expériences`)**:
    - DOM & Selectors: Landmark `<section class="framer-597gjk">` framing `Les expériences` and `Commanditaire` (*"S'inscrire maintenant"*) with `#baf1c5` surface cards, `#15663c` accents, and `.icon-align-end-horizontal:before { content: "\eb1d"; }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-597gjk> — Les expériences)** uses `10px`, `50%`, `4px`, `12px` radii, `#15663c` highlights, and assets (iM7hUimGereN8t0VwJyHekeIY.png, kPdF8fyktsGL7BKiYVgEs0g8Ozg.png, BPKxeJbv6FMQXmeKTCEyN570iaI.png).
-5. **Colophon & Global Directory Footer (<footer.ssr-variant> — `https://www.gravelleduparc.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="ssr-variant">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.
-   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ssr-variant> — https://www.gravelleduparc.com/)** aligns to `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `2px` lateral canvas padding with `16px` grid gap and attributes (data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-10-19T11:56:06.388Z", data-framer-page-optimized-at="2026-10-20T15:01:03.759Z").
+5. **Colophon & Global Directory Footer (<footer.framer-17xvneb-container> — `https://www.gravelleduparc.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="framer-17xvneb-container">` anchoring `Gravelle du Parc · Événement gra` footer links (`Overview · Index · Archive · About · Contact`), copy *"4 distances, des routes de gravier qui traversent les plus b"*, and `#222222` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-17xvneb-container> — https://www.gravelleduparc.com/)** aligns to `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `2px` lateral canvas padding with `16px` grid gap and attributes (data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-10-19T11:56:06.388Z", data-framer-page-optimized-at="2026-10-20T15:01:03.759Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"2–4 octobre 2026 · Wakefield, QC"*
@@ -322,7 +322,7 @@ Scaffold `www-gravelleduparc-com` (`Gravelle du Parc · Événement gravel bike 
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Framer Motion (`motion/react`) Layout Physics, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-gravelleduparc-com`)**: Orchestrate `<section.framer-3c888>` (`GRAVELLE DU PARC`, `112.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.44,0,0.56,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-gravelleduparc-com`)**: Implement `native` progression up to `23080px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-gravelleduparc-com`)**: Implement `native` progression up to `23080px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-gravelleduparc-com`)**: GRAVELLE DU PARC (0%) -> #video (4%) -> #levenement (16%) -> #schedule (28%) -> Les expériences (39%) -> #leparcours (50%) -> LE WEEKEND (61%) -> LE WEEKEND (65%).
 - **Hover & State Micro-Physics (`www-gravelleduparc-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-3c888>` and `<section.framer-1qtcgda>` with `cubic-bezier(0.44,0,0.56,1)` and `layoutId` active indicators.
 

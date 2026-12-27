@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-danielebuser-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-danielebuser-com` (**Daniele Buser · Creative Developer**)
 - **Production URL**: [https://www.danielebuser.com/](https://www.danielebuser.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×2484px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent)
 - **Summary**: Explore Daniele Buser's creative development projects: interactive 3D web experiences, WebGL experiments, and high-performance front-end...
 - **Total Clean CSS Variables Extracted**: `79` (curated live-grounded set below)
 

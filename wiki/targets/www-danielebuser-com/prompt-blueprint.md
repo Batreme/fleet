@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-danielebuser-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-danielebuser-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 3
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-danielebuser-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Daniele Buser · Creative Developer** (`https://www.danielebuser.com/`). Explore Daniele Buser's creative development projects: interactive 3D web experiences, WebGL experiments, and high-performance front-end...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f6f6` primary typography and `#ff4500` accents.
   - **Grounded Typographic Hierarchy**: Uses `neueHaasGrotesk` across display (`Projects '26`) and body copy, paired with `PP Neue Montreal Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -116,7 +116,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 - **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
 - **Selector `<section.pt-16>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<section.pb-64>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `2413px`, deepest scrollY reached `1513px` across `3` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -200,13 +200,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-danielebuser-com` (**Daniele Buser · Creative Developer** — `https://www.danielebuser.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff4500`).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0a0a0a` canvas, `#f6f6f6` ink, `#ff4500` accent).
 - **Identity & Domain Context**: Explore Daniele Buser's creative development projects: interactive 3D web experiences, WebGL experiments, and high-performance front-end...
 - **Primary Substrate**: `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f6f6f6`, **Accent / Highlight**: `#ff4500`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f6f6` primary typography and `#ff4500` accents.
   - **Grounded Typographic Hierarchy**: Uses `neueHaasGrotesk` across display (`Projects '26`) and body copy, paired with `PP Neue Montreal Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1408px` container bounds (`gap: var(--spacing)`, padding `16px`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-danielebuser-com` in your global stylesheet:
@@ -299,10 +299,10 @@ Scaffold `www-danielebuser-com` (`Daniele Buser · Creative Developer`) with the
 - **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
 - **Selector `<section.pt-16>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-danielebuser-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<section.pb-64>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Dynamic Hero Entry Choreography (`www-danielebuser-com`)**: Orchestrate `<section.pt-16>` (`Projects '26`, `208.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-danielebuser-com`)**: Implement `native` progression up to `2413px` across `3` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Dynamic Hero Entry Choreography (`www-danielebuser-com`)**: Orchestrate `<section.pt-16>` (`Projects '26`, `208.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`www-danielebuser-com`)**: Implement `native` progression up to `2413px` across `3` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-danielebuser-com`)**: Projects '26 (0%) -> Leonardo Berselli's Portfolio (56%) -> Say Hello. (100%).
 - **Hover & State Micro-Physics (`www-danielebuser-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.pt-16>` and `<section.pb-64>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`www-danielebuser-com`)**: Scaffold internal routes `/projects/leonardo-berselli-portfolio` (detail, direct), `/about` (about, direct), `/projects/ignition-finance` (detail, direct) sharing the global header/footer shell and design tokens.

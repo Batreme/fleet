@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: ellioteriksson-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 37.44px`, `line-height: 38.9376px`, `font-weight: 400`, `letter-spacing: -1.3104px`); CSS variables `--fs-display: clamp(36px, 4vw, 72px)`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 57.6px`, `line-height: 59.904px`, `font-weight: 400`, `letter-spacing: -2.592px`); CSS variables `--fs-lg: clamp(24px, 2.4vw, 40px)`
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.45`, `letter-spacing: -.01em`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`)
 
 ---
 
@@ -56,8 +56,8 @@ http_status: 200
 | `--kind-agency` | `var(--highlight)` | Design System Custom Token |
 | `--kind-client` | `#ff6fae` | Color / Atmospheric Token |
 | `--kind-personal` | `#ff5a36` | Color / Atmospheric Token |
-| `--font-wordmark` | `var(--font-wordmark-face,"Gossip"), Georgia, serif` | Typography / Scale Token |
-| `--font-mono` | `var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace` | Typography / Scale Token |
+| `--font-wordmark` | `var(--font-wordmark-face, "Gossip"), Georgia, serif` | Typography / Scale Token |
+| `--font-mono` | `var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace` | Typography / Scale Token |
 | `--gutter` | `3vw` | Layout / Spatial Grid Token |
 | `--gap` | `11px` | Layout / Spatial Grid Token |
 | `--header-h` | `52px` | Layout / Spatial Grid Token |

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dcspaces-co-uk"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "dcspaces-co-uk"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Chorley Builders · Extensions & Renovations · DC Carpentry** (`https://dcspaces.co.uk/`). Family-run builders in Chorley. House extensions, wall and chimney breast removals, kitchens and bespoke staircases across Lancashire. Fr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f1e9` canvas, `#000000` ink, `#6c8f6c` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f1e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#6c8f6c` accents.
@@ -319,7 +319,7 @@ Scaffold `dcspaces-co-uk` (`Chorley Builders · Extensions & Renovations · DC C
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.opening>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`dcspaces-co-uk`)**: Orchestrate `<section.hero>` (`Building & Renovation Specialists...`, `73.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.61,.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`dcspaces-co-uk`)**: Implement `native` progression up to `11093px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`dcspaces-co-uk`)**: Implement `native` progression up to `11093px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`dcspaces-co-uk`)**: Building & Renovation Speci... (0%) -> Everything your house needs... (8%) -> Structural Wall Removal (25%) -> Love where you live, but ru... (42%) -> Why Choose Us? (58%) -> Exceptional Craftsmanship &... (75%) -> Discover who we are, how we... (92%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`dcspaces-co-uk`)**: Replicate interactive menu toggle (`Services`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover Micro-Interaction (`dcspaces-co-uk` · `primary_cta`)**: Animate `transform, backgroundColor` with `0.25s, 0.25s, 0.25s, 0.25s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1)` (`whileHover` / `whileTap`).

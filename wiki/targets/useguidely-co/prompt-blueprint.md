@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: useguidely-co"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "useguidely-co"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **guidely - the hospitality of the future** (`https://useguidely.co/`). A smart guest app that answers questions any hour, recommends what is good right now, plans the day and takes room orders, all from one l...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#14110d` ink, `#9b7b4d` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#14110d` primary typography and `#9b7b4d` accents.
@@ -77,12 +77,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--ink` | `#222` | Typography Ink Token |
 | `--muted` | `#6f6f6f` | Color / Atmospheric Token |
 | `--line` | `rgba(0,0,0,.08)` | Color / Atmospheric Token |
-| `--font-display` | `Georgia,"Times New Roman",serif` | Typography / Scale Token |
+| `--font-display` | `Georgia, "Times New Roman", serif` | Typography / Scale Token |
 | `--vintage-filter` | `sepia(0.24) saturate(1.1) contrast(1.04) brightness(1.02)` | Design System Custom Token |
 | `--hop` | `center 42%` | Dimension / Scale Token |
-| `--font-name` | `system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif` | Typography / Scale Token |
-| `--font-body` | `system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif` | Typography / Scale Token |
-| `--font-mono` | `ui-monospace,SFMono-Regular,Menlo,monospace` | Typography / Scale Token |
+| `--font-name` | `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` | Typography / Scale Token |
+| `--font-body` | `system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` | Typography / Scale Token |
+| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, monospace` | Typography / Scale Token |
 | `--hero-ready` | `0` | Design System Custom Token |
 | `--reveal-delay` | `0ms` | Motion / Easing Token |
 | `--useguidely-co-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
@@ -98,10 +98,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia,"Times New Roman",serif`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia, "Times New Roman", serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 55.2px`, `font-weight: 600`, `letter-spacing: -2.1px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif`; rule `)body` (`line-height: inherit`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace,SFMono-Regular,Menlo,monospace`; rule `)small` (`font-size: 80%`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`; rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, monospace`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -221,12 +221,12 @@ Declare and consume these exact custom properties extracted from `useguidely-co`
   --ink: #222; /* Typography Ink Token (useguidely-co) */
   --muted: #6f6f6f; /* Color / Atmospheric Token (useguidely-co) */
   --line: rgba(0,0,0,.08); /* Color / Atmospheric Token (useguidely-co) */
-  --font-display: Georgia,"Times New Roman",serif; /* Typography / Scale Token (useguidely-co) */
+  --font-display: Georgia, "Times New Roman", serif; /* Typography / Scale Token (useguidely-co) */
   --vintage-filter: sepia(0.24) saturate(1.1) contrast(1.04) brightness(1.02); /* Design System Custom Token (useguidely-co) */
   --hop: center 42%; /* Dimension / Scale Token (useguidely-co) */
-  --font-name: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; /* Typography / Scale Token (useguidely-co) */
-  --font-body: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; /* Typography / Scale Token (useguidely-co) */
-  --font-mono: ui-monospace,SFMono-Regular,Menlo,monospace; /* Typography / Scale Token (useguidely-co) */
+  --font-name: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; /* Typography / Scale Token (useguidely-co) */
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; /* Typography / Scale Token (useguidely-co) */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; /* Typography / Scale Token (useguidely-co) */
   --hero-ready: 0; /* Design System Custom Token (useguidely-co) */
   --reveal-delay: 0ms; /* Motion / Easing Token (useguidely-co) */
   --useguidely-co-bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (useguidely-co) */
@@ -258,10 +258,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Geist`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia,"Times New Roman",serif`
+- **H1 Display Rule**: live computed `h1` (`font-size: 87.84px`, `line-height: 74.664px`, `font-weight: 700`, `letter-spacing: -3.9528px`); CSS variables `--font-display: Georgia, "Times New Roman", serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 60px`, `line-height: 55.2px`, `font-weight: 600`, `letter-spacing: -2.1px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif`; rule `)body` (`line-height: inherit`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace,SFMono-Regular,Menlo,monospace`; rule `)small` (`font-size: 80%`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`; rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, monospace`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `useguidely-co` (`guidely - the hospitality of the future`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -303,7 +303,7 @@ Scaffold `useguidely-co` (`guidely - the hospitality of the future`) with these 
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-sec>` and `<section.mt-12>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`useguidely-co`)**: Orchestrate `<section.hero-sec>` (`The smart app for your guests.`, `87.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`useguidely-co`)**: Implement `native` progression up to `3643px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`useguidely-co`)**: Implement `native` progression up to `3643px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`useguidely-co`)**: Hero (0%) -> What is a smart app? (31%) -> AI reads your documents (62%) -> Hang the sign. We've got th... (93%) -> Hang the sign. We've got th... (100%).
 - **Navigation Drawer / Menu State (`useguidely-co`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`useguidely-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero-sec>` and `<section.mt-12>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.

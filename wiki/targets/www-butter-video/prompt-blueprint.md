@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-butter-video"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-butter-video"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Butter Video · Online Video Editor Engineered for Creativity** (`https://www.butter.video/`). The first video editor and design platform built with creative code for creative teams. It's a whole new timeline.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1e1e1e`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e1e1e` accents.
@@ -93,8 +93,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1
 | `--butter-green` | `#63AD45` | Color / Atmospheric Token |
 | `--butter-yellow` | `#E9D352` | Color / Atmospheric Token |
 | `--butter-pink` | `#F9ABFF` | Typography Ink Token |
-| `--butter-font-primary` | `'DieGrotesk','DieGrotesk Fallback'` | Brand / Palette Token |
-| `--butter-font-secondary` | `'ABCDiatype','ABCDiatype Fallback'` | Brand / Palette Token |
+| `--butter-font-primary` | `'DieGrotesk', 'DieGrotesk Fallback'` | Brand / Palette Token |
+| `--butter-font-secondary` | `'ABCDiatype', 'ABCDiatype Fallback'` | Brand / Palette Token |
 | `--butter-ease-out` | `cubic-bezier(0.200, 0.715, 0.205, 0.990)` | Motion / Easing Token |
 
 ---
@@ -227,8 +227,8 @@ Declare and consume these exact custom properties extracted from `www-butter-vid
   --butter-green: #63AD45; /* Color / Atmospheric Token (www-butter-video) */
   --butter-yellow: #E9D352; /* Color / Atmospheric Token (www-butter-video) */
   --butter-pink: #F9ABFF; /* Typography Ink Token (www-butter-video) */
-  --butter-font-primary: 'DieGrotesk','DieGrotesk Fallback'; /* Brand / Palette Token (www-butter-video) */
-  --butter-font-secondary: 'ABCDiatype','ABCDiatype Fallback'; /* Brand / Palette Token (www-butter-video) */
+  --butter-font-primary: 'DieGrotesk', 'DieGrotesk Fallback'; /* Brand / Palette Token (www-butter-video) */
+  --butter-font-secondary: 'ABCDiatype', 'ABCDiatype Fallback'; /* Brand / Palette Token (www-butter-video) */
   --butter-ease-out: cubic-bezier(0.200, 0.715, 0.205, 0.990); /* Motion / Easing Token (www-butter-video) */
 }
 
@@ -311,7 +311,7 @@ Scaffold `www-butter-video` (`Butter Video · Online Video Editor Engineered for
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-butter-video`)**: Orchestrate `<section.hsoZjO>` (`Engineered for Creativity Enginee...`, `107.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-butter-video`)**: Implement `native` progression up to `14365px` across `2` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-butter-video`)**: Implement `native` progression up to `14365px` across `2` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-butter-video`)**: Engineered for Creativity E... (0%) -> Viewport (100%).
 - **Hover & State Micro-Physics (`www-butter-video`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hsoZjO>` and `<section.glnUmG>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 

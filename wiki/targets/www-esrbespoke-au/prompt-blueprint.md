@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-esrbespoke-au"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-esrbespoke-au"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ESR** (`https://www.esrbespoke.au/`). Three decades of restoring excellence and reigniting the joy of the drive.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
@@ -73,7 +73,6 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | `--background-rgb` | `255,255,255` | Canvas / Surface Token |
 | `--border-rgb` | `0,0,0` | Elevation / Border Token |
 | `--scrollbarWidth` | `0px` | Layout / Spatial Grid Token |
-| `--body-font` | `"__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif` | Typography / Scale Token |
 | `--foreground` | `#fff` | Typography Ink Token |
 | `--background` | `#ffffff` | Canvas / Surface Token |
 | `--border` | `rgba(0,0,0,0.1)` | Elevation / Border Token |
@@ -85,6 +84,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | `--www-esrbespoke-a-border` | `#e6e6e6` | Structural Border (computed-derived) |
 | `--www-esrbespoke-a-container` | `1376px` | Container Bound (computed-derived) |
 | `--www-esrbespoke-a-gap` | `16px` | Grid Gutter (computed-derived) |
+| `--www-esrbespoke-a-pad` | `32px` | Lateral Padding (computed-derived) |
 
 ---
 
@@ -98,7 +98,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`); rule `)h1` (`font-size: 2.375rem`, `line-height: 1.1`, `letter-spacing: -.01em`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`); rule `)h2` (`font-size: 1.375rem`, `line-height: 1.3`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`; rule `)body` (`line-height: inherit`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); rule `)body` (`line-height: inherit`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`); rule `)small` (`font-size: 80%`).
 
 ---
@@ -219,7 +219,6 @@ Declare and consume these exact custom properties extracted from `www-esrbespoke
   --background-rgb: 255,255,255; /* Canvas / Surface Token (www-esrbespoke-au) */
   --border-rgb: 0,0,0; /* Elevation / Border Token (www-esrbespoke-au) */
   --scrollbarWidth: 0px; /* Layout / Spatial Grid Token (www-esrbespoke-au) */
-  --body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif; /* Typography / Scale Token (www-esrbespoke-au) */
   --foreground: #fff; /* Typography Ink Token (www-esrbespoke-au) */
   --background: #ffffff; /* Canvas / Surface Token (www-esrbespoke-au) */
   --border: rgba(0,0,0,0.1); /* Elevation / Border Token (www-esrbespoke-au) */
@@ -231,6 +230,7 @@ Declare and consume these exact custom properties extracted from `www-esrbespoke
   --www-esrbespoke-a-border: #e6e6e6; /* Structural Border (computed-derived) (www-esrbespoke-au) */
   --www-esrbespoke-a-container: 1376px; /* Container Bound (computed-derived) (www-esrbespoke-au) */
   --www-esrbespoke-a-gap: 16px; /* Grid Gutter (computed-derived) (www-esrbespoke-au) */
+  --www-esrbespoke-a-pad: 32px; /* Lateral Padding (computed-derived) (www-esrbespoke-au) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -258,7 +258,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 62px`, `line-height: 58.9px`, `font-weight: 500`, `letter-spacing: -0.62px`); rule `)h1` (`font-size: 2.375rem`, `line-height: 1.1`, `letter-spacing: -.01em`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 40px`, `font-weight: 500`, `letter-spacing: -0.4px`); rule `)h2` (`font-size: 1.375rem`, `line-height: 1.3`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); CSS variables `--body-font: "__bodyFont_0f148b","__bodyFont_Fallback_0f148b",helvetica,arial,sans-serif`; rule `)body` (`line-height: inherit`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 300`); rule `)body` (`line-height: inherit`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 14px`, `font-weight: 300`, `letter-spacing: 1.26px`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -300,7 +300,7 @@ Scaffold `www-esrbespoke-au` (`ESR`) with these exact structural regions, extrac
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-esrbespoke-au`)**: Orchestrate `<section.w-auto>` (`Exceptional is our standard`, `62.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-esrbespoke-au`)**: Implement `native` progression up to `6870px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-esrbespoke-au`)**: Implement `native` progression up to `6870px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-esrbespoke-au`)**: Exceptional is our standard (0%) -> ESR is recognised as an off... (14%) -> Section @ 28% (28%) -> Section @ 43% (43%) -> At ESR, we offer a complete... (71%) -> Section @ 85% (85%) -> Footer (100%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`www-esrbespoke-au`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-esrbespoke-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.w-auto>` and `<section.items-end>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.

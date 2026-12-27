@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: vc-prty-jp"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://vc.prty.jp/"
 final_url: "https://vc.prty.jp/"
 status: analyzed

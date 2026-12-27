@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-flatlineagency-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-flatlineagency-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Shopify, Marketing & AI Agency Amsterdam · Flatline** (`https://www.flatlineagency.com/`). Flatline is a Shopify Platinum Partner in Amsterdam. We build, migrate and grow Shopify Plus stores and run marketing and AI for premium...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#ff2142` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2142` accents.
@@ -61,7 +61,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#f3f0e9` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e7e4dd` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e7e4dd` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2142` | `var(--token-523425b1-9af9-406c-86b2-b80d42d167c2)` in `:root` |
 | **Secondary / Muted Copy** | `#050505` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dedbd6` | `var(--border-color)` in `:root` (`8883`) |
@@ -244,7 +244,7 @@ Declare and consume these exact custom properties extracted from `www-flatlineag
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f3f0e9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#e7e4dd` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#e7e4dd` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff2142` — grounded in `var(--token-523425b1-9af9-406c-86b2-b80d42d167c2)` in `:root`
 - **Secondary / Muted Copy**: `#050505` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dedbd6` — grounded in `var(--border-color)` in `:root` (`8883`)
@@ -314,7 +314,7 @@ Scaffold `www-flatlineagency-com` (`Shopify, Marketing & AI Agency Amsterdam · 
 - **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-flatlineagency-com`)**: Orchestrate `<section.framer-yjze81>` (`THE LUXURY STANDARD IN DIGITAL`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.44,0,.56,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-flatlineagency-com`)**: Implement `native` progression up to `7042px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-flatlineagency-com`)**: Implement `native` progression up to `7042px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-flatlineagency-com`)**: THE LUXURY STANDARD IN DIGITAL (0%) -> THE LUXURY STANDARD IN DIGITAL (14%) -> Commerce (28%) -> Section @ 55% (55%) -> About us (69%) -> Ecommerce platforms compare... (83%) -> Let’s work together (97%) -> We’d love to hear about you... (100%).
 - **Hover Micro-Interaction (`www-flatlineagency-com` · `primary_cta`)**: Animate `opacity` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-flatlineagency-com`)**: Scaffold internal routes `/cases` (listing, SPA), `/services/ecommerce` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.

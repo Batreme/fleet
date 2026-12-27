@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: equitifyasset-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "equitifyasset-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#fbfbfb` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **EquitiFy Assets · Home** (`https://equitifyasset.com/`). We source off-market commercial property, run the acquisition end to end, and hand you 100% ownership. No syndicates, no partners.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#fbfbfb` canvas, `#000000` ink, `#c83e07` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfbfb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c83e07` accents.
@@ -61,7 +61,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#fbfbfb` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#fbfbfb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#eeeeee` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#eeeeee` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#c83e07` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#0077c6` | contrast-calibrated muted step derived from `.framer-ebH8S .framer-1kgve6p { color: #0099ff }` |
 | **Structural Hairline Border** | `#e2e2e2` | `var(--border-color)` in `:root` |
@@ -239,7 +239,7 @@ Declare and consume these exact custom properties extracted from `equitifyasset-
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fbfbfb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#eeeeee` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#eeeeee` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#c83e07` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#0077c6` — grounded in contrast-calibrated muted step derived from `.framer-ebH8S .framer-1kgve6p { color: #0099ff }`
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `var(--border-color)` in `:root`
@@ -311,7 +311,7 @@ Scaffold `equitifyasset-com` (`EquitiFy Assets · Home`) with these exact struct
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`equitifyasset-com`)**: Orchestrate `<div.framer-7dSme>` (`100%`, `78.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`equitifyasset-com`)**: Implement `native` progression up to `8504px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`equitifyasset-com`)**: Implement `native` progression up to `8504px` across `8` chapters via Framer Motion (`motion/react`) + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`equitifyasset-com`)**: Own the Deal, Skip the Synd... (0%) -> Own the Deal, Skip the Synd... (11%) -> Own the Deal, Skip the Synd... (22%) -> Own the Deal, Skip the Synd... (45%) -> Own the Deal, Skip the Synd... (56%) -> Own the Deal, Skip the Synd... (78%) -> Own the Deal, Skip the Synd... (89%) -> Own the Deal, Skip the Synd... (100%).
 - **Hover & State Micro-Physics (`equitifyasset-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.framer-7dSme>` and `<div.framer-b5Z7g>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 

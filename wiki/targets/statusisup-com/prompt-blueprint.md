@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: statusisup-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "statusisup-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f5f3ea` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Status Is UP — Index für Service-Uptime, Performance & Zuverlässigkeit** (`https://statusisup.com/`). Entdecken Sie Dienste mit geringer beobachteter Ausfallaktivität über einen quellverknüpften Index für Service-Uptime, Performance und Zu...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f5f3ea` canvas, `#000000` ink, `#085cc7` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#085cc7` accents.
@@ -310,7 +310,7 @@ Scaffold `statusisup-com` (`Status Is UP — Index für Service-Uptime, Performa
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-shell>` and `<section.ticker-bar>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`statusisup-com`)**: Orchestrate `<section.hero-shell>` (`WEITERMACHEN.`, `158.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`statusisup-com`)**: Implement `native` progression up to `5277px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`statusisup-com`)**: Implement `native` progression up to `5277px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`statusisup-com`)**: WEITERMACHEN. (0%) -> Teste auf dem Smartphone, d... (19%) -> FINDEN SIE DIENSTE, DIE BER... (39%) -> GUTE NACHRICHTEN BRAUCHEN G... (58%) -> Beobachten (78%) -> IHR GRÜNES LICHT KANN MEHR... (97%) -> Footer (100%).
 - **Hover Micro-Interaction (`statusisup-com` · `primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.16s, 0.16s, 0.16s cubic-bezier(0.23, 1, 0.32, 1), ease, ease` (`whileHover` / `whileTap`).
 

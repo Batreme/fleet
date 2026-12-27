@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-aaronbrimhall-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -48,7 +48,7 @@ http_status: 200
 |---|---|---|
 | `--black` | `#101010` | Canvas / Surface Token |
 | `--pink` | `#fe019a` | Typography Ink Token |
-| `--font-family` | `"IBM Plex Mono",sans-serif` | Typography / Scale Token |
+| `--font-family` | `"IBM Plex Mono", sans-serif` | Typography / Scale Token |
 | `--ab-pink` | `#fe019a` | Typography Ink Token |
 | `--ab-black` | `#101010` | Canvas / Surface Token |
 | `--ab-ease-osmo` | `cubic-bezier(0.625, 0.05, 0, 1)` | Motion / Easing Token |

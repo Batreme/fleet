@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-alexadevaney-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-alexadevaney-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **North County San Diego Luxury Homes – Alexa Devaney** (`https://www.alexadevaney.com/`). Alexa Devaney, Senior Realtor Associate with The Oppenheim Group, helps families buy and sell luxury homes from Encinitas and Carlsbad to...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas, `#000000` ink, `#000080` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f6f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000080` accents.
@@ -79,9 +79,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas
 | `--taupe-overlay` | `rgba(136,120,106,0.4)` | Color / Atmospheric Token |
 | `--cream` | `#FBF9F7` | Color / Atmospheric Token |
 | `--white` | `#FFFFFF` | Canvas / Surface Token |
-| `--heading-font` | `"Montserrat",sans-serif` | Typography Ink Token |
-| `--display-font` | `"Montserrat",sans-serif` | Typography / Scale Token |
-| `--body-font` | `"Montserrat",sans-serif` | Typography / Scale Token |
+| `--heading-font` | `"Montserrat", sans-serif` | Typography Ink Token |
+| `--display-font` | `"Montserrat", sans-serif` | Typography / Scale Token |
+| `--body-font` | `"Montserrat", sans-serif` | Typography / Scale Token |
 | `--rail-gutter` | `max(25px,calc((100% - 1370px) / 2 + 25px))` | Layout / Spatial Grid Token |
 | `--cat` | `#7fb0c4` | Color / Atmospheric Token |
 | `--ag-top` | `96px` | Dimension / Scale Token |
@@ -100,9 +100,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f7f6f4` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 84px`, `line-height: 89.04px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--display-font: "Montserrat",sans-serif`; rule `h1` (`font-size: clamp(38px,5.4vw,72px)`, `line-height: 1.02`, `letter-spacing: -1.4px`, `font-weight: 300`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 84px`, `line-height: 89.04px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--display-font: "Montserrat", sans-serif`; rule `h1` (`font-size: clamp(38px,5.4vw,72px)`, `line-height: 1.02`, `letter-spacing: -1.4px`, `font-weight: 300`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 49.68px`, `font-weight: 500`); rule `h2` (`font-size: 30px`, `letter-spacing: 1px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: "Montserrat",sans-serif`; rule `p` (`font-size: 16px`, `line-height: 1.7`, `letter-spacing: 1px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: "Montserrat", sans-serif`; rule `p` (`font-size: 16px`, `line-height: 1.7`, `letter-spacing: 1px`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 
 ---
@@ -226,9 +226,9 @@ Declare and consume these exact custom properties extracted from `www-alexadevan
   --taupe-overlay: rgba(136,120,106,0.4); /* Color / Atmospheric Token (www-alexadevaney-com) */
   --cream: #FBF9F7; /* Color / Atmospheric Token (www-alexadevaney-com) */
   --white: #FFFFFF; /* Canvas / Surface Token (www-alexadevaney-com) */
-  --heading-font: "Montserrat",sans-serif; /* Typography Ink Token (www-alexadevaney-com) */
-  --display-font: "Montserrat",sans-serif; /* Typography / Scale Token (www-alexadevaney-com) */
-  --body-font: "Montserrat",sans-serif; /* Typography / Scale Token (www-alexadevaney-com) */
+  --heading-font: "Montserrat", sans-serif; /* Typography Ink Token (www-alexadevaney-com) */
+  --display-font: "Montserrat", sans-serif; /* Typography / Scale Token (www-alexadevaney-com) */
+  --body-font: "Montserrat", sans-serif; /* Typography / Scale Token (www-alexadevaney-com) */
   --rail-gutter: max(25px,calc((100% - 1370px) / 2 + 25px)); /* Layout / Spatial Grid Token (www-alexadevaney-com) */
   --cat: #7fb0c4; /* Color / Atmospheric Token (www-alexadevaney-com) */
   --ag-top: 96px; /* Dimension / Scale Token (www-alexadevaney-com) */
@@ -265,9 +265,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Montserrat`
 - **Body Font Stack**: `Montserrat`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 84px`, `line-height: 89.04px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--display-font: "Montserrat",sans-serif`; rule `h1` (`font-size: clamp(38px,5.4vw,72px)`, `line-height: 1.02`, `letter-spacing: -1.4px`, `font-weight: 300`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 84px`, `line-height: 89.04px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--display-font: "Montserrat", sans-serif`; rule `h1` (`font-size: clamp(38px,5.4vw,72px)`, `line-height: 1.02`, `letter-spacing: -1.4px`, `font-weight: 300`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 43.2px`, `line-height: 49.68px`, `font-weight: 500`); rule `h2` (`font-size: 30px`, `letter-spacing: 1px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: "Montserrat",sans-serif`; rule `p` (`font-size: 16px`, `line-height: 1.7`, `letter-spacing: 1px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font: "Montserrat", sans-serif`; rule `p` (`font-size: 16px`, `line-height: 1.7`, `letter-spacing: 1px`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -310,7 +310,7 @@ Scaffold `www-alexadevaney-com` (`North County San Diego Luxury Homes – Alexa 
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.video-section>` and `<section.hn-statement>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-alexadevaney-com`)**: Orchestrate `<section.video-section>` (`A Family-First Realtor for North...`, `84.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`www-alexadevaney-com`)**: Implement `native` progression up to `7606px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-alexadevaney-com`)**: Implement `native` progression up to `7606px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-alexadevaney-com`)**: A Family-First Realtor for... (0%) -> For more than ten years I h... (13%) -> Featured Properties (25%) -> Carlsbad (38%) -> Meet Alexa Devaney (63%) -> Raising My Family Here, Too (76%) -> LET'S TALK ABOUT YOUR NEXT... (89%) -> Footer (100%).
 - **Navigation Drawer / Menu State (`www-alexadevaney-com`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`www-alexadevaney-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.video-section>` and `<section.hn-statement>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.

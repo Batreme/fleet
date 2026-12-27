@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: legacybridge-software"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "legacybridge-software"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI Document Entry for AS/400 & Legacy Systems · LegacyBridge** (`https://legacybridge.software/`). An AI agent that reads invoices, orders and claims and keys them into AS/400 (IBM i), mainframe and other legacy systems. Human approval,...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#082a1c` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#082a1c` accents.
@@ -306,7 +306,7 @@ Scaffold `legacybridge-software` (`AI Document Entry for AS/400 & Legacy Systems
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.compare-cards>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`legacybridge-software`)**: Orchestrate `<section.hero>` (`Stop retyping invoices, claims an...`, `68.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`legacybridge-software`)**: Implement `native` progression up to `19851px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`legacybridge-software`)**: Implement `native` progression up to `19851px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`legacybridge-software`)**: Stop retyping invoices, cla... (0%) -> Your AS/400 (IBM i) system... (4%) -> Run the controlled proof (18%) -> legacy bridge can process... (31%) -> legacy bridge can process... (45%) -> Keep the system. Remove the... (58%) -> Built by a team that serves... (72%) -> What people say once the ty... (76%).
 - **Hover & State Micro-Physics (`legacybridge-software`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.compare-cards>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`legacybridge-software`)**: Scaffold internal routes `/solutions/` (listing, MPA), `/case-studies/sele-dent/` (detail, direct), `/blog/` (listing, direct) sharing the global header/footer shell and design tokens.

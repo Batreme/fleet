@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: inks-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "inks-studio"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas
 
 - **Brand Essence & Persona**: **Ink Studio - UI UX Design, CRO & Webflow Development Agency** (`http://inks.studio/`). Ink Studio is a UI/UX design and CRO agency. We build high-converting Webflow sites, mobile & web apps, and design systems for SaaS and s...
 - **Final Redirected URL**: [https://www.inks.studio/](https://www.inks.studio/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -325,7 +325,7 @@ Scaffold `inks-studio` (`Ink Studio - UI UX Design, CRO & Webflow Development Ag
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`inks-studio`)**: Orchestrate `<section.section-featured-item>` (`Level up your SaaS.Turn sign-ups...`, `44.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`inks-studio`)**: Implement `native` progression up to `9346px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`inks-studio`)**: Implement `native` progression up to `9346px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`inks-studio`)**: Level up your SaaS.Turn sig... (0%) -> Trusted by founders. Built... (10%) -> Four Ways We Turn Your UX I... (30%) -> UX Design Company Trusted B... (40%) -> UI/UX Complete (60%) -> Here's What Founders Say Ab... (70%) -> Stop Losing Users to Bad UX (91%) -> Footer (100%).
 - **Hover & State Micro-Physics (`inks-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.section-featured-item>` and `<section.section-service>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`inks-studio`)**: Scaffold internal routes `/work` (listing, MPA), `/project/tactical-arbitrage` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.

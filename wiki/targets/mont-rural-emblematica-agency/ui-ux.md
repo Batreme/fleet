@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: mont-rural-emblematica-agency"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -55,12 +55,12 @@ http_status: 200
 | `--line-height` | `1` | Typography / Scale Token |
 | `--dot` | `calc(var(--size)/2)` | Design System Custom Token |
 | `--offset-y` | `calc((1em*var(--line-height) - var(--size))/2)` | Dimension / Scale Token |
-| `--t-headline-font` | `'Playfair',Arial,sans-serif` | Typography / Scale Token |
-| `--t-text-font` | `'Arial',Arial,sans-serif` | Typography Ink Token |
+| `--t-headline-font` | `'Playfair', Arial, sans-serif` | Typography / Scale Token |
+| `--t-text-font` | `'Arial', Arial, sans-serif` | Typography Ink Token |
 | `--uc-typo-fontsize-Bi2HZBV1z` | `82px` | Typography / Scale Token |
 | `--uc-typo-fontweight-Bi2HZBV1z` | `400` | Typography / Scale Token |
 | `--uc-typo-letterspacing-Bi2HZBV1z` | `-6.5px` | Layout / Spatial Grid Token |
-| `--uc-typo-fontfamily-Bi2HZBV1z` | `var(--t-headline-font,Arial)` | Typography / Scale Token |
+| `--uc-typo-fontfamily-Bi2HZBV1z` | `var(--t-headline-font, Arial)` | Typography / Scale Token |
 | `--uc-typo-lineheight-Bi2HZBV1z` | `.9` | Layout / Spatial Grid Token |
 
 ---

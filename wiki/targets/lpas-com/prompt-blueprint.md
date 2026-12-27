@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lpas-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lpas-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LPAS - Architecture and Interiors** (`https://lpas.com/`). Clear Process. Creative Results. Human-centered. Always Curious. At LPAS, we design with people at the center and purpose at every turn.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0e0e0e` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0e0e0e` accents.
@@ -109,9 +109,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.14,.83,.4,1)`, `cubic-bezier(0,0,.13,.99)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
+- **Selector `.is-previous-container:after`**: `transition: opacity .5s ease` extracted from `lpas-com` stylesheet.
 - **Selector `.lazyloaded`**: `transition: opacity .3s` extracted from `lpas-com` stylesheet.
 - **Selector `.blob`**: `transition: scale .1s,opacity .1s` extracted from `lpas-com` stylesheet.
-- **Selector `.blockHeaderMarkets__contentLabel--back`**: `transition: gap .3s cubic-bezier(.14,.83,.4,1)` extracted from `lpas-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.14,.83,.4,1)`)**: Governs interactive state transitions across `<header.mainHeader>` and `<section.blockIntroGeneral>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -295,14 +295,14 @@ Scaffold `lpas-com` (`LPAS - Architecture and Interiors`) with these exact struc
 - `html { font-size:62.5% }`
 - `.font-3XL { letter-spacing:0rem }`
 - **Per-Selector Transition Rules**:
+- **Selector `.is-previous-container:after`**: `transition: opacity .5s ease` extracted from `lpas-com` stylesheet.
 - **Selector `.lazyloaded`**: `transition: opacity .3s` extracted from `lpas-com` stylesheet.
 - **Selector `.blob`**: `transition: scale .1s,opacity .1s` extracted from `lpas-com` stylesheet.
-- **Selector `.blockHeaderMarkets__contentLabel--back`**: `transition: gap .3s cubic-bezier(.14,.83,.4,1)` extracted from `lpas-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.14,.83,.4,1)`)**: Governs interactive state transitions across `<header.mainHeader>` and `<section.blockIntroGeneral>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`lpas-com`)**: Orchestrate `<section.homeHero>` (`We’re a process driven architectu...`, `75.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.14,.83,.4,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`lpas-com`)**: Implement `native` progression up to `9363px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`lpas-com`)**: Implement `native` progression up to `9363px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`lpas-com`)**: We’re a process driven arch... (0%) -> We’re a process driven arch... (10%) -> We’re a process driven arch... (30%) -> We’re a process driven arch... (40%) -> Clear Process. Creative Res... (60%) -> Section @ 70% (70%) -> Sacramento (90%) -> Sacramento (100%).
 - **Navigation Drawer / Menu State (`lpas-com`)**: Replicate interactive menu toggle (`Toggle navigation menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
 - **Hover & State Micro-Physics (`lpas-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.homeHero>` and `<section.blockIntroGeneral>` with `cubic-bezier(.14,.83,.4,1)` and `layoutId` active indicators.

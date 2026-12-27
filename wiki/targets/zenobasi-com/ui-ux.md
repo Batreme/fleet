@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: zenobasi-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -68,11 +68,11 @@ http_status: 200
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.lenis> — `zenobasi-com`)**:
    - Landmark `<nav class="lenis">` (`1440x111px`) hosting `Zen Obasi — Art Director` navigation (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), DOM attributes (`data-copy="lines"`, `data-copy="lines"`, `data-copy="lines"`), and stylesheet rule `body { font-family:var(--font-sans),sans-serif;background-color:var(--base-300)... }`.
-2. **Hero Stage & Focal Lead (<main.menu-toggle> — `Zen Obasi, Art Director`)**:
-   - Landmark `<main class="menu-toggle">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<main.nav-mask> — `ART DIRECTION / VISUAL IDENTITY`)**:
-   - Landmark `<main class="nav-mask">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
-4. **Interactive Detail & Feature Matrix (<main.nav-line> — `Art Direction / Visual Identity`)**:
-   - Landmark `<main class="nav-line">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
+2. **Hero Stage & Focal Lead (<main.container> — `Zen Obasi, Art Director`)**:
+   - Landmark `<main class="container">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.menu-toggle> — `ART DIRECTION / VISUAL IDENTITY`)**:
+   - Landmark `<main class="menu-toggle">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
+4. **Interactive Detail & Feature Matrix (<main.nav-mask> — `Art Direction / Visual Identity`)**:
+   - Landmark `<main class="nav-mask">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
 5. **Colophon & Global Directory Footer (<footer.footer-pinned> — `https://zenobasi.com`)**:
    - Landmark `<footer class="footer-pinned footer-simple">` anchoring `Zen Obasi — Art Director` footer links (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), copy *"Zen Obasi Zen Obasi"*, and `#383838` structural dividers.

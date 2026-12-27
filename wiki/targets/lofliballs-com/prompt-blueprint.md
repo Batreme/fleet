@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lofliballs-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lofliballs-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#fafeff` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LoFli Balls—Innovative Training Tools for Youth Athletes – Lofli** (`http://lofliballs.com`). LoFli Balls are weighted training tools with emulated stitching to mimic the feel of a real ball. Flying about half the distance of a sta...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#fafeff` / `#1990c6`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -190,7 +190,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#fafeff` / `#
 3. **Primary Showcase & Content Grid (<section.gw-hero> — `Swing hard Fly low`)**:
    - Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`shop.app`, `accelerated-checkout-backwards-co...`, `albert-sans-var.woff2`, `alumni-sans-var.woff2`), and grid rule `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Less Chasing. More Hitting.`)**:
-   - Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-word { display:inline-block }`.
+   - Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`.
 5. **Colophon & Global Directory Footer (<footer.gw-footer> — `http://lofliballs.com`)**:
    - Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#108474` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -303,7 +303,7 @@ Scaffold `lofliballs-com` (`LoFli Balls—Innovative Training Tools for Youth At
    - DOM & Selectors: Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`shop.app`, `accelerated-checkout-backwards-co...`, `albert-sans-var.woff2`, `alumni-sans-var.woff2`), and grid rule `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.gw-hero> — Swing hard Fly low)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 64px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Less Chasing. More Hitting.`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-word { display:inline-block }`.
+   - DOM & Selectors: Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — Less Chasing. More Hitting.)** uses `4px`, `999px`, `2px`, `24px` radii, `#1990c6` highlights, and assets (shop.app, accelerated-checkout-backwards-co..., albert-sans-var.woff2).
 5. **Colophon & Global Directory Footer (<footer.gw-footer> — `http://lofliballs.com`)**:
    - DOM & Selectors: Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#108474` structural dividers.
@@ -320,9 +320,9 @@ Scaffold `lofliballs-com` (`LoFli Balls—Innovative Training Tools for Youth At
 - **Extracted Stylesheet Rules (`lofliballs-com`)**:
 - `.gw-type-h1 { font-size:calc(1rem * var(--type-scale) * var(--type-scale) * var(--type... }`
 - `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`
+- `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`
 - `.gw-word { display:inline-block }`
 - `.gw-marquee__track { display:flex;width:max-content }`
-- `.gw-media-text__inner { display:grid;gap:calc(var(--space) * 4);align-items:center }`
 - **Per-Selector Transition Rules**:
 - **Selector `.gw-model__poster`**: `transition: opacity .3s` extracted from `lofliballs-com` stylesheet.
 - **Selector `.gw-showcase-card__img`**: `transition: transform .4s ease` extracted from `lofliballs-com` stylesheet.
@@ -331,7 +331,7 @@ Scaffold `lofliballs-com` (`LoFli Balls—Innovative Training Tools for Youth At
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`lofliballs-com`)**: Orchestrate `<section.shopify-section>` (`SWING HARD FLY LOW`, `259.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`lofliballs-com`)**: Implement `native` progression up to `7969px` across `6` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`lofliballs-com`)**: Implement `native` progression up to `7969px` across `6` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`lofliballs-com`)**: SWING HARD FLY LOW (0%) -> Less Chasing. More Hitting. (12%) -> #shopify-section-template--... (24%) -> LoFli Baseball (36%) -> THE INSIDE STORY. (48%) -> Play Anywhere (60%).
 - **Hover & State Micro-Physics (`lofliballs-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.gw-hero>` with `cubic-bezier(.34,1.56,.64,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`lofliballs-com`)**: Scaffold internal routes `/collections/all` (detail, direct), `/products/lofli-baseball` (detail, direct), `/products/lofli-softball` (detail, direct) sharing the global header/footer shell and design tokens.

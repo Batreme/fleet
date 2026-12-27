@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seemecreative-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "seemecreative-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **SEE ME Creative** (`https://seemecreative.com/`). SEE ME emerged from the desire to forge a creative environment that reimagines the ways in which we tell, create, and share stories.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `#333333` ink, `#f05304` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f7f7` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#f05304` accents.
@@ -86,9 +86,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f7f7` canvas, `
 | `--unit-gap` | `25px` | Layout / Spatial Grid Token |
 | `--unit-max-width` | `1800px` | Layout / Spatial Grid Token |
 | `--unit-header-height` | `66px` | Layout / Spatial Grid Token |
-| `--font-primary` | `"ABC Favorit",sans-serif` | Brand / Palette Token |
-| `--font-secondary` | `"Cardinal Fruit Web",serif` | Brand / Palette Token |
-| `--font-tertiary` | `"ABC Favorit Mono",monospace` | Typography / Scale Token |
+| `--font-primary` | `"ABC Favorit", sans-serif` | Brand / Palette Token |
+| `--font-secondary` | `"Cardinal Fruit Web", serif` | Brand / Palette Token |
+| `--font-tertiary` | `"ABC Favorit Mono", monospace` | Typography / Scale Token |
 | `--easing-motion` | `cubic-bezier(0.4,0,0.2,1)` | Motion / Easing Token |
 
 ---
@@ -227,9 +227,9 @@ Declare and consume these exact custom properties extracted from `seemecreative-
   --unit-gap: 25px; /* Layout / Spatial Grid Token (seemecreative-com) */
   --unit-max-width: 1800px; /* Layout / Spatial Grid Token (seemecreative-com) */
   --unit-header-height: 66px; /* Layout / Spatial Grid Token (seemecreative-com) */
-  --font-primary: "ABC Favorit",sans-serif; /* Brand / Palette Token (seemecreative-com) */
-  --font-secondary: "Cardinal Fruit Web",serif; /* Brand / Palette Token (seemecreative-com) */
-  --font-tertiary: "ABC Favorit Mono",monospace; /* Typography / Scale Token (seemecreative-com) */
+  --font-primary: "ABC Favorit", sans-serif; /* Brand / Palette Token (seemecreative-com) */
+  --font-secondary: "Cardinal Fruit Web", serif; /* Brand / Palette Token (seemecreative-com) */
+  --font-tertiary: "ABC Favorit Mono", monospace; /* Typography / Scale Token (seemecreative-com) */
   --easing-motion: cubic-bezier(0.4,0,0.2,1); /* Motion / Easing Token (seemecreative-com) */
 }
 
@@ -303,7 +303,7 @@ Scaffold `seemecreative-com` (`SEE ME Creative`) with these exact structural reg
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.page>` and `<section.page-home>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`seemecreative-com`)**: Orchestrate `<section.page>` (`SEE ME Creative`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`seemecreative-com`)**: Implement `native` progression up to `2422px` across `3` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`seemecreative-com`)**: Implement `native` progression up to `2422px` across `3` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`seemecreative-com`)**: Where your vision goes to grow (0%) -> Merrell (56%) -> Where artists can be and be... (100%).
 - **Hover Micro-Interaction (`seemecreative-com` · `primary_cta`)**: Animate `color, borderColor` with `0.4s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`seemecreative-com`)**: Scaffold internal routes `/work/` (listing, MPA), `/featured/merrell-holiday-2/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.

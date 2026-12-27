@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sc-aesthetic-labs-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sc-aesthetic-labs-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#151616` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Digital Systems for Visible Trust – S/C Lab** (`https://sc-aesthetic-labs.com/`). Digital Systems for Visible Trust by S/C Lab. Public image, digital form and visible trust for serious brands, clinics and institutions.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#151616` canvas, `#f2f4f4` ink, `#ff4d00` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#151616` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f4f4` primary typography and `#ff4d00` accents.
@@ -307,7 +307,7 @@ Scaffold `sc-aesthetic-labs-com` (`Digital Systems for Visible Trust – S/C Lab
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.what-grid>` and `<article.what-col>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`sc-aesthetic-labs-com`)**: Orchestrate `<section.what-grid>` (`S/C LABSTM`, `60.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`sc-aesthetic-labs-com`)**: Implement `native` progression up to `15597px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`sc-aesthetic-labs-com`)**: Implement `native` progression up to `15597px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`sc-aesthetic-labs-com`)**: S/C LABSTM (0%) -> S/C LABSTM (6%) -> Public Image (23%) -> SIGNALS (40%) -> Image interlude (58%) -> Image interlude (75%) -> Maintain (93%) -> Footer (98%).
 - **Hover & State Micro-Physics (`sc-aesthetic-labs-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.what-grid>` and `<article.what-col>` with `cubic-bezier(0.16,1,0.3,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`sc-aesthetic-labs-com`)**: Scaffold internal routes `/contact.html` (other, MPA), `/index.html` (other, direct), `/approach.html` (other, direct) sharing the global header/footer shell and design tokens.

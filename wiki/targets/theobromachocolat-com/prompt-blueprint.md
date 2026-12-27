@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: theobromachocolat-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "theobromachocolat-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#fff4e3` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Cure Your Chocolate Craving · Theobroma Chocolate** (`https://theobromachocolat.com/`). Shop handcrafted fine chocolate online at Theobroma Chocolate. Premium ingredients, small batch quality, and fast shipping. Order yours t...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#fff4e3` / `#1990c6`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
@@ -313,7 +313,7 @@ Scaffold `theobromachocolat-com` (`Cure Your Chocolate Craving · Theobroma Choc
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`theobromachocolat-com`)**: Orchestrate `<div.mouse-follow>` (`Pause mode: on Flavour: loud`, `86.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.38,.19,.18,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`theobromachocolat-com`)**: Implement `native` progression up to `9413px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`theobromachocolat-com`)**: Implement `native` progression up to `9413px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`theobromachocolat-com`)**: Cart (0%) -> Cart (10%) -> Fairtrade (30%) -> Cart (50%) -> Cart (60%) -> Our happy customers (80%) -> THEOBROMA CHOCOLAT (100%) -> THEOBROMA CHOCOLAT (100%).
 - **Hover & State Micro-Physics (`theobromachocolat-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.mouse-follow>` and `<div.mouse-follow:nth(2)>` with `cubic-bezier(.38,.19,.18,1)` and `layoutId` active indicators.
 - **Multi-Page Routes (`theobromachocolat-com`)**: Scaffold internal routes `/collections/sticks` (detail, direct), `/collections/chunkies` (detail, direct), `/collections/minis` (detail, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-butter-video"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -70,8 +70,8 @@ http_status: 200
 | `--butter-green` | `#63AD45` | Color / Atmospheric Token |
 | `--butter-yellow` | `#E9D352` | Color / Atmospheric Token |
 | `--butter-pink` | `#F9ABFF` | Typography Ink Token |
-| `--butter-font-primary` | `'DieGrotesk','DieGrotesk Fallback'` | Brand / Palette Token |
-| `--butter-font-secondary` | `'ABCDiatype','ABCDiatype Fallback'` | Brand / Palette Token |
+| `--butter-font-primary` | `'DieGrotesk', 'DieGrotesk Fallback'` | Brand / Palette Token |
+| `--butter-font-secondary` | `'ABCDiatype', 'ABCDiatype Fallback'` | Brand / Palette Token |
 | `--butter-ease-out` | `cubic-bezier(0.200, 0.715, 0.205, 0.990)` | Motion / Easing Token |
 
 ---

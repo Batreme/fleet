@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: kelvin-8b-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "kelvin-8b-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f1ede4` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Kelvin — three nights of music, filmed in heat** (`https://kelvin.8b.com/`). Kelvin is a three-night music festival filmed through thermal cameras and projected back into a former power station in Rotterdam. 23–25...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f1ede4` canvas, `#000000` ink, `#110d19` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#110d19` accents.
@@ -314,7 +314,7 @@ Scaffold `kelvin-8b-com` (`Kelvin — three nights of music, filmed in heat`) wi
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`kelvin-8b-com`)**: Orchestrate `<section.m-text>` (`Kelvin K E L V I N`, `34.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,0.7,0.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`kelvin-8b-com`)**: Implement `native` progression up to `17000px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`kelvin-8b-com`)**: Implement `native` progression up to `17000px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`kelvin-8b-com`)**: Kelvin K E L V I N (0%) -> Every set is filmed in heat... (5%) -> Six in the frame, forty‑one... (21%) -> Last July, seen in heat (37%) -> Last July, seen in heat (53%) -> #voices (69%) -> Before you come (84%) -> CENTRALE NOORD (89%).
 - **Hover Micro-Interaction (`kelvin-8b-com` · `primary_cta`)**: Animate `color` with `0.3s ease` (`whileHover` / `whileTap`).
 

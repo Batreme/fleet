@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: manifesto-blandina-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "manifesto-blandina-org"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#edece8` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Connect, Create, Change: Manifesto of Blandina** (`https://manifesto.blandina.org/`). Manifesto of Blandina: connect with yourself, create the life you want, change the world. Yoga, mindfulness and meditation in Padua, the...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=1.98)
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#edece8` / `#962a08`)**.
 - **Anti-AI-Slop Differentiators**:
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#edece8` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#edece8` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#1d150c` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e3e1dd` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e3e1dd` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#962a08` | `html.-at-foot { background-color: #962a08 }` |
 | **Secondary / Muted Copy** | `#a54d25` | live computed `h2` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#bfbdb8` | calibrated hairline divider step between `#edece8` and `#1d150c` |
@@ -231,7 +231,7 @@ Declare and consume these exact custom properties extracted from `manifesto-blan
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#edece8` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#1d150c` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#e3e1dd` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#e3e1dd` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#962a08` — grounded in `html.-at-foot { background-color: #962a08 }`
 - **Secondary / Muted Copy**: `#a54d25` — grounded in live computed `h2` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#bfbdb8` — grounded in calibrated hairline divider step between `#edece8` and `#1d150c`
@@ -301,7 +301,7 @@ Scaffold `manifesto-blandina-org` (`Connect, Create, Change: Manifesto of Blandi
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`manifesto-blandina-org`)**: Orchestrate `<section.hero>` (`Blandina`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.55,.06,.68,.19)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
-- **Scroll & Motion Runtime (`manifesto-blandina-org`)**: Implement `native+wheel` progression up to `23768px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`manifesto-blandina-org`)**: Implement `native+wheel` progression up to `23768px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`manifesto-blandina-org`)**: Blandina (0%).
 - **Hover & State Micro-Physics (`manifesto-blandina-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.the-intro>` with `cubic-bezier(.55,.06,.68,.19)` and `layoutId` active indicators.
 

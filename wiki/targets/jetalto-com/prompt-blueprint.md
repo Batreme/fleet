@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: jetalto-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "jetalto-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f2` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **JetALto, Private Jet Charter · Fly Anywhere, On Your Schedule** (`https://jetalto.com/`). Instant private jet charter quotes from vetted operators. On-demand flights to 5,000+ airports worldwide. Empty-leg alerts, transparent p...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#faf7f2` canvas, `#000000` ink, `#000080` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#faf7f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000080` accents.
@@ -183,9 +183,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#faf7f2` canvas, `
 2. **Hero Stage & Focal Lead (<section.hero> — `Private Jet Charters`)**:
    - Landmark `<section class="hero hero-wide">` presenting display lead `Private Jet Charters` and copy excerpt *"On-demand private jet charter quotes from 3,800+ vetted operators"* over `#faf7f2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.pad> — `Almost done, where should we send `)**:
-   - Landmark `<section class="pad step2-only">` rendering section `Almost done, where should we send it?` with copy *"Global charter · 24 / 7 · Email support"*, asset references (`mask-icon.svg`, `site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`.
+   - Landmark `<section class="pad step2-only">` rendering section `Almost done, where should we send it?` with copy *"Global charter · 24 / 7 · Email support"*, asset references (`mask-icon.svg`, `site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.phone-field .iti__country-container { max-width:130px }`.
 4. **Interactive Detail & Feature Matrix (<section.section-dark> — `Global charter · 24 / 7 · Email su`)**:
-   - Landmark `<section class="pad section-dark">` framing `Global charter · 24 / 7 · Email support` and `Get an instant charter quote` (*"Get an instant charter quote"*) with `#ffffff` surface cards, `#000080` accents, and `.phone-region-label { font-size:11px;font-weight:600;letter-spacing:.02em }`.
+   - Landmark `<section class="pad section-dark">` framing `Global charter · 24 / 7 · Email support` and `Get an instant charter quote` (*"Get an instant charter quote"*) with `#ffffff` surface cards, `#000080` accents, and `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`.
 5. **Colophon & Global Directory Footer (<footer.nav> — `https://jetalto.com/`)**:
    - Landmark `<footer class="nav">` anchoring `JetALto, Private Jet Charter · F` footer links (`Home · Our Fleet · Destinations · Blog · Get a Quote`), copy *"6 classes, 18 models"*, and `#e5ded1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -286,10 +286,10 @@ Scaffold `jetalto-com` (`JetALto, Private Jet Charter · Fly Anywhere, On Your S
    - DOM & Selectors: Landmark `<section class="hero hero-wide">` presenting display lead `Private Jet Charters` and copy excerpt *"On-demand private jet charter quotes from 3,800+ vetted operators"* over `#faf7f2` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#faf7f2` background with `#000000` headline `Private Jet Charters`.
 3. **Primary Showcase & Content Grid (<section.pad> — `Almost done, where should we send `)**:
-   - DOM & Selectors: Landmark `<section class="pad step2-only">` rendering section `Almost done, where should we send it?` with copy *"Global charter · 24 / 7 · Email support"*, asset references (`mask-icon.svg`, `site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`.
+   - DOM & Selectors: Landmark `<section class="pad step2-only">` rendering section `Almost done, where should we send it?` with copy *"Global charter · 24 / 7 · Email support"*, asset references (`mask-icon.svg`, `site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.phone-field .iti__country-container { max-width:130px }`.
    - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.pad> — Almost done, where should we send )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1192px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `136px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section-dark> — `Global charter · 24 / 7 · Email su`)**:
-   - DOM & Selectors: Landmark `<section class="pad section-dark">` framing `Global charter · 24 / 7 · Email support` and `Get an instant charter quote` (*"Get an instant charter quote"*) with `#ffffff` surface cards, `#000080` accents, and `.phone-region-label { font-size:11px;font-weight:600;letter-spacing:.02em }`.
+   - DOM & Selectors: Landmark `<section class="pad section-dark">` framing `Global charter · 24 / 7 · Email support` and `Get an instant charter quote` (*"Get an instant charter quote"*) with `#ffffff` surface cards, `#000080` accents, and `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`.
    - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section-dark> — Global charter · 24 / 7 · Email su)** uses `8px`, `6px`, `2px`, `999px` radii, `#000080` highlights, and assets (mask-icon.svg, site.webmanifest, fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.nav> — `https://jetalto.com/`)**:
    - DOM & Selectors: Landmark `<footer class="nav">` anchoring `JetALto, Private Jet Charter · F` footer links (`Home · Our Fleet · Destinations · Blog · Get a Quote`), copy *"6 classes, 18 models"*, and `#e5ded1` structural dividers.
@@ -305,10 +305,10 @@ Scaffold `jetalto-com` (`JetALto, Private Jet Charter · Fly Anywhere, On Your S
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.4,.1,.3,1)`, `cubic-bezier(0.36,0.07,0.19,0.97)`
 - **Extracted Stylesheet Rules (`jetalto-com`)**:
 - `.phone-field .iti { width:100%;--iti-border-color:d8dee6;--iti-border-radius:8px;--iti-hover... }`
+- `.phone-field .iti__country-container { max-width:130px }`
 - `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`
 - `.phone-region-label { font-size:11px;font-weight:600;letter-spacing:.02em }`
 - `.iti__search-input { font:inherit!important;font-size:16px!important;min-height:46px }`
-- `.phone-field .hint { display:block;line-height:1.5 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.trip-type label`**: `transition: .15s` extracted from `jetalto-com` stylesheet.
 - **Selector `.field textarea`**: `transition: border-color .15s, box-shadow .15s` extracted from `jetalto-com` stylesheet.
@@ -317,7 +317,7 @@ Scaffold `jetalto-com` (`JetALto, Private Jet Charter · Fly Anywhere, On Your S
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.pad>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`jetalto-com`)**: Orchestrate `<section.hero>` (`Private Jet Charters`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`jetalto-com`)**: Implement `native` progression up to `17478px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`jetalto-com`)**: Implement `native` progression up to `17478px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`jetalto-com`)**: Private Jet Charters (0%) -> The right aircraft for ever... (5%) -> From request to takeoff in... (21%) -> #routes (36%) -> #routes (51%) -> Charter to Budapest (67%) -> #faq (82%) -> Section @ 87% (87%).
 - **Hover & State Micro-Physics (`jetalto-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.pad>` with `cubic-bezier(.2,.7,.2,1)` and `layoutId` active indicators.
 

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-kubehotel-saint-tropez-com_fr"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.kubehotel-saint-tropez.com/fr"
 final_url: "https://www.layne-sainttropez.com/fr"
 status: analyzed

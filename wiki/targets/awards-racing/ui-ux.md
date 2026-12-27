@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: awards-racing"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -52,7 +52,7 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-primary` | `"Druk Wide Cy TT",sans-serif` | Brand / Palette Token |
+| `--font-primary` | `"Druk Wide Cy TT", sans-serif` | Brand / Palette Token |
 | `--base-font-size` | `16px` | Typography / Scale Token |
 | `--color-theme` | `#f00000` | Brand / Palette Token |
 | `--color-theme-dark` | `#c00000` | Canvas / Surface Token |

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-vanderhotel-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-vanderhotel-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2f1` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hotel & Restaurant Ljubljana · Vander Urbani Resort** (`https://www.vanderhotel.com`). This Design Hotel offers 20 beautiful rooms. For the foodies we have our HAUS & À la carte restaurant or for a glass of champagne we sugg...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f2f1` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f2f1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -74,9 +74,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2f1` canvas, `
 | `--main-dark-color` | `#353230` | Canvas / Surface Token |
 | `--main-active-color` | `#353230` | Brand / Palette Token |
 | `--color-scheme-1--background-primary` | `var(--_primitives---colors--white)` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `"Sohne Buch",Arial,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `"Sohne Buch", Arial, sans-serif` | Typography / Scale Token |
 | `--color-scheme-1--text-primary` | `var(--_primitives---colors--dark)` | Typography Ink Token |
-| `--_typography---font-styles--heading` | `"Sohne Buch",Arial,sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--heading` | `"Sohne Buch", Arial, sans-serif` | Typography Ink Token |
 | `--_primitives---colors--neutral-darkest` | `black` | Canvas / Surface Token |
 | `--_primitives---colors--white` | `#f4f2f1` | Canvas / Surface Token |
 | `--color-scheme-1--text-secondary` | `var(--_primitives---colors--brown)` | Typography Ink Token |
@@ -99,7 +99,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2f1` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 112px`, `line-height: 134.4px`, `font-weight: 400`); rule `)h1` (`font-size: 7rem`, `line-height: 1.2`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 112px`, `line-height: 112px`, `font-weight: 400`); rule `)h2` (`font-size: 5rem`, `line-height: 1.2`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Sohne Buch",Arial,sans-serif`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Sohne Buch", Arial, sans-serif`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 0px`; rule `)small` (`font-size: 80%`).
 
 ---
@@ -220,9 +220,9 @@ Declare and consume these exact custom properties extracted from `www-vanderhote
   --main-dark-color: #353230; /* Canvas / Surface Token (www-vanderhotel-com) */
   --main-active-color: #353230; /* Brand / Palette Token (www-vanderhotel-com) */
   --color-scheme-1--background-primary: var(--_primitives---colors--white); /* Canvas / Surface Token (www-vanderhotel-com) */
-  --_typography---font-styles--body: "Sohne Buch",Arial,sans-serif; /* Typography / Scale Token (www-vanderhotel-com) */
+  --_typography---font-styles--body: "Sohne Buch", Arial, sans-serif; /* Typography / Scale Token (www-vanderhotel-com) */
   --color-scheme-1--text-primary: var(--_primitives---colors--dark); /* Typography Ink Token (www-vanderhotel-com) */
-  --_typography---font-styles--heading: "Sohne Buch",Arial,sans-serif; /* Typography Ink Token (www-vanderhotel-com) */
+  --_typography---font-styles--heading: "Sohne Buch", Arial, sans-serif; /* Typography Ink Token (www-vanderhotel-com) */
   --_primitives---colors--neutral-darkest: black; /* Canvas / Surface Token (www-vanderhotel-com) */
   --_primitives---colors--white: #f4f2f1; /* Canvas / Surface Token (www-vanderhotel-com) */
   --color-scheme-1--text-secondary: var(--_primitives---colors--brown); /* Typography Ink Token (www-vanderhotel-com) */
@@ -260,7 +260,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 112px`, `line-height: 134.4px`, `font-weight: 400`); rule `)h1` (`font-size: 7rem`, `line-height: 1.2`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 112px`, `line-height: 112px`, `font-weight: 400`); rule `)h2` (`font-size: 5rem`, `line-height: 1.2`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Sohne Buch",Arial,sans-serif`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Sohne Buch", Arial, sans-serif`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 0px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
@@ -303,7 +303,7 @@ Scaffold `www-vanderhotel-com` (`Hotel & Restaurant Ljubljana · Vander Urbani R
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-vanderhotel-com`)**: Orchestrate `<section.section-hero>` (`WHERE COMFORT MEETS CULTURE`, `112.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-vanderhotel-com`)**: Implement `native` progression up to `6795px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-vanderhotel-com`)**: Implement `native` progression up to `6795px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-vanderhotel-com`)**: WHERE COMFORT MEETS CULTURE (0%) -> VANDERLAND (14%) -> EXPERIENCE (29%) -> YOUR (43%) -> EXPERTISE (58%) -> JOIN OUR (72%) -> ROOFTOP TERRACE (87%) -> & MASSAGE (100%).
 - **Hover Micro-Interaction (`www-vanderhotel-com` · `primary_cta`)**: Animate `transform` with `0.3s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-vanderhotel-com`)**: Scaffold internal routes `/journal` (listing, MPA), `/hotel` (other, direct), `/food-drink` (other, direct) sharing the global header/footer shell and design tokens.

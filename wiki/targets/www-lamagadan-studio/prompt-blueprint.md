@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-lamagadan-studio"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-lamagadan-studio"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **La Magadán · Branding y diseño para emprendedoras** (`https://www.lamagadan.studio/`). Soy Cristina, diseñadora y creativa en La Magadán. Ayudo a emprendedoras como tú a crear marcas que conectan, destacan y venden.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f5f5` canvas, `#000000` ink, `#222222` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#222222` accents.
@@ -290,7 +290,7 @@ Scaffold `www-lamagadan-studio` (`La Magadán · Branding y diseño para emprend
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.scp0>` and `<section.scp1>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-lamagadan-studio`)**: Orchestrate `<section.scp0>` (`Branding para emprendedoras con u...`, `129.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
-- **Scroll & Motion Runtime (`www-lamagadan-studio`)**: Implement `native` progression up to `11027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-lamagadan-studio`)**: Implement `native` progression up to `11027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-lamagadan-studio`)**: Branding para emprendedoras... (0%) -> Hola, soy Cristina (9%) -> Marcas que ya cuentan su hi... (18%) -> Tu marca (34%) -> Así trabajamos juntas (50%) -> Mujeres como tú con las que... (76%) -> #faq (92%) -> Todo empieza con una conver... (100%).
 - **Hover Micro-Interaction (`www-lamagadan-studio` · `primary_cta`)**: Animate `opacity` with `0.6s cubic-bezier(0.22, 0.8, 0.2, 1)` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-lamagadan-studio`)**: Scaffold internal routes `/claro-que-duele.html` (other, direct), `/adara.html` (other, direct), `/asan.html` (other, direct) sharing the global header/footer shell and design tokens.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: southandstonestudio-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "http://southandstonestudio.com"
 final_url: "https://southandstonestudio.com/"
 status: analyzed

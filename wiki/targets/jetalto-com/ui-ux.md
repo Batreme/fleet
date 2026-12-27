@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: jetalto-com"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -81,8 +81,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.hero> — `Private Jet Charters`)**:
    - Landmark `<section class="hero hero-wide">` presenting display lead `Private Jet Charters` and copy excerpt *"On-demand private jet charter quotes from 3,800+ vetted operators"* over `#faf7f2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.pad> — `Almost done, where should we send `)**:
-   - Landmark `<section class="pad step2-only">` rendering section `Almost done, where should we send it?` with copy *"Global charter · 24 / 7 · Email support"*, asset references (`mask-icon.svg`, `site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`.
+   - Landmark `<section class="pad step2-only">` rendering section `Almost done, where should we send it?` with copy *"Global charter · 24 / 7 · Email support"*, asset references (`mask-icon.svg`, `site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `.phone-field .iti__country-container { max-width:130px }`.
 4. **Interactive Detail & Feature Matrix (<section.section-dark> — `Global charter · 24 / 7 · Email su`)**:
-   - Landmark `<section class="pad section-dark">` framing `Global charter · 24 / 7 · Email support` and `Get an instant charter quote` (*"Get an instant charter quote"*) with `#ffffff` surface cards, `#000080` accents, and `.phone-region-label { font-size:11px;font-weight:600;letter-spacing:.02em }`.
+   - Landmark `<section class="pad section-dark">` framing `Global charter · 24 / 7 · Email support` and `Get an instant charter quote` (*"Get an instant charter quote"*) with `#ffffff` surface cards, `#000080` accents, and `.phone-field .iti__selected-count... { gap:5px;padding:0 7px;background:transparent }`.
 5. **Colophon & Global Directory Footer (<footer.nav> — `https://jetalto.com/`)**:
    - Landmark `<footer class="nav">` anchoring `JetALto, Private Jet Charter · F` footer links (`Home · Our Fleet · Destinations · Blog · Get a Quote`), copy *"6 classes, 18 models"*, and `#e5ded1` structural dividers.

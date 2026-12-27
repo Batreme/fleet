@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-omni-org"
-date: 2026-12-23
-captured_at: 2026-12-23
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-omni-org"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Omni Institute** (`https://www.omni.org`). At Omni Institute, we believe in the power of data to drive real-life change. As a nonprofit research and evaluation partner, we help nat...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-23`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -76,10 +76,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--color-scheme-1--background` | `var(--_primitives---colors--white)` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `neue-haas-grotesk-display,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `neue-haas-grotesk-display, sans-serif` | Typography / Scale Token |
 | `--color-scheme-1--headers` | `var(--_primitives---colors--navy)` | Brand / Palette Token |
-| `--_typography---font-styles--heading` | `neue-haas-grotesk-display,sans-serif` | Typography Ink Token |
-| `--_typography---font-styles--eyebrows` | `"Sometype Mono",sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--heading` | `neue-haas-grotesk-display, sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--eyebrows` | `"Sometype Mono", sans-serif` | Typography / Scale Token |
 | `--color-scheme-1--paragraphs` | `var(--_primitives---colors--steel-blue-400)` | Brand / Palette Token |
 | `--_primitives---colors--periwinkle-600` | `#5776b2` | Typography Ink Token |
 | `--_primitives---colors--steel-blue-200` | `#bfcbd3` | Brand / Palette Token |
@@ -104,8 +104,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 80px`, `line-height: 1.08`, `font-weight: 700`); CSS variables `--sds-g-sizing-heading-1: 20ch`, `--slds-g-sizing-heading-1: 20ch`; rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 80px`, `font-weight: 700`); CSS variables `--sds-g-sizing-heading-2: 25ch`, `--slds-g-sizing-heading-2: 25ch`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: neue-haas-grotesk-display,sans-serif`, `--sds-g-font-size-base: 1rem`, `--slds-g-font-size-base: 0.8125rem`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 8px`, `--sds-g-font-family-monospace: Consolas,Menlo,Monaco,Courier,monospace`, `--slds-g-font-family-monospace: Consolas,Menlo,Monaco,Courier,monospace`; rule `)small` (`font-size: 80%`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: neue-haas-grotesk-display, sans-serif`, `--sds-g-font-size-base: 1rem`, `--slds-g-font-size-base: 0.8125rem`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 8px`, `--sds-g-font-family-monospace: Consolas, Menlo, Monaco, Courier, monospace`, `--slds-g-font-family-monospace: Consolas, Menlo, Monaco, Courier, monospace`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -222,10 +222,10 @@ Declare and consume these exact custom properties extracted from `www-omni-org` 
 :root {
   /* Omni Institute (www-omni-org) — Live-Grounded CSS Variables */
   --color-scheme-1--background: var(--_primitives---colors--white); /* Canvas / Surface Token (www-omni-org) */
-  --_typography---font-styles--body: neue-haas-grotesk-display,sans-serif; /* Typography / Scale Token (www-omni-org) */
+  --_typography---font-styles--body: neue-haas-grotesk-display, sans-serif; /* Typography / Scale Token (www-omni-org) */
   --color-scheme-1--headers: var(--_primitives---colors--navy); /* Brand / Palette Token (www-omni-org) */
-  --_typography---font-styles--heading: neue-haas-grotesk-display,sans-serif; /* Typography Ink Token (www-omni-org) */
-  --_typography---font-styles--eyebrows: "Sometype Mono",sans-serif; /* Typography / Scale Token (www-omni-org) */
+  --_typography---font-styles--heading: neue-haas-grotesk-display, sans-serif; /* Typography Ink Token (www-omni-org) */
+  --_typography---font-styles--eyebrows: "Sometype Mono", sans-serif; /* Typography / Scale Token (www-omni-org) */
   --color-scheme-1--paragraphs: var(--_primitives---colors--steel-blue-400); /* Brand / Palette Token (www-omni-org) */
   --_primitives---colors--periwinkle-600: #5776b2; /* Typography Ink Token (www-omni-org) */
   --_primitives---colors--steel-blue-200: #bfcbd3; /* Brand / Palette Token (www-omni-org) */
@@ -270,8 +270,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Sometype Mono`
 - **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 80px`, `line-height: 1.08`, `font-weight: 700`); CSS variables `--sds-g-sizing-heading-1: 20ch`, `--slds-g-sizing-heading-1: 20ch`; rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 80px`, `line-height: 80px`, `font-weight: 700`); CSS variables `--sds-g-sizing-heading-2: 25ch`, `--slds-g-sizing-heading-2: 25ch`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: neue-haas-grotesk-display,sans-serif`, `--sds-g-font-size-base: 1rem`, `--slds-g-font-size-base: 0.8125rem`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 8px`, `--sds-g-font-family-monospace: Consolas,Menlo,Monaco,Courier,monospace`, `--slds-g-font-family-monospace: Consolas,Menlo,Monaco,Courier,monospace`; rule `)small` (`font-size: 80%`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: neue-haas-grotesk-display, sans-serif`, `--sds-g-font-size-base: 1rem`, `--slds-g-font-size-base: 0.8125rem`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--small: 8px`, `--sds-g-font-family-monospace: Consolas, Menlo, Monaco, Courier, monospace`, `--slds-g-font-family-monospace: Consolas, Menlo, Monaco, Courier, monospace`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-omni-org` (`Omni Institute`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
@@ -313,7 +313,7 @@ Scaffold `www-omni-org` (`Omni Institute`) with these exact structural regions, 
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
 - **Dynamic Hero Entry Choreography (`www-omni-org`)**: Orchestrate `<section.section_layout488>` (`Nonprofit Social Science Consultancy`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,.3,.15,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
-- **Scroll & Motion Runtime (`www-omni-org`)**: Implement `native` progression up to `10945px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={ once: true, amount: 0.2 }`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Scroll & Motion Runtime (`www-omni-org`)**: Implement `native` progression up to `10945px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
 - **Vertical Chapter Sequence (`www-omni-org`)**: Nonprofit Social Science Co... (0%) -> We strengthen communities t... (9%) -> Rigorous Research to Expand... (27%) -> Actionable Evaluation to St... (42%) -> Driving Impact (59%) -> Family Justice Journal: ROI... (76%) -> Let’s make an impact together. (93%) -> Let’s make an impact together. (95%).
 - **Hover Micro-Interaction (`www-omni-org` · `primary_cta`)**: Animate `transform, color, backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
 - **Multi-Page Routes (`www-omni-org`)**: Scaffold internal routes `/project/nd-sor` (detail, direct), `/contact` (about, direct), `/project/wyoming-family-resource-centers-collective-evaluation` (detail, direct) sharing the global header/footer shell and design tokens.
