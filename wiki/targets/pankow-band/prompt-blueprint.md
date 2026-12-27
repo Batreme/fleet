@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: pankow-band"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "pankow-band"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#ffff00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#b52f0e` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: pankow-band
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Die Pankow Zeitmaschine - Website der Berliner Rockband PANKOW** (`https://pankow.band`). Die PANKOW Zeitmaschine ist die Band-Website der Rolling Stones des Ostens mit Diskografie, Videos, Chronik, Fangeschichten und Bildern a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#ffff00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#b52f0e` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3bd8e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3bd8e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#b52f0e` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`Die Pankow-Zeitmaschine`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: 0.5rem`, padding `0.75rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: 0.5rem`, padding `0.75rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -61,12 +61,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#e3bd8e` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `nav` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.skip-link { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#ffff00` | `.button-consent { background: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#b95d47` | live computed `footer` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffffff` | `.bilder-card { background: #ffffff }` |
+| **Interactive Accent / Highlight** | `#b52f0e` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#080808` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dddddd` | `var(--zeitmaschine-card-border)` in `:root` |
 | **Variable Token (`--farbe-schrift-auf-dunkel`)** | `#fff7ee` | `var(--farbe-schrift-auf-dunkel)` in `:root` |
-| **Variable Token (`--farbe-schrift-auf-hell`)** | `#080808` | `var(--farbe-schrift-auf-hell)` in `:root` |
 | **Variable Token (`--farbe-fokus`)** | `#b82608` | `var(--farbe-fokus)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -113,10 +112,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.main-menu-shell`**: `transition: width 0.1s ease 0.5s, height 0.1s ease 0.5s` extracted from `pankow-band` stylesheet.
-- **Selector `.main-menu-state:checked+.main-me...`**: `transition: width 0.1s ease, height 0.1s ease, padding 0.1s ease` extracted from `pankow-band` stylesheet.
 - **Selector `.main-menu-shell img`**: `transition: opacity 0.4s ease 0.1s` extracted from `pankow-band` stylesheet.
+- **Selector `.main-menu-panel`**: `transition: visibility 0s linear 1.5s, opacity 0.3s ease 0.2s` extracted from `pankow-band` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4881px`, deepest scrollY reached `3981px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -131,11 +130,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Die Pankow Zeitmaschine - Website der Berl │
 │ ====================================================================== │
-│ [ <header.font-global> (96x80px)      | Home · Info · Zeitmaschine · ] │
+│ [ <header.font-global> (96x80px)      | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Die Pankow-Zeitmaschine                                        | │
-│ | Substrate: #e3bd8e | Ink: #000000 | Accent: #ffff00                | │
+│ | Substrate: #e3bd8e | Ink: #000000 | Accent: #b52f0e                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.info>) max-w: 100vw                        | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +169,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.font-global> — `pankow-band`)**:
-   - Landmark `<header class="font-global">` (`96x80px`) hosting `Die Pankow Zeitmaschine - Website de` navigation (`Home · Info · Zeitmaschine · Kontakt`), DOM attributes (`data-nav-anchor="main"`, `data-nav-anchor="info"`, `data-nav-anchor="zeitmaschine"`, `data-nav-anchor="kontakt"`), and stylesheet rule `font-palette-values --palette0 { font-family: "pankow-icons"; base-palette: 0; }`.
+   - Landmark `<header class="font-global">` (`96x80px`) hosting `Die Pankow Zeitmaschine - Website de` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-zeitmaschine-compat`, `data-zeitmaschine-loader`, `data-zeitmaschine-loader-text`, `data-zeitmaschine-loader-percent`), and stylesheet rule `.palette0 { font-palette: --palette0; color: currentColor; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Die Pankow-Zeitmaschine`)**:
    - Landmark `<section class="hero">` presenting display lead `Die Pankow-Zeitmaschine` and copy excerpt *"Ich habe mir einen Ort gewünscht, an dem man sich an die Band PAN"* over `#e3bd8e` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.info> — `Willkommen auf der Website der Ban`)**:
-   - Landmark `<section class="info inhalts-section">` rendering section `Willkommen auf der Website der Band PANKOW (1981-...` with copy *"Mein Dank geht an Monika Herold von SoulSite Design für die Zusam"*, asset references (`favicon.ico`, `rubik-dirt-v2-latin-regular.woff2`, `pankow-hero-grunge-overlay-unten....`, `major.css`), and grid rule `.palette0 { font-palette: --palette0; color: currentColor; }`.
+   - Landmark `<section class="info inhalts-section">` rendering section `Willkommen auf der Website der Band PANKOW (1981-...` with copy *"Mein Dank geht an Monika Herold von SoulSite Design für die Zusam"*, asset references (`rubik-dirt-v2-latin-regular.woff2`, `pankow-hero-grunge-overlay-unten....`, `major.css`, `icons.css`), and grid rule `.icon-mouse-scroll--fill:before { content: "\101b0"; }`.
 4. **Interactive Detail & Feature Matrix (<section.zeitmaschine-compat-message> — `Deine Technik ist leider zu alt od`)**:
-   - Landmark `<section class="zeitmaschine-compat-message">` framing `Deine Technik ist leider zu alt oder Du lässt kei...` and `Hans im Glück` (*"Stöbere mit der Zeitmaschine durch die Band-Historie, alle Alben "*) with `#ffffff` surface cards, `#ffff00` accents, and `.icon-arrows-vertical:before { content: "\fb85"; }`.
+   - Landmark `<section class="zeitmaschine-compat-message">` framing `Deine Technik ist leider zu alt oder Du lässt kei...` and `Hans im Glück` (*"Stöbere mit der Zeitmaschine durch die Band-Historie, alle Alben "*) with `#ffffff` surface cards, `#b52f0e` accents, and `.icon-mouse-scroll:before { content: "\f73d"; }`.
 5. **Colophon & Global Directory Footer (<footer.main-menu> — `https://pankow.band`)**:
-   - Landmark `<footer class="main-menu">` anchoring `Die Pankow Zeitmaschine - Websit` footer links (`Home · Info · Zeitmaschine · Kontakt`), copy *"Deshalb kann die Zeitmaschine hier nicht richtig angezeigt u"*, and `#dddddd` structural dividers.
+   - Landmark `<footer class="main-menu">` anchoring `Die Pankow Zeitmaschine - Websit` footer links (`Overview · Index · Archive · About · Contact`), copy *"Deshalb kann die Zeitmaschine hier nicht richtig angezeigt u"*, and `#dddddd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Pankow Website-Hero mit Hintergrundvideo und Logo` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `21%`): Active landmark `Willkommen auf der Website der Band PANKOW (1981-...` · sticky/fixed elements: `2`
@@ -202,13 +201,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `pankow-band` (**Die Pankow Zeitmaschine - Website der Berliner Rockband PANKOW** — `https://pankow.band`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#ffff00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#b52f0e` accent).
 - **Identity & Domain Context**: Die PANKOW Zeitmaschine ist die Band-Website der Rolling Stones des Ostens mit Diskografie, Videos, Chronik, Fangeschichten und Bildern a...
-- **Primary Substrate**: `#e3bd8e` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffff00`.
+- **Primary Substrate**: `#e3bd8e` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#b52f0e`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3bd8e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3bd8e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#b52f0e` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`Die Pankow-Zeitmaschine`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: 0.5rem`, padding `0.75rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: 0.5rem`, padding `0.75rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `pankow-band` in your global stylesheet:
@@ -237,12 +236,11 @@ Declare and consume these exact custom properties extracted from `pankow-band` i
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e3bd8e` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `nav` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.skip-link { background: #ffffff }`
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.button-consent { background: yellow }` (`#ffff00`)
-- **Secondary / Muted Copy**: `#b95d47` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.bilder-card { background: #ffffff }`
+- **Interactive Accent / Highlight**: `#b52f0e` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#080808` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dddddd` — grounded in `var(--zeitmaschine-card-border)` in `:root`
 - **Variable Token (`--farbe-schrift-auf-dunkel`)**: `#fff7ee` — grounded in `var(--farbe-schrift-auf-dunkel)` in `:root`
-- **Variable Token (`--farbe-schrift-auf-hell`)**: `#080808` — grounded in `var(--farbe-schrift-auf-hell)` in `:root`
 - **Variable Token (`--farbe-fokus`)**: `#b82608` — grounded in `var(--farbe-fokus)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -267,20 +265,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `pankow-band` (`Die Pankow Zeitmaschine - Website der Berliner Rockband PANKOW`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.font-global> — `pankow-band`)**:
-   - DOM & Selectors: Landmark `<header class="font-global">` (`96x80px`) hosting `Die Pankow Zeitmaschine - Website de` navigation (`Home · Info · Zeitmaschine · Kontakt`), DOM attributes (`data-nav-anchor="main"`, `data-nav-anchor="info"`, `data-nav-anchor="zeitmaschine"`, `data-nav-anchor="kontakt"`), and stylesheet rule `font-palette-values --palette0 { font-family: "pankow-icons"; base-palette: 0; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.font-global> — `pankow-band`)` (`pankow-band`) adapts across `@media (min-height: 52rem)`, `@media (max-width: 600px)`, `@media (prefers-reduced-motion: reduce)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Home · Info · Zeitmaschine · Kontakt`.
+   - DOM & Selectors: Landmark `<header class="font-global">` (`96x80px`) hosting `Die Pankow Zeitmaschine - Website de` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-zeitmaschine-compat`, `data-zeitmaschine-loader`, `data-zeitmaschine-loader-text`, `data-zeitmaschine-loader-percent`), and stylesheet rule `.palette0 { font-palette: --palette0; color: currentColor; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.font-global> — pankow-band)** (`pankow-band`) adapts across `@media (min-height: 52rem)`, `@media (max-width: 600px)`, `@media (prefers-reduced-motion: reduce)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Die Pankow-Zeitmaschine`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Die Pankow-Zeitmaschine` and copy excerpt *"Ich habe mir einen Ort gewünscht, an dem man sich an die Band PAN"* over `#e3bd8e` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#e3bd8e` background with `#000000` headline `Die Pankow-Zeitmaschine`.
 3. **Primary Showcase & Content Grid (<section.info> — `Willkommen auf der Website der Ban`)**:
-   - DOM & Selectors: Landmark `<section class="info inhalts-section">` rendering section `Willkommen auf der Website der Band PANKOW (1981-...` with copy *"Mein Dank geht an Monika Herold von SoulSite Design für die Zusam"*, asset references (`favicon.ico`, `rubik-dirt-v2-latin-regular.woff2`, `pankow-hero-grunge-overlay-unten....`, `major.css`), and grid rule `.palette0 { font-palette: --palette0; color: currentColor; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.info> — `Willkommen auf der Website der Ban`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 0.5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `0.75rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="info inhalts-section">` rendering section `Willkommen auf der Website der Band PANKOW (1981-...` with copy *"Mein Dank geht an Monika Herold von SoulSite Design für die Zusam"*, asset references (`rubik-dirt-v2-latin-regular.woff2`, `pankow-hero-grunge-overlay-unten....`, `major.css`, `icons.css`), and grid rule `.icon-mouse-scroll--fill:before { content: "\101b0"; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.info> — Willkommen auf der Website der Ban)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 0.5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `0.75rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.zeitmaschine-compat-message> — `Deine Technik ist leider zu alt od`)**:
-   - DOM & Selectors: Landmark `<section class="zeitmaschine-compat-message">` framing `Deine Technik ist leider zu alt oder Du lässt kei...` and `Hans im Glück` (*"Stöbere mit der Zeitmaschine durch die Band-Historie, alle Alben "*) with `#ffffff` surface cards, `#ffff00` accents, and `.icon-arrows-vertical:before { content: "\fb85"; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.zeitmaschine-compat-message> — `Deine Technik ist leider zu alt od`)` uses `10px`, `5px`, `12px`, `0.25rem` radii, `#ffff00` highlights, and assets (favicon.ico, rubik-dirt-v2-latin-regular.woff2, pankow-hero-grunge-overlay-unten....).
+   - DOM & Selectors: Landmark `<section class="zeitmaschine-compat-message">` framing `Deine Technik ist leider zu alt oder Du lässt kei...` and `Hans im Glück` (*"Stöbere mit der Zeitmaschine durch die Band-Historie, alle Alben "*) with `#ffffff` surface cards, `#b52f0e` accents, and `.icon-mouse-scroll:before { content: "\f73d"; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.zeitmaschine-compat-message> — Deine Technik ist leider zu alt od)** uses `10px`, `5px`, `12px`, `0.25rem` radii, `#b52f0e` highlights, and assets (rubik-dirt-v2-latin-regular.woff2, pankow-hero-grunge-overlay-unten...., major.css).
 5. **Colophon & Global Directory Footer (<footer.main-menu> — `https://pankow.band`)**:
-   - DOM & Selectors: Landmark `<footer class="main-menu">` anchoring `Die Pankow Zeitmaschine - Websit` footer links (`Home · Info · Zeitmaschine · Kontakt`), copy *"Deshalb kann die Zeitmaschine hier nicht richtig angezeigt u"*, and `#dddddd` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.main-menu> — `https://pankow.band`)` aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `0.75rem` lateral canvas padding with `0.5rem` grid gap and attributes (data-nav-anchor="main", data-nav-anchor="info", data-nav-anchor="zeitmaschine").
+   - DOM & Selectors: Landmark `<footer class="main-menu">` anchoring `Die Pankow Zeitmaschine - Websit` footer links (`Overview · Index · Archive · About · Contact`), copy *"Deshalb kann die Zeitmaschine hier nicht richtig angezeigt u"*, and `#dddddd` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.main-menu> — https://pankow.band)** aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `0.75rem` lateral canvas padding with `0.5rem` grid gap and attributes (data-zeitmaschine-compat, data-zeitmaschine-loader, data-zeitmaschine-loader-text).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Ich habe mir einen Ort gewünscht, an dem man sich an die Band PANKOW erinnern kann..."*
@@ -291,21 +289,23 @@ Scaffold `pankow-band` (`Die Pankow Zeitmaschine - Website der Berliner Rockband
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`pankow-band`)**:
-- `font-palette-values --palette0 { font-family: "pankow-icons"; base-palette: 0; }`
 - `.palette0 { font-palette: --palette0; color: currentColor; }`
-- `.icon-arrows-vertical:before { content: "\fb85"; }`
 - `.icon-mouse-scroll--fill:before { content: "\101b0"; }`
-- `.icon-mouse-scroll--duotone:before { content: "\f83a"; }`
+- `.icon-mouse-scroll:before { content: "\f73d"; }`
+- `.icon-caret-circle-up-down--fill:... { content: "\f03c"; }`
+- `.icon-chevrons-up-down:before { content: "\f51e"; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.main-menu-shell`**: `transition: width 0.1s ease 0.5s, height 0.1s ease 0.5s` extracted from `pankow-band` stylesheet.
-- **Selector `.main-menu-state:checked+.main-me...`**: `transition: width 0.1s ease, height 0.1s ease, padding 0.1s ease` extracted from `pankow-band` stylesheet.
 - **Selector `.main-menu-shell img`**: `transition: opacity 0.4s ease 0.1s` extracted from `pankow-band` stylesheet.
+- **Selector `.main-menu-panel`**: `transition: visibility 0s linear 1.5s, opacity 0.3s ease 0.2s` extracted from `pankow-band` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4881px` across 6 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Pankow Website-Hero mit Hin... (0%) -> Willkommen auf der Website... (21%) -> Willkommen auf der Website... (43%) -> ALBEN (64%) -> Trauer um Wolfgang Schubert (85%) -> Footer / Bottom (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/album/pankow-album-kille-kille.html` (detail, direct), `/album/pankow-album-hans-im-glueck.html` (detail, direct), `/album/pankow-album-keine-stars.html` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`pankow-band`)**: Orchestrate `<section.hero>` (`Die Pankow-Zeitmaschine`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`pankow-band`)**: Implement `native` progression up to `4881px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`pankow-band`)**: Pankow Website-Hero mit Hin... (0%) -> Willkommen auf der Website... (21%) -> Willkommen auf der Website... (43%) -> ALBEN (64%) -> Trauer um Wolfgang Schubert (85%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`pankow-band`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.info>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`pankow-band`)**: Scaffold internal routes `/album/pankow-album-kille-kille.html` (detail, direct), `/album/pankow-album-hans-im-glueck.html` (detail, direct), `/album/pankow-album-keine-stars.html` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `pankow-band`.

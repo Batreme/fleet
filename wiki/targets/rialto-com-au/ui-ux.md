@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: rialto-com-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Sharp Grotesk`
 - **Body Font Stack**: `Gotham`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 200px`, `line-height: 240px`, `font-weight: 700`, `letter-spacing: 3px`); rule `,.h1` (`font-size: 20rem`, `line-height: .84`, `letter-spacing: .015em`, `font-weight: 700`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 100px`, `line-height: 84px`, `font-weight: 700`, `letter-spacing: 1.5px`); rule `,.h2` (`font-size: 10rem`, `line-height: .84`, `letter-spacing: .015em`, `font-weight: 700`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 200px`, `line-height: 240px`, `font-weight: 700`, `letter-spacing: 3px`); rule `.h1` (`font-size: 20rem`, `line-height: .84`, `letter-spacing: .015em`, `font-weight: 700`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 100px`, `line-height: 84px`, `font-weight: 700`, `letter-spacing: 1.5px`); rule `.h2` (`font-size: 10rem`, `line-height: .84`, `letter-spacing: .015em`, `font-weight: 700`)
 - **Body Copy**: live computed `body` (`font-size: 24px`, `line-height: 27px`, `font-weight: 300`); CSS variables `--tile-body-opacity: 0`, `--tile-body-translate-y: 2rem`; rule `p` (`line-height: 1.2`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 17.0002px`, `font-weight: 300`); CSS variables `--button-letter-spacing: 0.185em`
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 17.0002px`, `font-weight: 300`); CSS variables `--button-letter-spacing: 0.185em`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -38,7 +38,7 @@ http_status: 200
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#004bff` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#004bff` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#004bff` | live computed `button` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#999999` | `.sbi_lb-data .sbi_lb-number { color: #999999 }` |
 | **Structural Hairline Border** | `#666666` | `#sbi_lightbox .sbi_lightbox_action { border-left: #666666 }` |
 | **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 | **Variable Token (`--color-gray-300`)** | `#d1d4d6` | `var(--color-gray-300)` in `:root` |
@@ -72,12 +72,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `rialto-com-au`)**:
-   - Landmark `<header class="header borders">` (`1425x65px`) hosting `Rialto · The icon of Melbourne's sky` navigation (`Discover · What's On · Experience`), DOM attributes (`data-rocket-prefetch`, `data-rocket-preload`, `data-minify="1"`, `data-minify="1"`), and stylesheet rule `sb_instagram { -webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:bord... }`.
+   - Landmark `<header class="header borders">` (`1425x65px`) hosting `Rialto · The icon of Melbourne's sky` navigation (`Discover · What's On · Experience`), DOM attributes (`data-fade-settings="("delay": 200, "durat..."`, `data-size="header-logo-mobile"`, `data-size="header-logo-desktop"`, `data-size="header-logo-xs"`), and stylesheet rule `sb_instagram { -webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:bord... }`.
 2. **Hero Stage & Focal Lead (<section.module> — `CELEBRATING 40 YEARS`)**:
    - Landmark `<section class="module module--landing_animation">` presenting display lead `CELEBRATING 40 YEARS` and copy excerpt *"Rialto is for those who embrace potential, realise goals and cont"* over `#080808` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.module--hero> — `A MELBOURNE ICON`)**:
-   - Landmark `<section class="module module--hero">` rendering section `A MELBOURNE ICON` with copy *"AMBITION LIVES HERE"*, asset references (`recaptcha__en.js`, `gtm.js`, `google-analytics.com`, `ajax.googleapis.com`), and grid rule `sb_instagram:after { clear:both;content:"";display:table }`.
+   - Landmark `<section class="module module--hero">` rendering section `A MELBOURNE ICON` with copy *"AMBITION LIVES HERE"*, asset references (`google-analytics.com`, `ajax.googleapis.com`, `www.google-analytics.com`, `www.googletagmanager.com`), and grid rule `sb_instagram.sbi_fixed_height { overflow:hidden;overflow-y:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.module--image_text> — `AMBITION LIVES HERE`)**:
-   - Landmark `<section class="module module--image_text">` framing `AMBITION LIVES HERE` and `WHAT’S ON AT RIALTO` (*"This is a place that welcomes the driven, where we can achieve be"*) with `#004bff` surface cards, `#004bff` accents, and `sb_instagram.sbi_fixed_height { overflow:hidden;overflow-y:auto }`.
+   - Landmark `<section class="module module--image_text">` framing `AMBITION LIVES HERE` and `WHAT’S ON AT RIALTO` (*"This is a place that welcomes the driven, where we can achieve be"*) with `#004bff` surface cards, `#004bff` accents, and `sb_instagram a { border-bottom:0!important }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://rialto.com.au/`)**:
    - Landmark `<footer class="footer">` anchoring `Rialto · The icon of Melbourne's` footer links (`Discover · What's On · Experience`), copy *"WHAT’S ON AT RIALTO"*, and `#666666` structural dividers.

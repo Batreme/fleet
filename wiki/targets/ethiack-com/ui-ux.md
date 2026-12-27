@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: ethiack-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -80,12 +80,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.lenis> — `ethiack-com`)**:
-   - Landmark `<header class="lenis">` (`1440x900px`) hosting `Ethiack` navigation (`Try Ethiack`), DOM attributes (`data-hubspot-styled-components`, `data-onloadfired="true"`, `data-website-id="9c5e0156-7850-40b6-91..."`, `data-onload`), and stylesheet rule `p em { font-size:2.1vw }`.
+   - Landmark `<header class="lenis">` (`1440x900px`) hosting `Ethiack` navigation (`Try Ethiack`), DOM attributes (`data-component="scroller"`, `data-v-7f870bad`, `data-v-1c7bdf2e`, `data-component="page"`), and stylesheet rule `.-noselect { -webkit-touch-callout:none;-webkit-user-select:none;-moz-user-select:non... }`.
 2. **Hero Stage & Focal Lead (<main.main> — `AI Offensive Security. Proven, Con`)**:
    - Landmark `<main class="main">` presenting display lead `AI Offensive Security. Proven, Continuous.` and copy excerpt *"Annual pentests give you a snapshot. Results arrive late, ranked "* over `#0b191b` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<main.main:nth(2)> — `Autonomous. Relentless. Continuous`)**:
-   - Landmark `<main class="main">` rendering section `Autonomous. Relentless. Continuous.` with copy *"R i s k v a l i d a t e d !"*, asset references (`analytics-browser-gtm-2.12.2-min....`, `cc.js`, `uwt.js`, `uc.js`), and grid rule `svg { height:clamp(80px,71.03px + 100vw * .023,110px) }`.
+   - Landmark `<main class="main">` rendering section `Autonomous. Relentless. Continuous.` with copy *"R i s k v a l i d a t e d !"*, asset references (`FunctionSnippet.Bpa5Heqh.css`, `ButtonList.Cd-0A8zx.css`, `Carousel.BrZmrPcs.css`, `NewsletterForm.DdAzHrni.css`), and grid rule `.block-bg-cover { height:100%;left:0;overflow:hidden;position:absolute;top:0;width:100%;z-... }`.
 4. **Interactive Detail & Feature Matrix (<main.main:nth(3)> — `Pentesting without schedules, snap`)**:
-   - Landmark `<main class="main">` framing `Pentesting without schedules, snapshots, or manua...` and `Complete visibility of your attack surface and su...` (*"X S S i n D a s h b o a r d"*) with `#161003` surface cards, `#ff8000` accents, and `svg path { fill:var(--carousel-logo-color,var(--color-muted-green-600)) }`.
+   - Landmark `<main class="main">` framing `Pentesting without schedules, snapshots, or manua...` and `Complete visibility of your attack surface and su...` (*"X S S i n D a s h b o a r d"*) with `#161003` surface cards, `#ff8000` accents, and `body { line-height:1 }`.
 5. **Colophon & Global Directory Footer (<footer.scene-container> — `https://ethiack.com/`)**:
    - Landmark `<footer class="scene-container">` anchoring `Ethiack` footer links (`Try Ethiack`), copy *"Ethiack is leading the future of proactive cybersecurity."*, and `#23403f` structural dividers.

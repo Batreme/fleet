@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: withwise-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -16,7 +16,7 @@ http_status: 200
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
 - **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#4e1c4f` canvas, `#ffffff` ink, `#00c2ff` accent)
 - **Summary**: Wise is built for self-employed workforces. We protect you from compliance risks, help you onboard users digitally, and pay them securely.
-- **Total Clean CSS Variables Extracted**: `983` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `980` (curated live-grounded set below)
 
 ---
 
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Merriweather`
 - **Body Font Stack**: `Figtree`
 - **Monospace / Technical Font Stack**: `Consolas`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 84px`, `font-weight: 900`, `letter-spacing: -2px`); CSS variables `--gf-field-pwd-str-ind-display: inline-block`, `--gf-local-display: block`; rule `,.h1` (`font-size: 2.25rem`, `line-height: 1.4`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 42px`, `line-height: 58.8px`, `font-weight: 900`, `letter-spacing: -1px`); rule `,.h2` (`font-size: 1.8125rem`, `line-height: 1.4`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 84px`, `font-weight: 900`, `letter-spacing: -2px`); CSS variables `--gf-field-pwd-str-ind-display: inline-block`, `--gf-local-display: block`; rule `)h1` (`font-size: 2em`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 42px`, `line-height: 58.8px`, `font-weight: 900`, `letter-spacing: -1px`); rule `.h2` (`font-size: 1.8125rem`, `line-height: 1.4`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); rule `p` (`font-size: var(--gf-ctrl-date-picker-hel...`, `line-height: var(--gf-ctrl-date-pi...`, `letter-spacing: var(--gf-ctrl-date-pi...`, `font-weight: var(--gf-ctrl...`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); CSS variables `--gf-label-space-primary: 8px`, `--gf-label-choice-field-space-primary: 12px`, `--gf-label-space-x-secondary: 12px`; rule `small` (`line-height: 0`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); CSS variables `--gf-label-space-primary: 8px`, `--gf-label-choice-field-space-primary: 12px`, `--gf-label-space-x-secondary: 12px`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -40,15 +40,13 @@ http_status: 200
 | **Interactive Accent / Highlight** | `#00c2ff` | `var(--gf-field-pg-prog-bar-bg-gradient-blues)` in `:root` |
 | **Secondary / Muted Copy** | `#f2f3f5` | `var(--gf-color-secondary-darker)` in `:root` |
 | **Structural Hairline Border** | `#dddddd` | `var(--border-color)` in `:root` |
+| **Variable Token (`--text-color`)** | `#111111` | `var(--text-color)` in `:root` |
 
 ---
 
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--wp--style--global--content-size` | `1170px` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `1170px` | Layout / Spatial Grid Token |
-| `--wp--style--block-gap` | `24px` | Layout / Spatial Grid Token |
 | `--fa-family-brands` | `"Font Awesome 7 Brands"` | Brand / Palette Token |
 | `--fa-font-brands` | `normal 400 1em/1 var(--fa-family-brands)` | Brand / Palette Token |
 | `--fa-family-classic` | `"Font Awesome 7 Free"` | Typography / Scale Token |
@@ -62,17 +60,20 @@ http_status: 200
 | `--input-pl` | `1rem` | Dimension / Scale Token |
 | `--input-pr` | `1rem` | Dimension / Scale Token |
 | `--input-bd` | `1px` | Dimension / Scale Token |
+| `--grid-col-gap` | `2.5rem` | Layout / Spatial Grid Token |
+| `--text-color` | `#111` | Typography Ink Token |
+| `--head-text-color` | `var(--text-color)` | Typography Ink Token |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.header> — `withwise-com`)**:
-   - Landmark `<header class="header">` (`1440x92px`) hosting `Compliance-First Onboarding Software` navigation (`Request a callback · Platform · See article · Industries · Why Wise`), DOM attributes (`data-scroll-dir-x="0"`, `data-scroll-dir-y="0"`, `data-loader="hs-scriptloader"`, `data-hsjs-portal="145539501"`), and stylesheet rule `.tablepress>.row-hover>tr { content-visibility:auto }`.
-2. **Hero Stage & Focal Lead (<section.flx-section> — `Stay compliant. Pay on time. Grow `)**:
-   - Landmark `<section class="flx-section flx-masthead-1">` presenting display lead `Stay compliant. Pay on time. Grow without the risk.` and copy excerpt *"Now live: October 2026 Right to work rules"* over `#4e1c4f` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.bg-type-dark> — `Compliance-First Onboarding softwa`)**:
-   - Landmark `<section class="flx-section bg-type-dark">` rendering section `Compliance-First Onboarding software` with copy *"Onboard your workforce in minutes, pay them accurately, and keep "*, asset references (`web-interactives-embed.js`, `banner.js`, `collectedforms.js`, `145539501.js`), and grid rule `.tablepress img { border:none;margin:0;max-width:none;padding:0 }`.
-4. **Interactive Detail & Feature Matrix (<section.flx-ft-grid> — `Stay compliant . Pay on time . Gro`)**:
-   - Landmark `<section class="flx-section bg-type-dark">` framing `Stay compliant . Pay on time . Grow without the r...` and `Why It Matters` (*"We look after your workforce too."*) with `#381334` surface cards, `#00c2ff` accents, and `.tablepress-table-description { clear:both;display:block }`.
-5. **Colophon & Global Directory Footer (<footer.footer> — `https://withwise.com/`)**:
-   - Landmark `<footer class="footer">` anchoring `Compliance-First Onboarding Soft` footer links (`Request a callback · Platform · See article · Industries · Why Wise`), copy *"Payments powered by"*, and `#dddddd` structural dividers.
+1. **Brand Header & Navigation Bar (<nav.top-bar> — `withwise-com`)**:
+   - Landmark `<nav class="top-bar">` (`1440x92px`) hosting `Compliance-First Onboarding Software` navigation (`Request a callback · Platform · See article · Industries · Why Wise`), DOM attributes (`data-cky-tag="title"`, `data-cky-tag="description"`, `data-cky-tag="settings-button"`, `data-cky-tag="reject-button"`), and stylesheet rule `.tablepress>.row-hover>tr { content-visibility:auto }`.
+2. **Hero Stage & Focal Lead (<div.cky-notice-des> — `Stay compliant. Pay on time. Grow `)**:
+   - Landmark `<div class="cky-notice-des">` presenting display lead `Stay compliant. Pay on time. Grow without the risk.` and copy excerpt *"Now live: October 2026 Right to work rules"* over `#4e1c4f` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<div.cky-notice-des:nth(2)> — `Now live: October 2026 Right to wo`)**:
+   - Landmark `<div class="cky-notice-des">` rendering section `Now live: October 2026 Right to work rules` with copy *"Onboard your workforce in minutes, pay them accurately, and keep "*, asset references (`js-eu1.hs-scripts.com`, `www.googletagmanager.com`, `embed`, `style.css`), and grid rule `.tablepress img { border:none;margin:0;max-width:none;padding:0 }`.
+4. **Interactive Detail & Feature Matrix (<div.cky-notice-des:nth(3)> — `Onboard your workforce in minutes,`)**:
+   - Landmark `<div class="cky-notice-des">` framing `Onboard your workforce in minutes, pay them accu` and `We look after your workforce too.` (*"We look after your workforce too."*) with `#381334` surface cards, `#00c2ff` accents, and `.dt-scroll { width:100% }`.
+5. **Colophon & Global Directory Footer (<footer.cky-btn-reject> — `https://withwise.com/`)**:
+   - Landmark `<footer class="cky-btn-reject">` anchoring `Compliance-First Onboarding Soft` footer links (`Request a callback · Platform · See article · Industries · Why Wise`), copy *"Payments powered by"*, and `#dddddd` structural dividers.

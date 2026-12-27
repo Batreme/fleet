@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vivmgmt-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "vivmgmt-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ebebeb` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#af8929` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: vivmgmt-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Photographer Agency & Commercial Photo Production — ViV MGMT** (`https://vivmgmt.com/`). Representing commercial photographers, directors, and creatives while providing full-service photo and video production for brands nation...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ebebeb` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#af8929` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ebebeb` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#af8929` accents.
   - **Grounded Typographic Hierarchy**: Uses `Helvetica Now Display` across display (`ViV — artist management + production`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--space-m)`, padding `10px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--space-m)`, padding `10px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ebebeb` | `.c-btn { background-color: #ebebeb }` |
-| **Interactive Accent / Highlight** | `#ebebeb` | `.c-btn { background-color: #ebebeb }` |
-| **Secondary / Muted Copy** | `#878787` | `.c-artist__nav-btn { color: #878787 }` |
-| **Structural Hairline Border** | `#878787` | hairline divider derived from `.c-artist__nav-btn { color: #878787 }` |
+| **Elevated Surface / Card Substrate** | `#e8e8e8` | `.c-directors__item-media-wrap { background-color: #e8e8e8 }` |
+| **Interactive Accent / Highlight** | `#af8929` | WCAG 3.0:1+ calibrated accent derived from `.cms-content li::marker { color: #fac43a }` |
+| **Secondary / Muted Copy** | `#878787` | `.c-artist__nav-sep { color: #878787 }` |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -98,7 +98,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--media-seek-backward-button-display: none`, `--media-seek-forward-button-display: none`, `--media-playback-rate-button-display: none`; rule `h1` (`font-size: 16px`, `line-height: 150%`, `letter-spacing: .01em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 96.0048px`, `line-height: 96.0048px`, `font-weight: 400`); rule `h2` (`font-size: 16px`, `line-height: 150%`, `letter-spacing: .01em`).
-- **Body Copy**: live computed `body` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(24px,8vw,44px)`, `line-height: 90%`, `letter-spacing: .01em`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: 1`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`).
 
 ---
@@ -110,10 +110,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.cms-content a:before`**: `transition: transform .5s` extracted from `vivmgmt-com` stylesheet.
-- **Selector `.js-media-visibility-pckry:before`**: `transition: opacity .5s` extracted from `vivmgmt-com` stylesheet.
 - **Selector `.js-element-visibility .will-animate`**: `transition: transform .5s,opacity .5s` extracted from `vivmgmt-com` stylesheet.
+- **Selector `main`**: `transition: background-color .5s,transform .75s cubic-bezier(.65,0,.35,1)` extracted from `vivmgmt-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<nav.c-navbar>` and `<section.c-home__gallery:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -133,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.c-home__gallery> (w=1440px)                   | │
 │ | H1: ViV — artist management + production                           | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ebebeb                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #af8929                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.c-home__gallery:n) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,11 +172,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 2. **Hero Stage & Focal Lead (<section.c-home__gallery> — `ViV — artist management + producti`)**:
    - Landmark `<section class="c-home__gallery">` presenting display lead `ViV — artist management + production` and copy excerpt *"Artist management + production."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — `ARTURO TORRES x MARINE LAYER`)**:
-   - Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `after { box-sizing:inherit }`.
+   - Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
 4. **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — `DANIELLE MOORE x OLD NAVY BTS`)**:
-   - Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"V i V i s a n a r t i s t m a n a g e m e n t a n d p r o d u c t"*) with `#ebebeb` surface cards, `#ebebeb` accents, and `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
+   - Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://vivmgmt.com/`)**:
-   - Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"m a n a g e m e n t"*, and `#878787` structural dividers.
+   - Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"ViV is production ."*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=0px`, `8%`): Active landmark `Hero` · sticky/fixed elements: `1`
@@ -202,13 +202,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `vivmgmt-com` (**Photographer Agency & Commercial Photo Production — ViV MGMT** — `https://vivmgmt.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ebebeb` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#af8929` accent).
 - **Identity & Domain Context**: Representing commercial photographers, directors, and creatives while providing full-service photo and video production for brands nation...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ebebeb`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#af8929`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ebebeb` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#af8929` accents.
   - **Grounded Typographic Hierarchy**: Uses `Helvetica Now Display` across display (`ViV — artist management + production`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--space-m)`, padding `10px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--space-m)`, padding `10px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `vivmgmt-com` in your global stylesheet:
@@ -237,10 +237,10 @@ Declare and consume these exact custom properties extracted from `vivmgmt-com` i
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ebebeb` — grounded in `.c-btn { background-color: #ebebeb }`
-- **Interactive Accent / Highlight**: `#ebebeb` — grounded in `.c-btn { background-color: #ebebeb }`
-- **Secondary / Muted Copy**: `#878787` — grounded in `.c-artist__nav-btn { color: #878787 }`
-- **Structural Hairline Border**: `#878787` — grounded in hairline divider derived from `.c-artist__nav-btn { color: #878787 }`
+- **Elevated Surface / Card Substrate**: `#e8e8e8` — grounded in `.c-directors__item-media-wrap { background-color: #e8e8e8 }`
+- **Interactive Accent / Highlight**: `#af8929` — grounded in WCAG 3.0:1+ calibrated accent derived from `.cms-content li::marker { color: #fac43a }`
+- **Secondary / Muted Copy**: `#878787` — grounded in `.c-artist__nav-sep { color: #878787 }`
+- **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -258,51 +258,53 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--media-seek-backward-button-display: none`, `--media-seek-forward-button-display: none`, `--media-playback-rate-button-display: none`; rule `h1` (`font-size: 16px`, `line-height: 150%`, `letter-spacing: .01em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 96.0048px`, `line-height: 96.0048px`, `font-weight: 400`); rule `h2` (`font-size: 16px`, `line-height: 150%`, `letter-spacing: .01em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(24px,8vw,44px)`, `line-height: 90%`, `letter-spacing: .01em`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 24px`, `line-height: 24px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `vivmgmt-com` (`Photographer Agency & Commercial Photo Production — ViV MGMT`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.c-navbar> — `vivmgmt-com`)**:
    - DOM & Selectors: Landmark `<nav class="c-navbar">` (`1440x41px`) hosting `Photographer Agency & Commercial Pho` navigation (`ViV Management · Artists · News · About · All`), DOM attributes (`data-col="1"`, `data-href="/artist/edward-tran"`, `data-cycle="[("t":"img","url":"ht..."`, `data-col="2"`), and stylesheet rule `html { box-sizing:border-box;-ms-overflow-style:scrollbar }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.c-navbar> — `vivmgmt-com`)` (`vivmgmt-com`) adapts across `@media (min-width:375px)`, `@media (min-width:550px)`, `@media (min-width:768px)`, `@media (min-width:992px)` with `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.19,1,.22,1)` transitions and links `ViV Management · Artists · News · About · All`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.c-navbar> — vivmgmt-com)** (`vivmgmt-com`) adapts across `@media (min-width:375px)`, `@media (min-width:550px)`, `@media (min-width:768px)`, `@media (min-width:992px)` with `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.19,1,.22,1)` transitions and links `ViV Management · Artists · News · About · All`.
 2. **Hero Stage & Focal Lead (<section.c-home__gallery> — `ViV — artist management + producti`)**:
    - DOM & Selectors: Landmark `<section class="c-home__gallery">` presenting display lead `ViV — artist management + production` and copy excerpt *"Artist management + production."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `ViV — artist management + production`.
 3. **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — `ARTURO TORRES x MARINE LAYER`)**:
-   - DOM & Selectors: Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `after { box-sizing:inherit }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — `ARTURO TORRES x MARINE LAYER`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--space-m)`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="c-home__gallery">` rendering section `ARTURO TORRES x MARINE LAYER` with copy *"ViV is an artist management and production company."*, asset references (`www.datocms-assets.com`, `image.mux.com`, `stream.mux.com`, `GaramondNarrow-Regular.woff2`), and grid rule `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.c-home__gallery:nth(2)> — ARTURO TORRES x MARINE LAYER)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--space-m)`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — `DANIELLE MOORE x OLD NAVY BTS`)**:
-   - DOM & Selectors: Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"V i V i s a n a r t i s t m a n a g e m e n t a n d p r o d u c t"*) with `#ebebeb` surface cards, `#ebebeb` accents, and `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — `DANIELLE MOORE x OLD NAVY BTS`)` uses `0px` (sharp unrounded corners) radii, `#ebebeb` highlights, and assets (www.datocms-assets.com, image.mux.com, stream.mux.com).
+   - DOM & Selectors: Landmark `<section class="c-home__gallery">` framing `DANIELLE MOORE x OLD NAVY BTS` and `JONATHAN MANNION x NIKE` (*"ViV is artist management ."*) with `#e8e8e8` surface cards, `#af8929` accents, and `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.c-home__gallery:nth(3)> — DANIELLE MOORE x OLD NAVY BTS)** uses `0px` (sharp unrounded corners) radii, `#af8929` highlights, and assets (www.datocms-assets.com, image.mux.com, stream.mux.com).
 5. **Colophon & Global Directory Footer (<footer.c-footer> — `https://vivmgmt.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"m a n a g e m e n t"*, and `#878787` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.c-footer> — `https://vivmgmt.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `var(--space-m)` grid gap and attributes (data-col="1", data-href="/artist/edward-tran", data-cycle="[("t":"img","url":"ht...").
+   - DOM & Selectors: Landmark `<footer class="c-footer">` anchoring `Photographer Agency & Commercial` footer links (`ViV Management · Artists · News · About · All`), copy *"ViV is production ."*, and `#c7c7c7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.c-footer> — https://vivmgmt.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `10px` lateral canvas padding with `var(--space-m)` grid gap and attributes (data-col="1", data-href="/artist/edward-tran", data-cycle="[("t":"img","url":"ht...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Artist management + production."*
 - Copy Excerpt 2: *"ViV is an artist management and production company."*
-- Copy Excerpt 3: *"V i V i s a n a r t i s t m a n a g e m e n t a n d p r o d u c t i o n c o m p a..."*
-- Copy Excerpt 4: *"m a n a g e m e n t"*
+- Copy Excerpt 3: *"ViV is artist management ."*
+- Copy Excerpt 4: *"ViV is production ."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.19,1,.22,1)`
 - **Extracted Stylesheet Rules (`vivmgmt-com`)**:
 - `html { box-sizing:border-box;-ms-overflow-style:scrollbar }`
-- `after { box-sizing:inherit }`
 - `.container { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`
 - `.container-fluid { position:relative;margin-left:auto;margin-right:auto;padding-right:10px;... }`
 - `.row { display:flex;flex-wrap:wrap;margin-right:-5px;margin-left:-5px }`
+- `.u-component-nomargin-bottom { margin-bottom:0!important }`
 - **Per-Selector Transition Rules**:
 - **Selector `.cms-content a:before`**: `transition: transform .5s` extracted from `vivmgmt-com` stylesheet.
-- **Selector `.js-media-visibility-pckry:before`**: `transition: opacity .5s` extracted from `vivmgmt-com` stylesheet.
 - **Selector `.js-element-visibility .will-animate`**: `transition: transform .5s,opacity .5s` extracted from `vivmgmt-com` stylesheet.
+- **Selector `main`**: `transition: background-color .5s,transform .75s cubic-bezier(.65,0,.35,1)` extracted from `vivmgmt-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<nav.c-navbar>` and `<section.c-home__gallery:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> News (50%) -> News (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/news` (listing, SPA), `/news/arturo-torres-x-marine-layer` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`vivmgmt-com`)**: Orchestrate `<section.c-home__gallery>` (`ViV — artist management + production`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`vivmgmt-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`vivmgmt-com`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> News (50%) -> News (58%).
+- **Hover & State Micro-Physics (`vivmgmt-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.c-home__gallery>` and `<section.c-home__gallery:nth(2)>` with `cubic-bezier(.65,0,.35,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`vivmgmt-com`)**: Scaffold internal routes `/news` (listing, SPA), `/news/arturo-torres-x-marine-layer` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `vivmgmt-com`.

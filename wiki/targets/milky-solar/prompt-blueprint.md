@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: milky-solar"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "milky-solar"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: milky-solar
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Earth** (`https://milky.solar`). Follow Wolfs journeys on Earth, navigating eternal cycles of conflict and transformation.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `system-ui, -apple-system, sans-serif` (live computed system stack) across display (`Earth`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `4px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
@@ -61,19 +61,19 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ff0000` | `select option:checked { background-color: red }` (`#ff0000`) |
-| **Interactive Accent / Highlight** | `#ff0000` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ff0000` | `.footer-container a { color: red }` (`#ff0000`) |
-| **Structural Hairline Border** | `#000000` | `footer { border-top: #000000 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of live computed `main` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#000000` | `.footer-container a { border-color: #000000 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--milky-solar-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--milky-solar-ink` | `#000000` | Primary Typography Ink (computed-derived) |
-| `--milky-solar-surface` | `#ff0000` | Surface Substrate (computed-derived) |
-| `--milky-solar-accent` | `#ff0000` | Interactive Accent (computed-derived) |
-| `--milky-solar-muted` | `#ff0000` | Secondary Ink (computed-derived) |
+| `--milky-solar-surface` | `#f2f2f2` | Surface Substrate (computed-derived) |
+| `--milky-solar-accent` | `#000000` | Interactive Accent (computed-derived) |
+| `--milky-solar-muted` | `#595959` | Secondary Ink (computed-derived) |
 | `--milky-solar-border` | `#000000` | Structural Border (computed-derived) |
 | `--milky-solar-container` | `1440px` | Container Bound (computed-derived) |
 | `--milky-solar-gap` | `0px` | Grid Gutter (computed-derived) |
@@ -92,7 +92,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `16px`, `13.3333px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `13.3333px`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 13.3333px`, `line-height: normal`, `font-weight: 400`).
@@ -105,7 +105,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `#user-submit`**: `transition: 0.2s` extracted from `milky-solar` stylesheet.
+- **Selector `<header.button>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `milky-solar`.
+- **Selector `<main.empty-space>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `milky-solar`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<main.empty-space>` and `<main.float-up>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -126,7 +127,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <main.empty-space> (w=800px)                           | │
 │ | H1: Earth                                                          | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ff0000                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.float-up>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -165,9 +166,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 2. **Hero Stage & Focal Lead (<main.empty-space> — `Earth`)**:
    - Landmark `<main class="empty-space">` presenting display lead `Earth` and copy excerpt *"Follow Wolfs journeys on Earth, navigating eternal cycles of conf"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.float-up> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<main class="float-up">` rendering section `Featured Work & Interactive Showcase` with copy *"Earth"*, asset references (`milky.solar`, `Logo.ico`, `Logo.svg`, `Logo.jpg`), and grid rule `header { width: 100%; }`.
+   - Landmark `<main class="float-up">` rendering section `Featured Work & Interactive Showcase` with copy *"Earth"*, asset references (`milky.solar`, `Logo.ico`, `Logo.svg`, `Logo.jpg`), and grid rule `main { margin-bottom: 20px; }`.
 4. **Interactive Detail & Feature Matrix (<main.balloon> — `Technical Architecture & Narrative`)**:
-   - Landmark `<main class="balloon">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#ff0000` surface cards, `#ff0000` accents, and `main { margin-bottom: 20px; }`.
+   - Landmark `<main class="balloon">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f2f2f2` surface cards, `#000000` accents, and `select option { background-color: white; color: red; }`.
 5. **Colophon & Global Directory Footer (<footer.float-down> — `https://milky.solar`)**:
    - Landmark `<footer class="float-down">` anchoring `Earth` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -183,11 +184,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `milky-solar` (**Earth** — `https://milky.solar`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#000000` accent).
 - **Identity & Domain Context**: Follow Wolfs journeys on Earth, navigating eternal cycles of conflict and transformation.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `system-ui, -apple-system, sans-serif` (live computed system stack) across display (`Earth`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `4px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
@@ -198,9 +199,9 @@ Declare and consume these exact custom properties extracted from `milky-solar` i
   /* Earth (milky-solar) — Live-Grounded CSS Variables */
   --milky-solar-bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (milky-solar) */
   --milky-solar-ink: #000000; /* Primary Typography Ink (computed-derived) (milky-solar) */
-  --milky-solar-surface: #ff0000; /* Surface Substrate (computed-derived) (milky-solar) */
-  --milky-solar-accent: #ff0000; /* Interactive Accent (computed-derived) (milky-solar) */
-  --milky-solar-muted: #ff0000; /* Secondary Ink (computed-derived) (milky-solar) */
+  --milky-solar-surface: #f2f2f2; /* Surface Substrate (computed-derived) (milky-solar) */
+  --milky-solar-accent: #000000; /* Interactive Accent (computed-derived) (milky-solar) */
+  --milky-solar-muted: #595959; /* Secondary Ink (computed-derived) (milky-solar) */
   --milky-solar-border: #000000; /* Structural Border (computed-derived) (milky-solar) */
   --milky-solar-container: 1440px; /* Container Bound (computed-derived) (milky-solar) */
   --milky-solar-gap: 0px; /* Grid Gutter (computed-derived) (milky-solar) */
@@ -214,10 +215,10 @@ Declare and consume these exact custom properties extracted from `milky-solar` i
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ff0000` — grounded in `select option:checked { background-color: red }` (`#ff0000`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#ff0000` — grounded in `.footer-container a { color: red }` (`#ff0000`)
-- **Structural Hairline Border**: `#000000` — grounded in `footer { border-top: #000000 }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of live computed `main` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#000000` — grounded in `.footer-container a { border-color: #000000 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -233,7 +234,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `system-ui, -apple-system, sans-serif` (live computed system stack)
 - **Body Font Stack**: `system-ui, -apple-system, sans-serif` (live computed system stack)
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `16px`, `13.3333px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: observed font-size ladder: `16px`, `13.3333px`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 13.3333px`, `line-height: normal`, `font-weight: 400`)
@@ -242,19 +243,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `milky-solar` (`Earth`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.button> — `milky-solar`)**:
    - DOM & Selectors: Landmark `<header class="button">` (`800x415px`) hosting `Earth` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-scenario="new"`, `data-scenario="otherworld"`, `data-scenario="random"`, `data-scenario="israel"`), and stylesheet rule `body { background-color: white; color: black; width: 800px; text-align: center;... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.button> — `milky-solar`)` (`milky-solar`) adapts across `@media (max-width: 890px)`, `@media (max-width: 600px)`, `@media (max-width: 320px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.button> — milky-solar)** (`milky-solar`) adapts across `@media (max-width: 890px)`, `@media (max-width: 600px)`, `@media (max-width: 320px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<main.empty-space> — `Earth`)**:
    - DOM & Selectors: Landmark `<main class="empty-space">` presenting display lead `Earth` and copy excerpt *"Follow Wolfs journeys on Earth, navigating eternal cycles of conf"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `Earth`.
 3. **Primary Showcase & Content Grid (<main.float-up> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<main class="float-up">` rendering section `Featured Work & Interactive Showcase` with copy *"Earth"*, asset references (`milky.solar`, `Logo.ico`, `Logo.svg`, `Logo.jpg`), and grid rule `header { width: 100%; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.float-up> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="float-up">` rendering section `Featured Work & Interactive Showcase` with copy *"Earth"*, asset references (`milky.solar`, `Logo.ico`, `Logo.svg`, `Logo.jpg`), and grid rule `main { margin-bottom: 20px; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.float-up> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `4px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.balloon> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<main class="balloon">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#ff0000` surface cards, `#ff0000` accents, and `main { margin-bottom: 20px; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.balloon> — `Technical Architecture & Narrative`)` uses `1px` radii, `#ff0000` highlights, and assets (milky.solar, Logo.ico, Logo.svg).
+   - DOM & Selectors: Landmark `<main class="balloon">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f2f2f2` surface cards, `#000000` accents, and `select option { background-color: white; color: red; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.balloon> — Technical Architecture & Narrative)** uses `1px` radii, `#000000` highlights, and assets (milky.solar, Logo.ico, Logo.svg).
 5. **Colophon & Global Directory Footer (<footer.float-down> — `https://milky.solar`)**:
    - DOM & Selectors: Landmark `<footer class="float-down">` anchoring `Earth` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#000000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.float-down> — `https://milky.solar`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `4px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-scenario="new", data-scenario="otherworld", data-scenario="random").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.float-down> — https://milky.solar)** aligns to `1440px` (full-bleed `100%` viewport stage) with `4px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-scenario="new", data-scenario="otherworld", data-scenario="random").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Lead Copy: *"Follow Wolfs journeys on Earth, navigating eternal cycles of conflict and transformation."*
@@ -263,18 +264,20 @@ Scaffold `milky-solar` (`Earth`) with these exact structural regions, extracted 
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`milky-solar`)**:
 - `body { background-color: white; color: black; width: 800px; text-align: center;... }`
-- `header { width: 100%; }`
 - `main { margin-bottom: 20px; }`
-- `footer { border-top: 1px solid black; padding-top: 10px; margin-bottom: 62px; }`
 - `select option { background-color: white; color: red; }`
+- `textarea::placeholder { color: rgba(255, 0, 0, 0.4); }`
+- `textarea::-webkit-scrollbar-thumb { background-color: red; border-radius: 1px; }`
 - **Per-Selector Transition Rules**:
-- **Selector `#user-submit`**: `transition: 0.2s` extracted from `milky-solar` stylesheet.
+- **Selector `<header.button>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `milky-solar`.
+- **Selector `<main.empty-space>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `milky-solar`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<main.empty-space>` and `<main.float-up>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Hero (0%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0s ease`.
+- **Dynamic Hero Entry Choreography (`milky-solar`)**: Orchestrate `<main.empty-space>` (`Earth`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`milky-solar`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`milky-solar`)**: Hero (0%).
+- **Hover Micro-Interaction (`milky-solar` · `primary_cta`)**: Animate `color, borderColor` with `0s ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `milky-solar`.

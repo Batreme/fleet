@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-bluesqx-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-bluesqx-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-bluesqx-com
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Blue Square X – Premium LED Displays & Immersive Digital Experiences** (`https://www.bluesqx.com/`). We design and deliver high-end LED display systems and immersive digital experiences for luxury brands, retail spaces, and iconic environ...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1b1e24` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Beausite Classic` across display (`Immersive Experiences. Lasting Impre`) and body copy, paired with `Fira Sans` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `86rem` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.165,.84,.44,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,10 +60,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1b1e24` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.button.is-alternate.is-form:hover { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#fd7070` | `.news-category { color: #fd7070 }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#1b1e24` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 | **Variable Token (`--_primitives---colors--neutral`)** | `#7d8086` | `var(--_primitives---colors--neutral)` in `:root` |
 | **Variable Token (`--_primitives---opacity--transparent`)** | `#fff0` | `var(--_primitives---opacity--transparent)` in `:root` |
@@ -72,9 +72,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--_primitives---colors--white` | `#fff` | Canvas / Surface Token |
-| `--_typography---font-styles--body` | `"Beausite Classic",Arial,sans-serif` | Typography / Scale Token |
+| `--_typography---font-styles--body` | `"Beausite Classic", Arial, sans-serif` | Typography / Scale Token |
 | `--_primitives---colors--neutral-darkest` | `#1b1e24` | Canvas / Surface Token |
-| `--_typography---font-styles--heading` | `"Beausite Classic",Arial,sans-serif` | Typography Ink Token |
+| `--_typography---font-styles--heading` | `"Beausite Classic", Arial, sans-serif` | Typography Ink Token |
 | `--outline-button--text` | `var(--_primitives---colors--neutral-darkest)` | Typography Ink Token |
 | `--header--link-color-hover` | `var(--_primitives---colors--blue-accent)` | Typography Ink Token |
 | `--_primitives---colors--neutral` | `#7d8086` | Brand / Palette Token |
@@ -98,10 +98,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Technical / Metadata Stack**: `Fira Sans`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `h2` (`letter-spacing: -.125rem`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic",Arial,sans-serif`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `.label` (`font-size: 0.75rem`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,11 +111,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.55,.055,.675,.19)`, `cubic-bezier(.215,.61,.355,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-bluesqx-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-bluesqx-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-bluesqx-com` stylesheet.
+- **Selector `.text-style-link`**: `transition: all .2s` extracted from `www-bluesqx-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.165,.84,.44,1)`)**: Governs interactive state transitions across `<nav.navbar_menu>` and `<section.section_header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `12177px`, deepest scrollY reached `11277px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -136,7 +136,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.banner_component> (w=1440px)                  | │
 │ | H1: Immersive Experiences. Lasting Impressions.                    | │
-│ | Substrate: #ffffff | Ink: #1b1e24 | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section_header>) max-w: 86rem              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,11 +173,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 1. **Brand Header & Navigation Bar (<nav.navbar_menu> — `www-bluesqx-com`)**:
    - Landmark `<nav class="navbar_menu w-nav-menu">` (`636x35px`) hosting `Blue Square X – Premium LED Displays` navigation (`Art & Museums · Corporate · Hospitality · Luxury Living · Luxury Real Estate`), DOM attributes (`data-wf-domain="www.bluesqx.com"`, `data-wf-page="69272aa8c1734eeb3d97ece3"`, `data-wf-site="69272aa5c1734eeb3d97e49c"`, `data-lenis-prevent="true"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
 2. **Hero Stage & Focal Lead (<section.banner_component> — `Immersive Experiences. Lasting Imp`)**:
-   - Landmark `<section class="banner_component dark">` presenting display lead `Immersive Experiences. Lasting Impressions.` and copy excerpt *"Stay Inspired! Subscribe for the latest Blue Square X updates."* over `#ffffff` canvas and `#1b1e24` ink.
+   - Landmark `<section class="banner_component dark">` presenting display lead `Immersive Experiences. Lasting Impressions.` and copy excerpt *"Stay Inspired! Subscribe for the latest Blue Square X updates."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section_header> — `Build Your Immersive Experiences`)**:
-   - Landmark `<section class="section_header dark">` rendering section `Build Your Immersive Experiences` with copy *"Trusted by the industry leaders:"*, asset references (`cdn.prod.website-files.com`, `bluesquarex.webflow.shared.3fa960...`, `data.js`, `recaptcha__en.js`), and grid rule `summary { display:block }`.
+   - Landmark `<section class="section_header dark">` rendering section `Build Your Immersive Experiences` with copy *"Trusted by the industry leaders:"*, asset references (`cdn.prod.website-files.com`, `bluesquarex.webflow.shared.3fa960...`, `cdn.jsdelivr.net`, `unpkg.com`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<section.section_services-cards> — `Discover LED Indoor and Outdoor Pr`)**:
-   - Landmark `<section class="section_services-cards base">` framing `Discover LED Indoor and Outdoor Products` and `Vision + Experience` (*"We design, build, create, and support environments that captivate"*) with `#ffff00` surface cards, `#0000ff` accents, and `video { vertical-align:baseline;display:inline-block }`.
+   - Landmark `<section class="section_services-cards base">` framing `Discover LED Indoor and Outdoor Products` and `Vision + Experience` (*"We design, build, create, and support environments that captivate"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://www.bluesqx.com/`)**:
    - Landmark `<footer class="footer dark">` anchoring `Blue Square X – Premium LED Disp` footer links (`Art & Museums · Corporate · Hospitality · Luxury Living · Luxury Real Estate`), copy *"Shaping bold ideas into immersive plans that seamlessly unit"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,11 +205,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-bluesqx-com` (**Blue Square X – Premium LED Displays & Immersive Digital Experiences** — `https://www.bluesqx.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`).
 - **Identity & Domain Context**: We design and deliver high-end LED display systems and immersive digital experiences for luxury brands, retail spaces, and iconic environ...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1b1e24`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1b1e24` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Beausite Classic` across display (`Immersive Experiences. Lasting Impre`) and body copy, paired with `Fira Sans` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `86rem` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.165,.84,.44,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -219,9 +219,9 @@ Declare and consume these exact custom properties extracted from `www-bluesqx-co
 :root {
   /* Blue Square X – Premium LED Displays & Immersive Digital Experiences (www-bluesqx-com) — Live-Grounded CSS Variables */
   --_primitives---colors--white: #fff; /* Canvas / Surface Token (www-bluesqx-com) */
-  --_typography---font-styles--body: "Beausite Classic",Arial,sans-serif; /* Typography / Scale Token (www-bluesqx-com) */
+  --_typography---font-styles--body: "Beausite Classic", Arial, sans-serif; /* Typography / Scale Token (www-bluesqx-com) */
   --_primitives---colors--neutral-darkest: #1b1e24; /* Canvas / Surface Token (www-bluesqx-com) */
-  --_typography---font-styles--heading: "Beausite Classic",Arial,sans-serif; /* Typography Ink Token (www-bluesqx-com) */
+  --_typography---font-styles--heading: "Beausite Classic", Arial, sans-serif; /* Typography Ink Token (www-bluesqx-com) */
   --outline-button--text: var(--_primitives---colors--neutral-darkest); /* Typography Ink Token (www-bluesqx-com) */
   --header--link-color-hover: var(--_primitives---colors--blue-accent); /* Typography Ink Token (www-bluesqx-com) */
   --_primitives---colors--neutral: #7d8086; /* Brand / Palette Token (www-bluesqx-com) */
@@ -239,10 +239,10 @@ Declare and consume these exact custom properties extracted from `www-bluesqx-co
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1b1e24` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffff00` — grounded in `mark { background: #ffff00 }`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.button.is-alternate.is-form:hover { color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#fd7070` — grounded in `.news-category { color: #fd7070 }`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffdede` — grounded in `.w-form-fail { background-color: #ffdede }`
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#1b1e24` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
 - **Variable Token (`--_primitives---colors--neutral`)**: `#7d8086` — grounded in `var(--_primitives---colors--neutral)` in `:root`
 - **Variable Token (`--_primitives---opacity--transparent`)**: `#fff0` — grounded in `var(--_primitives---opacity--transparent)` in `:root`
@@ -261,28 +261,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Beausite Classic`
 - **Body Font Stack**: `Beausite Classic`
 - **Monospace / Technical Font Stack**: `Fira Sans`
-- **H1 Display Rule**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `h2` (`letter-spacing: -.125rem`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic",Arial,sans-serif`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `.label` (`font-size: 0.75rem`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 500`, `letter-spacing: -2px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_typography---font-styles--body: "Beausite Classic", Arial, sans-serif`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 400`); CSS variables `--_ui-styles---radius--xxsmall: .125rem`, `--_ui-styles---radius--small: .25rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-bluesqx-com` (`Blue Square X – Premium LED Displays & Immersive Digital Experiences`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.navbar_menu> — `www-bluesqx-com`)**:
    - DOM & Selectors: Landmark `<nav class="navbar_menu w-nav-menu">` (`636x35px`) hosting `Blue Square X – Premium LED Displays` navigation (`Art & Museums · Corporate · Hospitality · Luxury Living · Luxury Real Estate`), DOM attributes (`data-wf-domain="www.bluesqx.com"`, `data-wf-page="69272aa8c1734eeb3d97ece3"`, `data-wf-site="69272aa5c1734eeb3d97e49c"`, `data-lenis-prevent="true"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.navbar_menu> — `www-bluesqx-com`)` (`www-bluesqx-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.55,.055,.675,.19)`, `cubic-bezier(.215,.61,.355,1)` transitions and links `Art & Museums · Corporate · Hospitality · Luxury Living · Luxury Real Estate`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.navbar_menu> — www-bluesqx-com)** (`www-bluesqx-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.55,.055,.675,.19)`, `cubic-bezier(.215,.61,.355,1)` transitions and links `Art & Museums · Corporate · Hospitality · Luxury Living · Luxury Real Estate`.
 2. **Hero Stage & Focal Lead (<section.banner_component> — `Immersive Experiences. Lasting Imp`)**:
-   - DOM & Selectors: Landmark `<section class="banner_component dark">` presenting display lead `Immersive Experiences. Lasting Impressions.` and copy excerpt *"Stay Inspired! Subscribe for the latest Blue Square X updates."* over `#ffffff` canvas and `#1b1e24` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#1b1e24` headline `Immersive Experiences. Lasting Impressions.`.
+   - DOM & Selectors: Landmark `<section class="banner_component dark">` presenting display lead `Immersive Experiences. Lasting Impressions.` and copy excerpt *"Stay Inspired! Subscribe for the latest Blue Square X updates."* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Immersive Experiences. Lasting Impressions.`.
 3. **Primary Showcase & Content Grid (<section.section_header> — `Build Your Immersive Experiences`)**:
-   - DOM & Selectors: Landmark `<section class="section_header dark">` rendering section `Build Your Immersive Experiences` with copy *"Trusted by the industry leaders:"*, asset references (`cdn.prod.website-files.com`, `bluesquarex.webflow.shared.3fa960...`, `data.js`, `recaptcha__en.js`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section_header> — `Build Your Immersive Experiences`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 86rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section_header dark">` rendering section `Build Your Immersive Experiences` with copy *"Trusted by the industry leaders:"*, asset references (`cdn.prod.website-files.com`, `bluesquarex.webflow.shared.3fa960...`, `cdn.jsdelivr.net`, `unpkg.com`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section_header> — Build Your Immersive Experiences)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 86rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section_services-cards> — `Discover LED Indoor and Outdoor Pr`)**:
-   - DOM & Selectors: Landmark `<section class="section_services-cards base">` framing `Discover LED Indoor and Outdoor Products` and `Vision + Experience` (*"We design, build, create, and support environments that captivate"*) with `#ffff00` surface cards, `#0000ff` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section_services-cards> — `Discover LED Indoor and Outdoor Pr`)` uses `8px`, `4px`, `3px`, `100%` radii, `#0000ff` highlights, and assets (cdn.prod.website-files.com, bluesquarex.webflow.shared.3fa960..., data.js).
+   - DOM & Selectors: Landmark `<section class="section_services-cards base">` framing `Discover LED Indoor and Outdoor Products` and `Vision + Experience` (*"We design, build, create, and support environments that captivate"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section_services-cards> — Discover LED Indoor and Outdoor Pr)** uses `8px`, `4px`, `3px`, `100%` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, bluesquarex.webflow.shared.3fa960..., cdn.jsdelivr.net).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://www.bluesqx.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer dark">` anchoring `Blue Square X – Premium LED Disp` footer links (`Art & Museums · Corporate · Hospitality · Luxury Living · Luxury Real Estate`), copy *"Shaping bold ideas into immersive plans that seamlessly unit"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://www.bluesqx.com/`)` aligns to `86rem` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.bluesqx.com", data-wf-page="69272aa8c1734eeb3d97ece3", data-wf-site="69272aa5c1734eeb3d97e49c").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://www.bluesqx.com/)** aligns to `86rem` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.bluesqx.com", data-wf-page="69272aa8c1734eeb3d97ece3", data-wf-site="69272aa5c1734eeb3d97e49c").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Stay Inspired! Subscribe for the latest Blue Square X updates."*
@@ -294,21 +294,22 @@ Scaffold `www-bluesqx-com` (`Blue Square X – Premium LED Displays & Immersive 
 - **Primary Easing Functions**: `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.55,.055,.675,.19)`, `cubic-bezier(.215,.61,.355,1)`
 - **Extracted Stylesheet Rules (`www-bluesqx-com`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-bluesqx-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-bluesqx-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-bluesqx-com` stylesheet.
+- **Selector `.text-style-link`**: `transition: all .2s` extracted from `www-bluesqx-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.165,.84,.44,1)`)**: Governs interactive state transitions across `<nav.navbar_menu>` and `<section.section_header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12177px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Immersive Experiences. Last... (0%) -> Vision + Experience (8%) -> Experiences + Impact (23%) -> Experiences + Impact (45%) -> Vivid X (60%) -> Trusted by Visionary Brands (83%) -> Footer (98%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, MPA), `/events/vision-x-cinema-private-demo` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-bluesqx-com`)**: Orchestrate `<section.banner_component>` (`Immersive Experiences. Lasting Im...`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.165,.84,.44,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-bluesqx-com`)**: Implement `native` progression up to `12177px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-bluesqx-com`)**: Immersive Experiences. Last... (0%) -> Vision + Experience (8%) -> Experiences + Impact (23%) -> Experiences + Impact (45%) -> Vivid X (60%) -> Trusted by Visionary Brands (83%) -> Footer (98%) -> Footer (100%).
+- **Hover Micro-Interaction (`www-bluesqx-com` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-bluesqx-com`)**: Scaffold internal routes `/work` (listing, MPA), `/events/vision-x-cinema-private-demo` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-bluesqx-com`.

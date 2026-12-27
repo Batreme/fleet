@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-dbydt-space"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-dbydt-space` (**Deebak Tamilmani · Design Portfolio**)
 - **Production URL**: [https://www.dbydt.space](https://www.dbydt.space)
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#0000ee` ink, `#2b2b2b` accent)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#eeebe4` / `#2b2b2b`)
 - **Summary**: Design portfolio of Deebak Tamilmani. Fragments of architecture and design projects, held as memory rather than archive, drawn in real ti...
 - **Total Clean CSS Variables Extracted**: `12` (curated live-grounded set below)
 
@@ -35,11 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#eeebe4` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#2b2b2b` | `.bento-strip-cell-bhp { background: #2b2b2b }` |
-| **Interactive Accent / Highlight** | `#2b2b2b` | `.bento-hello-open-btn { color: #2b2b2b }` |
-| **Secondary / Muted Copy** | `#6b675f` | `t-content-text p.project-conten... { color: #6b675f }` |
-| **Structural Hairline Border** | `#dbd8d2` | `.timeline-entry { border-top: #dbd8d2 }` |
+| **Primary Typography Ink** | `#000000` | `.bento-hello-nav-socials { color: #000000 }` |
+| **Elevated Surface / Card Substrate** | `#e2dfd9` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#2b2b2b` | `.bento-hello-open-btn.is-active { background: #2b2b2b }` |
+| **Secondary / Muted Copy** | `#2b2b2b` | `.bento-hello-card { color: #2b2b2b }` |
+| **Structural Hairline Border** | `#dbd8d2` | `.bento-skills-grid-row.is-group... { border-top: #dbd8d2 }` |
 
 ---
 
@@ -59,20 +59,20 @@ http_status: 200
 | `--bento-title-size` | `clamp(5rem, min(16vw, 15vh), 8rem)` | Layout / Spatial Grid Token |
 | `--stack-unit` | `40px` | Dimension / Scale Token |
 | `--www-dbydt-space-bg` | `#eeebe4` | Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) |
-| `--www-dbydt-space-ink` | `#0000ee` | Primary Typography Ink (computed-derived) |
-| `--www-dbydt-space-surface` | `#2b2b2b` | Surface Substrate (computed-derived) |
+| `--www-dbydt-space-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--www-dbydt-space-surface` | `#e2dfd9` | Surface Substrate (computed-derived) |
 | `--www-dbydt-space-accent` | `#2b2b2b` | Interactive Accent (computed-derived) |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header> — `www-dbydt-space`)**:
-   - Landmark `<header>` landmark (`1440px`) hosting `Deebak Tamilmani · Design Portfolio` navigation (`Hues of Al'Ula · A Street Within · Olakh · Atmos & Aura · Club & Courts`), DOM attributes (`data-website-id="8efd2acd-25e0-4014-bc..."`, `data-host-url="https://www.dbydt.space"`), and stylesheet rule `root { font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:eeebe4;bac... }`.
+   - Landmark `<header>` landmark (`1440px`) hosting `Deebak Tamilmani · Design Portfolio` navigation (`Hues of Al'Ula · A Street Within · Olakh · Atmos & Aura · Club & Courts`), DOM attributes (`data-target="www-dbydt-space"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<main#seo-content> — `Deebak Tamilmani · Design Portfoli`)**:
-   - Landmark `<main id="seo-content">` presenting display lead `Deebak Tamilmani · Design Portfolio` and copy excerpt *"Over the years, I have worked on many projects. Some were built, "* over `#eeebe4` canvas and `#0000ee` ink.
+   - Landmark `<main id="seo-content">` presenting display lead `Deebak Tamilmani · Design Portfolio` and copy excerpt *"Over the years, I have worked on many projects. Some were built, "* over `#eeebe4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main#seo-content:nth(3)> — `Experience and education`)**:
-   - Landmark `<main id="seo-content">` rendering section `Experience and education` with copy *"Hues of Al'Ula is a farm dwelling in the Cultural Oasis of Al'Ula"*, asset references (`favicon.svg`, `favicon-512.png`, `favicon-180.png`, `GeistPixel-Square.woff2`), and grid rule `.app { width:100%;height:100%;margin:0 }`.
+   - Landmark `<main id="seo-content">` rendering section `Experience and education` with copy *"Hues of Al'Ula is a farm dwelling in the Cultural Oasis of Al'Ula"*, asset references (`GeistPixel-Square.woff2`, `LayGrotesk-Semibold.woff`, `index-D-WeTtGt.css`, `App-DUS-WOWB.css`), and grid rule `.nav-scroll-spacer { width:1px;pointer-events:none;visibility:hidden }`.
 4. **Interactive Detail & Feature Matrix (<main#seo-content:nth(4)> — `Projects`)**:
-   - Landmark `<main id="seo-content">` framing `Projects` and `Research` (*"A Street Within is an office for a real estate developer in Ahmed"*) with `#2b2b2b` surface cards, `#2b2b2b` accents, and `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+   - Landmark `<main id="seo-content">` framing `Projects` and `Research` (*"A Street Within is an office for a real estate developer in Ahmed"*) with `#e2dfd9` surface cards, `#2b2b2b` accents, and `html.lenis.lenis-stopped { overflow:hidden }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://www.dbydt.space`)**:
    - Landmark `<footer>` landmark anchoring `Deebak Tamilmani · Design Portfo` footer links (`Hues of Al'Ula · A Street Within · Olakh · Atmos & Aura · Club & Courts`), copy *"Olakh , the Marathi word for identity, reimagines the Pre-Em"*, and `#dbd8d2` structural dividers.

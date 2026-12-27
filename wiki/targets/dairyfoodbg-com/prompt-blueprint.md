@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dairyfoodbg-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "dairyfoodbg-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`)"
 ---
 
 # UI Design System & Master Generation Blueprint: dairyfoodbg-com
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Dairy Food Bulgaria — Private-Label UHT Dairy Manufacturer** (`https://dairyfoodbg.com/`). Private-label manufacturer of UHT milk, creams and protein drinks. Four aseptic filling lines, 28 export markets, co-development from rec...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0d2759` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Verdana` for display copy (`Elevate your brand`) with `Albertsans` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 3.25px 16.25px`, padding `32px`) with `cubic-bezier(.625,.05,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,9 +60,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0d2759` | live computed `nav` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#d7ecf6` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.eu-bar__link { color: blue }` (`#0000ff`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#6b6b6b` | `var(--cc-color-muted)` in `:root` |
 | **Structural Hairline Border** | `#e0e5f0` | `var(--_colors---semantic--border)` in `:root` (`21489524`) |
 | **Variable Token (`--_colors---brand--green-hover`)** | `#2e7031` | `var(--_colors---brand--green-hover)` in `:root` |
@@ -97,10 +97,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`); CSS variables `--_type---family--display: Bricolagegrotesquesemicondensed,Verdana,sans-serif`, `--_type---leading--display: 1`, `--_type---scale--display: 6em`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 44px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--_type---family--body: Albertsans,Verdana,sans-serif`, `--_type---leading--body: 1.5`, `--_type---tracking--body: 0em`; rule `body` (`font-size: var(--size-font)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 13px`, `line-height: 19.5px`, `font-weight: 400`); CSS variables `--_component---sizing--container-small: 64em`, `--_component---sizing--container-x-small: 48em`, `--cc-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`); CSS variables `--_type---family--display: Bricolagegrotesquesemicondensed,Verdana,sans-serif`, `--_type---leading--display: 1`, `--_type---scale--display: 6em`; rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 44px`, `font-weight: 400`); rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--_type---family--body: Albertsans,Verdana,sans-serif`, `--_type---leading--body: 1.5`, `--_type---tracking--body: 0em`; rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 13px`, `line-height: 19.5px`, `font-weight: 400`); CSS variables `--_component---sizing--container-small: 64em`, `--_component---sizing--container-x-small: 48em`, `--cc-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `dairyfoodbg-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `dairyfoodbg-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `dairyfoodbg-com` stylesheet.
+- **Selector `.estimator-textarea`**: `transition: border-color .14s ease,box-shadow .14s ease` extracted from `dairyfoodbg-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.625,.05,0,1)`)**: Governs interactive state transitions across `<header.navbar>` and `<section.about>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `22545px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -134,7 +134,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Elevate your brand                                             | │
-│ | Substrate: #ffffff | Ink: #0d2759 | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.about>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +169,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.navbar> — `dairyfoodbg-com`)**:
-   - Landmark `<header class="navbar">` (`1440x57px`) hosting `Dairy Food Bulgaria — Private-Label ` navigation (`Home · About · Products · Packaging · Catalog`), DOM attributes (`data-wf-domain="dairyfoodbg.com"`, `data-wf-page="6a450776d63ee937af4d29d7"`, `data-wf-site="6a450773d63ee937af4d28ea"`, `data-cc="analytics"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
+   - Landmark `<header class="navbar">` (`1440x57px`) hosting `Dairy Food Bulgaria — Private-Label ` navigation (`Home · About · Products · Packaging · Catalog`), DOM attributes (`data-wf-domain="dairyfoodbg.com"`, `data-wf-page="6a450776d63ee937af4d29d7"`, `data-wf-site="6a450773d63ee937af4d28ea"`, `data-page="home"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Elevate your brand`)**:
-   - Landmark `<section class="hero">` presenting display lead `Elevate your brand` and copy excerpt *"From product development and packaging to large-scale manufacturi"* over `#ffffff` canvas and `#0d2759` ink.
+   - Landmark `<section class="hero">` presenting display lead `Elevate your brand` and copy excerpt *"From product development and packaging to large-scale manufacturi"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.about> — `Traditional craftsmanship with mod`)**:
-   - Landmark `<section class="about">` rendering section `Traditional craftsmanship with modern UHT technol...` with copy *"Leading producer of private-label UHT dairy in Bulgaria. Leading "*, asset references (`cdn.prod.website-files.com`, `dairy-food.shared.ce91a50f0.min.css`, `dairy-food.6a450776d63ee937af4d29...`, `6abf58390100a7826e7f0b59_favicon-...`), and grid rule `summary { display:block }`.
+   - Landmark `<section class="about">` rendering section `Traditional craftsmanship with modern UHT technol...` with copy *"Leading producer of private-label UHT dairy in Bulgaria. Leading "*, asset references (`cdn.prod.website-files.com`, `dairy-food.shared.ce91a50f0.min.css`, `dairy-food.6a450776d63ee937af4d29...`, `6abf584c33ec2a45b193bf8a_webclip-...`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<section.home-products> — `Customizable Products`)**:
-   - Landmark `<section class="home-products">` framing `Customizable Products` and `Flexible Packaging` (*"Leading producer of private-label UHT dairy in Bulgaria."*) with `#d7ecf6` surface cards, `#0000ff` accents, and `video { vertical-align:baseline;display:inline-block }`.
+   - Landmark `<section class="home-products">` framing `Customizable Products` and `Flexible Packaging` (*"Leading producer of private-label UHT dairy in Bulgaria."*) with `#d7ecf6` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://dairyfoodbg.com/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Dairy Food Bulgaria — Private-La` footer links (`Home · About · Products · Packaging · Catalog`), copy *"Start Your Project"*, and `#e0e5f0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,11 +203,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `dairyfoodbg-com` (**Dairy Food Bulgaria — Private-Label UHT Dairy Manufacturer** — `https://dairyfoodbg.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0082f3`).
 - **Identity & Domain Context**: Private-label manufacturer of UHT milk, creams and protein drinks. Four aseptic filling lines, 28 export markets, co-development from rec...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0d2759`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0d2759` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Verdana` for display copy (`Elevate your brand`) with `Albertsans` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 3.25px 16.25px`, padding `32px`) with `cubic-bezier(.625,.05,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -237,9 +237,9 @@ Declare and consume these exact custom properties extracted from `dairyfoodbg-co
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0d2759` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#d7ecf6` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.eu-bar__link { color: blue }` (`#0000ff`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
 - **Secondary / Muted Copy**: `#6b6b6b` — grounded in `var(--cc-color-muted)` in `:root`
 - **Structural Hairline Border**: `#e0e5f0` — grounded in `var(--_colors---semantic--border)` in `:root` (`21489524`)
 - **Variable Token (`--_colors---brand--green-hover`)**: `#2e7031` — grounded in `var(--_colors---brand--green-hover)` in `:root`
@@ -258,28 +258,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Verdana`
 - **Body Font Stack**: `Albertsans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`); CSS variables `--_type---family--display: Bricolagegrotesquesemicondensed,Verdana,sans-serif`, `--_type---leading--display: 1`, `--_type---scale--display: 6em`
-- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 44px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--_type---family--body: Albertsans,Verdana,sans-serif`, `--_type---leading--body: 1.5`, `--_type---tracking--body: 0em`; rule `body` (`font-size: var(--size-font)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 13px`, `line-height: 19.5px`, `font-weight: 400`); CSS variables `--_component---sizing--container-small: 64em`, `--_component---sizing--container-x-small: 48em`, `--cc-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`
+- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`); CSS variables `--_type---family--display: Bricolagegrotesquesemicondensed,Verdana,sans-serif`, `--_type---leading--display: 1`, `--_type---scale--display: 6em`; rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 44px`, `font-weight: 400`); rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 19.2px`, `font-weight: 400`); CSS variables `--_type---family--body: Albertsans,Verdana,sans-serif`, `--_type---leading--body: 1.5`, `--_type---tracking--body: 0em`; rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 13px`, `line-height: 19.5px`, `font-weight: 400`); CSS variables `--_component---sizing--container-small: 64em`, `--_component---sizing--container-x-small: 48em`, `--cc-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `dairyfoodbg-com` (`Dairy Food Bulgaria — Private-Label UHT Dairy Manufacturer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.navbar> — `dairyfoodbg-com`)**:
-   - DOM & Selectors: Landmark `<header class="navbar">` (`1440x57px`) hosting `Dairy Food Bulgaria — Private-Label ` navigation (`Home · About · Products · Packaging · Catalog`), DOM attributes (`data-wf-domain="dairyfoodbg.com"`, `data-wf-page="6a450776d63ee937af4d29d7"`, `data-wf-site="6a450773d63ee937af4d28ea"`, `data-cc="analytics"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.navbar> — `dairyfoodbg-com`)` (`dairyfoodbg-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Home · About · Products · Packaging · Catalog`.
+   - DOM & Selectors: Landmark `<header class="navbar">` (`1440x57px`) hosting `Dairy Food Bulgaria — Private-Label ` navigation (`Home · About · Products · Packaging · Catalog`), DOM attributes (`data-wf-domain="dairyfoodbg.com"`, `data-wf-page="6a450776d63ee937af4d29d7"`, `data-wf-site="6a450773d63ee937af4d28ea"`, `data-page="home"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.navbar> — dairyfoodbg-com)** (`dairyfoodbg-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Home · About · Products · Packaging · Catalog`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Elevate your brand`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Elevate your brand` and copy excerpt *"From product development and packaging to large-scale manufacturi"* over `#ffffff` canvas and `#0d2759` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#0d2759` headline `Elevate your brand`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Elevate your brand` and copy excerpt *"From product development and packaging to large-scale manufacturi"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#000000` headline `Elevate your brand`.
 3. **Primary Showcase & Content Grid (<section.about> — `Traditional craftsmanship with mod`)**:
-   - DOM & Selectors: Landmark `<section class="about">` rendering section `Traditional craftsmanship with modern UHT technol...` with copy *"Leading producer of private-label UHT dairy in Bulgaria. Leading "*, asset references (`cdn.prod.website-files.com`, `dairy-food.shared.ce91a50f0.min.css`, `dairy-food.6a450776d63ee937af4d29...`, `6abf58390100a7826e7f0b59_favicon-...`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.about> — `Traditional craftsmanship with mod`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 3.25px 16.25px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="about">` rendering section `Traditional craftsmanship with modern UHT technol...` with copy *"Leading producer of private-label UHT dairy in Bulgaria. Leading "*, asset references (`cdn.prod.website-files.com`, `dairy-food.shared.ce91a50f0.min.css`, `dairy-food.6a450776d63ee937af4d29...`, `6abf584c33ec2a45b193bf8a_webclip-...`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.about> — Traditional craftsmanship with mod)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 3.25px 16.25px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home-products> — `Customizable Products`)**:
-   - DOM & Selectors: Landmark `<section class="home-products">` framing `Customizable Products` and `Flexible Packaging` (*"Leading producer of private-label UHT dairy in Bulgaria."*) with `#d7ecf6` surface cards, `#0000ff` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home-products> — `Customizable Products`)` uses `9999px`, `7px`, `3px`, `100%` radii, `#0000ff` highlights, and assets (cdn.prod.website-files.com, dairy-food.shared.ce91a50f0.min.css, dairy-food.6a450776d63ee937af4d29...).
+   - DOM & Selectors: Landmark `<section class="home-products">` framing `Customizable Products` and `Flexible Packaging` (*"Leading producer of private-label UHT dairy in Bulgaria."*) with `#d7ecf6` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home-products> — Customizable Products)** uses `9999px`, `7px`, `3px`, `100%` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, dairy-food.shared.ce91a50f0.min.css, dairy-food.6a450776d63ee937af4d29...).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://dairyfoodbg.com/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Dairy Food Bulgaria — Private-La` footer links (`Home · About · Products · Packaging · Catalog`), copy *"Start Your Project"*, and `#e0e5f0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://dairyfoodbg.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `32px` lateral canvas padding with `3.25px 16.25px` grid gap and attributes (data-wf-domain="dairyfoodbg.com", data-wf-page="6a450776d63ee937af4d29d7", data-wf-site="6a450773d63ee937af4d28ea").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://dairyfoodbg.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `32px` lateral canvas padding with `3.25px 16.25px` grid gap and attributes (data-wf-domain="dairyfoodbg.com", data-wf-page="6a450776d63ee937af4d29d7", data-wf-site="6a450773d63ee937af4d28ea").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"From product development and packaging to large-scale manufacturing and export, we..."*
@@ -291,21 +291,22 @@ Scaffold `dairyfoodbg-com` (`Dairy Food Bulgaria — Private-Label UHT Dairy Man
 - **Primary Easing Functions**: `cubic-bezier(.625,.05,0,1)`, `cubic-bezier(.34,1.3,.64,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`dairyfoodbg-com`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `dairyfoodbg-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `dairyfoodbg-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `dairyfoodbg-com` stylesheet.
+- **Selector `.estimator-textarea`**: `transition: border-color .14s ease,box-shadow .14s ease` extracted from `dairyfoodbg-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.625,.05,0,1)`)**: Governs interactive state transitions across `<header.navbar>` and `<section.about>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `22545px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Elevate your brand (0%) -> Elevate your brand (4%) -> This site uses cookies (20%) -> Products we produce under y... (27%) -> This site uses cookies (47%) -> This site uses cookies (55%) -> This site uses cookies (63%) -> End-to-End. Built to Scale. (67%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, backgroundColor` with `0.45s cubic-bezier(0.625, 0.05, 0, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/products` (listing, direct), `/contact` (about, direct), `/catalog` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`dairyfoodbg-com`)**: Orchestrate `<section.hero>` (`Elevate your brand`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.625,.05,0,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`dairyfoodbg-com`)**: Implement `native` progression up to `22545px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`dairyfoodbg-com`)**: Elevate your brand (0%) -> Elevate your brand (4%) -> This site uses cookies (20%) -> Products we produce under y... (27%) -> This site uses cookies (47%) -> This site uses cookies (55%) -> This site uses cookies (63%) -> End-to-End. Built to Scale. (67%).
+- **Hover Micro-Interaction (`dairyfoodbg-com` · `primary_cta`)**: Animate `transform, backgroundColor` with `0.45s cubic-bezier(0.625, 0.05, 0, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`dairyfoodbg-com`)**: Scaffold internal routes `/products` (listing, direct), `/contact` (about, direct), `/catalog` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `dairyfoodbg-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-concretemanagement-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-concretemanagement-fr"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#141416` canvas
 
 - **Brand Essence & Persona**: **Concrete.** (`https://www.concretemanagement.fr/`). L’immobilier, pensé pour vous
 - **Final Redirected URL**: [https://www.concretemanagement.ch/fr](https://www.concretemanagement.ch/fr)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#141416` canvas, `#ffffff` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#141416` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0082f3` accents.
@@ -46,7 +46,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#141416` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×1656px` (`assets/desktop-journey.webp`, `2` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `80em` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `9px` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `3px`, `100%`, `50%`, `4px`.
+- **Border Radius Scale**: `3px`, `100%`, `50%`, `0.25em`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: 16px`).
@@ -62,8 +62,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#141416` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#141416` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#222222` | `.w-slider-nav-invert > div.w-ac... { background-color: #222222 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Elevated Surface / Card Substrate** | `#272729` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#97968d` | live computed `a` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--_colors---kaki--base`)** | `#dcd9c8` | `var(--_colors---kaki--base)` in `:root` |
@@ -115,9 +115,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#141416` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.36,.33,0,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `www-concretemanagement-fr` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `www-concretemanagement-fr` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-concretemanagement-fr` stylesheet.
+- **Selector `.credits`**: `transition: opacity .2s` extracted from `www-concretemanagement-fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.36,.33,0,1)`)**: Governs interactive state transitions across `<header.w-mod-js>` and `<section.presentation>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -178,9 +178,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#141416` canvas
 2. **Hero Stage & Focal Lead (<section.hero> — `L’immobilier, pensé pour vous`)**:
    - Landmark `<section class="hero">` presenting display lead `L’immobilier, pensé pour vous` and copy excerpt *"Demander une estimation"* over `#141416` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.presentation> — `Concrete est une structure de gest`)**:
-   - Landmark `<section class="presentation u-section">` rendering section `Concrete est une structure de gestion patrimonial...` with copy *"Gestion moyenne durée"*, asset references (`cdn.prod.website-files.com`, `concrete-3b73a4.webflow.shared.4d...`, `69809783d135718ad587d127_favicon.png`, `69809785d587f5575f03e822_favicon-...`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="presentation u-section">` rendering section `Concrete est une structure de gestion patrimonial...` with copy *"Gestion moyenne durée"*, asset references (`cdn.prod.website-files.com`, `concrete-3b73a4.webflow.shared.4d...`, `6966b775df972f14cbe2922c_sejour.avif`, `6966dd1e2ebbe8ba350e409e_sejour-2...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.stacking> — `Votre patrimoine, notre expertise`)**:
-   - Landmark `<section class="stacking u-section">` framing `Votre patrimoine, notre expertise` and `Gestion moyenne durée` (*"Gestion courte durée"*) with `#222222` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<section class="stacking u-section">` framing `Votre patrimoine, notre expertise` and `Gestion moyenne durée` (*"Gestion courte durée"*) with `#272729` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.portail-btn> — `https://www.concretemanagement.fr/`)**:
    - Landmark `<footer class="portail-btn">` anchoring `Concrete.` footer links (`Paris · Lausanne · Propriétaires + · Locataires + · À propos`), copy *"Trouver un appartement"*, and `#3898ec` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -237,8 +237,8 @@ Declare and consume these exact custom properties extracted from `www-concretema
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#141416` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#222222` — grounded in `.w-slider-nav-invert > div.w-ac... { background-color: #222222 }`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
+- **Elevated Surface / Card Substrate**: `#272729` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
 - **Secondary / Muted Copy**: `#97968d` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#3898ec` — grounded in `.w-select:focus { border-color: #3898ec }`
 - **Variable Token (`--_colors---kaki--base`)**: `#dcd9c8` — grounded in `var(--_colors---kaki--base)` in `:root`
@@ -255,7 +255,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `9px` horizontal padding
 - **Media Queries**: `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)`
-- **Corner Radii**: `3px`, `100%`, `50%`, `4px`
+- **Corner Radii**: `3px`, `100%`, `50%`, `0.25em`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Otto`
@@ -270,19 +270,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `www-concretemanagement-fr` (`Concrete.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.w-mod-js> — `www-concretemanagement-fr`)**:
    - DOM & Selectors: Landmark `<header class="w-mod-js">` (`1440px`) hosting `Concrete.` navigation (`Paris · Lausanne · Propriétaires + · Locataires + · À propos`), DOM attributes (`data-wf-domain="www.concretemanagemen..."`, `data-wf-page="6966a64d3505e01c9d776d27"`, `data-wf-site="6966a64c3505e01c9d776d0f"`, `data-wf--buttonsimple--variant="cream"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.w-mod-js> — `www-concretemanagement-fr`)` (`www-concretemanagement-fr`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.36,.33,0,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Paris · Lausanne · Propriétaires + · Locataires + · À propos`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.w-mod-js> — www-concretemanagement-fr)** (`www-concretemanagement-fr`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.36,.33,0,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Paris · Lausanne · Propriétaires + · Locataires + · À propos`.
 2. **Hero Stage & Focal Lead (<section.hero> — `L’immobilier, pensé pour vous`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `L’immobilier, pensé pour vous` and copy excerpt *"Demander une estimation"* over `#141416` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×872px` mobile) sets `#141416` background with `#ffffff` headline `L’immobilier, pensé pour vous`.
 3. **Primary Showcase & Content Grid (<section.presentation> — `Concrete est une structure de gest`)**:
-   - DOM & Selectors: Landmark `<section class="presentation u-section">` rendering section `Concrete est une structure de gestion patrimonial...` with copy *"Gestion moyenne durée"*, asset references (`cdn.prod.website-files.com`, `concrete-3b73a4.webflow.shared.4d...`, `69809783d135718ad587d127_favicon.png`, `69809785d587f5575f03e822_favicon-...`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.presentation> — `Concrete est une structure de gest`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="presentation u-section">` rendering section `Concrete est une structure de gestion patrimonial...` with copy *"Gestion moyenne durée"*, asset references (`cdn.prod.website-files.com`, `concrete-3b73a4.webflow.shared.4d...`, `6966b775df972f14cbe2922c_sejour.avif`, `6966dd1e2ebbe8ba350e409e_sejour-2...`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.presentation> — Concrete est une structure de gest)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 80em`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.stacking> — `Votre patrimoine, notre expertise`)**:
-   - DOM & Selectors: Landmark `<section class="stacking u-section">` framing `Votre patrimoine, notre expertise` and `Gestion moyenne durée` (*"Gestion courte durée"*) with `#222222` surface cards, `#0082f3` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.stacking> — `Votre patrimoine, notre expertise`)` uses `3px`, `100%`, `50%`, `4px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, concrete-3b73a4.webflow.shared.4d..., 69809783d135718ad587d127_favicon.png).
+   - DOM & Selectors: Landmark `<section class="stacking u-section">` framing `Votre patrimoine, notre expertise` and `Gestion moyenne durée` (*"Gestion courte durée"*) with `#272729` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.stacking> — Votre patrimoine, notre expertise)** uses `3px`, `100%`, `50%`, `0.25em` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, concrete-3b73a4.webflow.shared.4d..., 6966b775df972f14cbe2922c_sejour.avif).
 5. **Colophon & Global Directory Footer (<footer.portail-btn> — `https://www.concretemanagement.fr/`)**:
    - DOM & Selectors: Landmark `<footer class="portail-btn">` anchoring `Concrete.` footer links (`Paris · Lausanne · Propriétaires + · Locataires + · À propos`), copy *"Trouver un appartement"*, and `#3898ec` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.portail-btn> — `https://www.concretemanagement.fr/`)` aligns to `80em` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.concretemanagemen...", data-wf-page="6966a64d3505e01c9d776d27", data-wf-site="6966a64c3505e01c9d776d0f").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.portail-btn> — https://www.concretemanagement.fr/)** aligns to `80em` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.concretemanagemen...", data-wf-page="6966a64d3505e01c9d776d27", data-wf-site="6966a64c3505e01c9d776d0f").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Demander une estimation"*
@@ -294,20 +294,22 @@ Scaffold `www-concretemanagement-fr` (`Concrete.`) with these exact structural r
 - **Primary Easing Functions**: `cubic-bezier(.36,.33,0,1)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-concretemanagement-fr`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `www-concretemanagement-fr` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `www-concretemanagement-fr` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-concretemanagement-fr` stylesheet.
+- **Selector `.credits`**: `transition: opacity .2s` extracted from `www-concretemanagement-fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.36,.33,0,1)`)**: Governs interactive state transitions across `<header.w-mod-js>` and `<section.presentation>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 2 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: L’immobilier, pensé pour vous (0%) -> L’immobilier, pensé pour vous (8%).
-- **Multi-Page Routes**: Scaffold internal routes `/fr/gestion-moyenne-duree` (detail, direct), `/fr/gestion-courte-duree` (detail, direct), `/fr/investir` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-concretemanagement-fr`)**: Orchestrate `<section.hero>` (`L’immobilier, pensé pour vous`, `144.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.36,.33,0,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`www-concretemanagement-fr`)**: Implement `wheel` progression up to `900px` across `2` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-concretemanagement-fr`)**: L’immobilier, pensé pour vous (0%) -> L’immobilier, pensé pour vous (8%).
+- **Hover & State Micro-Physics (`www-concretemanagement-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.presentation>` with `cubic-bezier(.36,.33,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-concretemanagement-fr`)**: Scaffold internal routes `/fr/gestion-moyenne-duree` (detail, direct), `/fr/gestion-courte-duree` (detail, direct), `/fr/investir` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-concretemanagement-fr`.

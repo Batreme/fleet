@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: findra-art"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "findra-art"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Findra: the AI character feed** (`https://findra.art/`). Who is rising among AI characters on TikTok, Instagram, X and YouTube: what they look like, their legends and where to follow them.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas, `#ffffff` ink, `#e14bff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#09090b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e14bff` accents.
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=11966px` / doc `12866px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1600px` (live computed `main` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `24px` lateral canvas padding with `64px` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `8px`, `.25rem`, `var(--radius-2xl)`.
+- **Border Radius Scale**: `9999px`, `8px`, `0.25rem`, `1rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 64px`).
@@ -106,7 +106,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 176px`, `line-height: 158.4px`, `font-weight: 400`, `letter-spacing: 0.88px`); CSS variables `--font-display: var(--font-anton), Impact, "Arial Narrow", sans-serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 112px`, `line-height: 100.8px`, `font-weight: 400`, `letter-spacing: 0.56px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,9 +116,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `findra-art` stylesheet.
-- **Selector `scale\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `findra-art` stylesheet.
-- **Selector `scale\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `findra-art` stylesheet.
+- **Selector `<header.top-0>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `findra-art`.
+- **Selector `<section.border-foreground>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `findra-art`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<article.group>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.border-foreground>` and `<article.group>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -175,13 +174,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#09090b` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top-0> — `findra-art`)**:
-   - Landmark `<header class="top-0 backdrop-blur-xl">` (`1440x64px`) hosting `Findra: the AI character feed` navigation (`Feed · Magazine · Wire · Leaderboard · 40 Under 40`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="1.6.1"`, `data-test="skip-to-content"`), and stylesheet rule `.u8MhCG_className { font-family:Geist,Geist Fallback;font-style:normal }`.
+   - Landmark `<header class="top-0 backdrop-blur-xl">` (`1440x64px`) hosting `Findra: the AI character feed` navigation (`Feed · Magazine · Wire · Leaderboard · 40 Under 40`), DOM attributes (`data-test="wordmark"`, `data-test="nav-feed"`, `data-test="nav-magazine"`, `data-test="nav-wire"`), and stylesheet rule `.u8MhCG_className { font-family:Geist,Geist Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.border-foreground> — `WHO’S RISING`)**:
    - Landmark `<section class="border-foreground gap-2">` presenting display lead `WHO’S RISING` and copy excerpt *"The account could not be read this morning. It is the only accoun"* over `#09090b` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.group> — `Who’s rising`)**:
-   - Landmark `<article class="group justify-end">` rendering section `Who’s rising` with copy *"AI characters and the audiences they are building on TikTok, Inst"*, asset references (`3f38907974d4f61e778b2b56d301ade05...`, `d4d0f0a272f823cf8d0558137c9b10adc...`, `3qago8bg0x8_-.css`, `30qn3skk62nz8.js`), and grid rule `.u8MhCG_variable { --font-geist:"Geist", "Geist Fallback" }`.
+   - Landmark `<article class="group justify-end">` rendering section `Who’s rising` with copy *"AI characters and the audiences they are building on TikTok, Inst"*, asset references (`3f38907974d4f61e778b2b56d301ade05...`, `d4d0f0a272f823cf8d0558137c9b10adc...`, `3qago8bg0x8_-.css`, `findra.art`), and grid rule `.mJqafq_className { font-family:Anton,Anton Fallback;font-style:normal;font-weight:400 }`.
 4. **Interactive Detail & Feature Matrix (<section.border-border> — `The week on Findra`)**:
-   - Landmark `<section class="border-border gap-3">` framing `The week on Findra` and `Latest story` (*"adventurous ai cat character"*) with `#141417` surface cards, `#e14bff` accents, and `.mJqafq_className { font-family:Anton,Anton Fallback;font-style:normal;font-weight:400 }`.
+   - Landmark `<section class="border-border gap-3">` framing `The week on Findra` and `Latest story` (*"adventurous ai cat character"*) with `#141417` surface cards, `#e14bff` accents, and `.XWwCSG_className { font-family:Permanent Marker,Permanent Marker Fallback;font-style:normal... }`.
 5. **Colophon & Global Directory Footer (<footer.text-muted> — `https://findra.art/`)**:
    - Landmark `<footer class="text-muted gap-4">` anchoring `Findra: the AI character feed` footer links (`Feed · Magazine · Wire · Leaderboard · 40 Under 40`), copy *"ai animal influencer"*, and `#27272c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -264,7 +263,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 64px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `24px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:63rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `3.35544e+07px`, `8px`, `.25rem`, `var(--radius-2xl)`
+- **Corner Radii**: `9999px`, `8px`, `0.25rem`, `1rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Anton`
@@ -273,25 +272,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 176px`, `line-height: 158.4px`, `font-weight: 400`, `letter-spacing: 0.88px`); CSS variables `--font-display: var(--font-anton), Impact, "Arial Narrow", sans-serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 112px`, `line-height: 100.8px`, `font-weight: 400`, `letter-spacing: 0.56px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `findra-art` (`Findra: the AI character feed`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top-0> — `findra-art`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 backdrop-blur-xl">` (`1440x64px`) hosting `Findra: the AI character feed` navigation (`Feed · Magazine · Wire · Leaderboard · 40 Under 40`), DOM attributes (`data-precedence="next"`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="1.6.1"`, `data-test="skip-to-content"`), and stylesheet rule `.u8MhCG_className { font-family:Geist,Geist Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `findra-art`)` (`findra-art`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:63rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Feed · Magazine · Wire · Leaderboard · 40 Under 40`.
+   - DOM & Selectors: Landmark `<header class="top-0 backdrop-blur-xl">` (`1440x64px`) hosting `Findra: the AI character feed` navigation (`Feed · Magazine · Wire · Leaderboard · 40 Under 40`), DOM attributes (`data-test="wordmark"`, `data-test="nav-feed"`, `data-test="nav-magazine"`, `data-test="nav-wire"`), and stylesheet rule `.u8MhCG_className { font-family:Geist,Geist Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top-0> — findra-art)** (`findra-art`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:63rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Feed · Magazine · Wire · Leaderboard · 40 Under 40`.
 2. **Hero Stage & Focal Lead (<section.border-foreground> — `WHO’S RISING`)**:
    - DOM & Selectors: Landmark `<section class="border-foreground gap-2">` presenting display lead `WHO’S RISING` and copy excerpt *"The account could not be read this morning. It is the only accoun"* over `#09090b` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#09090b` background with `#ffffff` headline `WHO’S RISING`.
 3. **Primary Showcase & Content Grid (<article.group> — `Who’s rising`)**:
-   - DOM & Selectors: Landmark `<article class="group justify-end">` rendering section `Who’s rising` with copy *"AI characters and the audiences they are building on TikTok, Inst"*, asset references (`3f38907974d4f61e778b2b56d301ade05...`, `d4d0f0a272f823cf8d0558137c9b10adc...`, `3qago8bg0x8_-.css`, `30qn3skk62nz8.js`), and grid rule `.u8MhCG_variable { --font-geist:"Geist", "Geist Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.group> — `Who’s rising`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 64px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="group justify-end">` rendering section `Who’s rising` with copy *"AI characters and the audiences they are building on TikTok, Inst"*, asset references (`3f38907974d4f61e778b2b56d301ade05...`, `d4d0f0a272f823cf8d0558137c9b10adc...`, `3qago8bg0x8_-.css`, `findra.art`), and grid rule `.mJqafq_className { font-family:Anton,Anton Fallback;font-style:normal;font-weight:400 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.group> — Who’s rising)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1600px`, `gap: 64px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.border-border> — `The week on Findra`)**:
-   - DOM & Selectors: Landmark `<section class="border-border gap-3">` framing `The week on Findra` and `Latest story` (*"adventurous ai cat character"*) with `#141417` surface cards, `#e14bff` accents, and `.mJqafq_className { font-family:Anton,Anton Fallback;font-style:normal;font-weight:400 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.border-border> — `The week on Findra`)` uses `3.35544e+07px`, `8px`, `.25rem`, `var(--radius-2xl)` radii, `#e14bff` highlights, and assets (3f38907974d4f61e778b2b56d301ade05..., d4d0f0a272f823cf8d0558137c9b10adc..., 3qago8bg0x8_-.css).
+   - DOM & Selectors: Landmark `<section class="border-border gap-3">` framing `The week on Findra` and `Latest story` (*"adventurous ai cat character"*) with `#141417` surface cards, `#e14bff` accents, and `.XWwCSG_className { font-family:Permanent Marker,Permanent Marker Fallback;font-style:normal... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.border-border> — The week on Findra)** uses `9999px`, `8px`, `0.25rem`, `1rem` radii, `#e14bff` highlights, and assets (3f38907974d4f61e778b2b56d301ade05..., d4d0f0a272f823cf8d0558137c9b10adc..., 3qago8bg0x8_-.css).
 5. **Colophon & Global Directory Footer (<footer.text-muted> — `https://findra.art/`)**:
    - DOM & Selectors: Landmark `<footer class="text-muted gap-4">` anchoring `Findra: the AI character feed` footer links (`Feed · Magazine · Wire · Leaderboard · 40 Under 40`), copy *"ai animal influencer"*, and `#27272c` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.text-muted> — `https://findra.art/`)` aligns to `1600px` (live computed `main` `max-width`) with `24px` lateral canvas padding with `64px` grid gap and attributes (data-precedence="next", data-sdkn="@vercel/analytics/react", data-sdkv="1.6.1").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.text-muted> — https://findra.art/)** aligns to `1600px` (live computed `main` `max-width`) with `24px` lateral canvas padding with `64px` grid gap and attributes (data-test="wordmark", data-test="nav-feed", data-test="nav-magazine").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The account could not be read this morning. It is the only account Findra tracks f..."*
@@ -303,20 +302,21 @@ Scaffold `findra-art` (`Findra: the AI character feed`) with these exact structu
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`findra-art`)**:
 - `.u8MhCG_className { font-family:Geist,Geist Fallback;font-style:normal }`
-- `.u8MhCG_variable { --font-geist:"Geist", "Geist Fallback" }`
 - `.mJqafq_className { font-family:Anton,Anton Fallback;font-style:normal;font-weight:400 }`
-- `.mJqafq_variable { --font-anton:"Anton", "Anton Fallback" }`
 - `.XWwCSG_className { font-family:Permanent Marker,Permanent Marker Fallback;font-style:normal... }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `findra-art` stylesheet.
-- **Selector `scale\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `findra-art` stylesheet.
-- **Selector `scale\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `findra-art` stylesheet.
+- **Selector `<header.top-0>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `findra-art`.
+- **Selector `<section.border-foreground>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `findra-art`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<article.group>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.border-foreground>` and `<article.group>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12866px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WHO’S RISING (0%) -> THE WEEK ON FINDRA (7%) -> DAHAB DADDY (28%) -> MASSIVE UNC (43%) -> ABDUL BIGOTE (64%) -> HAROLD PUDDINGTON (78%) -> UNIVERSES (99%) -> UNIVERSES (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/magazine/nigel-batt-instagram-account-unavailable` (detail, SPA), `/contact` (about, direct), `/magazine/the-week-on-findra-2026-11-16` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`findra-art`)**: Orchestrate `<section.border-foreground>` (`WHO’S RISING`, `176.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`findra-art`)**: Implement `native` progression up to `12866px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`findra-art`)**: WHO’S RISING (0%) -> THE WEEK ON FINDRA (7%) -> DAHAB DADDY (28%) -> MASSIVE UNC (43%) -> ABDUL BIGOTE (64%) -> HAROLD PUDDINGTON (78%) -> UNIVERSES (99%) -> UNIVERSES (100%).
+- **Hover & State Micro-Physics (`findra-art`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.border-foreground>` and `<article.group>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`findra-art`)**: Scaffold internal routes `/magazine/nigel-batt-instagram-account-unavailable` (detail, SPA), `/contact` (about, direct), `/magazine/the-week-on-findra-2026-11-16` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `findra-art`.

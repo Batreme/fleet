@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: hotelaurelia-online"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "hotelaurelia-online"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `#252e37` ink, `#e8d9b8` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f8f5f2` canvas, `#252e37` ink, `#000000` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: hotelaurelia-online
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Villa Aurelia — Butik Lüks Otel & Rezervasyon** (`https://hotelaurelia.online/`). Villa Aurelia; sakin, sinematik bir kaçamak olarak tasarlanmış butik lüks otel. Odalar, gastronomi, deneyimler, düğünler ve doğrudan reze...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `#252e37` ink, `#e8d9b8` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f8f5f2` canvas, `#252e37` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#252e37` primary typography and `#e8d9b8` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#252e37` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `La Graziela` for display copy (`La dolce vita`) with `Berlingske Serif` and `Space Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1382px` container bounds (`gap: 32px`, padding `2rem`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9177px` / doc `10077px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1382px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `2rem` lateral canvas padding with `32px` grid gap.
-- **Border Radius Scale**: `9999px`, `1rem`, `2px`, `var(--radius)`.
+- **Border Radius Scale**: `9999px`, `1rem`, `2px`, `999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1382px`, `gap: 32px`).
@@ -62,8 +62,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 | **Primary Canvas Substrate** | `#f8f5f2` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#252e37` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `var(--normal-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#e8d9b8` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#b8a58a` | live computed `p` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#1f1a15` | `var(--lume-ink)` in `:root` |
 | **Structural Hairline Border** | `#e5e7eb` | `:after { border-color: #e5e7eb }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -98,8 +98,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 187.2px`, `line-height: 177.84px`, `font-weight: 400`, `letter-spacing: -3.744px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 66.24px`, `line-height: 67.5648px`, `font-weight: 500`, `letter-spacing: -1.3248px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); rule `,body` (`font-weight: 300`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 500`, `letter-spacing: 2.4px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 500`, `letter-spacing: 2.4px`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,9 +109,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
-- **Selector `.transition-\[background\]`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
-- **Selector `width\]`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
+- **Selector `.lift`**: `transition: transform .9s cubic-bezier(.4,0,.6,1),box-shadow .9s ease` extracted from `hotelaurelia-online` stylesheet.
+- **Selector `.nav-underline:after`**: `transition: transform .5s cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
+- **Selector `.cursor-logo`**: `transition: width .25s ease,height .25s ease,color .25s ease` extracted from `hotelaurelia-online` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.rune-reveal-up>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -132,7 +132,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.rune-revealed> (w=1440px)                     | │
 │ | H1: La dolce vita                                                  | │
-│ | Substrate: #f8f5f2 | Ink: #252e37 | Accent: #e8d9b8                | │
+│ | Substrate: #f8f5f2 | Ink: #252e37 | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.rune-reveal-up>) max-w: 1382px             | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -167,13 +167,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top-0> — `hotelaurelia-online`)**:
-   - Landmark `<header class="top-0 inset-x-0">` (`1440x128px`) hosting `Villa Aurelia — Butik Lüks Otel & Re` navigation (`ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`), DOM attributes (`data-artifact-kind="dwl_content_hash"`, `data-artifact-id="b530ed7030d66d8b94f08..."`, `data-commit-sha="8f86fc78813222994402b..."`, `data-context-token="v1.eyJwcm9qZWN0X2lkIj..."`), and stylesheet rule `after { box-sizing:border-box;border-width:0;border-style:solid;border-color:e5e7eb }`.
+   - Landmark `<header class="top-0 inset-x-0">` (`1440x128px`) hosting `Villa Aurelia — Butik Lüks Otel & Re` navigation (`ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`), DOM attributes (`data-filament-done="1"`, `data-magnet-done="1"`, `data-magnet-done="1"`, `data-magnet-done="1"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
 2. **Hero Stage & Focal Lead (<section.rune-revealed> — `La dolce vita`)**:
    - Landmark `<section class="rune-revealed rune-reveal-up">` presenting display lead `La dolce vita` and copy excerpt *"titizlikle tasarlanmış."* over `#f8f5f2` canvas and `#252e37` ink.
 3. **Primary Showcase & Content Grid (<section.rune-reveal-up> — `titizlikle tasarlanmış.`)**:
-   - Landmark `<section class="rune-revealed rune-reveal-up">` rendering section `titizlikle tasarlanmış.` with copy *"Villa Aurelia; mimariye, ışığa ve orada yaşanan hayata duyulan de"*, asset references (`favicon.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `body { margin:0;line-height:inherit }`.
+   - Landmark `<section class="rune-revealed rune-reveal-up">` rendering section `titizlikle tasarlanmış.` with copy *"Villa Aurelia; mimariye, ışığa ve orada yaşanan hayata duyulan de"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `main-CiP6yBCa.css`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.au-about-reveal> — `Villa Aurelia; mimariye, ışığa ve `)**:
-   - Landmark `<section class="au-about-reveal rune-revealed">` framing `Villa Aurelia; mimariye, ışığa ve orada yaşanan ` and `huzur bulmak için ideal yer` (*"huzur bulmak için ideal yer"*) with `#ffffff` surface cards, `#e8d9b8` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="au-about-reveal rune-revealed">` framing `Villa Aurelia; mimariye, ışığa ve orada yaşanan ` and `huzur bulmak için ideal yer` (*"huzur bulmak için ideal yer"*) with `#ffffff` surface cards, `#000000` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://hotelaurelia.online/`)**:
    - Landmark `<footer class="relative overflow-hidden">` anchoring `Villa Aurelia — Butik Lüks Otel ` footer links (`ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`), copy *"oluşan bir mevsim."*, and `#e5e7eb` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -196,11 +196,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `hotelaurelia-online` (**Villa Aurelia — Butik Lüks Otel & Rezervasyon** — `https://hotelaurelia.online/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f5f2` canvas, `#252e37` ink, `#e8d9b8` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#f8f5f2` canvas, `#252e37` ink, `#000000` accent).
 - **Identity & Domain Context**: Villa Aurelia; sakin, sinematik bir kaçamak olarak tasarlanmış butik lüks otel. Odalar, gastronomi, deneyimler, düğünler ve doğrudan reze...
-- **Primary Substrate**: `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#252e37`, **Accent / Highlight**: `#e8d9b8`.
+- **Primary Substrate**: `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#252e37`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#252e37` primary typography and `#e8d9b8` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#252e37` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `La Graziela` for display copy (`La dolce vita`) with `Berlingske Serif` and `Space Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1382px` container bounds (`gap: 32px`, padding `2rem`) with `cubic-bezier(.4,0,.6,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
@@ -232,8 +232,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f8f5f2` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#252e37` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `var(--normal-bg)` in `:root`
-- **Interactive Accent / Highlight**: `#e8d9b8` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#b8a58a` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#1f1a15` — grounded in `var(--lume-ink)` in `:root`
 - **Structural Hairline Border**: `#e5e7eb` — grounded in `:after { border-color: #e5e7eb }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -244,7 +244,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1382px`, `gap: 32px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding
 - **Media Queries**: `@media (min-width: 1400px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 900px)`, `@media (max-width: 768px)`
-- **Corner Radii**: `9999px`, `1rem`, `2px`, `var(--radius)`
+- **Corner Radii**: `9999px`, `1rem`, `2px`, `999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `La Graziela`
@@ -252,26 +252,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Space Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 187.2px`, `line-height: 177.84px`, `font-weight: 400`, `letter-spacing: -3.744px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 66.24px`, `line-height: 67.5648px`, `font-weight: 500`, `letter-spacing: -1.3248px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); rule `,body` (`font-weight: 300`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 500`, `letter-spacing: 2.4px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 300`); rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 18px`, `font-weight: 500`, `letter-spacing: 2.4px`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `hotelaurelia-online` (`Villa Aurelia — Butik Lüks Otel & Rezervasyon`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top-0> — `hotelaurelia-online`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 inset-x-0">` (`1440x128px`) hosting `Villa Aurelia — Butik Lüks Otel & Re` navigation (`ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`), DOM attributes (`data-artifact-kind="dwl_content_hash"`, `data-artifact-id="b530ed7030d66d8b94f08..."`, `data-commit-sha="8f86fc78813222994402b..."`, `data-context-token="v1.eyJwcm9qZWN0X2lkIj..."`), and stylesheet rule `after { box-sizing:border-box;border-width:0;border-style:solid;border-color:e5e7eb }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `hotelaurelia-online`)` (`hotelaurelia-online`) adapts across `@media (min-width: 1400px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 900px)`, `@media (max-width: 768px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`.
+   - DOM & Selectors: Landmark `<header class="top-0 inset-x-0">` (`1440x128px`) hosting `Villa Aurelia — Butik Lüks Otel & Re` navigation (`ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`), DOM attributes (`data-filament-done="1"`, `data-magnet-done="1"`, `data-magnet-done="1"`, `data-magnet-done="1"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top-0> — hotelaurelia-online)** (`hotelaurelia-online`) adapts across `@media (min-width: 1400px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 900px)`, `@media (max-width: 768px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`.
 2. **Hero Stage & Focal Lead (<section.rune-revealed> — `La dolce vita`)**:
    - DOM & Selectors: Landmark `<section class="rune-revealed rune-reveal-up">` presenting display lead `La dolce vita` and copy excerpt *"titizlikle tasarlanmış."* over `#f8f5f2` canvas and `#252e37` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f8f5f2` background with `#252e37` headline `La dolce vita`.
 3. **Primary Showcase & Content Grid (<section.rune-reveal-up> — `titizlikle tasarlanmış.`)**:
-   - DOM & Selectors: Landmark `<section class="rune-revealed rune-reveal-up">` rendering section `titizlikle tasarlanmış.` with copy *"Villa Aurelia; mimariye, ışığa ve orada yaşanan hayata duyulan de"*, asset references (`favicon.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `body { margin:0;line-height:inherit }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.rune-reveal-up> — `titizlikle tasarlanmış.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1382px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="rune-revealed rune-reveal-up">` rendering section `titizlikle tasarlanmış.` with copy *"Villa Aurelia; mimariye, ışığa ve orada yaşanan hayata duyulan de"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `main-CiP6yBCa.css`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.rune-reveal-up> — titizlikle tasarlanmış.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1382px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `2rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.au-about-reveal> — `Villa Aurelia; mimariye, ışığa ve `)**:
-   - DOM & Selectors: Landmark `<section class="au-about-reveal rune-revealed">` framing `Villa Aurelia; mimariye, ışığa ve orada yaşanan ` and `huzur bulmak için ideal yer` (*"huzur bulmak için ideal yer"*) with `#ffffff` surface cards, `#e8d9b8` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.au-about-reveal> — `Villa Aurelia; mimariye, ışığa ve `)` uses `9999px`, `1rem`, `2px`, `var(--radius)` radii, `#e8d9b8` highlights, and assets (favicon.png, fonts.googleapis.com, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<section class="au-about-reveal rune-revealed">` framing `Villa Aurelia; mimariye, ışığa ve orada yaşanan ` and `huzur bulmak için ideal yer` (*"huzur bulmak için ideal yer"*) with `#ffffff` surface cards, `#000000` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.au-about-reveal> — Villa Aurelia; mimariye, ışığa ve )** uses `9999px`, `1rem`, `2px`, `999px` radii, `#000000` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.relative> — `https://hotelaurelia.online/`)**:
    - DOM & Selectors: Landmark `<footer class="relative overflow-hidden">` anchoring `Villa Aurelia — Butik Lüks Otel ` footer links (`ODALAR · GASTRONOMİ · DENEYİMLER · JOURNAL`), copy *"oluşan bir mevsim."*, and `#e5e7eb` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.relative> — `https://hotelaurelia.online/`)` aligns to `1382px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `2rem` lateral canvas padding with `32px` grid gap and attributes (data-artifact-kind="dwl_content_hash", data-artifact-id="b530ed7030d66d8b94f08...", data-commit-sha="8f86fc78813222994402b...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.relative> — https://hotelaurelia.online/)** aligns to `1382px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `2rem` lateral canvas padding with `32px` grid gap and attributes (data-filament-done="1", data-magnet-done="1", data-magnet-done="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"titizlikle tasarlanmış."*
@@ -282,20 +282,22 @@ Scaffold `hotelaurelia-online` (`Villa Aurelia — Butik Lüks Otel & Rezervasyo
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`
 - **Extracted Stylesheet Rules (`hotelaurelia-online`)**:
-- `after { box-sizing:border-box;border-width:0;border-style:solid;border-color:e5e7eb }`
 - `body { margin:0;line-height:inherit }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { font-size:75%;line-height:0;position:relative;vertical-align:baseline }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
-- **Selector `.transition-\[background\]`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
-- **Selector `width\]`**: `transition: cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
+- **Selector `.lift`**: `transition: transform .9s cubic-bezier(.4,0,.6,1),box-shadow .9s ease` extracted from `hotelaurelia-online` stylesheet.
+- **Selector `.nav-underline:after`**: `transition: transform .5s cubic-bezier(.4,0,.6,1)` extracted from `hotelaurelia-online` stylesheet.
+- **Selector `.cursor-logo`**: `transition: width .25s ease,height .25s ease,color .25s ease` extracted from `hotelaurelia-online` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.rune-reveal-up>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10077px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: La dolce vita (0%) -> Özenle işlenmiş, titizlikle... (9%) -> Dinlenmek ve huzur bulmak i... (19%) -> Section @ 56% (56%) -> Zamansız bir zarafetle “Eve... (65%) -> #book (83%) -> Footer (93%) -> Footer (100%).
+- **Dynamic Hero Entry Choreography (`hotelaurelia-online`)**: Orchestrate `<section.rune-revealed>` (`La dolce vita`, `187.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`hotelaurelia-online`)**: Implement `native` progression up to `10077px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`hotelaurelia-online`)**: La dolce vita (0%) -> Özenle işlenmiş, titizlikle... (9%) -> Dinlenmek ve huzur bulmak i... (19%) -> Section @ 56% (56%) -> Zamansız bir zarafetle “Eve... (65%) -> #book (83%) -> Footer (93%) -> Footer (100%).
+- **Hover & State Micro-Physics (`hotelaurelia-online`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.rune-revealed>` and `<section.rune-reveal-up>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `hotelaurelia-online`.

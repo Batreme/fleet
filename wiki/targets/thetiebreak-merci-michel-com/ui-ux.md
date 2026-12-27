@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: thetiebreak-merci-michel-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `thetiebreak-merci-michel-com` (**The Tie-break!**)
 - **Production URL**: [https://thetiebreak.merci-michel.com/](https://thetiebreak.merci-michel.com/)
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#fff302`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#142a48`)
 - **Summary**: Play the game and discover the latest New Balance X Miu Miu collection with Coco Gauff.
 - **Total Clean CSS Variables Extracted**: `16` (curated live-grounded set below)
 
@@ -35,12 +35,12 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#000000` | `::-moz-selection { color: #000000 }` |
-| **Elevated Surface / Card Substrate** | `#05152d` | `#preloader .preloader-background { background: #05152d }` |
-| **Interactive Accent / Highlight** | `#fff302` | `var(--ui-color-primary-hover)` in `:root` |
-| **Secondary / Muted Copy** | `#000000` | secondary opacity step of `::-moz-selection { color: #000000 }` |
-| **Structural Hairline Border** | `#000000` | hairline divider derived from secondary opacity step of `::-moz-selection { color: #000000 }` |
-| **Variable Token (`--ui-colors`)** | `#142a48` | `var(--ui-colors)` in `:root` |
+| **Primary Typography Ink** | `#000000` | `::selection { color: #000000 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#142a48` | `var(--ui-color-blue)` in `:root` |
+| **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of `::selection { color: #000000 }` |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
+| **Variable Token (`--ui-colors`)** | `#fff302` | `var(--ui-colors)` in `:root` |
 
 ---
 
@@ -72,8 +72,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.view> — `The Tie-break!`)**:
    - Landmark `<section class="view view-home">` presenting display lead `The Tie-break!` and copy excerpt *"Play the game and discover the latest New Balance X Miu Miu colle"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.view-home> — `Play the game and discover the lat`)**:
-   - Landmark `<section class="view view-home">` rendering section `Play the game and discover the latest New Balanc` with copy *"The Tie-break!"*, asset references (`utag.js`, `favicon.ico`, `favicon_dark.svg`, `favicon_light.svg`), and grid rule `hover { border-color:transparent }`.
+   - Landmark `<section class="view view-home">` rendering section `Play the game and discover the latest New Balanc` with copy *"The Tie-break!"*, asset references (`icon_180.png`, `manifest.webmanifest`, `vendor.DSbQUwak6b4d5903.css`, `0oeDBxfoBHli.avif`), and grid rule `preloader .logo { position:fixed;top:50px;z-index:1;width:max(89px,4.6vw) }`.
 4. **Interactive Detail & Feature Matrix (<section.view:nth(2)> — `thetiebreak-merci-michel-com Inter`)**:
-   - Landmark `<section class="view view-home">` framing `thetiebreak-merci-michel-com Interactive Matrix` and `thetiebreak-merci-michel-com Archive & Directory` (*"Play the game and discover the latest New Balanc"*) with `#05152d` surface cards, `#fff302` accents, and `before { transform:scale(1.1) }`.
+   - Landmark `<section class="view view-home">` framing `thetiebreak-merci-michel-com Interactive Matrix` and `thetiebreak-merci-michel-com Archive & Directory` (*"Play the game and discover the latest New Balanc"*) with `#f2f2f2` surface cards, `#142a48` accents, and `preloader .ball { display:block;width:100%;height:100%;-o-object-fit:contain;object-fit:co... }`.
 5. **Colophon & Global Directory Footer (<footer.ui> — `https://thetiebreak.merci-michel.com/`)**:
-   - Landmark `<footer class="ui">` anchoring `The Tie-break!` footer links (`Overview · Index · Archive · About · Contact`), copy *"thetiebreak-merci-michel-com Interactive Matrix"*, and `#000000` structural dividers.
+   - Landmark `<footer class="ui">` anchoring `The Tie-break!` footer links (`Overview · Index · Archive · About · Contact`), copy *"thetiebreak-merci-michel-com Interactive Matrix"*, and `#c7c7c7` structural dividers.

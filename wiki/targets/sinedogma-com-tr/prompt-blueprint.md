@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sinedogma-com-tr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sinedogma-com-tr"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#111111` ink, `#ffcc00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e1002d` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: sinedogma-com-tr
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **sinedogma** (`https://sinedogma.com.tr/`). sinedogma ve dogma yayın: dijital arşiv, dergiler, kitaplar, haberler ve satış noktaları.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#111111` ink, `#ffcc00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e1002d` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111111` primary typography and `#ffcc00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
   - **Grounded Typographic Hierarchy**: Uses `EB Garamond Local` across display (`iki yayın tek dolaşım`) and body copy, paired with `Consolas` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1080px` container bounds (`gap: 16px`, padding `34px`) with `cubic-bezier(.22,.61,.36,1)` easing.
 
@@ -60,11 +60,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111111` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | `.community-card { background: #dddddd }` |
-| **Interactive Accent / Highlight** | `#ffcc00` | `crubber-button.ytp-swatch-backg... { background-color: #ffcc00 }` |
+| **Interactive Accent / Highlight** | `#e1002d` | `.ytp-settings-button.ytp-hdr-qu... { background-color: #e1002d }` |
 | **Secondary / Muted Copy** | `#6f6f6f` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d9d9d9` | `var(--line)` in `:root` |
+| **Variable Token (`--ink`)** | `#111111` | `var(--ink)` in `:root` |
 | **Variable Token (`--soft`)** | `#f5f5f3` | `var(--soft)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -111,8 +112,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.text-button`**: `transition: background .15s ease, color .15s ease, transform .15s ease` extracted from `sinedogma-com-tr` stylesheet.
-- **Selector `.about-copy a`**: `transition: background-color 160ms ease, color 160ms ease, text-decoration...` extracted from `sinedogma-com-tr` stylesheet.
-- **Selector `.carousel-next`**: `transition: var(--motion-base)` extracted from `sinedogma-com-tr` stylesheet.
+- **Selector `.main-nav a`**: `transition: transform 140ms ease, opacity 140ms ease` extracted from `sinedogma-com-tr` stylesheet.
+- **Selector `.community-overlay`**: `transition: opacity .18s ease` extracted from `sinedogma-com-tr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.61,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -134,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: iki yayın tek dolaşım                                          | │
-│ | Substrate: #ffffff | Ink: #111111 | Accent: #ffcc00                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #e1002d                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section>) max-w: 1080px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +170,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `sinedogma-com-tr`)**:
-   - Landmark `<header class="site-header">` (`1440x57px`) hosting `sinedogma` navigation (`haberler · satış noktaları · hakkımızda`), DOM attributes (`data-path="/"`, `data-path="/haberler"`, `data-path="/satis-noktalari"`, `data-path="/hakkimizda"`), and stylesheet rule `root { --paper: fff; --ink: 111; --muted: 6f6f6f; --line: d9d9d9; --soft: f5f5f3; }`.
+   - Landmark `<header class="site-header">` (`1440x57px`) hosting `sinedogma` navigation (`haberler · satış noktaları · hakkımızda`), DOM attributes (`data-path="/"`, `data-path="/haberler"`, `data-path="/satis-noktalari"`, `data-path="/hakkimizda"`), and stylesheet rule `html { scroll-behavior: smooth; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `iki yayın tek dolaşım`)**:
-   - Landmark `<section class="hero shell">` presenting display lead `iki yayın tek dolaşım` and copy excerpt *"sinedogma / dogma yayın"* over `#ffffff` canvas and `#111111` ink.
+   - Landmark `<section class="hero shell">` presenting display lead `iki yayın tek dolaşım` and copy excerpt *"sinedogma / dogma yayın"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section> — `sinedogma dijital arşiv`)**:
-   - Landmark `<section class="section shell">` rendering section `sinedogma dijital arşiv` with copy *"sinedogma · güz 2026 güz 2026 beş sayı antoloji koleksiyonu özel "*, asset references (`EBGaramond-VariableFont_wght.woff2`, `favicon-32x32.png`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `html { scroll-behavior: smooth; }`.
+   - Landmark `<section class="section shell">` rendering section `sinedogma dijital arşiv` with copy *"sinedogma · güz 2026 güz 2026 beş sayı antoloji koleksiyonu özel "*, asset references (`EBGaramond-VariableFont_wght.woff2`, `styles.css`, `sinedogma.png (sinedogma)`, `milli-kutuphane.png (milli kütüphane)`), and grid rule `.shell { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }`.
 4. **Interactive Detail & Feature Matrix (<article.article-card> — `“bu ben değilim” yönetmenleri ile `)**:
-   - Landmark `<article class="article-card">` framing `“bu ben değilim” yönetmenleri ile bir söyleşi` and `+1 belgesel: jim’le tanışmak "kısa incelemesi"` (*"sinedogma · güz 2026"*) with `#dddddd` surface cards, `#ffcc00` accents, and `input { font: inherit; text-transform: lowercase; }`.
+   - Landmark `<article class="article-card">` framing `“bu ben değilim” yönetmenleri ile bir söyleşi` and `+1 belgesel: jim’le tanışmak "kısa incelemesi"` (*"sinedogma · güz 2026"*) with `#dddddd` surface cards, `#e1002d` accents, and `.header-inner { display: flex; align-items: center; justify-content: space-between; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://sinedogma.com.tr/`)**:
    - Landmark `<footer class="site-footer">` anchoring `sinedogma` footer links (`haberler · satış noktaları · hakkımızda`), copy *"dogma yayın · atakan akar max stirner'in biricik felsefesi i"*, and `#d9d9d9` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,11 +204,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `sinedogma-com-tr` (**sinedogma** — `https://sinedogma.com.tr/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#111111` ink, `#ffcc00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#e1002d` accent).
 - **Identity & Domain Context**: sinedogma ve dogma yayın: dijital arşiv, dergiler, kitaplar, haberler ve satış noktaları.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#111111`, **Accent / Highlight**: `#ffcc00`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e1002d`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111111` primary typography and `#ffcc00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e1002d` accents.
   - **Grounded Typographic Hierarchy**: Uses `EB Garamond Local` across display (`iki yayın tek dolaşım`) and body copy, paired with `Consolas` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1080px` container bounds (`gap: 16px`, padding `34px`) with `cubic-bezier(.22,.61,.36,1)` easing.
 
@@ -237,11 +238,12 @@ Declare and consume these exact custom properties extracted from `sinedogma-com-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#111111` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `.community-card { background: #dddddd }`
-- **Interactive Accent / Highlight**: `#ffcc00` — grounded in `crubber-button.ytp-swatch-backg... { background-color: #ffcc00 }`
+- **Interactive Accent / Highlight**: `#e1002d` — grounded in `.ytp-settings-button.ytp-hdr-qu... { background-color: #e1002d }`
 - **Secondary / Muted Copy**: `#6f6f6f` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#d9d9d9` — grounded in `var(--line)` in `:root`
+- **Variable Token (`--ink`)**: `#111111` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--soft`)**: `#f5f5f3` — grounded in `var(--soft)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -266,20 +268,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `sinedogma-com-tr` (`sinedogma`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `sinedogma-com-tr`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x57px`) hosting `sinedogma` navigation (`haberler · satış noktaları · hakkımızda`), DOM attributes (`data-path="/"`, `data-path="/haberler"`, `data-path="/satis-noktalari"`, `data-path="/hakkimizda"`), and stylesheet rule `root { --paper: fff; --ink: 111; --muted: 6f6f6f; --line: d9d9d9; --soft: f5f5f3; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `sinedogma-com-tr`)` (`sinedogma-com-tr`) adapts across `@media (max-width: 860px)`, `@media (max-width: 600px)`, `@media (max-width: 700px)`, `@media (max-width:600px)` with `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.2,.75,.25,1)`, `cubic-bezier(.2,.72,.2,1)` transitions and links `haberler · satış noktaları · hakkımızda`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x57px`) hosting `sinedogma` navigation (`haberler · satış noktaları · hakkımızda`), DOM attributes (`data-path="/"`, `data-path="/haberler"`, `data-path="/satis-noktalari"`, `data-path="/hakkimizda"`), and stylesheet rule `html { scroll-behavior: smooth; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — sinedogma-com-tr)** (`sinedogma-com-tr`) adapts across `@media (max-width: 860px)`, `@media (max-width: 600px)`, `@media (max-width: 700px)`, `@media (max-width:600px)` with `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.2,.75,.25,1)`, `cubic-bezier(.2,.72,.2,1)` transitions and links `haberler · satış noktaları · hakkımızda`.
 2. **Hero Stage & Focal Lead (<section.hero> — `iki yayın tek dolaşım`)**:
-   - DOM & Selectors: Landmark `<section class="hero shell">` presenting display lead `iki yayın tek dolaşım` and copy excerpt *"sinedogma / dogma yayın"* over `#ffffff` canvas and `#111111` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#111111` headline `iki yayın tek dolaşım`.
+   - DOM & Selectors: Landmark `<section class="hero shell">` presenting display lead `iki yayın tek dolaşım` and copy excerpt *"sinedogma / dogma yayın"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `iki yayın tek dolaşım`.
 3. **Primary Showcase & Content Grid (<section.section> — `sinedogma dijital arşiv`)**:
-   - DOM & Selectors: Landmark `<section class="section shell">` rendering section `sinedogma dijital arşiv` with copy *"sinedogma · güz 2026 güz 2026 beş sayı antoloji koleksiyonu özel "*, asset references (`EBGaramond-VariableFont_wght.woff2`, `favicon-32x32.png`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `html { scroll-behavior: smooth; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section> — `sinedogma dijital arşiv`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1080px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `34px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section shell">` rendering section `sinedogma dijital arşiv` with copy *"sinedogma · güz 2026 güz 2026 beş sayı antoloji koleksiyonu özel "*, asset references (`EBGaramond-VariableFont_wght.woff2`, `styles.css`, `sinedogma.png (sinedogma)`, `milli-kutuphane.png (milli kütüphane)`), and grid rule `.shell { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section> — sinedogma dijital arşiv)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1080px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `34px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.article-card> — `“bu ben değilim” yönetmenleri ile `)**:
-   - DOM & Selectors: Landmark `<article class="article-card">` framing `“bu ben değilim” yönetmenleri ile bir söyleşi` and `+1 belgesel: jim’le tanışmak "kısa incelemesi"` (*"sinedogma · güz 2026"*) with `#dddddd` surface cards, `#ffcc00` accents, and `input { font: inherit; text-transform: lowercase; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.article-card> — `“bu ben değilim” yönetmenleri ile `)` uses `50%`, `999px`, `7px`, `5px` radii, `#ffcc00` highlights, and assets (EBGaramond-VariableFont_wght.woff2, favicon-32x32.png, favicon.ico).
+   - DOM & Selectors: Landmark `<article class="article-card">` framing `“bu ben değilim” yönetmenleri ile bir söyleşi` and `+1 belgesel: jim’le tanışmak "kısa incelemesi"` (*"sinedogma · güz 2026"*) with `#dddddd` surface cards, `#e1002d` accents, and `.header-inner { display: flex; align-items: center; justify-content: space-between; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.article-card> — “bu ben değilim” yönetmenleri ile )** uses `50%`, `999px`, `7px`, `5px` radii, `#e1002d` highlights, and assets (EBGaramond-VariableFont_wght.woff2, styles.css, sinedogma.png (sinedogma)).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://sinedogma.com.tr/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `sinedogma` footer links (`haberler · satış noktaları · hakkımızda`), copy *"dogma yayın · atakan akar max stirner'in biricik felsefesi i"*, and `#d9d9d9` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://sinedogma.com.tr/`)` aligns to `1080px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `34px` lateral canvas padding with `16px` grid gap and attributes (data-path="/", data-path="/haberler", data-path="/satis-noktalari").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://sinedogma.com.tr/)** aligns to `1080px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `34px` lateral canvas padding with `16px` grid gap and attributes (data-path="/", data-path="/haberler", data-path="/satis-noktalari").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"sinedogma / dogma yayın"*
@@ -290,21 +292,23 @@ Scaffold `sinedogma-com-tr` (`sinedogma`) with these exact structural regions, e
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.2,.75,.25,1)`, `cubic-bezier(.2,.72,.2,1)`
 - **Extracted Stylesheet Rules (`sinedogma-com-tr`)**:
-- `root { --paper: fff; --ink: 111; --muted: 6f6f6f; --line: d9d9d9; --soft: f5f5f3; }`
 - `html { scroll-behavior: smooth; }`
-- `input { font: inherit; text-transform: lowercase; }`
 - `.shell { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }`
 - `.header-inner { display: flex; align-items: center; justify-content: space-between; }`
+- `.wordmark-placeholder img { display: block; height: auto; }`
+- `.hero { display: grid; align-items: center; border-bottom: 1px solid var(--ink); }`
 - **Per-Selector Transition Rules**:
 - **Selector `.text-button`**: `transition: background .15s ease, color .15s ease, transform .15s ease` extracted from `sinedogma-com-tr` stylesheet.
-- **Selector `.about-copy a`**: `transition: background-color 160ms ease, color 160ms ease, text-decoration...` extracted from `sinedogma-com-tr` stylesheet.
-- **Selector `.carousel-next`**: `transition: var(--motion-base)` extracted from `sinedogma-com-tr` stylesheet.
+- **Selector `.main-nav a`**: `transition: transform 140ms ease, opacity 140ms ease` extracted from `sinedogma-com-tr` stylesheet.
+- **Selector `.community-overlay`**: `transition: opacity .18s ease` extracted from `sinedogma-com-tr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.61,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.section>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6895px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: iki yayın tek dolaşım (0%) -> sinedogma dijital arşiv (14%) -> dergiler (28%) -> ilkyaz 2024 thomas vinterbe... (43%) -> satış noktaları (71%) -> sizden gelenler (85%) -> Footer (99%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/yazilar/bu-ben-degilim-yonetmenleri-ile-bir-soylesi` (detail, direct), `/yazilar/1-belgesel-jim-le-tanismak-kisa-incelemesi` (detail, direct), `/dergiler/guz-2026-bes-sayi-antoloji-koleksiyonu-ozel-sayi` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`sinedogma-com-tr`)**: Orchestrate `<section.hero>` (`iki yayın tek dolaşım`, `78.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.61,.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`sinedogma-com-tr`)**: Implement `native` progression up to `6895px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sinedogma-com-tr`)**: iki yayın tek dolaşım (0%) -> sinedogma dijital arşiv (14%) -> dergiler (28%) -> ilkyaz 2024 thomas vinterbe... (43%) -> satış noktaları (71%) -> sizden gelenler (85%) -> Footer (99%) -> Footer (100%).
+- **Hover & State Micro-Physics (`sinedogma-com-tr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.section>` with `cubic-bezier(.22,.61,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`sinedogma-com-tr`)**: Scaffold internal routes `/yazilar/bu-ben-degilim-yonetmenleri-ile-bir-soylesi` (detail, direct), `/yazilar/1-belgesel-jim-le-tanismak-kisa-incelemesi` (detail, direct), `/dergiler/guz-2026-bes-sayi-antoloji-koleksiyonu-ozel-sayi` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sinedogma-com-tr`.

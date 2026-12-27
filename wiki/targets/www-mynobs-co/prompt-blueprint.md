@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-mynobs-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-mynobs-co"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fcfaf7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **NoBS - No Brief Shit** (`https://www.mynobs.co`). 💩 It's simple: drop in the buzzword-stuffed brief, and NoBS cuts the BS, handing back only what you need to know to start your job.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fcfaf7` canvas, `#0a0a0a` ink, `#ff0066` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fcfaf7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0a0a0a` primary typography and `#ff0066` accents.
@@ -63,11 +63,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fcfaf7` canvas, `
 | **Primary Typography Ink** | `#0a0a0a` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dedede` | `var(--disabled-card-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#ff0066` | `.nbs-footer-link:hover { color: #ff0066 }` |
-| **Secondary / Muted Copy** | `#ec4899` | `var(--pink)` in `:root` |
+| **Secondary / Muted Copy** | `#333333` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#a7a6a4` | `.nbs-account-row { border-bottom: #a7a6a4 }` |
 | **Variable Token (`--purple`)** | `#7e5af2` | `var(--purple)` in `:root` |
 | **Variable Token (`--purple-deep`)** | `#5b3bc4` | `var(--purple-deep)` in `:root` |
 | **Variable Token (`--purple-dark`)** | `#2d1b69` | `var(--purple-dark)` in `:root` |
+| **Variable Token (`--pink`)** | `#ec4899` | `var(--pink)` in `:root` |
 | **Variable Token (`--yellow`)** | `#facc15` | `var(--yellow)` in `:root` |
 | **Variable Token (`--yellow-deep`)** | `#c2a011` | `var(--yellow-deep)` in `:root` |
 | **Variable Token (`--peach-deep`)** | `#c2691a` | `var(--peach-deep)` in `:root` |
@@ -121,10 +122,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fcfaf7` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.nbs-nav-link`**: `transition: color 0.15s ease` extracted from `www-mynobs-co` stylesheet.
-- **Selector `.nbs-nav-link.is-cta`**: `transition: transform 0.12s ease, box-shadow 0.12s ease` extracted from `www-mynobs-co` stylesheet.
-- **Selector `.nbs-toggle-bar`**: `transition: transform 0.32s cubic-bezier(0.4,0,0.2,1), top 0.32s cubic-...` extracted from `www-mynobs-co` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.nbs-topbar>` and `<section.hero:nth(2)>`.
-- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.hero:nth(2)>` interactive targets.
+- **Selector `.nbs-scrim`**: `transition: opacity 0.32s ease` extracted from `www-mynobs-co` stylesheet.
+- **Selector `.nbs-menu`**: `transition: transform 0.46s cubic-bezier(0.4,0,0.2,1)` extracted from `www-mynobs-co` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.brand-nobs>` and `<div.login-links:nth(2)>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<div.login-links>` and `<div.login-links:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `1820px`, deepest scrollY reached `920px` across `2` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -140,20 +141,20 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fcfaf7` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — NoBS - No Brief Shit                       │
 │ ====================================================================== │
-│ [ <header.nbs-topbar> (1440x80px)     | Overview · Index · Archive · ] │
+│ [ <header.brand-nobs> (1440x80px)     | New here? Sign up · Demo · F ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.hero> (w=1440px)                              | │
+│ | HERO STAGE: <div.login-links> (w=1440px)                           | │
 │ | H1: IF YOUR BRIEF IS A LET'S CUT THE BS                            | │
 │ | Substrate: #fcfaf7 | Ink: #0a0a0a | Accent: #ff0066                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.hero:nth(2)>) max-w: 980px                 | │
+│ | SHOWCASE GRID (<div.login-links:nth(2)>) max-w: 980px              | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Type, paste, or drop your br |  | Strictly necessary           | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.hero:nth(3)>) — Without this, nothing      | │
+│ | DETAIL MODULE (<div.login-links:nth(3)>) — Without this, nothing   | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.nbs-footer> ) | https://www.mynobs.co                │
+│ [ FOOTER (<footer.login-submit) | https://www.mynobs.co                │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -162,32 +163,32 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fcfaf7` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 16px)       │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.nbs-topbar>     ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.brand-nobs>     ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.hero>) — 390px Vertical Lead                  | │
+│ | HERO STAGE (<div.login-links>) — 390px Vertical Lead               | │
 │ | H1: IF YOUR BRIEF IS A LET'S CUT THE BS                            | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.hero:nth(2)>) — 1-Col Stack               | │
+│ | SHOWCASE STACK (<div.login-links:nth(2) — 1-Col Stack              | │
 │ | [ Item 1: Type, paste, or drop your brief. No Brief Shit (       ] | │
 │ | [ Item 2: Strictly necessary                                     ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.hero:nth(3)>) — 1-Col (Without this, noth)  | │
+│ | DETAIL STACK (<div.login-links:nth(3)>) — 1-Col (Without this, noth) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.nbs-footer> ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.login-submit) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.nbs-topbar> — `www-mynobs-co`)**:
-   - Landmark `<header class="nbs-topbar">` (`1440x80px`) hosting `NoBS - No Brief Shit` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-nobs-sentry-sdk="1"`, `data-page="login"`, `data-auth="out"`, `data-nav="exit-demo"`), and stylesheet rule `.nbs-logo { display: inline-flex; align-items: center; text-decoration: none; line-h... }`.
-2. **Hero Stage & Focal Lead (<section.hero> — `IF YOUR BRIEF IS A LET'S CUT THE B`)**:
-   - Landmark `<section class="hero">` presenting display lead `IF YOUR BRIEF IS A LET'S CUT THE BS` and copy excerpt *"Type, paste, or drop your brief. No Brief Shit (or NoBS, if we're"* over `#fcfaf7` canvas and `#0a0a0a` ink.
-3. **Primary Showcase & Content Grid (<section.hero:nth(2)> — `Type, paste, or drop your brief. N`)**:
-   - Landmark `<section class="hero">` rendering section `Type, paste, or drop your brief. No Brief Shit (` with copy *"Strictly necessary"*, asset references (`favicon.svg`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.nbs-logo img { display: block; height: 60px; width: auto; }`.
-4. **Interactive Detail & Feature Matrix (<section.hero:nth(3)> — `Strictly necessary`)**:
-   - Landmark `<section class="hero">` framing `Strictly necessary` and `Without this, nothing else loads.` (*"Without this, nothing else loads."*) with `#dedede` surface cards, `#ff0066` accents, and `.nbs-topbar-skeleton { position: sticky; top: 0; z-index: 100; background: var(--cream); min-he... }`.
-5. **Colophon & Global Directory Footer (<footer.nbs-footer> — `https://www.mynobs.co`)**:
-   - Landmark `<footer class="nbs-footer">` anchoring `NoBS - No Brief Shit` footer links (`Overview · Index · Archive · About · Contact`), copy *"Makes NoBS remember the little things."*, and `#a7a6a4` structural dividers.
+1. **Brand Header & Navigation Bar (<header.brand-nobs> — `www-mynobs-co`)**:
+   - Landmark `<header class="brand-nobs">` (`1440x80px`) hosting `NoBS - No Brief Shit` navigation (`New here? Sign up · Demo · Forgot my password`), DOM attributes (`data-pw-eye-init="1"`, `data-cc-action="save"`, `data-cc-action="accept-all"`), and stylesheet rule `.nbs-logo { display: inline-flex; align-items: center; text-decoration: none; line-h... }`.
+2. **Hero Stage & Focal Lead (<div.login-links> — `IF YOUR BRIEF IS A LET'S CUT THE B`)**:
+   - Landmark `<div class="login-links">` presenting display lead `IF YOUR BRIEF IS A LET'S CUT THE BS` and copy excerpt *"Type, paste, or drop your brief. No Brief Shit (or NoBS, if we're"* over `#fcfaf7` canvas and `#0a0a0a` ink.
+3. **Primary Showcase & Content Grid (<div.login-links:nth(2)> — `Type, paste, or drop your brief. N`)**:
+   - Landmark `<div class="login-links">` rendering section `Type, paste, or drop your brief. No Brief Shit (` with copy *"Strictly necessary"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `tokens.css`), and grid rule `.nbs-topbar-skeleton { position: sticky; top: 0; z-index: 100; background: var(--cream); min-he... }`.
+4. **Interactive Detail & Feature Matrix (<div.login-links:nth(3)> — `Strictly necessary`)**:
+   - Landmark `<div class="login-links">` framing `Strictly necessary` and `Without this, nothing else loads.` (*"Without this, nothing else loads."*) with `#dedede` surface cards, `#ff0066` accents, and `.nbs-nav-right { display: flex; align-items: center; gap: 14px; margin-left: auto; margin... }`.
+5. **Colophon & Global Directory Footer (<footer.login-submit> — `https://www.mynobs.co`)**:
+   - Landmark `<footer class="login-submit">` anchoring `NoBS - No Brief Shit` footer links (`New here? Sign up · Demo · Forgot my password`), copy *"Makes NoBS remember the little things."*, and `#a7a6a4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `IF YOUR BRIEF IS A LET'S CUT THE BS` · sticky/fixed elements: `3`
 - **Step 02** (`y=920px`, `100%`): Active landmark `C💩💩KIES YES, WE USE SOME.` · sticky/fixed elements: `3`
@@ -244,11 +245,12 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#0a0a0a` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dedede` — grounded in `var(--disabled-card-bg)` in `:root`
 - **Interactive Accent / Highlight**: `#ff0066` — grounded in `.nbs-footer-link:hover { color: #ff0066 }`
-- **Secondary / Muted Copy**: `#ec4899` — grounded in `var(--pink)` in `:root`
+- **Secondary / Muted Copy**: `#333333` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#a7a6a4` — grounded in `.nbs-account-row { border-bottom: #a7a6a4 }`
 - **Variable Token (`--purple`)**: `#7e5af2` — grounded in `var(--purple)` in `:root`
 - **Variable Token (`--purple-deep`)**: `#5b3bc4` — grounded in `var(--purple-deep)` in `:root`
 - **Variable Token (`--purple-dark`)**: `#2d1b69` — grounded in `var(--purple-dark)` in `:root`
+- **Variable Token (`--pink`)**: `#ec4899` — grounded in `var(--pink)` in `:root`
 - **Variable Token (`--yellow`)**: `#facc15` — grounded in `var(--yellow)` in `:root`
 - **Variable Token (`--yellow-deep`)**: `#c2a011` — grounded in `var(--yellow-deep)` in `:root`
 - **Variable Token (`--peach-deep`)**: `#c2691a` — grounded in `var(--peach-deep)` in `:root`
@@ -279,21 +281,21 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-mynobs-co` (`NoBS - No Brief Shit`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.nbs-topbar> — `www-mynobs-co`)**:
-   - DOM & Selectors: Landmark `<header class="nbs-topbar">` (`1440x80px`) hosting `NoBS - No Brief Shit` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-nobs-sentry-sdk="1"`, `data-page="login"`, `data-auth="out"`, `data-nav="exit-demo"`), and stylesheet rule `.nbs-logo { display: inline-flex; align-items: center; text-decoration: none; line-h... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nbs-topbar> — `www-mynobs-co`)` (`www-mynobs-co`) adapts across `@media (max-width: 480px)`, `@media (max-width: 640px)`, `@media (max-width: 720px)`, `@media (max-width: 1100px)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.34,1.56,0.64,1)`, `cubic-bezier(0.2,0.8,0.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<section.hero> — `IF YOUR BRIEF IS A LET'S CUT THE B`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `IF YOUR BRIEF IS A LET'S CUT THE BS` and copy excerpt *"Type, paste, or drop your brief. No Brief Shit (or NoBS, if we're"* over `#fcfaf7` canvas and `#0a0a0a` ink.
+1. **Brand Header & Navigation Bar (<header.brand-nobs> — `www-mynobs-co`)**:
+   - DOM & Selectors: Landmark `<header class="brand-nobs">` (`1440x80px`) hosting `NoBS - No Brief Shit` navigation (`New here? Sign up · Demo · Forgot my password`), DOM attributes (`data-pw-eye-init="1"`, `data-cc-action="save"`, `data-cc-action="accept-all"`), and stylesheet rule `.nbs-logo { display: inline-flex; align-items: center; text-decoration: none; line-h... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.brand-nobs> — www-mynobs-co)** (`www-mynobs-co`) adapts across `@media (max-width: 480px)`, `@media (max-width: 640px)`, `@media (max-width: 720px)`, `@media (max-width: 1100px)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.34,1.56,0.64,1)`, `cubic-bezier(0.2,0.8,0.2,1)` transitions and links `New here? Sign up · Demo · Forgot my password`.
+2. **Hero Stage & Focal Lead (<div.login-links> — `IF YOUR BRIEF IS A LET'S CUT THE B`)**:
+   - DOM & Selectors: Landmark `<div class="login-links">` presenting display lead `IF YOUR BRIEF IS A LET'S CUT THE BS` and copy excerpt *"Type, paste, or drop your brief. No Brief Shit (or NoBS, if we're"* over `#fcfaf7` canvas and `#0a0a0a` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×872px` mobile) sets `#fcfaf7` background with `#0a0a0a` headline `IF YOUR BRIEF IS A LET'S CUT THE BS`.
-3. **Primary Showcase & Content Grid (<section.hero:nth(2)> — `Type, paste, or drop your brief. N`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` rendering section `Type, paste, or drop your brief. No Brief Shit (` with copy *"Strictly necessary"*, asset references (`favicon.svg`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.nbs-logo img { display: block; height: 60px; width: auto; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero:nth(2)> — `Type, paste, or drop your brief. N`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 980px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.hero:nth(3)> — `Strictly necessary`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` framing `Strictly necessary` and `Without this, nothing else loads.` (*"Without this, nothing else loads."*) with `#dedede` surface cards, `#ff0066` accents, and `.nbs-topbar-skeleton { position: sticky; top: 0; z-index: 100; background: var(--cream); min-he... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hero:nth(3)> — `Strictly necessary`)` uses `999px`, `3px`, `50%`, `4px` radii, `#ff0066` highlights, and assets (favicon.svg, fonts.googleapis.com, fonts.gstatic.com).
-5. **Colophon & Global Directory Footer (<footer.nbs-footer> — `https://www.mynobs.co`)**:
-   - DOM & Selectors: Landmark `<footer class="nbs-footer">` anchoring `NoBS - No Brief Shit` footer links (`Overview · Index · Archive · About · Contact`), copy *"Makes NoBS remember the little things."*, and `#a7a6a4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.nbs-footer> — `https://www.mynobs.co`)` aligns to `980px` (non-`@media` desktop container stylesheet rule) with `24px` lateral canvas padding with `16px` grid gap and attributes (data-nobs-sentry-sdk="1", data-page="login", data-auth="out").
+3. **Primary Showcase & Content Grid (<div.login-links:nth(2)> — `Type, paste, or drop your brief. N`)**:
+   - DOM & Selectors: Landmark `<div class="login-links">` rendering section `Type, paste, or drop your brief. No Brief Shit (` with copy *"Strictly necessary"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `tokens.css`), and grid rule `.nbs-topbar-skeleton { position: sticky; top: 0; z-index: 100; background: var(--cream); min-he... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.login-links:nth(2)> — Type, paste, or drop your brief. N)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 980px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<div.login-links:nth(3)> — `Strictly necessary`)**:
+   - DOM & Selectors: Landmark `<div class="login-links">` framing `Strictly necessary` and `Without this, nothing else loads.` (*"Without this, nothing else loads."*) with `#dedede` surface cards, `#ff0066` accents, and `.nbs-nav-right { display: flex; align-items: center; gap: 14px; margin-left: auto; margin... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.login-links:nth(3)> — Strictly necessary)** uses `999px`, `3px`, `50%`, `4px` radii, `#ff0066` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
+5. **Colophon & Global Directory Footer (<footer.login-submit> — `https://www.mynobs.co`)**:
+   - DOM & Selectors: Landmark `<footer class="login-submit">` anchoring `NoBS - No Brief Shit` footer links (`New here? Sign up · Demo · Forgot my password`), copy *"Makes NoBS remember the little things."*, and `#a7a6a4` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.login-submit> — https://www.mynobs.co)** aligns to `980px` (non-`@media` desktop container stylesheet rule) with `24px` lateral canvas padding with `16px` grid gap and attributes (data-pw-eye-init="1", data-cc-action="save", data-cc-action="accept-all").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Type, paste, or drop your brief. No Brief Shit (or NoBS, if we're close) tells you..."*
@@ -305,20 +307,22 @@ Scaffold `www-mynobs-co` (`NoBS - No Brief Shit`) with these exact structural re
 - **Primary Easing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.34,1.56,0.64,1)`, `cubic-bezier(0.2,0.8,0.2,1)`
 - **Extracted Stylesheet Rules (`www-mynobs-co`)**:
 - `.nbs-logo { display: inline-flex; align-items: center; text-decoration: none; line-h... }`
-- `.nbs-logo img { display: block; height: 60px; width: auto; }`
 - `.nbs-topbar-skeleton { position: sticky; top: 0; z-index: 100; background: var(--cream); min-he... }`
 - `.nbs-nav-right { display: flex; align-items: center; gap: 14px; margin-left: auto; margin... }`
 - `.nbs-nav-link.is-cta:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); colo... }`
+- `.nbs-nav-link.is-bait:hover { color: var(--purple); }`
 - **Per-Selector Transition Rules**:
 - **Selector `.nbs-nav-link`**: `transition: color 0.15s ease` extracted from `www-mynobs-co` stylesheet.
-- **Selector `.nbs-nav-link.is-cta`**: `transition: transform 0.12s ease, box-shadow 0.12s ease` extracted from `www-mynobs-co` stylesheet.
-- **Selector `.nbs-toggle-bar`**: `transition: transform 0.32s cubic-bezier(0.4,0,0.2,1), top 0.32s cubic-...` extracted from `www-mynobs-co` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.nbs-topbar>` and `<section.hero:nth(2)>`.
-- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.hero:nth(2)>` interactive targets.
+- **Selector `.nbs-scrim`**: `transition: opacity 0.32s ease` extracted from `www-mynobs-co` stylesheet.
+- **Selector `.nbs-menu`**: `transition: transform 0.46s cubic-bezier(0.4,0,0.2,1)` extracted from `www-mynobs-co` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.brand-nobs>` and `<div.login-links:nth(2)>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<div.login-links>` and `<div.login-links:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `1820px` across 2 distinct viewport chapters.
-- **Vertical Chapter Sequence**: IF YOUR BRIEF IS A LET'S CU... (0%) -> C💩💩KIES YES, WE USE SOME. (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/pages/login.html` (detail, direct), `/pages/whatis.html` (detail, direct), `/pages/register.html` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-mynobs-co`)**: Orchestrate `<div.login-links>` (`IF YOUR BRIEF IS A LET'S CUT THE BS`, `150.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-mynobs-co`)**: Implement `native` progression up to `1820px` across `2` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-mynobs-co`)**: IF YOUR BRIEF IS A LET'S CU... (0%) -> C💩💩KIES YES, WE USE SOME. (100%).
+- **Hover & State Micro-Physics (`www-mynobs-co`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.login-links>` and `<div.login-links:nth(2)>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-mynobs-co`)**: Scaffold internal routes `/pages/login.html` (detail, direct), `/pages/whatis.html` (detail, direct), `/pages/register.html` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-mynobs-co`.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-197historiasilustradas-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.197historiasilustradas.com/"
 final_url: "https://www.197historiasilustradas.com/"
 status: analyzed

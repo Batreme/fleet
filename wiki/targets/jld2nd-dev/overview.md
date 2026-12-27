@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: jld2nd-dev"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://jld2nd.dev"
 final_url: "https://jld2nd.dev/"
 status: analyzed

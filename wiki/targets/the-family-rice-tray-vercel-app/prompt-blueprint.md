@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: the-family-rice-tray-vercel-app"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "the-family-rice-tray-vercel-app"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#f7efe0` ink, `#ff0000` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#ffffff` ink, `#f0be6b` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: the-family-rice-tray-vercel-app
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mâm Cơm — the Vietnamese family rice tray** (`https://the-family-rice-tray.vercel.app`). A love letter to mâm cơm, the round tray of shared dishes at the centre of every Vietnamese home — laid out on the face of a Đông Sơn bro...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#f7efe0` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#ffffff` ink, `#f0be6b` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f7efe0` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f0be6b` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Big Shoulders Display` for display copy (`MÂM CƠM THE FAMILY RICE TRAY`) with `Be Vietnam Pro`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.92px`, padding `0.85rem`) with `cubic-bezier(0.22,0.61,0.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.92px`, padding `0.85rem`) with `cubic-bezier(0.22,0.61,0.36,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9647px` / doc `10547px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `0.85rem` lateral canvas padding with `25.92px` grid gap.
-- **Border Radius Scale**: `50%`, `0px 0px 14px 14px`, `4px`, `2px`.
+- **Border Radius Scale**: `50%`, `4px`, `2px`, `999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.92px`).
@@ -60,10 +60,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#5e0712` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#f7efe0` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#3f040c` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.stepper button { color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#f0be6b` | live computed `p` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f0be6b` | live computed `a` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#f7efe0` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#a0582e` | `.btn--ghost { border: #a0582e }` |
 | **Variable Token (`--red-700`)** | `#7a0a18` | `var(--red-700)` in `:root` |
 | **Variable Token (`--red-600`)** | `#8b0c1c` | `var(--red-600)` in `:root` |
@@ -120,9 +120,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `.skip-link`**: `transition: translate 0.18s var(--ease)` extracted from `the-family-rice-tray-vercel-app` stylesheet.
 - **Selector `.wl`**: `transition: color 0.18s var(--ease), border-color 0.18s var(--ease)` extracted from `the-family-rice-tray-vercel-app` stylesheet.
-- **Selector `.btn`**: `transition: background-color 0.2s var(--ease), color 0.2s var(--ease), bor...` extracted from `the-family-rice-tray-vercel-app` stylesheet.
+- **Selector `.nav a`**: `transition: color 0.18s var(--ease)` extracted from `the-family-rice-tray-vercel-app` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,0.61,0.36,1)`)**: Governs interactive state transitions across `<header.masthead>` and `<section.section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10547px`, deepest scrollY reached `9647px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -142,7 +142,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: MÂM CƠM THE FAMILY RICE TRAY                                   | │
-│ | Substrate: #5e0712 | Ink: #f7efe0 | Accent: #ff0000                | │
+│ | Substrate: #5e0712 | Ink: #ffffff | Accent: #f0be6b                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -177,13 +177,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.masthead> — `the-family-rice-tray-vercel-app`)**:
-   - Landmark `<header class="masthead">` (`1440x67px`) hosting `Mâm Cơm — the Vietnamese family rice` navigation (`The Tray · The Legend · The Recipe · Nếp Nhà`), DOM attributes (`data-audio-toggle`, `data-audio`, `data-jump="tab-com"`, `data-jump="tab-thitkho"`), and stylesheet rule `after { box-sizing: border-box; }`.
+   - Landmark `<header class="masthead">` (`1440x67px`) hosting `Mâm Cơm — the Vietnamese family rice` navigation (`The Tray · The Legend · The Recipe · Nếp Nhà`), DOM attributes (`data-audio-toggle`, `data-audio`, `data-jump="tab-com"`, `data-jump="tab-thitkho"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `MÂM CƠM THE FAMILY RICE TRAY`)**:
-   - Landmark `<section class="hero">` presenting display lead `MÂM CƠM THE FAMILY RICE TRAY` and copy excerpt *"A LOVE LETTER TO A REGIONAL DISH VIỆT NAM · ĐÔNG NAM Á"* over `#5e0712` canvas and `#f7efe0` ink.
+   - Landmark `<section class="hero">` presenting display lead `MÂM CƠM THE FAMILY RICE TRAY` and copy excerpt *"A LOVE LETTER TO A REGIONAL DISH VIỆT NAM · ĐÔNG NAM Á"* over `#5e0712` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.section> — `Mâm Cơm The family rice tray`)**:
-   - Landmark `<section class="section tray-section">` rendering section `Mâm Cơm The family rice tray` with copy *"A love letter to a regional dish Việt Nam · Đông Nam Á"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `html { -webkit-text-size-adjust: 100%; }`.
+   - Landmark `<section class="section tray-section">` rendering section `Mâm Cơm The family rice tray` with copy *"A love letter to a regional dish Việt Nam · Đông Nam Á"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `img { max-width: 100%; height: auto; display: block; }`.
 4. **Interactive Detail & Feature Matrix (<section.feast> — `Three thousand years on a circle`)**:
-   - Landmark `<section class="feast">` framing `Three thousand years on a circle` and `Thịt Kho Trứng` (*"Việt Nam · Đông Nam Á"*) with `#3f040c` surface cards, `#ff0000` accents, and `img { max-width: 100%; height: auto; display: block; }`.
+   - Landmark `<section class="feast">` framing `Three thousand years on a circle` and `Thịt Kho Trứng` (*"Việt Nam · Đông Nam Á"*) with `#3f040c` surface cards, `#f0be6b` accents, and `p:last-child { margin-bottom: 0; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://the-family-rice-tray.vercel.app`)**:
    - Landmark `<footer class="footer">` anchoring `Mâm Cơm — the Vietnamese family ` footer links (`The Tray · The Legend · The Recipe · Nếp Nhà`), copy *"mâm cơm · /məm kəːm/ · “the tray of rice”"*, and `#a0582e` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -206,13 +206,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `the-family-rice-tray-vercel-app` (**Mâm Cơm — the Vietnamese family rice tray** — `https://the-family-rice-tray.vercel.app`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#f7efe0` ink, `#ff0000` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#5e0712` canvas, `#ffffff` ink, `#f0be6b` accent).
 - **Identity & Domain Context**: A love letter to mâm cơm, the round tray of shared dishes at the centre of every Vietnamese home — laid out on the face of a Đông Sơn bro...
-- **Primary Substrate**: `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f7efe0`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#f0be6b`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f7efe0` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#5e0712` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f0be6b` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Big Shoulders Display` for display copy (`MÂM CƠM THE FAMILY RICE TRAY`) with `Be Vietnam Pro`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.92px`, padding `0.85rem`) with `cubic-bezier(0.22,0.61,0.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.92px`, padding `0.85rem`) with `cubic-bezier(0.22,0.61,0.36,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `the-family-rice-tray-vercel-app` in your global stylesheet:
@@ -240,10 +240,10 @@ Declare and consume these exact custom properties extracted from `the-family-ric
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#5e0712` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#f7efe0` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#3f040c` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.stepper button { color: red }` (`#ff0000`)
-- **Secondary / Muted Copy**: `#f0be6b` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#f0be6b` — grounded in live computed `a` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#f7efe0` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#a0582e` — grounded in `.btn--ghost { border: #a0582e }`
 - **Variable Token (`--red-700`)**: `#7a0a18` — grounded in `var(--red-700)` in `:root`
 - **Variable Token (`--red-600`)**: `#8b0c1c` — grounded in `var(--red-600)` in `:root`
@@ -263,7 +263,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.92px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `0.85rem` horizontal padding
 - **Media Queries**: `@media (max-width: 560px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 720px)`, `@media (min-width: 561px) and (max-width: 959px)`
-- **Corner Radii**: `50%`, `0px 0px 14px 14px`, `4px`, `2px`
+- **Corner Radii**: `50%`, `4px`, `2px`, `999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Big Shoulders Display`
@@ -277,20 +277,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `the-family-rice-tray-vercel-app` (`Mâm Cơm — the Vietnamese family rice tray`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.masthead> — `the-family-rice-tray-vercel-app`)**:
-   - DOM & Selectors: Landmark `<header class="masthead">` (`1440x67px`) hosting `Mâm Cơm — the Vietnamese family rice` navigation (`The Tray · The Legend · The Recipe · Nếp Nhà`), DOM attributes (`data-audio-toggle`, `data-audio`, `data-jump="tab-com"`, `data-jump="tab-thitkho"`), and stylesheet rule `after { box-sizing: border-box; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.masthead> — `the-family-rice-tray-vercel-app`)` (`the-family-rice-tray-vercel-app`) adapts across `@media (max-width: 560px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 720px)`, `@media (min-width: 561px) and (max-width: 959px)` with `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.34,0.02,0.2,1)` transitions and links `The Tray · The Legend · The Recipe · Nếp Nhà`.
+   - DOM & Selectors: Landmark `<header class="masthead">` (`1440x67px`) hosting `Mâm Cơm — the Vietnamese family rice` navigation (`The Tray · The Legend · The Recipe · Nếp Nhà`), DOM attributes (`data-audio-toggle`, `data-audio`, `data-jump="tab-com"`, `data-jump="tab-thitkho"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.masthead> — the-family-rice-tray-vercel-app)** (`the-family-rice-tray-vercel-app`) adapts across `@media (max-width: 560px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 720px)`, `@media (min-width: 561px) and (max-width: 959px)` with `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.34,0.02,0.2,1)` transitions and links `The Tray · The Legend · The Recipe · Nếp Nhà`.
 2. **Hero Stage & Focal Lead (<section.hero> — `MÂM CƠM THE FAMILY RICE TRAY`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `MÂM CƠM THE FAMILY RICE TRAY` and copy excerpt *"A LOVE LETTER TO A REGIONAL DISH VIỆT NAM · ĐÔNG NAM Á"* over `#5e0712` canvas and `#f7efe0` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#5e0712` background with `#f7efe0` headline `MÂM CƠM THE FAMILY RICE TRAY`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `MÂM CƠM THE FAMILY RICE TRAY` and copy excerpt *"A LOVE LETTER TO A REGIONAL DISH VIỆT NAM · ĐÔNG NAM Á"* over `#5e0712` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#5e0712` background with `#ffffff` headline `MÂM CƠM THE FAMILY RICE TRAY`.
 3. **Primary Showcase & Content Grid (<section.section> — `Mâm Cơm The family rice tray`)**:
-   - DOM & Selectors: Landmark `<section class="section tray-section">` rendering section `Mâm Cơm The family rice tray` with copy *"A love letter to a regional dish Việt Nam · Đông Nam Á"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `html { -webkit-text-size-adjust: 100%; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section> — `Mâm Cơm The family rice tray`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.92px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.85rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section tray-section">` rendering section `Mâm Cơm The family rice tray` with copy *"A love letter to a regional dish Việt Nam · Đông Nam Á"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `img { max-width: 100%; height: auto; display: block; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section> — Mâm Cơm The family rice tray)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.92px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.85rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.feast> — `Three thousand years on a circle`)**:
-   - DOM & Selectors: Landmark `<section class="feast">` framing `Three thousand years on a circle` and `Thịt Kho Trứng` (*"Việt Nam · Đông Nam Á"*) with `#3f040c` surface cards, `#ff0000` accents, and `img { max-width: 100%; height: auto; display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.feast> — `Three thousand years on a circle`)` uses `50%`, `0px 0px 14px 14px`, `4px`, `2px` radii, `#ff0000` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="feast">` framing `Three thousand years on a circle` and `Thịt Kho Trứng` (*"Việt Nam · Đông Nam Á"*) with `#3f040c` surface cards, `#f0be6b` accents, and `p:last-child { margin-bottom: 0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.feast> — Three thousand years on a circle)** uses `50%`, `4px`, `2px`, `999px` radii, `#f0be6b` highlights, and assets (site.webmanifest, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://the-family-rice-tray.vercel.app`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Mâm Cơm — the Vietnamese family ` footer links (`The Tray · The Legend · The Recipe · Nếp Nhà`), copy *"mâm cơm · /məm kəːm/ · “the tray of rice”"*, and `#a0582e` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://the-family-rice-tray.vercel.app`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.85rem` lateral canvas padding with `25.92px` grid gap and attributes (data-audio-toggle, data-audio, data-jump="tab-com").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://the-family-rice-tray.vercel.app)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.85rem` lateral canvas padding with `25.92px` grid gap and attributes (data-audio-toggle, data-audio, data-jump="tab-com").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A LOVE LETTER TO A REGIONAL DISH VIỆT NAM · ĐÔNG NAM Á"*
@@ -301,21 +301,22 @@ Scaffold `the-family-rice-tray-vercel-app` (`Mâm Cơm — the Vietnamese family
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.34,0.02,0.2,1)`
 - **Extracted Stylesheet Rules (`the-family-rice-tray-vercel-app`)**:
-- `after { box-sizing: border-box; }`
 - `html { -webkit-text-size-adjust: 100%; }`
 - `img { max-width: 100%; height: auto; display: block; }`
-- `h4 { margin: 0; line-height: 1.02; font-weight: 800; letter-spacing: -0.01em; }`
 - `p:last-child { margin-bottom: 0; }`
+- `a:hover { color: var(--gold-200); }`
+- `.skip-link:focus { translate: -50% 0; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.skip-link`**: `transition: translate 0.18s var(--ease)` extracted from `the-family-rice-tray-vercel-app` stylesheet.
 - **Selector `.wl`**: `transition: color 0.18s var(--ease), border-color 0.18s var(--ease)` extracted from `the-family-rice-tray-vercel-app` stylesheet.
-- **Selector `.btn`**: `transition: background-color 0.2s var(--ease), color 0.2s var(--ease), bor...` extracted from `the-family-rice-tray-vercel-app` stylesheet.
+- **Selector `.nav a`**: `transition: color 0.18s var(--ease)` extracted from `the-family-rice-tray-vercel-app` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,0.61,0.36,1)`)**: Governs interactive state transitions across `<header.masthead>` and `<section.section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10547px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: MÂM CƠM THE FAMILY RICE TRAY (0%) -> THREE THOUSAND YEARS ON A C... (9%) -> THIS IS DINNER. ALL OF IT,... (26%) -> TONIGHT (44%) -> THỊT KHO TRỨNG (62%) -> MỜI CƠM (79%) -> Footer (97%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.2s, 0.2s, 0.2s, 0.2s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1)`.
+- **Dynamic Hero Entry Choreography (`the-family-rice-tray-vercel-app`)**: Orchestrate `<section.hero>` (`MÂM CƠM THE FAMILY RICE TRAY`, `134.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,0.61,0.36,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`the-family-rice-tray-vercel-app`)**: Implement `native` progression up to `10547px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`the-family-rice-tray-vercel-app`)**: MÂM CƠM THE FAMILY RICE TRAY (0%) -> THREE THOUSAND YEARS ON A C... (9%) -> THIS IS DINNER. ALL OF IT,... (26%) -> TONIGHT (44%) -> THỊT KHO TRỨNG (62%) -> MỜI CƠM (79%) -> Footer (97%) -> Footer (100%).
+- **Hover Micro-Interaction (`the-family-rice-tray-vercel-app` · `primary_cta`)**: Animate `backgroundColor` with `0.2s, 0.2s, 0.2s, 0.2s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1)` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `the-family-rice-tray-vercel-app`.

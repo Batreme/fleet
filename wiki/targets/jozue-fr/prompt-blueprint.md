@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: jozue-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "jozue-fr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Josué Pichot, freelance art director and photographer in Paris** (`https://jozue.fr`). Paris-based freelance art director, photographer, director and product designer. 15+ years in advertising and digital. Available in-house...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#111319` ink, `#f73326` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111319` primary typography and `#f73326` accents.
@@ -63,8 +63,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Typography Ink** | `#111319` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f2f0` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f73326` | `.button-selected:hover { color: #f73326 }` |
-| **Secondary / Muted Copy** | `#999999` | `.lightbox { color: #999999 }` |
-| **Structural Hairline Border** | `#8c8c8c` | `.button-slide:hover path { stroke: #8c8c8c }` |
+| **Secondary / Muted Copy** | `#2e2f37` | `.project-quote-source { color: #2e2f37 }` |
+| **Structural Hairline Border** | `#dcdcd9` | `.homepage__work.visible .homepa... { border-color: #dcdcd9 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -98,7 +98,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 170px`, `line-height: 125.8px`, `font-weight: 700`, `letter-spacing: -5.1px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 170px`, `line-height: 125.8px`, `font-weight: 700`, `letter-spacing: -5.1px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 2.3rem`, `line-height: 1.22`, `letter-spacing: .03em`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: 1.6rem`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`).
 
 ---
@@ -109,10 +109,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.4,0,1,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `-vendor=youtube_nocookie] .lazyfr...`**: `transition: color .1s cubic-bezier(.4,0,1,1)` extracted from `jozue-fr` stylesheet.
 - **Selector `.button-selected`**: `transition: all .3s` extracted from `jozue-fr` stylesheet.
 - **Selector `.menu-toggle-bar`**: `transition: all .3s` extracted from `jozue-fr` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.menu>` and `<section.js-infos>`.
+- **Selector `.menu`**: `transition: all .3s ease-in` extracted from `jozue-fr` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.homepage__nav>` and `<section.js-infos>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.homepage>` and `<section.js-infos>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11028px`, deepest scrollY reached `9764px` across `8` desktop keyframes).
@@ -130,7 +130,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Josué Pichot, freelance art director and p │
 │ ====================================================================== │
-│ [ <nav.menu> (1440x900px)             | About. · Works. · Contact. · ] │
+│ [ <nav.homepage__nav> (1440x900px)    | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.homepage> (w=1440px)                          | │
 │ | H1: art director + photo grapher                                   | │
@@ -152,7 +152,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 5rem)       │
 │ ====================================================================== │
-│ [ HEADER BAR (<nav.menu>              ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<nav.homepage__nav>     ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<article.homepage>) — 390px Vertical Lead              | │
 │ | H1: art director + photo grapher                                   | │
@@ -168,16 +168,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<nav.menu> — `jozue-fr`)**:
-   - Landmark `<nav class="menu menu--site">` (`1440x900px`) hosting `Josué Pichot, freelance art director` navigation (`About. · Works. · Contact. · Français.`), DOM attributes (`data-intro="done"`, `data-color="111319"`, `data-color="F73326"`, `data-title="About"`), and stylesheet rule `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`.
+1. **Brand Header & Navigation Bar (<nav.homepage__nav> — `jozue-fr`)**:
+   - Landmark `<nav class="homepage__nav">` (`1440x900px`) hosting `Josué Pichot, freelance art director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-intro="done"`, `data-color="111319"`, `data-depth-scene`, `data-depth="0.3"`), and stylesheet rule `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`.
 2. **Hero Stage & Focal Lead (<article.homepage> — `art director + photo grapher`)**:
    - Landmark `<article class="homepage">` presenting display lead `art director + photo grapher` and copy excerpt *"93310 Le Pré-Saint-Gervais"* over `#ffffff` canvas and `#111319` ink.
 3. **Primary Showcase & Content Grid (<section.js-infos> — `a r t d i r e c t o r + p h o t o `)**:
-   - Landmark `<section class="js-infos homepage__infos">` rendering section `a r t d i r e c t o r + p h o t o g r a p h e r c...` with copy *"English. Français."*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `jozue-logo-full.DpMZCk-F.svg`), and grid rule `.lazyframe__title:after { z-index:-1 }`.
+   - Landmark `<section class="js-infos homepage__infos">` rendering section `a r t d i r e c t o r + p h o t o g r a p h e r c...` with copy *"As a multidisciplinary creative, I do"*, asset references (`jozue-logo-full.DpMZCk-F.svg`, `sitemap-index.xml`, `Base.Db0Vu-aS.css`, `MotionTokens.mJrO5Au9.css`), and grid rule `.lazyframe:hover { cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<section.wrapper> — `selected works 18`)**:
-   - Landmark `<section class="wrapper wrapper--infos">` framing `selected works 18` and `Awards & Archives` (*"a r t d i r e c t o r + p h o t o g r a p h e r"*) with `#f3f2f0` surface cards, `#f73326` accents, and `.lazyframe:hover { cursor:pointer }`.
+   - Landmark `<section class="wrapper wrapper--infos">` framing `selected works 18` and `Awards & Archives` (*"Graphic design Copywriting Photography Filmmaking Art Direction P"*) with `#f3f2f0` surface cards, `#f73326` accents, and `.lazyframe iframe { z-index:5;width:100%;height:100%;position:absolute;top:0;bottom:0;left:0... }`.
 5. **Colophon & Global Directory Footer (<footer.transi> — `https://jozue.fr`)**:
-   - Landmark `<footer class="transi">` anchoring `Josué Pichot, freelance art dire` footer links (`About. · Works. · Contact. · Français.`), copy *"a r t d i r e c t o r"*, and `#8c8c8c` structural dividers.
+   - Landmark `<footer class="transi">` anchoring `Josué Pichot, freelance art dire` footer links (`Overview · Index · Archive · About · Contact`), copy *"Campaigns Websites Branding Social Media"*, and `#dcdcd9` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `art director + photo grapher` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `8%`): Active landmark `selected works 18` · sticky/fixed elements: `1`
@@ -240,8 +240,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#111319` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f2f0` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#f73326` — grounded in `.button-selected:hover { color: #f73326 }`
-- **Secondary / Muted Copy**: `#999999` — grounded in `.lightbox { color: #999999 }`
-- **Structural Hairline Border**: `#8c8c8c` — grounded in `.button-slide:hover path { stroke: #8c8c8c }`
+- **Secondary / Muted Copy**: `#2e2f37` — grounded in `.project-quote-source { color: #2e2f37 }`
+- **Structural Hairline Border**: `#dcdcd9` — grounded in `.homepage__work.visible .homepa... { border-color: #dcdcd9 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -259,52 +259,54 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 170px`, `line-height: 125.8px`, `font-weight: 700`, `letter-spacing: -5.1px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 170px`, `line-height: 125.8px`, `font-weight: 700`, `letter-spacing: -5.1px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 2.3rem`, `line-height: 1.22`, `letter-spacing: .03em`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: 1.6rem`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `jozue-fr` (`Josué Pichot, freelance art director and photographer in Paris`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<nav.menu> — `jozue-fr`)**:
-   - DOM & Selectors: Landmark `<nav class="menu menu--site">` (`1440x900px`) hosting `Josué Pichot, freelance art director` navigation (`About. · Works. · Contact. · Français.`), DOM attributes (`data-intro="done"`, `data-color="111319"`, `data-color="F73326"`, `data-title="About"`), and stylesheet rule `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.menu> — `jozue-fr`)` (`jozue-fr`) adapts across `@media (min-width:767px)`, `@media (min-width:1024px)`, `@media (min-width:420px)`, `@media (min-width:1100px)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.4,0,1,1)` transitions and links `About. · Works. · Contact. · Français.`.
+1. **Brand Header & Navigation Bar (<nav.homepage__nav> — `jozue-fr`)**:
+   - DOM & Selectors: Landmark `<nav class="homepage__nav">` (`1440x900px`) hosting `Josué Pichot, freelance art director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-intro="done"`, `data-color="111319"`, `data-depth-scene`, `data-depth="0.3"`), and stylesheet rule `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.homepage__nav> — jozue-fr)** (`jozue-fr`) adapts across `@media (min-width:767px)`, `@media (min-width:1024px)`, `@media (min-width:420px)`, `@media (min-width:1100px)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.4,0,1,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<article.homepage> — `art director + photo grapher`)**:
    - DOM & Selectors: Landmark `<article class="homepage">` presenting display lead `art director + photo grapher` and copy excerpt *"93310 Le Pré-Saint-Gervais"* over `#ffffff` canvas and `#111319` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#111319` headline `art director + photo grapher`.
 3. **Primary Showcase & Content Grid (<section.js-infos> — `a r t d i r e c t o r + p h o t o `)**:
-   - DOM & Selectors: Landmark `<section class="js-infos homepage__infos">` rendering section `a r t d i r e c t o r + p h o t o g r a p h e r c...` with copy *"English. Français."*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `jozue-logo-full.DpMZCk-F.svg`), and grid rule `.lazyframe__title:after { z-index:-1 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.js-infos> — `a r t d i r e c t o r + p h o t o `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1399px`, `gap: 5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="js-infos homepage__infos">` rendering section `a r t d i r e c t o r + p h o t o g r a p h e r c...` with copy *"As a multidisciplinary creative, I do"*, asset references (`jozue-logo-full.DpMZCk-F.svg`, `sitemap-index.xml`, `Base.Db0Vu-aS.css`, `MotionTokens.mJrO5Au9.css`), and grid rule `.lazyframe:hover { cursor:pointer }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.js-infos> — a r t d i r e c t o r + p h o t o )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1399px`, `gap: 5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.wrapper> — `selected works 18`)**:
-   - DOM & Selectors: Landmark `<section class="wrapper wrapper--infos">` framing `selected works 18` and `Awards & Archives` (*"a r t d i r e c t o r + p h o t o g r a p h e r"*) with `#f3f2f0` surface cards, `#f73326` accents, and `.lazyframe:hover { cursor:pointer }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.wrapper> — `selected works 18`)` uses `5px`, `3rem`, `1.9rem`, `2rem` radii, `#f73326` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="wrapper wrapper--infos">` framing `selected works 18` and `Awards & Archives` (*"Graphic design Copywriting Photography Filmmaking Art Direction P"*) with `#f3f2f0` surface cards, `#f73326` accents, and `.lazyframe iframe { z-index:5;width:100%;height:100%;position:absolute;top:0;bottom:0;left:0... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.wrapper> — selected works 18)** uses `5px`, `3rem`, `1.9rem`, `2rem` radii, `#f73326` highlights, and assets (jozue-logo-full.DpMZCk-F.svg, sitemap-index.xml, Base.Db0Vu-aS.css).
 5. **Colophon & Global Directory Footer (<footer.transi> — `https://jozue.fr`)**:
-   - DOM & Selectors: Landmark `<footer class="transi">` anchoring `Josué Pichot, freelance art dire` footer links (`About. · Works. · Contact. · Français.`), copy *"a r t d i r e c t o r"*, and `#8c8c8c` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.transi> — `https://jozue.fr`)` aligns to `1399px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `15px` lateral canvas padding with `5rem` grid gap and attributes (data-intro="done", data-color="111319", data-color="F73326").
+   - DOM & Selectors: Landmark `<footer class="transi">` anchoring `Josué Pichot, freelance art dire` footer links (`Overview · Index · Archive · About · Contact`), copy *"Campaigns Websites Branding Social Media"*, and `#dcdcd9` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.transi> — https://jozue.fr)** aligns to `1399px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `15px` lateral canvas padding with `5rem` grid gap and attributes (data-intro="done", data-color="111319", data-depth-scene).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"93310 Le Pré-Saint-Gervais"*
-- Copy Excerpt 2: *"English. Français."*
-- Copy Excerpt 3: *"a r t d i r e c t o r + p h o t o g r a p h e r"*
-- Copy Excerpt 4: *"a r t d i r e c t o r"*
+- Copy Excerpt 2: *"As a multidisciplinary creative, I do"*
+- Copy Excerpt 3: *"Graphic design Copywriting Photography Filmmaking Art Direction Product design"*
+- Copy Excerpt 4: *"Campaigns Websites Branding Social Media"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0.22,0.61,0.36,1)`, `cubic-bezier(0.4,0,1,1)`
 - **Extracted Stylesheet Rules (`jozue-fr`)**:
 - `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`
-- `.lazyframe__title:after { z-index:-1 }`
 - `.lazyframe:hover { cursor:pointer }`
-- `.lazyframe:before { content:"";width:100%;padding-top:100%;display:block }`
-- `before { padding-top:56.25% }`
+- `.lazyframe iframe { z-index:5;width:100%;height:100%;position:absolute;top:0;bottom:0;left:0... }`
+- `.stop { overflow:hidden }`
+- `.transi--on { z-index:100;opacity:1 }`
 - **Per-Selector Transition Rules**:
-- **Selector `-vendor=youtube_nocookie] .lazyfr...`**: `transition: color .1s cubic-bezier(.4,0,1,1)` extracted from `jozue-fr` stylesheet.
 - **Selector `.button-selected`**: `transition: all .3s` extracted from `jozue-fr` stylesheet.
 - **Selector `.menu-toggle-bar`**: `transition: all .3s` extracted from `jozue-fr` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.menu>` and `<section.js-infos>`.
+- **Selector `.menu`**: `transition: all .3s ease-in` extracted from `jozue-fr` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<nav.homepage__nav>` and `<section.js-infos>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<article.homepage>` and `<section.js-infos>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11028px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: art director + photo grapher (0%) -> selected works 18 (8%) -> Section @ 24% (24%) -> Section @ 41% (41%) -> Section @ 61% (61%) -> FEW WORDS (78%) -> PARTNERS IN CRIME (96%) -> #contact (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/works/billy/` (detail, direct), `/works/hoppy-road/` (detail, direct), `/works/vianney/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`jozue-fr`)**: Orchestrate `<article.homepage>` (`art director + photo grapher`, `170.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`jozue-fr`)**: Implement `native` progression up to `11028px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`jozue-fr`)**: art director + photo grapher (0%) -> selected works 18 (8%) -> Section @ 24% (24%) -> Section @ 41% (41%) -> Section @ 61% (61%) -> FEW WORDS (78%) -> PARTNERS IN CRIME (96%) -> #contact (100%).
+- **Navigation Drawer / Menu State (`jozue-fr`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`jozue-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.homepage>` and `<section.js-infos>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`jozue-fr`)**: Scaffold internal routes `/works/billy/` (detail, direct), `/works/hoppy-road/` (detail, direct), `/works/vianney/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `jozue-fr`.

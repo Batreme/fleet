@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: jozue-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 170px`, `line-height: 125.8px`, `font-weight: 700`, `letter-spacing: -5.1px`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 170px`, `line-height: 125.8px`, `font-weight: 700`, `letter-spacing: -5.1px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 2.3rem`, `line-height: 1.22`, `letter-spacing: .03em`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: 1.6rem`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`)
 
 ---
@@ -38,8 +38,8 @@ http_status: 200
 | **Primary Typography Ink** | `#111319` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f2f0` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f73326` | `.button-selected:hover { color: #f73326 }` |
-| **Secondary / Muted Copy** | `#999999` | `.lightbox { color: #999999 }` |
-| **Structural Hairline Border** | `#8c8c8c` | `.button-slide:hover path { stroke: #8c8c8c }` |
+| **Secondary / Muted Copy** | `#2e2f37` | `.project-quote-source { color: #2e2f37 }` |
+| **Structural Hairline Border** | `#dcdcd9` | `.homepage__work.visible .homepa... { border-color: #dcdcd9 }` |
 
 ---
 
@@ -66,13 +66,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<nav.menu> — `jozue-fr`)**:
-   - Landmark `<nav class="menu menu--site">` (`1440x900px`) hosting `Josué Pichot, freelance art director` navigation (`About. · Works. · Contact. · Français.`), DOM attributes (`data-intro="done"`, `data-color="111319"`, `data-color="F73326"`, `data-title="About"`), and stylesheet rule `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`.
+1. **Brand Header & Navigation Bar (<nav.homepage__nav> — `jozue-fr`)**:
+   - Landmark `<nav class="homepage__nav">` (`1440x900px`) hosting `Josué Pichot, freelance art director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-intro="done"`, `data-color="111319"`, `data-depth-scene`, `data-depth="0.3"`), and stylesheet rule `.lazyframe__title { z-index:3;padding:15px 17px;position:absolute;top:0;left:0;right:0 }`.
 2. **Hero Stage & Focal Lead (<article.homepage> — `art director + photo grapher`)**:
    - Landmark `<article class="homepage">` presenting display lead `art director + photo grapher` and copy excerpt *"93310 Le Pré-Saint-Gervais"* over `#ffffff` canvas and `#111319` ink.
 3. **Primary Showcase & Content Grid (<section.js-infos> — `a r t d i r e c t o r + p h o t o `)**:
-   - Landmark `<section class="js-infos homepage__infos">` rendering section `a r t d i r e c t o r + p h o t o g r a p h e r c...` with copy *"English. Français."*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `jozue-logo-full.DpMZCk-F.svg`), and grid rule `.lazyframe__title:after { z-index:-1 }`.
+   - Landmark `<section class="js-infos homepage__infos">` rendering section `a r t d i r e c t o r + p h o t o g r a p h e r c...` with copy *"As a multidisciplinary creative, I do"*, asset references (`jozue-logo-full.DpMZCk-F.svg`, `sitemap-index.xml`, `Base.Db0Vu-aS.css`, `MotionTokens.mJrO5Au9.css`), and grid rule `.lazyframe:hover { cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<section.wrapper> — `selected works 18`)**:
-   - Landmark `<section class="wrapper wrapper--infos">` framing `selected works 18` and `Awards & Archives` (*"a r t d i r e c t o r + p h o t o g r a p h e r"*) with `#f3f2f0` surface cards, `#f73326` accents, and `.lazyframe:hover { cursor:pointer }`.
+   - Landmark `<section class="wrapper wrapper--infos">` framing `selected works 18` and `Awards & Archives` (*"Graphic design Copywriting Photography Filmmaking Art Direction P"*) with `#f3f2f0` surface cards, `#f73326` accents, and `.lazyframe iframe { z-index:5;width:100%;height:100%;position:absolute;top:0;bottom:0;left:0... }`.
 5. **Colophon & Global Directory Footer (<footer.transi> — `https://jozue.fr`)**:
-   - Landmark `<footer class="transi">` anchoring `Josué Pichot, freelance art dire` footer links (`About. · Works. · Contact. · Français.`), copy *"a r t d i r e c t o r"*, and `#8c8c8c` structural dividers.
+   - Landmark `<footer class="transi">` anchoring `Josué Pichot, freelance art dire` footer links (`Overview · Index · Archive · About · Contact`), copy *"Campaigns Websites Branding Social Media"*, and `#dcdcd9` structural dividers.

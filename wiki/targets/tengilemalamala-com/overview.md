@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: tengilemalamala-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://tengilemalamala.com/"
 final_url: "https://tengilemalamala.com/"
 status: analyzed

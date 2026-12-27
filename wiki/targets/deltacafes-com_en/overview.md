@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: deltacafes-com_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://deltacafes.com/en"
 final_url: "https://deltacafes.com/en"
 status: analyzed

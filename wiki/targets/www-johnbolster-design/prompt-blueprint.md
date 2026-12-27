@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-johnbolster-design"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-johnbolster-design"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4b5cff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#121413`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-johnbolster-design
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **John Bolster · Brand Identity Designer and Art Director, Saratoga Spring...** (`https://www.johnbolster.design/`). Independent brand identity designer and art director in Saratoga Springs, NY. Brand strategy, identity, print and web for businesses, hig...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4b5cff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#121413`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eceae2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#121413` primary typography and `#4b5cff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eceae2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#121413` accents.
   - **Grounded Typographic Hierarchy**: Pairs `BebasProBold` for display copy (`JOHN BOLSTER`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 12px`, padding `16px`) with `cubic-bezier(.7,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -60,9 +60,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#eceae2` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#121413` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffa500` | `#distinkt { background: orange }` (`#ffa500`) |
-| **Interactive Accent / Highlight** | `#4b5cff` | `#menu .menu-sub a:hover { color: #4b5cff }` |
+| **Interactive Accent / Highlight** | `#121413` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#5e6360` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#2234e0` | `var(--line)` in `:root` |
 | **Variable Token (`--hair`)** | `#d3d0c6` | `var(--hair)` in `:root` |
@@ -101,8 +101,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 252px`, `line-height: 216.72px`, `font-weight: 400`); CSS variables `--display: "BebasPro","Bebas Neue","Arial Narrow",Impact,sans-serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 123.84px`, `line-height: 106.502px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--body: "Geist",ui-sans-serif,system-ui,sans-serif`; rule `p` (`font-size: clamp(15px,1.15vw,18px)`, `line-height: 1.5`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--mono: "Geist Mono",ui-monospace,Menlo,monospace`; rule `.mono` (`font-size: 12px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--body: "Geist",ui-sans-serif,system-ui,sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.55`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--mono: "Geist Mono",ui-monospace,Menlo,monospace`; rule `).mono` (`font-size: 11px`, `letter-spacing: .14em`, `font-weight: 400`).
 
 ---
 
@@ -137,7 +137,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.st> (w=1392px)                                | │
 │ | H1: JOHN BOLSTER                                                   | │
-│ | Substrate: #eceae2 | Ink: #121413 | Accent: #4b5cff                | │
+│ | Substrate: #eceae2 | Ink: #000000 | Accent: #121413                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.st:nth(2)>) max-w: 1392px                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,13 +172,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.bar> — `www-johnbolster-design`)**:
-   - Landmark `<header class="bar">` (`1440x64px`) hosting `John Bolster · Brand Identity Design` navigation (`01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`), DOM attributes (`data-sdkn="@vercel/analytics"`, `data-sdkv="2.0.1"`, `data-go="hero"`, `data-go="about"`), and stylesheet rule `html { background:var(--bg) }`.
+   - Landmark `<header class="bar">` (`1440x64px`) hosting `John Bolster · Brand Identity Design` navigation (`01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`), DOM attributes (`data-go="hero"`, `data-go="about"`, `data-go="journey"`, `data-go="services"`), and stylesheet rule `html { background:var(--bg) }`.
 2. **Hero Stage & Focal Lead (<section.st> — `JOHN BOLSTER`)**:
-   - Landmark `<section class="st">` presenting display lead `JOHN BOLSTER` and copy excerpt *"Thoughtful brand identity and design for brands and everything th"* over `#eceae2` canvas and `#121413` ink.
+   - Landmark `<section class="st">` presenting display lead `JOHN BOLSTER` and copy excerpt *"Thoughtful brand identity and design for brands and everything th"* over `#eceae2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.st:nth(2)> — `J o h n B o l s t e r`)**:
-   - Landmark `<section class="st">` rendering section `J o h n B o l s t e r` with copy *"Designer · Since 2002"*, asset references (`favicon-32.png`, `icon-512.png`, `apple-touch-icon.png`, `bebas-neue-pro-semiexp-bold.woff2`), and grid rule `body::-webkit-scrollbar { display:none;width:0;height:0 }`.
+   - Landmark `<section class="st">` rendering section `J o h n B o l s t e r` with copy *"Designer · Since 2002"*, asset references (`icon-512.png`, `bebas-neue-pro-semiexp-bold.woff2`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `img { max-width:100%;display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.st:nth(3)> — `L e t ' s m a k e s o m e t h i n `)**:
-   - Landmark `<section class="st">` framing `L e t ' s m a k e s o m e t h i n g` and `I n d e p e n d e n t B r a n d D e s i g n e r` (*"I n d e p e n d e n t B r a n d D e s i g n e r"*) with `#ffa500` surface cards, `#4b5cff` accents, and `img { max-width:100%;display:block }`.
+   - Landmark `<section class="st">` framing `L e t ' s m a k e s o m e t h i n g` and `I n d e p e n d e n t B r a n d D e s i g n e r` (*"I n d e p e n d e n t B r a n d D e s i g n e r"*) with `#ffa500` surface cards, `#121413` accents, and `.bb { font-family:"BebasProBold",var(--display) }`.
 5. **Colophon & Global Directory Footer (<footer.burger> — `https://www.johnbolster.design/`)**:
    - Landmark `<footer class="burger">` anchoring `John Bolster · Brand Identity De` footer links (`01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`), copy *"I n d e p e n d e n t"*, and `#2234e0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -206,11 +206,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-johnbolster-design` (**John Bolster · Brand Identity Designer and Art Director, Saratoga Spring...** — `https://www.johnbolster.design/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#4b5cff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#eceae2` / `#121413`).
 - **Identity & Domain Context**: Independent brand identity designer and art director in Saratoga Springs, NY. Brand strategy, identity, print and web for businesses, hig...
-- **Primary Substrate**: `#eceae2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#121413`, **Accent / Highlight**: `#4b5cff`.
+- **Primary Substrate**: `#eceae2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#121413`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eceae2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#121413` primary typography and `#4b5cff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eceae2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#121413` accents.
   - **Grounded Typographic Hierarchy**: Pairs `BebasProBold` for display copy (`JOHN BOLSTER`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1392px` container bounds (`gap: 12px`, padding `16px`) with `cubic-bezier(.7,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -240,9 +240,9 @@ Declare and consume these exact custom properties extracted from `www-johnbolste
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#eceae2` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#121413` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffa500` — grounded in `#distinkt { background: orange }` (`#ffa500`)
-- **Interactive Accent / Highlight**: `#4b5cff` — grounded in `#menu .menu-sub a:hover { color: #4b5cff }`
+- **Interactive Accent / Highlight**: `#121413` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#5e6360` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#2234e0` — grounded in `var(--line)` in `:root`
 - **Variable Token (`--hair`)**: `#d3d0c6` — grounded in `var(--hair)` in `:root`
@@ -265,26 +265,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Geist Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 252px`, `line-height: 216.72px`, `font-weight: 400`); CSS variables `--display: "BebasPro","Bebas Neue","Arial Narrow",Impact,sans-serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 123.84px`, `line-height: 106.502px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--body: "Geist",ui-sans-serif,system-ui,sans-serif`; rule `p` (`font-size: clamp(15px,1.15vw,18px)`, `line-height: 1.5`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--mono: "Geist Mono",ui-monospace,Menlo,monospace`; rule `.mono` (`font-size: 12px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--body: "Geist",ui-sans-serif,system-ui,sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.55`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--mono: "Geist Mono",ui-monospace,Menlo,monospace`; rule `).mono` (`font-size: 11px`, `letter-spacing: .14em`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-johnbolster-design` (`John Bolster · Brand Identity Designer and Art Director, Saratoga Spring...`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.bar> — `www-johnbolster-design`)**:
-   - DOM & Selectors: Landmark `<header class="bar">` (`1440x64px`) hosting `John Bolster · Brand Identity Design` navigation (`01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`), DOM attributes (`data-sdkn="@vercel/analytics"`, `data-sdkv="2.0.1"`, `data-go="hero"`, `data-go="about"`), and stylesheet rule `html { background:var(--bg) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.bar> — `www-johnbolster-design`)` (`www-johnbolster-design`) adapts across `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:760px)and (max-height:780px)`, `@media (max-width:400px)` with `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.3,1.6,.4,1)` transitions and links `01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`.
+   - DOM & Selectors: Landmark `<header class="bar">` (`1440x64px`) hosting `John Bolster · Brand Identity Design` navigation (`01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`), DOM attributes (`data-go="hero"`, `data-go="about"`, `data-go="journey"`, `data-go="services"`), and stylesheet rule `html { background:var(--bg) }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bar> — www-johnbolster-design)** (`www-johnbolster-design`) adapts across `@media (max-width:760px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:760px)and (max-height:780px)`, `@media (max-width:400px)` with `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.3,1.6,.4,1)` transitions and links `01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`.
 2. **Hero Stage & Focal Lead (<section.st> — `JOHN BOLSTER`)**:
-   - DOM & Selectors: Landmark `<section class="st">` presenting display lead `JOHN BOLSTER` and copy excerpt *"Thoughtful brand identity and design for brands and everything th"* over `#eceae2` canvas and `#121413` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#eceae2` background with `#121413` headline `JOHN BOLSTER`.
+   - DOM & Selectors: Landmark `<section class="st">` presenting display lead `JOHN BOLSTER` and copy excerpt *"Thoughtful brand identity and design for brands and everything th"* over `#eceae2` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#eceae2` background with `#000000` headline `JOHN BOLSTER`.
 3. **Primary Showcase & Content Grid (<section.st:nth(2)> — `J o h n B o l s t e r`)**:
-   - DOM & Selectors: Landmark `<section class="st">` rendering section `J o h n B o l s t e r` with copy *"Designer · Since 2002"*, asset references (`favicon-32.png`, `icon-512.png`, `apple-touch-icon.png`, `bebas-neue-pro-semiexp-bold.woff2`), and grid rule `body::-webkit-scrollbar { display:none;width:0;height:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.st:nth(2)> — `J o h n B o l s t e r`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="st">` rendering section `J o h n B o l s t e r` with copy *"Designer · Since 2002"*, asset references (`icon-512.png`, `bebas-neue-pro-semiexp-bold.woff2`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `img { max-width:100%;display:block }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.st:nth(2)> — J o h n B o l s t e r)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1392px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.st:nth(3)> — `L e t ' s m a k e s o m e t h i n `)**:
-   - DOM & Selectors: Landmark `<section class="st">` framing `L e t ' s m a k e s o m e t h i n g` and `I n d e p e n d e n t B r a n d D e s i g n e r` (*"I n d e p e n d e n t B r a n d D e s i g n e r"*) with `#ffa500` surface cards, `#4b5cff` accents, and `img { max-width:100%;display:block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.st:nth(3)> — `L e t ' s m a k e s o m e t h i n `)` uses `2px`, `50%`, `999px`, `10px` radii, `#4b5cff` highlights, and assets (favicon-32.png, icon-512.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="st">` framing `L e t ' s m a k e s o m e t h i n g` and `I n d e p e n d e n t B r a n d D e s i g n e r` (*"I n d e p e n d e n t B r a n d D e s i g n e r"*) with `#ffa500` surface cards, `#121413` accents, and `.bb { font-family:"BebasProBold",var(--display) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.st:nth(3)> — L e t ' s m a k e s o m e t h i n )** uses `2px`, `50%`, `999px`, `10px` radii, `#121413` highlights, and assets (icon-512.png, bebas-neue-pro-semiexp-bold.woff2, fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.burger> — `https://www.johnbolster.design/`)**:
    - DOM & Selectors: Landmark `<footer class="burger">` anchoring `John Bolster · Brand Identity De` footer links (`01 About · 02 Journey · 03 What I do · 04 Work · 05 Distinkt`), copy *"I n d e p e n d e n t"*, and `#2234e0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.burger> — `https://www.johnbolster.design/`)` aligns to `1392px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `16px` lateral canvas padding with `12px` grid gap and attributes (data-sdkn="@vercel/analytics", data-sdkv="2.0.1", data-go="hero").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.burger> — https://www.johnbolster.design/)** aligns to `1392px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `16px` lateral canvas padding with `12px` grid gap and attributes (data-go="hero", data-go="about", data-go="journey").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Thoughtful brand identity and design for brands and everything they touch. Identit..."*
@@ -296,10 +296,10 @@ Scaffold `www-johnbolster-design` (`John Bolster · Brand Identity Designer and 
 - **Primary Easing Functions**: `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.3,1.6,.4,1)`
 - **Extracted Stylesheet Rules (`www-johnbolster-design`)**:
 - `html { background:var(--bg) }`
-- `body::-webkit-scrollbar { display:none;width:0;height:0 }`
 - `img { max-width:100%;display:block }`
-- `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`
-- `focus-visible { outline:2px solid var(--line);outline-offset:4px;border-radius:2px }`
+- `.bb { font-family:"BebasProBold",var(--display) }`
+- `.lede { font-size:clamp(15px,1.15vw,18px);line-height:1.6;max-width:34ch;color:v... }`
+- `.mark span { font-weight:400 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.burger i:after`**: `transition: transform .5s cubic-bezier(.7,0,.2,1)` extracted from `www-johnbolster-design` stylesheet.
 - **Selector `#menu`**: `transition: clip-path .9s cubic-bezier(.7,0,.2,1)` extracted from `www-johnbolster-design` stylesheet.
@@ -307,10 +307,12 @@ Scaffold `www-johnbolster-design` (`John Bolster · Brand Identity Designer and 
 - **Extracted Easing Curve (`cubic-bezier(.7,0,.2,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.st:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `24580px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: JOHN BOLSTER (0%) -> Section @ 4% (4%) -> Section @ 14% (14%) -> Section @ 22% (22%) -> Section @ 39% (39%) -> Section @ 47% (47%) -> Section @ 57% (57%) -> Section @ 61% (61%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`MENU`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/services` (listing, direct), `/faq` (other, direct), `/saratoga-springs-brand-designer` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-johnbolster-design`)**: Orchestrate `<section.st>` (`JOHN BOLSTER`, `252.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.7,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-johnbolster-design`)**: Implement `native` progression up to `24580px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-johnbolster-design`)**: JOHN BOLSTER (0%) -> Section @ 4% (4%) -> Section @ 14% (14%) -> Section @ 22% (22%) -> Section @ 39% (39%) -> Section @ 47% (47%) -> Section @ 57% (57%) -> Section @ 61% (61%).
+- **Navigation Drawer / Menu State (`www-johnbolster-design`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-johnbolster-design`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.st>` and `<section.st:nth(2)>` with `cubic-bezier(.7,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-johnbolster-design`)**: Scaffold internal routes `/services` (listing, direct), `/faq` (other, direct), `/saratoga-springs-brand-designer` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-johnbolster-design`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ringpopcandy-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ringpopcandy-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#141723` ink, `#ff8300` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#000000` ink, `#ff2b0f` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: ringpopcandy-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Ring Pop® — Candy for Every Celebration** (`https://ringpopcandy.com/`). Ring Pop turns any occasion into a celebration: birthdays, weddings, game days, wins. Shop the collections and find Ring Pop at a store n...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#141723` ink, `#ff8300` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#000000` ink, `#ff2b0f` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#141723` primary typography and `#ff8300` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2b0f` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Ringold` for display copy (`RING POP`) with `Greed Standard`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .75rem`, padding `.75rem`) with `cubic-bezier(.5,0,0,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .75rem`, padding `.75rem`) with `cubic-bezier(.5,0,0,1)` easing and GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=11277px` / doc `12337px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.75rem` lateral canvas padding with `.75rem` grid gap.
-- **Border Radius Scale**: `var(--header-border-radius-desktop)`, `.8125rem`, `var(--header-border-radius-sticky-mobile)`, `var(--header-border-radius-sticky-desktop)`.
+- **Border Radius Scale**: `20px`, `0.812rem`, `0.875rem`, `0.625rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .75rem`).
@@ -60,16 +60,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fff7e9` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#141723` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fffaf6` | `var(--header-bg-color-sticky)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff8300` | `var(--oke-filter-searchHighlightColor)` in `:root` |
-| **Secondary / Muted Copy** | `#ff8300` | `var(--oke-text-secondaryColor)` in `:root` |
-| **Structural Hairline Border** | `#fcfcfc` | `var(--section-primary-button-border)` in `:root` |
+| **Interactive Accent / Highlight** | `#ff2b0f` | `var(--color-accent-3)` in `:root` |
+| **Secondary / Muted Copy** | `#38292b` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#2b6ffc` | `var(--section-tertiary-button-border)` in `:root` |
+| **Variable Token (`--brand-color`)** | `#141723` | `var(--brand-color)` in `:root` |
 | **Variable Token (`--color-accent`)** | `#b98c40` | `var(--color-accent)` in `:root` |
 | **Variable Token (`--color-accent-hover`)** | `#936f33` | `var(--color-accent-hover)` in `:root` |
 | **Variable Token (`--color-accent-2`)** | `#ff91b7` | `var(--color-accent-2)` in `:root` |
 | **Variable Token (`--color-accent-2-darker`)** | `#ff5e96` | `var(--color-accent-2-darker)` in `:root` |
-| **Variable Token (`--color-accent-3`)** | `#ff2b0f` | `var(--color-accent-3)` in `:root` |
 | **Variable Token (`--color-accent-3-darker`)** | `#db1a00` | `var(--color-accent-3-darker)` in `:root` |
 | **Variable Token (`--color-accent-4`)** | `#3e52ce` | `var(--color-accent-4)` in `:root` |
 | **Variable Token (`--color-accent-4-darker`)** | `#2c3ead` | `var(--color-accent-4-darker)` in `:root` |
@@ -106,9 +106,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 250px`, `line-height: 213px`, `font-weight: 400`, `letter-spacing: -5px`); CSS variables `--font-heading-h1: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h1-weight: 400`, `--h1-font-case: uppercase`; rule `,h1` (`font-size: var(--font-heading-h1-size-mo...`, `line-height: var(--font-heading-h1...`, `letter-spacing: var(--font-heading-h1...`, `font-weight: var(--font-he...`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 250px`, `line-height: 205px`, `font-weight: 500`, `letter-spacing: -5px`); CSS variables `--font-heading-h2: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h2-weight: 400`, `--h2-font-case: uppercase`; rule `,h2` (`font-size: var(--font-heading-h2-size-mo...`, `line-height: var(--font-heading-h2...`, `letter-spacing: var(--font-heading-h2...`, `font-weight: var(--font-he...`).
-- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 26px`, `font-weight: 400`); CSS variables `--font-body: 'Greed Standard', Helvetica, Arial, sans-serif`, `--font-body-size-xsmall: 14px`, `--font-body-size-small: 18px`; rule `p` (`font-size: inherit`, `line-height: inherit`, `letter-spacing: inherit`, `font-weight: inherit`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 250px`, `line-height: 213px`, `font-weight: 400`, `letter-spacing: -5px`); CSS variables `--font-heading-h1: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h1-weight: 400`, `--h1-font-case: uppercase`; rule `h1` (`font-size: var(--font-heading-h1-size-mo...`, `line-height: var(--font-heading-h1...`, `letter-spacing: var(--font-heading-h1...`, `font-weight: var(--font-he...`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 250px`, `line-height: 205px`, `font-weight: 500`, `letter-spacing: -5px`); CSS variables `--font-heading-h2: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h2-weight: 400`, `--h2-font-case: uppercase`; rule `h2` (`font-size: var(--font-heading-h2-size-mo...`, `line-height: var(--font-heading-h2...`, `letter-spacing: var(--font-heading-h2...`, `font-weight: var(--font-he...`).
+- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 26px`, `font-weight: 400`); CSS variables `--font-body: 'Greed Standard', Helvetica, Arial, sans-serif`, `--font-body-size-xsmall: 14px`, `--font-body-size-small: 18px`; rule `)p` (`font-size: var(--font-body-size-regular)`, `line-height: var(--paragraph-line-...`, `letter-spacing: var(--paragraph-lette...`, `font-weight: var(--paragra...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 19px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--font-heading-small-title: 'Greed Standard', Helvetica, Arial, sans-serif`, `--font-heading-small-title-weight: 900`, `--small_title-font-case: uppercase`; rule `.label` (`font-size: 1.5rem`, `line-height: 1.083em`, `letter-spacing: -.0225rem`, `font-weight: 600`).
 
 ---
@@ -120,10 +120,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `header.header .header__inner`**: `transition: .4s all cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
-- **Selector `header.header .header__right-cta-...`**: `transition: all .4s cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
+- **Selector `header.header .header__right-cta-dropdown`**: `transition: all .4s cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
 - **Selector `header.header .header__wrapper`**: `transition: .4s all cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.5,0,0,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.mfr-core__banner-with-box>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `12337px`, deepest scrollY reached `11277px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -144,14 +144,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.mfr-core__hero-section> (w=1440px)            | │
 │ | H1: RING POP                                                       | │
-│ | Substrate: #fff7e9 | Ink: #141723 | Accent: #ff8300                | │
+│ | Substrate: #fff7e9 | Ink: #000000 | Accent: #ff2b0f                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.mfr-core__banner-) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Ring Pop                     |  | A little Bling to Celebrate  | | │
+│ | | A little Bling to Celebrate  |  | The Sweetest Way To Say Yes! | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.mfr-core__scrolli) — The Sweetest Way To S | │
+│ | DETAIL MODULE (<section.mfr-core__scrolli) — A ring for every thin | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer>     ) | https://ringpopcandy.com/            │
 └────────────────────────────────────────────────────────────────────────┘
@@ -168,10 +168,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 │ | H1: RING POP                                                       | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.mfr-core__ban) — 1-Col Stack              | │
-│ | [ Item 1: Ring Pop                                               ] | │
-│ | [ Item 2: A little Bling to Celebrate Your Thing                 ] | │
+│ | [ Item 1: A little Bling to Celebrate Your Thing                 ] | │
+│ | [ Item 2: The Sweetest Way To Say Yes!                           ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.mfr-core__scrol) — 1-Col (The Sweetest Way T) │
+│ | DETAIL STACK (<section.mfr-core__scrol) — 1-Col (A ring for every t) │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -179,15 +179,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `ringpopcandy-com`)**:
-   - Landmark `<header class="header is-inview">` (`1440x142px`) hosting `Ring Pop® — Candy for Every Celebrat` navigation (`Products · Explore · About`), DOM attributes (`data-toggler=".is-fixed"`, `data-id="CGMRQMBC77UCKR5263C0"`, `data-ot-ignore`, `data-source-attribution="shopify.exit_intersti..."`), and stylesheet rule `header.header { position:fixed;top:0;left:0;width:100%;z-index:100 }`.
+   - Landmark `<header class="header is-inview">` (`1440x142px`) hosting `Ring Pop® — Candy for Every Celebrat` navigation (`Products · Explore · About`), DOM attributes (`data-toggler=".is-fixed"`, `data-acsb`, `data-src="//ringpopcandy.com/cd..."`, `data-srcset="//ringpopcandy.com/cd..."`), and stylesheet rule `header.header { position:fixed;top:0;left:0;width:100%;z-index:100 }`.
 2. **Hero Stage & Focal Lead (<section.mfr-core__hero-section> — `RING POP`)**:
-   - Landmark `<section class="mfr-core__hero-section rendered">` presenting display lead `RING POP` and copy excerpt *"Explore Collections"* over `#fff7e9` canvas and `#141723` ink.
-3. **Primary Showcase & Content Grid (<section.mfr-core__banner-with-box> — `Ring Pop`)**:
-   - Landmark `<section class="mfr-core__banner-with-box grid-gutter-mobile">` rendering section `Ring Pop` with copy *"Made for every moment"*, asset references (`identify_f7846436.js`, `main.MTUyMzg1YjAxOQ.js`, `main.140d4362.js`, `events.js`), and grid rule `o.has-sticky-logo .header-logo__d... { display:none }`.
-4. **Interactive Detail & Feature Matrix (<section.mfr-core__scrolling-bar> — `A little Bling to Celebrate Your T`)**:
-   - Landmark `<section class="mfr-core__scrolling-bar">` framing `A little Bling to Celebrate Your Thing` and `The Sweetest Way To Say Yes!` (*"Ring Pop x Mindy Weiss"*) with `#fffaf6` surface cards, `#ff8300` accents, and `go.has-sticky-logo .header-logo__... { display:block }`.
+   - Landmark `<section class="mfr-core__hero-section rendered">` presenting display lead `RING POP` and copy excerpt *"Explore Collections"* over `#fff7e9` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.mfr-core__banner-with-box> — `A little Bling to Celebrate Your T`)**:
+   - Landmark `<section class="mfr-core__banner-with-box grid-gutter-mobile">` rendering section `A little Bling to Celebrate Your Thing` with copy *"Made for every moment"*, asset references (`cdn.shopify.com`, `Ringold-Soft--fixed-verrtical-met...`, `GreedStandard-TRIAL-300.otf`, `GreedStandard-TRIAL-400.otf`), and grid rule `header.header .header__left-inner { display:flex;justify-content:flex-start;align-items:center }`.
+4. **Interactive Detail & Feature Matrix (<section.mfr-core__scrolling-bar> — `The Sweetest Way To Say Yes!`)**:
+   - Landmark `<section class="mfr-core__scrolling-bar">` framing `The Sweetest Way To Say Yes!` and `A ring for every thing.` (*"Ring Pop x Mindy Weiss"*) with `#fffaf6` surface cards, `#ff2b0f` accents, and `header.header .header__center svg { width:100%;height:100% }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ringpopcandy.com/`)**:
-   - Landmark `<footer class="footer">` anchoring `Ring Pop® — Candy for Every Cele` footer links (`Products · Explore · About`), copy *"Perfect for engagements, bridal showers, bachelorettes & wed"*, and `#fcfcfc` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Ring Pop® — Candy for Every Cele` footer links (`Products · Explore · About`), copy *"Perfect for engagements, bridal showers, bachelorettes & wed"*, and `#2b6ffc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `A LITTLE BLING TO CELEBRATE YOUR THING` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `7%`): Active landmark `THE SWEETEST WAY TO SAY YES!` · sticky/fixed elements: `1`
@@ -213,13 +213,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `ringpopcandy-com` (**Ring Pop® — Candy for Every Celebration** — `https://ringpopcandy.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#141723` ink, `#ff8300` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fff7e9` canvas, `#000000` ink, `#ff2b0f` accent).
 - **Identity & Domain Context**: Ring Pop turns any occasion into a celebration: birthdays, weddings, game days, wins. Shop the collections and find Ring Pop at a store n...
-- **Primary Substrate**: `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#141723`, **Accent / Highlight**: `#ff8300`.
+- **Primary Substrate**: `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff2b0f`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#141723` primary typography and `#ff8300` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff7e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2b0f` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Ringold` for display copy (`RING POP`) with `Greed Standard`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .75rem`, padding `.75rem`) with `cubic-bezier(.5,0,0,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .75rem`, padding `.75rem`) with `cubic-bezier(.5,0,0,1)` easing and GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `ringpopcandy-com` in your global stylesheet:
@@ -247,16 +247,16 @@ Declare and consume these exact custom properties extracted from `ringpopcandy-c
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fff7e9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#141723` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fffaf6` — grounded in `var(--header-bg-color-sticky)` in `:root`
-- **Interactive Accent / Highlight**: `#ff8300` — grounded in `var(--oke-filter-searchHighlightColor)` in `:root`
-- **Secondary / Muted Copy**: `#ff8300` — grounded in `var(--oke-text-secondaryColor)` in `:root`
-- **Structural Hairline Border**: `#fcfcfc` — grounded in `var(--section-primary-button-border)` in `:root`
+- **Interactive Accent / Highlight**: `#ff2b0f` — grounded in `var(--color-accent-3)` in `:root`
+- **Secondary / Muted Copy**: `#38292b` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#2b6ffc` — grounded in `var(--section-tertiary-button-border)` in `:root`
+- **Variable Token (`--brand-color`)**: `#141723` — grounded in `var(--brand-color)` in `:root`
 - **Variable Token (`--color-accent`)**: `#b98c40` — grounded in `var(--color-accent)` in `:root`
 - **Variable Token (`--color-accent-hover`)**: `#936f33` — grounded in `var(--color-accent-hover)` in `:root`
 - **Variable Token (`--color-accent-2`)**: `#ff91b7` — grounded in `var(--color-accent-2)` in `:root`
 - **Variable Token (`--color-accent-2-darker`)**: `#ff5e96` — grounded in `var(--color-accent-2-darker)` in `:root`
-- **Variable Token (`--color-accent-3`)**: `#ff2b0f` — grounded in `var(--color-accent-3)` in `:root`
 - **Variable Token (`--color-accent-3-darker`)**: `#db1a00` — grounded in `var(--color-accent-3-darker)` in `:root`
 - **Variable Token (`--color-accent-4`)**: `#3e52ce` — grounded in `var(--color-accent-4)` in `:root`
 - **Variable Token (`--color-accent-4-darker`)**: `#2c3ead` — grounded in `var(--color-accent-4-darker)` in `:root`
@@ -271,34 +271,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .75rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.75rem` horizontal padding
 - **Media Queries**: `@media print,screen and (min-width:64em)`, `@media print,screen and (max-width:63.99875em)`, `@media print,screen and (max-width:63.99875em)and (min-width:64em)`, `@media screen and (pointer:fine)`
-- **Corner Radii**: `var(--header-border-radius-desktop)`, `.8125rem`, `var(--header-border-radius-sticky-mobile)`, `var(--header-border-radius-sticky-desktop)`
+- **Corner Radii**: `20px`, `0.812rem`, `0.875rem`, `0.625rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Ringold`
 - **Body Font Stack**: `Greed Standard`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 250px`, `line-height: 213px`, `font-weight: 400`, `letter-spacing: -5px`); CSS variables `--font-heading-h1: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h1-weight: 400`, `--h1-font-case: uppercase`; rule `,h1` (`font-size: var(--font-heading-h1-size-mo...`, `line-height: var(--font-heading-h1...`, `letter-spacing: var(--font-heading-h1...`, `font-weight: var(--font-he...`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 250px`, `line-height: 205px`, `font-weight: 500`, `letter-spacing: -5px`); CSS variables `--font-heading-h2: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h2-weight: 400`, `--h2-font-case: uppercase`; rule `,h2` (`font-size: var(--font-heading-h2-size-mo...`, `line-height: var(--font-heading-h2...`, `letter-spacing: var(--font-heading-h2...`, `font-weight: var(--font-he...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 26px`, `font-weight: 400`); CSS variables `--font-body: 'Greed Standard', Helvetica, Arial, sans-serif`, `--font-body-size-xsmall: 14px`, `--font-body-size-small: 18px`; rule `p` (`font-size: inherit`, `line-height: inherit`, `letter-spacing: inherit`, `font-weight: inherit`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 250px`, `line-height: 213px`, `font-weight: 400`, `letter-spacing: -5px`); CSS variables `--font-heading-h1: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h1-weight: 400`, `--h1-font-case: uppercase`; rule `h1` (`font-size: var(--font-heading-h1-size-mo...`, `line-height: var(--font-heading-h1...`, `letter-spacing: var(--font-heading-h1...`, `font-weight: var(--font-he...`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 250px`, `line-height: 205px`, `font-weight: 500`, `letter-spacing: -5px`); CSS variables `--font-heading-h2: 'Ringold', Helvetica, Arial, sans-serif`, `--font-heading-h2-weight: 400`, `--h2-font-case: uppercase`; rule `h2` (`font-size: var(--font-heading-h2-size-mo...`, `line-height: var(--font-heading-h2...`, `letter-spacing: var(--font-heading-h2...`, `font-weight: var(--font-he...`)
+- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 26px`, `font-weight: 400`); CSS variables `--font-body: 'Greed Standard', Helvetica, Arial, sans-serif`, `--font-body-size-xsmall: 14px`, `--font-body-size-small: 18px`; rule `)p` (`font-size: var(--font-body-size-regular)`, `line-height: var(--paragraph-line-...`, `letter-spacing: var(--paragraph-lette...`, `font-weight: var(--paragra...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 19px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--font-heading-small-title: 'Greed Standard', Helvetica, Arial, sans-serif`, `--font-heading-small-title-weight: 900`, `--small_title-font-case: uppercase`; rule `.label` (`font-size: 1.5rem`, `line-height: 1.083em`, `letter-spacing: -.0225rem`, `font-weight: 600`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ringpopcandy-com` (`Ring Pop® — Candy for Every Celebration`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `ringpopcandy-com`)**:
-   - DOM & Selectors: Landmark `<header class="header is-inview">` (`1440x142px`) hosting `Ring Pop® — Candy for Every Celebrat` navigation (`Products · Explore · About`), DOM attributes (`data-toggler=".is-fixed"`, `data-id="CGMRQMBC77UCKR5263C0"`, `data-ot-ignore`, `data-source-attribution="shopify.exit_intersti..."`), and stylesheet rule `header.header { position:fixed;top:0;left:0;width:100%;z-index:100 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `ringpopcandy-com`)` (`ringpopcandy-com`) adapts across `@media print,screen and (min-width:64em)`, `@media print,screen and (max-width:63.99875em)`, `@media print,screen and (max-width:63.99875em)and (min-width:64em)`, `@media screen and (pointer:fine)` with `cubic-bezier(.5,0,0,1)`, `cubic-bezier(.65,.49,.21,.98)`, `cubic-bezier(0,.96,.4,.93)` transitions and links `Products · Explore · About`.
+   - DOM & Selectors: Landmark `<header class="header is-inview">` (`1440x142px`) hosting `Ring Pop® — Candy for Every Celebrat` navigation (`Products · Explore · About`), DOM attributes (`data-toggler=".is-fixed"`, `data-acsb`, `data-src="//ringpopcandy.com/cd..."`, `data-srcset="//ringpopcandy.com/cd..."`), and stylesheet rule `header.header { position:fixed;top:0;left:0;width:100%;z-index:100 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — ringpopcandy-com)** (`ringpopcandy-com`) adapts across `@media print,screen and (min-width:64em)`, `@media print,screen and (max-width:63.99875em)`, `@media print,screen and (max-width:63.99875em)and (min-width:64em)`, `@media screen and (pointer:fine)` with `cubic-bezier(.5,0,0,1)`, `cubic-bezier(.65,.49,.21,.98)`, `cubic-bezier(0,.96,.4,.93)` transitions and links `Products · Explore · About`.
 2. **Hero Stage & Focal Lead (<section.mfr-core__hero-section> — `RING POP`)**:
-   - DOM & Selectors: Landmark `<section class="mfr-core__hero-section rendered">` presenting display lead `RING POP` and copy excerpt *"Explore Collections"* over `#fff7e9` canvas and `#141723` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fff7e9` background with `#141723` headline `RING POP`.
-3. **Primary Showcase & Content Grid (<section.mfr-core__banner-with-box> — `Ring Pop`)**:
-   - DOM & Selectors: Landmark `<section class="mfr-core__banner-with-box grid-gutter-mobile">` rendering section `Ring Pop` with copy *"Made for every moment"*, asset references (`identify_f7846436.js`, `main.MTUyMzg1YjAxOQ.js`, `main.140d4362.js`, `events.js`), and grid rule `o.has-sticky-logo .header-logo__d... { display:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.mfr-core__banner-with-box> — `Ring Pop`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .75rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.75rem` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.mfr-core__scrolling-bar> — `A little Bling to Celebrate Your T`)**:
-   - DOM & Selectors: Landmark `<section class="mfr-core__scrolling-bar">` framing `A little Bling to Celebrate Your Thing` and `The Sweetest Way To Say Yes!` (*"Ring Pop x Mindy Weiss"*) with `#fffaf6` surface cards, `#ff8300` accents, and `go.has-sticky-logo .header-logo__... { display:block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.mfr-core__scrolling-bar> — `A little Bling to Celebrate Your T`)` uses `var(--header-border-radius-desktop)`, `.8125rem`, `var(--header-border-radius-sticky-mobile)`, `var(--header-border-radius-sticky-desktop)` radii, `#ff8300` highlights, and assets (identify_f7846436.js, main.MTUyMzg1YjAxOQ.js, main.140d4362.js).
+   - DOM & Selectors: Landmark `<section class="mfr-core__hero-section rendered">` presenting display lead `RING POP` and copy excerpt *"Explore Collections"* over `#fff7e9` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fff7e9` background with `#000000` headline `RING POP`.
+3. **Primary Showcase & Content Grid (<section.mfr-core__banner-with-box> — `A little Bling to Celebrate Your T`)**:
+   - DOM & Selectors: Landmark `<section class="mfr-core__banner-with-box grid-gutter-mobile">` rendering section `A little Bling to Celebrate Your Thing` with copy *"Made for every moment"*, asset references (`cdn.shopify.com`, `Ringold-Soft--fixed-verrtical-met...`, `GreedStandard-TRIAL-300.otf`, `GreedStandard-TRIAL-400.otf`), and grid rule `header.header .header__left-inner { display:flex;justify-content:flex-start;align-items:center }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.mfr-core__banner-with-box> — A little Bling to Celebrate Your T)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .75rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.75rem` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.mfr-core__scrolling-bar> — `The Sweetest Way To Say Yes!`)**:
+   - DOM & Selectors: Landmark `<section class="mfr-core__scrolling-bar">` framing `The Sweetest Way To Say Yes!` and `A ring for every thing.` (*"Ring Pop x Mindy Weiss"*) with `#fffaf6` surface cards, `#ff2b0f` accents, and `header.header .header__center svg { width:100%;height:100% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.mfr-core__scrolling-bar> — The Sweetest Way To Say Yes!)** uses `20px`, `0.812rem`, `0.875rem`, `0.625rem` radii, `#ff2b0f` highlights, and assets (cdn.shopify.com, Ringold-Soft--fixed-verrtical-met..., GreedStandard-TRIAL-300.otf).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ringpopcandy.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Ring Pop® — Candy for Every Cele` footer links (`Products · Explore · About`), copy *"Perfect for engagements, bridal showers, bachelorettes & wed"*, and `#fcfcfc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://ringpopcandy.com/`)` aligns to `1440px` (non-`@media` desktop container stylesheet rule) with `.75rem` lateral canvas padding with `.75rem` grid gap and attributes (data-toggler=".is-fixed", data-id="CGMRQMBC77UCKR5263C0", data-ot-ignore).
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Ring Pop® — Candy for Every Cele` footer links (`Products · Explore · About`), copy *"Perfect for engagements, bridal showers, bachelorettes & wed"*, and `#2b6ffc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://ringpopcandy.com/)** aligns to `1440px` (non-`@media` desktop container stylesheet rule) with `.75rem` lateral canvas padding with `.75rem` grid gap and attributes (data-toggler=".is-fixed", data-acsb, data-src="//ringpopcandy.com/cd...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Explore Collections"*
@@ -310,21 +310,22 @@ Scaffold `ringpopcandy-com` (`Ring Pop® — Candy for Every Celebration`) with 
 - **Primary Easing Functions**: `cubic-bezier(.5,0,0,1)`, `cubic-bezier(.65,.49,.21,.98)`, `cubic-bezier(0,.96,.4,.93)`
 - **Extracted Stylesheet Rules (`ringpopcandy-com`)**:
 - `header.header { position:fixed;top:0;left:0;width:100%;z-index:100 }`
-- `o.has-sticky-logo .header-logo__d... { display:none }`
-- `go.has-sticky-logo .header-logo__... { display:block }`
-- `as-mega-menu-logo .header-logo__d... { display:none }`
-- `has-mega-menu-logo .header-logo__... { display:none }`
+- `header.header .header__left-inner { display:flex;justify-content:flex-start;align-items:center }`
+- `header.header .header__center svg { width:100%;height:100% }`
+- `header.header .header__right-cta... { min-height:2.625rem;padding:.75rem .875rem .75rem 1.1875rem }`
+- `header.header .header__wrapper--s... { padding:var(--header-offset-sticky-mobile) }`
 - **Per-Selector Transition Rules**:
 - **Selector `header.header .header__inner`**: `transition: .4s all cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
-- **Selector `header.header .header__right-cta-...`**: `transition: all .4s cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
+- **Selector `header.header .header__right-cta-dropdown`**: `transition: all .4s cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
 - **Selector `header.header .header__wrapper`**: `transition: .4s all cubic-bezier(.5,0,0,1)` extracted from `ringpopcandy-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.5,0,0,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.mfr-core__banner-with-box>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12337px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: A LITTLE BLING TO CELEBRATE... (0%) -> THE SWEETEST WAY TO SAY YES! (7%) -> PARTY PACK (21%) -> PARTY PACK (45%) -> SEASONAL (60%) -> STAY IN THE LOOP (83%) -> Footer (98%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, boxShadow` with `0.2s cubic-bezier(0.5, 0, 0, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/pages/weddings` (detail, MPA), `/pages/shop` (detail, direct), `/pages/content-hub` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ringpopcandy-com`)**: Orchestrate `<section.mfr-core__hero-section>` (`RING POP`, `250.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5,0,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`ringpopcandy-com`)**: Implement `native` progression up to `12337px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ringpopcandy-com`)**: A LITTLE BLING TO CELEBRATE... (0%) -> THE SWEETEST WAY TO SAY YES! (7%) -> PARTY PACK (21%) -> PARTY PACK (45%) -> SEASONAL (60%) -> STAY IN THE LOOP (83%) -> Footer (98%) -> Footer (100%).
+- **Hover Micro-Interaction (`ringpopcandy-com` · `primary_cta`)**: Animate `transform, boxShadow` with `0.2s cubic-bezier(0.5, 0, 0, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`ringpopcandy-com`)**: Scaffold internal routes `/pages/weddings` (detail, MPA), `/pages/shop` (detail, direct), `/pages/content-hub` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ringpopcandy-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: chanpan-com-ar"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "chanpan-com-ar"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `#17130d` ink, `#f15a24` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `#000000` ink, `#a8360c` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: chanpan-com-ar
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **ChanPan · AI Video Production, Commercials & Creative Studio — Argentina** (`https://chanpan.com.ar`). AI-driven video production, commercials, branded content, branding and 2D/3D animation. A creative studio from Corrientes, Argentina, wor...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `#17130d` ink, `#f15a24` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `#000000` ink, `#a8360c` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#c1bbae` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#17130d` primary typography and `#f15a24` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#c1bbae` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#a8360c` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`ChanPan — AI video production and cr`) with `Inter` and `JetBrains Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `79.2px`) with `cubic-bezier(.7,0,.2,1)` easing.
 
@@ -60,12 +60,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#c1bbae` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#17130d` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#eee9de` | `var(--paper)` in `:root` |
-| **Interactive Accent / Highlight** | `#f15a24` | `var(--brand)` in `:root` |
+| **Interactive Accent / Highlight** | `#a8360c` | `var(--brand-text)` in `:root` |
 | **Secondary / Muted Copy** | `#524b3d` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#a6a094` | `var(--line)` in `:root` (`rgba(23,19,13,.16)`) |
-| **Variable Token (`--brand-text`)** | `#a8360c` | `var(--brand-text)` in `:root` |
+| **Variable Token (`--ink`)** | `#17130d` | `var(--ink)` in `:root` |
+| **Variable Token (`--brand`)** | `#f15a24` | `var(--brand)` in `:root` |
 | **Variable Token (`--black`)** | `#0b0b0b` | `var(--black)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -85,7 +86,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `
 | `--band-bottom` | `0px` | Dimension / Scale Token |
 | `--black` | `#0B0B0B` | Canvas / Surface Token |
 | `--chanpan-com-ar-bg` | `#c1bbae` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--chanpan-com-ar-ink` | `#17130d` | Primary Typography Ink (computed-derived) |
+| `--chanpan-com-ar-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--chanpan-com-ar-surface` | `#eee9de` | Surface Substrate (computed-derived) |
 
 ---
@@ -136,7 +137,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: ChanPan — AI video production and creative studio              | │
-│ | Substrate: #c1bbae | Ink: #17130d | Accent: #f15a24                | │
+│ | Substrate: #c1bbae | Ink: #000000 | Accent: #a8360c                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.drive>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,13 +172,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.hd> — `chanpan-com-ar`)**:
-   - Landmark `<header class="hd">` (`1440x89px`) hosting `ChanPan · AI Video Production, Comme` navigation (`Home · Demo Reel · Services · Work · Contact`), DOM attributes (`data-clip="s1-loop"`, `data-clip="s2-scrub"`, `data-scrub`, `data-clip="s3-scrub"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
+   - Landmark `<header class="hd">` (`1440x89px`) hosting `ChanPan · AI Video Production, Comme` navigation (`Home · Demo Reel · Services · Work · Contact`), DOM attributes (`data-lang="es"`, `data-lang="en"`, `data-lang="pt"`, `data-i18n="ui.talk"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `ChanPan — AI video production and `)**:
-   - Landmark `<section class="hero">` presenting display lead `ChanPan — AI video production and creative studio` and copy excerpt *"We make brands that climb to the very top."* over `#c1bbae` canvas and `#17130d` ink.
+   - Landmark `<section class="hero">` presenting display lead `ChanPan — AI video production and creative studio` and copy excerpt *"We make brands that climb to the very top."* over `#c1bbae` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.drive> — `First, perspective.`)**:
-   - Landmark `<section class="drive">` rendering section `First, perspective.` with copy *"Corrientes, Argentina"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `body.is-loading { overflow:hidden }`.
+   - Landmark `<section class="drive">` rendering section `First, perspective.` with copy *"Corrientes, Argentina"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `body.is-loading { overflow:hidden }`.
 4. **Interactive Detail & Feature Matrix (<section.drive:nth(2)> — `Our terrain.`)**:
-   - Landmark `<section class="drive">` framing `Our terrain.` and `Twenty years climbing.` (*"Production company"*) with `#eee9de` surface cards, `#f15a24` accents, and `button { font:inherit;color:inherit }`.
+   - Landmark `<section class="drive">` framing `Our terrain.` and `Twenty years climbing.` (*"Production company"*) with `#eee9de` surface cards, `#a8360c` accents, and `button { font:inherit;color:inherit }`.
 5. **Colophon & Global Directory Footer (<footer.ft> — `https://chanpan.com.ar`)**:
    - Landmark `<footer class="ft">` anchoring `ChanPan · AI Video Production, C` footer links (`Home · Demo Reel · Services · Work · Contact`), copy *"AI · Film · Design"*, and `#a6a094` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,11 +205,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `chanpan-com-ar` (**ChanPan · AI Video Production, Commercials & Creative Studio — Argentina** — `https://chanpan.com.ar`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `#17130d` ink, `#f15a24` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#c1bbae` canvas, `#000000` ink, `#a8360c` accent).
 - **Identity & Domain Context**: AI-driven video production, commercials, branded content, branding and 2D/3D animation. A creative studio from Corrientes, Argentina, wor...
-- **Primary Substrate**: `#c1bbae` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#17130d`, **Accent / Highlight**: `#f15a24`.
+- **Primary Substrate**: `#c1bbae` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#a8360c`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#c1bbae` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#17130d` primary typography and `#f15a24` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#c1bbae` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#a8360c` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`ChanPan — AI video production and cr`) with `Inter` and `JetBrains Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `79.2px`) with `cubic-bezier(.7,0,.2,1)` easing.
 
@@ -231,19 +232,20 @@ Declare and consume these exact custom properties extracted from `chanpan-com-ar
   --band-bottom: 0px; /* Dimension / Scale Token (chanpan-com-ar) */
   --black: #0B0B0B; /* Canvas / Surface Token (chanpan-com-ar) */
   --chanpan-com-ar-bg: #c1bbae; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (chanpan-com-ar) */
-  --chanpan-com-ar-ink: #17130d; /* Primary Typography Ink (computed-derived) (chanpan-com-ar) */
+  --chanpan-com-ar-ink: #000000; /* Primary Typography Ink (computed-derived) (chanpan-com-ar) */
   --chanpan-com-ar-surface: #eee9de; /* Surface Substrate (computed-derived) (chanpan-com-ar) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#c1bbae` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#17130d` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#eee9de` — grounded in `var(--paper)` in `:root`
-- **Interactive Accent / Highlight**: `#f15a24` — grounded in `var(--brand)` in `:root`
+- **Interactive Accent / Highlight**: `#a8360c` — grounded in `var(--brand-text)` in `:root`
 - **Secondary / Muted Copy**: `#524b3d` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#a6a094` — grounded in `var(--line)` in `:root` (`rgba(23,19,13,.16)`)
-- **Variable Token (`--brand-text`)**: `#a8360c` — grounded in `var(--brand-text)` in `:root`
+- **Variable Token (`--ink`)**: `#17130d` — grounded in `var(--ink)` in `:root`
+- **Variable Token (`--brand`)**: `#f15a24` — grounded in `var(--brand)` in `:root`
 - **Variable Token (`--black`)**: `#0b0b0b` — grounded in `var(--black)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -268,20 +270,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `chanpan-com-ar` (`ChanPan · AI Video Production, Commercials & Creative Studio — Argentina`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hd> — `chanpan-com-ar`)**:
-   - DOM & Selectors: Landmark `<header class="hd">` (`1440x89px`) hosting `ChanPan · AI Video Production, Comme` navigation (`Home · Demo Reel · Services · Work · Contact`), DOM attributes (`data-clip="s1-loop"`, `data-clip="s2-scrub"`, `data-scrub`, `data-clip="s3-scrub"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hd> — `chanpan-com-ar`)` (`chanpan-com-ar`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:860px)` with `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `Home · Demo Reel · Services · Work · Contact`.
+   - DOM & Selectors: Landmark `<header class="hd">` (`1440x89px`) hosting `ChanPan · AI Video Production, Comme` navigation (`Home · Demo Reel · Services · Work · Contact`), DOM attributes (`data-lang="es"`, `data-lang="en"`, `data-lang="pt"`, `data-i18n="ui.talk"`), and stylesheet rule `html { -webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hd> — chanpan-com-ar)** (`chanpan-com-ar`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:860px)` with `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.2,.8,.2,1)` transitions and links `Home · Demo Reel · Services · Work · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero> — `ChanPan — AI video production and `)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `ChanPan — AI video production and creative studio` and copy excerpt *"We make brands that climb to the very top."* over `#c1bbae` canvas and `#17130d` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#c1bbae` background with `#17130d` headline `ChanPan — AI video production and creative studio`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `ChanPan — AI video production and creative studio` and copy excerpt *"We make brands that climb to the very top."* over `#c1bbae` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#c1bbae` background with `#000000` headline `ChanPan — AI video production and creative studio`.
 3. **Primary Showcase & Content Grid (<section.drive> — `First, perspective.`)**:
-   - DOM & Selectors: Landmark `<section class="drive">` rendering section `First, perspective.` with copy *"Corrientes, Argentina"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `body.is-loading { overflow:hidden }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.drive> — `First, perspective.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `79.2px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="drive">` rendering section `First, perspective.` with copy *"Corrientes, Argentina"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `body.is-loading { overflow:hidden }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.drive> — First, perspective.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `79.2px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.drive:nth(2)> — `Our terrain.`)**:
-   - DOM & Selectors: Landmark `<section class="drive">` framing `Our terrain.` and `Twenty years climbing.` (*"Production company"*) with `#eee9de` surface cards, `#f15a24` accents, and `button { font:inherit;color:inherit }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.drive:nth(2)> — `Our terrain.`)` uses `999px`, `50%`, `12px`, `14px` radii, `#f15a24` highlights, and assets (favicon.svg, favicon-32.png, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="drive">` framing `Our terrain.` and `Twenty years climbing.` (*"Production company"*) with `#eee9de` surface cards, `#a8360c` accents, and `button { font:inherit;color:inherit }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.drive:nth(2)> — Our terrain.)** uses `999px`, `50%`, `12px`, `14px` radii, `#a8360c` highlights, and assets (site.webmanifest, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.ft> — `https://chanpan.com.ar`)**:
    - DOM & Selectors: Landmark `<footer class="ft">` anchoring `ChanPan · AI Video Production, C` footer links (`Home · Demo Reel · Services · Work · Contact`), copy *"AI · Film · Design"*, and `#a6a094` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.ft> — `https://chanpan.com.ar`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `79.2px` lateral canvas padding with `16px` grid gap and attributes (data-clip="s1-loop", data-clip="s2-scrub", data-scrub).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ft> — https://chanpan.com.ar)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `79.2px` lateral canvas padding with `16px` grid gap and attributes (data-lang="es", data-lang="en", data-lang="pt").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We make brands that climb to the very top."*
@@ -304,10 +306,12 @@ Scaffold `chanpan-com-ar` (`ChanPan · AI Video Production, Commercials & Creati
 - **Extracted Easing Curve (`cubic-bezier(.7,0,.2,1)`)**: Governs interactive state transitions across `<header.hd>` and `<section.drive>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.drive>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `25422px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: ChanPan — AI video producti... (0%) -> Section @ 3% (3%) -> First, perspective. (10%) -> Section @ 17% (17%) -> #salto (38%) -> The leap. (42%) -> The leap. (45%) -> What we do, in depth. (59%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`MENU`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/CH/trabajos.html` (detail, direct), `/CH/mundo.html` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`chanpan-com-ar`)**: Orchestrate `<section.hero>` (`ChanPan — AI video production and...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.7,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`chanpan-com-ar`)**: Implement `native` progression up to `25422px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`chanpan-com-ar`)**: ChanPan — AI video producti... (0%) -> Section @ 3% (3%) -> First, perspective. (10%) -> Section @ 17% (17%) -> #salto (38%) -> The leap. (42%) -> The leap. (45%) -> What we do, in depth. (59%).
+- **Navigation Drawer / Menu State (`chanpan-com-ar`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`chanpan-com-ar`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.drive>` with `cubic-bezier(.7,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`chanpan-com-ar`)**: Scaffold internal routes `/CH/trabajos.html` (detail, direct), `/CH/mundo.html` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `chanpan-com-ar`.

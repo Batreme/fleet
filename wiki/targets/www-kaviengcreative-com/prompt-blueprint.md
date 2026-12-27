@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-kaviengcreative-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-kaviengcreative-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas, `#f0efe9` ink, `#62625e` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas, `#ffffff` ink, `#f0efe9` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-kaviengcreative-com
@@ -30,10 +30,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Kavieng Cheng · Art Director and Creative** (`https://www.kaviengcreative.com/`). Kavieng Cheng is a Hong Kong-based art director and creative working across advertising, product, fine art and photography.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas, `#f0efe9` ink, `#62625e` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas, `#ffffff` ink, `#f0efe9` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#050505` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f0efe9` primary typography and `#62625e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#050505` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f0efe9` accents.
   - **Grounded Typographic Hierarchy**: Uses `Heros` across display (`KAVIENG CHENG`) and body copy, paired with `Junicode` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 18px`, padding `24px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
@@ -60,12 +60,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#050505` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#f0efe9` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `html { background: black }` (`#000000`) |
-| **Interactive Accent / Highlight** | `#62625e` | `.filter-projects button span:la... { color: #62625e }` |
-| **Secondary / Muted Copy** | `#0a0a09` | live computed `section` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#060606` | `var(--rule-dark)` in `:root` (`rgba(10, 10, 9, .19)`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#000000` | `body { background: black }` (`#000000`) |
+| **Interactive Accent / Highlight** | `#f0efe9` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#f0efe9` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#323130` | `var(--rule-light)` in `:root` (`rgba(240, 239, 233, .19)`) |
 | **Variable Token (`--page-grey`)** | `#c9c8c3` | `var(--page-grey)` in `:root` |
+| **Variable Token (`--hard-ink`)** | `#0a0a09` | `var(--hard-ink)` in `:root` |
 | **Variable Token (`--graphite`)** | `#8a8a84` | `var(--graphite)` in `:root` |
 | **Variable Token (`--silver`)** | `#aaa9a2` | `var(--silver)` in `:root` |
 
@@ -83,11 +84,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 | `--gutter` | `40px` | Layout / Spatial Grid Token |
 | `--perspective-blur` | `0px` | Elevation / Border Token |
 | `--www-kaviengcreat-bg` | `#050505` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--www-kaviengcreat-ink` | `#f0efe9` | Primary Typography Ink (computed-derived) |
+| `--www-kaviengcreat-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
 | `--www-kaviengcreat-surface` | `#000000` | Surface Substrate (computed-derived) |
-| `--www-kaviengcreat-accent` | `#62625e` | Interactive Accent (computed-derived) |
-| `--www-kaviengcreat-muted` | `#0a0a09` | Secondary Ink (computed-derived) |
-| `--www-kaviengcreat-border` | `#060606` | Structural Border (computed-derived) |
+| `--www-kaviengcreat-accent` | `#f0efe9` | Interactive Accent (computed-derived) |
+| `--www-kaviengcreat-muted` | `#f0efe9` | Secondary Ink (computed-derived) |
+| `--www-kaviengcreat-border` | `#323130` | Structural Border (computed-derived) |
 
 ---
 
@@ -99,7 +100,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 - **Technical / Metadata Stack**: `Junicode`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 18px`, `line-height: 13.68px`, `font-weight: 700`, `letter-spacing: -0.45px`); rule `h1` (`letter-spacing: -.055em`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 700`); rule `h1` (`letter-spacing: -.055em`).
 - **Section Heading (`H2`)**: observed font-size ladder: `18px`, `16px`, `13px`, `12px`, `11px`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`letter-spacing: -.006em`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
@@ -115,8 +116,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 - **Selector `.tile:before`**: `transition: opacity .36s cubic-bezier(.16,1,.3,1)` extracted from `www-kaviengcreative-com` stylesheet.
 - **Selector `.tile img`**: `transition: filter .36s cubic-bezier(.16,1,.3,1)` extracted from `www-kaviengcreative-com` stylesheet.
 - **Selector `.focus-reticle`**: `transition: opacity .18s ease` extracted from `www-kaviengcreative-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.archive-header>` and `<section.view-shell:nth(2)>`.
-- **State & Hover Choreography**: Opacity and transform transitions on `<section.view-shell>` and `<section.view-shell:nth(2)>` interactive targets.
+- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.archive-header>` and `<main.experience:nth(2)>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<main.experience>` and `<main.experience:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -133,18 +134,18 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 │ ====================================================================== │
 │ [ <header.archive-header (1440x66px)  | Archive · About · Awards · P ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.view-shell> (w=1440px)                        | │
+│ | HERO STAGE: <main.experience> (w=1440px)                           | │
 │ | H1: KAVIENG CHENG                                                  | │
-│ | Substrate: #050505 | Ink: #f0efe9 | Accent: #62625e                | │
+│ | Substrate: #050505 | Ink: #ffffff | Accent: #f0efe9                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.view-shell:nth(2)) max-w: 1440px           | │
+│ | SHOWCASE GRID (<main.experience:nth(2)>) max-w: 1440px             | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Kavieng Cheng                |  | The UN-billed Space          | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.view-shell:nth(3)) — The Touch Annual Repo | │
+│ | DETAIL MODULE (<main.experience:nth(3)>) — The Touch Annual Repo   | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.loader__hint) | https://www.kaviengcreative.com/     │
+│ [ FOOTER (<footer.experience> ) | https://www.kaviengcreative.com/     │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -155,30 +156,30 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 │ ====================================================================== │
 │ [ HEADER BAR (<header.archive-header> ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.view-shell>) — 390px Vertical Lead            | │
+│ | HERO STAGE (<main.experience>) — 390px Vertical Lead               | │
 │ | H1: KAVIENG CHENG                                                  | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.view-shell:nt) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<main.experience:nth(2) — 1-Col Stack              | │
 │ | [ Item 1: Kavieng Cheng                                          ] | │
 │ | [ Item 2: The UN-billed Space                                    ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.view-shell:nth() — 1-Col (The Touch Annual R) │
+│ | DETAIL STACK (<main.experience:nth(3)>) — 1-Col (The Touch Annual R) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.loader__hint) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.experience> ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.archive-header> — `www-kaviengcreative-com`)**:
-   - Landmark `<header class="archive-header">` (`1440x66px`) hosting `Kavieng Cheng · Art Director and Cre` navigation (`Archive · About · Awards · Press · Private`), DOM attributes (`data-route="archive"`, `data-route="archive"`, `data-route="about"`, `data-route="awards"`), and stylesheet rule `app { width:100%;height:100%;margin:0;overflow:hidden }`.
-2. **Hero Stage & Focal Lead (<section.view-shell> — `KAVIENG CHENG`)**:
-   - Landmark `<section class="view-shell">` presenting display lead `KAVIENG CHENG` and copy excerpt *"Art director + creative"* over `#050505` canvas and `#f0efe9` ink.
-3. **Primary Showcase & Content Grid (<section.view-shell:nth(2)> — `Kavieng Cheng`)**:
-   - Landmark `<section class="view-shell">` rendering section `Kavieng Cheng` with copy *"The UN-billed Space"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `main-C5DSeFRy.js`), and grid rule `html { background:var(--archive-black) }`.
-4. **Interactive Detail & Feature Matrix (<section.view-shell:nth(3)> — `The UN-billed Space`)**:
-   - Landmark `<section class="view-shell">` framing `The UN-billed Space` and `The Touch Annual Report` (*"The Touch Annual Report"*) with `#000000` surface cards, `#62625e` accents, and `body { background:var(--archive-black);color:var(--paper);font-family:Heros,Ari... }`.
-5. **Colophon & Global Directory Footer (<footer.loader__hint> — `https://www.kaviengcreative.com/`)**:
-   - Landmark `<footer class="loader__hint">` anchoring `Kavieng Cheng · Art Director and` footer links (`Archive · About · Awards · Press · Private`), copy *"The Cigarette Book"*, and `#060606` structural dividers.
+   - Landmark `<header class="archive-header">` (`1440x66px`) hosting `Kavieng Cheng · Art Director and Cre` navigation (`Archive · About · Awards · Press · Private`), DOM attributes (`data-route="archive"`, `data-route="archive"`, `data-route="about"`, `data-route="awards"`), and stylesheet rule `html { background:var(--archive-black) }`.
+2. **Hero Stage & Focal Lead (<main.experience> — `KAVIENG CHENG`)**:
+   - Landmark `<main class="experience">` presenting display lead `KAVIENG CHENG` and copy excerpt *"Art director + creative"* over `#050505` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.experience:nth(2)> — `Kavieng Cheng`)**:
+   - Landmark `<main class="experience">` rendering section `Kavieng Cheng` with copy *"The UN-billed Space"*, asset references (`main-Cm9BXHlC.css`, `safe-video.jpg (Safe Sketch, image 1)`, `cover.jpg (The UN-billed Space, image 1)`, `orbis-video.jpg (The Touch Annual Report, image 1)`), and grid rule `img { max-width:100%;-webkit-user-select:none;user-select:none;-webkit-user-dr... }`.
+4. **Interactive Detail & Feature Matrix (<main.experience:nth(3)> — `The UN-billed Space`)**:
+   - Landmark `<main class="experience">` framing `The UN-billed Space` and `The Touch Annual Report` (*"The Touch Annual Report"*) with `#000000` surface cards, `#f0efe9` accents, and `.no-js { margin:0;padding:24px }`.
+5. **Colophon & Global Directory Footer (<footer.experience> — `https://www.kaviengcreative.com/`)**:
+   - Landmark `<footer class="experience">` anchoring `Kavieng Cheng · Art Director and` footer links (`Archive · About · Awards · Press · Private`), copy *"The Cigarette Book"*, and `#323130` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `KAVIENG CHENG` · sticky/fixed elements: `3`
 - **Step 02** (`y=0px`, `8%`): Active landmark `KAVIENG CHENG` · sticky/fixed elements: `3`
@@ -199,11 +200,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-kaviengcreative-com` (**Kavieng Cheng · Art Director and Creative** — `https://www.kaviengcreative.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas, `#f0efe9` ink, `#62625e` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#050505` canvas, `#ffffff` ink, `#f0efe9` accent).
 - **Identity & Domain Context**: Kavieng Cheng is a Hong Kong-based art director and creative working across advertising, product, fine art and photography.
-- **Primary Substrate**: `#050505` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f0efe9`, **Accent / Highlight**: `#62625e`.
+- **Primary Substrate**: `#050505` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#f0efe9`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#050505` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f0efe9` primary typography and `#62625e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#050505` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f0efe9` accents.
   - **Grounded Typographic Hierarchy**: Uses `Heros` across display (`KAVIENG CHENG`) and body copy, paired with `Junicode` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 18px`, padding `24px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
@@ -223,22 +224,23 @@ Declare and consume these exact custom properties extracted from `www-kaviengcre
   --gutter: 40px; /* Layout / Spatial Grid Token (www-kaviengcreative-com) */
   --perspective-blur: 0px; /* Elevation / Border Token (www-kaviengcreative-com) */
   --www-kaviengcreat-bg: #050505; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (www-kaviengcreative-com) */
-  --www-kaviengcreat-ink: #f0efe9; /* Primary Typography Ink (computed-derived) (www-kaviengcreative-com) */
+  --www-kaviengcreat-ink: #ffffff; /* Primary Typography Ink (computed-derived) (www-kaviengcreative-com) */
   --www-kaviengcreat-surface: #000000; /* Surface Substrate (computed-derived) (www-kaviengcreative-com) */
-  --www-kaviengcreat-accent: #62625e; /* Interactive Accent (computed-derived) (www-kaviengcreative-com) */
-  --www-kaviengcreat-muted: #0a0a09; /* Secondary Ink (computed-derived) (www-kaviengcreative-com) */
-  --www-kaviengcreat-border: #060606; /* Structural Border (computed-derived) (www-kaviengcreative-com) */
+  --www-kaviengcreat-accent: #f0efe9; /* Interactive Accent (computed-derived) (www-kaviengcreative-com) */
+  --www-kaviengcreat-muted: #f0efe9; /* Secondary Ink (computed-derived) (www-kaviengcreative-com) */
+  --www-kaviengcreat-border: #323130; /* Structural Border (computed-derived) (www-kaviengcreative-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#050505` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#f0efe9` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `html { background: black }` (`#000000`)
-- **Interactive Accent / Highlight**: `#62625e` — grounded in `.filter-projects button span:la... { color: #62625e }`
-- **Secondary / Muted Copy**: `#0a0a09` — grounded in live computed `section` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#060606` — grounded in `var(--rule-dark)` in `:root` (`rgba(10, 10, 9, .19)`)
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#000000` — grounded in `body { background: black }` (`#000000`)
+- **Interactive Accent / Highlight**: `#f0efe9` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#f0efe9` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#323130` — grounded in `var(--rule-light)` in `:root` (`rgba(240, 239, 233, .19)`)
 - **Variable Token (`--page-grey`)**: `#c9c8c3` — grounded in `var(--page-grey)` in `:root`
+- **Variable Token (`--hard-ink`)**: `#0a0a09` — grounded in `var(--hard-ink)` in `:root`
 - **Variable Token (`--graphite`)**: `#8a8a84` — grounded in `var(--graphite)` in `:root`
 - **Variable Token (`--silver`)**: `#aaa9a2` — grounded in `var(--silver)` in `:root`
 
@@ -256,7 +258,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Heros`
 - **Body Font Stack**: `Heros`
 - **Monospace / Technical Font Stack**: `Junicode`
-- **H1 Display Rule**: live computed `h1` (`font-size: 18px`, `line-height: 13.68px`, `font-weight: 700`, `letter-spacing: -0.45px`); rule `h1` (`letter-spacing: -.055em`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 700`); rule `h1` (`letter-spacing: -.055em`)
 - **H2 Section Rule**: observed font-size ladder: `18px`, `16px`, `13px`, `12px`, `11px`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`letter-spacing: -.006em`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
@@ -264,20 +266,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-kaviengcreative-com` (`Kavieng Cheng · Art Director and Creative`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.archive-header> — `www-kaviengcreative-com`)**:
-   - DOM & Selectors: Landmark `<header class="archive-header">` (`1440x66px`) hosting `Kavieng Cheng · Art Director and Cre` navigation (`Archive · About · Awards · Press · Private`), DOM attributes (`data-route="archive"`, `data-route="archive"`, `data-route="about"`, `data-route="awards"`), and stylesheet rule `app { width:100%;height:100%;margin:0;overflow:hidden }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.archive-header> — `www-kaviengcreative-com`)` (`www-kaviengcreative-com`) adapts across `@media (max-width:700px)`, `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:380px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1,.4,1)` transitions and links `Archive · About · Awards · Press · Private`.
-2. **Hero Stage & Focal Lead (<section.view-shell> — `KAVIENG CHENG`)**:
-   - DOM & Selectors: Landmark `<section class="view-shell">` presenting display lead `KAVIENG CHENG` and copy excerpt *"Art director + creative"* over `#050505` canvas and `#f0efe9` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#050505` background with `#f0efe9` headline `KAVIENG CHENG`.
-3. **Primary Showcase & Content Grid (<section.view-shell:nth(2)> — `Kavieng Cheng`)**:
-   - DOM & Selectors: Landmark `<section class="view-shell">` rendering section `Kavieng Cheng` with copy *"The UN-billed Space"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `main-C5DSeFRy.js`), and grid rule `html { background:var(--archive-black) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.view-shell:nth(2)> — `Kavieng Cheng`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.view-shell:nth(3)> — `The UN-billed Space`)**:
-   - DOM & Selectors: Landmark `<section class="view-shell">` framing `The UN-billed Space` and `The Touch Annual Report` (*"The Touch Annual Report"*) with `#000000` surface cards, `#62625e` accents, and `body { background:var(--archive-black);color:var(--paper);font-family:Heros,Ari... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.view-shell:nth(3)> — `The UN-billed Space`)` uses `8px`, `50%`, `5px`, `6px` radii, `#62625e` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
-5. **Colophon & Global Directory Footer (<footer.loader__hint> — `https://www.kaviengcreative.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="loader__hint">` anchoring `Kavieng Cheng · Art Director and` footer links (`Archive · About · Awards · Press · Private`), copy *"The Cigarette Book"*, and `#060606` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.loader__hint> — `https://www.kaviengcreative.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `24px` lateral canvas padding with `18px` grid gap and attributes (data-route="archive", data-route="archive", data-route="about").
+   - DOM & Selectors: Landmark `<header class="archive-header">` (`1440x66px`) hosting `Kavieng Cheng · Art Director and Cre` navigation (`Archive · About · Awards · Press · Private`), DOM attributes (`data-route="archive"`, `data-route="archive"`, `data-route="about"`, `data-route="awards"`), and stylesheet rule `html { background:var(--archive-black) }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.archive-header> — www-kaviengcreative-com)** (`www-kaviengcreative-com`) adapts across `@media (max-width:700px)`, `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:380px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1,.4,1)` transitions and links `Archive · About · Awards · Press · Private`.
+2. **Hero Stage & Focal Lead (<main.experience> — `KAVIENG CHENG`)**:
+   - DOM & Selectors: Landmark `<main class="experience">` presenting display lead `KAVIENG CHENG` and copy excerpt *"Art director + creative"* over `#050505` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#050505` background with `#ffffff` headline `KAVIENG CHENG`.
+3. **Primary Showcase & Content Grid (<main.experience:nth(2)> — `Kavieng Cheng`)**:
+   - DOM & Selectors: Landmark `<main class="experience">` rendering section `Kavieng Cheng` with copy *"The UN-billed Space"*, asset references (`main-Cm9BXHlC.css`, `safe-video.jpg (Safe Sketch, image 1)`, `cover.jpg (The UN-billed Space, image 1)`, `orbis-video.jpg (The Touch Annual Report, image 1)`), and grid rule `img { max-width:100%;-webkit-user-select:none;user-select:none;-webkit-user-dr... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.experience:nth(2)> — Kavieng Cheng)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.experience:nth(3)> — `The UN-billed Space`)**:
+   - DOM & Selectors: Landmark `<main class="experience">` framing `The UN-billed Space` and `The Touch Annual Report` (*"The Touch Annual Report"*) with `#000000` surface cards, `#f0efe9` accents, and `.no-js { margin:0;padding:24px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.experience:nth(3)> — The UN-billed Space)** uses `8px`, `50%`, `5px`, `6px` radii, `#f0efe9` highlights, and assets (main-Cm9BXHlC.css, safe-video.jpg (Safe Sketch, image 1), cover.jpg (The UN-billed Space, image 1)).
+5. **Colophon & Global Directory Footer (<footer.experience> — `https://www.kaviengcreative.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="experience">` anchoring `Kavieng Cheng · Art Director and` footer links (`Archive · About · Awards · Press · Private`), copy *"The Cigarette Book"*, and `#323130` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.experience> — https://www.kaviengcreative.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `24px` lateral canvas padding with `18px` grid gap and attributes (data-route="archive", data-route="archive", data-route="about").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Art director + creative"*
@@ -288,20 +290,22 @@ Scaffold `www-kaviengcreative-com` (`Kavieng Cheng · Art Director and Creative`
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.3,1,.4,1)`
 - **Extracted Stylesheet Rules (`www-kaviengcreative-com`)**:
-- `app { width:100%;height:100%;margin:0;overflow:hidden }`
 - `html { background:var(--archive-black) }`
-- `body { background:var(--archive-black);color:var(--paper);font-family:Heros,Ari... }`
 - `img { max-width:100%;-webkit-user-select:none;user-select:none;-webkit-user-dr... }`
-- `selection { background:var(--hard-ink);color:var(--paper) }`
+- `.no-js { margin:0;padding:24px }`
+- `.experience { position:fixed;inset:0;isolation:isolate;overflow:hidden;background:var(... }`
+- `.experience:before { top:0;height:140px;background:linear-gradient(to bottom,050505eb 0,05050... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.tile:before`**: `transition: opacity .36s cubic-bezier(.16,1,.3,1)` extracted from `www-kaviengcreative-com` stylesheet.
 - **Selector `.tile img`**: `transition: filter .36s cubic-bezier(.16,1,.3,1)` extracted from `www-kaviengcreative-com` stylesheet.
 - **Selector `.focus-reticle`**: `transition: opacity .18s ease` extracted from `www-kaviengcreative-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.archive-header>` and `<section.view-shell:nth(2)>`.
-- **State & Hover Choreography**: Opacity and transform transitions on `<section.view-shell>` and `<section.view-shell:nth(2)>` interactive targets.
+- **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.archive-header>` and `<main.experience:nth(2)>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<main.experience>` and `<main.experience:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: KAVIENG CHENG (0%) -> KAVIENG CHENG (8%) -> KAVIENG CHENG (17%) -> KAVIENG CHENG (25%) -> KAVIENG CHENG (33%) -> KAVIENG CHENG (42%) -> KAVIENG CHENG (50%) -> KAVIENG CHENG (58%).
+- **Dynamic Hero Entry Choreography (`www-kaviengcreative-com`)**: Orchestrate `<main.experience>` (`KAVIENG CHENG`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-kaviengcreative-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-kaviengcreative-com`)**: KAVIENG CHENG (0%) -> KAVIENG CHENG (8%) -> KAVIENG CHENG (17%) -> KAVIENG CHENG (25%) -> KAVIENG CHENG (33%) -> KAVIENG CHENG (42%) -> KAVIENG CHENG (50%) -> KAVIENG CHENG (58%).
+- **Hover & State Micro-Physics (`www-kaviengcreative-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.experience>` and `<main.experience:nth(2)>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-kaviengcreative-com`.

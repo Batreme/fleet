@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: phin-helenadang-work"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `phin-helenadang-work` (**PHIN PHIN · Saigon coffee, stirred by you**)
 - **Production URL**: [https://phin.helenadang.work/](https://phin.helenadang.work/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4968px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffd23f` / `#ffffff`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffd23f` / `#111111`)
 - **Summary**: PHIN PHIN is a made-up Saigon coffee shop. Watch your coffee drip, then stir it yourself. A concept by Helena Dang.
 - **Total Clean CSS Variables Extracted**: `63` (curated live-grounded set below)
 
@@ -35,12 +35,13 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffd23f` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111111` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffffff` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#d7261e` | live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#ff0000` | `.sign-lockup span { border-bottom: #ff0000 }` |
+| **Interactive Accent / Highlight** | `#111111` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#111111` | live computed `main` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#111111` | live computed `button` `border-color` (`computed_styles.json`) |
 | **Variable Token (`--sign-yellow-shade`)** | `#f0a51f` | `var(--sign-yellow-shade)` in `:root` |
+| **Variable Token (`--sign-red`)** | `#d7261e` | `var(--sign-red)` in `:root` |
 | **Variable Token (`--sign-red-shade`)** | `#a3170f` | `var(--sign-red-shade)` in `:root` |
 | **Variable Token (`--enamel-blue`)** | `#1e4fd8` | `var(--enamel-blue)` in `:root` |
 | **Variable Token (`--enamel-blue-shade`)** | `#1336a0` | `var(--enamel-blue-shade)` in `:root` |
@@ -79,12 +80,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.site-header> — `phin-helenadang-work`)**:
-   - Landmark `<header class="site-header">` (`1440x88px`) hosting `PHIN PHIN · Saigon coffee, stirred b` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-js-only`, `data-from="sign-yellow"`, `data-to="tin-sky"`, `data-from="tin-sky"`), and stylesheet rule `html.lenis body { height:auto }`.
+   - Landmark `<header class="site-header">` (`1440x88px`) hosting `PHIN PHIN · Saigon coffee, stirred b` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-js-only`, `data-blend="den-da"`, `data-blend="sua-da"`, `data-blend="bac-xiu"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<section.beat> — `PHIN PHIN`)**:
-   - Landmark `<section class="beat beat-sign">` presenting display lead `PHIN PHIN` and copy excerpt *"Chuyên bán: đen đá · sữa đá · bạc xỉu"* over `#ffd23f` canvas and `#111111` ink.
+   - Landmark `<section class="beat beat-sign">` presenting display lead `PHIN PHIN` and copy excerpt *"Chuyên bán: đen đá · sữa đá · bạc xỉu"* over `#ffd23f` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.beat-brew> — `Good coffee takes four minutes.`)**:
-   - Landmark `<section class="beat beat-brew">` rendering section `Good coffee takes four minutes.` with copy *"330/2 Hẻm Mèo kính mời"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `index-BrMebdgu.js`), and grid rule `.lenis-stopped { overflow:clip }`.
+   - Landmark `<section class="beat beat-brew">` rendering section `Good coffee takes four minutes.` with copy *"330/2 Hẻm Mèo kính mời"*, asset references (`index-D5go0od1.css`), and grid rule `html { -webkit-text-size-adjust:100%;scroll-behavior:smooth }`.
 4. **Interactive Detail & Feature Matrix (<section.beat-stir> — `Now stir. Like you mean it.`)**:
-   - Landmark `<section class="beat beat-stir">` framing `Now stir. Like you mean it.` and `Pick your poison. (It's coffee.)` (*"Saigon coffee. Brewed slow, stirred by you."*) with `#ffffff` surface cards, `#ffffff` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Landmark `<section class="beat beat-stir">` framing `Now stir. Like you mean it.` and `Pick your poison. (It's coffee.)` (*"Saigon coffee. Brewed slow, stirred by you."*) with `#ffffff` surface cards, `#111111` accents, and `html.lenis { scroll-behavior:auto }`.
 5. **Colophon & Global Directory Footer (<footer.wrap> — `https://phin.helenadang.work/`)**:
-   - Landmark `<footer class="wrap site-footer">` anchoring `PHIN PHIN · Saigon coffee, stirr` footer links (`Overview · Index · Archive · About · Contact`), copy *"Every cup drips through a little steel hat called a phin . Y"*, and `#ff0000` structural dividers.
+   - Landmark `<footer class="wrap site-footer">` anchoring `PHIN PHIN · Saigon coffee, stirr` footer links (`Overview · Index · Archive · About · Contact`), copy *"Every cup drips through a little steel hat called a phin . Y"*, and `#111111` structural dividers.

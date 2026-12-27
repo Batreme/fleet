@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: oblikworks-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,9 +36,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#333333` | `.w-select { color: #333333 }` |
 | **Structural Hairline Border** | `#eeeeee` | `var(--_colors---line-color)` in `:root` |
 | **Variable Token (`--_colors---button-grey`)** | `#f0f0f0` | `var(--_colors---button-grey)` in `:root` |
 
@@ -54,9 +54,9 @@ http_status: 200
 | `--w-backdrop-animation` | `initial` | Motion / Easing Token |
 | `--oblikworks-com-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--oblikworks-com-ink` | `#000000` | Primary Typography Ink (computed-derived) |
-| `--oblikworks-com-surface` | `#ffff00` | Surface Substrate (computed-derived) |
+| `--oblikworks-com-surface` | `#ffdede` | Surface Substrate (computed-derived) |
 | `--oblikworks-com-accent` | `#0082f3` | Interactive Accent (computed-derived) |
-| `--oblikworks-com-muted` | `#0000ee` | Secondary Ink (computed-derived) |
+| `--oblikworks-com-muted` | `#333333` | Secondary Ink (computed-derived) |
 | `--oblikworks-com-border` | `#eeeeee` | Structural Border (computed-derived) |
 | `--oblikworks-com-container` | `1900px` | Container Bound (computed-derived) |
 | `--oblikworks-com-gap` | `16px` | Grid Gutter (computed-derived) |
@@ -72,8 +72,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<div.preloader> — `Oblik is an Architectural 3D Visua`)**:
    - Landmark `<div class="preloader">` presenting display lead `Oblik is an Architectural 3D Visualization Studio...` and copy excerpt *"info@oblikworks.com"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `info@oblikworks.com`)**:
-   - Landmark `<div class="preloader">` rendering section `info@oblikworks.com` with copy *"New work: Faculty of Philology is now published on our website."*, asset references (`cdn.prod.website-files.com`, `oblik-studio.webflow.shared.30697...`, `1135743295497216`, `fbevents.js`), and grid rule `body { margin: 0; }`.
+   - Landmark `<div class="preloader">` rendering section `info@oblikworks.com` with copy *"New work: Faculty of Philology is now published on our website."*, asset references (`cdn.prod.website-files.com`, `oblik-studio.webflow.shared.30697...`, `6ad753d13949ac85c1b5c184_Frame%20...`, `6ad753d11e365ce795582f79_Frame%20...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `New work: Faculty of Philology is `)**:
-   - Landmark `<div class="preloader">` framing `New work: Faculty of Philology is now published ` and `In the Press: Our Visualizations of The Alfred f` (*"In the Press: Our Visualizations of The Alfred featured in Urban "*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
+   - Landmark `<div class="preloader">` framing `New work: Faculty of Philology is now published ` and `In the Press: Our Visualizations of The Alfred f` (*"In the Press: Our Visualizations of The Alfred featured in Urban "*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.body> — `https://oblikworks.com/`)**:
    - Landmark `<footer class="body">` anchoring `oblikworks · Architectural Visua` footer links (`Studio · Projects · News 3 · Contact · Archive`), copy *"We're integrating AI into our 3D Design pipeline."*, and `#eeeeee` structural dividers.

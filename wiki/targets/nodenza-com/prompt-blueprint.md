@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: nodenza-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "nodenza-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 4
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#ffffff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#32373c` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: nodenza-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Home · Nodenza** (`https://nodenza.com/`). Nosenza invests globally in early-stage biotech, medtech, and healthcare companies advancing life sciences and improving patient outcomes.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#ffffff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#32373c` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e6efff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffffff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e6efff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#32373c` accents.
   - **Grounded Typographic Hierarchy**: Uses `Aspekta` across display (`Experience the explosive power of wh`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20rem`, padding `var(--headroom-height)`) with `cubic-bezier(0.2,1,0.3,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×3312px` (`assets/desktop-journey.webp`, `4` keyframes up to `y=2330px` / doc `3230px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `var(--headroom-height)` lateral canvas padding with `20rem` grid gap.
-- **Border Radius Scale**: `50%`, `10rem`, `16rem`, `var(--br1)`.
+- **Border Radius Scale**: `50%`, `10rem`, `16rem`, `20rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20rem`).
@@ -62,9 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 | **Primary Canvas Substrate** | `#e6efff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#32373c` | `.wp-block-button__link { background-color: #32373c }` |
 | **Secondary / Muted Copy** | `#32006f` | live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#00a0d2` | `.wpcf7 form .wpcf7-response-output { border: #00a0d2 }` |
+| **Structural Hairline Border** | `#ffffff` | `.has-white-border-color { border-color: #ffffff }` |
 | **Variable Token (`--c5`)** | `#ee0000` | `var(--c5)` in `:root` |
 | **Variable Token (`--c7`)** | `#bfbfbf` | `var(--c7)` in `:root` |
 | **Variable Token (`--c8`)** | `#5e5e5e` | `var(--c8)` in `:root` |
@@ -113,8 +113,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.preloader`**: `transition: all 0.25s 0.3s` extracted from `nodenza-com` stylesheet.
-- **Selector `.loading .preloader`**: `transition: 0s` extracted from `nodenza-com` stylesheet.
-- **Selector `.unload .preloader`**: `transition: 0.5s` extracted from `nodenza-com` stylesheet.
+- **Selector `.popup`**: `transition: transform 0.5s` extracted from `nodenza-com` stylesheet.
+- **Selector `.default-popup__inner`**: `transition: all 0.25s linear` extracted from `nodenza-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.2,1,0.3,1)`)**: Governs interactive state transitions across `<header.hide-scrollbar>` and `<section.hero-snap__slide:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -136,16 +136,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-snap__slide> (w=1440px)                  | │
 │ | H1: Experience the explosive power of when science me...           | │
-│ | Substrate: #e6efff | Ink: #000000 | Accent: #ffffff                | │
+│ | Substrate: #e6efff | Ink: #000000 | Accent: #32373c                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hero-snap__slide:) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Enabling disruptive life sci |  | Press Option+1 for screen-re | | │
+│ | | Enabling disruptive life sci |  | Established by a team of exp | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.hero-snap__slide:) — Established by a team | │
+│ | DETAIL MODULE (<section.hero-snap__slide:) — We leverage our team’ | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.acsb-sr-aler) | https://nodenza.com/                 │
+│ [ FOOTER (<footer.preloader>  ) | https://nodenza.com/                 │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -161,25 +161,25 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.hero-snap__sl) — 1-Col Stack              | │
 │ | [ Item 1: Enabling disruptive life sciences technology.          ] | │
-│ | [ Item 2: Press Option+1 for screen-reader mode, Option+0        ] | │
+│ | [ Item 2: Established by a team of experienced life scienc       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.hero-snap__slid) — 1-Col (Established by a t) │
+│ | DETAIL STACK (<section.hero-snap__slid) — 1-Col (We leverage our te) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.acsb-sr-aler) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.preloader>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.hide-scrollbar> — `nodenza-com`)**:
-   - Landmark `<header class="hide-scrollbar">` (`1440px`) hosting `Home · Nodenza` navigation (`Home · Our Team · Portfolio · News · Webinars`), DOM attributes (`data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`, `data-acsb-force-visible="true"`, `data-acsb`), and stylesheet rule `html { font-size: 0.0625vw; background-color: var(--c3); }`.
+   - Landmark `<header class="hide-scrollbar">` (`1440px`) hosting `Home · Nodenza` navigation (`Home · Our Team · Portfolio · News · Webinars`), DOM attributes (`data-acsb`, `data-popup="#popup-nav"`, `data-acsb-custom-trigger="true"`, `data-yt-container`), and stylesheet rule `html { font-size: 0.0625vw; background-color: var(--c3); }`.
 2. **Hero Stage & Focal Lead (<section.hero-snap__slide> — `Experience the explosive power of `)**:
    - Landmark `<section class="hero-snap__slide">` presenting display lead `Experience the explosive power of when science me...` and copy excerpt *"Enabling disruptive life sciences technology."* over `#e6efff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hero-snap__slide:nth(2)> — `Enabling disruptive life sciences `)**:
-   - Landmark `<section class="hero-snap__slide">` rendering section `Enabling disruptive life sciences technology.` with copy *"Press Option+1 for screen-reader mode, Option+0 to cancel"*, asset references (`embed`, `styles.css`, `style.css`, `main.css`), and grid rule `body { overflow-x: hidden; }`.
-4. **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Press Option+1 for screen-reader m`)**:
-   - Landmark `<section class="hero-snap__slide">` framing `Press Option+1 for screen-reader mode, Option+0 ` and `Established by a team of experienced life scienc` (*"Established by a team of experienced life sciences entrepreneurs,"*) with `#ffffff` surface cards, `#ffffff` accents, and `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`.
-5. **Colophon & Global Directory Footer (<footer.acsb-sr-alert> — `https://nodenza.com/`)**:
-   - Landmark `<footer class="acsb-sr-alert">` anchoring `Home · Nodenza` footer links (`Home · Our Team · Portfolio · News · Webinars`), copy *"We leverage our team’s 100+ years experience in the creation"*, and `#00a0d2` structural dividers.
+   - Landmark `<section class="hero-snap__slide">` rendering section `Enabling disruptive life sciences technology.` with copy *"Established by a team of experienced life sciences entrepreneurs,"*, asset references (`embed`, `styles.css`, `style.css`, `main.css`), and grid rule `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`.
+4. **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Established by a team of experienc`)**:
+   - Landmark `<section class="hero-snap__slide">` framing `Established by a team of experienced life scienc` and `We leverage our team’s 100+ years experience in ` (*"We leverage our team’s 100+ years experience in the creation & de"*) with `#ffffff` surface cards, `#32373c` accents, and `.loading { pointer-events: none; }`.
+5. **Colophon & Global Directory Footer (<footer.preloader> — `https://nodenza.com/`)**:
+   - Landmark `<footer class="preloader">` anchoring `Home · Nodenza` footer links (`Home · Our Team · Portfolio · News · Webinars`), copy *"I’m an Investor - Seeking Life Sciences opportunities to del"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Experience the explosive power of when science me...` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `36%`): Active landmark `What brings you to Nodenza?` · sticky/fixed elements: `0`
@@ -199,11 +199,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `nodenza-com` (**Home · Nodenza** — `https://nodenza.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#ffffff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e6efff` canvas, `#000000` ink, `#32373c` accent).
 - **Identity & Domain Context**: Nosenza invests globally in early-stage biotech, medtech, and healthcare companies advancing life sciences and improving patient outcomes.
-- **Primary Substrate**: `#e6efff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffffff`.
+- **Primary Substrate**: `#e6efff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#32373c`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e6efff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffffff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e6efff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#32373c` accents.
   - **Grounded Typographic Hierarchy**: Uses `Aspekta` across display (`Experience the explosive power of wh`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 20rem`, padding `var(--headroom-height)`) with `cubic-bezier(0.2,1,0.3,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
@@ -235,9 +235,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e6efff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffffff` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#32373c` — grounded in `.wp-block-button__link { background-color: #32373c }`
 - **Secondary / Muted Copy**: `#32006f` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#00a0d2` — grounded in `.wpcf7 form .wpcf7-response-output { border: #00a0d2 }`
+- **Structural Hairline Border**: `#ffffff` — grounded in `.has-white-border-color { border-color: #ffffff }`
 - **Variable Token (`--c5`)**: `#ee0000` — grounded in `var(--c5)` in `:root`
 - **Variable Token (`--c7`)**: `#bfbfbf` — grounded in `var(--c7)` in `:root`
 - **Variable Token (`--c8`)**: `#5e5e5e` — grounded in `var(--c8)` in `:root`
@@ -250,7 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--headroom-height)` horizontal padding
 - **Media Queries**: `@media (min-width: 1024px)`, `@media (max-width: 1023.98px)`, `@media (min-width: 1920px)`, `@media (hover: hover) and (pointer: fine) and (min-width: 1024px)`
-- **Corner Radii**: `50%`, `10rem`, `16rem`, `var(--br1)`
+- **Corner Radii**: `50%`, `10rem`, `16rem`, `20rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Aspekta`
@@ -264,46 +264,47 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `nodenza-com` (`Home · Nodenza`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hide-scrollbar> — `nodenza-com`)**:
-   - DOM & Selectors: Landmark `<header class="hide-scrollbar">` (`1440px`) hosting `Home · Nodenza` navigation (`Home · Our Team · Portfolio · News · Webinars`), DOM attributes (`data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`, `data-acsb-force-visible="true"`, `data-acsb`), and stylesheet rule `html { font-size: 0.0625vw; background-color: var(--c3); }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hide-scrollbar> — `nodenza-com`)` (`nodenza-com`) adapts across `@media (min-width: 1024px)`, `@media (max-width: 1023.98px)`, `@media (min-width: 1920px)`, `@media (hover: hover) and (pointer: fine) and (min-width: 1024px)` with `cubic-bezier(0.2,1,0.3,1)` transitions and links `Home · Our Team · Portfolio · News · Webinars`.
+   - DOM & Selectors: Landmark `<header class="hide-scrollbar">` (`1440px`) hosting `Home · Nodenza` navigation (`Home · Our Team · Portfolio · News · Webinars`), DOM attributes (`data-acsb`, `data-popup="#popup-nav"`, `data-acsb-custom-trigger="true"`, `data-yt-container`), and stylesheet rule `html { font-size: 0.0625vw; background-color: var(--c3); }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hide-scrollbar> — nodenza-com)** (`nodenza-com`) adapts across `@media (min-width: 1024px)`, `@media (max-width: 1023.98px)`, `@media (min-width: 1920px)`, `@media (hover: hover) and (pointer: fine) and (min-width: 1024px)` with `cubic-bezier(0.2,1,0.3,1)` transitions and links `Home · Our Team · Portfolio · News · Webinars`.
 2. **Hero Stage & Focal Lead (<section.hero-snap__slide> — `Experience the explosive power of `)**:
    - DOM & Selectors: Landmark `<section class="hero-snap__slide">` presenting display lead `Experience the explosive power of when science me...` and copy excerpt *"Enabling disruptive life sciences technology."* over `#e6efff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×2616px` mobile) sets `#e6efff` background with `#000000` headline `Experience the explosive power of when science me...`.
 3. **Primary Showcase & Content Grid (<section.hero-snap__slide:nth(2)> — `Enabling disruptive life sciences `)**:
-   - DOM & Selectors: Landmark `<section class="hero-snap__slide">` rendering section `Enabling disruptive life sciences technology.` with copy *"Press Option+1 for screen-reader mode, Option+0 to cancel"*, asset references (`embed`, `styles.css`, `style.css`, `main.css`), and grid rule `body { overflow-x: hidden; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero-snap__slide:nth(2)> — `Enabling disruptive life sciences `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20rem`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--headroom-height)` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Press Option+1 for screen-reader m`)**:
-   - DOM & Selectors: Landmark `<section class="hero-snap__slide">` framing `Press Option+1 for screen-reader mode, Option+0 ` and `Established by a team of experienced life scienc` (*"Established by a team of experienced life sciences entrepreneurs,"*) with `#ffffff` surface cards, `#ffffff` accents, and `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Press Option+1 for screen-reader m`)` uses `50%`, `10rem`, `16rem`, `var(--br1)` radii, `#ffffff` highlights, and assets (embed, styles.css, style.css).
-5. **Colophon & Global Directory Footer (<footer.acsb-sr-alert> — `https://nodenza.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="acsb-sr-alert">` anchoring `Home · Nodenza` footer links (`Home · Our Team · Portfolio · News · Webinars`), copy *"We leverage our team’s 100+ years experience in the creation"*, and `#00a0d2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.acsb-sr-alert> — `https://nodenza.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--headroom-height)` lateral canvas padding with `20rem` grid gap and attributes (data-acsb-sr-alert="true", data-acsb-sr-only="true", data-acsb-force-visible="true").
+   - DOM & Selectors: Landmark `<section class="hero-snap__slide">` rendering section `Enabling disruptive life sciences technology.` with copy *"Established by a team of experienced life sciences entrepreneurs,"*, asset references (`embed`, `styles.css`, `style.css`, `main.css`), and grid rule `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero-snap__slide:nth(2)> — Enabling disruptive life sciences )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 20rem`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--headroom-height)` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — `Established by a team of experienc`)**:
+   - DOM & Selectors: Landmark `<section class="hero-snap__slide">` framing `Established by a team of experienced life scienc` and `We leverage our team’s 100+ years experience in ` (*"We leverage our team’s 100+ years experience in the creation & de"*) with `#ffffff` surface cards, `#32373c` accents, and `.loading { pointer-events: none; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hero-snap__slide:nth(3)> — Established by a team of experienc)** uses `50%`, `10rem`, `16rem`, `20rem` radii, `#32373c` highlights, and assets (embed, styles.css, style.css).
+5. **Colophon & Global Directory Footer (<footer.preloader> — `https://nodenza.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="preloader">` anchoring `Home · Nodenza` footer links (`Home · Our Team · Portfolio · News · Webinars`), copy *"I’m an Investor - Seeking Life Sciences opportunities to del"*, and `#ffffff` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.preloader> — https://nodenza.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--headroom-height)` lateral canvas padding with `20rem` grid gap and attributes (data-acsb, data-popup="#popup-nav", data-acsb-custom-trigger="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Enabling disruptive life sciences technology."*
-- Copy Excerpt 2: *"Press Option+1 for screen-reader mode, Option+0 to cancel"*
-- Copy Excerpt 3: *"Established by a team of experienced life sciences entrepreneurs, founders and lea..."*
-- Copy Excerpt 4: *"We leverage our team’s 100+ years experience in the creation & delivery of therape..."*
+- Copy Excerpt 2: *"Established by a team of experienced life sciences entrepreneurs, founders and lea..."*
+- Copy Excerpt 3: *"We leverage our team’s 100+ years experience in the creation & delivery of therape..."*
+- Copy Excerpt 4: *"I’m an Investor - Seeking Life Sciences opportunities to deliver impact and value."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.2,1,0.3,1)`
 - **Extracted Stylesheet Rules (`nodenza-com`)**:
 - `html { font-size: 0.0625vw; background-color: var(--c3); }`
-- `body { overflow-x: hidden; }`
 - `.wrapper { width: 100%; margin: 0 auto; padding: 0 var(--wr); max-width: var(--mw); }`
 - `.loading { pointer-events: none; }`
-- `.loading .preloader { transition-duration: 0s; opacity: 1; visibility: visible; }`
+- `.unload .preloader { transition-duration: 0.5s; opacity: 1; visibility: visible; transition-d... }`
+- `.popup-active .popup-overlay { opacity: 1; visibility: visible; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.preloader`**: `transition: all 0.25s 0.3s` extracted from `nodenza-com` stylesheet.
-- **Selector `.loading .preloader`**: `transition: 0s` extracted from `nodenza-com` stylesheet.
-- **Selector `.unload .preloader`**: `transition: 0.5s` extracted from `nodenza-com` stylesheet.
+- **Selector `.popup`**: `transition: transform 0.5s` extracted from `nodenza-com` stylesheet.
+- **Selector `.default-popup__inner`**: `transition: all 0.25s linear` extracted from `nodenza-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.2,1,0.3,1)`)**: Governs interactive state transitions across `<header.hide-scrollbar>` and `<section.hero-snap__slide:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `3230px` across 4 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Experience the explosive po... (0%) -> What brings you to Nodenza? (36%) -> Our Approach (73%) -> Join the Conversation (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor, borderColor` with `0.25s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/contact-us/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`nodenza-com`)**: Orchestrate `<section.hero-snap__slide>` (`Experience the explosive power of...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,1,0.3,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`nodenza-com`)**: Implement `native` progression up to `3230px` across `4` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`nodenza-com`)**: Experience the explosive po... (0%) -> What brings you to Nodenza? (36%) -> Our Approach (73%) -> Join the Conversation (100%).
+- **Hover Micro-Interaction (`nodenza-com` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.25s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`nodenza-com`)**: Scaffold internal routes `/contact-us/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `nodenza-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tigris-lorolabs-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tigris-lorolabs-ai"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **TIGRIS · Instinct, in Its Rarest Form** (`https://tigris.lorolabs.ai/`). Maison Tigris. Sculptural high jewellery in gold, rubies and diamonds. Discover the collection and explore a private viewing.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#f2d38a`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#20060e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5e9d6` primary typography and `#f2d38a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Bodoni Moda` for display copy (`TIGRIS`) with `Space Grotesk`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 41.6px`, padding `57.6px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 41.6px`, padding `57.6px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -63,8 +63,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#
 | **Primary Typography Ink** | `#f5e9d6` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#200610` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f2d38a` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#4a0e1a` | live computed `h2` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#201c17` | `.loro-study-consent button { border: #201c17 }` |
+| **Secondary / Muted Copy** | `#c7b6ad` | `.shop__note { color: #c7b6ad }` |
+| **Structural Hairline Border** | `#3e2219` | `.piece__media { border: #3e2219 }` |
+| **Variable Token (`--burgundy`)** | `#4a0e1a` | `var(--burgundy)` in `:root` |
 | **Variable Token (`--oxblood`)** | `#24060e` | `var(--oxblood)` in `:root` |
 | **Variable Token (`--void`)** | `#120309` | `var(--void)` in `:root` |
 | **Variable Token (`--gold`)** | `#c9a24a` | `var(--gold)` in `:root` |
@@ -86,8 +87,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#
 | `--tigris-lorolabs--ink` | `#f5e9d6` | Primary Typography Ink (computed-derived) |
 | `--tigris-lorolabs--surface` | `#200610` | Surface Substrate (computed-derived) |
 | `--tigris-lorolabs--accent` | `#f2d38a` | Interactive Accent (computed-derived) |
-| `--tigris-lorolabs--muted` | `#4a0e1a` | Secondary Ink (computed-derived) |
-| `--tigris-lorolabs--border` | `#201c17` | Structural Border (computed-derived) |
+| `--tigris-lorolabs--muted` | `#c7b6ad` | Secondary Ink (computed-derived) |
+| `--tigris-lorolabs--border` | `#3e2219` | Structural Border (computed-derived) |
 | `--tigris-lorolabs--container` | `1440px` | Container Bound (computed-derived) |
 
 ---
@@ -102,7 +103,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 227.52px`, `line-height: 216.144px`, `font-weight: 600`, `letter-spacing: 7.9632px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 273.6px`, `line-height: 246.24px`, `font-weight: 800`, `letter-spacing: 5.472px`); rule `h2` (`letter-spacing: 0`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `p` (`font-size: .75rem`, `letter-spacing: .22em`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `)body` (`font-weight: 300`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 11.52px`, `line-height: normal`, `font-weight: 300`, `letter-spacing: 3.2256px`).
 
 ---
@@ -117,7 +118,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#
 - **Selector `.variants__btn`**: `transition: background .4s ease,color .4s ease,border-color .4s ease` extracted from `tigris-lorolabs-ai` stylesheet.
 - **Selector `.card`**: `transition: opacity .5s ease` extracted from `tigris-lorolabs-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.manifesto>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `18719px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -174,11 +175,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#20060e` / `#
 2. **Hero Stage & Focal Lead (<section.hero> — `TIGRIS`)**:
    - Landmark `<section class="hero">` presenting display lead `TIGRIS` and copy excerpt *"Instinct, in its rarest form."* over `#20060e` canvas and `#f5e9d6` ink.
 3. **Primary Showcase & Content Grid (<section.manifesto> — `A stripe, held in gold.`)**:
-   - Landmark `<section class="manifesto">` rendering section `A stripe, held in gold.` with copy *"Scroll to discover"*, asset references (`manifest.webmanifest`, `icon-192.png`, `bodoni-moda-latin-normal.woff2`, `space-grotesk-latin-normal.woff2`), and grid rule `.loro-study-panel p { margin:0 0 14px }`.
+   - Landmark `<section class="manifesto">` rendering section `A stripe, held in gold.` with copy *"Scroll to discover"*, asset references (`manifest.webmanifest`, `icon-192.png`, `bodoni-moda-latin-normal.woff2`, `space-grotesk-latin-normal.woff2`), and grid rule `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`.
 4. **Interactive Detail & Feature Matrix (<section.stripes> — `Power, unbroken.`)**:
-   - Landmark `<section class="stripes">` framing `Power, unbroken.` and `From Gold to Enamel` (*"A stripe, remembered in gold."*) with `#200610` surface cards, `#f2d38a` accents, and `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`.
+   - Landmark `<section class="stripes">` framing `Power, unbroken.` and `From Gold to Enamel` (*"A stripe, remembered in gold."*) with `#200610` surface cards, `#f2d38a` accents, and `.loro-study-demo { font-size:12px;color:c8baa5 }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tigris.lorolabs.ai/`)**:
-   - Landmark `<footer class="footer">` anchoring `TIGRIS · Instinct, in Its Rarest` footer links (`Collection · Heritage · Acquire`), copy *"Our story begins at dusk. A tiger crosses the river; its str"*, and `#201c17` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `TIGRIS · Instinct, in Its Rarest` footer links (`Collection · Heritage · Acquire`), copy *"Our story begins at dusk. A tiger crosses the river; its str"*, and `#3e2219` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `TIGRIS` · sticky/fixed elements: `4`
 - **Step 02** (`y=850px`, `5%`): Active landmark `#manifesto` · sticky/fixed elements: `4`
@@ -205,7 +206,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#20060e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5e9d6` primary typography and `#f2d38a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Bodoni Moda` for display copy (`TIGRIS`) with `Space Grotesk`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 41.6px`, padding `57.6px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 41.6px`, padding `57.6px`) with `cubic-bezier(.65,0,.35,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `tigris-lorolabs-ai` in your global stylesheet:
@@ -225,8 +226,8 @@ Declare and consume these exact custom properties extracted from `tigris-lorolab
   --tigris-lorolabs--ink: #f5e9d6; /* Primary Typography Ink (computed-derived) (tigris-lorolabs-ai) */
   --tigris-lorolabs--surface: #200610; /* Surface Substrate (computed-derived) (tigris-lorolabs-ai) */
   --tigris-lorolabs--accent: #f2d38a; /* Interactive Accent (computed-derived) (tigris-lorolabs-ai) */
-  --tigris-lorolabs--muted: #4a0e1a; /* Secondary Ink (computed-derived) (tigris-lorolabs-ai) */
-  --tigris-lorolabs--border: #201c17; /* Structural Border (computed-derived) (tigris-lorolabs-ai) */
+  --tigris-lorolabs--muted: #c7b6ad; /* Secondary Ink (computed-derived) (tigris-lorolabs-ai) */
+  --tigris-lorolabs--border: #3e2219; /* Structural Border (computed-derived) (tigris-lorolabs-ai) */
   --tigris-lorolabs--container: 1440px; /* Container Bound (computed-derived) (tigris-lorolabs-ai) */
 }
 
@@ -236,8 +237,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#f5e9d6` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#200610` — grounded in live computed `button` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#f2d38a` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#4a0e1a` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#201c17` — grounded in `.loro-study-consent button { border: #201c17 }`
+- **Secondary / Muted Copy**: `#c7b6ad` — grounded in `.shop__note { color: #c7b6ad }`
+- **Structural Hairline Border**: `#3e2219` — grounded in `.piece__media { border: #3e2219 }`
+- **Variable Token (`--burgundy`)**: `#4a0e1a` — grounded in `var(--burgundy)` in `:root`
 - **Variable Token (`--oxblood`)**: `#24060e` — grounded in `var(--oxblood)` in `:root`
 - **Variable Token (`--void`)**: `#120309` — grounded in `var(--void)` in `:root`
 - **Variable Token (`--gold`)**: `#c9a24a` — grounded in `var(--gold)` in `:root`
@@ -259,26 +261,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 227.52px`, `line-height: 216.144px`, `font-weight: 600`, `letter-spacing: 7.9632px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 273.6px`, `line-height: 246.24px`, `font-weight: 800`, `letter-spacing: 5.472px`); rule `h2` (`letter-spacing: 0`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `p` (`font-size: .75rem`, `letter-spacing: .22em`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `)body` (`font-weight: 300`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 11.52px`, `line-height: normal`, `font-weight: 300`, `letter-spacing: 3.2256px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tigris-lorolabs-ai` (`TIGRIS · Instinct, in Its Rarest Form`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `tigris-lorolabs-ai`)**:
    - DOM & Selectors: Landmark `<header class="nav">` (`1440x88px`) hosting `TIGRIS · Instinct, in Its Rarest For` navigation (`Collection · Heritage · Acquire`), DOM attributes (`data-hover`, `data-variant="gold"`, `data-variant="enamel"`, `data-variant="pave"`), and stylesheet rule `.loro-study-panel h2 { margin:12px 24px 14px 0;font:400 18px/1.4 var(--grot,Arial,sans-serif);l... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `tigris-lorolabs-ai`)` (`tigris-lorolabs-ai`) adapts across `@media (max-width:600px)`, `@media (max-width:767px)`, `@media (max-width:768px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Collection · Heritage · Acquire`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — tigris-lorolabs-ai)** (`tigris-lorolabs-ai`) adapts across `@media (max-width:600px)`, `@media (max-width:767px)`, `@media (max-width:768px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Collection · Heritage · Acquire`.
 2. **Hero Stage & Focal Lead (<section.hero> — `TIGRIS`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `TIGRIS` and copy excerpt *"Instinct, in its rarest form."* over `#20060e` canvas and `#f5e9d6` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#20060e` background with `#f5e9d6` headline `TIGRIS`.
 3. **Primary Showcase & Content Grid (<section.manifesto> — `A stripe, held in gold.`)**:
-   - DOM & Selectors: Landmark `<section class="manifesto">` rendering section `A stripe, held in gold.` with copy *"Scroll to discover"*, asset references (`manifest.webmanifest`, `icon-192.png`, `bodoni-moda-latin-normal.woff2`, `space-grotesk-latin-normal.woff2`), and grid rule `.loro-study-panel p { margin:0 0 14px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.manifesto> — `A stripe, held in gold.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 41.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="manifesto">` rendering section `A stripe, held in gold.` with copy *"Scroll to discover"*, asset references (`manifest.webmanifest`, `icon-192.png`, `bodoni-moda-latin-normal.woff2`, `space-grotesk-latin-normal.woff2`), and grid rule `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.manifesto> — A stripe, held in gold.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 41.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.stripes> — `Power, unbroken.`)**:
-   - DOM & Selectors: Landmark `<section class="stripes">` framing `Power, unbroken.` and `From Gold to Enamel` (*"A stripe, remembered in gold."*) with `#200610` surface cards, `#f2d38a` accents, and `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.stripes> — `Power, unbroken.`)` uses `32px`, `2rem`, `16px`, `8px` radii, `#f2d38a` highlights, and assets (manifest.webmanifest, icon-192.png, bodoni-moda-latin-normal.woff2).
+   - DOM & Selectors: Landmark `<section class="stripes">` framing `Power, unbroken.` and `From Gold to Enamel` (*"A stripe, remembered in gold."*) with `#200610` surface cards, `#f2d38a` accents, and `.loro-study-demo { font-size:12px;color:c8baa5 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.stripes> — Power, unbroken.)** uses `32px`, `2rem`, `16px`, `8px` radii, `#f2d38a` highlights, and assets (manifest.webmanifest, icon-192.png, bodoni-moda-latin-normal.woff2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tigris.lorolabs.ai/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `TIGRIS · Instinct, in Its Rarest` footer links (`Collection · Heritage · Acquire`), copy *"Our story begins at dusk. A tiger crosses the river; its str"*, and `#201c17` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://tigris.lorolabs.ai/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `57.6px` lateral canvas padding with `41.6px` grid gap and attributes (data-hover, data-variant="gold", data-variant="enamel").
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `TIGRIS · Instinct, in Its Rarest` footer links (`Collection · Heritage · Acquire`), copy *"Our story begins at dusk. A tiger crosses the river; its str"*, and `#3e2219` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://tigris.lorolabs.ai/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `57.6px` lateral canvas padding with `41.6px` grid gap and attributes (data-hover, data-variant="gold", data-variant="enamel").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Instinct, in its rarest form."*
@@ -290,19 +292,21 @@ Scaffold `tigris-lorolabs-ai` (`TIGRIS · Instinct, in Its Rarest Form`) with th
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`tigris-lorolabs-ai`)**:
 - `.loro-study-panel h2 { margin:12px 24px 14px 0;font:400 18px/1.4 var(--grot,Arial,sans-serif);l... }`
-- `.loro-study-panel p { margin:0 0 14px }`
 - `.loro-study-panel a { color:inherit;text-decoration:underline;text-underline-offset:4px }`
-- `.loro-study-credit { padding-right:34px;color:c9ae70;font-size:10px;letter-spacing:.08em;text... }`
 - `.loro-study-demo { font-size:12px;color:c8baa5 }`
+- `html { scrollbar-width:thin;scrollbar-color:var(--gold) var(--void);background:... }`
+- `.lenis.lenis-smooth { scroll-behavior:auto!important }`
 - **Per-Selector Transition Rules**:
 - **Selector `.nav__links a:after`**: `transition: transform .45s cubic-bezier(.65,0,.35,1)` extracted from `tigris-lorolabs-ai` stylesheet.
 - **Selector `.variants__btn`**: `transition: background .4s ease,color .4s ease,border-color .4s ease` extracted from `tigris-lorolabs-ai` stylesheet.
 - **Selector `.card`**: `transition: opacity .5s ease` extracted from `tigris-lorolabs-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.manifesto>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `18719px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: TIGRIS (0%) -> #manifesto (5%) -> The Stripes (19%) -> Stripe (33%) -> From Gold to Enamel (48%) -> Inside the ruby. (62%) -> The Hunt (76%) -> BORN DARK (81%).
+- **Dynamic Hero Entry Choreography (`tigris-lorolabs-ai`)**: Orchestrate `<section.hero>` (`TIGRIS`, `227.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`tigris-lorolabs-ai`)**: Implement `native` progression up to `18719px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tigris-lorolabs-ai`)**: TIGRIS (0%) -> #manifesto (5%) -> The Stripes (19%) -> Stripe (33%) -> From Gold to Enamel (48%) -> Inside the ruby. (62%) -> The Hunt (76%) -> BORN DARK (81%).
+- **Hover & State Micro-Physics (`tigris-lorolabs-ai`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.manifesto>` with `cubic-bezier(.65,0,.35,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tigris-lorolabs-ai`.

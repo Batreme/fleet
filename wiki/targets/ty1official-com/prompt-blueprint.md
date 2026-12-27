@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ty1official-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ty1official-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **TY1 — DJ & Producer** (`https://ty1official.com`). TY1, tra i DJ e producer più influenti della scena Hip Hop italiana. Prossimi live, ultime uscite, riconoscimenti e booking.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#ec651d`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#181618` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#ec651d` accents.
   - **Grounded Typographic Hierarchy**: Uses `Atkinson Hyperlegible` across display (`TY1 — DJ & Producer, Junkie Musik`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `57.6px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `57.6px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=11900px` / doc `25000px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `57.6px` lateral canvas padding with `10px` grid gap.
-- **Border Radius Scale**: `50%`, `var(--radius)`, `6px`, `2px`.
+- **Border Radius Scale**: `50%`, `999px`, `6px`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`).
@@ -61,7 +61,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#181618` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f5f5f5` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0d0b0c` | `.consenso__carta { background: #0d0b0c }` |
+| **Elevated Surface / Card Substrate** | `#0b0a0c` | `.vscroll__palco { background-color: #0b0a0c }` |
 | **Interactive Accent / Highlight** | `#ec651d` | `.consenso__testo a:hover { color: #ec651d }` |
 | **Secondary / Muted Copy** | `#d7d6d5` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#333132` | `var(--line)` in `:root` (`rgba(215, 214, 213, .14)`) |
@@ -98,7 +98,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 48px`, `font-weight: 700`); CSS variables `--font-display: "Thunder", "Anton", "Arial Narrow", system-ui, sans-serif`, `--step-h1: clamp(2.4rem, 8vw, 6.5rem)`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 480px`, `line-height: 393.6px`, `font-weight: 900`); CSS variables `--step-h2: clamp(1.9rem, 5vw, 3.75rem)`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif`, `--step-body: clamp(1rem, 1.05vw, 1.2rem)`.
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif`, `--step-body: clamp(1rem, 1.05vw, 1.2rem)`; rule `)body` (`font-size: var(--step-body)`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--step-small: clamp(.78rem, .95vw, .95rem)`; rule `small` (`font-size: clamp(0.62rem, 2.2vw, 0.9rem)`, `letter-spacing: 0.5em`, `font-weight: 600`).
 
 ---
@@ -110,10 +110,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.consenso__tasto:before`**: `transition: clip-path .3s steps(3,jump-start)` extracted from `ty1official-com` stylesheet.
-- **Selector `.consenso__tasto:before`**: `transition: none` extracted from `ty1official-com` stylesheet.
-- **Selector `.cta`**: `transition: background var(--dur) var(--ease-out),color var(--dur) var(--e...` extracted from `ty1official-com` stylesheet.
+- **Selector `.hover-underline:after`**: `transition: transform var(--dur) var(--ease-out)` extracted from `ty1official-com` stylesheet.
+- **Selector `.hover-zoom`**: `transition: transform var(--dur-slow) var(--ease-out)` extracted from `ty1official-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.testata>` and `<section.trasf>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `25000px`, deepest scrollY reached `11900px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -136,10 +136,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.trasf>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Il vinile di Junkie Musik    |  | G i o c a e v i n c i u n i  | | │
+│ | | G i o c a e v i n c i u n i  |  | Regolamento — Junkie Run     | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.section>) — Regolamento — Junkie           | │
+│ | DETAIL MODULE (<section.section>) — Periodo e gratuità             | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer>     ) | https://ty1official.com              │
 └────────────────────────────────────────────────────────────────────────┘
@@ -156,10 +156,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 │ | H1: TY1 — DJ & Producer, Junkie Musik                              | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.trasf>) — 1-Col Stack                     | │
-│ | [ Item 1: Il vinile di Junkie Musik                              ] | │
-│ | [ Item 2: G i o c a e v i n c i u n i n c o n t r o c o n T...   ] | │
+│ | [ Item 1: G i o c a e v i n c i u n i n c o n t r o c o n T...   ] | │
+│ | [ Item 2: Regolamento — Junkie Run                               ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.section>) — 1-Col (Regolamento — Junk)      | │
+│ | DETAIL STACK (<section.section>) — 1-Col (Periodo e gratuità)      | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -167,15 +167,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#181618` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.testata> — `ty1official-com`)**:
-   - Landmark `<header class="testata">` (`1440x76px`) hosting `TY1 — DJ & Producer` navigation (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), DOM attributes (`data-world="artist"`, `data-suono`, `data-testata`, `data-fit="0.98"`), and stylesheet rule `property --sfondo-t { syntax: "<number>"; inherits: true; initial-value: 1; }`.
+   - Landmark `<header class="testata">` (`1440x76px`) hosting `TY1 — DJ & Producer` navigation (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), DOM attributes (`data-world="artist"`, `data-suono`, `data-testata`, `data-fit="0.98"`), and stylesheet rule `.consenso__piu { position:absolute;bottom:4px;font:400 14px/1 Inter,system-ui,sans-serif;... }`.
 2. **Hero Stage & Focal Lead (<section.intro> — `TY1 — DJ & Producer, Junkie Musik`)**:
-   - Landmark `<section class="intro vscroll">` presenting display lead `TY1 — DJ & Producer, Junkie Musik` and copy excerpt *"Clicca il video per ingrandirlo"* over `#181618` canvas and `#f5f5f5` ink.
-3. **Primary Showcase & Content Grid (<section.trasf> — `Il vinile di Junkie Musik`)**:
-   - Landmark `<section class="trasf vscroll">` rendering section `Il vinile di Junkie Musik` with copy *"S i d e A · S i d e B"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `fonts.googleapis.com`), and grid rule `font-face { font-family:Thunder;src:local("Thunder");font-weight:700;font-style:norm... }`.
-4. **Interactive Detail & Feature Matrix (<section.section> — `G i o c a e v i n c i u n i n c o `)**:
-   - Landmark `<section class="section vinile">` framing `G i o c a e v i n c i u n i n c o n t r o c o n T...` and `Regolamento — Junkie Run` (*"J u n k i e M u s i k"*) with `#0d0b0c` surface cards, `#ec651d` accents, and `.consenso__piu { position:absolute;bottom:4px;font:400 14px/1 Inter,system-ui,sans-serif;... }`.
+   - Landmark `<section class="intro vscroll">` presenting display lead `TY1 — DJ & Producer, Junkie Musik` and copy excerpt *"S i d e A · S i d e B"* over `#181618` canvas and `#f5f5f5` ink.
+3. **Primary Showcase & Content Grid (<section.trasf> — `G i o c a e v i n c i u n i n c o `)**:
+   - Landmark `<section class="trasf vscroll">` rendering section `G i o c a e v i n c i u n i n c o n t r o c o n T...` with copy *"J u n k i e M u s i k"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `Humane-Bold.woff2`), and grid rule `.consenso__testo { margin:14px 0 18px;font-family:Atkinson Hyperlegible,system-ui,sans-seri... }`.
+4. **Interactive Detail & Feature Matrix (<section.section> — `Regolamento — Junkie Run`)**:
+   - Landmark `<section class="section vinile">` framing `Regolamento — Junkie Run` and `Periodo e gratuità` (*"Guida lo Slime nel vicolo di Junkie Musik: schiva gli ostacoli, r"*) with `#0b0a0c` surface cards, `#ec651d` accents, and `.consenso__testo a:hover { color:ec651d }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ty1official.com`)**:
-   - Landmark `<footer class="footer">` anchoring `TY1 — DJ & Producer` footer links (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), copy *"G i o c a e v i n c i u n"*, and `#333132` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `TY1 — DJ & Producer` footer links (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), copy *"R e g o l a m e n t o"*, and `#333132` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `COOKIE POLICY` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `4%`): Active landmark `COOKIE POLICY` · sticky/fixed elements: `3`
@@ -202,7 +202,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#181618` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#f5f5f5` primary typography and `#ec651d` accents.
   - **Grounded Typographic Hierarchy**: Uses `Atkinson Hyperlegible` across display (`TY1 — DJ & Producer, Junkie Musik`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `57.6px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `57.6px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `ty1official-com` in your global stylesheet:
@@ -231,7 +231,7 @@ Declare and consume these exact custom properties extracted from `ty1official-co
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#181618` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f5f5f5` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#0d0b0c` — grounded in `.consenso__carta { background: #0d0b0c }`
+- **Elevated Surface / Card Substrate**: `#0b0a0c` — grounded in `.vscroll__palco { background-color: #0b0a0c }`
 - **Interactive Accent / Highlight**: `#ec651d` — grounded in `.consenso__testo a:hover { color: #ec651d }`
 - **Secondary / Muted Copy**: `#d7d6d5` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#333132` — grounded in `var(--line)` in `:root` (`rgba(215, 214, 213, .14)`)
@@ -244,7 +244,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding
 - **Media Queries**: `@media (max-width: 767px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 640px)`, `@media (hover: none) and (orientation: landscape) and (max-heigh...`
-- **Corner Radii**: `50%`, `var(--radius)`, `6px`, `2px`
+- **Corner Radii**: `50%`, `999px`, `6px`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Atkinson Hyperlegible`
@@ -252,50 +252,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 48px`, `font-weight: 700`); CSS variables `--font-display: "Thunder", "Anton", "Arial Narrow", system-ui, sans-serif`, `--step-h1: clamp(2.4rem, 8vw, 6.5rem)`
 - **H2 Section Rule**: live computed `h2` (`font-size: 480px`, `line-height: 393.6px`, `font-weight: 900`); CSS variables `--step-h2: clamp(1.9rem, 5vw, 3.75rem)`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif`, `--step-body: clamp(1rem, 1.05vw, 1.2rem)`
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif`, `--step-body: clamp(1rem, 1.05vw, 1.2rem)`; rule `)body` (`font-size: var(--step-body)`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--step-small: clamp(.78rem, .95vw, .95rem)`; rule `small` (`font-size: clamp(0.62rem, 2.2vw, 0.9rem)`, `letter-spacing: 0.5em`, `font-weight: 600`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ty1official-com` (`TY1 — DJ & Producer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.testata> — `ty1official-com`)**:
-   - DOM & Selectors: Landmark `<header class="testata">` (`1440x76px`) hosting `TY1 — DJ & Producer` navigation (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), DOM attributes (`data-world="artist"`, `data-suono`, `data-testata`, `data-fit="0.98"`), and stylesheet rule `property --sfondo-t { syntax: "<number>"; inherits: true; initial-value: 1; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.testata> — `ty1official-com`)` (`ty1official-com`) adapts across `@media (max-width: 767px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 640px)`, `@media (hover: none) and (orientation: landscape) and (max-heigh...` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`.
+   - DOM & Selectors: Landmark `<header class="testata">` (`1440x76px`) hosting `TY1 — DJ & Producer` navigation (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), DOM attributes (`data-world="artist"`, `data-suono`, `data-testata`, `data-fit="0.98"`), and stylesheet rule `.consenso__piu { position:absolute;bottom:4px;font:400 14px/1 Inter,system-ui,sans-serif;... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.testata> — ty1official-com)** (`ty1official-com`) adapts across `@media (max-width: 767px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 640px)`, `@media (hover: none) and (orientation: landscape) and (max-heigh...` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`.
 2. **Hero Stage & Focal Lead (<section.intro> — `TY1 — DJ & Producer, Junkie Musik`)**:
-   - DOM & Selectors: Landmark `<section class="intro vscroll">` presenting display lead `TY1 — DJ & Producer, Junkie Musik` and copy excerpt *"Clicca il video per ingrandirlo"* over `#181618` canvas and `#f5f5f5` ink.
+   - DOM & Selectors: Landmark `<section class="intro vscroll">` presenting display lead `TY1 — DJ & Producer, Junkie Musik` and copy excerpt *"S i d e A · S i d e B"* over `#181618` canvas and `#f5f5f5` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#181618` background with `#f5f5f5` headline `TY1 — DJ & Producer, Junkie Musik`.
-3. **Primary Showcase & Content Grid (<section.trasf> — `Il vinile di Junkie Musik`)**:
-   - DOM & Selectors: Landmark `<section class="trasf vscroll">` rendering section `Il vinile di Junkie Musik` with copy *"S i d e A · S i d e B"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `fonts.googleapis.com`), and grid rule `font-face { font-family:Thunder;src:local("Thunder");font-weight:700;font-style:norm... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.trasf> — `Il vinile di Junkie Musik`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.section> — `G i o c a e v i n c i u n i n c o `)**:
-   - DOM & Selectors: Landmark `<section class="section vinile">` framing `G i o c a e v i n c i u n i n c o n t r o c o n T...` and `Regolamento — Junkie Run` (*"J u n k i e M u s i k"*) with `#0d0b0c` surface cards, `#ec651d` accents, and `.consenso__piu { position:absolute;bottom:4px;font:400 14px/1 Inter,system-ui,sans-serif;... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section> — `G i o c a e v i n c i u n i n c o `)` uses `50%`, `var(--radius)`, `6px`, `2px` radii, `#ec651d` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+3. **Primary Showcase & Content Grid (<section.trasf> — `G i o c a e v i n c i u n i n c o `)**:
+   - DOM & Selectors: Landmark `<section class="trasf vscroll">` rendering section `G i o c a e v i n c i u n i n c o n t r o c o n T...` with copy *"J u n k i e M u s i k"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `Humane-Bold.woff2`), and grid rule `.consenso__testo { margin:14px 0 18px;font-family:Atkinson Hyperlegible,system-ui,sans-seri... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.trasf> — G i o c a e v i n c i u n i n c o )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.section> — `Regolamento — Junkie Run`)**:
+   - DOM & Selectors: Landmark `<section class="section vinile">` framing `Regolamento — Junkie Run` and `Periodo e gratuità` (*"Guida lo Slime nel vicolo di Junkie Musik: schiva gli ostacoli, r"*) with `#0b0a0c` surface cards, `#ec651d` accents, and `.consenso__testo a:hover { color:ec651d }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section> — Regolamento — Junkie Run)** uses `50%`, `999px`, `6px`, `2px` radii, `#ec651d` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://ty1official.com`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `TY1 — DJ & Producer` footer links (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), copy *"G i o c a e v i n c i u n"*, and `#333132` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://ty1official.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `57.6px` lateral canvas padding with `10px` grid gap and attributes (data-world="artist", data-suono, data-testata).
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `TY1 — DJ & Producer` footer links (`A p p l e M u s i c · D e e z e r · S o u n d C l o u d · S p o t i f y`), copy *"R e g o l a m e n t o"*, and `#333132` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://ty1official.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `57.6px` lateral canvas padding with `10px` grid gap and attributes (data-world="artist", data-suono, data-testata).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"Clicca il video per ingrandirlo"*
-- Copy Excerpt 2: *"S i d e A · S i d e B"*
-- Copy Excerpt 3: *"J u n k i e M u s i k"*
-- Copy Excerpt 4: *"G i o c a e v i n c i u n"*
+- Copy Excerpt 1: *"S i d e A · S i d e B"*
+- Copy Excerpt 2: *"J u n k i e M u s i k"*
+- Copy Excerpt 3: *"Guida lo Slime nel vicolo di Junkie Musik: schiva gli ostacoli, raccogli i vinili..."*
+- Copy Excerpt 4: *"R e g o l a m e n t o"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`ty1official-com`)**:
-- `property --sfondo-t { syntax: "<number>"; inherits: true; initial-value: 1; }`
-- `font-face { font-family:Thunder;src:local("Thunder");font-weight:700;font-style:norm... }`
 - `.consenso__piu { position:absolute;bottom:4px;font:400 14px/1 Inter,system-ui,sans-serif;... }`
 - `.consenso__testo { margin:14px 0 18px;font-family:Atkinson Hyperlegible,system-ui,sans-seri... }`
-- `.consenso__testo a { color:inherit;text-underline-offset:.2em }`
+- `.consenso__testo a:hover { color:ec651d }`
+- `.consenso__tasto--si:before { background:ec651d }`
+- `.consenso__tasto:focus-visible { outline:1px solid ff7d33;outline-offset:3px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.consenso__tasto:before`**: `transition: clip-path .3s steps(3,jump-start)` extracted from `ty1official-com` stylesheet.
-- **Selector `.consenso__tasto:before`**: `transition: none` extracted from `ty1official-com` stylesheet.
-- **Selector `.cta`**: `transition: background var(--dur) var(--ease-out),color var(--dur) var(--e...` extracted from `ty1official-com` stylesheet.
+- **Selector `.hover-underline:after`**: `transition: transform var(--dur) var(--ease-out)` extracted from `ty1official-com` stylesheet.
+- **Selector `.hover-zoom`**: `transition: transform var(--dur-slow) var(--ease-out)` extracted from `ty1official-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.testata>` and `<section.trasf>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `25000px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: COOKIE POLICY (0%) -> COOKIE POLICY (4%) -> FUORI ORA (11%) -> COOKIE POLICY (21%) -> COOKIE POLICY (28%) -> COOKIE POLICY (35%) -> COOKIE POLICY (46%) -> GIOCA E VINCI UN INCONTRO C... (49%).
+- **Dynamic Hero Entry Choreography (`ty1official-com`)**: Orchestrate `<section.intro>` (`TY1 — DJ & Producer, Junkie Musik`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`ty1official-com`)**: Implement `native` progression up to `25000px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ty1official-com`)**: COOKIE POLICY (0%) -> COOKIE POLICY (4%) -> FUORI ORA (11%) -> COOKIE POLICY (21%) -> COOKIE POLICY (28%) -> COOKIE POLICY (35%) -> COOKIE POLICY (46%) -> GIOCA E VINCI UN INCONTRO C... (49%).
+- **Hover & State Micro-Physics (`ty1official-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.intro>` and `<section.trasf>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ty1official-com`.

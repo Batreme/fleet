@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: klad-design"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "klad-design"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Multidisciplinary Design Syndicate – KLAD** (`https://klad.design/`). Klad Syndicate is a multidisciplinary design studio offering comprehensive solutions for ambitious brands. Every design we deliver is ori...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e6e6e6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
@@ -62,9 +62,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#0
 | **Primary Canvas Substrate** | `#e6e6e6` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#808080` | `.bg-gray { background-color: gray }` (`#808080`) |
-| **Interactive Accent / Highlight** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#808080` | `.case-close { color: gray }` (`#808080`) |
-| **Structural Hairline Border** | `#808080` | hairline divider derived from `.case-close { color: gray }` (`#808080`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#666666` | contrast-calibrated muted step derived from `.case-close { color: gray }` (`#808080`) |
+| **Structural Hairline Border** | `#b3b3b3` | calibrated hairline divider step between `#e6e6e6` and `#000000` |
 | **Variable Token (`--color-black`)** | `#010101` | `var(--color-black)` in `:root` |
 | **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 
@@ -98,10 +98,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#0
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h1: 74px`, `--text-h1--line-height: 114%`, `--text-h1--letter-spacing: -.74px`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h2-md: 64px`, `--text-h2-md--line-height: 114%`, `--text-h2-md--letter-spacing: -.64px`; rule `h2` (`font-size: var(--text-p1)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h1: 74px`, `--text-h1--line-height: 114%`, `--text-h1--letter-spacing: -.74px`; rule `).h1` (`font-size: var(--text-h1)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`, `font-weight: var(--font-we...`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h2-md: 64px`, `--text-h2-md--line-height: 114%`, `--text-h2-md--letter-spacing: -.64px`; rule `).h2` (`font-size: var(--text-h2-md)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`, `font-weight: var(--font-we...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-h1--letter-spacing: -.74px`, `--text-h1-md--letter-spacing: -1.52px`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-h1--letter-spacing: -.74px`, `--text-h1-md--letter-spacing: -1.52px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,9 +111,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `klad-design` stylesheet.
 - **Selector `button`**: `transition: opacity .15s linear` extracted from `klad-design` stylesheet.
-- **Selector `.button:after`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `klad-design` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.duration-200>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -143,7 +141,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#0
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.pt-20>) — Ksusha Ksusha Ksusha             | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.absolute>   ) | https://klad.design/                 │
+│ [ FOOTER (<footer.site-header>) | https://klad.design/                 │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -163,21 +161,21 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e6e6e6` / `#0
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.pt-20>) — 1-Col (Ksusha Ksusha Ksus)        | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.absolute>   ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.site-header>) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `klad-design`)**:
-   - Landmark `<header class="site-header top-0">` (`150x900px`) hosting `Multidisciplinary Design Syndicate –` navigation (`About · Work · Process · Expectations · Pricing`), DOM attributes (`data-theme="light"`, `data-precedence="next"`, `data-page-noise="true"`, `data-active`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="site-header top-0">` (`150x900px`) hosting `Multidisciplinary Design Syndicate –` navigation (`About · Work · Process · Expectations · Pricing`), DOM attributes (`data-theme="light"`, `data-state="closed"`, `data-label="© Klad syndicate."`, `data-label="All Rights Reserved."`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.transition-colors> — `KLAD SYNDICATE KLAD SYNDICATE KLAD`)**:
    - Landmark `<section class="transition-colors">` presenting display lead `KLAD SYNDICATE KLAD SYNDICATE KLAD SYNDICATE KLAD...` and copy excerpt *"We are a multidisciplinary design syndicate offering comprehensiv"* over `#e6e6e6` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.duration-200> — `Klad Syndicate Klad Syndicate Klad`)**:
-   - Landmark `<section class="duration-200">` rendering section `Klad Syndicate Klad Syndicate Klad Syndicate Klad...` with copy *"We actively avoid repeating ourselves. Our process may seem chaot"*, asset references (`logo-still.31i0fmdt_igcj.svg`, `world.39sfmav5iqip_.svg`, `1myj9p5-zqliw.css`, `3wl6p7zgws1t-.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="duration-200">` rendering section `Klad Syndicate Klad Syndicate Klad Syndicate Klad...` with copy *"We actively avoid repeating ourselves. Our process may seem chaot"*, asset references (`logo-still.31i0fmdt_igcj.svg`, `world.39sfmav5iqip_.svg`, `1myj9p5-zqliw.css`, `klad.design`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.pt-20> — `Team 专责小组 Team 专责小组 Team 专责小组 Team`)**:
-   - Landmark `<section class="pt-20 z-1">` framing `Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组...` and `Ksusha Ksusha Ksusha Ksusha Ksusha Ksusha` (*"As a small team, we deliberately limit the number of projects we "*) with `#808080` surface cards, `#000000` accents, and `strong { font-weight:bolder }`.
-5. **Colophon & Global Directory Footer (<footer.absolute> — `https://klad.design/`)**:
-   - Landmark `<footer class="absolute">` anchoring `Multidisciplinary Design Syndica` footer links (`About · Work · Process · Expectations · Pricing`), copy *"Retail & E-commerce"*, and `#808080` structural dividers.
+   - Landmark `<section class="pt-20 z-1">` framing `Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组...` and `Ksusha Ksusha Ksusha Ksusha Ksusha Ksusha` (*"As a small team, we deliberately limit the number of projects we "*) with `#808080` surface cards, `#000000` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+5. **Colophon & Global Directory Footer (<footer.site-header> — `https://klad.design/`)**:
+   - Landmark `<footer class="site-header">` anchoring `Multidisciplinary Design Syndica` footer links (`About · Work · Process · Expectations · Pricing`), copy *"Retail & E-commerce"*, and `#b3b3b3` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `KLAD SYNDICATE KLAD SYNDICATE KLAD SYNDICATE KLAD...` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `14%`): Active landmark `Section @ 14%` · sticky/fixed elements: `2`
@@ -239,9 +237,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e6e6e6` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#808080` — grounded in `.bg-gray { background-color: gray }` (`#808080`)
-- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#808080` — grounded in `.case-close { color: gray }` (`#808080`)
-- **Structural Hairline Border**: `#808080` — grounded in hairline divider derived from `.case-close { color: gray }` (`#808080`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#666666` — grounded in contrast-calibrated muted step derived from `.case-close { color: gray }` (`#808080`)
+- **Structural Hairline Border**: `#b3b3b3` — grounded in calibrated hairline divider step between `#e6e6e6` and `#000000`
 - **Variable Token (`--color-black`)**: `#010101` — grounded in `var(--color-black)` in `:root`
 - **Variable Token (`--color-white`)**: `#ffffff` — grounded in `var(--color-white)` in `:root`
 
@@ -259,28 +257,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Helvetica Now Display`
 - **Body Font Stack**: `Helvetica Now Display`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h1: 74px`, `--text-h1--line-height: 114%`, `--text-h1--letter-spacing: -.74px`
-- **H2 Section Rule**: live computed `h2` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h2-md: 64px`, `--text-h2-md--line-height: 114%`, `--text-h2-md--letter-spacing: -.64px`; rule `h2` (`font-size: var(--text-p1)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h1: 74px`, `--text-h1--line-height: 114%`, `--text-h1--letter-spacing: -.74px`; rule `).h1` (`font-size: var(--text-h1)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`, `font-weight: var(--font-we...`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 151.2px`, `line-height: 136.08px`, `font-weight: 400`); CSS variables `--text-h2-md: 64px`, `--text-h2-md--line-height: 114%`, `--text-h2-md--letter-spacing: -.64px`; rule `).h2` (`font-size: var(--text-h2-md)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tw-tracking,var...`, `font-weight: var(--font-we...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-h1--letter-spacing: -.74px`, `--text-h1-md--letter-spacing: -1.52px`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-h1--letter-spacing: -.74px`, `--text-h1-md--letter-spacing: -1.52px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `klad-design` (`Multidisciplinary Design Syndicate – KLAD`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `klad-design`)**:
-   - DOM & Selectors: Landmark `<header class="site-header top-0">` (`150x900px`) hosting `Multidisciplinary Design Syndicate –` navigation (`About · Work · Process · Expectations · Pricing`), DOM attributes (`data-theme="light"`, `data-precedence="next"`, `data-page-noise="true"`, `data-active`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `klad-design`)` (`klad-design`) adapts across `@media (min-width:768px)`, `@media (min-width:48rem)`, `@media (min-width:96rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `About · Work · Process · Expectations · Pricing`.
+   - DOM & Selectors: Landmark `<header class="site-header top-0">` (`150x900px`) hosting `Multidisciplinary Design Syndicate –` navigation (`About · Work · Process · Expectations · Pricing`), DOM attributes (`data-theme="light"`, `data-state="closed"`, `data-label="© Klad syndicate."`, `data-label="All Rights Reserved."`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — klad-design)** (`klad-design`) adapts across `@media (min-width:768px)`, `@media (min-width:48rem)`, `@media (min-width:96rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `About · Work · Process · Expectations · Pricing`.
 2. **Hero Stage & Focal Lead (<section.transition-colors> — `KLAD SYNDICATE KLAD SYNDICATE KLAD`)**:
    - DOM & Selectors: Landmark `<section class="transition-colors">` presenting display lead `KLAD SYNDICATE KLAD SYNDICATE KLAD SYNDICATE KLAD...` and copy excerpt *"We are a multidisciplinary design syndicate offering comprehensiv"* over `#e6e6e6` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#e6e6e6` background with `#000000` headline `KLAD SYNDICATE KLAD SYNDICATE KLAD SYNDICATE KLAD...`.
 3. **Primary Showcase & Content Grid (<section.duration-200> — `Klad Syndicate Klad Syndicate Klad`)**:
-   - DOM & Selectors: Landmark `<section class="duration-200">` rendering section `Klad Syndicate Klad Syndicate Klad Syndicate Klad...` with copy *"We actively avoid repeating ourselves. Our process may seem chaot"*, asset references (`logo-still.31i0fmdt_igcj.svg`, `world.39sfmav5iqip_.svg`, `1myj9p5-zqliw.css`, `3wl6p7zgws1t-.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.duration-200> — `Klad Syndicate Klad Syndicate Klad`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 3px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="duration-200">` rendering section `Klad Syndicate Klad Syndicate Klad Syndicate Klad...` with copy *"We actively avoid repeating ourselves. Our process may seem chaot"*, asset references (`logo-still.31i0fmdt_igcj.svg`, `world.39sfmav5iqip_.svg`, `1myj9p5-zqliw.css`, `klad.design`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.duration-200> — Klad Syndicate Klad Syndicate Klad)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 3px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.pt-20> — `Team 专责小组 Team 专责小组 Team 专责小组 Team`)**:
-   - DOM & Selectors: Landmark `<section class="pt-20 z-1">` framing `Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组...` and `Ksusha Ksusha Ksusha Ksusha Ksusha Ksusha` (*"As a small team, we deliberately limit the number of projects we "*) with `#808080` surface cards, `#000000` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.pt-20> — `Team 专责小组 Team 专责小组 Team 专责小组 Team`)` uses `0px` (sharp unrounded corners) radii, `#000000` highlights, and assets (logo-still.31i0fmdt_igcj.svg, world.39sfmav5iqip_.svg, 1myj9p5-zqliw.css).
-5. **Colophon & Global Directory Footer (<footer.absolute> — `https://klad.design/`)**:
-   - DOM & Selectors: Landmark `<footer class="absolute">` anchoring `Multidisciplinary Design Syndica` footer links (`About · Work · Process · Expectations · Pricing`), copy *"Retail & E-commerce"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.absolute> — `https://klad.design/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `3px` grid gap and attributes (data-theme="light", data-precedence="next", data-page-noise="true").
+   - DOM & Selectors: Landmark `<section class="pt-20 z-1">` framing `Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组 Team 专责小组...` and `Ksusha Ksusha Ksusha Ksusha Ksusha Ksusha` (*"As a small team, we deliberately limit the number of projects we "*) with `#808080` surface cards, `#000000` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.pt-20> — Team 专责小组 Team 专责小组 Team 专责小组 Team)** uses `0px` (sharp unrounded corners) radii, `#000000` highlights, and assets (logo-still.31i0fmdt_igcj.svg, world.39sfmav5iqip_.svg, 1myj9p5-zqliw.css).
+5. **Colophon & Global Directory Footer (<footer.site-header> — `https://klad.design/`)**:
+   - DOM & Selectors: Landmark `<footer class="site-header">` anchoring `Multidisciplinary Design Syndica` footer links (`About · Work · Process · Expectations · Pricing`), copy *"Retail & E-commerce"*, and `#b3b3b3` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-header> — https://klad.design/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `3px` grid gap and attributes (data-theme="light", data-state="closed", data-label="© Klad syndicate.").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We are a multidisciplinary design syndicate offering comprehensive solutions for a..."*
@@ -291,21 +289,21 @@ Scaffold `klad-design` (`Multidisciplinary Design Syndicate – KLAD`) with thes
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`klad-design`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `klad-design` stylesheet.
 - **Selector `button`**: `transition: opacity .15s linear` extracted from `klad-design` stylesheet.
-- **Selector `.button:after`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `klad-design` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.duration-200>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6793px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: KLAD SYNDICATE KLAD SYNDICA... (0%) -> Section @ 14% (14%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (29%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (43%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (58%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (72%) -> BOOK A CALL BOOK A CALL BOO... (87%) -> KLAD SYNDICATE KLAD SYNDICA... (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, SPA), `/pricing` (listing, direct), `/process` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`klad-design`)**: Orchestrate `<section.transition-colors>` (`KLAD SYNDICATE KLAD SYNDICATE KLA...`, `151.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`klad-design`)**: Implement `native` progression up to `6793px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`klad-design`)**: KLAD SYNDICATE KLAD SYNDICA... (0%) -> Section @ 14% (14%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (29%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (43%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (58%) -> TEAM 专责小组 TEAM 专责小组 TEAM 专责... (72%) -> BOOK A CALL BOOK A CALL BOO... (87%) -> KLAD SYNDICATE KLAD SYNDICA... (100%).
+- **Hover & State Micro-Physics (`klad-design`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.transition-colors>` and `<section.duration-200>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`klad-design`)**: Scaffold internal routes `/work` (listing, SPA), `/pricing` (listing, direct), `/process` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `klad-design`.

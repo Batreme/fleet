@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: giordanobetti-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "giordanobetti-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#171717` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Giordano Betti - Independent Cinematographer** (`https://giordanobetti.com/`). Giordano Betti is an independent cinematographer and Director of Photography based in Tuscany, Italy.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#171717` / `#ffffff`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffffff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Host Grotesk` across display (`Giordano Betti - Independent Cinemat`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 21.6px`, padding `21.6px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 21.6px`, padding `21.6px`) with `cubic-bezier(.4,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -61,10 +61,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#171717` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#171717` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `50 { background-color: black }` (`#000000`) |
-| **Interactive Accent / Highlight** | `#ffffff` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#ffffff` | secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#ffffff` | hairline divider derived from secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#2a2a2a` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#aeaeae` | contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#4a4a4a` | calibrated hairline divider step between `#171717` and `#ffffff` |
+| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -96,10 +97,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#171717` / `#
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 62.0px`, `line-height: 1.08`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 62.048px`, `line-height: 49.6384px`, `font-weight: 400`, `letter-spacing: -1%`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,10 +110,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#171717` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `giordanobetti-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `giordanobetti-com` stylesheet.
+- **Selector `<header.header>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.2,1), transform 0.3s cubic-bezier(.4,0,.2,1)` calibrated for `giordanobetti-com`.
+- **Selector `<section.home-content>`**: `transition: transform 0.55s cubic-bezier(.4,0,.2,1), opacity 0.55s cubic-bezier(.4,0,.2,1)` calibrated for `giordanobetti-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.home-content__footer>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -165,15 +166,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#171717` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `giordanobetti-com`)**:
-   - Landmark `<header class="header js-header">` (`1440x123px`) hosting `Giordano Betti - Independent Cinemat` navigation (`instagram instagram · youtube youtube · linkedin linkedin`), DOM attributes (`data-v-ad171e27`, `data-v-67aeeb6a`, `data-v-6d80a5f8`, `data-v-794a89b8`), and stylesheet rule `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="header js-header">` (`1440x123px`) hosting `Giordano Betti - Independent Cinemat` navigation (`instagram instagram · youtube youtube · linkedin linkedin`), DOM attributes (`data-v-ad171e27`, `data-v-67aeeb6a`, `data-v-6d80a5f8`, `data-v-794a89b8`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.home-content> — `Giordano Betti - Independent Cinem`)**:
    - Landmark `<section class="home-content f-grid">` presenting display lead `Giordano Betti - Independent Cinematographer` and copy excerpt *"Accademia Bizantina"* over `#171717` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.home-content__footer> — `AVAVAV X ADIDAS SS25`)**:
-   - Landmark `<section class="home-content__footer f-grid">` rendering section `AVAVAV X ADIDAS SS25` with copy *"Cinematographer 1AC Colorist"*, asset references (`entry.B8GcDMgn.css`, `Footer.BHv6vXkB.css`, `Action.C2i8mHMB.css`, `MoZuWBAS.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="home-content__footer f-grid">` rendering section `AVAVAV X ADIDAS SS25` with copy *"Cinematographer 1AC Colorist"*, asset references (`entry.B8GcDMgn.css`, `Footer.BHv6vXkB.css`, `Action.C2i8mHMB.css`, `pages.Ds_YgbXI.css`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.f-grid> — `Parlami D'Amore Mariu`)**:
-   - Landmark `<section class="home-content__footer f-grid">` framing `Parlami D'Amore Mariu` and `60 years of Felsina` (*"Livestream director"*) with `#000000` surface cards, `#ffffff` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="home-content__footer f-grid">` framing `Parlami D'Amore Mariu` and `60 years of Felsina` (*"Livestream director"*) with `#2a2a2a` surface cards, `#ffffff` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.header__section> — `https://giordanobetti.com/`)**:
-   - Landmark `<footer class="header__section">` anchoring `Giordano Betti - Independent Cin` footer links (`instagram instagram · youtube youtube · linkedin linkedin`), copy *"An independent cinematographer and director of photography b"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="header__section">` anchoring `Giordano Betti - Independent Cin` footer links (`instagram instagram · youtube youtube · linkedin linkedin`), copy *"An independent cinematographer and director of photography b"*, and `#4a4a4a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `AVAVAV X ADIDAS SS25` · sticky/fixed elements: `7`
 
@@ -193,7 +194,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#171717` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffffff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Host Grotesk` across display (`Giordano Betti - Independent Cinemat`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 21.6px`, padding `21.6px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 21.6px`, padding `21.6px`) with `cubic-bezier(.4,0,.2,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `giordanobetti-com` in your global stylesheet:
@@ -222,10 +223,11 @@ Declare and consume these exact custom properties extracted from `giordanobetti-
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#171717` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `50 { background-color: black }` (`#000000`)
-- **Interactive Accent / Highlight**: `#ffffff` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#ffffff` — grounded in secondary opacity step of live computed `h1` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#ffffff` — grounded in hairline divider derived from secondary opacity step of live computed `h1` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#2a2a2a` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#aeaeae` — grounded in contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#4a4a4a` — grounded in calibrated hairline divider step between `#171717` and `#ffffff`
+- **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -241,28 +243,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Host Grotesk`
 - **Body Font Stack**: `Host Grotesk`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 62.0px`, `line-height: 1.08`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 62.048px`, `line-height: 49.6384px`, `font-weight: 400`, `letter-spacing: -1%`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `giordanobetti-com` (`Giordano Betti - Independent Cinematographer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `giordanobetti-com`)**:
-   - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x123px`) hosting `Giordano Betti - Independent Cinemat` navigation (`instagram instagram · youtube youtube · linkedin linkedin`), DOM attributes (`data-v-ad171e27`, `data-v-67aeeb6a`, `data-v-6d80a5f8`, `data-v-794a89b8`), and stylesheet rule `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `giordanobetti-com`)` (`giordanobetti-com`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(.4,0,.2,1)` transitions and links `instagram instagram · youtube youtube · linkedin linkedin`.
+   - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x123px`) hosting `Giordano Betti - Independent Cinemat` navigation (`instagram instagram · youtube youtube · linkedin linkedin`), DOM attributes (`data-v-ad171e27`, `data-v-67aeeb6a`, `data-v-6d80a5f8`, `data-v-794a89b8`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — giordanobetti-com)** (`giordanobetti-com`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(.4,0,.2,1)` transitions and links `instagram instagram · youtube youtube · linkedin linkedin`.
 2. **Hero Stage & Focal Lead (<section.home-content> — `Giordano Betti - Independent Cinem`)**:
    - DOM & Selectors: Landmark `<section class="home-content f-grid">` presenting display lead `Giordano Betti - Independent Cinematographer` and copy excerpt *"Accademia Bizantina"* over `#171717` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#171717` background with `#ffffff` headline `Giordano Betti - Independent Cinematographer`.
 3. **Primary Showcase & Content Grid (<section.home-content__footer> — `AVAVAV X ADIDAS SS25`)**:
-   - DOM & Selectors: Landmark `<section class="home-content__footer f-grid">` rendering section `AVAVAV X ADIDAS SS25` with copy *"Cinematographer 1AC Colorist"*, asset references (`entry.B8GcDMgn.css`, `Footer.BHv6vXkB.css`, `Action.C2i8mHMB.css`, `MoZuWBAS.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home-content__footer> — `AVAVAV X ADIDAS SS25`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 21.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `21.6px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home-content__footer f-grid">` rendering section `AVAVAV X ADIDAS SS25` with copy *"Cinematographer 1AC Colorist"*, asset references (`entry.B8GcDMgn.css`, `Footer.BHv6vXkB.css`, `Action.C2i8mHMB.css`, `pages.Ds_YgbXI.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home-content__footer> — AVAVAV X ADIDAS SS25)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 21.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `21.6px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.f-grid> — `Parlami D'Amore Mariu`)**:
-   - DOM & Selectors: Landmark `<section class="home-content__footer f-grid">` framing `Parlami D'Amore Mariu` and `60 years of Felsina` (*"Livestream director"*) with `#000000` surface cards, `#ffffff` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.f-grid> — `Parlami D'Amore Mariu`)` uses `0px` (sharp unrounded corners) radii, `#ffffff` highlights, and assets (entry.B8GcDMgn.css, Footer.BHv6vXkB.css, Action.C2i8mHMB.css).
+   - DOM & Selectors: Landmark `<section class="home-content__footer f-grid">` framing `Parlami D'Amore Mariu` and `60 years of Felsina` (*"Livestream director"*) with `#2a2a2a` surface cards, `#ffffff` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.f-grid> — Parlami D'Amore Mariu)** uses `0px` (sharp unrounded corners) radii, `#ffffff` highlights, and assets (entry.B8GcDMgn.css, Footer.BHv6vXkB.css, Action.C2i8mHMB.css).
 5. **Colophon & Global Directory Footer (<footer.header__section> — `https://giordanobetti.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="header__section">` anchoring `Giordano Betti - Independent Cin` footer links (`instagram instagram · youtube youtube · linkedin linkedin`), copy *"An independent cinematographer and director of photography b"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.header__section> — `https://giordanobetti.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `21.6px` lateral canvas padding with `21.6px` grid gap and attributes (data-v-ad171e27, data-v-67aeeb6a, data-v-6d80a5f8).
+   - DOM & Selectors: Landmark `<footer class="header__section">` anchoring `Giordano Betti - Independent Cin` footer links (`instagram instagram · youtube youtube · linkedin linkedin`), copy *"An independent cinematographer and director of photography b"*, and `#4a4a4a` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.header__section> — https://giordanobetti.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `21.6px` lateral canvas padding with `21.6px` grid gap and attributes (data-v-ad171e27, data-v-67aeeb6a, data-v-6d80a5f8).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Accademia Bizantina"*
@@ -273,19 +275,21 @@ Scaffold `giordanobetti-com` (`Giordano Betti - Independent Cinematographer`) wi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`giordanobetti-com`)**:
-- `before { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `giordanobetti-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `giordanobetti-com` stylesheet.
+- **Selector `<header.header>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.2,1), transform 0.3s cubic-bezier(.4,0,.2,1)` calibrated for `giordanobetti-com`.
+- **Selector `<section.home-content>`**: `transition: transform 0.55s cubic-bezier(.4,0,.2,1), opacity 0.55s cubic-bezier(.4,0,.2,1)` calibrated for `giordanobetti-com`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.home-content__footer>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: AVAVAV X ADIDAS SS25 (0%).
+- **Dynamic Hero Entry Choreography (`giordanobetti-com`)**: Orchestrate `<section.home-content>` (`Giordano Betti - Independent Cine...`, `62.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`giordanobetti-com`)**: Implement `native` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`giordanobetti-com`)**: AVAVAV X ADIDAS SS25 (0%).
+- **Hover & State Micro-Physics (`giordanobetti-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-content>` and `<section.home-content__footer>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `giordanobetti-com`.

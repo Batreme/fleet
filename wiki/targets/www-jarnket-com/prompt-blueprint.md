@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-jarnket-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-jarnket-com"
 status: analyzed
 capture: live
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **JarnKet · Ketsadaphone Boutpanyda, web engineer in Vientiane** (`https://www.jarnket.com/`). Software engineer in Vientiane, Laos and WorldSkills ASEAN 2025 Web Technologies Expert, building fast, accessible React and Next.js inte...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2563eb`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#2563eb` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2563eb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Chakra Petch` for display copy (`JARN KET`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1376px` container bounds (`gap: .125rem`, padding `.125rem`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9731px` / doc `10631px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `.125rem` lateral canvas padding with `.125rem` grid gap.
-- **Border Radius Scale**: `.3125rem`, `.375rem`, `.25rem`, `2px`.
+- **Border Radius Scale**: `0.312rem`, `0.375rem`, `0.25rem`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: .125rem`).
@@ -60,7 +60,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f5f5` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1a1a1a` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f4f5f7` | `var(--jk-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#2563eb` | `var(--site-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#62666e` | `var(--jk-muted)` in `:root` |
@@ -98,8 +98,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 151.176px`, `line-height: 123.965px`, `font-weight: 600`, `letter-spacing: -3.02353px`); CSS variables `--font-display: "Chakra Petch", "Chakra Petch Fallback"`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 129.6px`, `line-height: 111.456px`, `font-weight: 600`, `letter-spacing: -1.944px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`.
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,9 +109,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 - **Extracted Timing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.4,0,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .001ms!important` extracted from `www-jarnket-com` stylesheet.
-- **Selector `.transition`**: `transition: .15s` extracted from `www-jarnket-com` stylesheet.
-- **Selector `border-color\]`**: `transition: .15s` extracted from `www-jarnket-com` stylesheet.
+- **Selector `.jk-cover-woven`**: `transition: clip-path .64s steps(16,end)` extracted from `www-jarnket-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.jk-flood>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -132,11 +130,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — JarnKet · Ketsadaphone Boutpanyda, web eng │
 │ ====================================================================== │
-│ [ <header.inset-x-0> (1440x73px)      | Index · Work · Field notes · ] │
+│ [ <header.inset-x-0> (1440x73px)      | JK JarnKet — home            ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.relative> (w=1440px)                          | │
 │ | H1: JARN KET                                                       | │
-│ | Substrate: #f5f5f5 | Ink: #1a1a1a | Accent: #2563eb                | │
+│ | Substrate: #f5f5f5 | Ink: #000000 | Accent: #2563eb                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.jk-flood>) max-w: 1376px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,15 +169,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `www-jarnket-com`)**:
-   - Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `JarnKet · Ketsadaphone Boutpanyda, w` navigation (`Index · Work · Field notes · Gallery · GitHub`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`), and stylesheet rule `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`.
+   - Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `JarnKet · Ketsadaphone Boutpanyda, w` navigation (`JK JarnKet — home`), DOM attributes (`data-site="true"`, `data-menu-item="true"`, `data-menu-item="true"`, `data-menu-item="true"`), and stylesheet rule `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `JARN KET`)**:
-   - Landmark `<section class="relative">` presenting display lead `JARN KET` and copy excerpt *"Ketsadaphone Boutpanyda — building fast, accessible interfaces wi"* over `#f5f5f5` canvas and `#1a1a1a` ink.
+   - Landmark `<section class="relative">` presenting display lead `JARN KET` and copy excerpt *"Ketsadaphone Boutpanyda — building fast, accessible interfaces wi"* over `#f5f5f5` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.jk-flood> — `J A R N K E T`)**:
-   - Landmark `<section class="jk-flood pb-28">` rendering section `J A R N K E T` with copy *"Web Technologies Expert @ WorldSkills ASEAN 2025"*, asset references (`1ccf8ef962b3f693-s.p.2xt4dxqx4hw9...`, `797e433ab948586e-s.p.1v5bejj26fx9...`, `8457265da2739722-s.p.00okbctd204v...`, `caa3a2e1cccd8315-s.p.0zr6hhvz-h9n...`), and grid rule `._8NX9hq_variable { --font-geist:"Geist", "Geist Fallback" }`.
+   - Landmark `<section class="jk-flood pb-28">` rendering section `J A R N K E T` with copy *"Web Technologies Expert @ WorldSkills ASEAN 2025"*, asset references (`1ccf8ef962b3f693-s.p.2xt4dxqx4hw9...`, `797e433ab948586e-s.p.1v5bejj26fx9...`, `8457265da2739722-s.p.00okbctd204v...`, `caa3a2e1cccd8315-s.p.0zr6hhvz-h9n...`), and grid rule `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `T o o l k i t`)**:
-   - Landmark `<section class="relative">` framing `T o o l k i t` and `UI & Styling` (*"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer"*) with `#f4f5f7` surface cards, `#2563eb` accents, and `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`.
+   - Landmark `<section class="relative">` framing `T o o l k i t` and `UI & Styling` (*"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer"*) with `#f4f5f7` surface cards, `#2563eb` accents, and `body { line-height:inherit;margin:0 }`.
 5. **Colophon & Global Directory Footer (<footer.jk-flood> — `https://www.jarnket.com/`)**:
-   - Landmark `<footer class="jk-flood relative">` anchoring `JarnKet · Ketsadaphone Boutpanyd` footer links (`Index · Work · Field notes · Gallery · GitHub`), copy *"Web Techologies Expert @World Skills ASEAN 2025"*, and `#d7d9dc` structural dividers.
+   - Landmark `<footer class="jk-flood relative">` anchoring `JarnKet · Ketsadaphone Boutpanyd` footer links (`JK JarnKet — home`), copy *"Ketsadaphone Boutpanyda — building fast, accessible interfac"*, and `#d7d9dc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `JARN KET` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `9%`): Active landmark `Section @ 9%` · sticky/fixed elements: `2`
@@ -207,9 +205,9 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f5f5f5` / `#2563eb`).
 - **Identity & Domain Context**: Software engineer in Vientiane, Laos and WorldSkills ASEAN 2025 Web Technologies Expert, building fast, accessible React and Next.js inte...
-- **Primary Substrate**: `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1a1a1a`, **Accent / Highlight**: `#2563eb`.
+- **Primary Substrate**: `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2563eb`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#2563eb` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2563eb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Chakra Petch` for display copy (`JARN KET`) with `Geist` and `Geist Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `1376px` container bounds (`gap: .125rem`, padding `.125rem`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -239,7 +237,7 @@ Declare and consume these exact custom properties extracted from `www-jarnket-co
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f5f5` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1a1a1a` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f4f5f7` — grounded in `var(--jk-bg)` in `:root`
 - **Interactive Accent / Highlight**: `#2563eb` — grounded in `var(--site-accent)` in `:root`
 - **Secondary / Muted Copy**: `#62666e` — grounded in `var(--jk-muted)` in `:root`
@@ -253,7 +251,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: .125rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.125rem` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`
-- **Corner Radii**: `.3125rem`, `.375rem`, `.25rem`, `2px`
+- **Corner Radii**: `0.312rem`, `0.375rem`, `0.25rem`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Chakra Petch`
@@ -261,52 +259,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Geist Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 151.176px`, `line-height: 123.965px`, `font-weight: 600`, `letter-spacing: -3.02353px`); CSS variables `--font-display: "Chakra Petch", "Chakra Petch Fallback"`
 - **H2 Section Rule**: live computed `h2` (`font-size: 129.6px`, `line-height: 111.456px`, `font-weight: 600`, `letter-spacing: -1.944px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-jarnket-com` (`JarnKet · Ketsadaphone Boutpanyda, web engineer in Vientiane`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `www-jarnket-com`)**:
-   - DOM & Selectors: Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `JarnKet · Ketsadaphone Boutpanyda, w` navigation (`Index · Work · Field notes · Gallery · GitHub`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`), and stylesheet rule `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.inset-x-0> — `www-jarnket-com`)` (`www-jarnket-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Index · Work · Field notes · Gallery · GitHub`.
+   - DOM & Selectors: Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `JarnKet · Ketsadaphone Boutpanyda, w` navigation (`JK JarnKet — home`), DOM attributes (`data-site="true"`, `data-menu-item="true"`, `data-menu-item="true"`, `data-menu-item="true"`), and stylesheet rule `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.inset-x-0> — www-jarnket-com)** (`www-jarnket-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `JK JarnKet — home`.
 2. **Hero Stage & Focal Lead (<section.relative> — `JARN KET`)**:
-   - DOM & Selectors: Landmark `<section class="relative">` presenting display lead `JARN KET` and copy excerpt *"Ketsadaphone Boutpanyda — building fast, accessible interfaces wi"* over `#f5f5f5` canvas and `#1a1a1a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5f5f5` background with `#1a1a1a` headline `JARN KET`.
+   - DOM & Selectors: Landmark `<section class="relative">` presenting display lead `JARN KET` and copy excerpt *"Ketsadaphone Boutpanyda — building fast, accessible interfaces wi"* over `#f5f5f5` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5f5f5` background with `#000000` headline `JARN KET`.
 3. **Primary Showcase & Content Grid (<section.jk-flood> — `J A R N K E T`)**:
-   - DOM & Selectors: Landmark `<section class="jk-flood pb-28">` rendering section `J A R N K E T` with copy *"Web Technologies Expert @ WorldSkills ASEAN 2025"*, asset references (`1ccf8ef962b3f693-s.p.2xt4dxqx4hw9...`, `797e433ab948586e-s.p.1v5bejj26fx9...`, `8457265da2739722-s.p.00okbctd204v...`, `caa3a2e1cccd8315-s.p.0zr6hhvz-h9n...`), and grid rule `._8NX9hq_variable { --font-geist:"Geist", "Geist Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.jk-flood> — `J A R N K E T`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: .125rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.125rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="jk-flood pb-28">` rendering section `J A R N K E T` with copy *"Web Technologies Expert @ WorldSkills ASEAN 2025"*, asset references (`1ccf8ef962b3f693-s.p.2xt4dxqx4hw9...`, `797e433ab948586e-s.p.1v5bejj26fx9...`, `8457265da2739722-s.p.00okbctd204v...`, `caa3a2e1cccd8315-s.p.0zr6hhvz-h9n...`), and grid rule `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.jk-flood> — J A R N K E T)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1376px`, `gap: .125rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.125rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `T o o l k i t`)**:
-   - DOM & Selectors: Landmark `<section class="relative">` framing `T o o l k i t` and `UI & Styling` (*"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer"*) with `#f4f5f7` surface cards, `#2563eb` accents, and `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `T o o l k i t`)` uses `.3125rem`, `.375rem`, `.25rem`, `2px` radii, `#2563eb` highlights, and assets (1ccf8ef962b3f693-s.p.2xt4dxqx4hw9..., 797e433ab948586e-s.p.1v5bejj26fx9..., 8457265da2739722-s.p.00okbctd204v...).
+   - DOM & Selectors: Landmark `<section class="relative">` framing `T o o l k i t` and `UI & Styling` (*"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer"*) with `#f4f5f7` surface cards, `#2563eb` accents, and `body { line-height:inherit;margin:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — T o o l k i t)** uses `0.312rem`, `0.375rem`, `0.25rem`, `2px` radii, `#2563eb` highlights, and assets (1ccf8ef962b3f693-s.p.2xt4dxqx4hw9..., 797e433ab948586e-s.p.1v5bejj26fx9..., 8457265da2739722-s.p.00okbctd204v...).
 5. **Colophon & Global Directory Footer (<footer.jk-flood> — `https://www.jarnket.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="jk-flood relative">` anchoring `JarnKet · Ketsadaphone Boutpanyd` footer links (`Index · Work · Field notes · Gallery · GitHub`), copy *"Web Techologies Expert @World Skills ASEAN 2025"*, and `#d7d9dc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.jk-flood> — `https://www.jarnket.com/`)` aligns to `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.125rem` lateral canvas padding with `.125rem` grid gap and attributes (data-precedence="next", data-href="/_next/static/immutab...", data-sdkn="@vercel/analytics/react").
+   - DOM & Selectors: Landmark `<footer class="jk-flood relative">` anchoring `JarnKet · Ketsadaphone Boutpanyd` footer links (`JK JarnKet — home`), copy *"Ketsadaphone Boutpanyda — building fast, accessible interfac"*, and `#d7d9dc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.jk-flood> — https://www.jarnket.com/)** aligns to `1376px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.125rem` lateral canvas padding with `.125rem` grid gap and attributes (data-site="true", data-menu-item="true", data-menu-item="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Ketsadaphone Boutpanyda — building fast, accessible interfaces with React & Next.j..."*
 - Copy Excerpt 2: *"Web Technologies Expert @ WorldSkills ASEAN 2025"*
 - Copy Excerpt 3: *"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer @BCEL Bank, Web..."*
-- Copy Excerpt 4: *"Web Techologies Expert @World Skills ASEAN 2025"*
+- Copy Excerpt 4: *"Ketsadaphone Boutpanyda — building fast, accessible interfaces with"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.4,0,.6,1)`
 - **Extracted Stylesheet Rules (`www-jarnket-com`)**:
 - `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`
-- `._8NX9hq_variable { --font-geist:"Geist", "Geist Fallback" }`
 - `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`
-- `.z61v7q_variable { --font-geist-mono:"Geist Mono", "Geist Mono Fallback" }`
-- `after { box-sizing:border-box;border:0 solid e5e7eb }`
+- `body { line-height:inherit;margin:0 }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .001ms!important` extracted from `www-jarnket-com` stylesheet.
-- **Selector `.transition`**: `transition: .15s` extracted from `www-jarnket-com` stylesheet.
-- **Selector `border-color\]`**: `transition: .15s` extracted from `www-jarnket-com` stylesheet.
+- **Selector `.jk-cover-woven`**: `transition: clip-path .64s steps(16,end)` extracted from `www-jarnket-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.inset-x-0>` and `<section.jk-flood>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10631px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: JARN KET (0%) -> Section @ 9% (9%) -> TOOLKIT (26%) -> LAOSWAY (44%) -> VANGUARD AI (61%) -> PHAPAY HACKATHON 2024 (79%) -> HAVE SOMETHING TO BUILD? (96%) -> HAVE SOMETHING TO BUILD? (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`MENU`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, direct), `/work/seemuehub` (detail, direct), `/work/laosway` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-jarnket-com`)**: Orchestrate `<section.relative>` (`JARN KET`, `151.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-jarnket-com`)**: Implement `native` progression up to `10631px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-jarnket-com`)**: JARN KET (0%) -> Section @ 9% (9%) -> TOOLKIT (26%) -> LAOSWAY (44%) -> VANGUARD AI (61%) -> PHAPAY HACKATHON 2024 (79%) -> HAVE SOMETHING TO BUILD? (96%) -> HAVE SOMETHING TO BUILD? (100%).
+- **Navigation Drawer / Menu State (`www-jarnket-com`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-jarnket-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.jk-flood>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-jarnket-com`)**: Scaffold internal routes `/blog` (listing, direct), `/work/seemuehub` (detail, direct), `/work/laosway` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-jarnket-com`.

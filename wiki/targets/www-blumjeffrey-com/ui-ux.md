@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-blumjeffrey-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -27,7 +27,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 138.24px`, `line-height: 121.651px`, `font-weight: 900`, `letter-spacing: -2.7648px`); rule `h1` (`font-size: clamp(64px,9.6vw,180px)`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 158.4px`, `line-height: 139.392px`, `font-weight: 900`, `letter-spacing: -3.168px`); rule `h2` (`font-size: clamp(64px,9vw,170px)`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); rule `p` (`font-size: clamp(2rem,4vw,4rem)`, `line-height: .9`, `font-weight: 900`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); rule `)body` (`line-height: 1.6`, `font-weight: 300`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 300`); CSS variables `--mono: "JetBrains Mono",ui-monospace,monospace`, `--ho-mono: "Barlow",sans-serif`; rule `small` (`font-size: .6rem`, `letter-spacing: .22em`, `font-weight: 600`)
 
 ---
@@ -68,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.cs-hero> — `www-blumjeffrey-com`)**:
-   - Landmark `<header class="cs-hero">` (`1440px`) hosting `Jeffrey Blum — AI Digital Creative D` navigation (`Work · Lab · Speaking · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-motion="gsap"`), and stylesheet rule `rlow_f90c7aff-module__zTBjaq__cla... { font-family:Barlow,Barlow Fallback;font-style:normal }`.
+   - Landmark `<header class="cs-hero">` (`1440px`) hosting `Jeffrey Blum — AI Digital Creative D` navigation (`Work · Lab · Speaking · About · Contact`), DOM attributes (`data-motion="gsap"`, `data-cursor="view"`, `data-cursor="view"`, `data-s="1.0"`), and stylesheet rule `.barlow_f90c7aff-module__zTBjaq__... { font-family:Barlow,Barlow Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.home> — `SHAPE VISION. BUILD SYSTEMS.`)**:
    - Landmark `<section class="home">` presenting display lead `SHAPE VISION. BUILD SYSTEMS.` and copy excerpt *"AI DIGITAL CREATIVE DIRECTOR · NEW YORK"* over `#080808` canvas and `#f5f5f0` ink.
 3. **Primary Showcase & Content Grid (<section.home-v2> — `Shape vision. Build systems.`)**:
-   - Landmark `<section class="home-v2">` rendering section `Shape vision. Build systems.` with copy *"AI Digital Creative Director · New York"*, asset references (`235a0ef330592118-s.p.b3cd1641.woff2`, `303804218d80822e-s.p.9b40bd6c.woff2`, `4f530f52d514af96-s.p.52297690.woff2`, `81cef6a21128489e-s.p.6cf41120.woff2`), and grid rule `arlow_f90c7aff-module__zTBjaq__va... { --fb:"Barlow","Barlow Fallback" }`.
+   - Landmark `<section class="home-v2">` rendering section `Shape vision. Build systems.` with copy *"AI Digital Creative Director · New York"*, asset references (`235a0ef330592118-s.p.b3cd1641.woff2`, `303804218d80822e-s.p.9b40bd6c.woff2`, `4f530f52d514af96-s.p.52297690.woff2`, `81cef6a21128489e-s.p.6cf41120.woff2`), and grid rule `.inter_16f1d632-module__AgB7uG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.clients-scene> — `Recent projects`)**:
-   - Landmark `<section class="clients-scene">` framing `Recent projects` and `M·A·C Design System` (*"Hey, Jeffrey here. I design digital experiences and the intellige"*) with `#070707` surface cards, `#378ef0` accents, and `nsed_96399e51-module__mcdnOa__cla... { font-family:Barlow Condensed,Barlow Condensed Fallback;font-style:normal }`.
+   - Landmark `<section class="clients-scene">` framing `Recent projects` and `M·A·C Design System` (*"Hey, Jeffrey here. I design digital experiences and the intellige"*) with `#070707` surface cards, `#378ef0` accents, and `.jost_4613950f-module__NhjK_q__cl... { font-family:Jost,Jost Fallback;font-style:normal }`.
 5. **Colophon & Global Directory Footer (<footer.ft> — `https://www.blumjeffrey.com`)**:
    - Landmark `<footer class="ft fixed">` anchoring `Jeffrey Blum — AI Digital Creati` footer links (`Work · Lab · Speaking · About · Contact`), copy *"From Swiss watchmakers to global beauty. Digital products, c"*, and `#2a2a2a` structural dividers.

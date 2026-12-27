@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: tabletales-crz-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `tabletales-crz-studio` (**Table Tales by CRZ.STUDIO · Board Game Collection & Play Log**)
 - **Production URL**: [https://tabletales.crz.studio/](https://tabletales.crz.studio/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#0000ff`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#08335d` / `#f7b538`)
 - **Summary**: Table Tales is a digital exhibition of board games as art: a curated collection and a living log of every night at the table. Designed an...
 - **Total Clean CSS Variables Extracted**: `45` (curated live-grounded set below)
 
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#08335d` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fdffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0000ff` | `.fCnJEG_loader { background: blue }` (`#0000ff`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.AtWhqq_archiveLink { color: blue }` (`#0000ff`) |
+| **Elevated Surface / Card Substrate** | `#1c436a` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f7b538` | live computed `p` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#f7b538` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#0000ff` | `.J3CQ6a_ledger { border-top: #0000ff }` |
+| **Structural Hairline Border** | `#3e6081` | calibrated hairline divider step between `#08335d` and `#fdffff` |
 | **Variable Token (`--color-ochre`)** | `#c98f2e` | `var(--color-ochre)` in `:root` |
 | **Variable Token (`--color-teal`)** | `#145a86` | `var(--color-teal)` in `:root` |
 | **Variable Token (`--color-night`)** | `#010e1c` | `var(--color-night)` in `:root` |
@@ -70,12 +70,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.LYh_OG_variable> — `tabletales-crz-studio`)**:
-   - Landmark `<header class="LYh_OG_variable">` (`1440x97px`) hosting `Table Tales by CRZ.STUDIO · Board Ga` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`.
+   - Landmark `<header class="LYh_OG_variable">` (`1440x97px`) hosting `Table Tales by CRZ.STUDIO · Board Ga` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-tone="dark"`, `data-hidden="false"`, `data-menu-line="true"`, `data-menu-line="true"`), and stylesheet rule `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`.
 2. **Hero Stage & Focal Lead (<section.q_m67W_hero> — `TABLE TALES`)**:
    - Landmark `<section class="q_m67W_hero">` presenting display lead `TABLE TALES` and copy excerpt *"BOARD GAMES ARE ART MADE ALIVE BY THE HANDS THAT PLAY THEM"* over `#08335d` canvas and `#fdffff` ink.
 3. **Primary Showcase & Content Grid (<section.uxasZq_variable> — `T a b l e T a l e s`)**:
-   - Landmark `<section class="uxasZq_variable">` rendering section `T a b l e T a l e s` with copy *"Board games are art made alive by the hands that play them"*, asset references (`FoundersGrotesk_Bold-s.p.2z72oy2q...`, `FoundersGrotesk_BoldItalic-s.p.2h...`, `FoundersGrotesk_Light-s.p.03ydj7u...`, `FoundersGrotesk_LightItalic-s.p.2...`), and grid rule `.LYh_OG_variable { --font-grotesk:"grotesk", "grotesk Fallback" }`.
+   - Landmark `<section class="uxasZq_variable">` rendering section `T a b l e T a l e s` with copy *"Board games are art made alive by the hands that play them"*, asset references (`FoundersGrotesk_Bold-s.p.2z72oy2q...`, `FoundersGrotesk_BoldItalic-s.p.2h...`, `FoundersGrotesk_Light-s.p.03ydj7u...`, `FoundersGrotesk_LightItalic-s.p.2...`), and grid rule `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`.
 4. **Interactive Detail & Feature Matrix (<section.O43udq_featured> — `Featured Games`)**:
-   - Landmark `<section class="O43udq_featured">` framing `Featured Games` and `The play log` (*"Every game on this shelf began as a picture someone wanted to wal"*) with `#0000ff` surface cards, `#0000ff` accents, and `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`.
+   - Landmark `<section class="O43udq_featured">` framing `Featured Games` and `The play log` (*"Every game on this shelf began as a picture someone wanted to wal"*) with `#1c436a` surface cards, `#f7b538` accents, and `.uxasZq_className { font-family:glowfor,glowfor Fallback;font-style:normal;font-weight:400 }`.
 5. **Colophon & Global Directory Footer (<footer.tUdqrq_footer> — `https://tabletales.crz.studio/`)**:
-   - Landmark `<footer class="tUdqrq_footer">` anchoring `Table Tales by CRZ.STUDIO · Boar` footer links (`Overview · Index · Archive · About · Contact`), copy *"Chosen for the worlds they build and the stories they leave "*, and `#0000ff` structural dividers.
+   - Landmark `<footer class="tUdqrq_footer">` anchoring `Table Tales by CRZ.STUDIO · Boar` footer links (`Overview · Index · Archive · About · Contact`), copy *"Chosen for the worlds they build and the stories they leave "*, and `#3e6081` structural dividers.

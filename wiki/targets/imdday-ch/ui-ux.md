@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: imdday-ch"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,9 +14,9 @@ http_status: 200
 - **Target**: `imdday-ch` (**IMDDay 2026**)
 - **Production URL**: [https://imdday.ch/](https://imdday.ch/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#bbbcc4`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#000000`)
 - **Summary**: Dirk Koy, born in 1977, is a Basel-based artist active in various fields of moving image creation. He is a digital world-builder who samp...
-- **Total Clean CSS Variables Extracted**: `53` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `50` (curated live-grounded set below)
 
 ---
 
@@ -35,11 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#b2b2b2` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#bbbcc4` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#bbbcc4` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#8e8e8e` | `.Speakers_Item { border-bottom: #8e8e8e }` |
+| **Interactive Accent / Highlight** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#404040` | contrast-calibrated muted step derived from live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#ffffff` | `.tp-svpv:focus .tp-svpv_m { border-color: #ffffff }` |
 
 ---
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.Navigation_Main> — `imdday-ch`)**:
-   - Landmark `<header class="Navigation_Main">` (`116x400px`) hosting `IMDDay 2026` navigation (`T ickets · L ineup · T imetable · G etting there · A bout`), DOM attributes (`data-tp-style="plugin-default"`, `data-engine="three.js r181"`, `data-config="%7B%22speed%22:0.2,%2..."`, `data-id="lineup"`), and stylesheet rule `selection { background: a1a1a1; color: white; }`.
+   - Landmark `<header class="Navigation_Main">` (`116x400px`) hosting `IMDDay 2026` navigation (`T ickets · L ineup · T imetable · G etting there · A bout`), DOM attributes (`data-engine="three.js r181"`, `data-config="%7B%22speed%22:0.2,%2..."`, `data-id="lineup"`, `data-config="%7B%22speed%22:0.4040..."`), and stylesheet rule `.Html_Visible { opacity: 1; }`.
 2. **Hero Stage & Focal Lead (<article.Speakers_Item> — `Getting there`)**:
-   - Landmark `<article class="Speakers_Item Stage_Node">` presenting display lead `Getting there` and copy excerpt *"Dirk Koy, born in 1977, is a Basel-based artist active in various"* over `#b2b2b2` canvas and `#ffffff` ink.
+   - Landmark `<article class="Speakers_Item Stage_Node">` presenting display lead `Getting there` and copy excerpt *"Dirk Koy, born in 1977, is a Basel-based artist active in various"* over `#b2b2b2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.Stage_Node> — `Elodie Anglade`)**:
-   - Landmark `<article class="Speakers_Item Stage_Node">` rendering section `Elodie Anglade` with copy *"In his visual logic, traces are not static. They continue to evol"*, asset references (`favicon.image-6ZC672GS.svg`, `favicon-TJBRTTS6.png`, `index.html`, `index.js`), and grid rule `.Html_Visible { opacity: 1; }`.
+   - Landmark `<article class="Speakers_Item Stage_Node">` rendering section `Elodie Anglade` with copy *"In his visual logic, traces are not static. They continue to evol"*, asset references (`index.html`, `index.css`), and grid rule `canvas { position: absolute; width: 100%; height: 100%; }`.
 4. **Interactive Detail & Feature Matrix (<article.Speakers_Item:nth(2)> — `Immo Schneider`)**:
-   - Landmark `<article class="Speakers_Item Stage_Node">` framing `Immo Schneider` and `Joëlle Bitton` (*"Elodie Anglade is a media and interaction designer based in Switz"*) with `#ffffff` surface cards, `#bbbcc4` accents, and `canvas { position: absolute; width: 100%; height: 100%; }`.
+   - Landmark `<article class="Speakers_Item Stage_Node">` framing `Immo Schneider` and `Joëlle Bitton` (*"Elodie Anglade is a media and interaction designer based in Switz"*) with `#ffffff` surface cards, `#000000` accents, and `.Speakers_Main { padding: var(--padding); }`.
 5. **Colophon & Global Directory Footer (<footer.Footer_Main> — `https://imdday.ch/`)**:
-   - Landmark `<footer class="Footer_Main">` anchoring `IMDDay 2026` footer links (`T ickets · L ineup · T imetable · G etting there · A bout`), copy *"Her work often sits at the intersection of image-making, ani"*, and `#8e8e8e` structural dividers.
+   - Landmark `<footer class="Footer_Main">` anchoring `IMDDay 2026` footer links (`T ickets · L ineup · T imetable · G etting there · A bout`), copy *"Her work often sits at the intersection of image-making, ani"*, and `#ffffff` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: citadelgroup-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,9 +14,9 @@ http_status: 200
 - **Target**: `citadelgroup-org` (**Citadel National Construction Group · Nationwide Construction**)
 - **Production URL**: [https://citadelgroup.org/](https://citadelgroup.org/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ffa500`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#ffffff` / `#a3394b`)
 - **Summary**: Citadel connects leading regional construction firms into one nationwide network, combining local expertise with national resources to de...
-- **Total Clean CSS Variables Extracted**: `79` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `71` (curated live-grounded set below)
 
 ---
 
@@ -37,17 +37,15 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f7953e` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffa500` | `.citadel-footer-brand-grid a:hover { color: orange }` (`#ffa500`) |
+| **Interactive Accent / Highlight** | `#a3394b` | `.citadel-map-partner-button.is-... { background: #a3394b }` |
 | **Secondary / Muted Copy** | `#555555` | `var(--resource-hub-text-muted)` in `:root` |
 | **Structural Hairline Border** | `#aaa69e` | `var(--resource-hub-border)` in `:root` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
 | **Variable Token (`--wp-editor-canvas-background`)** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
 | **Variable Token (`--citadel-dark-orange`)** | `#f87000` | `var(--citadel-dark-orange)` in `:root` |
 | **Variable Token (`--citadel-medium-grey`)** | `#818486` | `var(--citadel-medium-grey)` in `:root` |
 | **Variable Token (`--citadel-light-grey`)** | `#e3e3e4` | `var(--citadel-light-grey)` in `:root` |
+| **Variable Token (`--color-brand-orange-hover`)** | `#e17e00` | `var(--color-brand-orange-hover)` in `:root` |
 
 ---
 
@@ -58,29 +56,29 @@ http_status: 200
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
 | `--citadel-orange` | `#f7953e` | Color / Atmospheric Token |
 | `--citadel-dark-orange` | `#f87000` | Canvas / Surface Token |
 | `--citadel-medium-grey` | `#818486` | Color / Atmospheric Token |
 | `--citadel-light-grey` | `#e3e3e4` | Canvas / Surface Token |
+| `--citadel-black` | `#000000` | Canvas / Surface Token |
+| `--color-brand-orange` | `var(--citadel-orange)` | Brand / Palette Token |
+| `--color-brand-dark-orange` | `var(--citadel-dark-orange)` | Canvas / Surface Token |
+| `--color-brand-orange-hover` | `#e17e00` | Brand / Palette Token |
+| `--color-brand-black` | `var(--citadel-black)` | Canvas / Surface Token |
+| `--color-brand-medium-grey` | `var(--citadel-medium-grey)` | Brand / Palette Token |
+| `--color-brand-light-grey` | `var(--citadel-light-grey)` | Canvas / Surface Token |
+| `--color-bg-dark` | `var(--citadel-black)` | Canvas / Surface Token |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.citadel-site-header> — `citadelgroup-org`)**:
-   - Landmark `<header class="citadel-site-header is-over-hero">` (`1440x91px`) hosting `Citadel National Construction Group ` navigation (`About · Case Studies · Map · Principals`), DOM attributes (`data-wp-strategy="async"`, `data-loaded="true"`, `data-module="scrollspy-nav"`, `data-logo-cover-surface="hidden"`), and stylesheet rule `font-primary { font-family:var(--font-primary) }`.
+   - Landmark `<header class="citadel-site-header is-over-hero">` (`1440x91px`) hosting `Citadel National Construction Group ` navigation (`About · Case Studies · Map · Principals`), DOM attributes (`data-module="scrollspy-nav"`, `data-logo-cover-surface="hidden"`, `data-status="ready"`, `data-module="header-logo-canvas"`), and stylesheet rule `html { scroll-behavior:smooth;overflow-x:clip }`.
 2. **Hero Stage & Focal Lead (<section.citadel-hero> — `NATIONAL REACH. LOCAL EXPERTISE.`)**:
    - Landmark `<section class="citadel-hero">` presenting display lead `NATIONAL REACH. LOCAL EXPERTISE.` and copy excerpt *"Citadel National Construction Group leverages seven best-in-class"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.citadel-about> — `National Reach. Local Expertise.`)**:
-   - Landmark `<section class="citadel-about">` rendering section `National Reach. Local Expertise.` with copy *"L o c a l s t r e n g t h . N a t i o n a l s c a l e ."*, asset references (`www.googletagmanager.com`, `embed`, `theme-core.min.css`, `framework-md.min.css`), and grid rule `font-secondary { font-family:var(--font-secondary) }`.
+   - Landmark `<section class="citadel-about">` rendering section `National Reach. Local Expertise.` with copy *"L o c a l s t r e n g t h . N a t i o n a l s c a l e ."*, asset references (`www.googletagmanager.com`, `embed`, `theme-core.min.css`, `framework-md.min.css`), and grid rule `.screen-reader-text { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hi... }`.
 4. **Interactive Detail & Feature Matrix (<section.citadel-partners> — `Serving Clients With National Need`)**:
-   - Landmark `<section class="citadel-partners py-10">` framing `Serving Clients With National Needs` and `Seven firms. One connected construction network.` (*"L o c a l s t r e n g t h ."*) with `#f7953e` surface cards, `#ffa500` accents, and `font-open-sans { font-family:var(--font-base) }`.
+   - Landmark `<section class="citadel-partners py-10">` framing `Serving Clients With National Needs` and `Seven firms. One connected construction network.` (*"L o c a l s t r e n g t h ."*) with `#f7953e` surface cards, `#a3394b` accents, and `.citadel-site-header.is-header-hi... { visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-100%) }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer-meta> — `https://citadelgroup.org/`)**:
    - Landmark `<footer class="site-footer-meta">` anchoring `Citadel National Construction Gr` footer links (`About · Case Studies · Map · Principals`), copy *"N a t i o n a l s c a l e ."*, and `#aaa69e` structural dividers.

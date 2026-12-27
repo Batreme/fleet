@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-schlosshotel-kitzbuehel-com_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.schlosshotel-kitzbuehel.com/en"
 final_url: "https://www.schlosshotel-kitzbuehel.com/en"
 status: analyzed

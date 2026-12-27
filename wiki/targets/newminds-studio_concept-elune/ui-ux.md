@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: newminds-studio_concept-elune"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `newminds-studio_concept-elune` (**ELUNE — A Private Symptom Diary · New Minds Product Case**)
 - **Production URL**: [https://newminds.studio/concept-elune](https://newminds.studio/concept-elune)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4968px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#4b303a` ink, `#d8ff65` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#faf7f3` canvas, `#000000` ink, `#2e48bf` accent)
 - **Summary**: Inside ELUNE by New Minds: a calm daily check-in, a searchable symptom diary and privacy by design. Explore the iOS and Android product i...
 - **Total Clean CSS Variables Extracted**: `53` (curated live-grounded set below)
 
@@ -35,17 +35,19 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#faf7f3` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#4b303a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e6e0ef` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#d8ff65` | `.button-primary { background: #d8ff65 }` |
-| **Secondary / Muted Copy** | `#a3a4ad` | `var(--muted)` in `:root` |
+| **Interactive Accent / Highlight** | `#2e48bf` | `.hearthos-demo-button:hover { background: #2e48bf }` |
+| **Secondary / Muted Copy** | `#6d707b` | `var(--muted-2)` in `:root` |
 | **Structural Hairline Border** | `#e6ddd7` | `var(--ec-line)` in `:root` |
+| **Variable Token (`--ec-ink`)** | `#4b303a` | `var(--ec-ink)` in `:root` |
 | **Variable Token (`--ec-muted`)** | `#74666b` | `var(--ec-muted)` in `:root` |
 | **Variable Token (`--bg`)** | `#07080b` | `var(--bg)` in `:root` |
 | **Variable Token (`--bg-soft`)** | `#0d0f14` | `var(--bg-soft)` in `:root` |
 | **Variable Token (`--panel-solid`)** | `#11131a` | `var(--panel-solid)` in `:root` |
 | **Variable Token (`--text`)** | `#f5f3ef` | `var(--text)` in `:root` |
-| **Variable Token (`--muted-2`)** | `#6d707b` | `var(--muted-2)` in `:root` |
+| **Variable Token (`--muted`)** | `#a3a4ad` | `var(--muted)` in `:root` |
+| **Variable Token (`--acid`)** | `#d8ff65` | `var(--acid)` in `:root` |
 | **Variable Token (`--violet`)** | `#a88cff` | `var(--violet)` in `:root` |
 | **Variable Token (`--cyan`)** | `#78e7ff` | `var(--cyan)` in `:root` |
 
@@ -75,12 +77,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.ec-header> — `newminds-studio_concept-elune`)**:
-   - Landmark `<header class="ec-header">` (`1440x96px`) hosting `ELUNE — A Private Symptom Diary · Ne` navigation (`Our work · Meet ELUNE ↗`), DOM attributes (`data-target="newminds-studio_concept-elune"`), and stylesheet rule `font-face { font-family:EluneSerif;src:url('/elune-newsreader.ttf') format('truetype... }`.
+   - Landmark `<header class="ec-header">` (`1440x96px`) hosting `ELUNE — A Private Symptom Diary · Ne` navigation (`Our work · Meet ELUNE ↗`), DOM attributes (`data-target="newminds-studio_concept-elune"`), and stylesheet rule `.elune-case a { color:inherit;text-decoration:none }`.
 2. **Hero Stage & Focal Lead (<section.ec-hero> — `A little space to understand yours`)**:
-   - Landmark `<section class="ec-hero">` presenting display lead `A little space to understand yourself.` and copy excerpt *"A NEW MINDS PRODUCT / iOS + ANDROID"* over `#faf7f3` canvas and `#4b303a` ink.
+   - Landmark `<section class="ec-hero">` presenting display lead `A little space to understand yourself.` and copy excerpt *"A NEW MINDS PRODUCT / iOS + ANDROID"* over `#faf7f3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.ec-section> — `Less to navigate. More room to not`)**:
-   - Landmark `<section class="ec-section ec-opening">` rendering section `Less to navigate. More room to notice.` with copy *"A private symptom and cycle diary. Designed to make daily recordi"*, asset references (`concept-elune`, `elune-product-case.css`, `elune-product-today.jpg (ELUNE Today screen with a cycle overv...)`, `elune-product-symptoms.jpg (ELUNE check-in with optional intensit...)`), and grid rule `.elune-case a { color:inherit;text-decoration:none }`.
+   - Landmark `<section class="ec-section ec-opening">` rendering section `Less to navigate. More room to notice.` with copy *"A private symptom and cycle diary. Designed to make daily recordi"*, asset references (`concept-elune`, `elune-product-case.css`, `elune-product-today.jpg (ELUNE Today screen with a cycle overv...)`, `elune-product-symptoms.jpg (ELUNE check-in with optional intensit...)`), and grid rule `.elune-case img { max-width:100%;height:auto;display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.ec-feature> — `A quick check-in. At your own pace`)**:
-   - Landmark `<section class="ec-feature ec-feature-warm">` framing `A quick check-in. At your own pace.` and `Your own starting point` (*"In private testing on iPhone and Android."*) with `#e6e0ef` surface cards, `#d8ff65` accents, and `.elune-case a:focus-visible { outline:3px solid 6c4960;outline-offset:5px }`.
+   - Landmark `<section class="ec-feature ec-feature-warm">` framing `A quick check-in. At your own pace.` and `Your own starting point` (*"In private testing on iPhone and Android."*) with `#e6e0ef` surface cards, `#2e48bf` accents, and `.elune-case h2 { font-size:clamp(40px,4.4vw,64px) }`.
 5. **Colophon & Global Directory Footer (<footer.ec-footer> — `https://newminds.studio/concept-elune`)**:
    - Landmark `<footer class="ec-footer">` anchoring `ELUNE — A Private Symptom Diary ` footer links (`Our work · Meet ELUNE ↗`), copy *"Actual product interface · Example records"*, and `#e6ddd7` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-serko-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.serko.ai"
 final_url: "https://www.serko.ai/"
 status: analyzed

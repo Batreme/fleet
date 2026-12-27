@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: shorodo-nagoya"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "shorodo-nagoya"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#231f1c`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#fcfbf7`)"
 ---
 
 # UI Design System & Master Generation Blueprint: shorodo-nagoya
@@ -30,10 +30,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処** (`https://shorodo.nagoya/`). 明治十年（1877年）創業、名古屋・円頓寺本町商店街の御菓子処 松露堂。季節であんこの硬さを変え、すり蜜の熱を炭火と手で計る——看板の松露糖と、一枚ずつ手焼きする金鯱きんつば。
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#231f1c`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#fcfbf7`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fcfbf7` primary typography and `#231f1c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fcfbf7` accents.
   - **Grounded Typographic Hierarchy**: Uses `Shorodo Mincho` across display (`手の中の温度 手の中の温度`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.6px`, padding `100.8px`) with `cubic-bezier(.22,1,.30,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,14 +60,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#0d0d0d` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#fcfbf7` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#000000` | `#loader { background: black }` (`#000000`) |
-| **Interactive Accent / Highlight** | `#231f1c` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#c8834a` | live computed `h2` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#fcfbf7` | live computed `a` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#fcfbf7` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#333332` | `.rl-minor line { stroke: #333332 }` |
 | **Variable Token (`--koge`)** | `#16100b` | `var(--koge)` in `:root` |
 | **Variable Token (`--copper`)** | `#8b5a2b` | `var(--copper)` in `:root` |
+| **Variable Token (`--copper-hi`)** | `#c8834a` | `var(--copper-hi)` in `:root` |
 | **Variable Token (`--washi`)** | `#f3efe6` | `var(--washi)` in `:root` |
+| **Variable Token (`--sumi`)** | `#231f1c` | `var(--sumi)` in `:root` |
 | **Variable Token (`--enji`)** | `#7e2a2e` | `var(--enji)` in `:root` |
 | **Variable Token (`--enji-hi`)** | `#a03a3c` | `var(--enji-hi)` in `:root` |
 
@@ -118,7 +120,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 - **Selector `.skip`**: `transition: top .3s` extracted from `shorodo-nagoya` stylesheet.
 - **Selector `#loader`**: `transition: opacity 1.1s var(--ease-press),visibility 1.1s` extracted from `shorodo-nagoya` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.30,1)`)**: Governs interactive state transitions across `<nav.chrome__nav>` and `<section.chapter>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `23101px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -138,7 +140,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: 手の中の温度 手の中の温度                                                  | │
-│ | Substrate: #0d0d0d | Ink: #fcfbf7 | Accent: #231f1c                | │
+│ | Substrate: #0d0d0d | Ink: #ffffff | Accent: #fcfbf7                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.chapter>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,15 +175,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.chrome__nav> — `shorodo-nagoya`)**:
-   - Landmark `<nav class="chrome__nav">` (`247x24px`) hosting `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処` navigation (`品書き · 御案内 · EN`), DOM attributes (`data-src="assets/hero_surimitsu..."`, `data-fade`, `data-cursor="計"`, `data-cursor="観"`), and stylesheet rule `after { margin:0;padding:0;box-sizing:border-box }`.
+   - Landmark `<nav class="chrome__nav">` (`247x24px`) hosting `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処` navigation (`品書き · 御案内 · EN`), DOM attributes (`data-fade`, `data-cursor="計"`, `data-cursor="観"`, `data-parallax`), and stylesheet rule `html.lenis { height:auto }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `手の中の温度 手の中の温度`)**:
-   - Landmark `<section class="hero">` presenting display lead `手の中の温度 手の中の温度` and copy excerpt *"このページは「手の中の温度」を主題に、炭火・銅板・すり蜜・手のひらと、章が進むごとに温度が下がっていく構成でお店を紹介します。"* over `#0d0d0d` canvas and `#fcfbf7` ink.
+   - Landmark `<section class="hero">` presenting display lead `手の中の温度 手の中の温度` and copy excerpt *"このページは「手の中の温度」を主題に、炭火・銅板・すり蜜・手のひらと、章が進むごとに温度が下がっていく構成でお店を紹介します。"* over `#0d0d0d` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.chapter> — `手の中の温度 手 の 中 の 温 度`)**:
-   - Landmark `<section class="chapter history">` rendering section `手の中の温度 手 の 中 の 温 度` with copy *"銅鍋のすり蜜に、あん玉をくぐらせる手元"*, asset references (`en.html`, `tw.html`, `cn.html`, `logo_shouten.png`), and grid rule `html.lenis { height:auto }`.
+   - Landmark `<section class="chapter history">` rendering section `手の中の温度 手 の 中 の 温 度` with copy *"THE TEMPERATURE IN THE HAND"*, asset references (`en.html`, `tw.html`, `cn.html`, `logo_shouten.png`), and grid rule `.bx { word-break:keep-all;overflow-wrap:break-word;line-break:strict }`.
 4. **Interactive Detail & Feature Matrix (<section.news> — `手仕事 PHILOSOPHY`)**:
-   - Landmark `<section class="news late-in">` framing `手仕事 PHILOSOPHY` and `銘 SIGNATURE — 看板の二菓` (*"THE TEMPERATURE IN THE HAND"*) with `#000000` surface cards, `#231f1c` accents, and `.lenis.lenis-smooth { scroll-behavior:auto }`.
+   - Landmark `<section class="news late-in">` framing `手仕事 PHILOSOPHY` and `銘 SIGNATURE — 看板の二菓` (*"明治十年、甘味処として創業。 屋号は藤鎌、 名古屋・伊勢町に暖簾を掲げました。 戦火に焼かれて円頓寺本町へ —— 砂糖のない時代は"*) with `#000000` surface cards, `#fcfbf7` accents, and `budoux-ja { display:inline!important;word-break:keep-all!important; overflow-wrap:br... }`.
 5. **Colophon & Global Directory Footer (<footer.hide-cursor> — `https://shorodo.nagoya/`)**:
-   - Landmark `<footer class="hide-cursor">` anchoring `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓` footer links (`品書き · 御案内 · EN`), copy *"明治十年、甘味処として創業。 屋号は藤鎌、 名古屋・伊勢町に暖簾を掲げました。 戦火に焼かれて円頓寺本町へ —— 砂糖の"*, and `#333332` structural dividers.
+   - Landmark `<footer class="hide-cursor">` anchoring `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓` footer links (`品書き · 御案内 · EN`), copy *"2026.11.15 11月15日から、「炙り本町もなか」をはじめました。ご注文をいただいてから餡を詰め、皮をさっと炙っ"*, and `#333332` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `手の中の温度 手の中の温度` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `4%`): Active landmark `帳場 HISTORY` · sticky/fixed elements: `3`
@@ -207,11 +209,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `shorodo-nagoya` (**松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処** — `https://shorodo.nagoya/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#231f1c`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0d0d0d` / `#fcfbf7`).
 - **Identity & Domain Context**: 明治十年（1877年）創業、名古屋・円頓寺本町商店街の御菓子処 松露堂。季節であんこの硬さを変え、すり蜜の熱を炭火と手で計る——看板の松露糖と、一枚ずつ手焼きする金鯱きんつば。
-- **Primary Substrate**: `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fcfbf7`, **Accent / Highlight**: `#231f1c`.
+- **Primary Substrate**: `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#fcfbf7`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fcfbf7` primary typography and `#231f1c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0d0d0d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#fcfbf7` accents.
   - **Grounded Typographic Hierarchy**: Uses `Shorodo Mincho` across display (`手の中の温度 手の中の温度`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.6px`, padding `100.8px`) with `cubic-bezier(.22,1,.30,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -241,14 +243,16 @@ Declare and consume these exact custom properties extracted from `shorodo-nagoya
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0d0d0d` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#fcfbf7` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#000000` — grounded in `#loader { background: black }` (`#000000`)
-- **Interactive Accent / Highlight**: `#231f1c` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#c8834a` — grounded in live computed `h2` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#fcfbf7` — grounded in live computed `a` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#fcfbf7` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#333332` — grounded in `.rl-minor line { stroke: #333332 }`
 - **Variable Token (`--koge`)**: `#16100b` — grounded in `var(--koge)` in `:root`
 - **Variable Token (`--copper`)**: `#8b5a2b` — grounded in `var(--copper)` in `:root`
+- **Variable Token (`--copper-hi`)**: `#c8834a` — grounded in `var(--copper-hi)` in `:root`
 - **Variable Token (`--washi`)**: `#f3efe6` — grounded in `var(--washi)` in `:root`
+- **Variable Token (`--sumi`)**: `#231f1c` — grounded in `var(--sumi)` in `:root`
 - **Variable Token (`--enji`)**: `#7e2a2e` — grounded in `var(--enji)` in `:root`
 - **Variable Token (`--enji-hi`)**: `#a03a3c` — grounded in `var(--enji-hi)` in `:root`
 
@@ -274,45 +278,47 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `shorodo-nagoya` (`松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.chrome__nav> — `shorodo-nagoya`)**:
-   - DOM & Selectors: Landmark `<nav class="chrome__nav">` (`247x24px`) hosting `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処` navigation (`品書き · 御案内 · EN`), DOM attributes (`data-src="assets/hero_surimitsu..."`, `data-fade`, `data-cursor="計"`, `data-cursor="観"`), and stylesheet rule `after { margin:0;padding:0;box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.chrome__nav> — `shorodo-nagoya`)` (`shorodo-nagoya`) adapts across `@media (max-width:1080px)`, `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion: no-preference)`, `@media (min-width:821px)` with `cubic-bezier(.22,1,.30,1)`, `cubic-bezier(.55,0,.16,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `品書き · 御案内 · EN`.
+   - DOM & Selectors: Landmark `<nav class="chrome__nav">` (`247x24px`) hosting `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓子処` navigation (`品書き · 御案内 · EN`), DOM attributes (`data-fade`, `data-cursor="計"`, `data-cursor="観"`, `data-parallax`), and stylesheet rule `html.lenis { height:auto }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.chrome__nav> — shorodo-nagoya)** (`shorodo-nagoya`) adapts across `@media (max-width:1080px)`, `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion: no-preference)`, `@media (min-width:821px)` with `cubic-bezier(.22,1,.30,1)`, `cubic-bezier(.55,0,.16,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `品書き · 御案内 · EN`.
 2. **Hero Stage & Focal Lead (<section.hero> — `手の中の温度 手の中の温度`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `手の中の温度 手の中の温度` and copy excerpt *"このページは「手の中の温度」を主題に、炭火・銅板・すり蜜・手のひらと、章が進むごとに温度が下がっていく構成でお店を紹介します。"* over `#0d0d0d` canvas and `#fcfbf7` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#0d0d0d` background with `#fcfbf7` headline `手の中の温度 手の中の温度`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `手の中の温度 手の中の温度` and copy excerpt *"このページは「手の中の温度」を主題に、炭火・銅板・すり蜜・手のひらと、章が進むごとに温度が下がっていく構成でお店を紹介します。"* over `#0d0d0d` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#0d0d0d` background with `#ffffff` headline `手の中の温度 手の中の温度`.
 3. **Primary Showcase & Content Grid (<section.chapter> — `手の中の温度 手 の 中 の 温 度`)**:
-   - DOM & Selectors: Landmark `<section class="chapter history">` rendering section `手の中の温度 手 の 中 の 温 度` with copy *"銅鍋のすり蜜に、あん玉をくぐらせる手元"*, asset references (`en.html`, `tw.html`, `cn.html`, `logo_shouten.png`), and grid rule `html.lenis { height:auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.chapter> — `手の中の温度 手 の 中 の 温 度`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `100.8px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="chapter history">` rendering section `手の中の温度 手 の 中 の 温 度` with copy *"THE TEMPERATURE IN THE HAND"*, asset references (`en.html`, `tw.html`, `cn.html`, `logo_shouten.png`), and grid rule `.bx { word-break:keep-all;overflow-wrap:break-word;line-break:strict }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.chapter> — 手の中の温度 手 の 中 の 温 度)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `100.8px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.news> — `手仕事 PHILOSOPHY`)**:
-   - DOM & Selectors: Landmark `<section class="news late-in">` framing `手仕事 PHILOSOPHY` and `銘 SIGNATURE — 看板の二菓` (*"THE TEMPERATURE IN THE HAND"*) with `#000000` surface cards, `#231f1c` accents, and `.lenis.lenis-smooth { scroll-behavior:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.news> — `手仕事 PHILOSOPHY`)` uses `50%`, `2px`, `5px` radii, `#231f1c` highlights, and assets (en.html, tw.html, cn.html).
+   - DOM & Selectors: Landmark `<section class="news late-in">` framing `手仕事 PHILOSOPHY` and `銘 SIGNATURE — 看板の二菓` (*"明治十年、甘味処として創業。 屋号は藤鎌、 名古屋・伊勢町に暖簾を掲げました。 戦火に焼かれて円頓寺本町へ —— 砂糖のない時代は"*) with `#000000` surface cards, `#fcfbf7` accents, and `budoux-ja { display:inline!important;word-break:keep-all!important; overflow-wrap:br... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.news> — 手仕事 PHILOSOPHY)** uses `50%`, `2px`, `5px` radii, `#fcfbf7` highlights, and assets (en.html, tw.html, cn.html).
 5. **Colophon & Global Directory Footer (<footer.hide-cursor> — `https://shorodo.nagoya/`)**:
-   - DOM & Selectors: Landmark `<footer class="hide-cursor">` anchoring `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓` footer links (`品書き · 御案内 · EN`), copy *"明治十年、甘味処として創業。 屋号は藤鎌、 名古屋・伊勢町に暖簾を掲げました。 戦火に焼かれて円頓寺本町へ —— 砂糖の"*, and `#333332` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.hide-cursor> — `https://shorodo.nagoya/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `100.8px` lateral canvas padding with `25.6px` grid gap and attributes (data-src="assets/hero_surimitsu...", data-fade, data-cursor="計").
+   - DOM & Selectors: Landmark `<footer class="hide-cursor">` anchoring `松露堂 — 手の中の温度 · 明治十年創業・名古屋 円頓寺の和菓` footer links (`品書き · 御案内 · EN`), copy *"2026.11.15 11月15日から、「炙り本町もなか」をはじめました。ご注文をいただいてから餡を詰め、皮をさっと炙っ"*, and `#333332` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.hide-cursor> — https://shorodo.nagoya/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `100.8px` lateral canvas padding with `25.6px` grid gap and attributes (data-fade, data-cursor="計", data-cursor="観").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"このページは「手の中の温度」を主題に、炭火・銅板・すり蜜・手のひらと、章が進むごとに温度が下がっていく構成でお店を紹介します。"*
-- Copy Excerpt 2: *"銅鍋のすり蜜に、あん玉をくぐらせる手元"*
-- Copy Excerpt 3: *"THE TEMPERATURE IN THE HAND"*
-- Copy Excerpt 4: *"明治十年、甘味処として創業。 屋号は藤鎌、 名古屋・伊勢町に暖簾を掲げました。 戦火に焼かれて円頓寺本町へ —— 砂糖のない時代は、 どて煮を炊いて商いをつなぎまし..."*
+- Copy Excerpt 2: *"THE TEMPERATURE IN THE HAND"*
+- Copy Excerpt 3: *"明治十年、甘味処として創業。 屋号は藤鎌、 名古屋・伊勢町に暖簾を掲げました。 戦火に焼かれて円頓寺本町へ —— 砂糖のない時代は、 どて煮を炊いて商いをつなぎまし..."*
+- Copy Excerpt 4: *"2026.11.15 11月15日から、「炙り本町もなか」をはじめました。ご注文をいただいてから餡を詰め、皮をさっと炙ってお渡しします。食べ歩きにどうぞ。 写真"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.30,1)`, `cubic-bezier(.55,0,.16,1)`, `cubic-bezier(.33,1,.68,1)`
 - **Extracted Stylesheet Rules (`shorodo-nagoya`)**:
-- `after { margin:0;padding:0;box-sizing:border-box }`
 - `html.lenis { height:auto }`
-- `.lenis.lenis-smooth { scroll-behavior:auto }`
-- `video { display:block;max-width:100% }`
 - `.bx { word-break:keep-all;overflow-wrap:break-word;line-break:strict }`
+- `budoux-ja { display:inline!important;word-break:keep-all!important; overflow-wrap:br... }`
+- `.display { font-feature-settings:"palt" 1 }`
+- `.machi__vertical { font-feature-settings:"vpal" 1 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.foot__credit a`**: `transition: text-decoration-color .3s,color .3s` extracted from `shorodo-nagoya` stylesheet.
 - **Selector `.skip`**: `transition: top .3s` extracted from `shorodo-nagoya` stylesheet.
 - **Selector `#loader`**: `transition: opacity 1.1s var(--ease-press),visibility 1.1s` extracted from `shorodo-nagoya` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.30,1)`)**: Governs interactive state transitions across `<nav.chrome__nav>` and `<section.chapter>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `23101px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: 手の中の温度 手の中の温度 (0%) -> 帳場 HISTORY (4%) -> #machi (19%) -> #philosophy (31%) -> #mei (38%) -> #waru (50%) -> #kisetsu (61%) -> 品書き OKASHI (65%).
-- **Multi-Page Routes**: Scaffold internal routes `/en.html` (other, MPA), `/tw.html` (other, direct), `/cn.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`shorodo-nagoya`)**: Orchestrate `<section.hero>` (`手の中の温度 手の中の温度`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.30,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`shorodo-nagoya`)**: Implement `native` progression up to `23101px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`shorodo-nagoya`)**: 手の中の温度 手の中の温度 (0%) -> 帳場 HISTORY (4%) -> #machi (19%) -> #philosophy (31%) -> #mei (38%) -> #waru (50%) -> #kisetsu (61%) -> 品書き OKASHI (65%).
+- **Hover & State Micro-Physics (`shorodo-nagoya`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.chapter>` with `cubic-bezier(.22,1,.30,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`shorodo-nagoya`)**: Scaffold internal routes `/en.html` (other, MPA), `/tw.html` (other, direct), `/cn.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `shorodo-nagoya`.

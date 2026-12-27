@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: explorajourneys-com_int-en-explora-journal"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "explorajourneys-com_int-en-explora-journal"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#06b6d4` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#e24a4a` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: explorajourneys-com_int-en-explora-journal
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Explora Journal, A Magazine by Explora Journeys** (`https://explorajourneys.com/int/en/explora-journal`). Step aboard The Explora Journal for stories of ships and destinations, from wellness and dining to ports and cultures, told through the O...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#06b6d4` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#06b6d4` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#e24a4a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `WT Monarch Nova` for display copy (`The Explora Journal`) with `Shapiro`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1364px` container bounds (`gap: 30px`, padding `.5rem`) with `cubic-bezier(.215,.61,.355,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1364px` container bounds (`gap: 30px`, padding `.5rem`) with `cubic-bezier(.215,.61,.355,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8421px` / doc `9321px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1364px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.5rem` lateral canvas padding with `30px` grid gap.
-- **Border Radius Scale**: `5px`, `50%`, `7px`, `3px`.
+- **Border Radius Scale**: `5px`, `0.1em`, `50%`, `7px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1364px`, `gap: 30px`).
@@ -62,10 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 | **Primary Canvas Substrate** | `#f4f2ef` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#222222` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e7e1da` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#06b6d4` | `.vc-date__btn { color: #06b6d4 }` |
+| **Interactive Accent / Highlight** | `#e24a4a` | `.rc-button-red { background: #e24a4a }` |
 | **Secondary / Muted Copy** | `#666666` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#eeeeee` | `.fa-border { border: #eeeeee }` |
-| **Variable Token (`--swiper-theme-color`)** | `#007aff` | `var(--swiper-theme-color)` in stylesheet |
+| **Structural Hairline Border** | `#cccccc` | `.cmp-search__loading-indicator { border: #cccccc }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -81,11 +80,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 | `--hero-component-height-full` | `var(--hero-component-height)` | Layout / Spatial Grid Token |
 | `--gradient-angle` | `0deg` | Design System Custom Token |
 | `--contact-banner-height` | `0px` | Layout / Spatial Grid Token |
-| `--swiper-theme-color` | `#007aff` | Brand / Palette Token |
-| `--tw-bg-opacity` | `1` | Canvas / Surface Token |
-| `--tw-shadow` | `0 9px 20px rgba(0, 0, 0, .1)` | Elevation / Border Token |
 | `--explorajourneys--bg` | `#f4f2ef` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--explorajourneys--ink` | `#222222` | Primary Typography Ink (computed-derived) |
+| `--explorajourneys--surface` | `#e7e1da` | Surface Substrate (computed-derived) |
+| `--explorajourneys--accent` | `#e24a4a` | Interactive Accent (computed-derived) |
+| `--explorajourneys--muted` | `#666666` | Secondary Ink (computed-derived) |
 
 ---
 
@@ -97,10 +96,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 40.05px`, `line-height: 56.07px`, `font-weight: 400`); rule `.title` (`font-size: 24px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 40.05px`, `line-height: 56.07px`, `font-weight: 400`); rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 20px`, `line-height: 28px`, `font-weight: 100`); rule `h2` (`font-size: 1.5em`, `font-weight: bold`).
 - **Body Copy**: live computed `body` (`font-size: 15px`, `line-height: 26px`, `font-weight: 400`); rule `p` (`font-size: 13px`, `line-height: 20px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 26px`, `font-weight: 400`); rule `.label` (`font-size: 9pt`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 26px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `print`**: `transition: 1ms!important` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
-- **Selector `80%`**: `transition: cubic-bezier(.215,.61,.355,1)` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
-- **Selector `80%`**: `transition: cubic-bezier(.215,.61,.355,1)` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
+- **Selector `.simplebar-scrollbar:before`**: `transition: opacity .2s linear` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
+- **Selector `.cta-dark-btn:before`**: `transition: all .3s ease-in-out` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
+- **Selector `.cta-dark-btn.clicked:before`**: `transition: all .3s ease-in-out` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.experiencefragment>` and `<section.emag-home-grid>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9321px`, deepest scrollY reached `8421px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -134,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.emag-home-hero> (w=1440px)                    | │
 │ | H1: The Explora Journal                                            | │
-│ | Substrate: #f4f2ef | Ink: #222222 | Accent: #06b6d4                | │
+│ | Substrate: #f4f2ef | Ink: #222222 | Accent: #e24a4a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.emag-home-grid>) max-w: 1364px             | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,15 +168,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.experiencefragment> — `explorajourneys-com_int-en-explora-journal`)**:
-   - Landmark `<header class="experiencefragment header-sticky">` (`1440x0px`) hosting `The Explora Journal, A Magazine by E` navigation (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), DOM attributes (`data-destex-discover-bound`, `data-description="Scene7DefaultCSS"`, `data-component="ScrollBar"`, `data-namespace="s7classic"`), and stylesheet rule `.fa-lg { font-size:1.33333333em;line-height:.75em;vertical-align:-15% }`.
+   - Landmark `<header class="experiencefragment header-sticky">` (`1440x0px`) hosting `The Explora Journal, A Magazine by E` navigation (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), DOM attributes (`data-destex-discover-bound`, `data-acsb`, `data-reservations-component-list=".my-journeys-containe..."`, `data-okta-baseurl="https://idpb2c.explor..."`), and stylesheet rule `.fa-lg { font-size:1.33333333em;line-height:.75em;vertical-align:-15% }`.
 2. **Hero Stage & Focal Lead (<section.emag-home-hero> — `The Explora Journal`)**:
    - Landmark `<section class="emag-home-hero emag-home-hero--imageBackground">` presenting display lead `The Explora Journal` and copy excerpt *"A Magazine by Explora Journeys"* over `#f4f2ef` canvas and `#222222` ink.
 3. **Primary Showcase & Content Grid (<section.emag-home-grid> — `Introducing EXPLORA III`)**:
-   - Landmark `<section class="emag-home-grid">` rendering section `Introducing EXPLORA III` with copy *"Wrong email address Primary Email Address* Add Another Email Addr"*, asset references (`0.8.77`, `187102487`, `adalyser.js`, `insight.min.js`), and grid rule `.fa-2x { font-size:2em }`.
+   - Landmark `<section class="emag-home-grid">` rendering section `Introducing EXPLORA III` with copy *"The sea has always shaped the way we travel. But what happens whe"*, asset references (`dm.explorajourneys.com`, `explora-journal`, `explora-journal.offset-10`, `explora-journal.offset-22`), and grid rule `.fa-3x { font-size:3em }`.
 4. **Interactive Detail & Feature Matrix (<article.article-card> — `From Sea Salt to Soil`)**:
-   - Landmark `<article class="article-card card--small">` framing `From Sea Salt to Soil` and `Advocating for the Ocean` (*"Wrong email address"*) with `#e7e1da` surface cards, `#06b6d4` accents, and `.fa-3x { font-size:3em }`.
+   - Landmark `<article class="article-card card--small">` framing `From Sea Salt to Soil` and `Advocating for the Ocean` (*"Explorer, endurance swimmer and ocean advocate Lewis Pugh has ded"*) with `#e7e1da` surface cards, `#e24a4a` accents, and `.fa-5x { font-size:5em }`.
 5. **Colophon & Global Directory Footer (<footer.quotesubject> — `https://explorajourneys.com/int/en/explora-journal`)**:
-   - Landmark `<footer class="quotesubject">` anchoring `The Explora Journal, A Magazine ` footer links (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), copy *"Primary Email Address*"*, and `#eeeeee` structural dividers.
+   - Landmark `<footer class="quotesubject">` anchoring `The Explora Journal, A Magazine ` footer links (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), copy *"What does an intensive performance programme look like for o"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The Explora Journal` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `10%`): Active landmark `Section @ 10%` · sticky/fixed elements: `1`
@@ -202,13 +201,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `explorajourneys-com_int-en-explora-journal` (**The Explora Journal, A Magazine by Explora Journeys** — `https://explorajourneys.com/int/en/explora-journal`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#06b6d4` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f2ef` canvas, `#222222` ink, `#e24a4a` accent).
 - **Identity & Domain Context**: Step aboard The Explora Journal for stories of ships and destinations, from wellness and dining to ports and cultures, told through the O...
-- **Primary Substrate**: `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#222222`, **Accent / Highlight**: `#06b6d4`.
+- **Primary Substrate**: `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#222222`, **Accent / Highlight**: `#e24a4a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#06b6d4` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f2ef` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#222222` primary typography and `#e24a4a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `WT Monarch Nova` for display copy (`The Explora Journal`) with `Shapiro`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1364px` container bounds (`gap: 30px`, padding `.5rem`) with `cubic-bezier(.215,.61,.355,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1364px` container bounds (`gap: 30px`, padding `.5rem`) with `cubic-bezier(.215,.61,.355,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `explorajourneys-com_int-en-explora-journal` in your global stylesheet:
@@ -226,11 +225,11 @@ Declare and consume these exact custom properties extracted from `explorajourney
   --hero-component-height-full: var(--hero-component-height); /* Layout / Spatial Grid Token (explorajourneys-com_int-en-explora-journal) */
   --gradient-angle: 0deg; /* Design System Custom Token (explorajourneys-com_int-en-explora-journal) */
   --contact-banner-height: 0px; /* Layout / Spatial Grid Token (explorajourneys-com_int-en-explora-journal) */
-  --swiper-theme-color: #007aff; /* Brand / Palette Token (explorajourneys-com_int-en-explora-journal) */
-  --tw-bg-opacity: 1; /* Canvas / Surface Token (explorajourneys-com_int-en-explora-journal) */
-  --tw-shadow: 0 9px 20px rgba(0, 0, 0, .1); /* Elevation / Border Token (explorajourneys-com_int-en-explora-journal) */
   --explorajourneys--bg: #f4f2ef; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (explorajourneys-com_int-en-explora-journal) */
   --explorajourneys--ink: #222222; /* Primary Typography Ink (computed-derived) (explorajourneys-com_int-en-explora-journal) */
+  --explorajourneys--surface: #e7e1da; /* Surface Substrate (computed-derived) (explorajourneys-com_int-en-explora-journal) */
+  --explorajourneys--accent: #e24a4a; /* Interactive Accent (computed-derived) (explorajourneys-com_int-en-explora-journal) */
+  --explorajourneys--muted: #666666; /* Secondary Ink (computed-derived) (explorajourneys-com_int-en-explora-journal) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -238,10 +237,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f2ef` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#222222` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e7e1da` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#06b6d4` — grounded in `.vc-date__btn { color: #06b6d4 }`
+- **Interactive Accent / Highlight**: `#e24a4a` — grounded in `.rc-button-red { background: #e24a4a }`
 - **Secondary / Muted Copy**: `#666666` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#eeeeee` — grounded in `.fa-border { border: #eeeeee }`
-- **Variable Token (`--swiper-theme-color`)**: `#007aff` — grounded in `var(--swiper-theme-color)` in stylesheet
+- **Structural Hairline Border**: `#cccccc` — grounded in `.cmp-search__loading-indicator { border: #cccccc }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -251,59 +249,61 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1364px`, `gap: 30px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce),print`, `@media only screen and (max-width:768px)`, `@media only screen and (max-width:360px)`, `@media only screen and (min-width:768px) and (max-width:1024px)`
-- **Corner Radii**: `5px`, `50%`, `7px`, `3px`
+- **Corner Radii**: `5px`, `0.1em`, `50%`, `7px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `WT Monarch Nova`
 - **Body Font Stack**: `Shapiro`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 40.05px`, `line-height: 56.07px`, `font-weight: 400`); rule `.title` (`font-size: 24px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 40.05px`, `line-height: 56.07px`, `font-weight: 400`); rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 20px`, `line-height: 28px`, `font-weight: 100`); rule `h2` (`font-size: 1.5em`, `font-weight: bold`)
 - **Body Copy Rule**: live computed `body` (`font-size: 15px`, `line-height: 26px`, `font-weight: 400`); rule `p` (`font-size: 13px`, `line-height: 20px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 26px`, `font-weight: 400`); rule `.label` (`font-size: 9pt`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 26px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `explorajourneys-com_int-en-explora-journal` (`The Explora Journal, A Magazine by Explora Journeys`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.experiencefragment> — `explorajourneys-com_int-en-explora-journal`)**:
-   - DOM & Selectors: Landmark `<header class="experiencefragment header-sticky">` (`1440x0px`) hosting `The Explora Journal, A Magazine by E` navigation (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), DOM attributes (`data-destex-discover-bound`, `data-description="Scene7DefaultCSS"`, `data-component="ScrollBar"`, `data-namespace="s7classic"`), and stylesheet rule `.fa-lg { font-size:1.33333333em;line-height:.75em;vertical-align:-15% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.experiencefragment> — `explorajourneys-com_int-en-explora-journal`)` (`explorajourneys-com_int-en-explora-journal`) adapts across `@media (prefers-reduced-motion:reduce),print`, `@media only screen and (max-width:768px)`, `@media only screen and (max-width:360px)`, `@media only screen and (min-width:768px) and (max-width:1024px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)` transitions and links `Find a journey · All Destinations · Alaska · Asia · Grand Journeys`.
+   - DOM & Selectors: Landmark `<header class="experiencefragment header-sticky">` (`1440x0px`) hosting `The Explora Journal, A Magazine by E` navigation (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), DOM attributes (`data-destex-discover-bound`, `data-acsb`, `data-reservations-component-list=".my-journeys-containe..."`, `data-okta-baseurl="https://idpb2c.explor..."`), and stylesheet rule `.fa-lg { font-size:1.33333333em;line-height:.75em;vertical-align:-15% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.experiencefragment> — explorajourneys-com_int-en-explora-journal)** (`explorajourneys-com_int-en-explora-journal`) adapts across `@media (prefers-reduced-motion:reduce),print`, `@media only screen and (max-width:768px)`, `@media only screen and (max-width:360px)`, `@media only screen and (min-width:768px) and (max-width:1024px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)` transitions and links `Find a journey · All Destinations · Alaska · Asia · Grand Journeys`.
 2. **Hero Stage & Focal Lead (<section.emag-home-hero> — `The Explora Journal`)**:
    - DOM & Selectors: Landmark `<section class="emag-home-hero emag-home-hero--imageBackground">` presenting display lead `The Explora Journal` and copy excerpt *"A Magazine by Explora Journeys"* over `#f4f2ef` canvas and `#222222` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f2ef` background with `#222222` headline `The Explora Journal`.
 3. **Primary Showcase & Content Grid (<section.emag-home-grid> — `Introducing EXPLORA III`)**:
-   - DOM & Selectors: Landmark `<section class="emag-home-grid">` rendering section `Introducing EXPLORA III` with copy *"Wrong email address Primary Email Address* Add Another Email Addr"*, asset references (`0.8.77`, `187102487`, `adalyser.js`, `insight.min.js`), and grid rule `.fa-2x { font-size:2em }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.emag-home-grid> — `Introducing EXPLORA III`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1364px`, `gap: 30px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="emag-home-grid">` rendering section `Introducing EXPLORA III` with copy *"The sea has always shaped the way we travel. But what happens whe"*, asset references (`dm.explorajourneys.com`, `explora-journal`, `explora-journal.offset-10`, `explora-journal.offset-22`), and grid rule `.fa-3x { font-size:3em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.emag-home-grid> — Introducing EXPLORA III)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1364px`, `gap: 30px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.article-card> — `From Sea Salt to Soil`)**:
-   - DOM & Selectors: Landmark `<article class="article-card card--small">` framing `From Sea Salt to Soil` and `Advocating for the Ocean` (*"Wrong email address"*) with `#e7e1da` surface cards, `#06b6d4` accents, and `.fa-3x { font-size:3em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.article-card> — `From Sea Salt to Soil`)` uses `5px`, `50%`, `7px`, `3px` radii, `#06b6d4` highlights, and assets (0.8.77, 187102487, adalyser.js).
+   - DOM & Selectors: Landmark `<article class="article-card card--small">` framing `From Sea Salt to Soil` and `Advocating for the Ocean` (*"Explorer, endurance swimmer and ocean advocate Lewis Pugh has ded"*) with `#e7e1da` surface cards, `#e24a4a` accents, and `.fa-5x { font-size:5em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.article-card> — From Sea Salt to Soil)** uses `5px`, `0.1em`, `50%`, `7px` radii, `#e24a4a` highlights, and assets (dm.explorajourneys.com, explora-journal, explora-journal.offset-10).
 5. **Colophon & Global Directory Footer (<footer.quotesubject> — `https://explorajourneys.com/int/en/explora-journal`)**:
-   - DOM & Selectors: Landmark `<footer class="quotesubject">` anchoring `The Explora Journal, A Magazine ` footer links (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), copy *"Primary Email Address*"*, and `#eeeeee` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.quotesubject> — `https://explorajourneys.com/int/en/explora-journal`)` aligns to `1364px` (non-`@media` desktop container stylesheet rule) with `.5rem` lateral canvas padding with `30px` grid gap and attributes (data-destex-discover-bound, data-description="Scene7DefaultCSS", data-component="ScrollBar").
+   - DOM & Selectors: Landmark `<footer class="quotesubject">` anchoring `The Explora Journal, A Magazine ` footer links (`Find a journey · All Destinations · Alaska · Asia · Grand Journeys`), copy *"What does an intensive performance programme look like for o"*, and `#cccccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.quotesubject> — https://explorajourneys.com/int/en/explora-journal)** aligns to `1364px` (non-`@media` desktop container stylesheet rule) with `.5rem` lateral canvas padding with `30px` grid gap and attributes (data-destex-discover-bound, data-acsb, data-reservations-component-list=".my-journeys-containe...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A Magazine by Explora Journeys"*
-- Copy Excerpt 2: *"Wrong email address Primary Email Address* Add Another Email Address Wrong email a..."*
-- Copy Excerpt 3: *"Wrong email address"*
-- Copy Excerpt 4: *"Primary Email Address*"*
+- Copy Excerpt 2: *"The sea has always shaped the way we travel. But what happens when its influence e..."*
+- Copy Excerpt 3: *"Explorer, endurance swimmer and ocean advocate Lewis Pugh has dedicated his life t..."*
+- Copy Excerpt 4: *"What does an intensive performance programme look like for one of the world’s lead..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.755,.05,.855,.06)`, `cubic-bezier(.55,.055,.675,.19)`
 - **Extracted Stylesheet Rules (`explorajourneys-com_int-en-explora-journal`)**:
 - `.fa-lg { font-size:1.33333333em;line-height:.75em;vertical-align:-15% }`
-- `.fa-2x { font-size:2em }`
 - `.fa-3x { font-size:3em }`
-- `.fa-4x { font-size:4em }`
 - `.fa-5x { font-size:5em }`
+- `.fa-ul { padding-left:0;margin-left:2.14285714em;list-style-type:none }`
+- `.fa-li { position:absolute;left:-2.14285714em;width:2.14285714em;top:.14285714em;... }`
 - **Per-Selector Transition Rules**:
-- **Selector `print`**: `transition: 1ms!important` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
-- **Selector `80%`**: `transition: cubic-bezier(.215,.61,.355,1)` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
-- **Selector `80%`**: `transition: cubic-bezier(.215,.61,.355,1)` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
+- **Selector `.simplebar-scrollbar:before`**: `transition: opacity .2s linear` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
+- **Selector `.cta-dark-btn:before`**: `transition: all .3s ease-in-out` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
+- **Selector `.cta-dark-btn.clicked:before`**: `transition: all .3s ease-in-out` extracted from `explorajourneys-com_int-en-explora-journal` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.experiencefragment>` and `<section.emag-home-grid>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9321px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: The Explora Journal (0%) -> Section @ 10% (10%) -> Anna Nash: "The Best Is Yet... (30%) -> Section @ 40% (40%) -> Best Mediterranean Cruise P... (61%) -> Jannik Sinner: Our Global B... (71%) -> Amazon River Travel Guide:... (91%) -> Footer / Bottom (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/int/en/find-your-journey` (detail, MPA), `/int/en/destinations-globe` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`explorajourneys-com_int-en-explora-journal`)**: Orchestrate `<section.emag-home-hero>` (`The Explora Journal`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`explorajourneys-com_int-en-explora-journal`)**: Implement `native` progression up to `9321px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`explorajourneys-com_int-en-explora-journal`)**: The Explora Journal (0%) -> Section @ 10% (10%) -> Anna Nash: "The Best Is Yet... (30%) -> Section @ 40% (40%) -> Best Mediterranean Cruise P... (61%) -> Jannik Sinner: Our Global B... (71%) -> Amazon River Travel Guide:... (91%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`explorajourneys-com_int-en-explora-journal`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.emag-home-hero>` and `<section.emag-home-grid>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`explorajourneys-com_int-en-explora-journal`)**: Scaffold internal routes `/int/en/find-your-journey` (detail, MPA), `/int/en/destinations-globe` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `explorajourneys-com_int-en-explora-journal`.

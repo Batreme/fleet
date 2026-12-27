@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: skhiladze-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://skhiladze.com"
 final_url: "https://skhiladze.com/"
 status: analyzed

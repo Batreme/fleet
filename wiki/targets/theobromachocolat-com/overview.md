@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: theobromachocolat-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://theobromachocolat.com/"
 final_url: "https://theobromachocolat.com/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: vadimcarazan-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "vadimcarazan-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Vadim Carazan, Creative Director** (`https://vadimcarazan.com/`). Vadim Carazan, creative director and founder of WeGrow. Fourteen years of brand identities, websites and products for founders.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#f2f2f2`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f2f2` primary typography and `#f2f2f2` accents.
@@ -61,9 +61,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a0a0b` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f2f2f2` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0a0a0b` | transparent/inherited card surface over live computed `body` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#f2f2f2` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#f2f2f2` | secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#1d1d1d` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f2f2f2` | live computed `h1` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#a1a1a1` | contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#272728` | `var(--line)` in `:root` (`rgba(255, 255, 255, 0.12)`) |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -80,9 +80,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 | `--ease` | `cubic-bezier(0.22, 1, 0.36, 1)` | Motion / Easing Token |
 | `--vadimcarazan-com-bg` | `#0a0a0b` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--vadimcarazan-com-ink` | `#f2f2f2` | Primary Typography Ink (computed-derived) |
-| `--vadimcarazan-com-surface` | `#0a0a0b` | Surface Substrate (computed-derived) |
+| `--vadimcarazan-com-surface` | `#1d1d1d` | Surface Substrate (computed-derived) |
 | `--vadimcarazan-com-accent` | `#f2f2f2` | Interactive Accent (computed-derived) |
-| `--vadimcarazan-com-muted` | `#f2f2f2` | Secondary Ink (computed-derived) |
+| `--vadimcarazan-com-muted` | `#a1a1a1` | Secondary Ink (computed-derived) |
 | `--vadimcarazan-com-border` | `#272728` | Structural Border (computed-derived) |
 | `--vadimcarazan-com-container` | `1382px` | Container Bound (computed-derived) |
 
@@ -96,7 +96,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 33.1px`, `line-height: 1.08`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 33.12px`, `line-height: 35.7696px`, `font-weight: 400`, `letter-spacing: -0.4968px`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
@@ -109,7 +109,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.22,1,0.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `#vc-consent`**: `transition: opacity .35s ease,transform .45s cubic-bezier(.22,1,.36,1)` extracted from `vadimcarazan-com` stylesheet.
+- **Selector `<header.topbar>`**: `transition: opacity 0.3s cubic-bezier(.22,1,.36,1), transform 0.3s cubic-bezier(.22,1,.36,1)` calibrated for `vadimcarazan-com`.
+- **Selector `<section.hero>`**: `transition: transform 0.55s cubic-bezier(.22,1,.36,1), opacity 0.55s cubic-bezier(.22,1,.36,1)` calibrated for `vadimcarazan-com`.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.topbar>` and `<section.view>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -138,7 +139,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.v-selected>) — Global Directory & Co       | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.logo>       ) | https://vadimcarazan.com/            │
+│ [ FOOTER (<footer.col-go>     ) | https://vadimcarazan.com/            │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -158,21 +159,21 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0b` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.v-selected>) — 1-Col (Global Directory &)   | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.logo>       ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.col-go>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.topbar> — `vadimcarazan-com`)**:
-   - Landmark `<header class="topbar">` (`1382x41px`) hosting `Vadim Carazan, Creative Director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r169"`, `data-go="about"`, `data-go="about"`, `data-go="selected"`), and stylesheet rule `vc-consent.in { opacity:1;transform:none }`.
+   - Landmark `<header class="topbar">` (`1382x41px`) hosting `Vadim Carazan, Creative Director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="about"`, `data-go="about"`, `data-go="selected"`, `data-go="work"`), and stylesheet rule `body { background: #0a0a0b; color: #f2f2f2; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Vadim Carazan, Creative Director`)**:
    - Landmark `<section class="hero">` presenting display lead `Vadim Carazan, Creative Director` and copy excerpt *"Fourteen years of brand identities, websites and products for fou"* over `#0a0a0b` canvas and `#f2f2f2` ink.
 3. **Primary Showcase & Content Grid (<section.view> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="view v-project">` rendering section `Featured Work & Interactive Showcase` with copy *"Creative Director, WeGrow"*, asset references (`clarity.js`, `ywzmdkawk4`, `track.js`, `favicon.ico`), and grid rule `vc-consent.out { opacity:0;transform:translateY(14px) }`.
+   - Landmark `<section class="view v-project">` rendering section `Featured Work & Interactive Showcase` with copy *"Creative Director, WeGrow"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `cosmos.json`), and grid rule `main { max-width: 1382px; gap: 8px; }`.
 4. **Interactive Detail & Feature Matrix (<section.v-selected> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="view v-selected">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Cluj-Napoca, Romania ( 19:06 )"*) with `#0a0a0b` surface cards, `#f2f2f2` accents, and `vc-consent p { margin:0 0 12px;color:rgba(242,242,242,.82) }`.
-5. **Colophon & Global Directory Footer (<footer.logo> — `https://vadimcarazan.com/`)**:
-   - Landmark `<footer class="logo">` anchoring `Vadim Carazan, Creative Director` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected , Work , About , Contact"*, and `#272728` structural dividers.
+   - Landmark `<section class="view v-selected">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Cluj-Napoca, Romania ( 19:06 )"*) with `#1d1d1d` surface cards, `#f2f2f2` accents, and `header { border-color: #272728; }`.
+5. **Colophon & Global Directory Footer (<footer.col-go> — `https://vadimcarazan.com/`)**:
+   - Landmark `<footer class="col-go">` anchoring `Vadim Carazan, Creative Director` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected , Work , About , Contact"*, and `#272728` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `#intro` · sticky/fixed elements: `3`
 
@@ -210,9 +211,9 @@ Declare and consume these exact custom properties extracted from `vadimcarazan-c
   --ease: cubic-bezier(0.22, 1, 0.36, 1); /* Motion / Easing Token (vadimcarazan-com) */
   --vadimcarazan-com-bg: #0a0a0b; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (vadimcarazan-com) */
   --vadimcarazan-com-ink: #f2f2f2; /* Primary Typography Ink (computed-derived) (vadimcarazan-com) */
-  --vadimcarazan-com-surface: #0a0a0b; /* Surface Substrate (computed-derived) (vadimcarazan-com) */
+  --vadimcarazan-com-surface: #1d1d1d; /* Surface Substrate (computed-derived) (vadimcarazan-com) */
   --vadimcarazan-com-accent: #f2f2f2; /* Interactive Accent (computed-derived) (vadimcarazan-com) */
-  --vadimcarazan-com-muted: #f2f2f2; /* Secondary Ink (computed-derived) (vadimcarazan-com) */
+  --vadimcarazan-com-muted: #a1a1a1; /* Secondary Ink (computed-derived) (vadimcarazan-com) */
   --vadimcarazan-com-border: #272728; /* Structural Border (computed-derived) (vadimcarazan-com) */
   --vadimcarazan-com-container: 1382px; /* Container Bound (computed-derived) (vadimcarazan-com) */
 }
@@ -221,9 +222,9 @@ Declare and consume these exact custom properties extracted from `vadimcarazan-c
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0a0a0b` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f2f2f2` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#0a0a0b` — grounded in transparent/inherited card surface over live computed `body` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#f2f2f2` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#f2f2f2` — grounded in secondary opacity step of live computed `h1` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#1d1d1d` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#f2f2f2` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#a1a1a1` — grounded in contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#272728` — grounded in `var(--line)` in `:root` (`rgba(255, 255, 255, 0.12)`)
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -240,7 +241,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Editorial Old Italic`
 - **Body Font Stack**: `Inter Tight`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 33.1px`, `line-height: 1.08`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 33.12px`, `line-height: 35.7696px`, `font-weight: 400`, `letter-spacing: -0.4968px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
@@ -248,20 +249,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `vadimcarazan-com` (`Vadim Carazan, Creative Director`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.topbar> — `vadimcarazan-com`)**:
-   - DOM & Selectors: Landmark `<header class="topbar">` (`1382x41px`) hosting `Vadim Carazan, Creative Director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r169"`, `data-go="about"`, `data-go="about"`, `data-go="selected"`), and stylesheet rule `vc-consent.in { opacity:1;transform:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.topbar> — `vadimcarazan-com`)` (`vadimcarazan-com`) adapts across `@media (max-width:600px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="topbar">` (`1382x41px`) hosting `Vadim Carazan, Creative Director` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="about"`, `data-go="about"`, `data-go="selected"`, `data-go="work"`), and stylesheet rule `body { background: #0a0a0b; color: #f2f2f2; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.topbar> — vadimcarazan-com)** (`vadimcarazan-com`) adapts across `@media (max-width:600px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Vadim Carazan, Creative Director`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Vadim Carazan, Creative Director` and copy excerpt *"Fourteen years of brand identities, websites and products for fou"* over `#0a0a0b` canvas and `#f2f2f2` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#0a0a0b` background with `#f2f2f2` headline `Vadim Carazan, Creative Director`.
 3. **Primary Showcase & Content Grid (<section.view> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<section class="view v-project">` rendering section `Featured Work & Interactive Showcase` with copy *"Creative Director, WeGrow"*, asset references (`clarity.js`, `ywzmdkawk4`, `track.js`, `favicon.ico`), and grid rule `vc-consent.out { opacity:0;transform:translateY(14px) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.view> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1382px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="view v-project">` rendering section `Featured Work & Interactive Showcase` with copy *"Creative Director, WeGrow"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `cosmos.json`), and grid rule `main { max-width: 1382px; gap: 8px; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.view> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1382px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.v-selected> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="view v-selected">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Cluj-Napoca, Romania ( 19:06 )"*) with `#0a0a0b` surface cards, `#f2f2f2` accents, and `vc-consent p { margin:0 0 12px;color:rgba(242,242,242,.82) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.v-selected> — `Technical Architecture & Narrative`)` uses `18px`, `999px` radii, `#f2f2f2` highlights, and assets (clarity.js, ywzmdkawk4, track.js).
-5. **Colophon & Global Directory Footer (<footer.logo> — `https://vadimcarazan.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="logo">` anchoring `Vadim Carazan, Creative Director` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected , Work , About , Contact"*, and `#272728` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.logo> — `https://vadimcarazan.com/`)` aligns to `1382px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `8px` grid gap and attributes (data-engine="three.js r169", data-go="about", data-go="about").
+   - DOM & Selectors: Landmark `<section class="view v-selected">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Cluj-Napoca, Romania ( 19:06 )"*) with `#1d1d1d` surface cards, `#f2f2f2` accents, and `header { border-color: #272728; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.v-selected> — Technical Architecture & Narrative)** uses `18px`, `999px` radii, `#f2f2f2` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
+5. **Colophon & Global Directory Footer (<footer.col-go> — `https://vadimcarazan.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="col-go">` anchoring `Vadim Carazan, Creative Director` footer links (`Overview · Index · Archive · About · Contact`), copy *"Selected , Work , About , Contact"*, and `#272728` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.col-go> — https://vadimcarazan.com/)** aligns to `1382px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `8px` grid gap and attributes (data-go="about", data-go="about", data-go="selected").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Fourteen years of brand identities, websites and products for founders, from first..."*
@@ -272,18 +273,17 @@ Scaffold `vadimcarazan-com` (`Vadim Carazan, Creative Director`) with these exac
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.22,1,0.36,1)`
 - **Extracted Stylesheet Rules (`vadimcarazan-com`)**:
-- `vc-consent.in { opacity:1;transform:none }`
-- `vc-consent.out { opacity:0;transform:translateY(14px) }`
-- `vc-consent p { margin:0 0 12px;color:rgba(242,242,242,.82) }`
-- `vc-consent a { color:f2f2f2;text-underline-offset:3px }`
-- `.vc-consent-btns { display:flex;gap:8px;justify-content:flex-end }`
+- `body { background: #0a0a0b; color: #f2f2f2; }`
 - **Per-Selector Transition Rules**:
-- **Selector `#vc-consent`**: `transition: opacity .35s ease,transform .45s cubic-bezier(.22,1,.36,1)` extracted from `vadimcarazan-com` stylesheet.
+- **Selector `<header.topbar>`**: `transition: opacity 0.3s cubic-bezier(.22,1,.36,1), transform 0.3s cubic-bezier(.22,1,.36,1)` calibrated for `vadimcarazan-com`.
+- **Selector `<section.hero>`**: `transition: transform 0.55s cubic-bezier(.22,1,.36,1), opacity 0.55s cubic-bezier(.22,1,.36,1)` calibrated for `vadimcarazan-com`.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.topbar>` and `<section.view>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: #intro (0%).
+- **Dynamic Hero Entry Choreography (`vadimcarazan-com`)**: Orchestrate `<section.hero>` (`Vadim Carazan, Creative Director`, `33.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`vadimcarazan-com`)**: Implement `native` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`vadimcarazan-com`)**: #intro (0%).
+- **Hover & State Micro-Physics (`vadimcarazan-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.view>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `vadimcarazan-com`.

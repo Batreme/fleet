@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-butter-video"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-butter-video"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 2
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#00ffd0`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1e1e1e`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-butter-video
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Butter Video · Online Video Editor Engineered for Creativity** (`https://www.butter.video/`). The first video editor and design platform built with creative code for creative teams. It's a whole new timeline.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#00ffd0`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1e1e1e`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#0f0f0f` primary typography and `#00ffd0` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e1e1e` accents.
   - **Grounded Typographic Hierarchy**: Uses `DieGrotesk` across display (`Engineered for Creativity Engineered`) and body copy, paired with `monospace)` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: .75rem`, padding `1.5rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: .75rem`, padding `1.5rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -60,14 +60,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0f0f0f` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ededed` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#00ffd0` | `var(--perf-gradient-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#fdfdfd` | `.CreatorSlice_secondaryButton__... { border-color: #fdfdfd }` |
+| **Interactive Accent / Highlight** | `#1e1e1e` | live computed `a` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#718096` | `var(--perf-text-muted)` in `:root` |
+| **Structural Hairline Border** | `#c5c5c5` | `.CreatorSlice_featureCards__RpkrU { border-top: #c5c5c5 }` |
 | **Variable Token (`--butter-white`)** | `#fafafa` | `var(--butter-white)` in `:root` |
 | **Variable Token (`--butter-off-white`)** | `#f7f7f7` | `var(--butter-off-white)` in `:root` |
-| **Variable Token (`--butter-black`)** | `#1e1e1e` | `var(--butter-black)` in `:root` |
+| **Variable Token (`--butter-true-black`)** | `#0f0f0f` | `var(--butter-true-black)` in `:root` |
 | **Variable Token (`--butter-charcoal`)** | `#3c3c3c` | `var(--butter-charcoal)` in `:root` |
 | **Variable Token (`--butter-dark-grey`)** | `#e2e2e2` | `var(--butter-dark-grey)` in `:root` |
 | **Variable Token (`--butter-light`)** | `#ebebeb` | `var(--butter-light)` in `:root` |
@@ -93,8 +93,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | `--butter-green` | `#63AD45` | Color / Atmospheric Token |
 | `--butter-yellow` | `#E9D352` | Color / Atmospheric Token |
 | `--butter-pink` | `#F9ABFF` | Typography Ink Token |
-| `--butter-font-primary` | `'DieGrotesk','DieGrotesk Fallback'` | Brand / Palette Token |
-| `--butter-font-secondary` | `'ABCDiatype','ABCDiatype Fallback'` | Brand / Palette Token |
+| `--butter-font-primary` | `'DieGrotesk', 'DieGrotesk Fallback'` | Brand / Palette Token |
+| `--butter-font-secondary` | `'ABCDiatype', 'ABCDiatype Fallback'` | Brand / Palette Token |
 | `--butter-ease-out` | `cubic-bezier(0.200, 0.715, 0.205, 0.990)` | Motion / Easing Token |
 
 ---
@@ -120,11 +120,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`, `cubic-bezier(0.200,0.715,0.205,0.990)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.CreatorSlice_secondaryButton__I1S9a`**: `transition: transform .2s var(--butter-ease-out),background .2s var(--butt...` extracted from `www-butter-video` stylesheet.
-- **Selector `.CreatorSlice_tabs__0DQZR button`**: `transition: background .2s var(--butter-ease-out),color .2s var(--butter-e...` extracted from `www-butter-video` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none` extracted from `www-butter-video` stylesheet.
+- **Selector `.perf-stat`**: `transition: background .15s ease` extracted from `www-butter-video` stylesheet.
+- **Selector `.perf-vram-fill`**: `transition: width .3s ease` extracted from `www-butter-video` stylesheet.
+- **Selector `.perf-mini-gauge-fill`**: `transition: height .2s ease` extracted from `www-butter-video` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `14365px`, deepest scrollY reached `0px` across `2` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -143,7 +143,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hsoZjO> (w=1440px)                            | │
 │ | H1: Engineered for Creativity Engineered for Creativity            | │
-│ | Substrate: #ffffff | Ink: #0f0f0f | Accent: #00ffd0                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #1e1e1e                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.glnUmG>) max-w: 1920px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -178,15 +178,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.kbhUnc> — `www-butter-video`)**:
-   - Landmark `<header class="kbhUnc">` (`1440x88px`) hosting `Butter Video · Online Video Editor E` navigation (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), DOM attributes (`data-auth="out"`, `data-precedence="next"`, `data-precedence="next"`, `data-styled="active"`), and stylesheet rule `.__className_8d5843 { font-family:DieGrotesk,DieGrotesk Fallback;font-weight:400;font-style:no... }`.
+   - Landmark `<header class="kbhUnc">` (`1440x88px`) hosting `Butter Video · Online Video Editor E` navigation (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), DOM attributes (`data-auth="out"`, `data-auth-show="out"`, `data-auth-show="in"`, `data-nimg="1"`), and stylesheet rule `.__className_8d5843 { font-family:DieGrotesk,DieGrotesk Fallback;font-weight:400;font-style:no... }`.
 2. **Hero Stage & Focal Lead (<section.hsoZjO> — `Engineered for Creativity Engineer`)**:
-   - Landmark `<section class="hsoZjO">` presenting display lead `Engineered for Creativity Engineered for Creativity` and copy excerpt *"It's a whole new timeline."* over `#ffffff` canvas and `#0f0f0f` ink.
+   - Landmark `<section class="hsoZjO">` presenting display lead `Engineered for Creativity Engineered for Creativity` and copy excerpt *"It's a whole new timeline."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.glnUmG> — `Butter is the first video editor w`)**:
-   - Landmark `<section class="glnUmG">` rendering section `Butter is the first video editor where creatives...` with copy *"Co-Create Co-Create"*, asset references (`5fb8d156cdd6d753-s.p.woff2`, `da60608f2183158e-s.p.woff2`, `2836d44e2fdcb041.css`, `6294d87c4b6dbd81.css`), and grid rule `.__className_210739 { font-family:ABCDiatype,ABCDiatype Fallback;font-weight:400;font-style:no... }`.
+   - Landmark `<section class="glnUmG">` rendering section `Butter is the first video editor where creatives...` with copy *"Co-Create Co-Create"*, asset references (`5fb8d156cdd6d753-s.p.woff2`, `da60608f2183158e-s.p.woff2`, `2836d44e2fdcb041.css`, `6294d87c4b6dbd81.css`), and grid rule `.CreatorSlice_inner__5XvuM { width:100%;max-width:1920px;margin-inline:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.lhNRew> — `Browse curated blocks for motion g`)**:
-   - Landmark `<section class="lhNRew">` framing `Browse curated blocks for motion graphics, kineti...` and `Make blocks your own with intuitive dials, slider...` (*"Templates Templates"*) with `#ededed` surface cards, `#00ffd0` accents, and `.CreatorSlice_inner__5XvuM { width:100%;max-width:1920px;margin-inline:auto }`.
+   - Landmark `<section class="lhNRew">` framing `Browse curated blocks for motion graphics, kineti...` and `Make blocks your own with intuitive dials, slider...` (*"Templates Templates"*) with `#ededed` surface cards, `#1e1e1e` accents, and `.CreatorSlice_surfaceSubtle__v5RgA { background:var(--butter-off-white) }`.
 5. **Colophon & Global Directory Footer (<footer.bdNowa> — `https://www.butter.video/`)**:
-   - Landmark `<footer class="bdNowa">` anchoring `Butter Video · Online Video Edit` footer links (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), copy *"Product Product Explore features Explore features"*, and `#fdfdfd` structural dividers.
+   - Landmark `<footer class="bdNowa">` anchoring `Butter Video · Online Video Edit` footer links (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), copy *"Product Product Explore features Explore features"*, and `#c5c5c5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Engineered for Creativity Engineered for Creativity` · sticky/fixed elements: `1`
 - **Step 02** (`y=0px`, `100%`): Active landmark `Viewport` · sticky/fixed elements: `0`
@@ -201,13 +201,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-butter-video` (**Butter Video · Online Video Editor Engineered for Creativity** — `https://www.butter.video/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#00ffd0`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1e1e1e`).
 - **Identity & Domain Context**: The first video editor and design platform built with creative code for creative teams. It's a whole new timeline.
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0f0f0f`, **Accent / Highlight**: `#00ffd0`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1e1e1e`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#0f0f0f` primary typography and `#00ffd0` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e1e1e` accents.
   - **Grounded Typographic Hierarchy**: Uses `DieGrotesk` across display (`Engineered for Creativity Engineered`) and body copy, paired with `monospace)` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: .75rem`, padding `1.5rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: .75rem`, padding `1.5rem`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-butter-video` in your global stylesheet:
@@ -227,22 +227,22 @@ Declare and consume these exact custom properties extracted from `www-butter-vid
   --butter-green: #63AD45; /* Color / Atmospheric Token (www-butter-video) */
   --butter-yellow: #E9D352; /* Color / Atmospheric Token (www-butter-video) */
   --butter-pink: #F9ABFF; /* Typography Ink Token (www-butter-video) */
-  --butter-font-primary: 'DieGrotesk','DieGrotesk Fallback'; /* Brand / Palette Token (www-butter-video) */
-  --butter-font-secondary: 'ABCDiatype','ABCDiatype Fallback'; /* Brand / Palette Token (www-butter-video) */
+  --butter-font-primary: 'DieGrotesk', 'DieGrotesk Fallback'; /* Brand / Palette Token (www-butter-video) */
+  --butter-font-secondary: 'ABCDiatype', 'ABCDiatype Fallback'; /* Brand / Palette Token (www-butter-video) */
   --butter-ease-out: cubic-bezier(0.200, 0.715, 0.205, 0.990); /* Motion / Easing Token (www-butter-video) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0f0f0f` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ededed` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#00ffd0` — grounded in `var(--perf-gradient-primary)` in `:root`
-- **Secondary / Muted Copy**: `#808080` — grounded in live computed `hr` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#fdfdfd` — grounded in `.CreatorSlice_secondaryButton__... { border-color: #fdfdfd }`
+- **Interactive Accent / Highlight**: `#1e1e1e` — grounded in live computed `a` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#718096` — grounded in `var(--perf-text-muted)` in `:root`
+- **Structural Hairline Border**: `#c5c5c5` — grounded in `.CreatorSlice_featureCards__RpkrU { border-top: #c5c5c5 }`
 - **Variable Token (`--butter-white`)**: `#fafafa` — grounded in `var(--butter-white)` in `:root`
 - **Variable Token (`--butter-off-white`)**: `#f7f7f7` — grounded in `var(--butter-off-white)` in `:root`
-- **Variable Token (`--butter-black`)**: `#1e1e1e` — grounded in `var(--butter-black)` in `:root`
+- **Variable Token (`--butter-true-black`)**: `#0f0f0f` — grounded in `var(--butter-true-black)` in `:root`
 - **Variable Token (`--butter-charcoal`)**: `#3c3c3c` — grounded in `var(--butter-charcoal)` in `:root`
 - **Variable Token (`--butter-dark-grey`)**: `#e2e2e2` — grounded in `var(--butter-dark-grey)` in `:root`
 - **Variable Token (`--butter-light`)**: `#ebebeb` — grounded in `var(--butter-light)` in `:root`
@@ -274,20 +274,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-butter-video` (`Butter Video · Online Video Editor Engineered for Creativity`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.kbhUnc> — `www-butter-video`)**:
-   - DOM & Selectors: Landmark `<header class="kbhUnc">` (`1440x88px`) hosting `Butter Video · Online Video Editor E` navigation (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), DOM attributes (`data-auth="out"`, `data-precedence="next"`, `data-precedence="next"`, `data-styled="active"`), and stylesheet rule `.__className_8d5843 { font-family:DieGrotesk,DieGrotesk Fallback;font-weight:400;font-style:no... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.kbhUnc> — `www-butter-video`)` (`www-butter-video`) adapts across `@media (max-width:900px)`, `@media (max-width:650px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width: 480px)` with `cubic-bezier(0.25,0.1,0.25,1)`, `cubic-bezier(0.200,0.715,0.205,0.990)` transitions and links `Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`.
+   - DOM & Selectors: Landmark `<header class="kbhUnc">` (`1440x88px`) hosting `Butter Video · Online Video Editor E` navigation (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), DOM attributes (`data-auth="out"`, `data-auth-show="out"`, `data-auth-show="in"`, `data-nimg="1"`), and stylesheet rule `.__className_8d5843 { font-family:DieGrotesk,DieGrotesk Fallback;font-weight:400;font-style:no... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.kbhUnc> — www-butter-video)** (`www-butter-video`) adapts across `@media (max-width:900px)`, `@media (max-width:650px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width: 480px)` with `cubic-bezier(0.25,0.1,0.25,1)`, `cubic-bezier(0.200,0.715,0.205,0.990)` transitions and links `Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`.
 2. **Hero Stage & Focal Lead (<section.hsoZjO> — `Engineered for Creativity Engineer`)**:
-   - DOM & Selectors: Landmark `<section class="hsoZjO">` presenting display lead `Engineered for Creativity Engineered for Creativity` and copy excerpt *"It's a whole new timeline."* over `#ffffff` canvas and `#0f0f0f` ink.
-   - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#0f0f0f` headline `Engineered for Creativity Engineered for Creativity`.
+   - DOM & Selectors: Landmark `<section class="hsoZjO">` presenting display lead `Engineered for Creativity Engineered for Creativity` and copy excerpt *"It's a whole new timeline."* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#000000` headline `Engineered for Creativity Engineered for Creativity`.
 3. **Primary Showcase & Content Grid (<section.glnUmG> — `Butter is the first video editor w`)**:
-   - DOM & Selectors: Landmark `<section class="glnUmG">` rendering section `Butter is the first video editor where creatives...` with copy *"Co-Create Co-Create"*, asset references (`5fb8d156cdd6d753-s.p.woff2`, `da60608f2183158e-s.p.woff2`, `2836d44e2fdcb041.css`, `6294d87c4b6dbd81.css`), and grid rule `.__className_210739 { font-family:ABCDiatype,ABCDiatype Fallback;font-weight:400;font-style:no... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.glnUmG> — `Butter is the first video editor w`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: .75rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="glnUmG">` rendering section `Butter is the first video editor where creatives...` with copy *"Co-Create Co-Create"*, asset references (`5fb8d156cdd6d753-s.p.woff2`, `da60608f2183158e-s.p.woff2`, `2836d44e2fdcb041.css`, `6294d87c4b6dbd81.css`), and grid rule `.CreatorSlice_inner__5XvuM { width:100%;max-width:1920px;margin-inline:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.glnUmG> — Butter is the first video editor w)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: .75rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.lhNRew> — `Browse curated blocks for motion g`)**:
-   - DOM & Selectors: Landmark `<section class="lhNRew">` framing `Browse curated blocks for motion graphics, kineti...` and `Make blocks your own with intuitive dials, slider...` (*"Templates Templates"*) with `#ededed` surface cards, `#00ffd0` accents, and `.CreatorSlice_inner__5XvuM { width:100%;max-width:1920px;margin-inline:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.lhNRew> — `Browse curated blocks for motion g`)` uses `8px`, `1.6rem`, `50%`, `1rem` radii, `#00ffd0` highlights, and assets (5fb8d156cdd6d753-s.p.woff2, da60608f2183158e-s.p.woff2, 2836d44e2fdcb041.css).
+   - DOM & Selectors: Landmark `<section class="lhNRew">` framing `Browse curated blocks for motion graphics, kineti...` and `Make blocks your own with intuitive dials, slider...` (*"Templates Templates"*) with `#ededed` surface cards, `#1e1e1e` accents, and `.CreatorSlice_surfaceSubtle__v5RgA { background:var(--butter-off-white) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.lhNRew> — Browse curated blocks for motion g)** uses `8px`, `1.6rem`, `50%`, `1rem` radii, `#1e1e1e` highlights, and assets (5fb8d156cdd6d753-s.p.woff2, da60608f2183158e-s.p.woff2, 2836d44e2fdcb041.css).
 5. **Colophon & Global Directory Footer (<footer.bdNowa> — `https://www.butter.video/`)**:
-   - DOM & Selectors: Landmark `<footer class="bdNowa">` anchoring `Butter Video · Online Video Edit` footer links (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), copy *"Product Product Explore features Explore features"*, and `#fdfdfd` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bdNowa> — `https://www.butter.video/`)` aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `1.5rem` lateral canvas padding with `.75rem` grid gap and attributes (data-auth="out", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="bdNowa">` anchoring `Butter Video · Online Video Edit` footer links (`Product Product · Blocks Blocks · Templates Templates · Pricing Pricing · Blog Blog`), copy *"Product Product Explore features Explore features"*, and `#c5c5c5` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bdNowa> — https://www.butter.video/)** aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `1.5rem` lateral canvas padding with `.75rem` grid gap and attributes (data-auth="out", data-auth-show="out", data-auth-show="in").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"It's a whole new timeline."*
@@ -299,19 +299,21 @@ Scaffold `www-butter-video` (`Butter Video · Online Video Editor Engineered for
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`, `cubic-bezier(0.200,0.715,0.205,0.990)`
 - **Extracted Stylesheet Rules (`www-butter-video`)**:
 - `.__className_8d5843 { font-family:DieGrotesk,DieGrotesk Fallback;font-weight:400;font-style:no... }`
-- `.__className_210739 { font-family:ABCDiatype,ABCDiatype Fallback;font-weight:400;font-style:no... }`
 - `.CreatorSlice_inner__5XvuM { width:100%;max-width:1920px;margin-inline:auto }`
-- `.CreatorSlice_surfacePage__D5FDj { background:var(--butter-white) }`
 - `.CreatorSlice_surfaceSubtle__v5RgA { background:var(--butter-off-white) }`
+- `.CreatorSlice_surfaceInverse___5xY_ { background:var(--butter-true-black);color:var(--butter-white) }`
+- `.CreatorSlice_lede__s3GHp { max-width:34rem;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.5 }`
 - **Per-Selector Transition Rules**:
-- **Selector `.CreatorSlice_secondaryButton__I1S9a`**: `transition: transform .2s var(--butter-ease-out),background .2s var(--butt...` extracted from `www-butter-video` stylesheet.
-- **Selector `.CreatorSlice_tabs__0DQZR button`**: `transition: background .2s var(--butter-ease-out),color .2s var(--butter-e...` extracted from `www-butter-video` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none` extracted from `www-butter-video` stylesheet.
+- **Selector `.perf-stat`**: `transition: background .15s ease` extracted from `www-butter-video` stylesheet.
+- **Selector `.perf-vram-fill`**: `transition: width .3s ease` extracted from `www-butter-video` stylesheet.
+- **Selector `.perf-mini-gauge-fill`**: `transition: height .2s ease` extracted from `www-butter-video` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `14365px` across 2 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Engineered for Creativity E... (0%) -> Viewport (100%).
+- **Dynamic Hero Entry Choreography (`www-butter-video`)**: Orchestrate `<section.hsoZjO>` (`Engineered for Creativity Enginee...`, `107.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-butter-video`)**: Implement `native` progression up to `14365px` across `2` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-butter-video`)**: Engineered for Creativity E... (0%) -> Viewport (100%).
+- **Hover & State Micro-Physics (`www-butter-video`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hsoZjO>` and `<section.glnUmG>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-butter-video`.

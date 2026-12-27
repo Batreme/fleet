@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-qissa-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-qissa-co-uk` (**Indian Restaurant in Sevenoaks, Kent · Qissa**)
 - **Production URL**: [https://www.qissa.co.uk/](https://www.qissa.co.uk/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#0c1533`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#e9a85c`)
 - **Summary**: Qissa — A Tale of Food. Modern Indian dining beneath the blossoms in the heart of Sevenoaks, Kent. Reserve a table or order takeaway. Rat...
 - **Total Clean CSS Variables Extracted**: `26` (curated live-grounded set below)
 
@@ -36,16 +36,16 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a1230` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f6f1e7` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#23282d` | `.wpcf7-spinner { background-color: #23282d }` |
-| **Interactive Accent / Highlight** | `#0c1533` | `.cta-band { background: #0c1533 }` |
-| **Secondary / Muted Copy** | `#05091a` | `var(--ink)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#000080` | `body { background: navy }` (`#000080`) |
+| **Interactive Accent / Highlight** | `#e9a85c` | `var(--amber)` in `:root` |
+| **Secondary / Muted Copy** | `#ffffff` | `::selection { color: #ffffff }` |
 | **Structural Hairline Border** | `#1e2c57` | `var(--navy-line)` in `:root` |
+| **Variable Token (`--ink`)** | `#05091a` | `var(--ink)` in `:root` |
 | **Variable Token (`--navy-2`)** | `#0e1838` | `var(--navy-2)` in `:root` |
 | **Variable Token (`--navy-3`)** | `#16224a` | `var(--navy-3)` in `:root` |
 | **Variable Token (`--gold`)** | `#c9a24b` | `var(--gold)` in `:root` |
 | **Variable Token (`--gold-hi`)** | `#efd79a` | `var(--gold-hi)` in `:root` |
 | **Variable Token (`--gold-deep`)** | `#9a7a34` | `var(--gold-deep)` in `:root` |
-| **Variable Token (`--amber`)** | `#e9a85c` | `var(--amber)` in `:root` |
 | **Variable Token (`--blossom`)** | `#e7a6c4` | `var(--blossom)` in `:root` |
 | **Variable Token (`--blossom-2`)** | `#f2c6d9` | `var(--blossom-2)` in `:root` |
 
@@ -79,8 +79,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.hero> — `Qissa`)**:
    - Landmark `<section class="hero">` presenting display lead `Qissa` and copy excerpt *"Celebrating the flavors of India with dishes inspired by differen"* over `#0a1230` canvas and `#f6f1e7` ink.
 3. **Primary Showcase & Content Grid (<section.section> — `A word that means a tale.`)**:
-   - Landmark `<section class="section">` rendering section `A word that means a tale.` with copy *"Food is all about its story — the origin, the spices, the texture"*, asset references (`gtm.js`, `hero-poster.webp`, `favicon-96.png`, `favicon-32.png`), and grid rule `.wpcf7 form .wpcf7-response-output { margin: 2em 0.5em 1em; padding: 0.2em 1em; border: 2px solid 00a0d2; }`.
+   - Landmark `<section class="section">` rendering section `A word that means a tale.` with copy *"Food is all about its story — the origin, the spices, the texture"*, asset references (`hero-poster.webp`, `cormorant-garamond-vf.woff2`, `cormorant-garamond-italic-vf.woff2`, `manrope-vf.woff2`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
 4. **Interactive Detail & Feature Matrix (<section.masterpieces> — `Crafted icons & signature plates.`)**:
-   - Landmark `<section class="section masterpieces">` framing `Crafted icons & signature plates.` and `Explore the menu, course by course.` (*"‘Qissa’ tells the extraordinary stories behind the foods we eat: "*) with `#23282d` surface cards, `#0c1533` accents, and `form.submitting .wpcf7-response-o... { display: none; }`.
+   - Landmark `<section class="section masterpieces">` framing `Crafted icons & signature plates.` and `Explore the menu, course by course.` (*"‘Qissa’ tells the extraordinary stories behind the foods we eat: "*) with `#000080` surface cards, `#e9a85c` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.qissa.co.uk/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Indian Restaurant in Sevenoaks, ` footer links (`00 Home · 01 Our Story · 02 The Menu · Food Menu · Drinks Menu`), copy *"Qissa is a place of gathering, of celebrations, of business,"*, and `#1e2c57` structural dividers.

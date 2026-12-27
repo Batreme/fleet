@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sleutelaar-xyz"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sleutelaar-xyz"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#009dd8`)"
 ---
 
 # UI Design System & Master Generation Blueprint: sleutelaar-xyz
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Hans Sleutelaar · Officiële website** (`https://sleutelaar.xyz/`). Digitaal archief over dichter, journalist en Nieuwe Stijl-oprichter Hans Sleutelaar (1935–2020). Gedichten, essays, foto's en bibliografie.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#009dd8`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#0d0d0d` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#0d0d0d` primary typography and `#009dd8` accents.
   - **Grounded Typographic Hierarchy**: Uses `ABC Monument Grotesk` across display (`Uitgevers en instituties`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1410px` container bounds (`gap: normal 15px`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=7555px` / doc `8455px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1410px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `15px` lateral canvas padding with `normal 15px` grid gap.
-- **Border Radius Scale**: `.1rem`, `.125rem`.
+- **Border Radius Scale**: `0.1rem`, `0.125rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1410px`, `gap: normal 15px`).
@@ -61,16 +61,16 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#0d0d0d` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0000ff` | `.bg-blue { background-color: blue }` (`#0000ff`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.bg-blue { background-color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#0000ff` | `html.blue ::selection { color: blue }` (`#0000ff`) |
-| **Structural Hairline Border** | `#0000ff` | hairline divider derived from `html.blue ::selection { color: blue }` (`#0000ff`) |
-| **Variable Token (`--color-blue`)** | `#009dd8` | `var(--color-blue)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#f3f3f3` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#009dd8` | `var(--color-blue)` in `:root` |
+| **Secondary / Muted Copy** | `#000000` | `html.blue { color: black }` (`#000000`) |
+| **Structural Hairline Border** | `#cacaca` | calibrated hairline divider step between `#ffffff` and `#0d0d0d` |
 | **Variable Token (`--color-beige`)** | `#f0e6db` | `var(--color-beige)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-black` | `#0d0d0d` | Canvas / Surface Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
@@ -82,11 +82,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | `--color-beige` | `#f0e6db` | Brand / Palette Token |
 | `--z-index-filter-clone` | `20` | Elevation / Border Token |
 | `--z-index-chrome` | `100` | Elevation / Border Token |
-| `--tw-translate-x` | `0` | Design System Custom Token |
-| `--tw-translate-y` | `0` | Design System Custom Token |
-| `--tw-translate-z` | `0` | Design System Custom Token |
 | `--sleutelaar-xyz-bg` | `#ffffff` | Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) |
 | `--sleutelaar-xyz-ink` | `#0d0d0d` | Primary Typography Ink (computed-derived) |
+| `--sleutelaar-xyz-surface` | `#f3f3f3` | Surface Substrate (computed-derived) |
+| `--sleutelaar-xyz-accent` | `#009dd8` | Interactive Accent (computed-derived) |
 
 ---
 
@@ -98,10 +97,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `36px`, `12px`, `15px`, `1em`, `80%`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 36px`, `line-height: 1.08`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 43.2px`, `font-weight: 500`, `letter-spacing: -0.72px`).
 - **Body Copy**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 15px`, `font-weight: 500`, `letter-spacing: -0.300001px`); CSS variables `--default-mono-font-family: var(--font-mono)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 15px`, `font-weight: 500`, `letter-spacing: -0.300001px`); CSS variables `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,14 +110,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.19,1,.22,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `sleutelaar-xyz` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `sleutelaar-xyz` stylesheet.
-- **Selector `html`**: `transition: background-color .5s cubic-bezier(.4,0,.2,1),color .5s c...` extracted from `sleutelaar-xyz` stylesheet.
+- **Selector `.visuals__inner.svelte-n21ci7`**: `transition: opacity .2s linear` extracted from `sleutelaar-xyz` stylesheet.
+- **Selector `article.svelte-1s4ivy6`**: `transition: color .225s cubic-bezier(.4,0,.2,1)` extracted from `sleutelaar-xyz` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.uppercase>` and `<section.gap-y-20>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8455px`, deepest scrollY reached `7555px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
+- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`, `Lenis`.
 - **Route Transition Architecture**: First internal navigation (`/index`) measured as `SPA` in `1336ms`.
 
 ---
@@ -134,7 +132,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.grid-cols-12> (w=1440px)                      | │
 │ | H1: Uitgevers en instituties                                       | │
-│ | Substrate: #ffffff | Ink: #0d0d0d | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #0d0d0d | Accent: #009dd8                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.gap-y-20>) max-w: 1410px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,15 +167,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.uppercase> — `sleutelaar-xyz`)**:
-   - Landmark `<header class="uppercase left-0">` (`1440x45px`) hosting `Hans Sleutelaar · Officiële website` navigation (`Biografie · Index · Gedichten · Archief`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-engine="three.js r185"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="uppercase left-0">` (`1440x45px`) hosting `Hans Sleutelaar · Officiële website` navigation (`Biografie · Index · Gedichten · Archief`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-engine="three.js r185"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.grid-cols-12> — `Uitgevers en instituties`)**:
    - Landmark `<section class="grid-cols-12 text-48">` presenting display lead `Uitgevers en instituties` and copy excerpt *"Hans Sleutelaar (22 september 1935 – 25 juni 2020). Dichter - Jou"* over `#ffffff` canvas and `#0d0d0d` ink.
 3. **Primary Showcase & Content Grid (<section.gap-y-20> — `Samen met`)**:
-   - Landmark `<section class="gap-y-20 text-48">` rendering section `Samen met` with copy *"Voor het betere schrijfwerk Sleutelaar groeide op als enigs kind "*, asset references (`ABCMonumentGroteskTrial-Regular.otf`, `ABCMonumentGroteskTrial-Medium.otf`, `6b9a08feb31cdbce07aca8010c8613f21...`, `0.CvILTd3z.css`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="gap-y-20 text-48">` rendering section `Samen met` with copy *"Voor het betere schrijfwerk Sleutelaar groeide op als enigs kind "*, asset references (`ABCMonumentGroteskTrial-Regular.otf`, `ABCMonumentGroteskTrial-Medium.otf`, `6b9a08feb31cdbce07aca8010c8613f21...`, `0.CvILTd3z.css`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.text-48> — `Voor het betere schrijfwerk Sleute`)**:
-   - Landmark `<section class="gap-y-20 text-48">` framing `Voor het betere schrijfwerk Sleutelaar groeide o` and `Hij bleef nauw betrokken bij het behoud, het red` (*"Hij bleef nauw betrokken bij het behoud, het redigeren en heruitg"*) with `#0000ff` surface cards, `#0000ff` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="gap-y-20 text-48">` framing `Voor het betere schrijfwerk Sleutelaar groeide o` and `Hij bleef nauw betrokken bij het behoud, het red` (*"Hij bleef nauw betrokken bij het behoud, het redigeren en heruitg"*) with `#f3f3f3` surface cards, `#009dd8` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.items-center> — `https://sleutelaar.xyz/`)**:
-   - Landmark `<footer class="items-center">` anchoring `Hans Sleutelaar · Officiële webs` footer links (`Biografie · Index · Gedichten · Archief`), copy *"2018 International Film Festival Rotterdam (IFFR) - première"*, and `#0000ff` structural dividers.
+   - Landmark `<footer class="items-center">` anchoring `Hans Sleutelaar · Officiële webs` footer links (`Biografie · Index · Gedichten · Archief`), copy *"2018 International Film Festival Rotterdam (IFFR) - première"*, and `#cacaca` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `5`
 - **Step 02** (`y=1750px`, `23%`): Active landmark `Section @ 23%` · sticky/fixed elements: `4`
@@ -201,11 +199,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `sleutelaar-xyz` (**Hans Sleutelaar · Officiële website** — `https://sleutelaar.xyz/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#009dd8`).
 - **Identity & Domain Context**: Digitaal archief over dichter, journalist en Nieuwe Stijl-oprichter Hans Sleutelaar (1935–2020). Gedichten, essays, foto's en bibliografie.
-- **Primary Substrate**: `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0d0d0d`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0d0d0d`, **Accent / Highlight**: `#009dd8`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#0d0d0d` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#0d0d0d` primary typography and `#009dd8` accents.
   - **Grounded Typographic Hierarchy**: Uses `ABC Monument Grotesk` across display (`Uitgevers en instituties`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1410px` container bounds (`gap: normal 15px`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -214,6 +212,7 @@ Declare and consume these exact custom properties extracted from `sleutelaar-xyz
 
 :root {
   /* Hans Sleutelaar · Officiële website (sleutelaar-xyz) — Live-Grounded CSS Variables */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (sleutelaar-xyz) */
   --color-black: #0d0d0d; /* Canvas / Surface Token (sleutelaar-xyz) */
   --color-white: #fff; /* Canvas / Surface Token (sleutelaar-xyz) */
   --spacing: .25rem; /* Layout / Spatial Grid Token (sleutelaar-xyz) */
@@ -225,22 +224,20 @@ Declare and consume these exact custom properties extracted from `sleutelaar-xyz
   --color-beige: #f0e6db; /* Brand / Palette Token (sleutelaar-xyz) */
   --z-index-filter-clone: 20; /* Elevation / Border Token (sleutelaar-xyz) */
   --z-index-chrome: 100; /* Elevation / Border Token (sleutelaar-xyz) */
-  --tw-translate-x: 0; /* Design System Custom Token (sleutelaar-xyz) */
-  --tw-translate-y: 0; /* Design System Custom Token (sleutelaar-xyz) */
-  --tw-translate-z: 0; /* Design System Custom Token (sleutelaar-xyz) */
   --sleutelaar-xyz-bg: #ffffff; /* Canvas Substrate (from live computed `html` `background-color` (`computed_styles.json`)) (sleutelaar-xyz) */
   --sleutelaar-xyz-ink: #0d0d0d; /* Primary Typography Ink (computed-derived) (sleutelaar-xyz) */
+  --sleutelaar-xyz-surface: #f3f3f3; /* Surface Substrate (computed-derived) (sleutelaar-xyz) */
+  --sleutelaar-xyz-accent: #009dd8; /* Interactive Accent (computed-derived) (sleutelaar-xyz) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#0d0d0d` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#0000ff` — grounded in `.bg-blue { background-color: blue }` (`#0000ff`)
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.bg-blue { background-color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#0000ff` — grounded in `html.blue ::selection { color: blue }` (`#0000ff`)
-- **Structural Hairline Border**: `#0000ff` — grounded in hairline divider derived from `html.blue ::selection { color: blue }` (`#0000ff`)
-- **Variable Token (`--color-blue`)**: `#009dd8` — grounded in `var(--color-blue)` in `:root`
+- **Elevated Surface / Card Substrate**: `#f3f3f3` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#009dd8` — grounded in `var(--color-blue)` in `:root`
+- **Secondary / Muted Copy**: `#000000` — grounded in `html.blue { color: black }` (`#000000`)
+- **Structural Hairline Border**: `#cacaca` — grounded in calibrated hairline divider step between `#ffffff` and `#0d0d0d`
 - **Variable Token (`--color-beige`)**: `#f0e6db` — grounded in `var(--color-beige)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -251,34 +248,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1410px`, `gap: normal 15px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `15px` horizontal padding
 - **Media Queries**: `@media (width>=64rem)`, `@media (width>=1024px)`, `@media (width>=768px)`
-- **Corner Radii**: `.1rem`, `.125rem`
+- **Corner Radii**: `0.1rem`, `0.125rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `ABC Monument Grotesk`
 - **Body Font Stack**: `ABC Monument Grotesk`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: observed font-size ladder: `36px`, `12px`, `15px`, `1em`, `80%`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 36px`, `line-height: 1.08`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 36px`, `line-height: 43.2px`, `font-weight: 500`, `letter-spacing: -0.72px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 12px`, `line-height: 18px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 15px`, `font-weight: 500`, `letter-spacing: -0.300001px`); CSS variables `--default-mono-font-family: var(--font-mono)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 15px`, `font-weight: 500`, `letter-spacing: -0.300001px`); CSS variables `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `sleutelaar-xyz` (`Hans Sleutelaar · Officiële website`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.uppercase> — `sleutelaar-xyz`)**:
-   - DOM & Selectors: Landmark `<header class="uppercase left-0">` (`1440x45px`) hosting `Hans Sleutelaar · Officiële website` navigation (`Biografie · Index · Gedichten · Archief`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-engine="three.js r185"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.uppercase> — `sleutelaar-xyz`)` (`sleutelaar-xyz`) adapts across `@media (width>=64rem)`, `@media (width>=1024px)`, `@media (width>=768px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.19,1,.22,1)` transitions and links `Biografie · Index · Gedichten · Archief`.
+   - DOM & Selectors: Landmark `<header class="uppercase left-0">` (`1440x45px`) hosting `Hans Sleutelaar · Officiële website` navigation (`Biografie · Index · Gedichten · Archief`), DOM attributes (`data-sveltekit-preload-data="hover"`, `data-engine="three.js r185"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.uppercase> — sleutelaar-xyz)** (`sleutelaar-xyz`) adapts across `@media (width>=64rem)`, `@media (width>=1024px)`, `@media (width>=768px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.19,1,.22,1)` transitions and links `Biografie · Index · Gedichten · Archief`.
 2. **Hero Stage & Focal Lead (<section.grid-cols-12> — `Uitgevers en instituties`)**:
    - DOM & Selectors: Landmark `<section class="grid-cols-12 text-48">` presenting display lead `Uitgevers en instituties` and copy excerpt *"Hans Sleutelaar (22 september 1935 – 25 juni 2020). Dichter - Jou"* over `#ffffff` canvas and `#0d0d0d` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#0d0d0d` headline `Uitgevers en instituties`.
 3. **Primary Showcase & Content Grid (<section.gap-y-20> — `Samen met`)**:
-   - DOM & Selectors: Landmark `<section class="gap-y-20 text-48">` rendering section `Samen met` with copy *"Voor het betere schrijfwerk Sleutelaar groeide op als enigs kind "*, asset references (`ABCMonumentGroteskTrial-Regular.otf`, `ABCMonumentGroteskTrial-Medium.otf`, `6b9a08feb31cdbce07aca8010c8613f21...`, `0.CvILTd3z.css`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.gap-y-20> — `Samen met`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1410px`, `gap: normal 15px`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="gap-y-20 text-48">` rendering section `Samen met` with copy *"Voor het betere schrijfwerk Sleutelaar groeide op als enigs kind "*, asset references (`ABCMonumentGroteskTrial-Regular.otf`, `ABCMonumentGroteskTrial-Medium.otf`, `6b9a08feb31cdbce07aca8010c8613f21...`, `0.CvILTd3z.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.gap-y-20> — Samen met)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1410px`, `gap: normal 15px`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.text-48> — `Voor het betere schrijfwerk Sleute`)**:
-   - DOM & Selectors: Landmark `<section class="gap-y-20 text-48">` framing `Voor het betere schrijfwerk Sleutelaar groeide o` and `Hij bleef nauw betrokken bij het behoud, het red` (*"Hij bleef nauw betrokken bij het behoud, het redigeren en heruitg"*) with `#0000ff` surface cards, `#0000ff` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.text-48> — `Voor het betere schrijfwerk Sleute`)` uses `.1rem`, `.125rem` radii, `#0000ff` highlights, and assets (ABCMonumentGroteskTrial-Regular.otf, ABCMonumentGroteskTrial-Medium.otf, 6b9a08feb31cdbce07aca8010c8613f21...).
+   - DOM & Selectors: Landmark `<section class="gap-y-20 text-48">` framing `Voor het betere schrijfwerk Sleutelaar groeide o` and `Hij bleef nauw betrokken bij het behoud, het red` (*"Hij bleef nauw betrokken bij het behoud, het redigeren en heruitg"*) with `#f3f3f3` surface cards, `#009dd8` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.text-48> — Voor het betere schrijfwerk Sleute)** uses `0.1rem`, `0.125rem` radii, `#009dd8` highlights, and assets (ABCMonumentGroteskTrial-Regular.otf, ABCMonumentGroteskTrial-Medium.otf, 6b9a08feb31cdbce07aca8010c8613f21...).
 5. **Colophon & Global Directory Footer (<footer.items-center> — `https://sleutelaar.xyz/`)**:
-   - DOM & Selectors: Landmark `<footer class="items-center">` anchoring `Hans Sleutelaar · Officiële webs` footer links (`Biografie · Index · Gedichten · Archief`), copy *"2018 International Film Festival Rotterdam (IFFR) - première"*, and `#0000ff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.items-center> — `https://sleutelaar.xyz/`)` aligns to `1410px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `15px` lateral canvas padding with `normal 15px` grid gap and attributes (data-sveltekit-preload-data="hover", data-engine="three.js r185").
+   - DOM & Selectors: Landmark `<footer class="items-center">` anchoring `Hans Sleutelaar · Officiële webs` footer links (`Biografie · Index · Gedichten · Archief`), copy *"2018 International Film Festival Rotterdam (IFFR) - première"*, and `#cacaca` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.items-center> — https://sleutelaar.xyz/)** aligns to `1410px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `15px` lateral canvas padding with `normal 15px` grid gap and attributes (data-sveltekit-preload-data="hover", data-engine="three.js r185").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Hans Sleutelaar (22 september 1935 – 25 juni 2020). Dichter - Journalist - Redacte..."*
@@ -289,21 +286,22 @@ Scaffold `sleutelaar-xyz` (`Hans Sleutelaar · Officiële website`) with these e
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.19,1,.22,1)`
 - **Extracted Stylesheet Rules (`sleutelaar-xyz`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `sleutelaar-xyz` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `sleutelaar-xyz` stylesheet.
-- **Selector `html`**: `transition: background-color .5s cubic-bezier(.4,0,.2,1),color .5s c...` extracted from `sleutelaar-xyz` stylesheet.
+- **Selector `.visuals__inner.svelte-n21ci7`**: `transition: opacity .2s linear` extracted from `sleutelaar-xyz` stylesheet.
+- **Selector `article.svelte-1s4ivy6`**: `transition: color .225s cubic-bezier(.4,0,.2,1)` extracted from `sleutelaar-xyz` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.uppercase>` and `<section.gap-y-20>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8455px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 23% (23%) -> Section @ 34% (34%) -> Section @ 45% (45%) -> Uitgevers en instituties (68%) -> Section @ 79% (79%) -> Section @ 90% (90%) -> Footer / Bottom (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/index` (other, SPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`sleutelaar-xyz`)**: Orchestrate `<section.grid-cols-12>` (`Uitgevers en instituties`, `36.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`sleutelaar-xyz`)**: Implement `native` progression up to `8455px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sleutelaar-xyz`)**: Hero (0%) -> Section @ 23% (23%) -> Section @ 34% (34%) -> Section @ 45% (45%) -> Uitgevers en instituties (68%) -> Section @ 79% (79%) -> Section @ 90% (90%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`sleutelaar-xyz`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.grid-cols-12>` and `<section.gap-y-20>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`sleutelaar-xyz`)**: Scaffold internal routes `/index` (other, SPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sleutelaar-xyz`.

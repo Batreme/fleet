@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: residences-loamhouse-com-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "residences-loamhouse-com-au"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#1e211d` ink, `#512616` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#000000` ink, `#1e211d` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: residences-loamhouse-com-au
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Loam House — Sandringham** (`https://residences.loamhouse.com.au`). Loam House — house-sized residences in Sandringham. Final release now selling.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#1e211d` ink, `#512616` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#000000` ink, `#1e211d` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1e211d` primary typography and `#512616` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e211d` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cormorant Garamond` for display copy (`House-sized. Bayside living.`) with `DM Sans`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 32px`, padding `43.2px`) with `cubic-bezier(.65,0,.35,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 32px`, padding `43.2px`) with `cubic-bezier(.65,0,.35,1)` easing and GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -60,10 +60,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f1eee7` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1e211d` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.fmc-caret { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#512616` | `.mbtn-text { color: #512616 }` |
-| **Secondary / Muted Copy** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#1e211d` | `.cf-btn.primary { color: #1e211d }` |
+| **Secondary / Muted Copy** | `#1e211d` | live computed `main` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#cbc9c3` | `var(--line)` in `:root` (`rgba(30,33,29,.18)`) |
 | **Variable Token (`--chalk`)** | `#fbfaf6` | `var(--chalk)` in `:root` |
 | **Variable Token (`--clay`)** | `#8d4f36` | `var(--clay)` in `:root` |
@@ -99,9 +99,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 122.4px`, `line-height: 90.576px`, `font-weight: 300`, `letter-spacing: -5.508px`); rule `h1` (`font-size: clamp(76px,8.5vw,138px)`, `line-height: .74`, `letter-spacing: -.045em`, `font-weight: 300`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 122.4px`, `line-height: 90.576px`, `font-weight: 300`, `letter-spacing: -5.508px`); rule `)h1` (`font-size: clamp(72px,10.2vw,160px)`, `line-height: .8`, `letter-spacing: -.045em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 115.2px`, `line-height: 103.68px`, `font-weight: 400`, `letter-spacing: -2.304px`); rule `h2` (`font-size: clamp(58px,7vw,112px)`, `line-height: .86`, `letter-spacing: -.04em`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `p` (`font-size: 16px`, `line-height: 1.5`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `)body` (`font-weight: 300`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`).
 
 ---
@@ -116,7 +116,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 - **Selector `.desktop-nav a`**: `transition: filter .35s ease` extracted from `residences-loamhouse-com-au` stylesheet.
 - **Selector `.reveal`**: `transition: opacity .9s,transform .9s` extracted from `residences-loamhouse-com-au` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.form-chapter>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9000px`, deepest scrollY reached `8100px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -136,7 +136,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: House-sized. Bayside living.                                   | │
-│ | Substrate: #f1eee7 | Ink: #1e211d | Accent: #512616                | │
+│ | Substrate: #f1eee7 | Ink: #000000 | Accent: #1e211d                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.form-chapter>) max-w: 1440px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -145,7 +145,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.cine>) — Everything you need.              | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.pl-panels>  ) | https://residences.loamhouse.com.au  │
+│ [ FOOTER (<footer.desktop-nav>) | https://residences.loamhouse.com.au  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -165,21 +165,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.cine>) — 1-Col (Everything you nee)         | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.pl-panels>  ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.desktop-nav>) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `residences-loamhouse-com-au`)**:
-   - Landmark `<header class="site-header">` (`1440x82px`) hosting `Loam House — Sandringham` navigation (`Proposition · Size · Storage · Finishes · Precinct`), DOM attributes (`data-preloader`, `data-pl-pct`, `data-header`, `data-open-calendly`), and stylesheet rule `html { scroll-behavior:auto;-webkit-tap-highlight-color:transparent }`.
+   - Landmark `<header class="site-header">` (`1440x82px`) hosting `Loam House — Sandringham` navigation (`Proposition · Size · Storage · Finishes · Precinct`), DOM attributes (`data-header`, `data-open-calendly`, `data-menu-button`, `data-hero-card`), and stylesheet rule `html { scroll-behavior:auto;-webkit-tap-highlight-color:transparent }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `House-sized. Bayside living.`)**:
-   - Landmark `<section class="hero chapter">` presenting display lead `House-sized. Bayside living.` and copy excerpt *"FINAL RELEASE · SANDRINGHAM"* over `#f1eee7` canvas and `#1e211d` ink.
+   - Landmark `<section class="hero chapter">` presenting display lead `House-sized. Bayside living.` and copy excerpt *"FINAL RELEASE · SANDRINGHAM"* over `#f1eee7` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.form-chapter> — `Leave the upkeep. Keep the life.`)**:
-   - Landmark `<section class="form-chapter chapter">` rendering section `Leave the upkeep. Keep the life.` with copy *"Final release · Sandringham"*, asset references (`clientParamBuilder.bundle.js`, `clarity.js`, `yed6eroa3m`, `1440095636442948`), and grid rule `body { margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans... }`.
+   - Landmark `<section class="form-chapter chapter">` rendering section `Leave the upkeep. Keep the life.` with copy *"Final release · Sandringham"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `assets.calendly.com`, `css2`), and grid rule `img { display:block;width:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.cine> — `A backyard oasis, without the mowi`)**:
-   - Landmark `<section class="cine chapter">` framing `A backyard oasis, without the mowing.` and `Everything you need. Nothing you don’t.` (*"Bayside’s largest apartments. 86–275m² residences from $850,000."*) with `#ffffff` surface cards, `#512616` accents, and `img { display:block;width:100% }`.
-5. **Colophon & Global Directory Footer (<footer.pl-panels> — `https://residences.loamhouse.com.au`)**:
-   - Landmark `<footer class="pl-panels">` anchoring `Loam House — Sandringham` footer links (`Proposition · Size · Storage · Finishes · Precinct`), copy *"Artist’s impression"*, and `#cbc9c3` structural dividers.
+   - Landmark `<section class="cine chapter">` framing `A backyard oasis, without the mowing.` and `Everything you need. Nothing you don’t.` (*"Bayside’s largest apartments. 86–275m² residences from $850,000."*) with `#ffffff` surface cards, `#1e211d` accents, and `.wordmark { font:400 18px/1 var(--serif);letter-spacing:.18em;text-decoration:none }`.
+5. **Colophon & Global Directory Footer (<footer.desktop-nav> — `https://residences.loamhouse.com.au`)**:
+   - Landmark `<footer class="desktop-nav">` anchoring `Loam House — Sandringham` footer links (`Proposition · Size · Storage · Finishes · Precinct`), copy *"Artist’s impression"*, and `#cbc9c3` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `House-sized. Bayside living.` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `10%`): Active landmark `Leave the upkeep. Keep the life.` · sticky/fixed elements: `2`
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `residences-loamhouse-com-au` (**Loam House — Sandringham** — `https://residences.loamhouse.com.au`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#1e211d` ink, `#512616` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1eee7` canvas, `#000000` ink, `#1e211d` accent).
 - **Identity & Domain Context**: Loam House — house-sized residences in Sandringham. Final release now selling.
-- **Primary Substrate**: `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1e211d`, **Accent / Highlight**: `#512616`.
+- **Primary Substrate**: `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1e211d`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1e211d` primary typography and `#512616` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1eee7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e211d` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cormorant Garamond` for display copy (`House-sized. Bayside living.`) with `DM Sans`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 32px`, padding `43.2px`) with `cubic-bezier(.65,0,.35,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 32px`, padding `43.2px`) with `cubic-bezier(.65,0,.35,1)` easing and GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `residences-loamhouse-com-au` in your global stylesheet:
@@ -238,10 +238,10 @@ Declare and consume these exact custom properties extracted from `residences-loa
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f1eee7` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1e211d` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.fmc-caret { background: #ffffff }`
-- **Interactive Accent / Highlight**: `#512616` — grounded in `.mbtn-text { color: #512616 }`
-- **Secondary / Muted Copy**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#1e211d` — grounded in `.cf-btn.primary { color: #1e211d }`
+- **Secondary / Muted Copy**: `#1e211d` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#cbc9c3` — grounded in `var(--line)` in `:root` (`rgba(30,33,29,.18)`)
 - **Variable Token (`--chalk`)**: `#fbfaf6` — grounded in `var(--chalk)` in `:root`
 - **Variable Token (`--clay`)**: `#8d4f36` — grounded in `var(--clay)` in `:root`
@@ -261,28 +261,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Cormorant Garamond`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 122.4px`, `line-height: 90.576px`, `font-weight: 300`, `letter-spacing: -5.508px`); rule `h1` (`font-size: clamp(76px,8.5vw,138px)`, `line-height: .74`, `letter-spacing: -.045em`, `font-weight: 300`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 122.4px`, `line-height: 90.576px`, `font-weight: 300`, `letter-spacing: -5.508px`); rule `)h1` (`font-size: clamp(72px,10.2vw,160px)`, `line-height: .8`, `letter-spacing: -.045em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 115.2px`, `line-height: 103.68px`, `font-weight: 400`, `letter-spacing: -2.304px`); rule `h2` (`font-size: clamp(58px,7vw,112px)`, `line-height: .86`, `letter-spacing: -.04em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `p` (`font-size: 16px`, `line-height: 1.5`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`); rule `)body` (`font-weight: 300`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 300`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `residences-loamhouse-com-au` (`Loam House — Sandringham`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `residences-loamhouse-com-au`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x82px`) hosting `Loam House — Sandringham` navigation (`Proposition · Size · Storage · Finishes · Precinct`), DOM attributes (`data-preloader`, `data-pl-pct`, `data-header`, `data-open-calendly`), and stylesheet rule `html { scroll-behavior:auto;-webkit-tap-highlight-color:transparent }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `residences-loamhouse-com-au`)` (`residences-loamhouse-com-au`) adapts across `@media (max-width:800px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:801px)`, `@media (max-width:1050px)` with `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Proposition · Size · Storage · Finishes · Precinct`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x82px`) hosting `Loam House — Sandringham` navigation (`Proposition · Size · Storage · Finishes · Precinct`), DOM attributes (`data-header`, `data-open-calendly`, `data-menu-button`, `data-hero-card`), and stylesheet rule `html { scroll-behavior:auto;-webkit-tap-highlight-color:transparent }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — residences-loamhouse-com-au)** (`residences-loamhouse-com-au`) adapts across `@media (max-width:800px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:801px)`, `@media (max-width:1050px)` with `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Proposition · Size · Storage · Finishes · Precinct`.
 2. **Hero Stage & Focal Lead (<section.hero> — `House-sized. Bayside living.`)**:
-   - DOM & Selectors: Landmark `<section class="hero chapter">` presenting display lead `House-sized. Bayside living.` and copy excerpt *"FINAL RELEASE · SANDRINGHAM"* over `#f1eee7` canvas and `#1e211d` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1eee7` background with `#1e211d` headline `House-sized. Bayside living.`.
+   - DOM & Selectors: Landmark `<section class="hero chapter">` presenting display lead `House-sized. Bayside living.` and copy excerpt *"FINAL RELEASE · SANDRINGHAM"* over `#f1eee7` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1eee7` background with `#000000` headline `House-sized. Bayside living.`.
 3. **Primary Showcase & Content Grid (<section.form-chapter> — `Leave the upkeep. Keep the life.`)**:
-   - DOM & Selectors: Landmark `<section class="form-chapter chapter">` rendering section `Leave the upkeep. Keep the life.` with copy *"Final release · Sandringham"*, asset references (`clientParamBuilder.bundle.js`, `clarity.js`, `yed6eroa3m`, `1440095636442948`), and grid rule `body { margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.form-chapter> — `Leave the upkeep. Keep the life.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="form-chapter chapter">` rendering section `Leave the upkeep. Keep the life.` with copy *"Final release · Sandringham"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `assets.calendly.com`, `css2`), and grid rule `img { display:block;width:100% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.form-chapter> — Leave the upkeep. Keep the life.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.cine> — `A backyard oasis, without the mowi`)**:
-   - DOM & Selectors: Landmark `<section class="cine chapter">` framing `A backyard oasis, without the mowing.` and `Everything you need. Nothing you don’t.` (*"Bayside’s largest apartments. 86–275m² residences from $850,000."*) with `#ffffff` surface cards, `#512616` accents, and `img { display:block;width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.cine> — `A backyard oasis, without the mowi`)` uses `999px`, `2px`, `50%` radii, `#512616` highlights, and assets (clientParamBuilder.bundle.js, clarity.js, yed6eroa3m).
-5. **Colophon & Global Directory Footer (<footer.pl-panels> — `https://residences.loamhouse.com.au`)**:
-   - DOM & Selectors: Landmark `<footer class="pl-panels">` anchoring `Loam House — Sandringham` footer links (`Proposition · Size · Storage · Finishes · Precinct`), copy *"Artist’s impression"*, and `#cbc9c3` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.pl-panels> — `https://residences.loamhouse.com.au`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `32px` grid gap and attributes (data-preloader, data-pl-pct, data-header).
+   - DOM & Selectors: Landmark `<section class="cine chapter">` framing `A backyard oasis, without the mowing.` and `Everything you need. Nothing you don’t.` (*"Bayside’s largest apartments. 86–275m² residences from $850,000."*) with `#ffffff` surface cards, `#1e211d` accents, and `.wordmark { font:400 18px/1 var(--serif);letter-spacing:.18em;text-decoration:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.cine> — A backyard oasis, without the mowi)** uses `999px`, `2px`, `50%` radii, `#1e211d` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, assets.calendly.com).
+5. **Colophon & Global Directory Footer (<footer.desktop-nav> — `https://residences.loamhouse.com.au`)**:
+   - DOM & Selectors: Landmark `<footer class="desktop-nav">` anchoring `Loam House — Sandringham` footer links (`Proposition · Size · Storage · Finishes · Precinct`), copy *"Artist’s impression"*, and `#cbc9c3` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.desktop-nav> — https://residences.loamhouse.com.au)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `32px` grid gap and attributes (data-header, data-open-calendly, data-menu-button).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"FINAL RELEASE · SANDRINGHAM"*
@@ -294,21 +294,22 @@ Scaffold `residences-loamhouse-com-au` (`Loam House — Sandringham`) with these
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`residences-loamhouse-com-au`)**:
 - `html { scroll-behavior:auto;-webkit-tap-highlight-color:transparent }`
-- `body { margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans... }`
 - `img { display:block;width:100% }`
 - `.wordmark { font:400 18px/1 var(--serif);letter-spacing:.18em;text-decoration:none }`
-- `.desktop-nav { display:flex;gap:32px }`
+- `.desktop-nav a { font-size:11px;letter-spacing:.15em;text-transform:uppercase;text-decora... }`
+- `.menu-button { display:none;border:0;background:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.site-header`**: `transition: .4s` extracted from `residences-loamhouse-com-au` stylesheet.
 - **Selector `.desktop-nav a`**: `transition: filter .35s ease` extracted from `residences-loamhouse-com-au` stylesheet.
 - **Selector `.reveal`**: `transition: opacity .9s,transform .9s` extracted from `residences-loamhouse-com-au` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.form-chapter>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9000px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: House-sized. Bayside living. (0%) -> Leave the upkeep. Keep the... (10%) -> Everything you need. Nothin... (31%) -> Above the treetops. Beyond... (42%) -> A place for everything. (63%) -> Details you feel before you... (73%) -> Your life, still yours. (94%) -> Register your interest. (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/privacy-policy.html` (other, direct), `/disclaimer.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`residences-loamhouse-com-au`)**: Orchestrate `<section.hero>` (`House-sized. Bayside living.`, `122.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`residences-loamhouse-com-au`)**: Implement `native` progression up to `9000px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`residences-loamhouse-com-au`)**: House-sized. Bayside living. (0%) -> Leave the upkeep. Keep the... (10%) -> Everything you need. Nothin... (31%) -> Above the treetops. Beyond... (42%) -> A place for everything. (63%) -> Details you feel before you... (73%) -> Your life, still yours. (94%) -> Register your interest. (100%).
+- **Hover Micro-Interaction (`residences-loamhouse-com-au` · `primary_cta`)**: Animate `color` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`residences-loamhouse-com-au`)**: Scaffold internal routes `/privacy-policy.html` (other, direct), `/disclaimer.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `residences-loamhouse-com-au`.

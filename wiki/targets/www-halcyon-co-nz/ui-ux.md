@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-halcyon-co-nz"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-halcyon-co-nz` (**Halcyon · Leading Lighting Specialists**)
 - **Production URL**: [https://www.halcyon.co.nz/](https://www.halcyon.co.nz/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×828px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f7eb12`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#1990c6`)
 - **Summary**: Driven by innovation and an unwavering commitment to quality, Halcyon works with leading architects, specifiers and electrical experts to...
 - **Total Clean CSS Variables Extracted**: `775` (curated live-grounded set below)
 
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Halcyon Monument Grotesk`
 - **Body Font Stack**: `Untitled`
 - **Monospace / Technical Font Stack**: `Halcyon Monument Grotesk Semi-Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 115.2px`, `line-height: 115.2px`, `font-weight: 500`, `letter-spacing: -3.76px`); rule `,.h1` (`font-size: 88px`, `line-height: 100%`, `letter-spacing: -1.76px`, `font-weight: 500`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 87.9984px`, `line-height: 87.9984px`, `font-weight: 500`, `letter-spacing: -1.76px`); rule `,.h2` (`font-size: 56px`, `line-height: 100%`, `letter-spacing: -.84px`, `font-weight: 500`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 500`); CSS variables `--boostsd-general-font-size-base: 16px`, `--boostsd-cart-body-padding: 16px`, `--boostsd-cart-body-padding-medium: 24px`; rule `p` (`font-size: 12px`, `line-height: 90%`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 12px`, `font-weight: 500`); CSS variables `--boostsd-product-label-padding: 2px 6px`, `--boostsd-product-label-border-radius: 2px`, `--boostsd-product-label-border-radius-capsule: 40px`; rule `.label` (`font-size: 12px`, `line-height: 12px`, `letter-spacing: 0`, `font-weight: 400`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 115.2px`, `line-height: 115.2px`, `font-weight: 500`, `letter-spacing: -3.76px`); rule `)h1` (`font-size: 2em`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 87.9984px`, `line-height: 87.9984px`, `font-weight: 500`, `letter-spacing: -1.76px`); rule `.h2` (`font-size: 56px`, `line-height: 100%`, `letter-spacing: -.84px`, `font-weight: 500`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 500`); CSS variables `--boostsd-general-font-size-base: 16px`, `--boostsd-cart-body-padding: 16px`, `--boostsd-cart-body-padding-medium: 24px`; rule `)body` (`font-weight: 500`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 12px`, `font-weight: 500`); CSS variables `--boostsd-product-label-padding: 2px 6px`, `--boostsd-product-label-border-radius: 2px`, `--boostsd-product-label-border-radius-capsule: 40px`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffe5b4` | `var(--color-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#f7eb12` | `.primary-button--light:after { background: #f7eb12 }` |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
 | **Secondary / Muted Copy** | `#303030` | `var(--megamenu-item-text)` in `:root` |
 | **Structural Hairline Border** | `#eeeeee` | `var(--megamenu-divider)` in `:root` |
 | **Variable Token (`--megamenu-hover`)** | `#f8f6f7` | `var(--megamenu-hover)` in `:root` |
@@ -72,12 +72,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.js> — `www-halcyon-co-nz`)**:
-   - Landmark `<header class="js">` (`1440px`) hosting `Halcyon · Leading Lighting Specialis` navigation (`Return · Products · About · Highlights · Stockists`), DOM attributes (`data-collection-view="grid"`, `data-source-attribution="shopify.exit_intersti..."`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
-2. **Hero Stage & Focal Lead (<section.main-hero> — `Good Light.`)**:
-   - Landmark `<section class="main-hero hero-main-section">` presenting display lead `Good Light.` and copy excerpt *"At Halcyon we make lighting to perform, and we make lighting to l"* over `#ffffff` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<section.featured-product> — `Cevon M-Type`)**:
-   - Landmark `<section class="featured-product">` rendering section `Cevon M-Type` with copy *"M-Type is a modular system developed for refined interiors where "*, asset references (`inventoryLocation.js`, `clarity.js`, `wwzwszat2d`, `gtm.js`), and grid rule `main { display:block }`.
-4. **Interactive Detail & Feature Matrix (<section.tabbed-collection> — `Latest Collections`)**:
-   - Landmark `<section class="tabbed-collection">` framing `Latest Collections` and `Trade Flex Pro` (*"From discreet illumination to feature lighting and general ambien"*) with `#ffe5b4` surface cards, `#f7eb12` accents, and `pre { font-family:monospace,monospace;font-size:1em }`.
-5. **Colophon & Global Directory Footer (<footer.js-ajax-cart-empty> — `https://www.halcyon.co.nz/`)**:
-   - Landmark `<footer class="js-ajax-cart-empty">` anchoring `Halcyon · Leading Lighting Speci` footer links (`Return · Products · About · Highlights · Stockists`), copy *"Cevon M80 Type 1 Dark Art Adjustable Black, Gold 3000K"*, and `#eeeeee` structural dividers.
+   - Landmark `<header class="js">` (`1440px`) hosting `Halcyon · Leading Lighting Specialis` navigation (`Return · Products · About · Highlights · Stockists`), DOM attributes (`data-collection-view="grid"`, `data-action="create"`, `data-action="cancel"`, `data-action="cancel"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+2. **Hero Stage & Focal Lead (<div.project-modal__text-wrapper> — `Good Light.`)**:
+   - Landmark `<div class="project-modal__text-wrapper">` presenting display lead `Good Light.` and copy excerpt *"At Halcyon we make lighting to perform, and we make lighting to l"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<div.project-modal__text-wrapper:nth(2)> — `At Halcyon we make lighting to per`)**:
+   - Landmark `<div class="project-modal__text-wrapper">` rendering section `At Halcyon we make lighting to perform, and we m` with copy *"M-Type is a modular system developed for refined interiors where "*, asset references (`Halcyon_Lighting_1982.png`, `cdn.shopify.com`, `fonts.shopifycdn.com`, `shop.app`), and grid rule `main { display:block }`.
+4. **Interactive Detail & Feature Matrix (<div.project-modal__text-wrapper:nth(3)> — `M-Type is a modular system develop`)**:
+   - Landmark `<div class="project-modal__text-wrapper">` framing `M-Type is a modular system developed for refined` and `From discreet illumination to feature lighting a` (*"From discreet illumination to feature lighting and general ambien"*) with `#ffe5b4` surface cards, `#1990c6` accents, and `pre { font-family:monospace,monospace;font-size:1em }`.
+5. **Colophon & Global Directory Footer (<footer.project-modal__loading-text> — `https://www.halcyon.co.nz/`)**:
+   - Landmark `<footer class="project-modal__loading-text">` anchoring `Halcyon · Leading Lighting Speci` footer links (`Return · Products · About · Highlights · Stockists`), copy *"Cevon M80 Type 1 Dark Art Adjustable Black, Gold 3000K"*, and `#eeeeee` structural dividers.

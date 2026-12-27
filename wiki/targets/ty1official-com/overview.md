@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: ty1official-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://ty1official.com"
 final_url: "https://ty1official.com/"
 status: analyzed

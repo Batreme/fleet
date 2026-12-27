@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thestudiobyjuliegranger-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "thestudiobyjuliegranger-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#474040` ink, `#91befc` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#489235` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: thestudiobyjuliegranger-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Studio by Julie Granger** (`https://thestudiobyjuliegranger.com/`). Une méthode unique alliant barre, yoga et renforcement, développée depuis plus de 12 ans et déjà adoptée par des milliers de femmes à tra...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#474040` ink, `#91befc` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#489235` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#474040` primary typography and `#91befc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#489235` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Newsreader Hero` for display copy (`Un corps sculpté avec élégance`) with `Open Sans` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `10px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `10px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -60,16 +60,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#474040` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f6f0` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#91befc` | `.hero__retreat-badge { background-color: #91befc }` |
-| **Secondary / Muted Copy** | `#665c5a` | `var(--consent-soft-ink)` in `:root` |
-| **Structural Hairline Border** | `#e2e2e2` | `var(--wc-address-book--border--color)` in `:root` |
+| **Interactive Accent / Highlight** | `#489235` | `.hero__retreat-badge--current { background-color: #489235 }` |
+| **Secondary / Muted Copy** | `#474040` | live computed `nav` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#e4dfda` | `var(--consent-line)` in `:root` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
 | **Variable Token (`--wp-editor-canvas-background`)** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
+| **Variable Token (`--consent-soft-ink`)** | `#665c5a` | `var(--consent-soft-ink)` in `:root` |
+| **Variable Token (`--consent-track`)** | `#817673` | `var(--consent-track)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -78,18 +77,18 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
 | `--site-fixed-header-offset` | `70px` | Layout / Spatial Grid Token |
 | `--site-no-hero-top-gap` | `18px` | Layout / Spatial Grid Token |
 | `--site-anchor-scroll-gap` | `16px` | Layout / Spatial Grid Token |
 | `--gap` | `12px` | Layout / Spatial Grid Token |
+| `--clip` | `0` | Design System Custom Token |
+| `--radius` | `20px` | Elevation / Border Token |
+| `--reviews-slides-per-view` | `1.2` | Design System Custom Token |
+| `--consent-ink` | `#474040` | Typography Ink Token |
+| `--consent-soft-ink` | `#665c5a` | Typography Ink Token |
+| `--consent-muted-surface` | `#f6f6f0` | Canvas / Surface Token |
+| `--consent-track` | `#817673` | Color / Atmospheric Token |
+| `--consent-line` | `#e4dfda` | Color / Atmospheric Token |
 
 ---
 
@@ -104,7 +103,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`); rule `h1` (`font-size: 26px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 42px`, `line-height: 46.2px`, `font-weight: 400`); rule `h2` (`font-size: 26px`, `line-height: 1.1`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`); rule `p` (`font-size: 14px`, `line-height: 1.4`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`); rule `)small` (`font-size: 12px`, `line-height: 1.4`, `font-weight: 400`).
 
 ---
 
@@ -115,10 +114,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.for-you__slide-overlay`**: `transition: opacity .4s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
-- **Selector `.for-you__slide-title`**: `transition: opacity .3s cubic-bezier(.645,.045,.355,1),transform .3s cubic...` extracted from `thestudiobyjuliegranger-com` stylesheet.
-- **Selector `.for-you__slide-title-link`**: `transition: color .2s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
+- **Selector `.for-you__nav-btn`**: `transition: background-color .2s ease,color .2s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
+- **Selector `.method-story__btn`**: `transition: opacity .2s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.645,.045,.355,1)`)**: Governs interactive state transitions across `<header.mega-nav-header>` and `<section.logos>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `14258px`, deepest scrollY reached `13358px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -139,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Un corps sculpté avec élégance                                 | │
-│ | Substrate: #ffffff | Ink: #474040 | Accent: #91befc                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #489235                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.logos>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,15 +173,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.mega-nav-header> — `thestudiobyjuliegranger-com`)**:
-   - Landmark `<header class="mega-nav-header">` (`1340x92px`) hosting `The Studio by Julie Granger` navigation (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), DOM attributes (`data-cookieconsent="ignore"`, `data-implementation="wp"`, `data-cbid="22577dd5-f8e6-45b3-bb..."`, `data-culture="FR"`), and stylesheet rule `.banp-request-push-permission-button { margin-right:10px }`.
+   - Landmark `<header class="mega-nav-header">` (`1340x92px`) hosting `The Studio by Julie Granger` navigation (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), DOM attributes (`data-menu-open="false"`, `data-navigation-open="false"`, `data-mobile-panel-open="false"`, `data-menu-wrap`), and stylesheet rule `.banp-request-push-permission-button { margin-right:10px }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Un corps sculpté avec élégance`)**:
-   - Landmark `<section class="hero hero--home">` presenting display lead `Un corps sculpté avec élégance` and copy excerpt *"La méthode unique de The Studio mêle barre, yoga et renforcement "* over `#ffffff` canvas and `#474040` ink.
+   - Landmark `<section class="hero hero--home">` presenting display lead `Un corps sculpté avec élégance` and copy excerpt *"La méthode unique de The Studio mêle barre, yoga et renforcement "* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.logos> — `Une méthode complète pour sculpter`)**:
-   - Landmark `<section class="logos">` rendering section `Une méthode complète pour sculpter le corps` with copy *"C o m m e n c e r l ’ e s s a i"*, asset references (`matomo.js`, `gtm.js`, `state.js`, `widgetIcon.min.js`), and grid rule `.banp-ajax-success { display:inline-block;font-size:1.2em;margin:0 10px;vertical-align:middle }`.
+   - Landmark `<section class="logos">` rendering section `Une méthode complète pour sculpter le corps` with copy *"C o m m e n c e r l ’ e s s a i"*, asset references (`Newsreader-Hero-Mobile-Regular-v1...`, `Newsreader-Hero-Mobile-Italic-v1....`, `Newsreader-Hero-Desktop-Regular-v...`, `Newsreader-Hero-Desktop-Italic-v1...`), and grid rule `.banp-ajax-success { color:82c818 }`.
 4. **Interactive Detail & Feature Matrix (<section.benefits> — `The Studio by Julie Granger`)**:
-   - Landmark `<section class="benefits">` framing `The Studio by Julie Granger` and `Si vous vous reconnaissez, The Studio est fait po...` (*"Pour tous les niveaux"*) with `#f6f6f0` surface cards, `#91befc` accents, and `.banp-ajax-error { color:b81c23 }`.
+   - Landmark `<section class="benefits">` framing `The Studio by Julie Granger` and `Si vous vous reconnaissez, The Studio est fait po...` (*"Pour tous les niveaux"*) with `#f6f6f0` surface cards, `#489235` accents, and `.banp-ajax-success:before { content:"\0049";font-family:booking_activities_icons }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://thestudiobyjuliegranger.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `The Studio by Julie Granger` footer links (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), copy *"Des workouts adaptés à tous les niveaux"*, and `#e2e2e2` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `The Studio by Julie Granger` footer links (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), copy *"Des workouts adaptés à tous les niveaux"*, and `#e4dfda` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Un corps sculpté avec élégance` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `6%`): Active landmark `Une méthode complète pour sculpter le corps` · sticky/fixed elements: `0`
@@ -208,13 +207,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `thestudiobyjuliegranger-com` (**The Studio by Julie Granger** — `https://thestudiobyjuliegranger.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#474040` ink, `#91befc` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#489235` accent).
 - **Identity & Domain Context**: Une méthode unique alliant barre, yoga et renforcement, développée depuis plus de 12 ans et déjà adoptée par des milliers de femmes à tra...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#474040`, **Accent / Highlight**: `#91befc`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#489235`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#474040` primary typography and `#91befc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#489235` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Newsreader Hero` for display copy (`Un corps sculpté avec élégance`) with `Open Sans` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `10px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `10px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `thestudiobyjuliegranger-com` in your global stylesheet:
@@ -225,33 +224,32 @@ Declare and consume these exact custom properties extracted from `thestudiobyjul
   --wp-block-synced-color--rgb: 122,0,223; /* Brand / Palette Token (thestudiobyjuliegranger-com) */
   --wp-bound-block-color: var(--wp-block-synced-color); /* Brand / Palette Token (thestudiobyjuliegranger-com) */
   --wp-editor-canvas-background: #ddd; /* Canvas / Surface Token (thestudiobyjuliegranger-com) */
-  --wp-admin-theme-color: #007cba; /* Brand / Palette Token (thestudiobyjuliegranger-com) */
-  --wp-admin-theme-color--rgb: 0,124,186; /* Brand / Palette Token (thestudiobyjuliegranger-com) */
-  --wp-admin-theme-color-darker-10: #006ba1; /* Canvas / Surface Token (thestudiobyjuliegranger-com) */
-  --wp-admin-theme-color-darker-10--rgb: 0,107,160.5; /* Canvas / Surface Token (thestudiobyjuliegranger-com) */
-  --wp-admin-theme-color-darker-20: #005a87; /* Canvas / Surface Token (thestudiobyjuliegranger-com) */
-  --wp-admin-theme-color-darker-20--rgb: 0,90,135; /* Canvas / Surface Token (thestudiobyjuliegranger-com) */
-  --wp-admin-border-width-focus: 2px; /* Layout / Spatial Grid Token (thestudiobyjuliegranger-com) */
-  --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height,0px); /* Dimension / Scale Token (thestudiobyjuliegranger-com) */
   --site-fixed-header-offset: 70px; /* Layout / Spatial Grid Token (thestudiobyjuliegranger-com) */
   --site-no-hero-top-gap: 18px; /* Layout / Spatial Grid Token (thestudiobyjuliegranger-com) */
   --site-anchor-scroll-gap: 16px; /* Layout / Spatial Grid Token (thestudiobyjuliegranger-com) */
   --gap: 12px; /* Layout / Spatial Grid Token (thestudiobyjuliegranger-com) */
+  --clip: 0; /* Design System Custom Token (thestudiobyjuliegranger-com) */
+  --radius: 20px; /* Elevation / Border Token (thestudiobyjuliegranger-com) */
+  --reviews-slides-per-view: 1.2; /* Design System Custom Token (thestudiobyjuliegranger-com) */
+  --consent-ink: #474040; /* Typography Ink Token (thestudiobyjuliegranger-com) */
+  --consent-soft-ink: #665c5a; /* Typography Ink Token (thestudiobyjuliegranger-com) */
+  --consent-muted-surface: #f6f6f0; /* Canvas / Surface Token (thestudiobyjuliegranger-com) */
+  --consent-track: #817673; /* Color / Atmospheric Token (thestudiobyjuliegranger-com) */
+  --consent-line: #e4dfda; /* Color / Atmospheric Token (thestudiobyjuliegranger-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#474040` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f6f0` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#91befc` — grounded in `.hero__retreat-badge { background-color: #91befc }`
-- **Secondary / Muted Copy**: `#665c5a` — grounded in `var(--consent-soft-ink)` in `:root`
-- **Structural Hairline Border**: `#e2e2e2` — grounded in `var(--wc-address-book--border--color)` in `:root`
+- **Interactive Accent / Highlight**: `#489235` — grounded in `.hero__retreat-badge--current { background-color: #489235 }`
+- **Secondary / Muted Copy**: `#474040` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#e4dfda` — grounded in `var(--consent-line)` in `:root`
 - **Variable Token (`--wp-block-synced-color`)**: `#7a00df` — grounded in `var(--wp-block-synced-color)` in `:root`
 - **Variable Token (`--wp-editor-canvas-background`)**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Variable Token (`--wp-admin-theme-color`)**: `#007cba` — grounded in `var(--wp-admin-theme-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-10`)**: `#006ba1` — grounded in `var(--wp-admin-theme-color-darker-10)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-20`)**: `#005a87` — grounded in `var(--wp-admin-theme-color-darker-20)` in `:root`
+- **Variable Token (`--consent-soft-ink`)**: `#665c5a` — grounded in `var(--consent-soft-ink)` in `:root`
+- **Variable Token (`--consent-track`)**: `#817673` — grounded in `var(--consent-track)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -270,25 +268,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`); rule `h1` (`font-size: 26px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 42px`, `line-height: 46.2px`, `font-weight: 400`); rule `h2` (`font-size: 26px`, `line-height: 1.1`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`); rule `p` (`font-size: 14px`, `line-height: 1.4`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`); rule `)small` (`font-size: 12px`, `line-height: 1.4`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `thestudiobyjuliegranger-com` (`The Studio by Julie Granger`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.mega-nav-header> — `thestudiobyjuliegranger-com`)**:
-   - DOM & Selectors: Landmark `<header class="mega-nav-header">` (`1340x92px`) hosting `The Studio by Julie Granger` navigation (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), DOM attributes (`data-cookieconsent="ignore"`, `data-implementation="wp"`, `data-cbid="22577dd5-f8e6-45b3-bb..."`, `data-culture="FR"`), and stylesheet rule `.banp-request-push-permission-button { margin-right:10px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.mega-nav-header> — `thestudiobyjuliegranger-com`)` (`thestudiobyjuliegranger-com`) adapts across `@media (min-width:768px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1024px)`, `@media (min-width:480px)` with `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(0.625,0.05,0,1)`, `cubic-bezier(.625,.05,0,1)` transitions and links `Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`.
+   - DOM & Selectors: Landmark `<header class="mega-nav-header">` (`1340x92px`) hosting `The Studio by Julie Granger` navigation (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), DOM attributes (`data-menu-open="false"`, `data-navigation-open="false"`, `data-mobile-panel-open="false"`, `data-menu-wrap`), and stylesheet rule `.banp-request-push-permission-button { margin-right:10px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.mega-nav-header> — thestudiobyjuliegranger-com)** (`thestudiobyjuliegranger-com`) adapts across `@media (min-width:768px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:1024px)`, `@media (min-width:480px)` with `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(0.625,0.05,0,1)`, `cubic-bezier(.625,.05,0,1)` transitions and links `Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Un corps sculpté avec élégance`)**:
-   - DOM & Selectors: Landmark `<section class="hero hero--home">` presenting display lead `Un corps sculpté avec élégance` and copy excerpt *"La méthode unique de The Studio mêle barre, yoga et renforcement "* over `#ffffff` canvas and `#474040` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#474040` headline `Un corps sculpté avec élégance`.
+   - DOM & Selectors: Landmark `<section class="hero hero--home">` presenting display lead `Un corps sculpté avec élégance` and copy excerpt *"La méthode unique de The Studio mêle barre, yoga et renforcement "* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Un corps sculpté avec élégance`.
 3. **Primary Showcase & Content Grid (<section.logos> — `Une méthode complète pour sculpter`)**:
-   - DOM & Selectors: Landmark `<section class="logos">` rendering section `Une méthode complète pour sculpter le corps` with copy *"C o m m e n c e r l ’ e s s a i"*, asset references (`matomo.js`, `gtm.js`, `state.js`, `widgetIcon.min.js`), and grid rule `.banp-ajax-success { display:inline-block;font-size:1.2em;margin:0 10px;vertical-align:middle }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.logos> — `Une méthode complète pour sculpter`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="logos">` rendering section `Une méthode complète pour sculpter le corps` with copy *"C o m m e n c e r l ’ e s s a i"*, asset references (`Newsreader-Hero-Mobile-Regular-v1...`, `Newsreader-Hero-Mobile-Italic-v1....`, `Newsreader-Hero-Desktop-Regular-v...`, `Newsreader-Hero-Desktop-Italic-v1...`), and grid rule `.banp-ajax-success { color:82c818 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.logos> — Une méthode complète pour sculpter)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.benefits> — `The Studio by Julie Granger`)**:
-   - DOM & Selectors: Landmark `<section class="benefits">` framing `The Studio by Julie Granger` and `Si vous vous reconnaissez, The Studio est fait po...` (*"Pour tous les niveaux"*) with `#f6f6f0` surface cards, `#91befc` accents, and `.banp-ajax-error { color:b81c23 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.benefits> — `The Studio by Julie Granger`)` uses `50%`, `20px`, `10px`, `14px` radii, `#91befc` highlights, and assets (matomo.js, gtm.js, state.js).
+   - DOM & Selectors: Landmark `<section class="benefits">` framing `The Studio by Julie Granger` and `Si vous vous reconnaissez, The Studio est fait po...` (*"Pour tous les niveaux"*) with `#f6f6f0` surface cards, `#489235` accents, and `.banp-ajax-success:before { content:"\0049";font-family:booking_activities_icons }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.benefits> — The Studio by Julie Granger)** uses `50%`, `20px`, `10px`, `14px` radii, `#489235` highlights, and assets (Newsreader-Hero-Mobile-Regular-v1..., Newsreader-Hero-Mobile-Italic-v1...., Newsreader-Hero-Desktop-Regular-v...).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://thestudiobyjuliegranger.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `The Studio by Julie Granger` footer links (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), copy *"Des workouts adaptés à tous les niveaux"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://thestudiobyjuliegranger.com/`)` aligns to `1440px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `10px` grid gap and attributes (data-cookieconsent="ignore", data-implementation="wp", data-cbid="22577dd5-f8e6-45b3-bb...").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `The Studio by Julie Granger` footer links (`Connexion · en · Connexion Connexion · Méthode et Résultats · Corps qui a changé`), copy *"Des workouts adaptés à tous les niveaux"*, and `#e4dfda` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://thestudiobyjuliegranger.com/)** aligns to `1440px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `10px` grid gap and attributes (data-menu-open="false", data-navigation-open="false", data-mobile-panel-open="false").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"La méthode unique de The Studio mêle barre, yoga et renforcement pour transformer..."*
@@ -300,22 +298,23 @@ Scaffold `thestudiobyjuliegranger-com` (`The Studio by Julie Granger`) with thes
 - **Primary Easing Functions**: `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(0.625,0.05,0,1)`, `cubic-bezier(.625,.05,0,1)`
 - **Extracted Stylesheet Rules (`thestudiobyjuliegranger-com`)**:
 - `.banp-request-push-permission-button { margin-right:10px }`
-- `.banp-ajax-success { display:inline-block;font-size:1.2em;margin:0 10px;vertical-align:middle }`
-- `.banp-ajax-error { color:b81c23 }`
+- `.banp-ajax-success { color:82c818 }`
 - `.banp-ajax-success:before { content:"\0049";font-family:booking_activities_icons }`
-- `.banp-ajax-error:before { content:"\004a";font-family:booking_activities_icons }`
+- `.benefit-card { display:flex;flex-direction:column;align-items:center;gap:10px;text-alig... }`
+- `.benefit-card__icon-svg { width:24px;height:24px;flex-shrink:0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.for-you__slide-overlay`**: `transition: opacity .4s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
-- **Selector `.for-you__slide-title`**: `transition: opacity .3s cubic-bezier(.645,.045,.355,1),transform .3s cubic...` extracted from `thestudiobyjuliegranger-com` stylesheet.
-- **Selector `.for-you__slide-title-link`**: `transition: color .2s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
+- **Selector `.for-you__nav-btn`**: `transition: background-color .2s ease,color .2s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
+- **Selector `.method-story__btn`**: `transition: opacity .2s ease` extracted from `thestudiobyjuliegranger-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.645,.045,.355,1)`)**: Governs interactive state transitions across `<header.mega-nav-header>` and `<section.logos>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `14258px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Un corps sculpté avec élégance (0%) -> Une méthode complète pour s... (6%) -> Exigeante avec votre corps (25%) -> Section @ 45% (45%) -> The Studio est bien plus qu... (57%) -> The Studio par Julie Granger (76%) -> Footer (95%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`La méthode`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor, borderColor` with `0.2s, 0.2s, 0.2s, 0.2s ease, ease, ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/mon-compte/` (other, direct), `/en/` (other, direct), `/abonnements-programmes/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`thestudiobyjuliegranger-com`)**: Orchestrate `<section.hero>` (`Un corps sculpté avec élégance`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`thestudiobyjuliegranger-com`)**: Implement `native` progression up to `14258px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`thestudiobyjuliegranger-com`)**: Un corps sculpté avec élégance (0%) -> Une méthode complète pour s... (6%) -> Exigeante avec votre corps (25%) -> Section @ 45% (45%) -> The Studio est bien plus qu... (57%) -> The Studio par Julie Granger (76%) -> Footer (95%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`thestudiobyjuliegranger-com`)**: Replicate interactive menu toggle (`La méthode`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`thestudiobyjuliegranger-com` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.2s, 0.2s, 0.2s, 0.2s ease, ease, ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`thestudiobyjuliegranger-com`)**: Scaffold internal routes `/mon-compte/` (other, direct), `/en/` (other, direct), `/abonnements-programmes/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `thestudiobyjuliegranger-com`.

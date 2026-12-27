@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: familyservicelincoln-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "familyservicelincoln-org"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#171717` ink, `#00c2ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#044ad3` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: familyservicelincoln-org
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Family Service Lincoln: Everyone Deserves the Chance to Thrive** (`https://familyservicelincoln.org`). For over 135 years, we have adapted to meet the needs of families, serving as Lincoln's first charitable organization.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#171717` ink, `#00c2ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#044ad3` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171717` primary typography and `#00c2ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#044ad3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Google Sans` across display (`Everyone Deserves the Chance to Thri`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 4px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 4px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=4022px` / doc `4922px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1536px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `16px` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `9999px`, `100%`, `.3125rem`, `.375rem`.
+- **Border Radius Scale**: `9999px`, `100%`, `0.312rem`, `0.375rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`).
@@ -60,15 +60,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#171717` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#00c2ff` | `var(--gf-field-pg-prog-bar-bg-gradient-blues)` in `:root` |
-| **Secondary / Muted Copy** | `#a7b0bd` | `var(--gmcc-text-muted)` in `:root` |
+| **Interactive Accent / Highlight** | `#044ad3` | `var(--gf-color-primary-darker)` in `:root` |
+| **Secondary / Muted Copy** | `#112337` | `var(--gf-color-secondary-contrast)` in `:root` |
 | **Structural Hairline Border** | `#6b7280` | `textarea { border-color: #6b7280 }` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
+| **Variable Token (`--gform-theme-color-primary`)** | `#013056` | `var(--gform-theme-color-primary)` in `:root` |
+| **Variable Token (`--gform-theme-color-primary-darker`)** | `#002843` | `var(--gform-theme-color-primary-darker)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -77,18 +76,18 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
 | `--header-height` | `88px` | Layout / Spatial Grid Token |
 | `--admin-bar-height` | `32px` | Layout / Spatial Grid Token |
 | `--gform-theme-control-shadow` | `none` | Brand / Palette Token |
 | `--gform-theme-control-size` | `auto` | Brand / Palette Token |
+| `--gform-theme-control-checked-shadow` | `none` | Brand / Palette Token |
+| `--gform-theme-control-checkbox-checked-shadow` | `none` | Brand / Palette Token |
+| `--gform-theme-control-radio-checked-shadow` | `none` | Brand / Palette Token |
+| `--gform-theme-control-checked-icon` | `none` | Brand / Palette Token |
+| `--gform-theme-control-checkbox-checked-icon` | `none` | Brand / Palette Token |
+| `--gform-theme-control-radio-checked-icon` | `none` | Brand / Palette Token |
+| `--gform-theme-color-primary` | `#013056` | Brand / Palette Token |
+| `--gform-theme-color-primary-darker` | `#002843` | Canvas / Surface Token |
 
 ---
 
@@ -100,10 +99,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 72px`, `font-weight: 700`, `letter-spacing: -1.8px`); CSS variables `--gf-field-pwd-str-ind-display: inline-block`, `--gf-local-display: block`; rule `h1` (`font-size: 3rem`, `line-height: 1`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 70px`, `line-height: 81.9px`, `font-weight: 400`, `letter-spacing: -1.4px`); rule `h2` (`font-size: clamp(32px,5vw,70px)`, `line-height: 1.17`, `letter-spacing: -1.4px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `,p` (`font-size: 1rem`, `line-height: 1.5rem`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`, `--gf-label-space-primary: 8px`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 72px`, `font-weight: 700`, `letter-spacing: -1.8px`); CSS variables `--gf-field-pwd-str-ind-display: inline-block`, `--gf-local-display: block`; rule `)h1` (`font-size: 2.25rem`, `line-height: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 70px`, `line-height: 81.9px`, `font-weight: 400`, `letter-spacing: -1.4px`); rule `)h2` (`font-size: 1.875rem`, `line-height: 2.25rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`, `--gf-label-space-primary: 8px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,11 +112,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.33,.85,.4,1.35)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.btn`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `familyservicelincoln-org` stylesheet.
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `familyservicelincoln-org` stylesheet.
-- **Selector `.transition-\[transform\2c filter\]`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `familyservicelincoln-org` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.module-program_tabs>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.fsl-accordion-toggle__v`**: `transition: opacity .2s ease` extracted from `familyservicelincoln-org` stylesheet.
+- **Selector `.gm-cc`**: `transition: transform 0.32s ease-out, opacity 0.32s ease-out` extracted from `familyservicelincoln-org` stylesheet.
+- **Selector `.gm-cc__track`**: `transition: background 0.2s ease-out` extracted from `familyservicelincoln-org` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.fsl-js>` and `<div.right-0>`.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4922px`, deepest scrollY reached `4022px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -135,20 +134,20 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Family Service Lincoln: Everyone Deserves  │
 │ ====================================================================== │
-│ [ <header.top-0> (1440x100px)         | About Us · Leadership Team · ] │
+│ [ <header.fsl-js> (1440x100px)        | Learn more · About Us · Lead ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.module-hero> (w=1440px)                       | │
+│ | HERO STAGE: <div.left-0> (w=1440px)                                | │
 │ | H1: Everyone Deserves the Chance to Thrive                         | │
-│ | Substrate: #ffffff | Ink: #171717 | Accent: #00c2ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #044ad3                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.module-program_ta) max-w: 1536px           | │
+│ | SHOWCASE GRID (<div.right-0>) max-w: 1536px                        | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Serving Thousands of Househo |  | Together, Our Efforts Make a | | │
+│ | | Join FSL for Science Saturda |  | Child Care Food Program (CCF | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.module-impact_sta) — Strong Families Build | │
+│ | DETAIL MODULE (<div.top-full>) — Housing & Support Ser             | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.full>       ) | https://familyservicelincoln.org     │
+│ [ FOOTER (<footer.text-white> ) | https://familyservicelincoln.org     │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -157,32 +156,32 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 4px)        │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.top-0>          ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.fsl-js>         ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.module-hero>) — 390px Vertical Lead           | │
+│ | HERO STAGE (<div.left-0>) — 390px Vertical Lead                    | │
 │ | H1: Everyone Deserves the Chance to Thrive                         | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.module-progra) — 1-Col Stack              | │
-│ | [ Item 1: Serving Thousands of Households Annually               ] | │
-│ | [ Item 2: Together, Our Efforts Make a Measurable Difference     ] | │
+│ | SHOWCASE STACK (<div.right-0>) — 1-Col Stack                       | │
+│ | [ Item 1: Join FSL for Science Saturdays at FiftyOne Commo       ] | │
+│ | [ Item 2: Child Care Food Program (CCFP)                         ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.module-impact_s) — 1-Col (Strong Families Bu) │
+│ | DETAIL STACK (<div.top-full>) — 1-Col (Housing & Support )         | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.full>       ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.text-white> ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.top-0> — `familyservicelincoln-org`)**:
-   - Landmark `<header class="top-0 left-0">` (`1440x100px`) hosting `Family Service Lincoln: Everyone Des` navigation (`About Us · Leadership Team · Annual Report · Strategic Plan · Form 990`), DOM attributes (`data-cbid="1670e8a1-465b-4331-ab..."`, `data-blockingmode="manual"`, `data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid e5e7eb }`.
-2. **Hero Stage & Focal Lead (<section.module-hero> — `Everyone Deserves the Chance to Th`)**:
-   - Landmark `<section class="module-hero full">` presenting display lead `Everyone Deserves the Chance to Thrive` and copy excerpt *"Join FSL for Science Saturdays at FiftyOne Commons!"* over `#ffffff` canvas and `#171717` ink.
-3. **Primary Showcase & Content Grid (<section.module-program_tabs> — `Serving Thousands of Households An`)**:
-   - Landmark `<section class="module-program_tabs full">` rendering section `Serving Thousands of Households Annually` with copy *"Child Care Food Program (CCFP)"*, asset references (`logconsent.ashx`, `state.js`, `widgetIcon.min.js`, `cc.js`), and grid rule `body { margin:0;line-height:inherit }`.
-4. **Interactive Detail & Feature Matrix (<section.module-impact_stats> — `Together, Our Efforts Make a Measu`)**:
-   - Landmark `<section class="module-impact_stats full">` framing `Together, Our Efforts Make a Measurable Difference` and `Strong Families Build Strong Communities` (*"Housing & Support Services"*) with `#dddddd` surface cards, `#00c2ff` accents, and `strong { font-weight:bolder }`.
-5. **Colophon & Global Directory Footer (<footer.full> — `https://familyservicelincoln.org`)**:
-   - Landmark `<footer class="full relative">` anchoring `Family Service Lincoln: Everyone` footer links (`About Us · Leadership Team · Annual Report · Strategic Plan · Form 990`), copy *"Women, Infants, and Children (WIC)"*, and `#6b7280` structural dividers.
+1. **Brand Header & Navigation Bar (<header.fsl-js> — `familyservicelincoln-org`)**:
+   - Landmark `<header class="fsl-js">` (`1440x100px`) hosting `Family Service Lincoln: Everyone Des` navigation (`Learn more · About Us · Leadership Team · Annual Report · Strategic Plan`), DOM attributes (`data-dropdown-panel`, `data-lang="en"`, `data-lang="es"`, `data-lang="ku"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
+2. **Hero Stage & Focal Lead (<div.left-0> — `Everyone Deserves the Chance to Th`)**:
+   - Landmark `<div class="left-0 right-0">` presenting display lead `Everyone Deserves the Chance to Thrive` and copy excerpt *"Join FSL for Science Saturdays at FiftyOne Commons!"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<div.right-0> — `Join FSL for Science Saturdays at `)**:
+   - Landmark `<div class="left-0 right-0">` rendering section `Join FSL for Science Saturdays at FiftyOne Commo` with copy *"Child Care Food Program (CCFP)"*, asset references (`translate.googleapis.com`, `translate-pa.googleapis.com`, `translate.google.com`, `www.gstatic.com`), and grid rule `small { font-size:80% }`.
+4. **Interactive Detail & Feature Matrix (<div.top-full> — `Child Care Food Program (CCFP)`)**:
+   - Landmark `<div class="left-0 right-0">` framing `Child Care Food Program (CCFP)` and `Housing & Support Services` (*"Housing & Support Services"*) with `#dddddd` surface cards, `#044ad3` accents, and `sub { bottom:-.25em }`.
+5. **Colophon & Global Directory Footer (<footer.text-white> — `https://familyservicelincoln.org`)**:
+   - Landmark `<footer class="text-white">` anchoring `Family Service Lincoln: Everyone` footer links (`Learn more · About Us · Leadership Team · Annual Report · Strategic Plan`), copy *"Women, Infants, and Children (WIC)"*, and `#6b7280` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Everyone Deserves the Chance to Thrive` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `21%`): Active landmark `Serving Thousands of Households Annually` · sticky/fixed elements: `2`
@@ -206,13 +205,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `familyservicelincoln-org` (**Family Service Lincoln: Everyone Deserves the Chance to Thrive** — `https://familyservicelincoln.org`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#171717` ink, `#00c2ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#044ad3` accent).
 - **Identity & Domain Context**: For over 135 years, we have adapted to meet the needs of families, serving as Lincoln's first charitable organization.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#171717`, **Accent / Highlight**: `#00c2ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#044ad3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171717` primary typography and `#00c2ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#044ad3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Google Sans` across display (`Everyone Deserves the Chance to Thri`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 4px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 4px`, padding `16px`) with `cubic-bezier(.4,0,.2,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `familyservicelincoln-org` in your global stylesheet:
@@ -223,32 +222,31 @@ Declare and consume these exact custom properties extracted from `familyservicel
   --wp-block-synced-color--rgb: 122,0,223; /* Brand / Palette Token (familyservicelincoln-org) */
   --wp-bound-block-color: var(--wp-block-synced-color); /* Brand / Palette Token (familyservicelincoln-org) */
   --wp-editor-canvas-background: #ddd; /* Canvas / Surface Token (familyservicelincoln-org) */
-  --wp-admin-theme-color: #007cba; /* Brand / Palette Token (familyservicelincoln-org) */
-  --wp-admin-theme-color--rgb: 0,124,186; /* Brand / Palette Token (familyservicelincoln-org) */
-  --wp-admin-theme-color-darker-10: #006ba1; /* Canvas / Surface Token (familyservicelincoln-org) */
-  --wp-admin-theme-color-darker-10--rgb: 0,107,160.5; /* Canvas / Surface Token (familyservicelincoln-org) */
-  --wp-admin-theme-color-darker-20: #005a87; /* Canvas / Surface Token (familyservicelincoln-org) */
-  --wp-admin-theme-color-darker-20--rgb: 0,90,135; /* Canvas / Surface Token (familyservicelincoln-org) */
-  --wp-admin-border-width-focus: 2px; /* Layout / Spatial Grid Token (familyservicelincoln-org) */
-  --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height,0px); /* Dimension / Scale Token (familyservicelincoln-org) */
   --header-height: 88px; /* Layout / Spatial Grid Token (familyservicelincoln-org) */
   --admin-bar-height: 32px; /* Layout / Spatial Grid Token (familyservicelincoln-org) */
   --gform-theme-control-shadow: none; /* Brand / Palette Token (familyservicelincoln-org) */
   --gform-theme-control-size: auto; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-control-checked-shadow: none; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-control-checkbox-checked-shadow: none; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-control-radio-checked-shadow: none; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-control-checked-icon: none; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-control-checkbox-checked-icon: none; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-control-radio-checked-icon: none; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-color-primary: #013056; /* Brand / Palette Token (familyservicelincoln-org) */
+  --gform-theme-color-primary-darker: #002843; /* Canvas / Surface Token (familyservicelincoln-org) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#171717` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Interactive Accent / Highlight**: `#00c2ff` — grounded in `var(--gf-field-pg-prog-bar-bg-gradient-blues)` in `:root`
-- **Secondary / Muted Copy**: `#a7b0bd` — grounded in `var(--gmcc-text-muted)` in `:root`
+- **Interactive Accent / Highlight**: `#044ad3` — grounded in `var(--gf-color-primary-darker)` in `:root`
+- **Secondary / Muted Copy**: `#112337` — grounded in `var(--gf-color-secondary-contrast)` in `:root`
 - **Structural Hairline Border**: `#6b7280` — grounded in `textarea { border-color: #6b7280 }`
 - **Variable Token (`--wp-block-synced-color`)**: `#7a00df` — grounded in `var(--wp-block-synced-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color`)**: `#007cba` — grounded in `var(--wp-admin-theme-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-10`)**: `#006ba1` — grounded in `var(--wp-admin-theme-color-darker-10)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-20`)**: `#005a87` — grounded in `var(--wp-admin-theme-color-darker-20)` in `:root`
+- **Variable Token (`--gform-theme-color-primary`)**: `#013056` — grounded in `var(--gform-theme-color-primary)` in `:root`
+- **Variable Token (`--gform-theme-color-primary-darker`)**: `#002843` — grounded in `var(--gform-theme-color-primary-darker)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×4968px` (multi-frame vertical journey filmstrip (4968px), `1440px` standard desktop width).
@@ -258,34 +256,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `16px` horizontal padding
 - **Media Queries**: `@media (min-width:768px)`, `@media (min-width:640px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)`
-- **Corner Radii**: `9999px`, `100%`, `.3125rem`, `.375rem`
+- **Corner Radii**: `9999px`, `100%`, `0.312rem`, `0.375rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Google Sans`
 - **Body Font Stack**: `Google Sans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 72px`, `line-height: 72px`, `font-weight: 700`, `letter-spacing: -1.8px`); CSS variables `--gf-field-pwd-str-ind-display: inline-block`, `--gf-local-display: block`; rule `h1` (`font-size: 3rem`, `line-height: 1`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 70px`, `line-height: 81.9px`, `font-weight: 400`, `letter-spacing: -1.4px`); rule `h2` (`font-size: clamp(32px,5vw,70px)`, `line-height: 1.17`, `letter-spacing: -1.4px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `,p` (`font-size: 1rem`, `line-height: 1.5rem`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`, `--gf-label-space-primary: 8px`
+- **H1 Display Rule**: live computed `h1` (`font-size: 72px`, `line-height: 72px`, `font-weight: 700`, `letter-spacing: -1.8px`); CSS variables `--gf-field-pwd-str-ind-display: inline-block`, `--gf-local-display: block`; rule `)h1` (`font-size: 2.25rem`, `line-height: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 70px`, `line-height: 81.9px`, `font-weight: 400`, `letter-spacing: -1.4px`); rule `)h2` (`font-size: 1.875rem`, `line-height: 2.25rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`, `--gf-label-space-primary: 8px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `familyservicelincoln-org` (`Family Service Lincoln: Everyone Deserves the Chance to Thrive`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.top-0> — `familyservicelincoln-org`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 left-0">` (`1440x100px`) hosting `Family Service Lincoln: Everyone Des` navigation (`About Us · Leadership Team · Annual Report · Strategic Plan · Form 990`), DOM attributes (`data-cbid="1670e8a1-465b-4331-ab..."`, `data-blockingmode="manual"`, `data-acsb-sr-alert="true"`, `data-acsb-sr-only="true"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid e5e7eb }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `familyservicelincoln-org`)` (`familyservicelincoln-org`) adapts across `@media (min-width:768px)`, `@media (min-width:640px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.33,.85,.4,1.35)` transitions and links `About Us · Leadership Team · Annual Report · Strategic Plan · Form 990`.
-2. **Hero Stage & Focal Lead (<section.module-hero> — `Everyone Deserves the Chance to Th`)**:
-   - DOM & Selectors: Landmark `<section class="module-hero full">` presenting display lead `Everyone Deserves the Chance to Thrive` and copy excerpt *"Join FSL for Science Saturdays at FiftyOne Commons!"* over `#ffffff` canvas and `#171717` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#171717` headline `Everyone Deserves the Chance to Thrive`.
-3. **Primary Showcase & Content Grid (<section.module-program_tabs> — `Serving Thousands of Households An`)**:
-   - DOM & Selectors: Landmark `<section class="module-program_tabs full">` rendering section `Serving Thousands of Households Annually` with copy *"Child Care Food Program (CCFP)"*, asset references (`logconsent.ashx`, `state.js`, `widgetIcon.min.js`, `cc.js`), and grid rule `body { margin:0;line-height:inherit }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.module-program_tabs> — `Serving Thousands of Households An`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.module-impact_stats> — `Together, Our Efforts Make a Measu`)**:
-   - DOM & Selectors: Landmark `<section class="module-impact_stats full">` framing `Together, Our Efforts Make a Measurable Difference` and `Strong Families Build Strong Communities` (*"Housing & Support Services"*) with `#dddddd` surface cards, `#00c2ff` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.module-impact_stats> — `Together, Our Efforts Make a Measu`)` uses `9999px`, `100%`, `.3125rem`, `.375rem` radii, `#00c2ff` highlights, and assets (logconsent.ashx, state.js, widgetIcon.min.js).
-5. **Colophon & Global Directory Footer (<footer.full> — `https://familyservicelincoln.org`)**:
-   - DOM & Selectors: Landmark `<footer class="full relative">` anchoring `Family Service Lincoln: Everyone` footer links (`About Us · Leadership Team · Annual Report · Strategic Plan · Form 990`), copy *"Women, Infants, and Children (WIC)"*, and `#6b7280` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.full> — `https://familyservicelincoln.org`)` aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `16px` lateral canvas padding with `4px` grid gap and attributes (data-cbid="1670e8a1-465b-4331-ab...", data-blockingmode="manual", data-acsb-sr-alert="true").
+1. **Brand Header & Navigation Bar (<header.fsl-js> — `familyservicelincoln-org`)**:
+   - DOM & Selectors: Landmark `<header class="fsl-js">` (`1440x100px`) hosting `Family Service Lincoln: Everyone Des` navigation (`Learn more · About Us · Leadership Team · Annual Report · Strategic Plan`), DOM attributes (`data-dropdown-panel`, `data-lang="en"`, `data-lang="es"`, `data-lang="ku"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.fsl-js> — familyservicelincoln-org)** (`familyservicelincoln-org`) adapts across `@media (min-width:768px)`, `@media (min-width:640px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.33,.85,.4,1.35)` transitions and links `Learn more · About Us · Leadership Team · Annual Report · Strategic Plan`.
+2. **Hero Stage & Focal Lead (<div.left-0> — `Everyone Deserves the Chance to Th`)**:
+   - DOM & Selectors: Landmark `<div class="left-0 right-0">` presenting display lead `Everyone Deserves the Chance to Thrive` and copy excerpt *"Join FSL for Science Saturdays at FiftyOne Commons!"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Everyone Deserves the Chance to Thrive`.
+3. **Primary Showcase & Content Grid (<div.right-0> — `Join FSL for Science Saturdays at `)**:
+   - DOM & Selectors: Landmark `<div class="left-0 right-0">` rendering section `Join FSL for Science Saturdays at FiftyOne Commo` with copy *"Child Care Food Program (CCFP)"*, asset references (`translate.googleapis.com`, `translate-pa.googleapis.com`, `translate.google.com`, `www.gstatic.com`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.right-0> — Join FSL for Science Saturdays at )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<div.top-full> — `Child Care Food Program (CCFP)`)**:
+   - DOM & Selectors: Landmark `<div class="left-0 right-0">` framing `Child Care Food Program (CCFP)` and `Housing & Support Services` (*"Housing & Support Services"*) with `#dddddd` surface cards, `#044ad3` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.top-full> — Child Care Food Program (CCFP))** uses `9999px`, `100%`, `0.312rem`, `0.375rem` radii, `#044ad3` highlights, and assets (translate.googleapis.com, translate-pa.googleapis.com, translate.google.com).
+5. **Colophon & Global Directory Footer (<footer.text-white> — `https://familyservicelincoln.org`)**:
+   - DOM & Selectors: Landmark `<footer class="text-white">` anchoring `Family Service Lincoln: Everyone` footer links (`Learn more · About Us · Leadership Team · Annual Report · Strategic Plan`), copy *"Women, Infants, and Children (WIC)"*, and `#6b7280` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.text-white> — https://familyservicelincoln.org)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `16px` lateral canvas padding with `4px` grid gap and attributes (data-dropdown-panel, data-lang="en", data-lang="es").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Join FSL for Science Saturdays at FiftyOne Commons!"*
@@ -296,22 +294,23 @@ Scaffold `familyservicelincoln-org` (`Family Service Lincoln: Everyone Deserves 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.33,.85,.4,1.35)`
 - **Extracted Stylesheet Rules (`familyservicelincoln-org`)**:
-- `before { box-sizing:border-box;border:0 solid e5e7eb }`
 - `body { margin:0;line-height:inherit }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { font-size:75%;line-height:0;position:relative;vertical-align:baseline }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `.btn`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `familyservicelincoln-org` stylesheet.
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `familyservicelincoln-org` stylesheet.
-- **Selector `.transition-\[transform\2c filter\]`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `familyservicelincoln-org` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.module-program_tabs>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.fsl-accordion-toggle__v`**: `transition: opacity .2s ease` extracted from `familyservicelincoln-org` stylesheet.
+- **Selector `.gm-cc`**: `transition: transform 0.32s ease-out, opacity 0.32s ease-out` extracted from `familyservicelincoln-org` stylesheet.
+- **Selector `.gm-cc__track`**: `transition: background 0.2s ease-out` extracted from `familyservicelincoln-org` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.fsl-js>` and `<div.right-0>`.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4922px` across 6 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Everyone Deserves the Chanc... (0%) -> Serving Thousands of Househ... (21%) -> Together, Our Efforts Make... (42%) -> Strong Families Build Stron... (63%) -> Winter WONDERland Lab (85%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.2s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/programs/behavioral-health/` (detail, direct), `/about/` (about, direct), `/programs/child-care-food-program/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`familyservicelincoln-org`)**: Orchestrate `<div.left-0>` (`Everyone Deserves the Chance to T...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`familyservicelincoln-org`)**: Implement `native` progression up to `4922px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`familyservicelincoln-org`)**: Everyone Deserves the Chanc... (0%) -> Serving Thousands of Househ... (21%) -> Together, Our Efforts Make... (42%) -> Strong Families Build Stron... (63%) -> Winter WONDERland Lab (85%) -> Footer (100%).
+- **Hover Micro-Interaction (`familyservicelincoln-org` · `primary_cta`)**: Animate `color, backgroundColor` with `0.2s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`familyservicelincoln-org`)**: Scaffold internal routes `/programs/behavioral-health/` (detail, direct), `/about/` (about, direct), `/programs/child-care-food-program/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `familyservicelincoln-org`.

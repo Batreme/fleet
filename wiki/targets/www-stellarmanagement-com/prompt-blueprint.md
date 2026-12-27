@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-stellarmanagement-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-stellarmanagement-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#181513` ink, `#0000ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#181513` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-stellarmanagement-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Stellar Management · NYC Real Estate Developer & No Fee Rentals** (`https://www.stellarmanagement.com`). Stellar is a leading New York real estate developer and manager providing a wide range of apartments and commercial properties. Browse no...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#181513` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#181513` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#181513` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#181513` accents.
   - **Grounded Typographic Hierarchy**: Uses `General Sans Variable` across display (`We help New Yorkers find home`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1368px` container bounds (`gap: normal 18px`, padding `36px`) with `cubic-bezier(.28,.11,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1368px` container bounds (`gap: normal 18px`, padding `36px`) with `cubic-bezier(.28,.11,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -60,11 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#181513` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#808080` | `:before { background: grey }` (`#808080`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.header-bottom .app-button { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#808080` | `.app-input .app-input-desc { color: grey }` (`#808080`) |
-| **Structural Hairline Border** | `#0000ff` | `:hover { border-color: #0000ff }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#181513` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#181513` | live computed `nav` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
 | **Variable Token (`--grey`)** | `#cdcdcd` | `var(--grey)` in `:root` |
 | **Variable Token (`--grey-light`)** | `#f5f5f5` | `var(--grey-light)` in `:root` |
 | **Variable Token (`--grey-medium`)** | `#9e9e9e` | `var(--grey-medium)` in `:root` |
@@ -122,11 +122,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.28,.11,.32,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `animation=image-scale] img[data-v...`**: `transition: .6s` extracted from `www-stellarmanagement-com` stylesheet.
 - **Selector `body[data-v-f3e39c51]`**: `transition: background-color var(--transition-slow)` extracted from `www-stellarmanagement-com` stylesheet.
-- **Selector `svg[data-v-f3e39c51]`**: `transition: color var(--transition-default)` extracted from `www-stellarmanagement-com` stylesheet.
+- **Selector `.filter-button[data-v-f3e39c51]`**: `transition: var(--transition-fast)` extracted from `www-stellarmanagement-com` stylesheet.
+- **Selector `body[data-v-fc10ac61]`**: `transition: background-color var(--transition-slow)` extracted from `www-stellarmanagement-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.28,.11,.32,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.block>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `12360px`, deepest scrollY reached `11050px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -147,7 +147,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.first> (w=1440px)                             | │
 │ | H1: We help New Yorkers find home                                  | │
-│ | Substrate: #ffffff | Ink: #181513 | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #181513                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.block>) max-w: 1368px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -182,15 +182,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `www-stellarmanagement-com`)**:
-   - Landmark `<header class="header">` (`1440x63px`) hosting `Stellar Management · NYC Real Estate` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hid="page-vw"`, `data-gtag`, `data-v-d3185d1d`, `data-path="/"`), and stylesheet rule `root { --block-width-m:84rem;--search-sidebar-width:30rem }`.
+   - Landmark `<header class="header">` (`1440x63px`) hosting `Stellar Management · NYC Real Estate` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-d3185d1d`, `data-path="/"`, `data-v-f080f09b`, `data-v-8b903aee`), and stylesheet rule `body { transition:background-color var(--transition-slow) }`.
 2. **Hero Stage & Focal Lead (<section.first> — `We help New Yorkers find home`)**:
-   - Landmark `<section class="first scroll-locked-fullscreen">` presenting display lead `We help New Yorkers find home` and copy excerpt *"Since 1985, creating, investing, developing & living NYC real est"* over `#ffffff` canvas and `#181513` ink.
+   - Landmark `<section class="first scroll-locked-fullscreen">` presenting display lead `We help New Yorkers find home` and copy excerpt *"Since 1985, creating, investing, developing & living NYC real est"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.block> — `We help New Yorkers find h o m e`)**:
-   - Landmark `<section class="block">` rendering section `We help New Yorkers find h o m e` with copy *"R e n t w i t h u s R e n t w i t h u s"*, asset references (`entry.BO5l_mVZ.css`, `default.D_u9mJpK.css`, `filterMain.Dy3QUOs1.css`, `appInput.BLk3pTmz.css`), and grid rule `before { background:var(--white)!important }`.
+   - Landmark `<section class="block">` rendering section `We help New Yorkers find h o m e` with copy *"R e n t w i t h u s R e n t w i t h u s"*, asset references (`entry.BO5l_mVZ.css`, `default.D_u9mJpK.css`, `filterMain.Dy3QUOs1.css`, `appInput.BLk3pTmz.css`), and grid rule `.desktop-static-filter { display:block }`.
 4. **Interactive Detail & Feature Matrix (<section.neighborhoods> — `From h i s t o r i c blocks to n e`)**:
-   - Landmark `<section class="neighborhoods neighborhoods-section">` framing `From h i s t o r i c blocks to n e w developments...` and `Explore our b a c k y a r d` (*"R e n t w i t h u s"*) with `#808080` surface cards, `#0000ff` accents, and `hover { border-color:var(--dark-blue);color:var(--dark-blue) }`.
+   - Landmark `<section class="neighborhoods neighborhoods-section">` framing `From h i s t o r i c blocks to n e w developments...` and `Explore our b a c k y a r d` (*"R e n t w i t h u s"*) with `#f2f2f2` surface cards, `#181513` accents, and `.filter-modal .modal-content { width:100% }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://www.stellarmanagement.com`)**:
-   - Landmark `<footer class="footer">` anchoring `Stellar Management · NYC Real Es` footer links (`Overview · Index · Archive · About · Contact`), copy *"The Way We Work, Defines Who We Are"*, and `#0000ff` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Stellar Management · NYC Real Es` footer links (`Overview · Index · Archive · About · Contact`), copy *"The Way We Work, Defines Who We Are"*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `We help New Yorkers find home` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `7%`): Active landmark `From historic blocks to new developments, we crea...` · sticky/fixed elements: `1`
@@ -216,13 +216,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-stellarmanagement-com` (**Stellar Management · NYC Real Estate Developer & No Fee Rentals** — `https://www.stellarmanagement.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#181513` ink, `#0000ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#181513` accent).
 - **Identity & Domain Context**: Stellar is a leading New York real estate developer and manager providing a wide range of apartments and commercial properties. Browse no...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#181513`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#181513`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#181513` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#181513` accents.
   - **Grounded Typographic Hierarchy**: Uses `General Sans Variable` across display (`We help New Yorkers find home`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1368px` container bounds (`gap: normal 18px`, padding `36px`) with `cubic-bezier(.28,.11,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1368px` container bounds (`gap: normal 18px`, padding `36px`) with `cubic-bezier(.28,.11,.32,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-stellarmanagement-com` in your global stylesheet:
@@ -250,11 +250,11 @@ Declare and consume these exact custom properties extracted from `www-stellarman
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#181513` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#808080` — grounded in `:before { background: grey }` (`#808080`)
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.header-bottom .app-button { color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#808080` — grounded in `.app-input .app-input-desc { color: grey }` (`#808080`)
-- **Structural Hairline Border**: `#0000ff` — grounded in `:hover { border-color: #0000ff }`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#181513` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#181513` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
 - **Variable Token (`--grey`)**: `#cdcdcd` — grounded in `var(--grey)` in `:root`
 - **Variable Token (`--grey-light`)**: `#f5f5f5` — grounded in `var(--grey-light)` in `:root`
 - **Variable Token (`--grey-medium`)**: `#9e9e9e` — grounded in `var(--grey-medium)` in `:root`
@@ -291,20 +291,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-stellarmanagement-com` (`Stellar Management · NYC Real Estate Developer & No Fee Rentals`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `www-stellarmanagement-com`)**:
-   - DOM & Selectors: Landmark `<header class="header">` (`1440x63px`) hosting `Stellar Management · NYC Real Estate` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hid="page-vw"`, `data-gtag`, `data-v-d3185d1d`, `data-path="/"`), and stylesheet rule `root { --block-width-m:84rem;--search-sidebar-width:30rem }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `www-stellarmanagement-com`)` (`www-stellarmanagement-com`) adapts across `@media screen and (max-width:1024px)`, `@media screen and (max-width:967px)`, `@media screen and (max-width:650px)`, `@media screen and (min-width:968px)` with `cubic-bezier(.28,.11,.32,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="header">` (`1440x63px`) hosting `Stellar Management · NYC Real Estate` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-d3185d1d`, `data-path="/"`, `data-v-f080f09b`, `data-v-8b903aee`), and stylesheet rule `body { transition:background-color var(--transition-slow) }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — www-stellarmanagement-com)** (`www-stellarmanagement-com`) adapts across `@media screen and (max-width:1024px)`, `@media screen and (max-width:967px)`, `@media screen and (max-width:650px)`, `@media screen and (min-width:968px)` with `cubic-bezier(.28,.11,.32,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.first> — `We help New Yorkers find home`)**:
-   - DOM & Selectors: Landmark `<section class="first scroll-locked-fullscreen">` presenting display lead `We help New Yorkers find home` and copy excerpt *"Since 1985, creating, investing, developing & living NYC real est"* over `#ffffff` canvas and `#181513` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#181513` headline `We help New Yorkers find home`.
+   - DOM & Selectors: Landmark `<section class="first scroll-locked-fullscreen">` presenting display lead `We help New Yorkers find home` and copy excerpt *"Since 1985, creating, investing, developing & living NYC real est"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `We help New Yorkers find home`.
 3. **Primary Showcase & Content Grid (<section.block> — `We help New Yorkers find h o m e`)**:
-   - DOM & Selectors: Landmark `<section class="block">` rendering section `We help New Yorkers find h o m e` with copy *"R e n t w i t h u s R e n t w i t h u s"*, asset references (`entry.BO5l_mVZ.css`, `default.D_u9mJpK.css`, `filterMain.Dy3QUOs1.css`, `appInput.BLk3pTmz.css`), and grid rule `before { background:var(--white)!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.block> — `We help New Yorkers find h o m e`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1368px`, `gap: normal 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `36px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="block">` rendering section `We help New Yorkers find h o m e` with copy *"R e n t w i t h u s R e n t w i t h u s"*, asset references (`entry.BO5l_mVZ.css`, `default.D_u9mJpK.css`, `filterMain.Dy3QUOs1.css`, `appInput.BLk3pTmz.css`), and grid rule `.desktop-static-filter { display:block }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.block> — We help New Yorkers find h o m e)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1368px`, `gap: normal 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `36px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.neighborhoods> — `From h i s t o r i c blocks to n e`)**:
-   - DOM & Selectors: Landmark `<section class="neighborhoods neighborhoods-section">` framing `From h i s t o r i c blocks to n e w developments...` and `Explore our b a c k y a r d` (*"R e n t w i t h u s"*) with `#808080` surface cards, `#0000ff` accents, and `hover { border-color:var(--dark-blue);color:var(--dark-blue) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.neighborhoods> — `From h i s t o r i c blocks to n e`)` uses `50%`, `2px` radii, `#0000ff` highlights, and assets (entry.BO5l_mVZ.css, default.D_u9mJpK.css, filterMain.Dy3QUOs1.css).
+   - DOM & Selectors: Landmark `<section class="neighborhoods neighborhoods-section">` framing `From h i s t o r i c blocks to n e w developments...` and `Explore our b a c k y a r d` (*"R e n t w i t h u s"*) with `#f2f2f2` surface cards, `#181513` accents, and `.filter-modal .modal-content { width:100% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.neighborhoods> — From h i s t o r i c blocks to n e)** uses `50%`, `2px` radii, `#181513` highlights, and assets (entry.BO5l_mVZ.css, default.D_u9mJpK.css, filterMain.Dy3QUOs1.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://www.stellarmanagement.com`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Stellar Management · NYC Real Es` footer links (`Overview · Index · Archive · About · Contact`), copy *"The Way We Work, Defines Who We Are"*, and `#0000ff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://www.stellarmanagement.com`)` aligns to `1368px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `36px` lateral canvas padding with `normal 18px` grid gap and attributes (data-hid="page-vw", data-gtag, data-v-d3185d1d).
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Stellar Management · NYC Real Es` footer links (`Overview · Index · Archive · About · Contact`), copy *"The Way We Work, Defines Who We Are"*, and `#c7c7c7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://www.stellarmanagement.com)** aligns to `1368px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `36px` lateral canvas padding with `normal 18px` grid gap and attributes (data-v-d3185d1d, data-path="/", data-v-f080f09b).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Since 1985, creating, investing, developing & living NYC real estate."*
@@ -315,21 +315,23 @@ Scaffold `www-stellarmanagement-com` (`Stellar Management · NYC Real Estate Dev
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.28,.11,.32,1)`
 - **Extracted Stylesheet Rules (`www-stellarmanagement-com`)**:
-- `root { --block-width-m:84rem;--search-sidebar-width:30rem }`
-- `before { background:var(--white)!important }`
-- `hover { border-color:var(--dark-blue);color:var(--dark-blue) }`
-- `.app-input { width:max(55px,9rem) }`
-- `.app-input .app-input-desc { color:var(--grey-dark) }`
+- `body { transition:background-color var(--transition-slow) }`
+- `.desktop-static-filter { display:block }`
+- `.filter-modal .modal-content { width:100% }`
+- `.swiper { display:block;list-style:none;margin-left:auto;margin-right:auto;overflo... }`
+- `.swiper-horizontal { touch-action:pan-y }`
 - **Per-Selector Transition Rules**:
-- **Selector `animation=image-scale] img[data-v...`**: `transition: .6s` extracted from `www-stellarmanagement-com` stylesheet.
 - **Selector `body[data-v-f3e39c51]`**: `transition: background-color var(--transition-slow)` extracted from `www-stellarmanagement-com` stylesheet.
-- **Selector `svg[data-v-f3e39c51]`**: `transition: color var(--transition-default)` extracted from `www-stellarmanagement-com` stylesheet.
+- **Selector `.filter-button[data-v-f3e39c51]`**: `transition: var(--transition-fast)` extracted from `www-stellarmanagement-com` stylesheet.
+- **Selector `body[data-v-fc10ac61]`**: `transition: background-color var(--transition-slow)` extracted from `www-stellarmanagement-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.28,.11,.32,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.block>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `12360px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: We help New Yorkers find home (0%) -> From historic blocks to new... (7%) -> Where numbers reflect peopl... (22%) -> Viewport (0%) -> We don’t just invest in pro... (59%) -> L (74%) -> Let’s talk Real Estate (89%) -> Footer (96%).
-- **Multi-Page Routes**: Scaffold internal routes `/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings` (detail, direct), `/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings` (detail, direct), `/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-stellarmanagement-com`)**: Orchestrate `<section.first>` (`We help New Yorkers find home`, `81.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.28,.11,.32,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-stellarmanagement-com`)**: Implement `native` progression up to `12360px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-stellarmanagement-com`)**: We help New Yorkers find home (0%) -> From historic blocks to new... (7%) -> Where numbers reflect peopl... (22%) -> Viewport (0%) -> We don’t just invest in pro... (59%) -> L (74%) -> Let’s talk Real Estate (89%) -> Footer (96%).
+- **Hover & State Micro-Physics (`www-stellarmanagement-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.first>` and `<section.block>` with `cubic-bezier(.28,.11,.32,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-stellarmanagement-com`)**: Scaffold internal routes `/no-fee-NYC-rentals/new-york-city-neighborhoods/Manhattan-rental-apartment-listings` (detail, direct), `/no-fee-NYC-rentals/new-york-city-neighborhoods/Brooklyn-rental-apartment-listings` (detail, direct), `/no-fee-NYC-rentals/new-york-city-neighborhoods/Queens-rental-apartment-listings` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-stellarmanagement-com`.

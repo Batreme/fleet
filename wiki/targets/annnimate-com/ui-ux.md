@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: annnimate-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `aktivGrotesk`
 - **Body Font Stack**: `aktivGrotesk`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 59.298px`, `line-height: 59.298px`, `font-weight: 500`, `letter-spacing: -2.07543px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`; rule `,.h1` (`font-size: var(--font-size-4xl)`, `line-height: 1.2`, `letter-spacing: -.04em`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 37.9102px`, `line-height: 42.649px`, `font-weight: 500`, `letter-spacing: -1.51641px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`; rule `,.h2` (`font-size: var(--font-size-2xl)`, `line-height: 1.2`, `letter-spacing: -.03em`)
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-size-base: clamp(1rem,.95rem + .25vw,1.125rem)`
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-geist-mono),"SF Mono",Monaco,"Cascadia Code",monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 59.298px`, `line-height: 59.298px`, `font-weight: 500`, `letter-spacing: -2.07543px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`; rule `.h1` (`font-size: var(--font-size-4xl)`, `line-height: 1.2`, `letter-spacing: -.04em`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 37.9102px`, `line-height: 42.649px`, `font-weight: 500`, `letter-spacing: -1.51641px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`; rule `.h2` (`font-size: var(--font-size-2xl)`, `line-height: 1.2`, `letter-spacing: -.03em`)
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-size-base: clamp(1rem, .95rem + .25vw, 1.125rem)`; rule `)body` (`font-size: var(--font-size-base)`, `line-height: 1.5`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-geist-mono), "SF Mono", Monaco, "Cascadia Code", monospace`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -35,15 +35,13 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#141314` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#eeeeee` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#171717` | `var(--card-foreground)` in `:root` |
 | **Interactive Accent / Highlight** | `#fb460d` | `var(--brand)` in `:root` |
-| **Secondary / Muted Copy** | `#696869` | `var(--foreground-muted)` in `:root` |
-| **Structural Hairline Border** | `#121112` | `var(--border-muted)` in `:root` (`0000001a`) |
+| **Secondary / Muted Copy** | `#e5e5e5` | `var(--secondary-muted)` in `:root` |
+| **Structural Hairline Border** | `#d4d4d4` | `var(--surface-border)` in `:root` |
 | **Variable Token (`--background`)** | `#fafafa` | `var(--background)` in `:root` |
-| **Variable Token (`--card`)** | `#ffffff` | `var(--card)` in `:root` |
 | **Variable Token (`--secondary`)** | `#f0f0f0` | `var(--secondary)` in `:root` |
-| **Variable Token (`--secondary-muted`)** | `#e5e5e5` | `var(--secondary-muted)` in `:root` |
 | **Variable Token (`--secondary-muted-foreground`)** | `#404040` | `var(--secondary-muted-foreground)` in `:root` |
 | **Variable Token (`--surface`)** | `#ebebeb` | `var(--surface)` in `:root` |
 
@@ -73,12 +71,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.v2-header> — `annnimate-com`)**:
-   - Landmark `<header class="v2-header inset-x-0">` (`1440x72px`) hosting `GSAP Motion Components for React & V` navigation (`Library Library · Kits Kits New · Learn Learn · Docs Docs · Pricing Pricing`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `host { --glass-primary:color-mix(in srgb,var(--color-muted)70%,transparent) }`.
+   - Landmark `<header class="v2-header inset-x-0">` (`1440x72px`) hosting `GSAP Motion Components for React & V` navigation (`Library Library · Kits Kits New · Learn Learn · Docs Docs · Pricing Pricing`), DOM attributes (`data-page-ready="true"`, `data-theme="light"`, `data-v2="true"`, `data-theme="dark"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.bg-background> — `Give any site award‑level animatio`)**:
-   - Landmark `<section class="bg-background pt-112">` presenting display lead `Give any site award‑level animation in minutes.` and copy excerpt *"Give any site award‑level"* over `#141314` canvas and `#eeeeee` ink.
+   - Landmark `<section class="bg-background pt-112">` presenting display lead `Give any site award‑level animation in minutes.` and copy excerpt *"Give any site award‑level"* over `#141314` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.pt-64> — `Try it before you copy it.`)**:
-   - Landmark `<section class="bg-background pt-64">` rendering section `Try it before you copy it.` with copy *"animation in minutes."*, asset references (`teaser-poster.jpg`, `edoardo_avatar.avif`, `lukas_avatar.avif`, `matthew_avatar.avif`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="bg-background pt-64">` rendering section `Try it before you copy it.` with copy *"animation in minutes."*, asset references (`teaser-poster.jpg`, `edoardo_avatar.avif`, `lukas_avatar.avif`, `matthew_avatar.avif`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.py-64> — `Client-ready the moment you paste `)**:
-   - Landmark `<section class="bg-background py-64">` framing `Client-ready the moment you paste it.` and `Motion that wins the pitch` (*"The same GSAP animations we build for Coca-Cola and Powerade, rea"*) with `#171717` surface cards, `#fb460d` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="bg-background py-64">` framing `Client-ready the moment you paste it.` and `Motion that wins the pitch` (*"The same GSAP animations we build for Coca-Cola and Powerade, rea"*) with `#171717` surface cards, `#fb460d` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.annnimate-footer> — `https://annnimate.com`)**:
-   - Landmark `<footer class="annnimate-footer bg-background">` anchoring `GSAP Motion Components for React` footer links (`Library Library · Kits Kits New · Learn Learn · Docs Docs · Pricing Pricing`), copy *"Get access -25% Get access -25%"*, and `#121112` structural dividers.
+   - Landmark `<footer class="annnimate-footer bg-background">` anchoring `GSAP Motion Components for React` footer links (`Library Library · Kits Kits New · Learn Learn · Docs Docs · Pricing Pricing`), copy *"Get access -25% Get access -25%"*, and `#d4d4d4` structural dividers.

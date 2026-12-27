@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: legacybridge-software"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "legacybridge-software"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#082a1c` ink, `#cdff8c` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#082a1c` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: legacybridge-software
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AI Document Entry for AS/400 & Legacy Systems · LegacyBridge** (`https://legacybridge.software/`). An AI agent that reads invoices, orders and claims and keys them into AS/400 (IBM i), mainframe and other legacy systems. Human approval,...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#082a1c` ink, `#cdff8c` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#082a1c` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#082a1c` primary typography and `#cdff8c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#082a1c` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Stop retyping invoices, claims and o`) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.23,1,.32,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.23,1,.32,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `19851px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `12px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `999px`, `var(--radius-12)`, `var(--radius-full)`, `var(--radius-8)`.
+- **Border Radius Scale**: `999px`, `12px`, `8px`, `1px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: 8px`).
@@ -60,12 +60,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#082a1c` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f4f7f9` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#cdff8c` | `var(--brand-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#94a3b8` | `var(--text-inverse-muted)` in `:root` |
+| **Interactive Accent / Highlight** | `#082a1c` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#64707a` | `var(--text-muted)` in `:root` |
 | **Structural Hairline Border** | `#dde3e7` | `var(--border-divider)` in `:root` |
-| **Variable Token (`--text-muted`)** | `#64707a` | `var(--text-muted)` in `:root` |
+| **Variable Token (`--text-inverse-muted`)** | `#94a3b8` | `var(--text-inverse-muted)` in `:root` |
+| **Variable Token (`--brand-accent`)** | `#cdff8c` | `var(--brand-accent)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -110,11 +111,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,1,0.4,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.btn`**: `transition: background-color .15s ease, color .15s ease, border-color .15s...` extracted from `legacybridge-software` stylesheet.
-- **Selector `.btn-wipe .btn__label::before`**: `transition: transform .3s cubic-bezier(.23,1,.32,1), clip-path .3s cubi...` extracted from `legacybridge-software` stylesheet.
-- **Selector `.btn-wipe .btn__text`**: `transition: transform .3s cubic-bezier(.23,1,.32,1) .1s, clip-path .3s...` extracted from `legacybridge-software` stylesheet.
+- **Selector `.split .w > span`**: `transition: transform .9s var(--rise-ease)` extracted from `legacybridge-software` stylesheet.
+- **Selector `.faq .faq-a p`**: `transition: opacity .35s var(--rise-ease), transform .35s var(--rise-ease)` extracted from `legacybridge-software` stylesheet.
+- **Selector `.announce`**: `transition: transform .45s cubic-bezier(.23,1,.32,1)` extracted from `legacybridge-software` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.compare-cards>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.compare-cards>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `19851px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -135,7 +136,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Stop retyping invoices, claims and orders into AS...           | │
-│ | Substrate: #ffffff | Ink: #082a1c | Accent: #cdff8c                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #082a1c                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.compare-cards>) max-w: 1360px              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,11 +173,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 1. **Brand Header & Navigation Bar (<header.site-header> — `legacybridge-software`)**:
    - Landmark `<header class="site-header">` (`1440x80px`) hosting `AI Document Entry for AS/400 & Legac` navigation (`How it works · Solutions · Use cases · Blog · Why us`), DOM attributes (`data-lb-cta="header"`, `data-label="Book a demo"`, `data-label="Book"`, `data-contact-open="header"`), and stylesheet rule `.h1 { font: 500 68px/72px var(--font); letter-spacing: -0.05em; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Stop retyping invoices, claims and`)**:
-   - Landmark `<section class="hero">` presenting display lead `Stop retyping invoices, claims and orders into AS...` and copy excerpt *"legacy bridge is now part of scandiweb"* over `#ffffff` canvas and `#082a1c` ink.
+   - Landmark `<section class="hero">` presenting display lead `Stop retyping invoices, claims and orders into AS...` and copy excerpt *"legacy bridge is now part of scandiweb"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.compare-cards> — `Your AS/400 (IBM i) system is not `)**:
-   - Landmark `<section class="compare-cards">` rendering section `Your AS/400 (IBM i) system is not the problem. Th...` with copy *"Read the announcement"*, asset references (`favicon.svg`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`), and grid rule `.h2 { font: 500 54px/58px var(--font); letter-spacing: -0.04em; }`.
+   - Landmark `<section class="compare-cards">` rendering section `Your AS/400 (IBM i) system is not the problem. Th...` with copy *"Read the announcement"*, asset references (`icon-192.png`, `manifest.webmanifest`, `fonts.css`, `tokens.css`), and grid rule `.h3 { font: 500 38px/42px var(--font); letter-spacing: -0.03em; }`.
 4. **Interactive Detail & Feature Matrix (<article.compare-cards__card> — `Hours of processing & typing`)**:
-   - Landmark `<article class="compare-cards__card compare-cards__card--without">` framing `Hours of processing & typing` and `Seconds to approve` (*"Document entry automation for AS/400 (IBM i)"*) with `#f4f7f9` surface cards, `#cdff8c` accents, and `.h3 { font: 500 38px/42px var(--font); letter-spacing: -0.03em; }`.
+   - Landmark `<article class="compare-cards__card compare-cards__card--without">` framing `Hours of processing & typing` and `Seconds to approve` (*"Document entry automation for AS/400 (IBM i)"*) with `#f4f7f9` surface cards, `#082a1c` accents, and `.h5 { font: 500 24px/28px var(--font); letter-spacing: -0.03em; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://legacybridge.software/`)**:
    - Landmark `<footer class="site-footer is-offscreen">` anchoring `AI Document Entry for AS/400 & L` footer links (`How it works · Solutions · Use cases · Blog · Why us`), copy *"legacy bridge reads incoming documents, checks the informati"*, and `#dde3e7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,13 +205,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `legacybridge-software` (**AI Document Entry for AS/400 & Legacy Systems · LegacyBridge** — `https://legacybridge.software/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#082a1c` ink, `#cdff8c` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#082a1c` accent).
 - **Identity & Domain Context**: An AI agent that reads invoices, orders and claims and keys them into AS/400 (IBM i), mainframe and other legacy systems. Human approval,...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#082a1c`, **Accent / Highlight**: `#cdff8c`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#082a1c`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#082a1c` primary typography and `#cdff8c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#082a1c` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Stop retyping invoices, claims and o`) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.23,1,.32,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: 8px`, padding `12px`) with `cubic-bezier(.23,1,.32,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `legacybridge-software` in your global stylesheet:
@@ -238,12 +239,13 @@ Declare and consume these exact custom properties extracted from `legacybridge-s
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#082a1c` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f4f7f9` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#cdff8c` — grounded in `var(--brand-accent)` in `:root`
-- **Secondary / Muted Copy**: `#94a3b8` — grounded in `var(--text-inverse-muted)` in `:root`
+- **Interactive Accent / Highlight**: `#082a1c` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#64707a` — grounded in `var(--text-muted)` in `:root`
 - **Structural Hairline Border**: `#dde3e7` — grounded in `var(--border-divider)` in `:root`
-- **Variable Token (`--text-muted`)**: `#64707a` — grounded in `var(--text-muted)` in `:root`
+- **Variable Token (`--text-inverse-muted`)**: `#94a3b8` — grounded in `var(--text-inverse-muted)` in `:root`
+- **Variable Token (`--brand-accent`)**: `#cdff8c` — grounded in `var(--brand-accent)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -253,7 +255,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `12px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 767px)`, `@media (max-width: 1599px)`, `@media (max-width: 1439px)`
-- **Corner Radii**: `999px`, `var(--radius-12)`, `var(--radius-full)`, `var(--radius-8)`
+- **Corner Radii**: `999px`, `12px`, `8px`, `1px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
@@ -268,19 +270,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `legacybridge-software` (`AI Document Entry for AS/400 & Legacy Systems · LegacyBridge`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `legacybridge-software`)**:
    - DOM & Selectors: Landmark `<header class="site-header">` (`1440x80px`) hosting `AI Document Entry for AS/400 & Legac` navigation (`How it works · Solutions · Use cases · Blog · Why us`), DOM attributes (`data-lb-cta="header"`, `data-label="Book a demo"`, `data-label="Book"`, `data-contact-open="header"`), and stylesheet rule `.h1 { font: 500 68px/72px var(--font); letter-spacing: -0.05em; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `legacybridge-software`)` (`legacybridge-software`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 767px)`, `@media (max-width: 1599px)`, `@media (max-width: 1439px)` with `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,1,0.4,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `How it works · Solutions · Use cases · Blog · Why us`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — legacybridge-software)** (`legacybridge-software`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 767px)`, `@media (max-width: 1599px)`, `@media (max-width: 1439px)` with `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,1,0.4,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `How it works · Solutions · Use cases · Blog · Why us`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Stop retyping invoices, claims and`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Stop retyping invoices, claims and orders into AS...` and copy excerpt *"legacy bridge is now part of scandiweb"* over `#ffffff` canvas and `#082a1c` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#082a1c` headline `Stop retyping invoices, claims and orders into AS...`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Stop retyping invoices, claims and orders into AS...` and copy excerpt *"legacy bridge is now part of scandiweb"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Stop retyping invoices, claims and orders into AS...`.
 3. **Primary Showcase & Content Grid (<section.compare-cards> — `Your AS/400 (IBM i) system is not `)**:
-   - DOM & Selectors: Landmark `<section class="compare-cards">` rendering section `Your AS/400 (IBM i) system is not the problem. Th...` with copy *"Read the announcement"*, asset references (`favicon.svg`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`), and grid rule `.h2 { font: 500 54px/58px var(--font); letter-spacing: -0.04em; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.compare-cards> — `Your AS/400 (IBM i) system is not `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="compare-cards">` rendering section `Your AS/400 (IBM i) system is not the problem. Th...` with copy *"Read the announcement"*, asset references (`icon-192.png`, `manifest.webmanifest`, `fonts.css`, `tokens.css`), and grid rule `.h3 { font: 500 38px/42px var(--font); letter-spacing: -0.03em; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.compare-cards> — Your AS/400 (IBM i) system is not )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.compare-cards__card> — `Hours of processing & typing`)**:
-   - DOM & Selectors: Landmark `<article class="compare-cards__card compare-cards__card--without">` framing `Hours of processing & typing` and `Seconds to approve` (*"Document entry automation for AS/400 (IBM i)"*) with `#f4f7f9` surface cards, `#cdff8c` accents, and `.h3 { font: 500 38px/42px var(--font); letter-spacing: -0.03em; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.compare-cards__card> — `Hours of processing & typing`)` uses `999px`, `var(--radius-12)`, `var(--radius-full)`, `var(--radius-8)` radii, `#cdff8c` highlights, and assets (favicon.svg, favicon-32.png, icon-192.png).
+   - DOM & Selectors: Landmark `<article class="compare-cards__card compare-cards__card--without">` framing `Hours of processing & typing` and `Seconds to approve` (*"Document entry automation for AS/400 (IBM i)"*) with `#f4f7f9` surface cards, `#082a1c` accents, and `.h5 { font: 500 24px/28px var(--font); letter-spacing: -0.03em; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.compare-cards__card> — Hours of processing & typing)** uses `999px`, `12px`, `8px`, `1px` radii, `#082a1c` highlights, and assets (icon-192.png, manifest.webmanifest, fonts.css).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://legacybridge.software/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer is-offscreen">` anchoring `AI Document Entry for AS/400 & L` footer links (`How it works · Solutions · Use cases · Blog · Why us`), copy *"legacy bridge reads incoming documents, checks the informati"*, and `#dde3e7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://legacybridge.software/`)` aligns to `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `12px` lateral canvas padding with `8px` grid gap and attributes (data-lb-cta="header", data-label="Book a demo", data-label="Book").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://legacybridge.software/)** aligns to `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `12px` lateral canvas padding with `8px` grid gap and attributes (data-lb-cta="header", data-label="Book a demo", data-label="Book").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"legacy bridge is now part of scandiweb"*
@@ -292,20 +294,22 @@ Scaffold `legacybridge-software` (`AI Document Entry for AS/400 & Legacy Systems
 - **Primary Easing Functions**: `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,1,0.4,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`legacybridge-software`)**:
 - `.h1 { font: 500 68px/72px var(--font); letter-spacing: -0.05em; }`
-- `.h2 { font: 500 54px/58px var(--font); letter-spacing: -0.04em; }`
 - `.h3 { font: 500 38px/42px var(--font); letter-spacing: -0.03em; }`
-- `.h4 { font: 500 32px/36px var(--font); letter-spacing: -0.03em; }`
 - `.h5 { font: 500 24px/28px var(--font); letter-spacing: -0.03em; }`
+- `.text-md { font: 400 20px/24px var(--font); letter-spacing: -0.04em; }`
+- `.body-sb { font: 600 16px/20px var(--font); letter-spacing: -0.04em; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.btn`**: `transition: background-color .15s ease, color .15s ease, border-color .15s...` extracted from `legacybridge-software` stylesheet.
-- **Selector `.btn-wipe .btn__label::before`**: `transition: transform .3s cubic-bezier(.23,1,.32,1), clip-path .3s cubi...` extracted from `legacybridge-software` stylesheet.
-- **Selector `.btn-wipe .btn__text`**: `transition: transform .3s cubic-bezier(.23,1,.32,1) .1s, clip-path .3s...` extracted from `legacybridge-software` stylesheet.
+- **Selector `.split .w > span`**: `transition: transform .9s var(--rise-ease)` extracted from `legacybridge-software` stylesheet.
+- **Selector `.faq .faq-a p`**: `transition: opacity .35s var(--rise-ease), transform .35s var(--rise-ease)` extracted from `legacybridge-software` stylesheet.
+- **Selector `.announce`**: `transition: transform .45s cubic-bezier(.23,1,.32,1)` extracted from `legacybridge-software` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.compare-cards>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.compare-cards>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `19851px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Stop retyping invoices, cla... (0%) -> Your AS/400 (IBM i) system... (4%) -> Run the controlled proof (18%) -> legacy bridge can process... (31%) -> legacy bridge can process... (45%) -> Keep the system. Remove the... (58%) -> Built by a team that serves... (72%) -> What people say once the ty... (76%).
-- **Multi-Page Routes**: Scaffold internal routes `/solutions/` (listing, MPA), `/case-studies/sele-dent/` (detail, direct), `/blog/` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`legacybridge-software`)**: Orchestrate `<section.hero>` (`Stop retyping invoices, claims an...`, `68.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`legacybridge-software`)**: Implement `native` progression up to `19851px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`legacybridge-software`)**: Stop retyping invoices, cla... (0%) -> Your AS/400 (IBM i) system... (4%) -> Run the controlled proof (18%) -> legacy bridge can process... (31%) -> legacy bridge can process... (45%) -> Keep the system. Remove the... (58%) -> Built by a team that serves... (72%) -> What people say once the ty... (76%).
+- **Hover & State Micro-Physics (`legacybridge-software`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.compare-cards>` with `cubic-bezier(.23,1,.32,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`legacybridge-software`)**: Scaffold internal routes `/solutions/` (listing, MPA), `/case-studies/sele-dent/` (detail, direct), `/blog/` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `legacybridge-software`.

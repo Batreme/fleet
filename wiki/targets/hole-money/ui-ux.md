@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: hole-money"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -38,11 +38,12 @@ http_status: 200
 | **Primary Typography Ink** | `#1c1c1c` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e4e4e7` | `var(--bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#18181b` | `var(--primary)` in `:root` |
-| **Secondary / Muted Copy** | `#797986` | `var(--ink2)` in `:root` |
+| **Secondary / Muted Copy** | `#18181b` | `var(--ink)` in `:root` |
 | **Structural Hairline Border** | `#d7d7db` | `var(--divider)` in `:root` |
 | **Variable Token (`--module`)** | `#ffffff` | `var(--module)` in `:root` |
 | **Variable Token (`--grab`)** | `#afafb6` | `var(--grab)` in `:root` |
 | **Variable Token (`--shadow-btn`)** | `#000000` | `var(--shadow-btn)` in `:root` |
+| **Variable Token (`--ink2`)** | `#797986` | `var(--ink2)` in `:root` |
 
 ---
 
@@ -74,8 +75,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.sl> — `Manage Your Finance Manage Your Fi`)**:
    - Landmark `<section class="sl">` presenting display lead `Manage Your Finance Manage Your Finance` and copy excerpt *"Spending by Category"* over `#c3c3c3` canvas and `#1c1c1c` ink.
 3. **Primary Showcase & Content Grid (<section.sl:nth(2)> — `Spending by Category`)**:
-   - Landmark `<section class="sl">` rendering section `Spending by Category` with copy *"For example, Salary to Cash, ten thousand dollars"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `favicon.ico`), and grid rule `.device { position:absolute;left:0;top:0;width:432px;height:871px;transform-origin... }`.
+   - Landmark `<section class="sl">` rendering section `Spending by Category` with copy *"For example, Salary to Cash, ten thousand dollars"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `site.webmanifest`), and grid rule `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`.
 4. **Interactive Detail & Feature Matrix (<section.sl:nth(3)> — `For example, Salary to Cash, ten t`)**:
-   - Landmark `<section class="sl">` framing `For example, Salary to Cash, ten thousand dollar` and `Manage Your Finance` (*"Manage Your Finance"*) with `#e4e4e7` surface cards, `#18181b` accents, and `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`.
+   - Landmark `<section class="sl">` framing `For example, Salary to Cash, ten thousand dollar` and `Manage Your Finance` (*"Manage Your Finance"*) with `#e4e4e7` surface cards, `#18181b` accents, and `.dbtn.r { border-radius:0 2px 2px 0;background:linear-gradient(270deg,8a867c,f0ece... }`.
 5. **Colophon & Global Directory Footer (<footer.dcut> — `https://hole.money`)**:
    - Landmark `<footer class="dcut">` anchoring `Money Hole` footer links (`Overview · Index · Archive · About · Contact`), copy *"– no intrusive ads or subscriptions"*, and `#d7d7db` structural dividers.

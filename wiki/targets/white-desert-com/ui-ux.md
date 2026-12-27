@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: white-desert-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `white-desert-com` (**Luxury Adventures in Antarctica · White Desert**)
 - **Production URL**: [https://white-desert.com/](https://white-desert.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1f2a44` ink, `#0000ff` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1f2a44` accent)
 - **Summary**: White Desert is the world’s leading luxury Antarctic expedition company, offering once-in-a-lifetime journeys to the South Pole and Emper...
 - **Total Clean CSS Variables Extracted**: `117` (curated live-grounded set below)
 
@@ -35,15 +35,15 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1f2a44` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f5f5f5` | `.global-flyout_content-item { background-color: #f5f5f5 }` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.nav-link { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#a8acb3` | `var(--muted)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f5f5f5` | `.dates-popup_scroll-wrap:after { background: #f5f5f5 }` |
+| **Interactive Accent / Highlight** | `#1f2a44` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#1f2a44` | live computed `main` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#1f2330` | `var(--border)` in `:root` |
 | **Variable Token (`--surface`)** | `#12141a` | `var(--surface)` in `:root` |
+| **Variable Token (`--muted`)** | `#a8acb3` | `var(--muted)` in `:root` |
 | **Variable Token (`--primary`)** | `#6aa5ff` | `var(--primary)` in `:root` |
 | **Variable Token (`--primary-contrast`)** | `#0b0c0f` | `var(--primary-contrast)` in `:root` |
-| **Variable Token (`--black`)** | `#000000` | `var(--black)` in `:root` |
 | **Variable Token (`--dark-bg`)** | `#090b10` | `var(--dark-bg)` in `:root` |
 | **Variable Token (`--wd_deep-blue`)** | `#0e1118` | `var(--wd_deep-blue)` in `:root` |
 
@@ -73,12 +73,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.lenis> — `white-desert-com`)**:
-   - Landmark `<nav class="lenis">` (`1440x80px`) hosting `Luxury Adventures in Antarctica · Wh` navigation (`Rates · Enquire · Home · Enquire now · Dates & Prices`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.cookie-banner { width:calc(100% - 30px);max-width:unset;flex-direction:column;gap:8px }`.
+   - Landmark `<nav class="lenis">` (`1440x80px`) hosting `Luxury Adventures in Antarctica · Wh` navigation (`Rates · Enquire · Home · Enquire now · Dates & Prices`), DOM attributes (`data-menu-open="false"`, `data-nimg="1"`, `data-reveal="true"`, `data-scroll-speed="-60svh"`), and stylesheet rule `.custom-cursor { pointer-events:none;z-index:10001;justify-content:center;align-items:cen... }`.
 2. **Hero Stage & Focal Lead (<section.padding-top-large-bottom-medium> — `ANTARCTICA`)**:
-   - Landmark `<section class="padding-top-large-bottom-medium m-pb-625">` presenting display lead `ANTARCTICA` and copy excerpt *"Luxury and adventure in the most remote place on Earth"* over `#ffffff` canvas and `#1f2a44` ink.
+   - Landmark `<section class="padding-top-large-bottom-medium m-pb-625">` presenting display lead `ANTARCTICA` and copy excerpt *"Luxury and adventure in the most remote place on Earth"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.tall-parallax-banner> — `Antarctica`)**:
-   - Landmark `<section class="tall-parallax-banner">` rendering section `Antarctica` with copy *"The Last Continent"*, asset references (`cabcbbbe485680be.css`, `7e7f4251c3582625.css`, `5dd7b716df5564d7.css`, `112bdbe21ebfd0e0.css`), and grid rule `.cookie-banner.visible { transform:translateY(0) }`.
+   - Landmark `<section class="tall-parallax-banner">` rendering section `Antarctica` with copy *"The Last Continent"*, asset references (`cabcbbbe485680be.css`, `7e7f4251c3582625.css`, `5dd7b716df5564d7.css`, `112bdbe21ebfd0e0.css`), and grid rule `.custom-cursor_dot { background-color:var(--wd_orange);width:.25rem;height:.25rem }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-white> — `Vast, majestic and unimaginably be`)**:
-   - Landmark `<section class="padding-top-large-bottom-medium bg-white">` framing `Vast, majestic and unimaginably beautiful — setti...` and `Baby Penguins & Blue Tunnels` (*"Between November and February, during the short polar summer, we "*) with `#f5f5f5` surface cards, `#0000ff` accents, and `.cookie-banner p { color:var(--wd_dark-blue);z-index:3;font-size:14px;line-height:1.4;posit... }`.
+   - Landmark `<section class="padding-top-large-bottom-medium bg-white">` framing `Vast, majestic and unimaginably beautiful — setti...` and `Baby Penguins & Blue Tunnels` (*"Between November and February, during the short polar summer, we "*) with `#f5f5f5` surface cards, `#1f2a44` accents, and `.custom-cursor_label.is-glass { padding:.3125rem var(--size-1);right:1rem }`.
 5. **Colophon & Global Directory Footer (<footer.custom-cursor_dot> — `https://white-desert.com/`)**:
    - Landmark `<footer class="custom-cursor_dot">` anchoring `Luxury Adventures in Antarctica ` footer links (`Rates · Enquire · Home · Enquire now · Dates & Prices`), copy *"Witness the Emperor chicks as they take their first steps an"*, and `#1f2330` structural dividers.

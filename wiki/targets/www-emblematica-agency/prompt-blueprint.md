@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-emblematica-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-emblematica-agency"
 status: analyzed
 capture: live
@@ -14,7 +14,8 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#ff5490` accent)"
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=0.0)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#323232` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-emblematica-agency
@@ -31,12 +32,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 
 - **Brand Essence & Persona**: **emblematica — concept-led brand & web design agency in barcelona** (`https://www.emblematica.agency`). emblematica is a concept-led design agency in Barcelona creating brand identities and websites that help businesses stand out in competit...
 - **Final Redirected URL**: [https://emblematica.agency/](https://emblematica.agency/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#ff5490` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.0)
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#323232` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#dadada` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0e0c0d` primary typography and `#ff5490` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#dadada` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0e0c0d` primary typography and `#323232` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter Tight` across display (`WE CREATE DESIGN, IDENTITIES AND WEB`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1160px` container bounds (`gap: 4px`, padding `22px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1160px` container bounds (`gap: 4px`, padding `22px`) with `cubic-bezier(0.16,1,0.3,1)` easing.
 
 ---
 
@@ -63,9 +65,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 | **Primary Canvas Substrate** | `#dadada` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#0e0c0d` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `.t-mbfix { background-color: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#ff5490` | `.about-link:focus-visible { color: #ff5490 }` |
+| **Interactive Accent / Highlight** | `#323232` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#323232` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#323232` | hairline divider derived from live computed `button` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#adadad` | calibrated hairline divider step between `#dadada` and `#0e0c0d` |
 | **Variable Token (`--white`)** | `#fbfbfb` | `var(--white)` in `:root` |
 | **Variable Token (`--acid`)** | `#d5ff69` | `var(--acid)` in `:root` |
 
@@ -76,8 +78,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 | `--paper` | `#dadada` | Canvas / Surface Token |
 | `--white` | `#fbfbfb` | Canvas / Surface Token |
 | `--acid` | `#d5ff69` | Color / Atmospheric Token |
-| `--t-headline-font` | `'InterTight',Arial,sans-serif` | Typography / Scale Token |
-| `--t-text-font` | `'InterTight',Arial,sans-serif` | Typography Ink Token |
+| `--t-headline-font` | `'InterTight', Arial, sans-serif` | Typography / Scale Token |
+| `--t-text-font` | `'InterTight', Arial, sans-serif` | Typography Ink Token |
 | `--menu-edge-gap` | `calc(12 * var(--u))` | Layout / Spatial Grid Token |
 | `--menu-anchor-left` | `calc(50vw - (45 * var(--u)))` | Dimension / Scale Token |
 | `--menu-anchor-top` | `var(--menu-edge-gap)` | Design System Custom Token |
@@ -99,7 +101,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 14px`, `line-height: 16.38px`, `font-weight: 800`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 70px`, `line-height: 1.08`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 70px`, `line-height: 71.4px`, `font-weight: 500`, `letter-spacing: -2.1px`); rule `h2` (`font-size: calc(58 * var(--u))`, `line-height: 0.92`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 800`); rule `body` (`font-weight: 800`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 800`); CSS variables `--loop-caption-alpha: 0.000`; rule `.caption` (`font-size: calc(14 * var(--u))`, `line-height: 1.17`, `letter-spacing: 0`, `font-weight: inherit`).
@@ -114,9 +116,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.t-mbfix`**: `transition: all 0.1s ease` extracted from `www-emblematica-agency` stylesheet.
 - **Selector `.r_anim`**: `transition: opacity 0.5s` extracted from `www-emblematica-agency` stylesheet.
-- **Selector `.t-mbfix`**: `transition: all 0.1s ease` extracted from `www-emblematica-agency` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.t-records>` and `<section.manifesto-runout>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.t-records_animated`**: `transition: opacity ease-in-out .2s` extracted from `www-emblematica-agency` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.t-records>` and `<section.services>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.manifesto>` and `<section.services>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `47561px`, deepest scrollY reached `8500px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -137,14 +139,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.manifesto> (w=1440px)                         | │
 │ | H1: WE CREATE DESIGN, IDENTITIES AND WEBSITES THAT HE...           | │
-│ | Substrate: #dadada | Ink: #0e0c0d | Accent: #ff5490                | │
+│ | Substrate: #dadada | Ink: #0e0c0d | Accent: #323232                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.manifesto-runout>) max-w: 1160px           | │
+│ | SHOWCASE GRID (<section.services>) max-w: 1160px                   | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | We create design, identities |  | concept-led design agency    | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.services>) — let's meet in barcelo         | │
+│ | DETAIL MODULE (<article.service-card>) — let's meet in barcelo     | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.t-records>  ) | https://www.emblematica.agency       │
 └────────────────────────────────────────────────────────────────────────┘
@@ -160,11 +162,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 │ | HERO STAGE (<section.manifesto>) — 390px Vertical Lead             | │
 │ | H1: WE CREATE DESIGN, IDENTITIES AND WEBSITES THAT HE...           | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.manifesto-run) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<section.services>) — 1-Col Stack                  | │
 │ | [ Item 1: We create design, identities and websites that he...   ] | │
 │ | [ Item 2: concept-led design agency                              ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.services>) — 1-Col (let's meet in barc)     | │
+│ | DETAIL STACK (<article.service-card>) — 1-Col (let's meet in barc) | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.t-records>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -175,12 +177,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
    - Landmark `<header class="t-records t-records_animated">` (`1389x38px`) hosting `emblematica — concept-led brand & we` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hook="blocks-collection-con..."`, `data-tilda-project-id="13693937"`, `data-tilda-page-id="189979109"`, `data-tilda-formskey="f0b53f0bdbcb91ba7a098..."`), and stylesheet rule `.csssize { height:3344px }`.
 2. **Hero Stage & Focal Lead (<section.manifesto> — `WE CREATE DESIGN, IDENTITIES AND W`)**:
    - Landmark `<section class="manifesto">` presenting display lead `WE CREATE DESIGN, IDENTITIES AND WEBSITES THAT HE...` and copy excerpt *"CONCEPT-LED DESIGN AGENCY"* over `#dadada` canvas and `#0e0c0d` ink.
-3. **Primary Showcase & Content Grid (<section.manifesto-runout> — `We create design, identities and w`)**:
-   - Landmark `<section class="manifesto-runout">` rendering section `We create design, identities and websites that he...` with copy *"concept-led design agency"*, asset references (`emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_2087327053.png`), and grid rule `body { --t-headline-font:'InterTight',Arial,sans-serif;--t-text-font:'InterTigh... }`.
-4. **Interactive Detail & Feature Matrix (<section.services> — `concept-led design agency`)**:
-   - Landmark `<section class="services">` framing `concept-led design agency` and `let's meet in barcelona` (*"let's meet in barcelona"*) with `#ffffff` surface cards, `#ff5490` accents, and `.t-body { margin:0px }`.
+3. **Primary Showcase & Content Grid (<section.services> — `We create design, identities and w`)**:
+   - Landmark `<section class="services">` rendering section `We create design, identities and websites that he...` with copy *"concept-led design agency"*, asset references (`emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_2087327053.png`), and grid rule `.t-body { margin:0px }`.
+4. **Interactive Detail & Feature Matrix (<article.service-card> — `concept-led design agency`)**:
+   - Landmark `<article class="service-card service-card-lime">` framing `concept-led design agency` and `let's meet in barcelona` (*"let's meet in barcelona"*) with `#ffffff` surface cards, `#323232` accents, and `.t-records { -webkit-font-smoothing:antialiased;background-color:none }`.
 5. **Colophon & Global Directory Footer (<footer.t-records> — `https://www.emblematica.agency`)**:
-   - Landmark `<footer class="t-records">` anchoring `emblematica — concept-led brand ` footer links (`Overview · Index · Archive · About · Contact`), copy *"At Emblematica, we believe"*, and `#323232` structural dividers.
+   - Landmark `<footer class="t-records">` anchoring `emblematica — concept-led brand ` footer links (`Overview · Index · Archive · About · Contact`), copy *"At Emblematica, we believe"*, and `#adadad` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `WE CREATE DESIGN, IDENTITIES AND WEBSITES THAT HE...` · sticky/fixed elements: `11`
 - **Step 02** (`y=850px`, `2%`): Active landmark `#manifesto` · sticky/fixed elements: `11`
@@ -206,13 +208,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-emblematica-agency` (**emblematica — concept-led brand & web design agency in barcelona** — `https://www.emblematica.agency`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#ff5490` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#dadada` canvas, `#0e0c0d` ink, `#323232` accent).
 - **Identity & Domain Context**: emblematica is a concept-led design agency in Barcelona creating brand identities and websites that help businesses stand out in competit...
-- **Primary Substrate**: `#dadada` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0e0c0d`, **Accent / Highlight**: `#ff5490`.
+- **Primary Substrate**: `#dadada` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0e0c0d`, **Accent / Highlight**: `#323232`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#dadada` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0e0c0d` primary typography and `#ff5490` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#dadada` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0e0c0d` primary typography and `#323232` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter Tight` across display (`WE CREATE DESIGN, IDENTITIES AND WEB`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1160px` container bounds (`gap: 4px`, padding `22px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1160px` container bounds (`gap: 4px`, padding `22px`) with `cubic-bezier(0.16,1,0.3,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-emblematica-agency` in your global stylesheet:
@@ -223,8 +225,8 @@ Declare and consume these exact custom properties extracted from `www-emblematic
   --paper: #dadada; /* Canvas / Surface Token (www-emblematica-agency) */
   --white: #fbfbfb; /* Canvas / Surface Token (www-emblematica-agency) */
   --acid: #d5ff69; /* Color / Atmospheric Token (www-emblematica-agency) */
-  --t-headline-font: 'InterTight',Arial,sans-serif; /* Typography / Scale Token (www-emblematica-agency) */
-  --t-text-font: 'InterTight',Arial,sans-serif; /* Typography Ink Token (www-emblematica-agency) */
+  --t-headline-font: 'InterTight', Arial, sans-serif; /* Typography / Scale Token (www-emblematica-agency) */
+  --t-text-font: 'InterTight', Arial, sans-serif; /* Typography Ink Token (www-emblematica-agency) */
   --menu-edge-gap: calc(12 * var(--u)); /* Layout / Spatial Grid Token (www-emblematica-agency) */
   --menu-anchor-left: calc(50vw - (45 * var(--u))); /* Dimension / Scale Token (www-emblematica-agency) */
   --menu-anchor-top: var(--menu-edge-gap); /* Design System Custom Token (www-emblematica-agency) */
@@ -242,9 +244,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#dadada` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#0e0c0d` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.t-mbfix { background-color: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#ff5490` — grounded in `.about-link:focus-visible { color: #ff5490 }`
+- **Interactive Accent / Highlight**: `#323232` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#323232` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#323232` — grounded in hairline divider derived from live computed `button` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#adadad` — grounded in calibrated hairline divider step between `#dadada` and `#0e0c0d`
 - **Variable Token (`--white`)**: `#fbfbfb` — grounded in `var(--white)` in `:root`
 - **Variable Token (`--acid`)**: `#d5ff69` — grounded in `var(--acid)` in `:root`
 
@@ -262,7 +264,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Inter Tight`
 - **Body Font Stack**: `Inter Tight`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 14px`, `line-height: 16.38px`, `font-weight: 800`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 70px`, `line-height: 1.08`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 70px`, `line-height: 71.4px`, `font-weight: 500`, `letter-spacing: -2.1px`); rule `h2` (`font-size: calc(58 * var(--u))`, `line-height: 0.92`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 800`); rule `body` (`font-weight: 800`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 800`); CSS variables `--loop-caption-alpha: 0.000`; rule `.caption` (`font-size: calc(14 * var(--u))`, `line-height: 1.17`, `letter-spacing: 0`, `font-weight: inherit`)
@@ -271,19 +273,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `www-emblematica-agency` (`emblematica — concept-led brand & web design agency in barcelona`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.t-records> — `www-emblematica-agency`)**:
    - DOM & Selectors: Landmark `<header class="t-records t-records_animated">` (`1389x38px`) hosting `emblematica — concept-led brand & we` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-hook="blocks-collection-con..."`, `data-tilda-project-id="13693937"`, `data-tilda-page-id="189979109"`, `data-tilda-formskey="f0b53f0bdbcb91ba7a098..."`), and stylesheet rule `.csssize { height:3344px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.t-records> — `www-emblematica-agency`)` (`www-emblematica-agency`) adapts across `@media screen and (max-width:1024px)`, `@media screen and (max-width:640px)`, `@media screen and (max-width:480px)`, `@media screen and (max-width:1200px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.16,0.96,0.19,1)`, `cubic-bezier(0.18,1,0.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.t-records> — www-emblematica-agency)** (`www-emblematica-agency`) adapts across `@media screen and (max-width:1024px)`, `@media screen and (max-width:640px)`, `@media screen and (max-width:480px)`, `@media screen and (max-width:1200px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.16,0.96,0.19,1)`, `cubic-bezier(0.18,1,0.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.manifesto> — `WE CREATE DESIGN, IDENTITIES AND W`)**:
    - DOM & Selectors: Landmark `<section class="manifesto">` presenting display lead `WE CREATE DESIGN, IDENTITIES AND WEBSITES THAT HE...` and copy excerpt *"CONCEPT-LED DESIGN AGENCY"* over `#dadada` canvas and `#0e0c0d` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#dadada` background with `#0e0c0d` headline `WE CREATE DESIGN, IDENTITIES AND WEBSITES THAT HE...`.
-3. **Primary Showcase & Content Grid (<section.manifesto-runout> — `We create design, identities and w`)**:
-   - DOM & Selectors: Landmark `<section class="manifesto-runout">` rendering section `We create design, identities and websites that he...` with copy *"concept-led design agency"*, asset references (`emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_2087327053.png`), and grid rule `body { --t-headline-font:'InterTight',Arial,sans-serif;--t-text-font:'InterTigh... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.manifesto-runout> — `We create design, identities and w`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1160px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `22px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.services> — `concept-led design agency`)**:
-   - DOM & Selectors: Landmark `<section class="services">` framing `concept-led design agency` and `let's meet in barcelona` (*"let's meet in barcelona"*) with `#ffffff` surface cards, `#ff5490` accents, and `.t-body { margin:0px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.services> — `concept-led design agency`)` uses `999px`, `24px`, `50%`, `20px` radii, `#ff5490` highlights, and assets (emblematica.agency, ws.tildacdn.com, static.tildacdn.com).
+3. **Primary Showcase & Content Grid (<section.services> — `We create design, identities and w`)**:
+   - DOM & Selectors: Landmark `<section class="services">` rendering section `We create design, identities and websites that he...` with copy *"concept-led design agency"*, asset references (`emblematica.agency`, `ws.tildacdn.com`, `static.tildacdn.com`, `Frame_2087327053.png`), and grid rule `.t-body { margin:0px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.services> — We create design, identities and w)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1160px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `22px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.service-card> — `concept-led design agency`)**:
+   - DOM & Selectors: Landmark `<article class="service-card service-card-lime">` framing `concept-led design agency` and `let's meet in barcelona` (*"let's meet in barcelona"*) with `#ffffff` surface cards, `#323232` accents, and `.t-records { -webkit-font-smoothing:antialiased;background-color:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.service-card> — concept-led design agency)** uses `999px`, `24px`, `50%`, `20px` radii, `#323232` highlights, and assets (emblematica.agency, ws.tildacdn.com, static.tildacdn.com).
 5. **Colophon & Global Directory Footer (<footer.t-records> — `https://www.emblematica.agency`)**:
-   - DOM & Selectors: Landmark `<footer class="t-records">` anchoring `emblematica — concept-led brand ` footer links (`Overview · Index · Archive · About · Contact`), copy *"At Emblematica, we believe"*, and `#323232` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.t-records> — `https://www.emblematica.agency`)` aligns to `1160px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `22px` lateral canvas padding with `4px` grid gap and attributes (data-hook="blocks-collection-con...", data-tilda-project-id="13693937", data-tilda-page-id="189979109").
+   - DOM & Selectors: Landmark `<footer class="t-records">` anchoring `emblematica — concept-led brand ` footer links (`Overview · Index · Archive · About · Contact`), copy *"At Emblematica, we believe"*, and `#adadad` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.t-records> — https://www.emblematica.agency)** aligns to `1160px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `22px` lateral canvas padding with `4px` grid gap and attributes (data-hook="blocks-collection-con...", data-tilda-project-id="13693937", data-tilda-page-id="189979109").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CONCEPT-LED DESIGN AGENCY"*
@@ -295,22 +297,23 @@ Scaffold `www-emblematica-agency` (`emblematica — concept-led brand & web desi
 - **Primary Easing Functions**: `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.16,0.96,0.19,1)`, `cubic-bezier(0.18,1,0.36,1)`
 - **Extracted Stylesheet Rules (`www-emblematica-agency`)**:
 - `.csssize { height:3344px }`
-- `body { --t-headline-font:'InterTight',Arial,sans-serif;--t-text-font:'InterTigh... }`
 - `.t-body { margin:0px }`
-- `.t-img-select { outline:none }`
-- `.t-checkbox__indicator { outline-color:2015FF;outline-offset:4px;outline-style:auto }`
+- `.t-records { -webkit-font-smoothing:antialiased;background-color:none }`
+- `.t-mbfix_hide { -webkit-transform:translateX(3000px);-ms-transform:translateX(3000px);tr... }`
+- `.t-body_scroll-locked { position:fixed;left:0;width:100%;height:100%;overflow:hidden }`
 - **Per-Selector Transition Rules**:
 - **Selector `.t-mbfix`**: `transition: all 0.1s ease` extracted from `www-emblematica-agency` stylesheet.
 - **Selector `.r_anim`**: `transition: opacity 0.5s` extracted from `www-emblematica-agency` stylesheet.
-- **Selector `.t-mbfix`**: `transition: all 0.1s ease` extracted from `www-emblematica-agency` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.t-records>` and `<section.manifesto-runout>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.t-records_animated`**: `transition: opacity ease-in-out .2s` extracted from `www-emblematica-agency` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.t-records>` and `<section.services>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.manifesto>` and `<section.services>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `47561px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WE CREATE DESIGN, IDENTITIE... (0%) -> #manifesto (2%) -> RE- BRANDS (7%) -> Section @ 13% (13%) -> #loopHero (18%) -> WE CREATE DESIGN, IDENTITIE... (0%) -> WE CREATE DESIGN, IDENTITIE... (0%) -> WE CREATE DESIGN, IDENTITIE... (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.42s, 0.22s cubic-bezier(0.18, 1, 0.36, 1), ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/about` (about, direct), `/digital` (other, direct), `/branding` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-emblematica-agency`)**: Orchestrate `<section.manifesto>` (`WE CREATE DESIGN, IDENTITIES AND...`, `70.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-emblematica-agency`)**: Implement `native` progression up to `47561px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-emblematica-agency`)**: WE CREATE DESIGN, IDENTITIE... (0%) -> #manifesto (2%) -> RE- BRANDS (7%) -> Section @ 13% (13%) -> #loopHero (18%) -> WE CREATE DESIGN, IDENTITIE... (0%) -> WE CREATE DESIGN, IDENTITIE... (0%) -> WE CREATE DESIGN, IDENTITIE... (100%).
+- **Navigation Drawer / Menu State (`www-emblematica-agency`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`www-emblematica-agency` · `primary_cta`)**: Animate `backgroundColor` with `0.42s, 0.22s cubic-bezier(0.18, 1, 0.36, 1), ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-emblematica-agency`)**: Scaffold internal routes `/about` (about, direct), `/digital` (other, direct), `/branding` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-emblematica-agency`.

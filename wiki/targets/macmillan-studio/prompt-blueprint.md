@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: macmillan-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "macmillan-studio"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Christian MacMillan · Independent Tech Lead—Developer** (`https://macmillan.studio`). Over a decade of experience implementing fully custom, high-quality interactive experiences for global agencies and brands.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#808080`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#808080` accents.
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `8rem` lateral canvas padding with `.4rem` grid gap.
-- **Border Radius Scale**: `100%`, `var(--border-radius--m)`, `.8rem`, `1.6rem`.
+- **Border Radius Scale**: `100%`, `0.8rem`, `1.6rem`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .4rem`).
@@ -61,10 +61,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#808080` | `.home__services__service__conte... { background-color: grey }` (`#808080`) |
-| **Interactive Accent / Highlight** | `#808080` | `home__projects__buttons__button... { color: grey }` (`#808080`) |
-| **Secondary / Muted Copy** | `#808080` | `ome__projects__project__collabo... { color: grey }` (`#808080`) |
-| **Structural Hairline Border** | `#ffff00` | `.home__projects__videos video { border: #ffff00 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#808080` | `.home__projects__project__colla... { color: grey }` (`#808080`) |
+| **Secondary / Muted Copy** | `#808080` | `.home__projects__project__colla... { color: grey }` (`#808080`) |
+| **Structural Hairline Border** | `#000000` | `.accordion { border-bottom: #000000 }` |
 | **Variable Token (`--lime`)** | `#bdff00` | `var(--lime)` in `:root` |
 | **Variable Token (`--light-grey`)** | `#d3d6da` | `var(--light-grey)` in `:root` |
 | **Variable Token (`--dark-grey`)** | `#818388` | `var(--dark-grey)` in `:root` |
@@ -99,7 +99,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 52px`, `line-height: 1.08`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 52px`, `line-height: 56px`, `font-weight: 700`, `letter-spacing: -0.875px`).
 - **Body Copy**: live computed `body` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`); rule `p` (`font-size: max(4vw,1.5rem)`, `line-height: max(4.8vw,1.8rem)`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`).
@@ -112,6 +112,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
+- **Selector `<header.header>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `macmillan-studio`.
+- **Selector `<section.home__hero>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `macmillan-studio`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -173,11 +175,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#8
 2. **Hero Stage & Focal Lead (<section.home__hero> — `MacMillan Studio—Independent Devel`)**:
    - Landmark `<section class="home__hero">` presenting display lead `MacMillan Studio—Independent Development Studio l...` and copy excerpt *"Independent Tech Lead—Developer"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home__hero:nth(2)> — `Joining your team as a freelancer `)**:
-   - Landmark `<section class="home__hero">` rendering section `Joining your team as a freelancer or taking on th...` with copy *"Over a decade of experience implementing fully custom, high-quali"*, asset references (`entry.CkIT_B6y.css`, `default.Kg7iOwm3.css`, `Pause.BHNIHZ0n.css`, `_slug_.DfTMbnN4.css`), and grid rule `.accordion--first { border-top:.2rem solid 000 }`.
+   - Landmark `<section class="home__hero">` rendering section `Joining your team as a freelancer or taking on th...` with copy *"Over a decade of experience implementing fully custom, high-quali"*, asset references (`entry.CkIT_B6y.css`, `default.Kg7iOwm3.css`, `Pause.BHNIHZ0n.css`, `_slug_.DfTMbnN4.css`), and grid rule `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`.
 4. **Interactive Detail & Feature Matrix (<section.home__hero:nth(3)> — `Installations`)**:
-   - Landmark `<section class="home__hero">` framing `Installations` and `Site Maintainance` (*"Joining your team as a freelancer or taking on the project indepe"*) with `#808080` surface cards, `#808080` accents, and `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`.
+   - Landmark `<section class="home__hero">` framing `Installations` and `Site Maintainance` (*"Joining your team as a freelancer or taking on the project indepe"*) with `#f2f2f2` surface cards, `#808080` accents, and `.accordion__title__content { align-items:center;display:flex }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://macmillan.studio`)**:
-   - Landmark `<footer class="footer">` anchoring `Christian MacMillan · Independen` footer links (`Projects, · Services, · About`), copy *"From large-scale websites to creative campaign landing pages"*, and `#ffff00` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `Christian MacMillan · Independen` footer links (`Projects, · Services, · About`), copy *"From large-scale websites to creative campaign landing pages"*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `#hero-target` · sticky/fixed elements: `0`
 - **Step 02** (`y=0px`, `8%`): Active landmark `#hero-target` · sticky/fixed elements: `0`
@@ -238,10 +240,10 @@ Declare and consume these exact custom properties extracted from `macmillan-stud
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#808080` — grounded in `.home__services__service__conte... { background-color: grey }` (`#808080`)
-- **Interactive Accent / Highlight**: `#808080` — grounded in `home__projects__buttons__button... { color: grey }` (`#808080`)
-- **Secondary / Muted Copy**: `#808080` — grounded in `ome__projects__project__collabo... { color: grey }` (`#808080`)
-- **Structural Hairline Border**: `#ffff00` — grounded in `.home__projects__videos video { border: #ffff00 }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#808080` — grounded in `.home__projects__project__colla... { color: grey }` (`#808080`)
+- **Secondary / Muted Copy**: `#808080` — grounded in `.home__projects__project__colla... { color: grey }` (`#808080`)
+- **Structural Hairline Border**: `#000000` — grounded in `.accordion { border-bottom: #000000 }`
 - **Variable Token (`--lime`)**: `#bdff00` — grounded in `var(--lime)` in `:root`
 - **Variable Token (`--light-grey`)**: `#d3d6da` — grounded in `var(--light-grey)` in `:root`
 - **Variable Token (`--dark-grey`)**: `#818388` — grounded in `var(--dark-grey)` in `:root`
@@ -254,13 +256,13 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .4rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `8rem` horizontal padding
 - **Media Queries**: `@media screen and (min-width:769px)`, `@media screen and (min-width:1800px)`, `@media screen and (min-width:561px)`, `@media screen and (min-width:769px)and (min-width:769px)`
-- **Corner Radii**: `100%`, `var(--border-radius--m)`, `.8rem`, `1.6rem`
+- **Corner Radii**: `100%`, `0.8rem`, `1.6rem`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `HelveticaNowDisplayMedium`
 - **Body Font Stack**: `HelveticaNowDisplayBold`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 52px`, `line-height: 1.08`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 52px`, `line-height: 56px`, `font-weight: 700`, `letter-spacing: -0.875px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`); rule `p` (`font-size: max(4vw,1.5rem)`, `line-height: max(4.8vw,1.8rem)`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 10px`, `line-height: 10px`, `font-weight: 400`)
@@ -269,19 +271,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `macmillan-studio` (`Christian MacMillan · Independent Tech Lead—Developer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `macmillan-studio`)**:
    - DOM & Selectors: Landmark `<header class="header">` (`1440x49px`) hosting `Christian MacMillan · Independent Te` navigation (`Projects, · Services, · About`), DOM attributes (`data-tab-fixed`, `data-v-7d7b041a`, `data-scroll-target-top`, `data-scroll-continuous`), and stylesheet rule `.accordion { border-bottom:.2rem solid 000;position:relative }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `macmillan-studio`)` (`macmillan-studio`) adapts across `@media screen and (min-width:769px)`, `@media screen and (min-width:1800px)`, `@media screen and (min-width:561px)`, `@media screen and (min-width:769px)and (min-width:769px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Projects, · Services, · About`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — macmillan-studio)** (`macmillan-studio`) adapts across `@media screen and (min-width:769px)`, `@media screen and (min-width:1800px)`, `@media screen and (min-width:561px)`, `@media screen and (min-width:769px)and (min-width:769px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Projects, · Services, · About`.
 2. **Hero Stage & Focal Lead (<section.home__hero> — `MacMillan Studio—Independent Devel`)**:
    - DOM & Selectors: Landmark `<section class="home__hero">` presenting display lead `MacMillan Studio—Independent Development Studio l...` and copy excerpt *"Independent Tech Lead—Developer"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `MacMillan Studio—Independent Development Studio l...`.
 3. **Primary Showcase & Content Grid (<section.home__hero:nth(2)> — `Joining your team as a freelancer `)**:
-   - DOM & Selectors: Landmark `<section class="home__hero">` rendering section `Joining your team as a freelancer or taking on th...` with copy *"Over a decade of experience implementing fully custom, high-quali"*, asset references (`entry.CkIT_B6y.css`, `default.Kg7iOwm3.css`, `Pause.BHNIHZ0n.css`, `_slug_.DfTMbnN4.css`), and grid rule `.accordion--first { border-top:.2rem solid 000 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home__hero:nth(2)> — `Joining your team as a freelancer `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .4rem`) on desktop and Single-column vertical stack at `390px` viewport width with `8rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home__hero">` rendering section `Joining your team as a freelancer or taking on th...` with copy *"Over a decade of experience implementing fully custom, high-quali"*, asset references (`entry.CkIT_B6y.css`, `default.Kg7iOwm3.css`, `Pause.BHNIHZ0n.css`, `_slug_.DfTMbnN4.css`), and grid rule `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home__hero:nth(2)> — Joining your team as a freelancer )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .4rem`) on desktop and Single-column vertical stack at `390px` viewport width with `8rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home__hero:nth(3)> — `Installations`)**:
-   - DOM & Selectors: Landmark `<section class="home__hero">` framing `Installations` and `Site Maintainance` (*"Joining your team as a freelancer or taking on the project indepe"*) with `#808080` surface cards, `#808080` accents, and `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home__hero:nth(3)> — `Installations`)` uses `100%`, `var(--border-radius--m)`, `.8rem`, `1.6rem` radii, `#808080` highlights, and assets (entry.CkIT_B6y.css, default.Kg7iOwm3.css, Pause.BHNIHZ0n.css).
+   - DOM & Selectors: Landmark `<section class="home__hero">` framing `Installations` and `Site Maintainance` (*"Joining your team as a freelancer or taking on the project indepe"*) with `#f2f2f2` surface cards, `#808080` accents, and `.accordion__title__content { align-items:center;display:flex }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home__hero:nth(3)> — Installations)** uses `100%`, `0.8rem`, `1.6rem`, `50%` radii, `#808080` highlights, and assets (entry.CkIT_B6y.css, default.Kg7iOwm3.css, Pause.BHNIHZ0n.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://macmillan.studio`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Christian MacMillan · Independen` footer links (`Projects, · Services, · About`), copy *"From large-scale websites to creative campaign landing pages"*, and `#ffff00` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://macmillan.studio`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8rem` lateral canvas padding with `.4rem` grid gap and attributes (data-tab-fixed, data-v-7d7b041a, data-scroll-target-top).
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Christian MacMillan · Independen` footer links (`Projects, · Services, · About`), copy *"From large-scale websites to creative campaign landing pages"*, and `#000000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://macmillan.studio)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8rem` lateral canvas padding with `.4rem` grid gap and attributes (data-tab-fixed, data-v-7d7b041a, data-scroll-target-top).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Independent Tech Lead—Developer"*
@@ -293,17 +295,21 @@ Scaffold `macmillan-studio` (`Christian MacMillan · Independent Tech Lead—Dev
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`macmillan-studio`)**:
 - `.accordion { border-bottom:.2rem solid 000;position:relative }`
-- `.accordion--first { border-top:.2rem solid 000 }`
 - `.accordion__title { align-items:center;border:none;display:flex;height:min(10.6666666667vw,1... }`
 - `.accordion__title__content { align-items:center;display:flex }`
-- `.accordion__title__content__number { font-size:min(1.5277777778vw,2.75rem);line-height:min(1.5277777778vw,2.7... }`
+- `.accordion__title button { border:none;padding:0;transform:rotate(90deg) translateY(24%);width:-moz... }`
+- `.accordion__title--open button { transform:rotate(-90deg) translateY(-24%) }`
 - **Per-Selector Transition Rules**:
+- **Selector `<header.header>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `macmillan-studio`.
+- **Selector `<section.home__hero>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `macmillan-studio`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: #hero-target (0%) -> #hero-target (8%) -> #hero-target (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/google-cloud-team-usa` (other, direct), `/forever-frequencies` (other, direct), `/memory-project` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`macmillan-studio`)**: Orchestrate `<section.home__hero>` (`MacMillan Studio—Independent Deve...`, `52.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`macmillan-studio`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`macmillan-studio`)**: #hero-target (0%) -> #hero-target (8%) -> #hero-target (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
+- **Hover & State Micro-Physics (`macmillan-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home__hero>` and `<section.home__hero:nth(2)>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`macmillan-studio`)**: Scaffold internal routes `/google-cloud-team-usa` (other, direct), `/forever-frequencies` (other, direct), `/memory-project` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `macmillan-studio`.

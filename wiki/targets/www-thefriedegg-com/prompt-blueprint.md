@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-thefriedegg-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-thefriedegg-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1b1a1a` ink, `#ffa500` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-thefriedegg-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Fried Egg Golf** (`https://www.thefriedegg.com/`). Visit Fried Egg Golf for in-depth golf course profiles, entertaining podcasts, premium event access, and all of the merch you never knew...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1b1a1a` ink, `#ffa500` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1b1a1a` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Grey` across display (`A deeper level of golf`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -60,10 +60,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1b1a1a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f1e7` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffa500` | `.upvote-btn-icon.is-upvoted { background-color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#ffee54` | live computed `p` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#1b1a1a` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -82,7 +82,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--size--2rem` | `2rem` | Layout / Spatial Grid Token |
 | `--size--1-5rem` | `1.5rem` | Layout / Spatial Grid Token |
 | `--size--1rem` | `1rem` | Layout / Spatial Grid Token |
-| `--_typography---font--secondary-family` | `Stanley,Arial,sans-serif` | Brand / Palette Token |
+| `--_typography---font--secondary-family` | `Stanley, Arial, sans-serif` | Brand / Palette Token |
 | `--_typography---font-size--text-medium` | `1.125rem` | Typography Ink Token |
 | `--_typography---line-height--1-6` | `1.6` | Typography / Scale Token |
 
@@ -96,10 +96,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 59.9984px`, `line-height: 71.9981px`, `font-weight: 500`, `letter-spacing: -1.19997px`); CSS variables `--_typography---font-size--h1: 5rem`, `--_typography---font-size--display: 6rem`; rule `h1` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 50px`, `line-height: 60px`, `font-weight: 500`, `letter-spacing: -1px`); CSS variables `--_typography---font-size--h2: 4rem`; rule `h2` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`).
-- **Body Copy**: live computed `body` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); rule `p` (`font-size: var(--_typography---font-size...`, `line-height: var(--_typography---l...`, `letter-spacing: var(--_typography---l...`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--0em)`, `--_typography---letter-spacing--0-03em: -.03em`, `--radius--small: .5rem`; rule `small` (`font-size: 0.75rem`, `letter-spacing: 0.06em`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 59.9984px`, `line-height: 71.9981px`, `font-weight: 500`, `letter-spacing: -1.19997px`); CSS variables `--_typography---font-size--h1: 5rem`, `--_typography---font-size--display: 6rem`; rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 50px`, `line-height: 60px`, `font-weight: 500`, `letter-spacing: -1px`); CSS variables `--_typography---font-size--h2: 4rem`; rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--0em)`, `--_typography---letter-spacing--0-03em: -.03em`, `--radius--small: .5rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.645,.045,.355,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-thefriedegg-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-thefriedegg-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-thefriedegg-com` stylesheet.
+- **Selector `.btn_play_wrap`**: `transition: transform .2s` extracted from `www-thefriedegg-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.645,.045,.355,1)`)**: Governs interactive state transitions across `<header.header_main_wrap>` and `<section.latest_wrap>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `13591px`, deepest scrollY reached `12691px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -135,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.explore_content_wrap> (w=1440px)              | │
 │ | H1: A deeper level of golf                                         | │
-│ | Substrate: #ffffff | Ink: #1b1a1a | Accent: #ffa500                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.latest_wrap>) max-w: 1440px                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header_main_wrap> — `www-thefriedegg-com`)**:
-   - Landmark `<header class="header_main_wrap">` (`1440x900px`) hosting `Fried Egg Golf` navigation (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), DOM attributes (`data-wf-domain="www.thefriedegg.com"`, `data-wf-page="67ab6ef769ff843db623d6fa"`, `data-wf-site="67ab6ef769ff843db623d6f5"`, `data-hubspot-styled-components`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
+   - Landmark `<header class="header_main_wrap">` (`1440x900px`) hosting `Fried Egg Golf` navigation (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), DOM attributes (`data-wf-domain="www.thefriedegg.com"`, `data-wf-page="67ab6ef769ff843db623d6fa"`, `data-wf-site="67ab6ef769ff843db623d6f5"`, `data-animation-css="fade-in"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
 2. **Hero Stage & Focal Lead (<section.explore_content_wrap> — `A deeper level of golf`)**:
-   - Landmark `<section class="explore_content_wrap">` presenting display lead `A deeper level of golf` and copy excerpt *"From the RSM Classic to showing up for East Potomac"* over `#ffffff` canvas and `#1b1a1a` ink.
+   - Landmark `<section class="explore_content_wrap">` presenting display lead `A deeper level of golf` and copy excerpt *"From the RSM Classic to showing up for East Potomac"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.latest_wrap> — `2026 U.S. Mid-Amateur Champion And`)**:
-   - Landmark `<section class="latest_wrap">` rendering section `2026 U.S. Mid-Amateur Champion Andrew Bailey` with copy *"'Don't Change the Course'"*, asset references (`cdn.prod.website-files.com`, `friedegg-staging.shared.feb62e49d...`, `iframe_api.bc7198a0fbd8d2409df5.js`, `www-widgetapi.js`), and grid rule `summary { display:block }`.
+   - Landmark `<section class="latest_wrap">` rendering section `2026 U.S. Mid-Amateur Champion Andrew Bailey` with copy *"Jeeno Thitikul three-peats at the CME"*, asset references (`cdn.prod.website-files.com`, `friedegg-staging.shared.feb62e49d...`, `67fe63d81e97b3716fff6c7f_fe%20web...`, `www.thefriedegg.com`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<section.major_cta_wrap> — `Davenport Country Club`)**:
-   - Landmark `<section class="major_cta_wrap">` framing `Davenport Country Club` and `Weekend Round-Up: Another Monday Finish, Showing...` (*"Jeeno Thitikul three-peats at the CME"*) with `#f3f1e7` surface cards, `#ffa500` accents, and `video { vertical-align:baseline;display:inline-block }`.
+   - Landmark `<section class="major_cta_wrap">` framing `Davenport Country Club` and `Weekend Round-Up: Another Monday Finish, Showing...` (*"On his PGA Tour return, mental health, and more"*) with `#f3f1e7` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer_wrap> — `https://www.thefriedegg.com/`)**:
-   - Landmark `<footer class="footer_wrap">` anchoring `Fried Egg Golf` footer links (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), copy *"Q&A with Aaron Wise"*, and `#e2e2e2` structural dividers.
+   - Landmark `<footer class="footer_wrap">` anchoring `Fried Egg Golf` footer links (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), copy *"List of former LIV players to take up membership in 2027"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `7%`): Active landmark `A deeper level of golf` · sticky/fixed elements: `1`
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-thefriedegg-com` (**Fried Egg Golf** — `https://www.thefriedegg.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1b1a1a` ink, `#ffa500` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0082f3` accent).
 - **Identity & Domain Context**: Visit Fried Egg Golf for in-depth golf course profiles, entertaining podcasts, premium event access, and all of the merch you never knew...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1b1a1a`, **Accent / Highlight**: `#ffa500`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1b1a1a` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Grey` across display (`A deeper level of golf`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.645,.045,.355,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-thefriedegg-com` in your global stylesheet:
@@ -230,7 +230,7 @@ Declare and consume these exact custom properties extracted from `www-thefriedeg
   --size--2rem: 2rem; /* Layout / Spatial Grid Token (www-thefriedegg-com) */
   --size--1-5rem: 1.5rem; /* Layout / Spatial Grid Token (www-thefriedegg-com) */
   --size--1rem: 1rem; /* Layout / Spatial Grid Token (www-thefriedegg-com) */
-  --_typography---font--secondary-family: Stanley,Arial,sans-serif; /* Brand / Palette Token (www-thefriedegg-com) */
+  --_typography---font--secondary-family: Stanley, Arial, sans-serif; /* Brand / Palette Token (www-thefriedegg-com) */
   --_typography---font-size--text-medium: 1.125rem; /* Typography Ink Token (www-thefriedegg-com) */
   --_typography---line-height--1-6: 1.6; /* Typography / Scale Token (www-thefriedegg-com) */
 }
@@ -238,10 +238,10 @@ Declare and consume these exact custom properties extracted from `www-thefriedeg
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1b1a1a` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f1e7` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffa500` — grounded in `.upvote-btn-icon.is-upvoted { background-color: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#ffee54` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#1b1a1a` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -258,54 +258,56 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Grey`
 - **Body Font Stack**: `Grey`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 59.9984px`, `line-height: 71.9981px`, `font-weight: 500`, `letter-spacing: -1.19997px`); CSS variables `--_typography---font-size--h1: 5rem`, `--_typography---font-size--display: 6rem`; rule `h1` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 50px`, `line-height: 60px`, `font-weight: 500`, `letter-spacing: -1px`); CSS variables `--_typography---font-size--h2: 4rem`; rule `h2` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); rule `p` (`font-size: var(--_typography---font-size...`, `line-height: var(--_typography---l...`, `letter-spacing: var(--_typography---l...`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--0em)`, `--_typography---letter-spacing--0-03em: -.03em`, `--radius--small: .5rem`; rule `small` (`font-size: 0.75rem`, `letter-spacing: 0.06em`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 59.9984px`, `line-height: 71.9981px`, `font-weight: 500`, `letter-spacing: -1.19997px`); CSS variables `--_typography---font-size--h1: 5rem`, `--_typography---font-size--display: 6rem`; rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 50px`, `line-height: 60px`, `font-weight: 500`, `letter-spacing: -1px`); CSS variables `--_typography---font-size--h2: 4rem`; rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15.9888px`, `line-height: 22.3843px`, `font-weight: 400`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--0em)`, `--_typography---letter-spacing--0-03em: -.03em`, `--radius--small: .5rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-thefriedegg-com` (`Fried Egg Golf`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header_main_wrap> — `www-thefriedegg-com`)**:
-   - DOM & Selectors: Landmark `<header class="header_main_wrap">` (`1440x900px`) hosting `Fried Egg Golf` navigation (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), DOM attributes (`data-wf-domain="www.thefriedegg.com"`, `data-wf-page="67ab6ef769ff843db623d6fa"`, `data-wf-site="67ab6ef769ff843db623d6f5"`, `data-hubspot-styled-components`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header_main_wrap> — `www-thefriedegg-com`)` (`www-thefriedegg-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.645,.045,.355,1)` transitions and links `Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`.
+   - DOM & Selectors: Landmark `<header class="header_main_wrap">` (`1440x900px`) hosting `Fried Egg Golf` navigation (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), DOM attributes (`data-wf-domain="www.thefriedegg.com"`, `data-wf-page="67ab6ef769ff843db623d6fa"`, `data-wf-site="67ab6ef769ff843db623d6f5"`, `data-animation-css="fade-in"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header_main_wrap> — www-thefriedegg-com)** (`www-thefriedegg-com`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.645,.045,.355,1)` transitions and links `Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`.
 2. **Hero Stage & Focal Lead (<section.explore_content_wrap> — `A deeper level of golf`)**:
-   - DOM & Selectors: Landmark `<section class="explore_content_wrap">` presenting display lead `A deeper level of golf` and copy excerpt *"From the RSM Classic to showing up for East Potomac"* over `#ffffff` canvas and `#1b1a1a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#1b1a1a` headline `A deeper level of golf`.
+   - DOM & Selectors: Landmark `<section class="explore_content_wrap">` presenting display lead `A deeper level of golf` and copy excerpt *"From the RSM Classic to showing up for East Potomac"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `A deeper level of golf`.
 3. **Primary Showcase & Content Grid (<section.latest_wrap> — `2026 U.S. Mid-Amateur Champion And`)**:
-   - DOM & Selectors: Landmark `<section class="latest_wrap">` rendering section `2026 U.S. Mid-Amateur Champion Andrew Bailey` with copy *"'Don't Change the Course'"*, asset references (`cdn.prod.website-files.com`, `friedegg-staging.shared.feb62e49d...`, `iframe_api.bc7198a0fbd8d2409df5.js`, `www-widgetapi.js`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.latest_wrap> — `2026 U.S. Mid-Amateur Champion And`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="latest_wrap">` rendering section `2026 U.S. Mid-Amateur Champion Andrew Bailey` with copy *"Jeeno Thitikul three-peats at the CME"*, asset references (`cdn.prod.website-files.com`, `friedegg-staging.shared.feb62e49d...`, `67fe63d81e97b3716fff6c7f_fe%20web...`, `www.thefriedegg.com`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.latest_wrap> — 2026 U.S. Mid-Amateur Champion And)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.major_cta_wrap> — `Davenport Country Club`)**:
-   - DOM & Selectors: Landmark `<section class="major_cta_wrap">` framing `Davenport Country Club` and `Weekend Round-Up: Another Monday Finish, Showing...` (*"Jeeno Thitikul three-peats at the CME"*) with `#f3f1e7` surface cards, `#ffa500` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.major_cta_wrap> — `Davenport Country Club`)` uses `6.4px`, `3px`, `100%`, `50%` radii, `#ffa500` highlights, and assets (cdn.prod.website-files.com, friedegg-staging.shared.feb62e49d..., iframe_api.bc7198a0fbd8d2409df5.js).
+   - DOM & Selectors: Landmark `<section class="major_cta_wrap">` framing `Davenport Country Club` and `Weekend Round-Up: Another Monday Finish, Showing...` (*"On his PGA Tour return, mental health, and more"*) with `#f3f1e7` surface cards, `#0082f3` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.major_cta_wrap> — Davenport Country Club)** uses `6.4px`, `3px`, `100%`, `50%` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, friedegg-staging.shared.feb62e49d..., 67fe63d81e97b3716fff6c7f_fe%20web...).
 5. **Colophon & Global Directory Footer (<footer.footer_wrap> — `https://www.thefriedegg.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer_wrap">` anchoring `Fried Egg Golf` footer links (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), copy *"Q&A with Aaron Wise"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer_wrap> — `https://www.thefriedegg.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.thefriedegg.com", data-wf-page="67ab6ef769ff843db623d6fa", data-wf-site="67ab6ef769ff843db623d6f5").
+   - DOM & Selectors: Landmark `<footer class="footer_wrap">` anchoring `Fried Egg Golf` footer links (`Newsletter · Pro Shop · Architecture · Course Profiles · Architect Profiles`), copy *"List of former LIV players to take up membership in 2027"*, and `#e2e2e2` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer_wrap> — https://www.thefriedegg.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.thefriedegg.com", data-wf-page="67ab6ef769ff843db623d6fa", data-wf-site="67ab6ef769ff843db623d6f5").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"From the RSM Classic to showing up for East Potomac"*
-- Copy Excerpt 2: *"'Don't Change the Course'"*
-- Copy Excerpt 3: *"Jeeno Thitikul three-peats at the CME"*
-- Copy Excerpt 4: *"Q&A with Aaron Wise"*
+- Copy Excerpt 2: *"Jeeno Thitikul three-peats at the CME"*
+- Copy Excerpt 3: *"On his PGA Tour return, mental health, and more"*
+- Copy Excerpt 4: *"List of former LIV players to take up membership in 2027"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.645,.045,.355,1)`
 - **Extracted Stylesheet Rules (`www-thefriedegg-com`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-thefriedegg-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-thefriedegg-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-thefriedegg-com` stylesheet.
+- **Selector `.btn_play_wrap`**: `transition: transform .2s` extracted from `www-thefriedegg-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.645,.045,.355,1)`)**: Governs interactive state transitions across `<header.header_main_wrap>` and `<section.latest_wrap>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13591px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Hero (0%) -> A deeper level of golf (7%) -> The insights and entertainm... (27%) -> Managing 36 Holes of Pure F... (40%) -> 2027 FEGC Trip to The Tree... (60%) -> Pioneering the Bay Area's P... (74%) -> Get full access to exclusiv... (94%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Toggle navigation menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/articles` (listing, direct), `/articles/lpga-jeeno-thitikul-2026-cme-tour-championship` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-thefriedegg-com`)**: Orchestrate `<section.explore_content_wrap>` (`A deeper level of golf`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.645,.045,.355,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-thefriedegg-com`)**: Implement `native` progression up to `13591px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-thefriedegg-com`)**: Hero (0%) -> A deeper level of golf (7%) -> The insights and entertainm... (27%) -> Managing 36 Holes of Pure F... (40%) -> 2027 FEGC Trip to The Tree... (60%) -> Pioneering the Bay Area's P... (74%) -> Get full access to exclusiv... (94%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-thefriedegg-com`)**: Replicate interactive menu toggle (`Toggle navigation menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-thefriedegg-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.explore_content_wrap>` and `<section.latest_wrap>` with `cubic-bezier(.645,.045,.355,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-thefriedegg-com`)**: Scaffold internal routes `/articles` (listing, direct), `/articles/lpga-jeeno-thitikul-2026-cme-tour-championship` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-thefriedegg-com`.

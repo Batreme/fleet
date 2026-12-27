@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: giallostudio-it_en-the-experience"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://giallostudio.it/en/the-experience"
 final_url: "https://giallostudio.it/en/the-experience"
 status: analyzed

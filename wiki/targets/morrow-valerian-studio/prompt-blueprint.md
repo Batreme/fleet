@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: morrow-valerian-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "morrow-valerian-studio"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c4c4c4` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff2357` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: morrow-valerian-studio
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MORROW** (`https://morrow.valerian.studio`). FALL26’ KNITWEAR PORCELAIN
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c4c4c4` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff2357` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c4c4c4` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2357` accents.
   - **Grounded Typographic Hierarchy**: Pairs `editorialNew` for display copy (`Pace Base Layer`) with `ppNeueMontreal` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: normal 10px`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: normal 10px`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×5796px` (`assets/desktop-journey.webp`, `7` keyframes up to `y=4254px` / doc `5154px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `15px` lateral canvas padding with `normal 10px` grid gap.
-- **Border Radius Scale**: `4px`, `.25rem`, `var(--radius-sm)`.
+- **Border Radius Scale**: `4px`, `0.25rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: normal 10px`).
@@ -61,13 +61,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f5f5f5` | `.cart-item-image { background: #f5f5f5 }` |
-| **Interactive Accent / Highlight** | `#c4c4c4` | `.cart-quantity button:disabled { color: #c4c4c4 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ff2357` | `var(--color-rose-500)` in `:root` |
 | **Secondary / Muted Copy** | `#737373` | `.cart-item-size { color: #737373 }` |
 | **Structural Hairline Border** | `#e5e5e5` | `.cart-header { border-bottom: #e5e5e5 }` |
 | **Variable Token (`--color-red-800`)** | `#9f0712` | `var(--color-red-800)` in `:root` |
-| **Variable Token (`--color-rose-500`)** | `#ff2357` | `var(--color-rose-500)` in `:root` |
 | **Variable Token (`--color-neutral-50`)** | `#fafafa` | `var(--color-neutral-50)` in `:root` |
+| **Variable Token (`--color-neutral-100`)** | `#f5f5f5` | `var(--color-neutral-100)` in `:root` |
 | **Variable Token (`--color-neutral-300`)** | `#d4d4d4` | `var(--color-neutral-300)` in `:root` |
 | **Variable Token (`--color-neutral-400`)** | `#a1a1a1` | `var(--color-neutral-400)` in `:root` |
 | **Variable Token (`--color-neutral-600`)** | `#525252` | `var(--color-neutral-600)` in `:root` |
@@ -103,10 +103,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--text-display: clamp(1.75rem, 3vw, 3rem)`, `--text-display--line-height: 1.2`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 43.2px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--text-display: clamp(1.75rem, 3vw, 3rem)`, `--text-display--line-height: 1.2`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 51.84px`, `font-weight: 500`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-body: 14px`, `--text-body--line-height: calc(1.25 / .875)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,11 +116,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,1,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `edia (prefers-reduced-motion:no-p...`**: `transition: transform var(--hover-duration) var(--hover-easing)` extracted from `morrow-valerian-studio` stylesheet.
-- **Selector `.site-nav`**: `transition: transform .4s cubic-bezier(.4,0,.2,1),opacity .24s,backgroun...` extracted from `morrow-valerian-studio` stylesheet.
-- **Selector `.site-nav:has(:focus-visible)`**: `transition: none` extracted from `morrow-valerian-studio` stylesheet.
+- **Selector `.shipping-banner-announcement`**: `transition: opacity .15s,transform .15s,visibility 0s linear .15s` extracted from `morrow-valerian-studio` stylesheet.
+- **Selector `.product-more-content li`**: `transition: opacity .18s,transform .18s` extracted from `morrow-valerian-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-nav>` and `<section.grid-cols-12>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5154px`, deepest scrollY reached `4254px` across `7` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -140,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.h-svh> (w=1440px)                             | │
 │ | H1: Pace Base Layer                                                | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #c4c4c4                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #ff2357                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.grid-cols-12>) max-w: 96rem                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,13 +174,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-nav> — `morrow-valerian-studio`)**:
-   - Landmark `<header class="site-nav col-start-1">` (`1440x68px`) hosting `MORROW` navigation (`MORROW · Shop · All products · Clothes · Accessories`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.animated-underline-link { --hover-duration:.65s;--hover-easing:cubic-bezier(.4,0,.2,1) }`.
+   - Landmark `<header class="site-nav col-start-1">` (`1440x68px`) hosting `MORROW` navigation (`MORROW · Shop · All products · Clothes · Accessories`), DOM attributes (`data-page-transition="none"`, `data-hidden="false"`, `data-scrolled="false"`, `data-solid="false"`), and stylesheet rule `.animated-underline-link { --hover-duration:.65s;--hover-easing:cubic-bezier(.4,0,.2,1) }`.
 2. **Hero Stage & Focal Lead (<section.h-svh> — `Pace Base Layer`)**:
    - Landmark `<section class="h-svh grid-cols-12">` presenting display lead `Pace Base Layer` and copy excerpt *"KNITWEAR PORCELAIN"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.grid-cols-12> — `Everyday Long Sleeve`)**:
-   - Landmark `<section class="grid-cols-12 gap-x-gutter">` rendering section `Everyday Long Sleeve` with copy *"Built for the changing rhythm of the season, Fall 2026 introduces"*, asset references (`3p45zkgyngvyk.css`, `19h1-_j7inwm4.css`, `376za7hcbsln-.css`, `2x1xg-ar74jvz.css`), and grid rule `.animated-underline-image { transition:transform var(--hover-duration) var(--hover-easing) }`.
+   - Landmark `<section class="grid-cols-12 gap-x-gutter">` rendering section `Everyday Long Sleeve` with copy *"Built for the changing rhythm of the season, Fall 2026 introduces"*, asset references (`3p45zkgyngvyk.css`, `19h1-_j7inwm4.css`, `376za7hcbsln-.css`, `2x1xg-ar74jvz.css`), and grid rule `.site-nav-toolbar { min-height:60px }`.
 4. **Interactive Detail & Feature Matrix (<article.group> — `Tempo Running Shorts`)**:
-   - Landmark `<article class="group font-sans">` framing `Tempo Running Shorts` and `Stride Windbreaker` (*"Explore the collection"*) with `#f5f5f5` surface cards, `#c4c4c4` accents, and `focus-visible .animated-underline... { transform:scale(var(--hover-image-scale,1.02)) }`.
+   - Landmark `<article class="group font-sans">` framing `Tempo Running Shorts` and `Stride Windbreaker` (*"Explore the collection"*) with `#f2f2f2` surface cards, `#ff2357` accents, and `.site-mobile-menu-heading { letter-spacing:-.03em;width:fit-content;font-size:clamp(36px,9vw,64px);l... }`.
 5. **Colophon & Global Directory Footer (<footer.px-page> — `https://morrow.valerian.studio`)**:
    - Landmark `<footer class="px-page font-sans">` anchoring `MORROW` footer links (`MORROW · Shop · All products · Clothes · Accessories`), copy *"Stories of people, places and the details that shape the way"*, and `#e5e5e5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,13 +207,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `morrow-valerian-studio` (**MORROW** — `https://morrow.valerian.studio`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c4c4c4` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff2357` accent).
 - **Identity & Domain Context**: FALL26’ KNITWEAR PORCELAIN
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#c4c4c4`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff2357`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c4c4c4` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2357` accents.
   - **Grounded Typographic Hierarchy**: Pairs `editorialNew` for display copy (`Pace Base Layer`) with `ppNeueMontreal` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: normal 10px`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: normal 10px`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `morrow-valerian-studio` in your global stylesheet:
@@ -243,13 +242,13 @@ Declare and consume these exact custom properties extracted from `morrow-valeria
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f5f5f5` — grounded in `.cart-item-image { background: #f5f5f5 }`
-- **Interactive Accent / Highlight**: `#c4c4c4` — grounded in `.cart-quantity button:disabled { color: #c4c4c4 }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ff2357` — grounded in `var(--color-rose-500)` in `:root`
 - **Secondary / Muted Copy**: `#737373` — grounded in `.cart-item-size { color: #737373 }`
 - **Structural Hairline Border**: `#e5e5e5` — grounded in `.cart-header { border-bottom: #e5e5e5 }`
 - **Variable Token (`--color-red-800`)**: `#9f0712` — grounded in `var(--color-red-800)` in `:root`
-- **Variable Token (`--color-rose-500`)**: `#ff2357` — grounded in `var(--color-rose-500)` in `:root`
 - **Variable Token (`--color-neutral-50`)**: `#fafafa` — grounded in `var(--color-neutral-50)` in `:root`
+- **Variable Token (`--color-neutral-100`)**: `#f5f5f5` — grounded in `var(--color-neutral-100)` in `:root`
 - **Variable Token (`--color-neutral-300`)**: `#d4d4d4` — grounded in `var(--color-neutral-300)` in `:root`
 - **Variable Token (`--color-neutral-400`)**: `#a1a1a1` — grounded in `var(--color-neutral-400)` in `:root`
 - **Variable Token (`--color-neutral-600`)**: `#525252` — grounded in `var(--color-neutral-600)` in `:root`
@@ -263,34 +262,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: normal 10px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `15px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:no-preference)`, `@media (max-height:650px)`, `@media (min-width:64rem)`, `@media (prefers-reduced-motion:reduce)`
-- **Corner Radii**: `4px`, `.25rem`, `var(--radius-sm)`
+- **Corner Radii**: `4px`, `0.25rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `editorialNew`
 - **Body Font Stack**: `ppNeueMontreal`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: CSS variables `--text-display: clamp(1.75rem, 3vw, 3rem)`, `--text-display--line-height: 1.2`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 43.2px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--text-display: clamp(1.75rem, 3vw, 3rem)`, `--text-display--line-height: 1.2`
 - **H2 Section Rule**: live computed `h2` (`font-size: 43.2px`, `line-height: 51.84px`, `font-weight: 500`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-body: 14px`, `--text-body--line-height: calc(1.25 / .875)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `morrow-valerian-studio` (`MORROW`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-nav> — `morrow-valerian-studio`)**:
-   - DOM & Selectors: Landmark `<header class="site-nav col-start-1">` (`1440x68px`) hosting `MORROW` navigation (`MORROW · Shop · All products · Clothes · Accessories`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `.animated-underline-link { --hover-duration:.65s;--hover-easing:cubic-bezier(.4,0,.2,1) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-nav> — `morrow-valerian-studio`)` (`morrow-valerian-studio`) adapts across `@media (prefers-reduced-motion:no-preference)`, `@media (max-height:650px)`, `@media (min-width:64rem)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,1,1)` transitions and links `MORROW · Shop · All products · Clothes · Accessories`.
+   - DOM & Selectors: Landmark `<header class="site-nav col-start-1">` (`1440x68px`) hosting `MORROW` navigation (`MORROW · Shop · All products · Clothes · Accessories`), DOM attributes (`data-page-transition="none"`, `data-hidden="false"`, `data-scrolled="false"`, `data-solid="false"`), and stylesheet rule `.animated-underline-link { --hover-duration:.65s;--hover-easing:cubic-bezier(.4,0,.2,1) }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-nav> — morrow-valerian-studio)** (`morrow-valerian-studio`) adapts across `@media (prefers-reduced-motion:no-preference)`, `@media (max-height:650px)`, `@media (min-width:64rem)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,1,1)` transitions and links `MORROW · Shop · All products · Clothes · Accessories`.
 2. **Hero Stage & Focal Lead (<section.h-svh> — `Pace Base Layer`)**:
    - DOM & Selectors: Landmark `<section class="h-svh grid-cols-12">` presenting display lead `Pace Base Layer` and copy excerpt *"KNITWEAR PORCELAIN"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Pace Base Layer`.
 3. **Primary Showcase & Content Grid (<section.grid-cols-12> — `Everyday Long Sleeve`)**:
-   - DOM & Selectors: Landmark `<section class="grid-cols-12 gap-x-gutter">` rendering section `Everyday Long Sleeve` with copy *"Built for the changing rhythm of the season, Fall 2026 introduces"*, asset references (`3p45zkgyngvyk.css`, `19h1-_j7inwm4.css`, `376za7hcbsln-.css`, `2x1xg-ar74jvz.css`), and grid rule `.animated-underline-image { transition:transform var(--hover-duration) var(--hover-easing) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.grid-cols-12> — `Everyday Long Sleeve`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: normal 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="grid-cols-12 gap-x-gutter">` rendering section `Everyday Long Sleeve` with copy *"Built for the changing rhythm of the season, Fall 2026 introduces"*, asset references (`3p45zkgyngvyk.css`, `19h1-_j7inwm4.css`, `376za7hcbsln-.css`, `2x1xg-ar74jvz.css`), and grid rule `.site-nav-toolbar { min-height:60px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.grid-cols-12> — Everyday Long Sleeve)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: normal 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.group> — `Tempo Running Shorts`)**:
-   - DOM & Selectors: Landmark `<article class="group font-sans">` framing `Tempo Running Shorts` and `Stride Windbreaker` (*"Explore the collection"*) with `#f5f5f5` surface cards, `#c4c4c4` accents, and `focus-visible .animated-underline... { transform:scale(var(--hover-image-scale,1.02)) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.group> — `Tempo Running Shorts`)` uses `4px`, `.25rem`, `var(--radius-sm)` radii, `#c4c4c4` highlights, and assets (3p45zkgyngvyk.css, 19h1-_j7inwm4.css, 376za7hcbsln-.css).
+   - DOM & Selectors: Landmark `<article class="group font-sans">` framing `Tempo Running Shorts` and `Stride Windbreaker` (*"Explore the collection"*) with `#f2f2f2` surface cards, `#ff2357` accents, and `.site-mobile-menu-heading { letter-spacing:-.03em;width:fit-content;font-size:clamp(36px,9vw,64px);l... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.group> — Tempo Running Shorts)** uses `4px`, `0.25rem` radii, `#ff2357` highlights, and assets (3p45zkgyngvyk.css, 19h1-_j7inwm4.css, 376za7hcbsln-.css).
 5. **Colophon & Global Directory Footer (<footer.px-page> — `https://morrow.valerian.studio`)**:
    - DOM & Selectors: Landmark `<footer class="px-page font-sans">` anchoring `MORROW` footer links (`MORROW · Shop · All products · Clothes · Accessories`), copy *"Stories of people, places and the details that shape the way"*, and `#e5e5e5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.px-page> — `https://morrow.valerian.studio`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `15px` lateral canvas padding with `normal 10px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.px-page> — https://morrow.valerian.studio)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `15px` lateral canvas padding with `normal 10px` grid gap and attributes (data-page-transition="none", data-hidden="false", data-scrolled="false").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"KNITWEAR PORCELAIN"*
@@ -302,20 +301,21 @@ Scaffold `morrow-valerian-studio` (`MORROW`) with these exact structural regions
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,1,1)`
 - **Extracted Stylesheet Rules (`morrow-valerian-studio`)**:
 - `.animated-underline-link { --hover-duration:.65s;--hover-easing:cubic-bezier(.4,0,.2,1) }`
-- `.animated-underline-image { transition:transform var(--hover-duration) var(--hover-easing) }`
-- `focus-visible .animated-underline... { transform:scale(var(--hover-image-scale,1.02)) }`
-- `ne-link:hover .animated-underline... { transform:scale(var(--hover-image-scale,1.02)) }`
 - `.site-nav-toolbar { min-height:60px }`
+- `.site-mobile-menu-heading { letter-spacing:-.03em;width:fit-content;font-size:clamp(36px,9vw,64px);l... }`
+- `.site-mobile-menu-categories a { align-items:center;min-height:32px;display:flex }`
+- `.site-mobile-menu-categories { margin-bottom:24px }`
 - **Per-Selector Transition Rules**:
-- **Selector `edia (prefers-reduced-motion:no-p...`**: `transition: transform var(--hover-duration) var(--hover-easing)` extracted from `morrow-valerian-studio` stylesheet.
-- **Selector `.site-nav`**: `transition: transform .4s cubic-bezier(.4,0,.2,1),opacity .24s,backgroun...` extracted from `morrow-valerian-studio` stylesheet.
-- **Selector `.site-nav:has(:focus-visible)`**: `transition: none` extracted from `morrow-valerian-studio` stylesheet.
+- **Selector `.shipping-banner-announcement`**: `transition: opacity .15s,transform .15s,visibility 0s linear .15s` extracted from `morrow-valerian-studio` stylesheet.
+- **Selector `.product-more-content li`**: `transition: opacity .18s,transform .18s` extracted from `morrow-valerian-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.site-nav>` and `<section.grid-cols-12>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5154px` across 7 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: MORROW (0%) -> New Arrival (20%) -> Categories (40%) -> FALL26’ KNITWEAR PORCELAIN (60%) -> Beyond the everyday. (80%) -> SAME STREETS, NEW MILES. (100%) -> SAME STREETS, NEW MILES. (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/shop` (listing, direct), `/shop/clothes/pace-base-layer` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`morrow-valerian-studio`)**: Orchestrate `<section.h-svh>` (`Pace Base Layer`, `43.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`morrow-valerian-studio`)**: Implement `native` progression up to `5154px` across `7` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`morrow-valerian-studio`)**: MORROW (0%) -> New Arrival (20%) -> Categories (40%) -> FALL26’ KNITWEAR PORCELAIN (60%) -> Beyond the everyday. (80%) -> SAME STREETS, NEW MILES. (100%) -> SAME STREETS, NEW MILES. (100%).
+- **Hover & State Micro-Physics (`morrow-valerian-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.h-svh>` and `<section.grid-cols-12>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`morrow-valerian-studio`)**: Scaffold internal routes `/shop` (listing, direct), `/shop/clothes/pace-base-layer` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `morrow-valerian-studio`.

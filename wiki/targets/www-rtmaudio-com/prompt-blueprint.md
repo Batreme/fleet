@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-rtmaudio-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-rtmaudio-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0e0f10` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **RTM Audio · Audio plug-ins for mixing and mastering** (`https://www.rtmaudio.com`). Mixing and mastering plug-ins, built by working engineers. Judge the change. Not the volume.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0e0f10` / `#d6c5a3`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0e0f10` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#f0e9dc` primary typography and `#d6c5a3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Söhne Breit` across display (`Judge the change. Not the volume.`) and body copy, paired with `JetBrains Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1296px` container bounds (`gap: 32px`, padding `.45rem`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1296px` container bounds (`gap: 32px`, padding `.45rem`) with `cubic-bezier(.16,1,.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0e0f10` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14058px` / doc `14958px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1296px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `.45rem` lateral canvas padding with `32px` grid gap.
-- **Border Radius Scale**: `4px`, `2px`, `var(--r)`, `999px`.
+- **Border Radius Scale**: `4px`, `2px`, `999px`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1296px`, `gap: 32px`).
@@ -111,11 +111,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0e0f10` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none!important` extracted from `www-rtmaudio-com` stylesheet.
 - **Selector `.material-light::before`**: `transition: opacity .5s var(--ease)` extracted from `www-rtmaudio-com` stylesheet.
 - **Selector `.campaign-object`**: `transition: transform .22s var(--ease)` extracted from `www-rtmaudio-com` stylesheet.
+- **Selector `.bundle-picks button`**: `transition: background .25s var(--ease),color .25s var(--ease)` extracted from `www-rtmaudio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.campaigns-head>` and `<section.campaigns>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `14958px`, deepest scrollY reached `14058px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -170,13 +170,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0e0f10` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.campaigns-head> — `www-rtmaudio-com`)**:
-   - Landmark `<header class="campaigns-head">` (`1296x194px`) hosting `RTM Audio · Audio plug-ins for mixin` navigation (`Plugins Plugins · Store Store · About About · Account Account`), DOM attributes (`data-consent="granted"`, `data-i18n-key="RTM Audio · Audio plu..."`, `data-i18n-content="Mixing and mastering..."`, `data-i18n-content="Mixing and mastering..."`), and stylesheet rule `root { --display-weight:500; }`.
+   - Landmark `<header class="campaigns-head">` (`1296x194px`) hosting `RTM Audio · Audio plug-ins for mixin` navigation (`Plugins Plugins · Store Store · About About · Account Account`), DOM attributes (`data-i18n-key="RTM Audio · Audio plu..."`, `data-i18n-parts`, `data-i18n-key="Black Friday."`, `data-i18n-key="40% off every plug-in..."`), and stylesheet rule `body { letter-spacing:.018em }`.
 2. **Hero Stage & Focal Lead (<section.take> — `Judge the change. Not the volume.`)**:
    - Landmark `<section class="take">` presenting display lead `Judge the change. Not the volume.` and copy excerpt *"Mixing and mastering plug-ins, built by working engineers."* over `#0e0f10` canvas and `#f0e9dc` ink.
 3. **Primary Showcase & Content Grid (<section.campaigns> — `Nine in the rack.`)**:
-   - Landmark `<section class="campaigns">` rendering section `Nine in the rack.` with copy *"EQ, vocals, dynamics and loudness."*, asset references (`clarity.js`, `soehne-breit-kraftig.woff2`, `fonts.css`, `site.css`), and grid rule `body { letter-spacing:.018em }`.
+   - Landmark `<section class="campaigns">` rendering section `Nine in the rack.` with copy *"EQ, vocals, dynamics and loudness."*, asset references (`soehne-breit-kraftig.woff2`, `fonts.css`, `site.css`, `rtm-spice-94bdcfdf3229.png`), and grid rule `.rtm-language { display:inline-flex;align-items:center;margin-inline-start:clamp(8px,1.2... }`.
 4. **Interactive Detail & Feature Matrix (<article.campaign-panel> — `Your whole rack, in one app.`)**:
-   - Landmark `<article class="campaign-panel material-light">` framing `Your whole rack, in one app.` and `One-time licences. No subscription.` (*"Download, install and activate every plug-in you own. Free for Ma"*) with `#121315` surface cards, `#d6c5a3` accents, and `.hero h1 { letter-spacing:-.02em }`.
+   - Landmark `<article class="campaign-panel material-light">` framing `Your whole rack, in one app.` and `One-time licences. No subscription.` (*"Download, install and activate every plug-in you own. Free for Ma"*) with `#121315` surface cards, `#d6c5a3` accents, and `.rtm-language select:focus-visible { outline:2px solid currentColor;outline-offset:3px }`.
 5. **Colophon & Global Directory Footer (<footer.cn-ground> — `https://www.rtmaudio.com`)**:
    - Landmark `<footer class="cn-ground">` anchoring `RTM Audio · Audio plug-ins for m` footer links (`Plugins Plugins · Store Store · About About · Account Account`), copy *"Try any plug-in in the store first."*, and `#252524` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -210,7 +210,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0e0f10` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#f0e9dc` primary typography and `#d6c5a3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Söhne Breit` across display (`Judge the change. Not the volume.`) and body copy, paired with `JetBrains Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1296px` container bounds (`gap: 32px`, padding `.45rem`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1296px` container bounds (`gap: 32px`, padding `.45rem`) with `cubic-bezier(.16,1,.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-rtmaudio-com` in your global stylesheet:
@@ -254,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1296px`, `gap: 32px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.45rem` horizontal padding
 - **Media Queries**: `@media (max-width:560px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:820px)`, `@media (max-width:420px)`
-- **Corner Radii**: `4px`, `2px`, `var(--r)`, `999px`
+- **Corner Radii**: `4px`, `2px`, `999px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Söhne Breit`
@@ -268,20 +268,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-rtmaudio-com` (`RTM Audio · Audio plug-ins for mixing and mastering`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.campaigns-head> — `www-rtmaudio-com`)**:
-   - DOM & Selectors: Landmark `<header class="campaigns-head">` (`1296x194px`) hosting `RTM Audio · Audio plug-ins for mixin` navigation (`Plugins Plugins · Store Store · About About · Account Account`), DOM attributes (`data-consent="granted"`, `data-i18n-key="RTM Audio · Audio plu..."`, `data-i18n-content="Mixing and mastering..."`, `data-i18n-content="Mixing and mastering..."`), and stylesheet rule `root { --display-weight:500; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.campaigns-head> — `www-rtmaudio-com`)` (`www-rtmaudio-com`) adapts across `@media (max-width:560px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:820px)`, `@media (max-width:420px)` with `cubic-bezier(.16,1,.3,1)` transitions and links `Plugins Plugins · Store Store · About About · Account Account`.
+   - DOM & Selectors: Landmark `<header class="campaigns-head">` (`1296x194px`) hosting `RTM Audio · Audio plug-ins for mixin` navigation (`Plugins Plugins · Store Store · About About · Account Account`), DOM attributes (`data-i18n-key="RTM Audio · Audio plu..."`, `data-i18n-parts`, `data-i18n-key="Black Friday."`, `data-i18n-key="40% off every plug-in..."`), and stylesheet rule `body { letter-spacing:.018em }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.campaigns-head> — www-rtmaudio-com)** (`www-rtmaudio-com`) adapts across `@media (max-width:560px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:820px)`, `@media (max-width:420px)` with `cubic-bezier(.16,1,.3,1)` transitions and links `Plugins Plugins · Store Store · About About · Account Account`.
 2. **Hero Stage & Focal Lead (<section.take> — `Judge the change. Not the volume.`)**:
    - DOM & Selectors: Landmark `<section class="take">` presenting display lead `Judge the change. Not the volume.` and copy excerpt *"Mixing and mastering plug-ins, built by working engineers."* over `#0e0f10` canvas and `#f0e9dc` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0e0f10` background with `#f0e9dc` headline `Judge the change. Not the volume.`.
 3. **Primary Showcase & Content Grid (<section.campaigns> — `Nine in the rack.`)**:
-   - DOM & Selectors: Landmark `<section class="campaigns">` rendering section `Nine in the rack.` with copy *"EQ, vocals, dynamics and loudness."*, asset references (`clarity.js`, `soehne-breit-kraftig.woff2`, `fonts.css`, `site.css`), and grid rule `body { letter-spacing:.018em }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.campaigns> — `Nine in the rack.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1296px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `.45rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="campaigns">` rendering section `Nine in the rack.` with copy *"EQ, vocals, dynamics and loudness."*, asset references (`soehne-breit-kraftig.woff2`, `fonts.css`, `site.css`, `rtm-spice-94bdcfdf3229.png`), and grid rule `.rtm-language { display:inline-flex;align-items:center;margin-inline-start:clamp(8px,1.2... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.campaigns> — Nine in the rack.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1296px`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `.45rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.campaign-panel> — `Your whole rack, in one app.`)**:
-   - DOM & Selectors: Landmark `<article class="campaign-panel material-light">` framing `Your whole rack, in one app.` and `One-time licences. No subscription.` (*"Download, install and activate every plug-in you own. Free for Ma"*) with `#121315` surface cards, `#d6c5a3` accents, and `.hero h1 { letter-spacing:-.02em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.campaign-panel> — `Your whole rack, in one app.`)` uses `4px`, `2px`, `var(--r)`, `999px` radii, `#d6c5a3` highlights, and assets (clarity.js, soehne-breit-kraftig.woff2, fonts.css).
+   - DOM & Selectors: Landmark `<article class="campaign-panel material-light">` framing `Your whole rack, in one app.` and `One-time licences. No subscription.` (*"Download, install and activate every plug-in you own. Free for Ma"*) with `#121315` surface cards, `#d6c5a3` accents, and `.rtm-language select:focus-visible { outline:2px solid currentColor;outline-offset:3px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.campaign-panel> — Your whole rack, in one app.)** uses `4px`, `2px`, `999px`, `50%` radii, `#d6c5a3` highlights, and assets (soehne-breit-kraftig.woff2, fonts.css, site.css).
 5. **Colophon & Global Directory Footer (<footer.cn-ground> — `https://www.rtmaudio.com`)**:
    - DOM & Selectors: Landmark `<footer class="cn-ground">` anchoring `RTM Audio · Audio plug-ins for m` footer links (`Plugins Plugins · Store Store · About About · Account Account`), copy *"Try any plug-in in the store first."*, and `#252524` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.cn-ground> — `https://www.rtmaudio.com`)` aligns to `1296px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.45rem` lateral canvas padding with `32px` grid gap and attributes (data-consent="granted", data-i18n-key="RTM Audio · Audio plu...", data-i18n-content="Mixing and mastering...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.cn-ground> — https://www.rtmaudio.com)** aligns to `1296px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.45rem` lateral canvas padding with `32px` grid gap and attributes (data-i18n-key="RTM Audio · Audio plu...", data-i18n-parts, data-i18n-key="Black Friday.").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Mixing and mastering plug-ins, built by working engineers."*
@@ -292,21 +292,23 @@ Scaffold `www-rtmaudio-com` (`RTM Audio · Audio plug-ins for mixing and masteri
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`www-rtmaudio-com`)**:
-- `root { --display-weight:500; }`
 - `body { letter-spacing:.018em }`
-- `.hero h1 { letter-spacing:-.02em }`
 - `.rtm-language { display:inline-flex;align-items:center;margin-inline-start:clamp(8px,1.2... }`
 - `.rtm-language select:focus-visible { outline:2px solid currentColor;outline-offset:3px }`
+- `.rtm-language option { font-family:system-ui,sans-serif;font-size:14px;background:0e0f10;color:... }`
+- `.rtm-language-status { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(5... }`
 - **Per-Selector Transition Rules**:
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none!important` extracted from `www-rtmaudio-com` stylesheet.
 - **Selector `.material-light::before`**: `transition: opacity .5s var(--ease)` extracted from `www-rtmaudio-com` stylesheet.
 - **Selector `.campaign-object`**: `transition: transform .22s var(--ease)` extracted from `www-rtmaudio-com` stylesheet.
+- **Selector `.bundle-picks button`**: `transition: background .25s var(--ease),color .25s var(--ease)` extracted from `www-rtmaudio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.campaigns-head>` and `<section.campaigns>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `14958px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Judge the change. Not the v... (0%) -> Nine in the rack. (6%) -> #take (24%) -> RTM Audio 2.0 collection (42%) -> RTM Audio 2.0 collection (60%) -> RTM Audio 2.0 collection (79%) -> #rack (97%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/store/` (listing, MPA), `/about/` (about, direct), `/home/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-rtmaudio-com`)**: Orchestrate `<section.take>` (`Judge the change. Not the volume.`, `76.3px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-rtmaudio-com`)**: Implement `native` progression up to `14958px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-rtmaudio-com`)**: Judge the change. Not the v... (0%) -> Nine in the rack. (6%) -> #take (24%) -> RTM Audio 2.0 collection (42%) -> RTM Audio 2.0 collection (60%) -> RTM Audio 2.0 collection (79%) -> #rack (97%) -> Footer (100%).
+- **Hover & State Micro-Physics (`www-rtmaudio-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.take>` and `<section.campaigns>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-rtmaudio-com`)**: Scaffold internal routes `/store/` (listing, MPA), `/about/` (about, direct), `/home/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-rtmaudio-com`.

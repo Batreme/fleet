@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-chriswilliamsart-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-chriswilliamsart-com"
 status: analyzed
 capture: live
@@ -14,7 +14,8 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b08a5c`)"
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=3.49)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#282828`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-chriswilliamsart-com
@@ -30,12 +31,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Chris Williams Art Gallery · Contemporary painting in London** (`https://www.chriswilliamsart.com/`). Chris Williams Art Gallery shows contemporary painting in Bethnal Green, East London. Explore the work of seven artists online or visit W...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b08a5c`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=3.49)
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#282828`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#282828` primary typography and `#b08a5c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#282828` accents.
   - **Grounded Typographic Hierarchy**: Uses `Google Sans Flex` across display (`Chris Williams Art Gallery shows con`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `20px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `20px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -60,11 +62,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4f5f5` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#282828` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#b08a5c` | `.room__art--oak { background: #b08a5c }` |
-| **Interactive Accent / Highlight** | `#b08a5c` | `.room__art--oak { background: #b08a5c }` |
-| **Secondary / Muted Copy** | `#aaaaaa` | `var(--color-muted)` in `:root` |
-| **Structural Hairline Border** | `#dbdcdc` | `.list-panel__row { border-bottom: #dbdcdc }` |
+| **Interactive Accent / Highlight** | `#282828` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#282828` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#dbdcdc` | `.about-intro__facts { border-top: #dbdcdc }` |
+| **Variable Token (`--color-muted`)** | `#aaaaaa` | `var(--color-muted)` in `:root` |
 | **Variable Token (`--color-placeholder`)** | `#d9d9d9` | `var(--color-placeholder)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -78,10 +81,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 | `--aspect` | `.75` | Design System Custom Token |
 | `--long` | `calc(var(--u) * 364)` | Design System Custom Token |
 | `--www-chriswilliam-bg` | `#f4f5f5` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--www-chriswilliam-ink` | `#282828` | Primary Typography Ink (computed-derived) |
+| `--www-chriswilliam-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--www-chriswilliam-surface` | `#b08a5c` | Surface Substrate (computed-derived) |
-| `--www-chriswilliam-accent` | `#b08a5c` | Interactive Accent (computed-derived) |
-| `--www-chriswilliam-muted` | `#aaaaaa` | Secondary Ink (computed-derived) |
+| `--www-chriswilliam-accent` | `#282828` | Interactive Accent (computed-derived) |
+| `--www-chriswilliam-muted` | `#282828` | Secondary Ink (computed-derived) |
 | `--www-chriswilliam-border` | `#dbdcdc` | Structural Border (computed-derived) |
 | `--www-chriswilliam-container` | `1440px` | Container Bound (computed-derived) |
 | `--www-chriswilliam-gap` | `16px` | Grid Gutter (computed-derived) |
@@ -114,7 +117,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 - **Selector `.site-logo`**: `transition: opacity .2s` extracted from `www-chriswilliamsart-com` stylesheet.
 - **Selector `.site-logo__mark`**: `transition: transform .45s cubic-bezier(.34,1.56,.64,1)` extracted from `www-chriswilliamsart-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.about-outro>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -134,7 +137,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.about-intro> (w=1440px)                       | │
 │ | H1: Chris Williams Art Gallery shows contemporary pai...           | │
-│ | Substrate: #f4f5f5 | Ink: #282828 | Accent: #b08a5c                | │
+│ | Substrate: #f4f5f5 | Ink: #000000 | Accent: #282828                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.about-outro>) max-w: 1440px                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +172,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-chriswilliamsart-com`)**:
-   - Landmark `<header class="site-header">` (`1440x76px`) hosting `Chris Williams Art Gallery · Contemp` navigation (`about a b o u t`), DOM attributes (`data-nav-field`, `data-reveal-text="gallery area"`, `data-reveal-split="1"`, `data-char="g"`), and stylesheet rule `body { overscroll-behavior:none;height:100%;overflow-x:hidden }`.
+   - Landmark `<header class="site-header">` (`1440x76px`) hosting `Chris Williams Art Gallery · Contemp` navigation (`about a b o u t`), DOM attributes (`data-nav-field`, `data-reveal-text="gallery area"`, `data-reveal-split="1"`, `data-nav="about"`), and stylesheet rule `button { font:inherit;color:inherit;cursor:pointer;background:0 0;border:none }`.
 2. **Hero Stage & Focal Lead (<section.about-intro> — `Chris Williams Art Gallery shows c`)**:
-   - Landmark `<section class="about-intro">` presenting display lead `Chris Williams Art Gallery shows contemporary pai...` and copy excerpt *"Jack Wolfstein Jack Wolfstein"* over `#f4f5f5` canvas and `#282828` ink.
+   - Landmark `<section class="about-intro">` presenting display lead `Chris Williams Art Gallery shows contemporary pai...` and copy excerpt *"Jack Wolfstein Jack Wolfstein"* over `#f4f5f5` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.about-outro> — `Jack Wolfstein`)**:
-   - Landmark `<section class="about-outro">` rendering section `Jack Wolfstein` with copy *"Jack Wolfstein J a c k W o l f s t e i n"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `wolfstein-01-CIJigwF-.webp`), and grid rule `button { font:inherit;color:inherit;cursor:pointer;background:0 0;border:none }`.
+   - Landmark `<section class="about-outro">` rendering section `Jack Wolfstein` with copy *"Jack Wolfstein J a c k W o l f s t e i n"*, asset references (`wolfstein-01-CIJigwF-.webp`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.site-nav { letter-spacing:-.01em;align-items:center;gap:16px;font-size:13px;font-we... }`.
 4. **Interactive Detail & Feature Matrix (<section.about-outro:nth(2)> — `The ground floor`)**:
-   - Landmark `<section class="about-outro">` framing `The ground floor` and `Mira Lindqvist` (*"British, b. 1968 Seascape"*) with `#b08a5c` surface cards, `#b08a5c` accents, and `.site-nav { letter-spacing:-.01em;align-items:center;gap:16px;font-size:13px;font-we... }`.
+   - Landmark `<section class="about-outro">` framing `The ground floor` and `Mira Lindqvist` (*"British, b. 1968 Seascape"*) with `#b08a5c` surface cards, `#282828` accents, and `.site-nav__link:hover { opacity:.6 }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.chriswilliamsart.com/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Chris Williams Art Gallery · Con` footer links (`about a b o u t`), copy *"Jack Wolfstein paints the North Sea coast, usually in bad we"*, and `#dbdcdc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,13 +206,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-chriswilliamsart-com` (**Chris Williams Art Gallery · Contemporary painting in London** — `https://www.chriswilliamsart.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#b08a5c`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f5f5` / `#282828`).
 - **Identity & Domain Context**: Chris Williams Art Gallery shows contemporary painting in Bethnal Green, East London. Explore the work of seven artists online or visit W...
-- **Primary Substrate**: `#f4f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#282828`, **Accent / Highlight**: `#b08a5c`.
+- **Primary Substrate**: `#f4f5f5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#282828`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#282828` primary typography and `#b08a5c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f5f5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#282828` accents.
   - **Grounded Typographic Hierarchy**: Uses `Google Sans Flex` across display (`Chris Williams Art Gallery shows con`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `20px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `20px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-chriswilliamsart-com` in your global stylesheet:
@@ -224,10 +227,10 @@ Declare and consume these exact custom properties extracted from `www-chriswilli
   --aspect: .75; /* Design System Custom Token (www-chriswilliamsart-com) */
   --long: calc(var(--u) * 364); /* Design System Custom Token (www-chriswilliamsart-com) */
   --www-chriswilliam-bg: #f4f5f5; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (www-chriswilliamsart-com) */
-  --www-chriswilliam-ink: #282828; /* Primary Typography Ink (computed-derived) (www-chriswilliamsart-com) */
+  --www-chriswilliam-ink: #000000; /* Primary Typography Ink (computed-derived) (www-chriswilliamsart-com) */
   --www-chriswilliam-surface: #b08a5c; /* Surface Substrate (computed-derived) (www-chriswilliamsart-com) */
-  --www-chriswilliam-accent: #b08a5c; /* Interactive Accent (computed-derived) (www-chriswilliamsart-com) */
-  --www-chriswilliam-muted: #aaaaaa; /* Secondary Ink (computed-derived) (www-chriswilliamsart-com) */
+  --www-chriswilliam-accent: #282828; /* Interactive Accent (computed-derived) (www-chriswilliamsart-com) */
+  --www-chriswilliam-muted: #282828; /* Secondary Ink (computed-derived) (www-chriswilliamsart-com) */
   --www-chriswilliam-border: #dbdcdc; /* Structural Border (computed-derived) (www-chriswilliamsart-com) */
   --www-chriswilliam-container: 1440px; /* Container Bound (computed-derived) (www-chriswilliamsart-com) */
   --www-chriswilliam-gap: 16px; /* Grid Gutter (computed-derived) (www-chriswilliamsart-com) */
@@ -237,11 +240,12 @@ Declare and consume these exact custom properties extracted from `www-chriswilli
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f5f5` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#282828` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#b08a5c` — grounded in `.room__art--oak { background: #b08a5c }`
-- **Interactive Accent / Highlight**: `#b08a5c` — grounded in `.room__art--oak { background: #b08a5c }`
-- **Secondary / Muted Copy**: `#aaaaaa` — grounded in `var(--color-muted)` in `:root`
-- **Structural Hairline Border**: `#dbdcdc` — grounded in `.list-panel__row { border-bottom: #dbdcdc }`
+- **Interactive Accent / Highlight**: `#282828` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#282828` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#dbdcdc` — grounded in `.about-intro__facts { border-top: #dbdcdc }`
+- **Variable Token (`--color-muted`)**: `#aaaaaa` — grounded in `var(--color-muted)` in `:root`
 - **Variable Token (`--color-placeholder`)**: `#d9d9d9` — grounded in `var(--color-placeholder)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -266,20 +270,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-chriswilliamsart-com` (`Chris Williams Art Gallery · Contemporary painting in London`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-chriswilliamsart-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x76px`) hosting `Chris Williams Art Gallery · Contemp` navigation (`about a b o u t`), DOM attributes (`data-nav-field`, `data-reveal-text="gallery area"`, `data-reveal-split="1"`, `data-char="g"`), and stylesheet rule `body { overscroll-behavior:none;height:100%;overflow-x:hidden }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `www-chriswilliamsart-com`)` (`www-chriswilliamsart-com`) adapts across `@media (width<=720px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `about a b o u t`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x76px`) hosting `Chris Williams Art Gallery · Contemp` navigation (`about a b o u t`), DOM attributes (`data-nav-field`, `data-reveal-text="gallery area"`, `data-reveal-split="1"`, `data-nav="about"`), and stylesheet rule `button { font:inherit;color:inherit;cursor:pointer;background:0 0;border:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — www-chriswilliamsart-com)** (`www-chriswilliamsart-com`) adapts across `@media (width<=720px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `about a b o u t`.
 2. **Hero Stage & Focal Lead (<section.about-intro> — `Chris Williams Art Gallery shows c`)**:
-   - DOM & Selectors: Landmark `<section class="about-intro">` presenting display lead `Chris Williams Art Gallery shows contemporary pai...` and copy excerpt *"Jack Wolfstein Jack Wolfstein"* over `#f4f5f5` canvas and `#282828` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#f4f5f5` background with `#282828` headline `Chris Williams Art Gallery shows contemporary pai...`.
+   - DOM & Selectors: Landmark `<section class="about-intro">` presenting display lead `Chris Williams Art Gallery shows contemporary pai...` and copy excerpt *"Jack Wolfstein Jack Wolfstein"* over `#f4f5f5` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#f4f5f5` background with `#000000` headline `Chris Williams Art Gallery shows contemporary pai...`.
 3. **Primary Showcase & Content Grid (<section.about-outro> — `Jack Wolfstein`)**:
-   - DOM & Selectors: Landmark `<section class="about-outro">` rendering section `Jack Wolfstein` with copy *"Jack Wolfstein J a c k W o l f s t e i n"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `wolfstein-01-CIJigwF-.webp`), and grid rule `button { font:inherit;color:inherit;cursor:pointer;background:0 0;border:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.about-outro> — `Jack Wolfstein`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="about-outro">` rendering section `Jack Wolfstein` with copy *"Jack Wolfstein J a c k W o l f s t e i n"*, asset references (`wolfstein-01-CIJigwF-.webp`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.site-nav { letter-spacing:-.01em;align-items:center;gap:16px;font-size:13px;font-we... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.about-outro> — Jack Wolfstein)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.about-outro:nth(2)> — `The ground floor`)**:
-   - DOM & Selectors: Landmark `<section class="about-outro">` framing `The ground floor` and `Mira Lindqvist` (*"British, b. 1968 Seascape"*) with `#b08a5c` surface cards, `#b08a5c` accents, and `.site-nav { letter-spacing:-.01em;align-items:center;gap:16px;font-size:13px;font-we... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.about-outro:nth(2)> — `The ground floor`)` uses `50%`, `999px`, `10px` radii, `#b08a5c` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="about-outro">` framing `The ground floor` and `Mira Lindqvist` (*"British, b. 1968 Seascape"*) with `#b08a5c` surface cards, `#282828` accents, and `.site-nav__link:hover { opacity:.6 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.about-outro:nth(2)> — The ground floor)** uses `50%`, `999px`, `10px` radii, `#282828` highlights, and assets (wolfstein-01-CIJigwF-.webp, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.chriswilliamsart.com/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Chris Williams Art Gallery · Con` footer links (`about a b o u t`), copy *"Jack Wolfstein paints the North Sea coast, usually in bad we"*, and `#dbdcdc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://www.chriswilliamsart.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `20px` lateral canvas padding with `16px` grid gap and attributes (data-nav-field, data-reveal-text="gallery area", data-reveal-split="1").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://www.chriswilliamsart.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `20px` lateral canvas padding with `16px` grid gap and attributes (data-nav-field, data-reveal-text="gallery area", data-reveal-split="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Jack Wolfstein Jack Wolfstein"*
@@ -290,22 +294,23 @@ Scaffold `www-chriswilliamsart-com` (`Chris Williams Art Gallery · Contemporary
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`www-chriswilliamsart-com`)**:
-- `body { overscroll-behavior:none;height:100%;overflow-x:hidden }`
 - `button { font:inherit;color:inherit;cursor:pointer;background:0 0;border:none }`
 - `.site-nav { letter-spacing:-.01em;align-items:center;gap:16px;font-size:13px;font-we... }`
-- `.site-nav__link { transition:opacity .2s;position:relative }`
 - `.site-nav__link:hover { opacity:.6 }`
+- `.site-logo:hover { opacity:.6 }`
+- `.site-logo:hover .site-logo__mark { transform:scale(1.06) }`
 - **Per-Selector Transition Rules**:
 - **Selector `.site-nav__link`**: `transition: opacity .2s` extracted from `www-chriswilliamsart-com` stylesheet.
 - **Selector `.site-logo`**: `transition: opacity .2s` extracted from `www-chriswilliamsart-com` stylesheet.
 - **Selector `.site-logo__mark`**: `transition: transform .45s cubic-bezier(.34,1.56,.64,1)` extracted from `www-chriswilliamsart-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.about-outro>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/work/wolfstein/before-the-squall` (detail, direct), `/about` (about, direct), `/work/wolfstein/heavy-weather` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-chriswilliamsart-com`)**: Orchestrate `<section.about-intro>` (`Chris Williams Art Gallery shows...`, `66.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-chriswilliamsart-com`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-chriswilliamsart-com`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
+- **Hover Micro-Interaction (`www-chriswilliamsart-com` · `primary_cta`)**: Animate `transform` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-chriswilliamsart-com`)**: Scaffold internal routes `/work/wolfstein/before-the-squall` (detail, direct), `/about` (about, direct), `/work/wolfstein/heavy-weather` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-chriswilliamsart-com`.

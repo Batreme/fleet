@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: runtimewire-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `runtimewire-com` (**RuntimeWire: Breaking tech news. Before everyone else.**)
 - **Production URL**: [https://runtimewire.com](https://runtimewire.com)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#cb3610` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#1a73e8` accent)
 - **Summary**: Breaking tech news. Before everyone else. Independent investigations, original reporting and a continuous news feed covering startups and...
 - **Total Clean CSS Variables Extracted**: `209` (curated live-grounded set below)
 
@@ -27,7 +27,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 44.64px`, `line-height: 46.4256px`, `font-weight: 600`, `letter-spacing: -0.53568px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`letter-spacing: -.028em`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 45.792px`, `font-weight: 600`, `letter-spacing: -0.5184px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`letter-spacing: .09em`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `p` (`line-height: var(--leading-relaxed)`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 15.6px`, `font-weight: 600`, `letter-spacing: 0.12px`); CSS variables `--app-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace`, `--font-mono: var(--app-font-mono)`, `--text-xs: .75rem`; rule `small` (`font-size: 12px`, `line-height: 1.45`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 15.6px`, `font-weight: 600`, `letter-spacing: 0.12px`); CSS variables `--app-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace`, `--font-mono: var(--app-font-mono)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -37,9 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#f9fafb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#171a26` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffa500` | `.bg-orange-500 { background-color: orange }` (`#ffa500`) |
-| **Interactive Accent / Highlight** | `#cb3610` | `.a11y-signup .bg-primary { background-color: #cb3610 }` |
-| **Secondary / Muted Copy** | `#8a93a6` | `.rw-nojs-footer { color: #8a93a6 }` |
-| **Structural Hairline Border** | `#7fe0a8` | `50 { border-color: #7fe0a8 }` |
+| **Interactive Accent / Highlight** | `#1a73e8` | `.P1ekSe-ZMv3u>div:first-child { background-color: #1a73e8 }` |
+| **Secondary / Muted Copy** | `#000000` | `.text-black { color: black }` (`#000000`) |
+| **Structural Hairline Border** | `#ffa500` | `.border-orange-500 { border-color: #ffa500 }` |
 
 ---
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.public-site-header> — `runtimewire-com`)**:
-   - Landmark `<header class="public-site-header backdrop-blur-md">` (`1440x114px`) hosting `RuntimeWire: Breaking tech news. Bef` navigation (`Investigations · Stories · AI · Startups · Venture`), DOM attributes (`data-testid="skip-to-content"`, `data-anim="static"`, `data-testid="header-search-button"`, `data-testid="theme-switch"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="public-site-header backdrop-blur-md">` (`1440x114px`) hosting `RuntimeWire: Breaking tech news. Bef` navigation (`Investigations · Stories · AI · Startups · Venture`), DOM attributes (`data-anim="static"`, `data-testid="header-search-button"`, `data-testid="theme-switch"`, `data-state="unchecked"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.border-border> — `Nvidia's board reinstated Jensen H`)**:
    - Landmark `<section class="border-border relative">` presenting display lead `Nvidia's board reinstated Jensen Huang on Sunday,...` and copy excerpt *"An SEC filing dates the board's action to November 22nd, a day be"* over `#f9fafb` canvas and `#171a26` ink.
 3. **Primary Showcase & Content Grid (<article.gap-4> — `OX Security finds prompt injection`)**:
-   - Landmark `<article class="gap-4 flex">` rendering section `OX Security finds prompt injection or tool poison...` with copy *"The Daily Briefing"*, asset references (`investigations.xml`, `stories.xml`, `featured`, `favicon.ico`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<article class="gap-4 flex">` rendering section `OX Security finds prompt injection or tool poison...` with copy *"The Daily Briefing"*, asset references (`investigations.xml`, `stories.xml`, `featured`, `rw-icon-192.png`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<article.border-border> — `Editor’s picks`)**:
-   - Landmark `<article class="gap-4 border-border">` framing `Editor’s picks` and `INVESTIGATIONS` (*"Published 41 minutes ago"*) with `#ffa500` surface cards, `#cb3610` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<article class="gap-4 border-border">` framing `Editor’s picks` and `INVESTIGATIONS` (*"Published 41 minutes ago"*) with `#ffa500` surface cards, `#1a73e8` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.border-border> — `https://runtimewire.com`)**:
-   - Landmark `<footer class="border-border mt-20">` anchoring `RuntimeWire: Breaking tech news.` footer links (`Investigations · Stories · AI · Startups · Venture`), copy *"OX Security, co-founded by Neatsun Ziv, analyzed 542,207 com"*, and `#7fe0a8` structural dividers.
+   - Landmark `<footer class="border-border mt-20">` anchoring `RuntimeWire: Breaking tech news.` footer links (`Investigations · Stories · AI · Startups · Venture`), copy *"OX Security, co-founded by Neatsun Ziv, analyzed 542,207 com"*, and `#ffa500` structural dividers.

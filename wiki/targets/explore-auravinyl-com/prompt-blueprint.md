@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: explore-auravinyl-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "explore-auravinyl-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Aura Vinyl Color Explorer** (`https://explore.auravinyl.com`). Explore over 500 colors across matte, satin, and gloss finishes from Aura Premium Vinyl. Find vinyl wrap ideas and inspiration.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#e3fc02`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161616` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e3fc02` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`Arctic Fire`) with `Helvetica Neue` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `16px`) with `cubic-bezier(.215,.61,.355,1)` easing and Barba.js Page Transition Router, HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `16px`) with `cubic-bezier(.215,.61,.355,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` viewport stage).
 - **Canvas Lateral Padding & Spacing**: `16px` lateral canvas padding with `10px` grid gap.
-- **Border Radius Scale**: `6px`, `var(--radius-pill)`, `50%`, `2px`.
+- **Border Radius Scale**: `6px`, `999px`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`).
@@ -63,14 +63,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0a0a0a` | `var(--bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#e3fc02` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#808080` | `var(--text-3)` in `:root` |
+| **Secondary / Muted Copy** | `#a3a3a3` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#262626` | `var(--line)` in `:root` |
 | **Variable Token (`--bg-sunken`)** | `#050505` | `var(--bg-sunken)` in `:root` |
 | **Variable Token (`--raised`)** | `#1e1e1e` | `var(--raised)` in `:root` |
 | **Variable Token (`--line-steel`)** | `#404040` | `var(--line-steel)` in `:root` |
 | **Variable Token (`--line-strong`)** | `#6b6b6b` | `var(--line-strong)` in `:root` |
 | **Variable Token (`--text`)** | `#f5f5f5` | `var(--text)` in `:root` |
-| **Variable Token (`--text-2`)** | `#a3a3a3` | `var(--text-2)` in `:root` |
+| **Variable Token (`--text-3`)** | `#808080` | `var(--text-3)` in `:root` |
 | **Variable Token (`--signal-hover`)** | `#efff5c` | `var(--signal-hover)` in `:root` |
 | **Variable Token (`--danger`)** | `#ff5a4f` | `var(--danger)` in `:root` |
 
@@ -117,11 +117,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.FormDialog`**: `transition: opacity var(--dur-fast) var(--ease-standard),visibility 0s lin...` extracted from `explore-auravinyl-com` stylesheet.
-- **Selector `.FormDialog.on`**: `transition: opacity var(--dur-fast) var(--ease-standard),visibility 0s` extracted from `explore-auravinyl-com` stylesheet.
 - **Selector `.FormDialog .panel`**: `transition: transform var(--dur-fast) var(--ease-standard)` extracted from `explore-auravinyl-com` stylesheet.
+- **Selector `.TextField .in`**: `transition: border-color var(--dur-fast) var(--ease-standard)` extracted from `explore-auravinyl-com` stylesheet.
+- **Selector `.Explorer .shell`**: `transition: grid-template-columns 450ms var(--ease-out)` extracted from `explore-auravinyl-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.head>` and `<section.card>`.
-- **Runtime Interaction Engine**: Integrates Barba.js Page Transition Router, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -180,9 +180,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161616` / `#
 2. **Hero Stage & Focal Lead (<section.mbar> — `Arctic Fire`)**:
    - Landmark `<section class="mbar">` presenting display lead `Arctic Fire` and copy excerpt *"No colors match. Clear the hue or collection, or try another word"* over `#161616` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.card> — `No colors match. Clear the hue or `)**:
-   - Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`favicon.svg`, `180.png`, `152.png`, `167.png`), and grid rule `.FormDialog { padding:10px }`.
+   - Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`180.png`, `152.png`, `167.png`, `manifest.json`), and grid rule `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
 4. **Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)**:
-   - Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
+   - Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog.on .panel { transform:none }`.
 5. **Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)**:
    - Landmark `<footer class="shell">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,7 +204,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161616` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e3fc02` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`Arctic Fire`) with `Helvetica Neue` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `16px`) with `cubic-bezier(.215,.61,.355,1)` easing and Barba.js Page Transition Router, HTML5 `<canvas>` Interactive Viewport Surface.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `16px`) with `cubic-bezier(.215,.61,.355,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `explore-auravinyl-com` in your global stylesheet:
@@ -235,14 +235,14 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#0a0a0a` — grounded in `var(--bg)` in `:root`
 - **Interactive Accent / Highlight**: `#e3fc02` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#808080` — grounded in `var(--text-3)` in `:root`
+- **Secondary / Muted Copy**: `#a3a3a3` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#262626` — grounded in `var(--line)` in `:root`
 - **Variable Token (`--bg-sunken`)**: `#050505` — grounded in `var(--bg-sunken)` in `:root`
 - **Variable Token (`--raised`)**: `#1e1e1e` — grounded in `var(--raised)` in `:root`
 - **Variable Token (`--line-steel`)**: `#404040` — grounded in `var(--line-steel)` in `:root`
 - **Variable Token (`--line-strong`)**: `#6b6b6b` — grounded in `var(--line-strong)` in `:root`
 - **Variable Token (`--text`)**: `#f5f5f5` — grounded in `var(--text)` in `:root`
-- **Variable Token (`--text-2`)**: `#a3a3a3` — grounded in `var(--text-2)` in `:root`
+- **Variable Token (`--text-3`)**: `#808080` — grounded in `var(--text-3)` in `:root`
 - **Variable Token (`--signal-hover`)**: `#efff5c` — grounded in `var(--signal-hover)` in `:root`
 - **Variable Token (`--danger`)**: `#ff5a4f` — grounded in `var(--danger)` in `:root`
 
@@ -254,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `16px` horizontal padding
 - **Media Queries**: `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:901px)`, `@media (max-width:560px)`
-- **Corner Radii**: `6px`, `var(--radius-pill)`, `50%`, `2px`
+- **Corner Radii**: `6px`, `999px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Archivo`
@@ -269,19 +269,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `explore-auravinyl-com` (`Aura Vinyl Color Explorer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.head> — `explore-auravinyl-com`)**:
    - DOM & Selectors: Landmark `<header class="head">` (`1440px`) hosting `Aura Vinyl Color Explorer` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-target="explore-auravinyl-com"`), and stylesheet rule `.FormDialog.on { visibility:visible;opacity:1;pointer-events:auto;transition:opacity var(... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.head> — `explore-auravinyl-com`)` (`explore-auravinyl-com`) adapts across `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:901px)`, `@media (max-width:560px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.head> — explore-auravinyl-com)** (`explore-auravinyl-com`) adapts across `@media (max-width:900px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:901px)`, `@media (max-width:560px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.mbar> — `Arctic Fire`)**:
    - DOM & Selectors: Landmark `<section class="mbar">` presenting display lead `Arctic Fire` and copy excerpt *"No colors match. Clear the hue or collection, or try another word"* over `#161616` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#161616` background with `#ffffff` headline `Arctic Fire`.
 3. **Primary Showcase & Content Grid (<section.card> — `No colors match. Clear the hue or `)**:
-   - DOM & Selectors: Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`favicon.svg`, `180.png`, `152.png`, `167.png`), and grid rule `.FormDialog { padding:10px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.card> — `No colors match. Clear the hue or `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="card">` rendering section `No colors match. Clear the hue or collection, or` with copy *"Please enable javascript"*, asset references (`180.png`, `152.png`, `167.png`, `manifest.json`), and grid rule `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.card> — No colors match. Clear the hue or )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)**:
-   - DOM & Selectors: Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sec> — `Please enable javascript`)` uses `6px`, `var(--radius-pill)`, `50%`, `2px` radii, `#e3fc02` highlights, and assets (favicon.svg, 180.png, 152.png).
+   - DOM & Selectors: Landmark `<section class="sec">` framing `Please enable javascript` and `Show more / 741 left` (*"Show more / 741 left"*) with `#0a0a0a` surface cards, `#e3fc02` accents, and `.FormDialog.on .panel { transform:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sec> — Please enable javascript)** uses `6px`, `999px`, `50%` radii, `#e3fc02` highlights, and assets (180.png, 152.png, 167.png).
 5. **Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)**:
    - DOM & Selectors: Landmark `<footer class="shell">` anchoring `Aura Vinyl Color Explorer` footer links (`Overview · Index · Archive · About · Contact`), copy *"Ultra Gloss / Nebula"*, and `#262626` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.shell> — `https://explore.auravinyl.com`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `16px` lateral canvas padding with `10px` grid gap and attributes (explore-auravinyl-com).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.shell> — https://explore.auravinyl.com)** aligns to `1440px` (full-bleed `100%` viewport stage) with `16px` lateral canvas padding with `10px` grid gap and attributes (explore-auravinyl-com).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"No colors match. Clear the hue or collection, or try another word."*
@@ -293,19 +293,21 @@ Scaffold `explore-auravinyl-com` (`Aura Vinyl Color Explorer`) with these exact 
 - **Primary Easing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.645,.045,.355,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`explore-auravinyl-com`)**:
 - `.FormDialog.on { visibility:visible;opacity:1;pointer-events:auto;transition:opacity var(... }`
-- `.FormDialog { padding:10px }`
 - `.FormDialog .backdrop { position:absolute;inset:0;background:rgba(5,5,5,.8) }`
-- `.FormDialog .trap { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(5... }`
-- `.FormDialog .panel { max-width:none;padding:20px }`
+- `.FormDialog.on .panel { transform:none }`
+- `.FormDialog .x:hover { border-color:var(--line-strong);color:var(--text) }`
+- `.FormDialog .title { margin:0;padding-right:40px;color:var(--signal);font-size:18px;font-weig... }`
 - **Per-Selector Transition Rules**:
-- **Selector `.FormDialog`**: `transition: opacity var(--dur-fast) var(--ease-standard),visibility 0s lin...` extracted from `explore-auravinyl-com` stylesheet.
-- **Selector `.FormDialog.on`**: `transition: opacity var(--dur-fast) var(--ease-standard),visibility 0s` extracted from `explore-auravinyl-com` stylesheet.
 - **Selector `.FormDialog .panel`**: `transition: transform var(--dur-fast) var(--ease-standard)` extracted from `explore-auravinyl-com` stylesheet.
+- **Selector `.TextField .in`**: `transition: border-color var(--dur-fast) var(--ease-standard)` extracted from `explore-auravinyl-com` stylesheet.
+- **Selector `.Explorer .shell`**: `transition: grid-template-columns 450ms var(--ease-out)` extracted from `explore-auravinyl-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.head>` and `<section.card>`.
-- **Runtime Interaction Engine**: Integrates Barba.js Page Transition Router, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`explore-auravinyl-com`)**: Orchestrate `<section.mbar>` (`Arctic Fire`, `30.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`explore-auravinyl-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`explore-auravinyl-com`)**: Hero (0%).
+- **Hover & State Micro-Physics (`explore-auravinyl-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.mbar>` and `<section.card>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `explore-auravinyl-com`.

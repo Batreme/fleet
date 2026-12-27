@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: constellations-icilalune-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "constellations-icilalune-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 4
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#111111` ink, `#ec3013` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#000000` ink, `#ec3013` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: constellations-icilalune-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Constellation(s) — Immersive virtual 3D art exhibitions** (`https://constellations.icilalune.com/`). Immersive virtual galleries: step into the worlds of AG Z, David Bartus, Palash Bag, Jonas Togo, Laura Meinhardt, François Glineur, Adam...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#111111` ink, `#ec3013` accent)**.
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#000000` ink, `#ec3013` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8f8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111111` primary typography and `#ec3013` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8f8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ec3013` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Arimo` for display copy (`Artists`) with `Helvetica Neue`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px 32px`, padding `28px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×3312px` (`assets/desktop-journey.webp`, `4` keyframes up to `y=2063px` / doc `2963px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `28px` lateral canvas padding with `16px 32px` grid gap.
-- **Border Radius Scale**: `var(--radius-md)`, `50%`, `var(--radius-lg)`, `2px`.
+- **Border Radius Scale**: `50%`, `2px`, `3px`, `4px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px 32px`).
@@ -60,7 +60,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f8f8f8` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111111` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f2f2` | `var(--color-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#ec3013` | `var(--color-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#201e1d` | `var(--color-text)` in `:root` |
@@ -121,9 +121,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `::after`**: `transition: 0s !important` extracted from `constellations-icilalune-com` stylesheet.
-- **Selector `style]`**: `transition: unset` extracted from `constellations-icilalune-com` stylesheet.
-- **Selector `style]`**: `transition: unset` extracted from `constellations-icilalune-com` stylesheet.
+- **Selector `<header.sc-host>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `constellations-icilalune-com`.
+- **Selector `<section.sc-interp>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `constellations-icilalune-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.sc-interp>` and `<section.scp0>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -143,7 +142,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.sc-interp> (w=1440px)                         | │
 │ | H1: Artists                                                        | │
-│ | Substrate: #f8f8f8 | Ink: #111111 | Accent: #ec3013                | │
+│ | Substrate: #f8f8f8 | Ink: #000000 | Accent: #ec3013                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.scp0>) max-w: 1440px                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -178,13 +177,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.sc-host> — `constellations-icilalune-com`)**:
-   - Landmark `<header class="sc-host">` (`1440px`) hosting `Constellation(s) — Immersive virtual` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-dc-tpl="1"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-sc-name="Root"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+   - Landmark `<header class="sc-host">` (`1440px`) hosting `Constellation(s) — Immersive virtual` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sc-name="Root"`, `data-dc-tpl="4"`, `data-screen-label="Artists"`, `data-dc-tpl="5"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.sc-interp> — `Artists`)**:
-   - Landmark `<section class="sc-interp">` presenting display lead `Artists` and copy excerpt *"Immersive virtual galleries: step into the worlds of AG Z, David "* over `#f8f8f8` canvas and `#111111` ink.
+   - Landmark `<section class="sc-interp">` presenting display lead `Artists` and copy excerpt *"Immersive virtual galleries: step into the worlds of AG Z, David "* over `#f8f8f8` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.scp0> — `Immersive virtual galleries: step `)**:
-   - Landmark `<section class="scp0">` rendering section `Immersive virtual galleries: step into the world` with copy *"AG Z — Ten Thousand Li · Travel and street photography, China"*, asset references (`manifest.webmanifest`, `favicon.svg`, `favicon-32.png`, `favicon-16.png`), and grid rule `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`.
+   - Landmark `<section class="scp0">` rendering section `Immersive virtual galleries: step into the world` with copy *"AG Z — Ten Thousand Li · Travel and street photography, China"*, asset references (`manifest.webmanifest`, `arimo-latin.woff2`, `unpkg.com`, `styles.css`), and grid rule `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`.
 4. **Interactive Detail & Feature Matrix (<section.scp1> — `AG Z — Ten Thousand Li · Travel an`)**:
-   - Landmark `<section class="scp1">` framing `AG Z — Ten Thousand Li · Travel and street photo` and `David Bartus — From Above · Landscape and drone ` (*"David Bartus — From Above · Landscape and drone photography, Hung"*) with `#f3f2f2` surface cards, `#ec3013` accents, and `h4 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); }`.
+   - Landmark `<section class="scp1">` framing `AG Z — Ten Thousand Li · Travel and street photo` and `David Bartus — From Above · Landscape and drone ` (*"David Bartus — From Above · Landscape and drone photography, Hung"*) with `#f3f2f2` surface cards, `#ec3013` accents, and `.grayscale { filter:grayscale(1) contrast(1.08) }`.
 5. **Colophon & Global Directory Footer (<footer.scp2> — `https://constellations.icilalune.com/`)**:
    - Landmark `<footer class="scp2">` anchoring `Constellation(s) — Immersive vir` footer links (`Overview · Index · Archive · About · Contact`), copy *"Palash Bag — Still Water · Macro photography, India"*, and `#201e1d` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,11 +202,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `constellations-icilalune-com` (**Constellation(s) — Immersive virtual 3D art exhibitions** — `https://constellations.icilalune.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#111111` ink, `#ec3013` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f8f8f8` canvas, `#000000` ink, `#ec3013` accent).
 - **Identity & Domain Context**: Immersive virtual galleries: step into the worlds of AG Z, David Bartus, Palash Bag, Jonas Togo, Laura Meinhardt, François Glineur, Adam...
-- **Primary Substrate**: `#f8f8f8` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#111111`, **Accent / Highlight**: `#ec3013`.
+- **Primary Substrate**: `#f8f8f8` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ec3013`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8f8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111111` primary typography and `#ec3013` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8f8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ec3013` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Arimo` for display copy (`Artists`) with `Helvetica Neue`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px 32px`, padding `28px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
@@ -237,7 +236,7 @@ Declare and consume these exact custom properties extracted from `constellations
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f8f8f8` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#111111` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f2f2` — grounded in `var(--color-bg)` in `:root`
 - **Interactive Accent / Highlight**: `#ec3013` — grounded in `var(--color-accent)` in `:root`
 - **Secondary / Muted Copy**: `#201e1d` — grounded in `var(--color-text)` in `:root`
@@ -263,7 +262,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px 32px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `28px` horizontal padding
 - **Media Queries**: no `@media` queries in captured stylesheet (fluid viewport scaling)
-- **Corner Radii**: `var(--radius-md)`, `50%`, `var(--radius-lg)`, `2px`
+- **Corner Radii**: `50%`, `2px`, `3px`, `4px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Arimo`
@@ -277,20 +276,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `constellations-icilalune-com` (`Constellation(s) — Immersive virtual 3D art exhibitions`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.sc-host> — `constellations-icilalune-com`)**:
-   - DOM & Selectors: Landmark `<header class="sc-host">` (`1440px`) hosting `Constellation(s) — Immersive virtual` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-dc-tpl="1"`, `data-dc-tpl="2"`, `data-dc-tpl="3"`, `data-sc-name="Root"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.sc-host> — `constellations-icilalune-com`)` (`constellations-icilalune-com`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="sc-host">` (`1440px`) hosting `Constellation(s) — Immersive virtual` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sc-name="Root"`, `data-dc-tpl="4"`, `data-screen-label="Artists"`, `data-dc-tpl="5"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.sc-host> — constellations-icilalune-com)** (`constellations-icilalune-com`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.sc-interp> — `Artists`)**:
-   - DOM & Selectors: Landmark `<section class="sc-interp">` presenting display lead `Artists` and copy excerpt *"Immersive virtual galleries: step into the worlds of AG Z, David "* over `#f8f8f8` canvas and `#111111` ink.
-   - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×2616px` mobile) sets `#f8f8f8` background with `#111111` headline `Artists`.
+   - DOM & Selectors: Landmark `<section class="sc-interp">` presenting display lead `Artists` and copy excerpt *"Immersive virtual galleries: step into the worlds of AG Z, David "* over `#f8f8f8` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×2616px` mobile) sets `#f8f8f8` background with `#000000` headline `Artists`.
 3. **Primary Showcase & Content Grid (<section.scp0> — `Immersive virtual galleries: step `)**:
-   - DOM & Selectors: Landmark `<section class="scp0">` rendering section `Immersive virtual galleries: step into the world` with copy *"AG Z — Ten Thousand Li · Travel and street photography, China"*, asset references (`manifest.webmanifest`, `favicon.svg`, `favicon-32.png`, `favicon-16.png`), and grid rule `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scp0> — `Immersive virtual galleries: step `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `28px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="scp0">` rendering section `Immersive virtual galleries: step into the world` with copy *"AG Z — Ten Thousand Li · Travel and street photography, China"*, asset references (`manifest.webmanifest`, `arimo-latin.woff2`, `unpkg.com`, `styles.css`), and grid rule `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scp0> — Immersive virtual galleries: step )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `28px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.scp1> — `AG Z — Ten Thousand Li · Travel an`)**:
-   - DOM & Selectors: Landmark `<section class="scp1">` framing `AG Z — Ten Thousand Li · Travel and street photo` and `David Bartus — From Above · Landscape and drone ` (*"David Bartus — From Above · Landscape and drone photography, Hung"*) with `#f3f2f2` surface cards, `#ec3013` accents, and `h4 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.scp1> — `AG Z — Ten Thousand Li · Travel an`)` uses `var(--radius-md)`, `50%`, `var(--radius-lg)`, `2px` radii, `#ec3013` highlights, and assets (manifest.webmanifest, favicon.svg, favicon-32.png).
+   - DOM & Selectors: Landmark `<section class="scp1">` framing `AG Z — Ten Thousand Li · Travel and street photo` and `David Bartus — From Above · Landscape and drone ` (*"David Bartus — From Above · Landscape and drone photography, Hung"*) with `#f3f2f2` surface cards, `#ec3013` accents, and `.grayscale { filter:grayscale(1) contrast(1.08) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.scp1> — AG Z — Ten Thousand Li · Travel an)** uses `50%`, `2px`, `3px`, `4px` radii, `#ec3013` highlights, and assets (manifest.webmanifest, arimo-latin.woff2, unpkg.com).
 5. **Colophon & Global Directory Footer (<footer.scp2> — `https://constellations.icilalune.com/`)**:
    - DOM & Selectors: Landmark `<footer class="scp2">` anchoring `Constellation(s) — Immersive vir` footer links (`Overview · Index · Archive · About · Contact`), copy *"Palash Bag — Still Water · Macro photography, India"*, and `#201e1d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.scp2> — `https://constellations.icilalune.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `28px` lateral canvas padding with `16px 32px` grid gap and attributes (data-dc-tpl="1", data-dc-tpl="2", data-dc-tpl="3").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.scp2> — https://constellations.icilalune.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `28px` lateral canvas padding with `16px 32px` grid gap and attributes (data-sc-name="Root", data-dc-tpl="4", data-screen-label="Artists").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Immersive virtual galleries: step into the worlds of AG Z, David Bartus, Palash Ba..."*
@@ -303,18 +302,19 @@ Scaffold `constellations-icilalune-com` (`Constellation(s) — Immersive virtual
 - **Extracted Stylesheet Rules (`constellations-icilalune-com`)**:
 - `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`
 - `body { background: var(--color-bg); color: var(--color-text); font-family: var(... }`
-- `h4 { font-family: var(--font-heading); font-weight: var(--font-heading-weight); }`
 - `.grayscale { filter:grayscale(1) contrast(1.08) }`
-- `after { box-sizing: border-box; }`
+- `h1 { font-size: 42px; }`
+- `h3 { font-size: 25px; }`
 - **Per-Selector Transition Rules**:
-- **Selector `::after`**: `transition: 0s !important` extracted from `constellations-icilalune-com` stylesheet.
-- **Selector `style]`**: `transition: unset` extracted from `constellations-icilalune-com` stylesheet.
-- **Selector `style]`**: `transition: unset` extracted from `constellations-icilalune-com` stylesheet.
+- **Selector `<header.sc-host>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `constellations-icilalune-com`.
+- **Selector `<section.sc-interp>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `constellations-icilalune-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.sc-interp>` and `<section.scp0>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `2963px` across 4 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Artists (0%) -> Constellation(s) (41%) -> Constellation(s) (82%) -> Exhibit on Constellation(s) (100%).
+- **Dynamic Hero Entry Choreography (`constellations-icilalune-com`)**: Orchestrate `<section.sc-interp>` (`Artists`, `100.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`constellations-icilalune-com`)**: Implement `native` progression up to `2963px` across `4` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`constellations-icilalune-com`)**: Artists (0%) -> Constellation(s) (41%) -> Constellation(s) (82%) -> Exhibit on Constellation(s) (100%).
+- **Hover & State Micro-Physics (`constellations-icilalune-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.sc-interp>` and `<section.scp0>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `constellations-icilalune-com`.

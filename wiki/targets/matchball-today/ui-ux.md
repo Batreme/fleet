@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: matchball-today"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 123.84px`, `line-height: 111.456px`, `font-weight: 400`, `letter-spacing: 1.2384px`)
 - **Section Heading (`H2`)**: rule `h2` (`font-size: 17px`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `,body` (`font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `body` (`font-weight: 400`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `).meta` (`font-size: 14px`, `font-weight: 500`)
 
 ---
 
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#121212` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#1f8a4c` | `.fin-dia-casillas i.bien { background: #1f8a4c }` |
+| **Elevated Surface / Card Substrate** | `#f3f3f3` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#5c5c57` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#5c5c57` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#f0f0f0` | `.vitrina-ficha { border: #f0f0f0 }` |
+| **Structural Hairline Border** | `#f0f0f0` | `.vitrina-vacia-tarjeta { border: #f0f0f0 }` |
 | **Variable Token (`--boton-gris`)** | `#efefea` | `var(--boton-gris)` in `:root` |
 | **Variable Token (`--boton-gris-encima`)** | `#e4e4de` | `var(--boton-gris-encima)` in `:root` |
 | **Variable Token (`--linea`)** | `#e2e2dc` | `var(--linea)` in `:root` |
@@ -75,12 +75,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.navegacion> — `matchball-today`)**:
-   - Landmark `<nav class="navegacion portada-iconos">` (`176x44px`) hosting `Matchball · Football quiz: name the ` navigation (`Shop`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<nav class="navegacion portada-iconos">` (`176x44px`) hosting `Matchball · Football quiz: name the ` navigation (`Shop`), DOM attributes (`data-target="matchball-today"`), and stylesheet rule `body { min-height:100svh }`.
 2. **Hero Stage & Focal Lead (<main.portada> — `MATCHBALL`)**:
    - Landmark `<main class="portada">` presenting display lead `MATCHBALL` and copy excerpt *"Historic footballs fly past. Name the ball or its tournament and "* over `#ffffff` canvas and `#121212` ink.
 3. **Primary Showcase & Content Grid (<main.portada:nth(2)> — `Matchball`)**:
-   - Landmark `<main class="portada">` rendering section `Matchball` with copy *"3 balls a day · no sign-up"*, asset references (`2yf12zxc_gxyv.css`, `2ud8dty-w4gn-.css`, `2x5jyq1p60s2x.css`, `17ygr9mac-are.css`), and grid rule `body { min-height:100svh }`.
+   - Landmark `<main class="portada">` rendering section `Matchball` with copy *"3 balls a day · no sign-up"*, asset references (`2yf12zxc_gxyv.css`, `2ud8dty-w4gn-.css`, `2x5jyq1p60s2x.css`, `17ygr9mac-are.css`), and grid rule `.cabecera nav { align-items:center;display:flex }`.
 4. **Interactive Detail & Feature Matrix (<main.portada:nth(3)> — `3 balls a day · no sign-up`)**:
-   - Landmark `<main class="portada">` framing `3 balls a day · no sign-up` and `matchball-today Archive & Directory` (*"Matchball"*) with `#1f8a4c` surface cards, `#5c5c57` accents, and `input { font:inherit;color:inherit }`.
-5. **Colophon & Global Directory Footer (<footer.nav> — `https://matchball.today/`)**:
-   - Landmark `<footer class="nav">` anchoring `Matchball · Football quiz: name ` footer links (`Shop`), copy *"3 balls a day · no sign-up"*, and `#f0f0f0` structural dividers.
+   - Landmark `<main class="portada">` framing `3 balls a day · no sign-up` and `matchball-today Archive & Directory` (*"Matchball"*) with `#f3f3f3` surface cards, `#5c5c57` accents, and `.portada-iconos { top:max(8px, env(safe-area-inset-top));pointer-events:auto;display:flex;... }`.
+5. **Colophon & Global Directory Footer (<footer.boton-icono> — `https://matchball.today/`)**:
+   - Landmark `<footer class="boton-icono">` anchoring `Matchball · Football quiz: name ` footer links (`Shop`), copy *"3 balls a day · no sign-up"*, and `#f0f0f0` structural dividers.

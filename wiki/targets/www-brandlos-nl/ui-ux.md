@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-brandlos-nl"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `www-brandlos-nl` (**Brandlos · Het creatieve bureau van Limburg**)
 - **Production URL**: [https://www.brandlos.nl](https://www.brandlos.nl)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#040404` ink, `#0082f3` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#000000` ink, `#0082f3` accent)
 - **Summary**: Creatief bureau in Limburg. Wij bouwen merken met lef en karakter: van strategie en identiteit tot campagnes die opvallen. Geen grijze mu...
 - **Total Clean CSS Variables Extracted**: `11` (curated live-grounded set below)
 
@@ -35,10 +35,10 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4f4f4` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#040404` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#040404` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 | **Variable Token (`--_global-vars---accent-1`)** | `#fbd050` | `var(--_global-vars---accent-1)` in `:root` |
 | **Variable Token (`--_global-vars---accent-2`)** | `#3a39ff` | `var(--_global-vars---accent-2)` in `:root` |
@@ -46,8 +46,6 @@ http_status: 200
 | **Variable Token (`--_global-vars---accent-3`)** | `#ade6ed` | `var(--_global-vars---accent-3)` in `:root` |
 | **Variable Token (`--_global-vars---accent-4`)** | `#e9a2e4` | `var(--_global-vars---accent-4)` in `:root` |
 | **Variable Token (`--_global-vars---grey`)** | `#b7b7b7` | `var(--_global-vars---grey)` in `:root` |
-| **Variable Token (`--swiper-theme-color`)** | `#007aff` | `var(--swiper-theme-color)` in stylesheet |
-| **Variable Token (`--swiper-preloader-color`)** | `#ffffff` | `var(--swiper-preloader-color)` in stylesheet |
 
 ---
 
@@ -65,22 +63,22 @@ http_status: 200
 | `--w-backdrop-animation` | `initial` | Motion / Easing Token |
 | `--underline-scale` | `1` | Design System Custom Token |
 | `--pt-color` | `#fbd050` | Brand / Palette Token |
-| `--swiper-theme-color` | `#007aff` | Brand / Palette Token |
-| `--swiper-preloader-color` | `#fff` | Brand / Palette Token |
-| `--swiper-navigation-size` | `44px` | Layout / Spatial Grid Token |
 | `--www-brandlos-nl-bg` | `#f4f4f4` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--www-brandlos-nl-ink` | `#040404` | Primary Typography Ink (computed-derived) |
+| `--www-brandlos-nl-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--www-brandlos-nl-surface` | `#ffdede` | Surface Substrate (computed-derived) |
+| `--www-brandlos-nl-accent` | `#0082f3` | Interactive Accent (computed-derived) |
+| `--www-brandlos-nl-muted` | `#040404` | Secondary Ink (computed-derived) |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.w-mod-js> — `www-brandlos-nl`)**:
-   - Landmark `<header class="w-mod-js">` (`1440px`) hosting `Brandlos · Het creatieve bureau van ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.brandlos.nl"`, `data-wf-page="6a60a2741f0d39e46e0880df"`, `data-wf-site="6a60a2731f0d39e46e0880dc"`, `data-nosnippet`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
+   - Landmark `<header class="w-mod-js">` (`1440px`) hosting `Brandlos · Het creatieve bureau van ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.brandlos.nl"`, `data-wf-page="6a60a2741f0d39e46e0880df"`, `data-wf-site="6a60a2731f0d39e46e0880dc"`, `data-wf--header-nav--variant="base"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `Omdat gewoon te gewoontjes is`)**:
-   - Landmark `<section class="home-hero">` presenting display lead `Omdat gewoon te gewoontjes is` and copy excerpt *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karak"* over `#f4f4f4` canvas and `#040404` ink.
+   - Landmark `<section class="home-hero">` presenting display lead `Omdat gewoon te gewoontjes is` and copy excerpt *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karak"* over `#f4f4f4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home-showreel> — `Grijze muizen zijn er al genoeg. W`)**:
-   - Landmark `<section class="home-showreel">` rendering section `Grijze muizen zijn er al genoeg. Wij bouwen merk` with copy *"L a a t m a a r e e n s z i e n d a n !"*, asset references (`cdn.prod.website-files.com`, `brandlos-nl.webflow.shared.973e1c...`, `widgetIcon.min.js`, `state.js`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="home-showreel">` rendering section `Grijze muizen zijn er al genoeg. Wij bouwen merk` with copy *"L a a t m a a r e e n s z i e n d a n !"*, asset references (`cdn.prod.website-files.com`, `brandlos-nl.webflow.shared.973e1c...`, `6aa54193c5ff40486968e93d_Group%20...`, `6aa5419e39b0c59548577356_Group%20...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.home-about> — `L a a t m a a r e e n s z i e n d `)**:
-   - Landmark `<section class="home-about">` framing `L a a t m a a r e e n s z i e n d a n !` and `Wij zijn Brandlos®. Een creatief bureau in Limbu` (*"Wij zijn Brandlos®. Een creatief bureau in Limburg. We gaan altij"*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
-5. **Colophon & Global Directory Footer (<footer.CybotCookiebotScrollAreaSide> — `https://www.brandlos.nl`)**:
-   - Landmark `<footer class="CybotCookiebotScrollAreaSide">` anchoring `Brandlos · Het creatieve bureau ` footer links (`Overview · Index · Archive · About · Contact`), copy *"T e l l m e m o o o o o o r e"*, and `#e2e2e2` structural dividers.
+   - Landmark `<section class="home-about">` framing `L a a t m a a r e e n s z i e n d a n !` and `Wij zijn Brandlos®. Een creatief bureau in Limbu` (*"Wij zijn Brandlos®. Een creatief bureau in Limburg. We gaan altij"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+5. **Colophon & Global Directory Footer (<footer.header-outer> — `https://www.brandlos.nl`)**:
+   - Landmark `<footer class="header-outer">` anchoring `Brandlos · Het creatieve bureau ` footer links (`Overview · Index · Archive · About · Contact`), copy *"T e l l m e m o o o o o o r e"*, and `#e2e2e2` structural dividers.

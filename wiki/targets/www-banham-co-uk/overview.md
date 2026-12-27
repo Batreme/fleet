@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-banham-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.banham.co.uk/"
 final_url: "https://www.banham.co.uk/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-undplus-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-undplus-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ca9df1` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#0091f2` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-undplus-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **UNDPLUS — Brand Architecture & Spatial Design Studio** (`https://www.undplus.com`). Studio for brand architecture, spatial design and live experiences. We build trade fair booths, brand spaces and installations from Berli...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ca9df1` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#0091f2` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ca9df1` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0091f2` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Poppins Bold` for display copy (`UNDPLUS Studio for brand experiences`) with `Magiel Black`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1501px` container bounds (`gap: 10px`, padding `30px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1501px` container bounds (`gap: 10px`, padding `30px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9220px` / doc `10120px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1501px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `30px` lateral canvas padding with `10px` grid gap.
-- **Border Radius Scale**: `0px`, `43px`.
+- **Border Radius Scale**: `0px` (sharp unrounded corners).
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1501px`, `gap: 10px`).
@@ -62,9 +62,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffd650` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ca9df1` | `r-styles-preset-5qir1a.rich-tex... { color: #ca9df1 }` |
-| **Secondary / Muted Copy** | `#0099ff` | `.framer-AYmJg .framer-1dooqsd { color: #0099ff }` |
-| **Structural Hairline Border** | `#0099ff` | hairline divider derived from `.framer-AYmJg .framer-1dooqsd { color: #0099ff }` |
+| **Interactive Accent / Highlight** | `#0091f2` | WCAG 3.0:1+ calibrated accent derived from `.framer-AYmJg .framer-1dooqsd { color: #0099ff }` |
+| **Secondary / Muted Copy** | `#007acc` | contrast-calibrated muted step derived from `.framer-AYmJg .framer-1dooqsd { color: #0099ff }` |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
+| **Variable Token (`--token-832a9c22-d657-4637-89aa-cbcc712eb257`)** | `#ca9df1` | `var(--token-832a9c22-d657-4637-89aa-cbcc712eb257)` in `:root` |
 | **Variable Token (`--token-fb37ef9f-b04f-4314-9731-cff242a9823b`)** | `#93d4f2` | `var(--token-fb37ef9f-b04f-4314-9731-cff242a9823b)` in `:root` |
 | **Variable Token (`--token-86e11354-2bd9-45a6-a3ed-8f01f856a058`)** | `#0daa75` | `var(--token-86e11354-2bd9-45a6-a3ed-8f01f856a058)` in `:root` |
 | **Variable Token (`--token-d07c03e8-e9f2-468d-8b3a-4c5f89f3e77a`)** | `#f3c6b1` | `var(--token-d07c03e8-e9f2-468d-8b3a-4c5f89f3e77a)` in `:root` |
@@ -113,14 +114,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `style]`**: `transition: color 0.2s ease` extracted from `www-undplus-com` stylesheet.
-- **Selector `style]`**: `transition: transform 0.35s ease` extracted from `www-undplus-com` stylesheet.
-- **Selector `style]`**: `transition: transform 0.2s ease` extracted from `www-undplus-com` stylesheet.
+- **Selector `<header.framer-dYpKI>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-undplus-com`.
+- **Selector `<section.framer-ap504g>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-undplus-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10120px`, deepest scrollY reached `9220px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Framer Motion`.
 
 ---
 
@@ -135,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.framer-ap504g> (w=1440px)                     | │
 │ | H1: UNDPLUS Studio for brand experiences in real life              | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ca9df1                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0091f2                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.framer-AYmJg>) max-w: 1501px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.framer-dYpKI> — `www-undplus-com`)**:
-   - Landmark `<header class="framer-dYpKI">` (`1440px`) hosting `UNDPLUS — Brand Architecture & Spati` navigation (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
+   - Landmark `<header class="framer-dYpKI">` (`1440px`) hosting `UNDPLUS — Brand Architecture & Spati` navigation (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-18T13:31:57.497Z"`, `data-framer-page-optimized-at="2026-11-20T08:18:56.635Z"`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
 2. **Hero Stage & Focal Lead (<section.framer-ap504g> — `UNDPLUS Studio for brand experienc`)**:
    - Landmark `<section class="framer-ap504g">` presenting display lead `UNDPLUS Studio for brand experiences in real life` and copy excerpt *"or just the degree you need."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.framer-AYmJg> — `or just the degree you need.`)**:
-   - Landmark `<section class="framer-AYmJg">` rendering section `or just the degree you need.` with copy *"brand experiences in real life b r a n d e x p e r i e n c e s i "*, asset references (`cXo2Pf7EWgS5at03i8N3qhgZg.svg`, `S6PCFl3VKfoljDTPsWBO3MD8eps.svg`, `script`, `U2mu30OyPRwHZ1Hq7pp8ryGs.mp4`), and grid rule `.hidden-pfdayg { display:none!important }`.
+   - Landmark `<section class="framer-AYmJg">` rendering section `or just the degree you need.` with copy *"brand experiences in real life b r a n d e x p e r i e n c e s i "*, asset references (`cXo2Pf7EWgS5at03i8N3qhgZg.svg`, `S6PCFl3VKfoljDTPsWBO3MD8eps.svg`, `U2mu30OyPRwHZ1Hq7pp8ryGs.mp4`, `z7Jwt3G0Dvq1ZmbzA5L9d07JNY.webp`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-3gfgd> — `brand experiences in real life b r`)**:
-   - Landmark `<section class="framer-3gfgd">` framing `brand experiences in real life b r a n d e x p e` and `brand experiences in real life` (*"brand experiences in real life"*) with `#ffd650` surface cards, `#ca9df1` accents, and `.hidden-9alzb1 { display:none!important }`.
+   - Landmark `<section class="framer-3gfgd">` framing `brand experiences in real life b r a n d e x p e` and `brand experiences in real life` (*"brand experiences in real life"*) with `#ffd650` surface cards, `#0091f2` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.framer-LFW7G> — `https://www.undplus.com`)**:
-   - Landmark `<footer class="framer-LFW7G">` anchoring `UNDPLUS — Brand Architecture & S` footer links (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), copy *"b r a n d e x p e r i e n c e s i n r e a l l i f e"*, and `#0099ff` structural dividers.
+   - Landmark `<footer class="framer-LFW7G">` anchoring `UNDPLUS — Brand Architecture & S` footer links (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), copy *"b r a n d e x p e r i e n c e s i n r e a l l i f e"*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `UNDPLUS Studio for brand experiences in real life` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `9%`): Active landmark `Section @ 9%` · sticky/fixed elements: `0`
@@ -199,13 +199,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-undplus-com` (**UNDPLUS — Brand Architecture & Spatial Design Studio** — `https://www.undplus.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ca9df1` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#0091f2` accent).
 - **Identity & Domain Context**: Studio for brand architecture, spatial design and live experiences. We build trade fair booths, brand spaces and installations from Berli...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ca9df1`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0091f2`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ca9df1` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0091f2` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Poppins Bold` for display copy (`UNDPLUS Studio for brand experiences`) with `Magiel Black`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1501px` container bounds (`gap: 10px`, padding `30px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1501px` container bounds (`gap: 10px`, padding `30px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-undplus-com` in your global stylesheet:
@@ -235,9 +235,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffd650` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ca9df1` — grounded in `r-styles-preset-5qir1a.rich-tex... { color: #ca9df1 }`
-- **Secondary / Muted Copy**: `#0099ff` — grounded in `.framer-AYmJg .framer-1dooqsd { color: #0099ff }`
-- **Structural Hairline Border**: `#0099ff` — grounded in hairline divider derived from `.framer-AYmJg .framer-1dooqsd { color: #0099ff }`
+- **Interactive Accent / Highlight**: `#0091f2` — grounded in WCAG 3.0:1+ calibrated accent derived from `.framer-AYmJg .framer-1dooqsd { color: #0099ff }`
+- **Secondary / Muted Copy**: `#007acc` — grounded in contrast-calibrated muted step derived from `.framer-AYmJg .framer-1dooqsd { color: #0099ff }`
+- **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
+- **Variable Token (`--token-832a9c22-d657-4637-89aa-cbcc712eb257`)**: `#ca9df1` — grounded in `var(--token-832a9c22-d657-4637-89aa-cbcc712eb257)` in `:root`
 - **Variable Token (`--token-fb37ef9f-b04f-4314-9731-cff242a9823b`)**: `#93d4f2` — grounded in `var(--token-fb37ef9f-b04f-4314-9731-cff242a9823b)` in `:root`
 - **Variable Token (`--token-86e11354-2bd9-45a6-a3ed-8f01f856a058`)**: `#0daa75` — grounded in `var(--token-86e11354-2bd9-45a6-a3ed-8f01f856a058)` in `:root`
 - **Variable Token (`--token-d07c03e8-e9f2-468d-8b3a-4c5f89f3e77a`)**: `#f3c6b1` — grounded in `var(--token-d07c03e8-e9f2-468d-8b3a-4c5f89f3e77a)` in `:root`
@@ -251,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1501px`, `gap: 10px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `30px` horizontal padding
 - **Media Queries**: `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809.98px)`
-- **Corner Radii**: `0px`, `43px`
+- **Corner Radii**: `0px` (sharp unrounded corners)
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Poppins Bold`
@@ -265,20 +266,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-undplus-com` (`UNDPLUS — Brand Architecture & Spatial Design Studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.framer-dYpKI> — `www-undplus-com`)**:
-   - DOM & Selectors: Landmark `<header class="framer-dYpKI">` (`1440px`) hosting `UNDPLUS — Brand Architecture & Spati` navigation (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.framer-dYpKI> — `www-undplus-com`)` (`www-undplus-com`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`.
+   - DOM & Selectors: Landmark `<header class="framer-dYpKI">` (`1440px`) hosting `UNDPLUS — Brand Architecture & Spati` navigation (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-18T13:31:57.497Z"`, `data-framer-page-optimized-at="2026-11-20T08:18:56.635Z"`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.framer-dYpKI> — www-undplus-com)** (`www-undplus-com`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:809.98px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`.
 2. **Hero Stage & Focal Lead (<section.framer-ap504g> — `UNDPLUS Studio for brand experienc`)**:
    - DOM & Selectors: Landmark `<section class="framer-ap504g">` presenting display lead `UNDPLUS Studio for brand experiences in real life` and copy excerpt *"or just the degree you need."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `UNDPLUS Studio for brand experiences in real life`.
 3. **Primary Showcase & Content Grid (<section.framer-AYmJg> — `or just the degree you need.`)**:
-   - DOM & Selectors: Landmark `<section class="framer-AYmJg">` rendering section `or just the degree you need.` with copy *"brand experiences in real life b r a n d e x p e r i e n c e s i "*, asset references (`cXo2Pf7EWgS5at03i8N3qhgZg.svg`, `S6PCFl3VKfoljDTPsWBO3MD8eps.svg`, `script`, `U2mu30OyPRwHZ1Hq7pp8ryGs.mp4`), and grid rule `.hidden-pfdayg { display:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.framer-AYmJg> — `or just the degree you need.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1501px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="framer-AYmJg">` rendering section `or just the degree you need.` with copy *"brand experiences in real life b r a n d e x p e r i e n c e s i "*, asset references (`cXo2Pf7EWgS5at03i8N3qhgZg.svg`, `S6PCFl3VKfoljDTPsWBO3MD8eps.svg`, `U2mu30OyPRwHZ1Hq7pp8ryGs.mp4`, `z7Jwt3G0Dvq1ZmbzA5L9d07JNY.webp`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-AYmJg> — or just the degree you need.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1501px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-3gfgd> — `brand experiences in real life b r`)**:
-   - DOM & Selectors: Landmark `<section class="framer-3gfgd">` framing `brand experiences in real life b r a n d e x p e` and `brand experiences in real life` (*"brand experiences in real life"*) with `#ffd650` surface cards, `#ca9df1` accents, and `.hidden-9alzb1 { display:none!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.framer-3gfgd> — `brand experiences in real life b r`)` uses `0px`, `43px` radii, `#ca9df1` highlights, and assets (cXo2Pf7EWgS5at03i8N3qhgZg.svg, S6PCFl3VKfoljDTPsWBO3MD8eps.svg, script).
+   - DOM & Selectors: Landmark `<section class="framer-3gfgd">` framing `brand experiences in real life b r a n d e x p e` and `brand experiences in real life` (*"brand experiences in real life"*) with `#ffd650` surface cards, `#0091f2` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-3gfgd> — brand experiences in real life b r)** uses `0px` (sharp unrounded corners) radii, `#0091f2` highlights, and assets (cXo2Pf7EWgS5at03i8N3qhgZg.svg, S6PCFl3VKfoljDTPsWBO3MD8eps.svg, U2mu30OyPRwHZ1Hq7pp8ryGs.mp4).
 5. **Colophon & Global Directory Footer (<footer.framer-LFW7G> — `https://www.undplus.com`)**:
-   - DOM & Selectors: Landmark `<footer class="framer-LFW7G">` anchoring `UNDPLUS — Brand Architecture & S` footer links (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), copy *"b r a n d e x p e r i e n c e s i n r e a l l i f e"*, and `#0099ff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-LFW7G> — `https://www.undplus.com`)` aligns to `1501px` (non-`@media` desktop container stylesheet rule) with `30px` lateral canvas padding with `10px` grid gap and attributes (data-redirect-timezone="1", data-framer-generated-canonical, data-framer-font-css).
+   - DOM & Selectors: Landmark `<footer class="framer-LFW7G">` anchoring `UNDPLUS — Brand Architecture & S` footer links (`Brand Architecture · Retail & Hospitality · Workplace & New Work · More projects`), copy *"b r a n d e x p e r i e n c e s i n r e a l l i f e"*, and `#c7c7c7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-LFW7G> — https://www.undplus.com)** aligns to `1501px` (non-`@media` desktop container stylesheet rule) with `30px` lateral canvas padding with `10px` grid gap and attributes (data-redirect-timezone="1", data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-11-18T13:31:57.497Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"or just the degree you need."*
@@ -289,20 +290,21 @@ Scaffold `www-undplus-com` (`UNDPLUS — Brand Architecture & Spatial Design Stu
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`www-undplus-com`)**:
-- `.hidden-72rtr7 { display:none!important }`
-- `.hidden-pfdayg { display:none!important }`
-- `.hidden-9alzb1 { display:none!important }`
-- `.hidden-qnm5oj { display:none!important }`
-- `.hidden-1v2l7ut { display:none!important }`
+- `body { --framer-will-change-filter-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
+- `ol.framer-text { --list-style-type:decimal }`
+- `li.framer-text { counter-increment:list-item;padding-inline-start:2ch;list-style:"" }`
 - **Per-Selector Transition Rules**:
-- **Selector `style]`**: `transition: color 0.2s ease` extracted from `www-undplus-com` stylesheet.
-- **Selector `style]`**: `transition: transform 0.35s ease` extracted from `www-undplus-com` stylesheet.
-- **Selector `style]`**: `transition: transform 0.2s ease` extracted from `www-undplus-com` stylesheet.
+- **Selector `<header.framer-dYpKI>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-undplus-com`.
+- **Selector `<section.framer-ap504g>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `www-undplus-com`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10120px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: UNDPLUS Studio for brand ex... (0%) -> Section @ 9% (9%) -> 360° FULL SERVICE (28%) -> WORK DONE (46%) -> WORK DONE (55%) -> WORK DONE (74%) -> T UCH (92%) -> Footer / Bottom (100%).
+- **Dynamic Hero Entry Choreography (`www-undplus-com`)**: Orchestrate `<section.framer-ap504g>` (`UNDPLUS Studio for brand experien...`, `52.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-undplus-com`)**: Implement `native` progression up to `10120px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-undplus-com`)**: UNDPLUS Studio for brand ex... (0%) -> Section @ 9% (9%) -> 360° FULL SERVICE (28%) -> WORK DONE (46%) -> WORK DONE (55%) -> WORK DONE (74%) -> T UCH (92%) -> Footer / Bottom (100%).
+- **Hover & State Micro-Physics (`www-undplus-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.framer-ap504g>` and `<section.framer-AYmJg>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-undplus-com`.

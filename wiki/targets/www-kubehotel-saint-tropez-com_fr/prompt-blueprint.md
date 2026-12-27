@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-kubehotel-saint-tropez-com_fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-kubehotel-saint-tropez-com_fr"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 
 - **Brand Essence & Persona**: **Layne Saint-Tropez, hôtel 5 étoiles : ouverture le 1er mai 2027** (`https://www.kubehotel-saint-tropez.com/fr`). Face au golfe de Saint-Tropez, découvrez Layne, un nouvel hôtel 5 étoiles à Gassin. Ouverture le 1er mai 2027. Contact : info@layne-saint...
 - **Final Redirected URL**: [https://www.layne-sainttropez.com/fr](https://www.layne-sainttropez.com/fr)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fdf9f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
@@ -62,9 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#fdf9f4` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#333333` | `.w-select { color: #333333 }` |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -97,10 +97,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 30.3333px`, `line-height: normal`, `font-weight: 700`, `letter-spacing: 1.21333px`); rule `h1` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`).
-- **Section Heading (`H2`)**: rule `h2` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`).
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); rule `p` (`line-height: var(--_typography---l...`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--tight)`, `--_responsive---small: 0`, `--_responsive---xsmall: 0`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 30.3333px`, `line-height: normal`, `font-weight: 700`, `letter-spacing: 1.21333px`); rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--tight)`, `--_responsive---small: 0`, `--_responsive---xsmall: 0`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,8 +111,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
-- **Selector `n-bullets-dynamic .swiper-paginat...`**: `transition: .2s transform,.2s top` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
-- **Selector `n-bullets-dynamic .swiper-paginat...`**: `transition: .2s transform,.2s left` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
+- **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
+- **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.175,.885,.32,1.275)`)**: Governs interactive state transitions across `<header.hero_header_wrap>` and `<section.u-section>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -144,7 +144,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.u-theme-dark>) — Ouverture 1er mai 202     | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.CybotCookieb) | https://www.kubehotel-saint-tropez.  │
+│ [ FOOTER (<footer.w-embed>    ) | https://www.kubehotel-saint-tropez.  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -164,21 +164,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fdf9f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.u-theme-dark>) — 1-Col (Ouverture 1er mai ) | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.CybotCookieb) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.w-embed>    ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.hero_header_wrap> — `www-kubehotel-saint-tropez-com_fr`)**:
-   - Landmark `<header class="hero_header_wrap">` (`1356x48px`) hosting `Layne Saint-Tropez, hôtel 5 étoiles ` navigation (`fr · en · it · ru`), DOM attributes (`data-wf-domain="www.layne-sainttropez..."`, `data-wf-page="69c122f05101301b0245c797"`, `data-wf-site="69c122f05101301b0245c7c6"`, `data-nosnippet`), and stylesheet rule `root { --swiper-theme-color:007aff }`.
+   - Landmark `<header class="hero_header_wrap">` (`1356x48px`) hosting `Layne Saint-Tropez, hôtel 5 étoiles ` navigation (`fr · en · it · ru`), DOM attributes (`data-wf-domain="www.layne-sainttropez..."`, `data-wf-page="69c122f05101301b0245c797"`, `data-wf-site="69c122f05101301b0245c7c6"`, `data-padding-bottom="none"`), and stylesheet rule `.swiper { margin-left:auto;margin-right:auto;position:relative;overflow:hidden;lis... }`.
 2. **Hero Stage & Focal Lead (<section.hero_wrap> — `LES PLUS BELLES VACANCES ONT LE GO`)**:
    - Landmark `<section class="hero_wrap u-section">` presenting display lead `LES PLUS BELLES VACANCES ONT LE GOÛT DE L’INSOUCI...` and copy excerpt *"HÔTEL - RESTAURANT - SPA - PISCINES"* over `#fdf9f4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.u-section> — `Les plus belles vacances ont le go`)**:
-   - Landmark `<section class="hero_wrap u-section">` rendering section `Les plus belles vacances ont le goût de l’insouci...` with copy *"Hôtel - Restaurant - Spa - Piscines"*, asset references (`cdn.prod.website-files.com`, `layne-sainttropez.webflow.shared....`, `state.js`, `widgetIcon.min.js`), and grid rule `.swiper { margin-left:auto;margin-right:auto;position:relative;overflow:hidden;lis... }`.
+   - Landmark `<section class="hero_wrap u-section">` rendering section `Les plus belles vacances ont le goût de l’insouci...` with copy *"Hôtel - Restaurant - Spa - Piscines"*, asset references (`cdn.prod.website-files.com`, `layne-sainttropez.webflow.shared....`, `player.vimeo.com`, `vod-adaptive-ak.vimeocdn.com`), and grid rule `.swiper-wrapper { position:relative;width:100%;height:100%;z-index:1;display:flex;transiti... }`.
 4. **Interactive Detail & Feature Matrix (<section.u-theme-dark> — `Hôtel - Restaurant - Spa - Piscine`)**:
-   - Landmark `<section class="hero_wrap u-section">` framing `Hôtel - Restaurant - Spa - Piscines` and `Ouverture 1er mai 2027` (*"Ouverture 1er mai 2027"*) with `#ffff00` surface cards, `#0082f3` accents, and `.swiper-vertical>.swiper-wrapper { flex-direction:column }`.
-5. **Colophon & Global Directory Footer (<footer.CybotCookiebotDialogContentWrapper> — `https://www.kubehotel-saint-tropez.com/fr`)**:
-   - Landmark `<footer class="CybotCookiebotDialogContentWrapper">` anchoring `Layne Saint-Tropez, hôtel 5 étoi` footer links (`fr · en · it · ru`), copy *"Informations et réservations : info@layne-sainttropez.com"*, and `#e2e2e2` structural dividers.
+   - Landmark `<section class="hero_wrap u-section">` framing `Hôtel - Restaurant - Spa - Piscines` and `Ouverture 1er mai 2027` (*"Ouverture 1er mai 2027"*) with `#ffdede` surface cards, `#0082f3` accents, and `.swiper-pointer-events { touch-action:pan-y }`.
+5. **Colophon & Global Directory Footer (<footer.w-embed> — `https://www.kubehotel-saint-tropez.com/fr`)**:
+   - Landmark `<footer class="w-embed">` anchoring `Layne Saint-Tropez, hôtel 5 étoi` footer links (`fr · en · it · ru`), copy *"Informations et réservations : info@layne-sainttropez.com"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `LES PLUS BELLES VACANCES ONT LE GOÛT DE L’INSOUCI...` · sticky/fixed elements: `0`
 
@@ -232,9 +232,9 @@ Declare and consume these exact custom properties extracted from `www-kubehotel-
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fdf9f4` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffff00` — grounded in `mark { background: #ffff00 }`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
-- **Secondary / Muted Copy**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffdede` — grounded in `.w-form-fail { background-color: #ffdede }`
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#333333` — grounded in `.w-select { color: #333333 }`
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -251,28 +251,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Kallisto`
 - **Body Font Stack**: `Anth`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 30.3333px`, `line-height: normal`, `font-weight: 700`, `letter-spacing: 1.21333px`); rule `h1` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`)
-- **H2 Section Rule**: rule `h2` (`font-size: var(--_text-style---font-size)`, `line-height: var(--_text-style---l...`, `letter-spacing: var(--_text-style---l...`, `font-weight: var(--_text-s...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); rule `p` (`line-height: var(--_typography---l...`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--tight)`, `--_responsive---small: 0`, `--_responsive---xsmall: 0`
+- **H1 Display Rule**: live computed `h1` (`font-size: 30.3333px`, `line-height: normal`, `font-weight: 700`, `letter-spacing: 1.21333px`); rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 21px`, `font-weight: 300`, `letter-spacing: -0.28px`); CSS variables `--_text-style---letter-spacing: var(--_typography---letter-spacing--tight)`, `--_responsive---small: 0`, `--_responsive---xsmall: 0`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-kubehotel-saint-tropez-com_fr` (`Layne Saint-Tropez, hôtel 5 étoiles : ouverture le 1er mai 2027`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hero_header_wrap> — `www-kubehotel-saint-tropez-com_fr`)**:
-   - DOM & Selectors: Landmark `<header class="hero_header_wrap">` (`1356x48px`) hosting `Layne Saint-Tropez, hôtel 5 étoiles ` navigation (`fr · en · it · ru`), DOM attributes (`data-wf-domain="www.layne-sainttropez..."`, `data-wf-page="69c122f05101301b0245c797"`, `data-wf-site="69c122f05101301b0245c7c6"`, `data-nosnippet`), and stylesheet rule `root { --swiper-theme-color:007aff }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hero_header_wrap> — `www-kubehotel-saint-tropez-com_fr`)` (`www-kubehotel-saint-tropez-com_fr`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.175,.885,.32,1.275)` transitions and links `fr · en · it · ru`.
+   - DOM & Selectors: Landmark `<header class="hero_header_wrap">` (`1356x48px`) hosting `Layne Saint-Tropez, hôtel 5 étoiles ` navigation (`fr · en · it · ru`), DOM attributes (`data-wf-domain="www.layne-sainttropez..."`, `data-wf-page="69c122f05101301b0245c797"`, `data-wf-site="69c122f05101301b0245c7c6"`, `data-padding-bottom="none"`), and stylesheet rule `.swiper { margin-left:auto;margin-right:auto;position:relative;overflow:hidden;lis... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hero_header_wrap> — www-kubehotel-saint-tropez-com_fr)** (`www-kubehotel-saint-tropez-com_fr`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(.175,.885,.32,1.275)` transitions and links `fr · en · it · ru`.
 2. **Hero Stage & Focal Lead (<section.hero_wrap> — `LES PLUS BELLES VACANCES ONT LE GO`)**:
    - DOM & Selectors: Landmark `<section class="hero_wrap u-section">` presenting display lead `LES PLUS BELLES VACANCES ONT LE GOÛT DE L’INSOUCI...` and copy excerpt *"HÔTEL - RESTAURANT - SPA - PISCINES"* over `#fdf9f4` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#fdf9f4` background with `#000000` headline `LES PLUS BELLES VACANCES ONT LE GOÛT DE L’INSOUCI...`.
 3. **Primary Showcase & Content Grid (<section.u-section> — `Les plus belles vacances ont le go`)**:
-   - DOM & Selectors: Landmark `<section class="hero_wrap u-section">` rendering section `Les plus belles vacances ont le goût de l’insouci...` with copy *"Hôtel - Restaurant - Spa - Piscines"*, asset references (`cdn.prod.website-files.com`, `layne-sainttropez.webflow.shared....`, `state.js`, `widgetIcon.min.js`), and grid rule `.swiper { margin-left:auto;margin-right:auto;position:relative;overflow:hidden;lis... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.u-section> — `Les plus belles vacances ont le go`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero_wrap u-section">` rendering section `Les plus belles vacances ont le goût de l’insouci...` with copy *"Hôtel - Restaurant - Spa - Piscines"*, asset references (`cdn.prod.website-files.com`, `layne-sainttropez.webflow.shared....`, `player.vimeo.com`, `vod-adaptive-ak.vimeocdn.com`), and grid rule `.swiper-wrapper { position:relative;width:100%;height:100%;z-index:1;display:flex;transiti... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.u-section> — Les plus belles vacances ont le go)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.u-theme-dark> — `Hôtel - Restaurant - Spa - Piscine`)**:
-   - DOM & Selectors: Landmark `<section class="hero_wrap u-section">` framing `Hôtel - Restaurant - Spa - Piscines` and `Ouverture 1er mai 2027` (*"Ouverture 1er mai 2027"*) with `#ffff00` surface cards, `#0082f3` accents, and `.swiper-vertical>.swiper-wrapper { flex-direction:column }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.u-theme-dark> — `Hôtel - Restaurant - Spa - Piscine`)` uses `50%`, `10px`, `3px`, `100%` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, layne-sainttropez.webflow.shared...., state.js).
-5. **Colophon & Global Directory Footer (<footer.CybotCookiebotDialogContentWrapper> — `https://www.kubehotel-saint-tropez.com/fr`)**:
-   - DOM & Selectors: Landmark `<footer class="CybotCookiebotDialogContentWrapper">` anchoring `Layne Saint-Tropez, hôtel 5 étoi` footer links (`fr · en · it · ru`), copy *"Informations et réservations : info@layne-sainttropez.com"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.CybotCookiebotDialogContentWrapper> — `https://www.kubehotel-saint-tropez.com/fr`)` aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.layne-sainttropez...", data-wf-page="69c122f05101301b0245c797", data-wf-site="69c122f05101301b0245c7c6").
+   - DOM & Selectors: Landmark `<section class="hero_wrap u-section">` framing `Hôtel - Restaurant - Spa - Piscines` and `Ouverture 1er mai 2027` (*"Ouverture 1er mai 2027"*) with `#ffdede` surface cards, `#0082f3` accents, and `.swiper-pointer-events { touch-action:pan-y }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.u-theme-dark> — Hôtel - Restaurant - Spa - Piscine)** uses `50%`, `10px`, `3px`, `100%` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, layne-sainttropez.webflow.shared...., player.vimeo.com).
+5. **Colophon & Global Directory Footer (<footer.w-embed> — `https://www.kubehotel-saint-tropez.com/fr`)**:
+   - DOM & Selectors: Landmark `<footer class="w-embed">` anchoring `Layne Saint-Tropez, hôtel 5 étoi` footer links (`fr · en · it · ru`), copy *"Informations et réservations : info@layne-sainttropez.com"*, and `#e2e2e2` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.w-embed> — https://www.kubehotel-saint-tropez.com/fr)** aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.layne-sainttropez...", data-wf-page="69c122f05101301b0245c797", data-wf-site="69c122f05101301b0245c7c6").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"HÔTEL - RESTAURANT - SPA - PISCINES"*
@@ -283,21 +283,23 @@ Scaffold `www-kubehotel-saint-tropez-com_fr` (`Layne Saint-Tropez, hôtel 5 éto
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.175,.885,.32,1.275)`
 - **Extracted Stylesheet Rules (`www-kubehotel-saint-tropez-com_fr`)**:
-- `root { --swiper-theme-color:007aff }`
 - `.swiper { margin-left:auto;margin-right:auto;position:relative;overflow:hidden;lis... }`
-- `.swiper-vertical>.swiper-wrapper { flex-direction:column }`
 - `.swiper-wrapper { position:relative;width:100%;height:100%;z-index:1;display:flex;transiti... }`
 - `.swiper-pointer-events { touch-action:pan-y }`
+- `.swiper-slide { flex-shrink:0;width:100%;height:100%;position:relative;transition-proper... }`
+- `.swiper-autoheight .swiper-wrapper { align-items:flex-start;transition-property:transform,height }`
 - **Per-Selector Transition Rules**:
 - **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
-- **Selector `n-bullets-dynamic .swiper-paginat...`**: `transition: .2s transform,.2s top` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
-- **Selector `n-bullets-dynamic .swiper-paginat...`**: `transition: .2s transform,.2s left` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
+- **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
+- **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-kubehotel-saint-tropez-com_fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.175,.885,.32,1.275)`)**: Governs interactive state transitions across `<header.hero_header_wrap>` and `<section.u-section>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: LES PLUS BELLES VACANCES ON... (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/en` (other, direct), `/it` (other, direct), `/ru` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-kubehotel-saint-tropez-com_fr`)**: Orchestrate `<section.hero_wrap>` (`LES PLUS BELLES VACANCES ONT LE G...`, `30.3px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.175,.885,.32,1.275)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-kubehotel-saint-tropez-com_fr`)**: Implement `wheel` progression up to `900px` across `1` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-kubehotel-saint-tropez-com_fr`)**: LES PLUS BELLES VACANCES ON... (0%).
+- **Hover & State Micro-Physics (`www-kubehotel-saint-tropez-com_fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero_wrap>` and `<section.u-section>` with `cubic-bezier(.175,.885,.32,1.275)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-kubehotel-saint-tropez-com_fr`)**: Scaffold internal routes `/en` (other, direct), `/it` (other, direct), `/ru` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-kubehotel-saint-tropez-com_fr`.

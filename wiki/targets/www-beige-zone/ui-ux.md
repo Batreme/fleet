@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-beige-zone"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#2a1664` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f9f4f2` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#311a7a` | `.bg-blurple { background: #311a7a }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#999999` | `.w-select::placeholder { color: #999999 }` |
 | **Structural Hairline Border** | `#f9f4f2` | `var(--light-border)` in `:root` |
 | **Variable Token (`--light-purple`)** | `#e0d9e1` | `var(--light-purple)` in `:root` |
@@ -77,12 +77,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.has-show-banner> — `www-beige-zone`)**:
-   - Landmark `<header class="has-show-banner">` (`1440px`) hosting `Alex/Avery Beige Artist, Playwright ` navigation (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), DOM attributes (`data-goatcounter="https://abeige.goatco..."`, `data-hide-after="2026-12-22T05:00:00.000Z"`, `data-key="2026-12-21T19:00:00-0..."`, `data-category="playwriting"`), and stylesheet rule `property --blurple { syntax: "<color>"; inherits: true; initial-value: 2a1664; }`.
+   - Landmark `<header class="has-show-banner">` (`1440px`) hosting `Alex/Avery Beige Artist, Playwright ` navigation (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), DOM attributes (`data-hide-after="2026-12-22T05:00:00.000Z"`, `data-key="2026-12-21T19:00:00-0..."`, `data-category="playwriting"`, `data-category="creative-tech"`), and stylesheet rule `.works_heading-wrap path { stroke: ea1010; transition: stroke var(--possess-fade); }`.
 2. **Hero Stage & Focal Lead (<main.pagewrapper> — `Alex/Avery Beige ©`)**:
    - Landmark `<main class="pagewrapper">` presenting display lead `Alex/Avery Beige ©` and copy excerpt *"HyperText Theatre Project: 120 Words, No Intermission Open Call"* over `#2a1664` canvas and `#f9f4f2` ink.
 3. **Primary Showcase & Content Grid (<main.pagewrapper:nth(2)> — `Playwright / Creative Technologist`)**:
-   - Landmark `<main class="pagewrapper">` rendering section `Playwright / Creative Technologist / Biohacker` with copy *"Under Construction!"*, asset references (`favicon.png`, `alex-beige-icon.png`, `Avery-Display-Regular.woff2`, `style.css`), and grid rule `property --purple { syntax: "<color>"; inherits: true; initial-value: 5f2cca; }`.
+   - Landmark `<main class="pagewrapper">` rendering section `Playwright / Creative Technologist / Biohacker` with copy *"Under Construction!"*, asset references (`alex-beige-icon.png`, `Avery-Display-Regular.woff2`, `style.css`, `UwAlHUjBlW-54.svg`), and grid rule `.bio-bubble { border-image: url("/assets/images/border-image-2.png") 25 fill round; }`.
 4. **Interactive Detail & Feature Matrix (<main.pagewrapper:nth(3)> — `Selected Works`)**:
-   - Landmark `<main class="pagewrapper">` framing `Selected Works` and `Blushing Milk Protocol w/ Eyebeam` (*"I'm working on it! Right now! I'll be done by the end of October "*) with `#311a7a` surface cards, `#0082f3` accents, and `property --green { syntax: "<color>"; inherits: true; initial-value: 42d5b6; }`.
+   - Landmark `<main class="pagewrapper">` framing `Selected Works` and `Blushing Milk Protocol w/ Eyebeam` (*"I'm working on it! Right now! I'll be done by the end of October "*) with `#311a7a` surface cards, `#0082f3` accents, and `html { -webkit-text-size-adjust: 100%; }`.
 5. **Colophon & Global Directory Footer (<footer.show-banner> — `https://www.beige.zone`)**:
    - Landmark `<footer class="show-banner">` anchoring `Alex/Avery Beige Artist, Playwri` footer links (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), copy *"Avery / Alex Beige is a creative technologist, biohacker, an"*, and `#f9f4f2` structural dividers.

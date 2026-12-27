@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: labellavista-es"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "labellavista-es"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LABELLAVISTA — Creative production co.** (`https://labellavista.es/`). LABELLAVISTA is a creative production co. based in Galicia and Madrid: music videos, commercials and films, shot wherever the story is.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas, `#ffffff` ink, `#e2d6c0` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2f4a8a` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#e2d6c0` accents.
@@ -101,8 +101,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 31.68px`, `line-height: 44.352px`, `font-weight: 700`); CSS variables `--display: clamp(64px, 9vw, 160px)`.
-- **Section Heading (`H2`)**: observed font-size ladder: `31.68px`, `15.84px`, `12px`, `var(--body)`, `var(--ui)`.
-- **Body Copy**: live computed `body` (`font-size: 15.84px`, `line-height: 22.176px`, `font-weight: 400`); CSS variables `--body: clamp(15px, 1.1vw, 17px)`.
+- **Section Heading (`H2`)**: rule `).section-title` (`font-size: var(--section)`, `line-height: 1.1`, `letter-spacing: -.02em`, `font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 15.84px`, `line-height: 22.176px`, `font-weight: 400`); CSS variables `--body: clamp(15px, 1.1vw, 17px)`; rule `)body` (`font-size: var(--body)`, `line-height: 1.4`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15.84px`, `line-height: 22.176px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-dm-mono), ui-monospace, "Courier New", monospace`, `--font-dm-mono: "DM Mono", "DM Mono Fallback"`.
 
 ---
@@ -114,8 +114,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.u--quiet:after`**: `transition: transform .7s var(--ease)` extracted from `labellavista-es` stylesheet.
-- **Selector `.bar`**: `transition: transform .4s var(--ease), background-color .3s var(--ease), b...` extracted from `labellavista-es` stylesheet.
 - **Selector `.cabin__lit`**: `transition: opacity .7s cubic-bezier(.16,1,.3,1)` extracted from `labellavista-es` stylesheet.
+- **Selector `.cabin__shade`**: `transition: translate 1.1s cubic-bezier(.16,1,.3,1)` extracted from `labellavista-es` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.reel:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -171,13 +171,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#2f4a8a` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.bar> — `labellavista-es`)**:
-   - Landmark `<header class="bar">` (`1440x48px`) hosting `LABELLAVISTA — Creative production c` navigation (`MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`), DOM attributes (`data-cover`, `data-precedence="next"`, `data-room="dark"`, `data-hidden="false"`), and stylesheet rule `hivo_8c2be2a3-module__iX1fDW__cla... { font-family:Archivo,Archivo Fallback;font-style:normal }`.
+   - Landmark `<header class="bar">` (`1440x48px`) hosting `LABELLAVISTA — Creative production c` navigation (`MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`), DOM attributes (`data-cover`, `data-room="dark"`, `data-hidden="false"`, `data-over="video"`), and stylesheet rule `.archivo_8c2be2a3-module__iX1fDW_... { font-family:Archivo,Archivo Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.reel> — `LABELLAVISTA`)**:
    - Landmark `<section class="reel">` presenting display lead `LABELLAVISTA` and copy excerpt *"BV 009 SÉ FELIZ X MI · Christian Nodal"* over `#2f4a8a` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.reel:nth(2)> — `BV 009 SÉ FELIZ X MI · Christian N`)**:
-   - Landmark `<section class="reel">` rendering section `BV 009 SÉ FELIZ X MI · Christian Nodal` with copy *"BV 013 Non Sei Como · The Rapants ft. Joe Crepúsculo"*, asset references (`21ca8f3f56c22ca2-s.p.1cp9-4nby68j...`, `36363bfb06833f56-s.p.38hmww4cj4vm...`, `cabin-window.webp`, `cabin-shade.webp`), and grid rule `chivo_8c2be2a3-module__iX1fDW__va... { --font-archivo:"Archivo", "Archivo Fallback" }`.
+   - Landmark `<section class="reel">` rendering section `BV 009 SÉ FELIZ X MI · Christian Nodal` with copy *"BV 013 Non Sei Como · The Rapants ft. Joe Crepúsculo"*, asset references (`21ca8f3f56c22ca2-s.p.1cp9-4nby68j...`, `36363bfb06833f56-s.p.38hmww4cj4vm...`, `cabin-window.webp`, `cabin-shade.webp`), and grid rule `.dm_mono_685a951c-module__v6oBuq_... { font-family:DM Mono,DM Mono Fallback;font-style:normal;font-weight:400 }`.
 4. **Interactive Detail & Feature Matrix (<section.reel:nth(3)> — `BV 013 Non Sei Como · The Rapants `)**:
-   - Landmark `<section class="reel">` framing `BV 013 Non Sei Como · The Rapants ft. Joe Crepús` and `· The Rapants ft. Joe Crepúsculo` (*"· The Rapants ft. Joe Crepúsculo"*) with `#000000` surface cards, `#e2d6c0` accents, and `mono_685a951c-module__v6oBuq__cla... { font-family:DM Mono,DM Mono Fallback;font-style:normal;font-weight:400 }`.
+   - Landmark `<section class="reel">` framing `BV 013 Non Sei Como · The Rapants ft. Joe Crepús` and `· The Rapants ft. Joe Crepúsculo` (*"· The Rapants ft. Joe Crepúsculo"*) with `#000000` surface cards, `#e2d6c0` accents, and `html { -webkit-text-size-adjust:100%;background:var(--blue) }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://labellavista.es/`)**:
    - Landmark `<footer class="foot ui">` anchoring `LABELLAVISTA — Creative producti` footer links (`MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`), copy *"BV 008 AMÉ · Christian Nodal"*, and `#65749a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -264,27 +264,27 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Body Font Stack**: `Archivo`
 - **Monospace / Technical Font Stack**: `DM Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 31.68px`, `line-height: 44.352px`, `font-weight: 700`); CSS variables `--display: clamp(64px, 9vw, 160px)`
-- **H2 Section Rule**: observed font-size ladder: `31.68px`, `15.84px`, `12px`, `var(--body)`, `var(--ui)`
-- **Body Copy Rule**: live computed `body` (`font-size: 15.84px`, `line-height: 22.176px`, `font-weight: 400`); CSS variables `--body: clamp(15px, 1.1vw, 17px)`
+- **H2 Section Rule**: rule `).section-title` (`font-size: var(--section)`, `line-height: 1.1`, `letter-spacing: -.02em`, `font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 15.84px`, `line-height: 22.176px`, `font-weight: 400`); CSS variables `--body: clamp(15px, 1.1vw, 17px)`; rule `)body` (`font-size: var(--body)`, `line-height: 1.4`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15.84px`, `line-height: 22.176px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-dm-mono), ui-monospace, "Courier New", monospace`, `--font-dm-mono: "DM Mono", "DM Mono Fallback"`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `labellavista-es` (`LABELLAVISTA — Creative production co.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.bar> — `labellavista-es`)**:
-   - DOM & Selectors: Landmark `<header class="bar">` (`1440x48px`) hosting `LABELLAVISTA — Creative production c` navigation (`MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`), DOM attributes (`data-cover`, `data-precedence="next"`, `data-room="dark"`, `data-hidden="false"`), and stylesheet rule `hivo_8c2be2a3-module__iX1fDW__cla... { font-family:Archivo,Archivo Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.bar> — `labellavista-es`)` (`labellavista-es`) adapts across `@media (min-width:1440px)`, `@media (max-width:760px)`, `@media (max-width:1299px)`, `@media (max-width:1239px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.55,0,.1,1)` transitions and links `MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`.
+   - DOM & Selectors: Landmark `<header class="bar">` (`1440x48px`) hosting `LABELLAVISTA — Creative production c` navigation (`MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`), DOM attributes (`data-cover`, `data-room="dark"`, `data-hidden="false"`, `data-over="video"`), and stylesheet rule `.archivo_8c2be2a3-module__iX1fDW_... { font-family:Archivo,Archivo Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bar> — labellavista-es)** (`labellavista-es`) adapts across `@media (min-width:1440px)`, `@media (max-width:760px)`, `@media (max-width:1299px)`, `@media (max-width:1239px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.55,0,.1,1)` transitions and links `MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`.
 2. **Hero Stage & Focal Lead (<section.reel> — `LABELLAVISTA`)**:
    - DOM & Selectors: Landmark `<section class="reel">` presenting display lead `LABELLAVISTA` and copy excerpt *"BV 009 SÉ FELIZ X MI · Christian Nodal"* over `#2f4a8a` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#2f4a8a` background with `#ffffff` headline `LABELLAVISTA`.
 3. **Primary Showcase & Content Grid (<section.reel:nth(2)> — `BV 009 SÉ FELIZ X MI · Christian N`)**:
-   - DOM & Selectors: Landmark `<section class="reel">` rendering section `BV 009 SÉ FELIZ X MI · Christian Nodal` with copy *"BV 013 Non Sei Como · The Rapants ft. Joe Crepúsculo"*, asset references (`21ca8f3f56c22ca2-s.p.1cp9-4nby68j...`, `36363bfb06833f56-s.p.38hmww4cj4vm...`, `cabin-window.webp`, `cabin-shade.webp`), and grid rule `chivo_8c2be2a3-module__iX1fDW__va... { --font-archivo:"Archivo", "Archivo Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.reel:nth(2)> — `BV 009 SÉ FELIZ X MI · Christian N`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="reel">` rendering section `BV 009 SÉ FELIZ X MI · Christian Nodal` with copy *"BV 013 Non Sei Como · The Rapants ft. Joe Crepúsculo"*, asset references (`21ca8f3f56c22ca2-s.p.1cp9-4nby68j...`, `36363bfb06833f56-s.p.38hmww4cj4vm...`, `cabin-window.webp`, `cabin-shade.webp`), and grid rule `.dm_mono_685a951c-module__v6oBuq_... { font-family:DM Mono,DM Mono Fallback;font-style:normal;font-weight:400 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.reel:nth(2)> — BV 009 SÉ FELIZ X MI · Christian N)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.reel:nth(3)> — `BV 013 Non Sei Como · The Rapants `)**:
-   - DOM & Selectors: Landmark `<section class="reel">` framing `BV 013 Non Sei Como · The Rapants ft. Joe Crepús` and `· The Rapants ft. Joe Crepúsculo` (*"· The Rapants ft. Joe Crepúsculo"*) with `#000000` surface cards, `#e2d6c0` accents, and `mono_685a951c-module__v6oBuq__cla... { font-family:DM Mono,DM Mono Fallback;font-style:normal;font-weight:400 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.reel:nth(3)> — `BV 013 Non Sei Como · The Rapants `)` uses `2px`, `50%`, `7%` radii, `#e2d6c0` highlights, and assets (21ca8f3f56c22ca2-s.p.1cp9-4nby68j..., 36363bfb06833f56-s.p.38hmww4cj4vm..., cabin-window.webp).
+   - DOM & Selectors: Landmark `<section class="reel">` framing `BV 013 Non Sei Como · The Rapants ft. Joe Crepús` and `· The Rapants ft. Joe Crepúsculo` (*"· The Rapants ft. Joe Crepúsculo"*) with `#000000` surface cards, `#e2d6c0` accents, and `html { -webkit-text-size-adjust:100%;background:var(--blue) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.reel:nth(3)> — BV 013 Non Sei Como · The Rapants )** uses `2px`, `50%`, `7%` radii, `#e2d6c0` highlights, and assets (21ca8f3f56c22ca2-s.p.1cp9-4nby68j..., 36363bfb06833f56-s.p.38hmww4cj4vm..., cabin-window.webp).
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://labellavista.es/`)**:
    - DOM & Selectors: Landmark `<footer class="foot ui">` anchoring `LABELLAVISTA — Creative producti` footer links (`MUSIC VIDEOS · COMMERCIALS · FILMS · STUDIO · CONTACT`), copy *"BV 008 AMÉ · Christian Nodal"*, and `#65749a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://labellavista.es/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `24px` lateral canvas padding with `24px` grid gap and attributes (data-cover, data-precedence="next", data-room="dark").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — https://labellavista.es/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `24px` lateral canvas padding with `24px` grid gap and attributes (data-cover, data-room="dark", data-hidden="false").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"BV 009 SÉ FELIZ X MI · Christian Nodal"*
@@ -295,21 +295,23 @@ Scaffold `labellavista-es` (`LABELLAVISTA — Creative production co.`) with the
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.55,0,.1,1)`
 - **Extracted Stylesheet Rules (`labellavista-es`)**:
-- `hivo_8c2be2a3-module__iX1fDW__cla... { font-family:Archivo,Archivo Fallback;font-style:normal }`
-- `chivo_8c2be2a3-module__iX1fDW__va... { --font-archivo:"Archivo", "Archivo Fallback" }`
-- `mono_685a951c-module__v6oBuq__cla... { font-family:DM Mono,DM Mono Fallback;font-style:normal;font-weight:400 }`
-- `mono_685a951c-module__v6oBuq__var... { --font-dm-mono:"DM Mono", "DM Mono Fallback" }`
-- `one_e945b21b-module__TcUEra__clas... { font-family:Alfa Slab One,Alfa Slab One Fallback;font-style:normal;font-... }`
+- `.archivo_8c2be2a3-module__iX1fDW_... { font-family:Archivo,Archivo Fallback;font-style:normal }`
+- `.dm_mono_685a951c-module__v6oBuq_... { font-family:DM Mono,DM Mono Fallback;font-style:normal;font-weight:400 }`
+- `html { -webkit-text-size-adjust:100%;background:var(--blue) }`
+- `.lenis.lenis-smooth { scroll-behavior:auto!important }`
+- `.skip:focus { transform:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.u--quiet:after`**: `transition: transform .7s var(--ease)` extracted from `labellavista-es` stylesheet.
-- **Selector `.bar`**: `transition: transform .4s var(--ease), background-color .3s var(--ease), b...` extracted from `labellavista-es` stylesheet.
 - **Selector `.cabin__lit`**: `transition: opacity .7s cubic-bezier(.16,1,.3,1)` extracted from `labellavista-es` stylesheet.
+- **Selector `.cabin__shade`**: `transition: translate 1.1s cubic-bezier(.16,1,.3,1)` extracted from `labellavista-es` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.reel:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native+wheel` vertical progression up to `6685px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Showreel (0%) -> Showreel (15%) -> Section @ 28% (28%) -> Section @ 41% (41%) -> Section @ 54% (54%) -> Section @ 67% (67%) -> Section @ 80% (80%) -> Section @ 92% (92%).
-- **Multi-Page Routes**: Scaffold internal routes `/work/christian-nodal-se-feliz-x-mi` (detail, direct), `/studio` (about, direct), `/work/the-rapants-ft-joe-crepusculo-non-sei-como` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`labellavista-es`)**: Orchestrate `<section.reel>` (`LABELLAVISTA`, `31.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`labellavista-es`)**: Implement `native+wheel` progression up to `6685px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`labellavista-es`)**: Showreel (0%) -> Showreel (15%) -> Section @ 28% (28%) -> Section @ 41% (41%) -> Section @ 54% (54%) -> Section @ 67% (67%) -> Section @ 80% (80%) -> Section @ 92% (92%).
+- **Hover & State Micro-Physics (`labellavista-es`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.reel>` and `<section.reel:nth(2)>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`labellavista-es`)**: Scaffold internal routes `/work/christian-nodal-se-feliz-x-mi` (detail, direct), `/studio` (about, direct), `/work/the-rapants-ft-joe-crepusculo-non-sei-como` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `labellavista-es`.

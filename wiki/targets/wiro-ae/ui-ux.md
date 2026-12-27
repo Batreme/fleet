@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: wiro-ae"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -21,13 +21,13 @@ http_status: 200
 ---
 
 ## Typography & Hierarchy
-- **Display Font Stack**: `__bricolage_29b70e`
-- **Body Font Stack**: `__dmSans_224c19`
+- **Display Font Stack**: `Bricolage`
+- **Body Font Stack**: `dmSans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 62px`, `line-height: 62px`, `font-weight: 700`); rule `h1` (`font-size: clamp(27px,4.4vw,62px)`, `line-height: 1`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 158.4px`, `line-height: 148.896px`, `font-weight: 700`); rule `h2` (`font-size: clamp(82px,11vw,220px)`, `line-height: .94`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(16px,1.2vw,19px)`, `line-height: 1.5`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -51,8 +51,8 @@ http_status: 200
 ## Reverse-Engineered CSS Variables (Sanitized Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-heading` | `var(--font-bricolage),"Bricolage Grotesque",sans-serif` | Typography Ink Token |
-| `--font-ui` | `var(--font-dmsans),"DM Sans",Arial,Helvetica,sans-serif` | Typography / Scale Token |
+| `--font-heading` | `var(--font-bricolage), "Bricolage Grotesque", sans-serif` | Typography Ink Token |
+| `--font-ui` | `var(--font-dmsans), "DM Sans", Arial, Helvetica, sans-serif` | Typography / Scale Token |
 | `--solar-stroke-width` | `2.5` | Layout / Spatial Grid Token |
 | `--wiro-ink` | `#10100f` | Typography Ink Token |
 | `--wiro-muted` | `rgba(16,16,15,.52)` | Color / Atmospheric Token |
@@ -71,13 +71,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.mkt-header> — `wiro-ae`)**:
-   - Landmark `<header class="mkt-header">` (`1440x68px`) hosting `Wiro · Operating System for All Agen` navigation (`Platform · Influencer · Articles · For creators · Free tools`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `html { scroll-behavior:smooth }`.
-2. **Hero Stage & Focal Lead (<section.wi> — `Organize Your Chaos`)**:
-   - Landmark `<section class="wi">` presenting display lead `Organize Your Chaos` and copy excerpt *"The operating system for modern agencies."* over `#000000` canvas and `#f6f0e4` ink.
-3. **Primary Showcase & Content Grid (<section.lp-hero> — `One system for every page your age`)**:
-   - Landmark `<section class="lp-hero">` rendering section `One system for every page your agency runs.` with copy *"Fifteen modules, one shared record of the work. Nothing lives in "*, asset references (`intro-arrow.webp`, `intro-window-2.webp`, `logo-icon.svg`, `landscape-bg.webp`), and grid rule `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`.
-4. **Interactive Detail & Feature Matrix (<section.lp-section> — `Projects`)**:
-   - Landmark `<section class="lp-section lp-pages">` framing `Projects` and `Clients` (*"Progress 7 of 9 8 of 9"*) with `#10100f` surface cards, `#efacd4` accents, and `.lp-page strong { font-family:var(--lp-heading);font-weight:700;letter-spacing:0 }`.
+1. **Brand Header & Navigation Bar (<nav.mkt-nav> — `wiro-ae`)**:
+   - Landmark `<nav class="mkt-nav">` (`1440x68px`) hosting `Wiro · Operating System for All Agen` navigation (`Platform · Influencer · Articles · For creators · Free tools`), DOM attributes (`data-lj-hero="true"`), and stylesheet rule `html { scroll-behavior:smooth }`.
+2. **Hero Stage & Focal Lead (<section.lp-hero> — `Organize Your Chaos`)**:
+   - Landmark `<section class="lp-hero">` presenting display lead `Organize Your Chaos` and copy excerpt *"The operating system for modern agencies."* over `#000000` canvas and `#f6f0e4` ink.
+3. **Primary Showcase & Content Grid (<section.lp-section> — `One system for every page your age`)**:
+   - Landmark `<section class="lp-section lp-pages">` rendering section `One system for every page your agency runs.` with copy *"Fifteen modules, one shared record of the work. Nothing lives in "*, asset references (`intro-arrow.webp`, `intro-window-2.webp`, `logo-icon.svg`, `landscape-bg.webp`), and grid rule `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`.
+4. **Interactive Detail & Feature Matrix (<article.lp-page-card> — `Projects`)**:
+   - Landmark `<article class="lp-page-card has-painting">` framing `Projects` and `Clients` (*"Briefs, timelines, owners and approvals moving through one shared"*) with `#10100f` surface cards, `#efacd4` accents, and `.lp-stars { position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none }`.
 5. **Colophon & Global Directory Footer (<footer.lp-footer> — `https://wiro.ae/`)**:
-   - Landmark `<footer class="lp-footer lp-footer-scatter">` anchoring `Wiro · Operating System for All ` footer links (`Platform · Influencer · Articles · For creators · Free tools`), copy *"Briefs, timelines, owners and approvals moving through one s"*, and `#222220` structural dividers.
+   - Landmark `<footer class="lp-footer lp-footer-scatter">` anchoring `Wiro · Operating System for All ` footer links (`Platform · Influencer · Articles · For creators · Free tools`), copy *"Retainer · Dubai · since 2024"*, and `#222220` structural dividers.

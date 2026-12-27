@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: statusisup-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "statusisup-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `#111d2f` ink, `#f2a30f` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f5f3ea` canvas, `#000000` ink, `#085cc7` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: statusisup-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Status Is UP — Index für Service-Uptime, Performance & Zuverlässigkeit** (`https://statusisup.com/`). Entdecken Sie Dienste mit geringer beobachteter Ausfallaktivität über einen quellverknüpften Index für Service-Uptime, Performance und Zu...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `#111d2f` ink, `#f2a30f` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f5f3ea` canvas, `#000000` ink, `#085cc7` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111d2f` primary typography and `#f2a30f` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#085cc7` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo Black` for display copy (`WEITERMACHEN.`) with `Manrope` and `DM Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 31.68px`, padding `57.6px`) with `cubic-bezier(.23,1,.32,1)` easing.
 
@@ -60,11 +60,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f3ea` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#111d2f` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fffef8` | `var(--card)` in `:root` |
-| **Interactive Accent / Highlight** | `#f2a30f` | `.rating-stars button.is-selected { color: #f2a30f }` |
-| **Secondary / Muted Copy** | `#8f9a91` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#085cc7` | `var(--action-card-accent)` in `:root` |
+| **Secondary / Muted Copy** | `#536074` | `var(--faq-muted)` in `:root` |
 | **Structural Hairline Border** | `#cbd3c9` | `var(--border)` in `:root` |
+| **Variable Token (`--foreground`)** | `#111d2f` | `var(--foreground)` in `:root` |
 | **Variable Token (`--primary`)** | `#14b65b` | `var(--primary)` in `:root` |
 | **Variable Token (`--primary-foreground`)** | `#112235` | `var(--primary-foreground)` in `:root` |
 | **Variable Token (`--secondary`)** | `#e6ece5` | `var(--secondary)` in `:root` |
@@ -117,8 +118,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.siu-site-footer-brand img`**: `transition: transform .18s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
-- **Selector `.siu-site-nav-link`**: `transition: color .16s cubic-bezier(.23,1,.32,1),background-color .16s cub...` extracted from `statusisup-com` stylesheet.
-- **Selector `.siu-site-nav-link:after`**: `transition: transform .18s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
+- **Selector `.siu-site-menu summary svg:last-child`**: `transition: transform .16s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
+- **Selector `.wiki-card-image img`**: `transition: transform .24s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<header.siu-site-header>` and `<section.ticker-bar>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-shell>` and `<section.ticker-bar>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -139,7 +140,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-shell> (w=1440px)                        | │
 │ | H1: WEITERMACHEN.                                                  | │
-│ | Substrate: #f5f3ea | Ink: #111d2f | Accent: #f2a30f                | │
+│ | Substrate: #f5f3ea | Ink: #000000 | Accent: #085cc7                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.ticker-bar>) max-w: 96rem                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +175,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.siu-site-header> — `statusisup-com`)**:
-   - Landmark `<header class="siu-site-header">` (`1440x78px`) hosting `Status Is UP — Index für Service-Upt` navigation (`Launch Kit · Toolkits · Preise · Lerne Siu kennen`), DOM attributes (`data-siu-asset-recovery`, `data-checked-head="true"`, `data-loc="client/src/pages/Home..."`, `data-loc="client/src/components..."`), and stylesheet rule `.language-selector svg { width:.88rem;height:.88rem;color:08733a }`.
+   - Landmark `<header class="siu-site-header">` (`1440x78px`) hosting `Status Is UP — Index für Service-Upt` navigation (`Launch Kit · Toolkits · Preise · Lerne Siu kennen`), DOM attributes (`data-loc="client/src/pages/Home..."`, `data-loc="client/src/components..."`, `data-loc="client/src/components..."`, `data-loc="client/src/components..."`), and stylesheet rule `.language-selector svg { width:.88rem;height:.88rem;color:08733a }`.
 2. **Hero Stage & Focal Lead (<section.hero-shell> — `WEITERMACHEN.`)**:
-   - Landmark `<section class="hero-shell px-5">` presenting display lead `WEITERMACHEN.` and copy excerpt *"Status Is Up (SIU) ist eine Plattform zur Unterstützung der Verfü"* over `#f5f3ea` canvas and `#111d2f` ink.
+   - Landmark `<section class="hero-shell px-5">` presenting display lead `WEITERMACHEN.` and copy excerpt *"Status Is Up (SIU) ist eine Plattform zur Unterstützung der Verfü"* over `#f5f3ea` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.ticker-bar> — `Teste auf dem Smartphone, das dein`)**:
-   - Landmark `<section class="ticker-bar">` rendering section `Teste auf dem Smartphone, das deine Besucher nutzen.` with copy *"Von Status Is Down überwachte Dienste"*, asset references (`get_counts`, `show_ads_impl_fy2021.js`, `6a949f167c6f97b4640555e1.js`, `favicon.ico`), and grid rule `.language-selector select { max-width:112px;border:0;background:transparent;color:inherit;font:inher... }`.
+   - Landmark `<section class="ticker-bar">` rendering section `Teste auf dem Smartphone, das deine Besucher nutzen.` with copy *"Von Status Is Down überwachte Dienste"*, asset references (`index-C6w5Jg7w.css`, `logo.webp`, `SID_logo.jpg (Status Is Down Logo)`, `hero-upward-signal.webp (Dreidimensionale grüne Rundfunksignal...)`), and grid rule `.language-selector:focus-within { border-color:14b65b;box-shadow:0 0 0 2px 14b65b33 }`.
 4. **Interactive Detail & Feature Matrix (<section.siu-app-promo> — `Finden Sie Dienste, die bereit ble`)**:
-   - Landmark `<section class="siu-app-promo">` framing `Finden Sie Dienste, die bereit bleiben.` and `Gute Nachrichten brauchen gute Belege.` (*"Von Status Is Down überwachte Websites"*) with `#fffef8` surface cards, `#f2a30f` accents, and `.language-selector:focus-within { border-color:14b65b;box-shadow:0 0 0 2px 14b65b33 }`.
+   - Landmark `<section class="siu-app-promo">` framing `Finden Sie Dienste, die bereit bleiben.` and `Gute Nachrichten brauchen gute Belege.` (*"Von Status Is Down überwachte Websites"*) with `#fffef8` surface cards, `#085cc7` accents, and `.language-selector.is-compact select { max-width:90px }`.
 5. **Colophon & Global Directory Footer (<footer.siu-site-footer> — `https://statusisup.com/`)**:
    - Landmark `<footer class="siu-site-footer">` anchoring `Status Is UP — Index für Service` footer links (`Launch Kit · Toolkits · Preise · Lerne Siu kennen`), copy *"Belege beginnen bei Status Is Down"*, and `#cbd3c9` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -202,11 +203,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `statusisup-com` (**Status Is UP — Index für Service-Uptime, Performance & Zuverlässigkeit** — `https://statusisup.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f3ea` canvas, `#111d2f` ink, `#f2a30f` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#f5f3ea` canvas, `#000000` ink, `#085cc7` accent).
 - **Identity & Domain Context**: Entdecken Sie Dienste mit geringer beobachteter Ausfallaktivität über einen quellverknüpften Index für Service-Uptime, Performance und Zu...
-- **Primary Substrate**: `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#111d2f`, **Accent / Highlight**: `#f2a30f`.
+- **Primary Substrate**: `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#085cc7`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#111d2f` primary typography and `#f2a30f` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f3ea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#085cc7` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo Black` for display copy (`WEITERMACHEN.`) with `Manrope` and `DM Mono`.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 31.68px`, padding `57.6px`) with `cubic-bezier(.23,1,.32,1)` easing.
 
@@ -236,11 +237,12 @@ Declare and consume these exact custom properties extracted from `statusisup-com
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f3ea` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#111d2f` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fffef8` — grounded in `var(--card)` in `:root`
-- **Interactive Accent / Highlight**: `#f2a30f` — grounded in `.rating-stars button.is-selected { color: #f2a30f }`
-- **Secondary / Muted Copy**: `#8f9a91` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#085cc7` — grounded in `var(--action-card-accent)` in `:root`
+- **Secondary / Muted Copy**: `#536074` — grounded in `var(--faq-muted)` in `:root`
 - **Structural Hairline Border**: `#cbd3c9` — grounded in `var(--border)` in `:root`
+- **Variable Token (`--foreground`)**: `#111d2f` — grounded in `var(--foreground)` in `:root`
 - **Variable Token (`--primary`)**: `#14b65b` — grounded in `var(--primary)` in `:root`
 - **Variable Token (`--primary-foreground`)**: `#112235` — grounded in `var(--primary-foreground)` in `:root`
 - **Variable Token (`--secondary`)**: `#e6ece5` — grounded in `var(--secondary)` in `:root`
@@ -271,20 +273,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `statusisup-com` (`Status Is UP — Index für Service-Uptime, Performance & Zuverlässigkeit`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.siu-site-header> — `statusisup-com`)**:
-   - DOM & Selectors: Landmark `<header class="siu-site-header">` (`1440x78px`) hosting `Status Is UP — Index für Service-Upt` navigation (`Launch Kit · Toolkits · Preise · Lerne Siu kennen`), DOM attributes (`data-siu-asset-recovery`, `data-checked-head="true"`, `data-loc="client/src/pages/Home..."`, `data-loc="client/src/components..."`), and stylesheet rule `.language-selector svg { width:.88rem;height:.88rem;color:08733a }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.siu-site-header> — `statusisup-com`)` (`statusisup-com`) adapts across `@media (max-width:720px)`, `@media (max-width: 1320px)`, `@media (max-width: 1120px)`, `@media (max-width: 960px)` with `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Launch Kit · Toolkits · Preise · Lerne Siu kennen`.
+   - DOM & Selectors: Landmark `<header class="siu-site-header">` (`1440x78px`) hosting `Status Is UP — Index für Service-Upt` navigation (`Launch Kit · Toolkits · Preise · Lerne Siu kennen`), DOM attributes (`data-loc="client/src/pages/Home..."`, `data-loc="client/src/components..."`, `data-loc="client/src/components..."`, `data-loc="client/src/components..."`), and stylesheet rule `.language-selector svg { width:.88rem;height:.88rem;color:08733a }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.siu-site-header> — statusisup-com)** (`statusisup-com`) adapts across `@media (max-width:720px)`, `@media (max-width: 1320px)`, `@media (max-width: 1120px)`, `@media (max-width: 960px)` with `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Launch Kit · Toolkits · Preise · Lerne Siu kennen`.
 2. **Hero Stage & Focal Lead (<section.hero-shell> — `WEITERMACHEN.`)**:
-   - DOM & Selectors: Landmark `<section class="hero-shell px-5">` presenting display lead `WEITERMACHEN.` and copy excerpt *"Status Is Up (SIU) ist eine Plattform zur Unterstützung der Verfü"* over `#f5f3ea` canvas and `#111d2f` ink.
-   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#f5f3ea` background with `#111d2f` headline `WEITERMACHEN.`.
+   - DOM & Selectors: Landmark `<section class="hero-shell px-5">` presenting display lead `WEITERMACHEN.` and copy excerpt *"Status Is Up (SIU) ist eine Plattform zur Unterstützung der Verfü"* over `#f5f3ea` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#f5f3ea` background with `#000000` headline `WEITERMACHEN.`.
 3. **Primary Showcase & Content Grid (<section.ticker-bar> — `Teste auf dem Smartphone, das dein`)**:
-   - DOM & Selectors: Landmark `<section class="ticker-bar">` rendering section `Teste auf dem Smartphone, das deine Besucher nutzen.` with copy *"Von Status Is Down überwachte Dienste"*, asset references (`get_counts`, `show_ads_impl_fy2021.js`, `6a949f167c6f97b4640555e1.js`, `favicon.ico`), and grid rule `.language-selector select { max-width:112px;border:0;background:transparent;color:inherit;font:inher... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.ticker-bar> — `Teste auf dem Smartphone, das dein`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 31.68px`) on desktop and Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="ticker-bar">` rendering section `Teste auf dem Smartphone, das deine Besucher nutzen.` with copy *"Von Status Is Down überwachte Dienste"*, asset references (`index-C6w5Jg7w.css`, `logo.webp`, `SID_logo.jpg (Status Is Down Logo)`, `hero-upward-signal.webp (Dreidimensionale grüne Rundfunksignal...)`), and grid rule `.language-selector:focus-within { border-color:14b65b;box-shadow:0 0 0 2px 14b65b33 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.ticker-bar> — Teste auf dem Smartphone, das dein)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 31.68px`) on desktop and Single-column vertical stack at `390px` viewport width with `57.6px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.siu-app-promo> — `Finden Sie Dienste, die bereit ble`)**:
-   - DOM & Selectors: Landmark `<section class="siu-app-promo">` framing `Finden Sie Dienste, die bereit bleiben.` and `Gute Nachrichten brauchen gute Belege.` (*"Von Status Is Down überwachte Websites"*) with `#fffef8` surface cards, `#f2a30f` accents, and `.language-selector:focus-within { border-color:14b65b;box-shadow:0 0 0 2px 14b65b33 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.siu-app-promo> — `Finden Sie Dienste, die bereit ble`)` uses `50%`, `999px`, `9px`, `2.4rem` radii, `#f2a30f` highlights, and assets (get_counts, show_ads_impl_fy2021.js, 6a949f167c6f97b4640555e1.js).
+   - DOM & Selectors: Landmark `<section class="siu-app-promo">` framing `Finden Sie Dienste, die bereit bleiben.` and `Gute Nachrichten brauchen gute Belege.` (*"Von Status Is Down überwachte Websites"*) with `#fffef8` surface cards, `#085cc7` accents, and `.language-selector.is-compact select { max-width:90px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.siu-app-promo> — Finden Sie Dienste, die bereit ble)** uses `50%`, `999px`, `9px`, `2.4rem` radii, `#085cc7` highlights, and assets (index-C6w5Jg7w.css, logo.webp, SID_logo.jpg (Status Is Down Logo)).
 5. **Colophon & Global Directory Footer (<footer.siu-site-footer> — `https://statusisup.com/`)**:
    - DOM & Selectors: Landmark `<footer class="siu-site-footer">` anchoring `Status Is UP — Index für Service` footer links (`Launch Kit · Toolkits · Preise · Lerne Siu kennen`), copy *"Belege beginnen bei Status Is Down"*, and `#cbd3c9` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.siu-site-footer> — `https://statusisup.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `57.6px` lateral canvas padding with `31.68px` grid gap and attributes (data-siu-asset-recovery, data-checked-head="true", data-loc="client/src/pages/Home...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.siu-site-footer> — https://statusisup.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `57.6px` lateral canvas padding with `31.68px` grid gap and attributes (data-loc="client/src/pages/Home...", data-loc="client/src/components...", data-loc="client/src/components...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Status Is Up (SIU) ist eine Plattform zur Unterstützung der Verfügbarkeit für Webs..."*
@@ -296,20 +298,21 @@ Scaffold `statusisup-com` (`Status Is UP — Index für Service-Uptime, Performa
 - **Primary Easing Functions**: `cubic-bezier(.23,1,.32,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`statusisup-com`)**:
 - `.language-selector svg { width:.88rem;height:.88rem;color:08733a }`
-- `.language-selector select { max-width:112px;border:0;background:transparent;color:inherit;font:inher... }`
 - `.language-selector:focus-within { border-color:14b65b;box-shadow:0 0 0 2px 14b65b33 }`
-- `.language-selector.is-compact { min-height:31px;padding:.25rem .32rem }`
 - `.language-selector.is-compact select { max-width:90px }`
+- `.language-selector { font-size:.52rem }`
+- `.sid-monitor-copyright { color:inherit;text-decoration:none;text-underline-offset:.2em }`
 - **Per-Selector Transition Rules**:
 - **Selector `.siu-site-footer-brand img`**: `transition: transform .18s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
-- **Selector `.siu-site-nav-link`**: `transition: color .16s cubic-bezier(.23,1,.32,1),background-color .16s cub...` extracted from `statusisup-com` stylesheet.
-- **Selector `.siu-site-nav-link:after`**: `transition: transform .18s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
+- **Selector `.siu-site-menu summary svg:last-child`**: `transition: transform .16s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
+- **Selector `.wiki-card-image img`**: `transition: transform .24s cubic-bezier(.23,1,.32,1)` extracted from `statusisup-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.23,1,.32,1)`)**: Governs interactive state transitions across `<header.siu-site-header>` and `<section.ticker-bar>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-shell>` and `<section.ticker-bar>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5277px` across 7 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WEITERMACHEN. (0%) -> Teste auf dem Smartphone, d... (19%) -> FINDEN SIE DIENSTE, DIE BER... (39%) -> GUTE NACHRICHTEN BRAUCHEN G... (58%) -> Beobachten (78%) -> IHR GRÜNES LICHT KANN MEHR... (97%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.16s, 0.16s, 0.16s cubic-bezier(0.23, 1, 0.32, 1), ease, ease`.
+- **Dynamic Hero Entry Choreography (`statusisup-com`)**: Orchestrate `<section.hero-shell>` (`WEITERMACHEN.`, `158.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.23,1,.32,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`statusisup-com`)**: Implement `native` progression up to `5277px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`statusisup-com`)**: WEITERMACHEN. (0%) -> Teste auf dem Smartphone, d... (19%) -> FINDEN SIE DIENSTE, DIE BER... (39%) -> GUTE NACHRICHTEN BRAUCHEN G... (58%) -> Beobachten (78%) -> IHR GRÜNES LICHT KANN MEHR... (97%) -> Footer (100%).
+- **Hover Micro-Interaction (`statusisup-com` · `primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.16s, 0.16s, 0.16s cubic-bezier(0.23, 1, 0.32, 1), ease, ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `statusisup-com`.

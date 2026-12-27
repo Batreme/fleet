@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-zzdp-nl"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-zzdp-nl"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Al meer dan 70 jaar betekenisvolle architectuur · ZZDP** (`https://www.zzdp.nl/`). Bij ZZDP combineren we vakmanschap en visie in betekenisvolle architectuur. Met meer dan 70 jaar ervaring realiseren we ontwerpen waarin...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#12366b` ink, `#ff2800` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#12366b` primary typography and `#ff2800` accents.
   - **Grounded Typographic Hierarchy**: Uses `HelveticaNowDisplay` across display (`ZZDP`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2.13333vw`, padding `2.66667vw`) with `cubic-bezier(.48,0,.03,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2.13333vw`, padding `2.66667vw`) with `cubic-bezier(.48,0,.03,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `18562px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `2.66667vw` lateral canvas padding with `2.13333vw` grid gap.
-- **Border Radius Scale**: `10px`, `8px`, `50%`, `2px`.
+- **Border Radius Scale**: `10px`, `8px`, `0.3em`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2.13333vw`).
@@ -63,11 +63,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Typography Ink** | `#12366b` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ebeae1` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2800` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#c7c6be` | `var(--secondary-ui-label-disabled-color)` in `:root` |
+| **Secondary / Muted Copy** | `#656657` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#b5b899` | `var(--primary-ui-stroke-hover-color)` in `:root` |
-| **Variable Token (`--title-color`)** | `#656657` | `var(--title-color)` in `:root` |
 | **Variable Token (`--line-color`)** | `#1a1630` | `var(--line-color)` in `:root` |
 | **Variable Token (`--accent-color`)** | `#8746e3` | `var(--accent-color)` in `:root` |
+| **Variable Token (`--primary-ui-label-disabled-color`)** | `#c7c6be` | `var(--primary-ui-label-disabled-color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,10 +99,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 48px`, `font-weight: 700`); CSS variables `--font-helvetica-now-display: "helveticaNowDisplay", "helveticaNowDisplay Fallback"`; rule `h1` (`font-size: 13.3333vw`, `line-height: 82%`, `letter-spacing: -.07em`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 48px`, `font-weight: 700`); CSS variables `--font-helvetica-now-display: "helveticaNowDisplay", "helveticaNowDisplay Fallback"`; rule `)h1` (`font-size: 2em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 120px`, `line-height: 98.4px`, `font-weight: 400`, `letter-spacing: -8.4px`); rule `h2` (`font-size: 8vw`, `line-height: 105%`, `letter-spacing: .01em`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 3.73333vw`, `line-height: 132%`, `letter-spacing: 0`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -114,9 +114,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Per-Element Transition & Choreography Rules
 - **Selector `.c-scrollbar`**: `transition: transform .3s,opacity .3s` extracted from `www-zzdp-nl` stylesheet.
 - **Selector `.u-underline-link:after`**: `transition: transform .3s cubic-bezier(.48,0,.03,1)` extracted from `www-zzdp-nl` stylesheet.
-- **Selector `scss-module__gW1A4G__u-underline-...`**: `transition: transform .3s cubic-bezier(.48,0,.03,1)` extracted from `www-zzdp-nl` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.48,0,.03,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.vjs-styles-dimensions>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.video-js .vjs-big-play-button`**: `transition: all .4s` extracted from `www-zzdp-nl` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.48,0,.03,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.theme--red>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `18562px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -137,7 +137,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ | H1: ZZDP                                                           | │
 │ | Substrate: #ffffff | Ink: #12366b | Accent: #ff2800                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.vjs-styles-dimens) max-w: 1440px           | │
+│ | SHOWCASE GRID (<section.theme--red>) max-w: 1440px                 | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Bij ZZDP geloven wij dat arc |  | Gedreven door nalatenschap   | | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -158,7 +158,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ | HERO STAGE (<section.theme--mossLigh) — 390px Vertical Lead        | │
 │ | H1: ZZDP                                                           | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.vjs-styles-di) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<section.theme--red>) — 1-Col Stack                | │
 │ | [ Item 1: Bij ZZDP geloven wij dat architectuur meer is dan...   ] | │
 │ | [ Item 2: Gedreven door nalatenschap                             ] | │
 │ ---------------------------------------------------------------------- │
@@ -170,13 +170,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.lenis> — `www-zzdp-nl`)**:
-   - Landmark `<nav class="lenis">` (`227x18px`) hosting `Al meer dan 70 jaar betekenisvolle a` navigation (`Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`), DOM attributes (`data-next-head`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`), and stylesheet rule `.u-underline-link:after { height:.266667vw }`.
+   - Landmark `<nav class="lenis">` (`227x18px`) hosting `Al meer dan 70 jaar betekenisvolle a` navigation (`Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`), DOM attributes (`data-next-head`, `data-navbar="root"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;line-height:1.15 }`.
 2. **Hero Stage & Focal Lead (<section.theme--mossLight> — `ZZDP`)**:
    - Landmark `<section class="theme--mossLight">` presenting display lead `ZZDP` and copy excerpt *"We staan op de schouders van onze voorgangers. Met meer dan 70 ja"* over `#ffffff` canvas and `#12366b` ink.
-3. **Primary Showcase & Content Grid (<section.vjs-styles-dimensions> — `Bij ZZDP geloven wij dat architect`)**:
-   - Landmark `<section class="vjs-styles-dimensions">` rendering section `Bij ZZDP geloven wij dat architectuur meer is dan...` with copy *"Video Player is loading."*, asset references (`favicon.svg`, `HelveticaNowDisplay_Regular-s.p.1...`, `HelveticaNowDisplay_Md-s.p.16ns3u...`, `PPNeueMachina_PlainRegular-s.p.39...`), and grid rule `.default-in-animation { transform:translateY(26.6667vw) }`.
+3. **Primary Showcase & Content Grid (<section.theme--red> — `Bij ZZDP geloven wij dat architect`)**:
+   - Landmark `<section class="theme--red">` rendering section `Bij ZZDP geloven wij dat architectuur meer is dan...` with copy *"Video Player is loading."*, asset references (`HelveticaNowDisplay_Regular-s.p.1...`, `HelveticaNowDisplay_Md-s.p.16ns3u...`, `PPNeueMachina_PlainRegular-s.p.39...`, `0lhx-60z50by6.css`), and grid rule `figure { margin:1em 40px }`.
 4. **Interactive Detail & Feature Matrix (<section.theme--white> — `Gedreven door nalatenschap`)**:
-   - Landmark `<section class="theme--white">` framing `Gedreven door nalatenschap` and `Partners in design` (*"Seek to live, currently behind live"*) with `#ebeae1` surface cards, `#ff2800` accents, and `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;line-height:1.15 }`.
+   - Landmark `<section class="theme--white">` framing `Gedreven door nalatenschap` and `Partners in design` (*"Seek to live, currently behind live"*) with `#ebeae1` surface cards, `#ff2800` accents, and `pre { font-family:monospace;font-size:1em }`.
 5. **Colophon & Global Directory Footer (<footer.theme--white> — `https://www.zzdp.nl/`)**:
    - Landmark `<footer class="theme--white">` anchoring `Al meer dan 70 jaar betekenisvol` footer links (`Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`), copy *"descriptions off , selected"*, and `#b5b899` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -210,7 +210,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#12366b` primary typography and `#ff2800` accents.
   - **Grounded Typographic Hierarchy**: Uses `HelveticaNowDisplay` across display (`ZZDP`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2.13333vw`, padding `2.66667vw`) with `cubic-bezier(.48,0,.03,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2.13333vw`, padding `2.66667vw`) with `cubic-bezier(.48,0,.03,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-zzdp-nl` in your global stylesheet:
@@ -241,11 +241,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#12366b` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ebeae1` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff2800` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#c7c6be` — grounded in `var(--secondary-ui-label-disabled-color)` in `:root`
+- **Secondary / Muted Copy**: `#656657` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#b5b899` — grounded in `var(--primary-ui-stroke-hover-color)` in `:root`
-- **Variable Token (`--title-color`)**: `#656657` — grounded in `var(--title-color)` in `:root`
 - **Variable Token (`--line-color`)**: `#1a1630` — grounded in `var(--line-color)` in `:root`
 - **Variable Token (`--accent-color`)**: `#8746e3` — grounded in `var(--accent-color)` in `:root`
+- **Variable Token (`--primary-ui-label-disabled-color`)**: `#c7c6be` — grounded in `var(--primary-ui-label-disabled-color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -255,34 +255,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2.13333vw`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `2.66667vw` horizontal padding
 - **Media Queries**: `@media (max-width:47.99em)`, `@media (min-width:48em)`, `@media (min-width:0)`, `@media (min-width:23.4375em)`
-- **Corner Radii**: `10px`, `8px`, `50%`, `2px`
+- **Corner Radii**: `10px`, `8px`, `0.3em`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `HelveticaNowDisplay`
 - **Body Font Stack**: `HelveticaNowDisplay`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 48px`, `font-weight: 700`); CSS variables `--font-helvetica-now-display: "helveticaNowDisplay", "helveticaNowDisplay Fallback"`; rule `h1` (`font-size: 13.3333vw`, `line-height: 82%`, `letter-spacing: -.07em`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 48px`, `font-weight: 700`); CSS variables `--font-helvetica-now-display: "helveticaNowDisplay", "helveticaNowDisplay Fallback"`; rule `)h1` (`font-size: 2em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 120px`, `line-height: 98.4px`, `font-weight: 400`, `letter-spacing: -8.4px`); rule `h2` (`font-size: 8vw`, `line-height: 105%`, `letter-spacing: .01em`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 3.73333vw`, `line-height: 132%`, `letter-spacing: 0`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-zzdp-nl` (`Al meer dan 70 jaar betekenisvolle architectuur · ZZDP`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.lenis> — `www-zzdp-nl`)**:
-   - DOM & Selectors: Landmark `<nav class="lenis">` (`227x18px`) hosting `Al meer dan 70 jaar betekenisvolle a` navigation (`Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`), DOM attributes (`data-next-head`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`, `data-next-font="size-adjust"`), and stylesheet rule `.u-underline-link:after { height:.266667vw }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.lenis> — `www-zzdp-nl`)` (`www-zzdp-nl`) adapts across `@media (max-width:47.99em)`, `@media (min-width:48em)`, `@media (min-width:0)`, `@media (min-width:23.4375em)` with `cubic-bezier(.48,0,.03,1)`, `cubic-bezier(.5,0,0,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`.
+   - DOM & Selectors: Landmark `<nav class="lenis">` (`227x18px`) hosting `Al meer dan 70 jaar betekenisvolle a` navigation (`Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`), DOM attributes (`data-next-head`, `data-navbar="root"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;line-height:1.15 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.lenis> — www-zzdp-nl)** (`www-zzdp-nl`) adapts across `@media (max-width:47.99em)`, `@media (min-width:48em)`, `@media (min-width:0)`, `@media (min-width:23.4375em)` with `cubic-bezier(.48,0,.03,1)`, `cubic-bezier(.5,0,0,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`.
 2. **Hero Stage & Focal Lead (<section.theme--mossLight> — `ZZDP`)**:
    - DOM & Selectors: Landmark `<section class="theme--mossLight">` presenting display lead `ZZDP` and copy excerpt *"We staan op de schouders van onze voorgangers. Met meer dan 70 ja"* over `#ffffff` canvas and `#12366b` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#12366b` headline `ZZDP`.
-3. **Primary Showcase & Content Grid (<section.vjs-styles-dimensions> — `Bij ZZDP geloven wij dat architect`)**:
-   - DOM & Selectors: Landmark `<section class="vjs-styles-dimensions">` rendering section `Bij ZZDP geloven wij dat architectuur meer is dan...` with copy *"Video Player is loading."*, asset references (`favicon.svg`, `HelveticaNowDisplay_Regular-s.p.1...`, `HelveticaNowDisplay_Md-s.p.16ns3u...`, `PPNeueMachina_PlainRegular-s.p.39...`), and grid rule `.default-in-animation { transform:translateY(26.6667vw) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.vjs-styles-dimensions> — `Bij ZZDP geloven wij dat architect`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2.13333vw`) on desktop and Single-column vertical stack at `390px` viewport width with `2.66667vw` horizontal padding on mobile.
+3. **Primary Showcase & Content Grid (<section.theme--red> — `Bij ZZDP geloven wij dat architect`)**:
+   - DOM & Selectors: Landmark `<section class="theme--red">` rendering section `Bij ZZDP geloven wij dat architectuur meer is dan...` with copy *"Video Player is loading."*, asset references (`HelveticaNowDisplay_Regular-s.p.1...`, `HelveticaNowDisplay_Md-s.p.16ns3u...`, `PPNeueMachina_PlainRegular-s.p.39...`, `0lhx-60z50by6.css`), and grid rule `figure { margin:1em 40px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.theme--red> — Bij ZZDP geloven wij dat architect)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2.13333vw`) on desktop and Single-column vertical stack at `390px` viewport width with `2.66667vw` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.theme--white> — `Gedreven door nalatenschap`)**:
-   - DOM & Selectors: Landmark `<section class="theme--white">` framing `Gedreven door nalatenschap` and `Partners in design` (*"Seek to live, currently behind live"*) with `#ebeae1` surface cards, `#ff2800` accents, and `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;line-height:1.15 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.theme--white> — `Gedreven door nalatenschap`)` uses `10px`, `8px`, `50%`, `2px` radii, `#ff2800` highlights, and assets (favicon.svg, HelveticaNowDisplay_Regular-s.p.1..., HelveticaNowDisplay_Md-s.p.16ns3u...).
+   - DOM & Selectors: Landmark `<section class="theme--white">` framing `Gedreven door nalatenschap` and `Partners in design` (*"Seek to live, currently behind live"*) with `#ebeae1` surface cards, `#ff2800` accents, and `pre { font-family:monospace;font-size:1em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.theme--white> — Gedreven door nalatenschap)** uses `10px`, `8px`, `0.3em`, `50%` radii, `#ff2800` highlights, and assets (HelveticaNowDisplay_Regular-s.p.1..., HelveticaNowDisplay_Md-s.p.16ns3u..., PPNeueMachina_PlainRegular-s.p.39...).
 5. **Colophon & Global Directory Footer (<footer.theme--white> — `https://www.zzdp.nl/`)**:
    - DOM & Selectors: Landmark `<footer class="theme--white">` anchoring `Al meer dan 70 jaar betekenisvol` footer links (`Home · Projecten · Over ons · Nieuws en inzichten · Vacatures`), copy *"descriptions off , selected"*, and `#b5b899` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.theme--white> — `https://www.zzdp.nl/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2.66667vw` lateral canvas padding with `2.13333vw` grid gap and attributes (data-next-head, data-next-font="size-adjust", data-next-font="size-adjust").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.theme--white> — https://www.zzdp.nl/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2.66667vw` lateral canvas padding with `2.13333vw` grid gap and attributes (data-next-head, data-navbar="root", data-nimg="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We staan op de schouders van onze voorgangers. Met meer dan 70 jaar aan ervaring,..."*
@@ -293,21 +293,23 @@ Scaffold `www-zzdp-nl` (`Al meer dan 70 jaar betekenisvolle architectuur · ZZDP
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.48,0,.03,1)`, `cubic-bezier(.5,0,0,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-zzdp-nl`)**:
-- `.u-underline-link:after { height:.266667vw }`
-- `.default-in-animation { transform:translateY(26.6667vw) }`
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;line-height:1.15 }`
-- `section { display:block }`
-- `main { display:block }`
+- `figure { margin:1em 40px }`
+- `pre { font-family:monospace;font-size:1em }`
+- `dfn { font-style:italic }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.c-scrollbar`**: `transition: transform .3s,opacity .3s` extracted from `www-zzdp-nl` stylesheet.
 - **Selector `.u-underline-link:after`**: `transition: transform .3s cubic-bezier(.48,0,.03,1)` extracted from `www-zzdp-nl` stylesheet.
-- **Selector `scss-module__gW1A4G__u-underline-...`**: `transition: transform .3s cubic-bezier(.48,0,.03,1)` extracted from `www-zzdp-nl` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.48,0,.03,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.vjs-styles-dimensions>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.video-js .vjs-big-play-button`**: `transition: all .4s` extracted from `www-zzdp-nl` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.48,0,.03,1)`)**: Governs interactive state transitions across `<nav.lenis>` and `<section.theme--red>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `18562px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Hero (0%) -> Bij ZZDP geloven wij dat ar... (5%) -> Section @ 19% (19%) -> ONS VERHAAL (34%) -> ONS VERHAAL (48%) -> ONZE GESCHIEDENIS (63%) -> ONZE GESCHIEDENIS (77%) -> ONZE GESCHIEDENIS (82%).
-- **Multi-Page Routes**: Scaffold internal routes `/project/scarlet` (detail, direct), `/contact` (about, direct), `/project/pc-hoofstraat-7` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-zzdp-nl`)**: Orchestrate `<section.theme--mossLight>` (`ZZDP`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.48,0,.03,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-zzdp-nl`)**: Implement `native` progression up to `18562px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-zzdp-nl`)**: Hero (0%) -> Bij ZZDP geloven wij dat ar... (5%) -> Section @ 19% (19%) -> ONS VERHAAL (34%) -> ONS VERHAAL (48%) -> ONZE GESCHIEDENIS (63%) -> ONZE GESCHIEDENIS (77%) -> ONZE GESCHIEDENIS (82%).
+- **Hover & State Micro-Physics (`www-zzdp-nl`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.theme--mossLight>` and `<section.theme--red>` with `cubic-bezier(.48,0,.03,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-zzdp-nl`)**: Scaffold internal routes `/project/scarlet` (detail, direct), `/contact` (about, direct), `/project/pc-hoofstraat-7` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-zzdp-nl`.

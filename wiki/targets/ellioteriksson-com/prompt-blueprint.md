@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ellioteriksson-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ellioteriksson-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#c6f432` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#6b6b6b` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: ellioteriksson-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Elliot Eriksson — UI/UX, web & brand design, Stockholm & Åland** (`https://ellioteriksson.com/`). Elliot Eriksson is a design technologist in Stockholm, designing clear, accessible websites and interfaces from first sketch to final pol...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#c6f432` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#6b6b6b` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0c0c` primary typography and `#c6f432` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0c0c` primary typography and `#6b6b6b` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`I’m elliot, an award winning design `) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 6px`, padding `5px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 6px`, padding `5px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6522px` / doc `7424px`), Mobile `390×1744px` (`assets/mobile-journey.webp`, `2` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `5px` lateral canvas padding with `6px` grid gap.
-- **Border Radius Scale**: `999px`, `0px 0px 12px 12px`, `6px`, `var(--radius-img)`.
+- **Border Radius Scale**: `999px`, `6px`, `36px`, `10px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 6px`).
@@ -62,9 +62,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#0c0c0c` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f3f3` | `var(--surface)` in `:root` |
-| **Interactive Accent / Highlight** | `#c6f432` | `var(--accent)` in `:root` |
+| **Interactive Accent / Highlight** | `#6b6b6b` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#6b6b6b` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#e1e1e1` | `var(--rule)` in `:root` (`0c0c0c1f`) |
+| **Variable Token (`--accent`)** | `#c6f432` | `var(--accent)` in `:root` |
 | **Variable Token (`--kind-client`)** | `#ff6fae` | `var(--kind-client)` in `:root` |
 | **Variable Token (`--kind-personal`)** | `#ff5a36` | `var(--kind-personal)` in `:root` |
 
@@ -78,8 +79,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--kind-agency` | `var(--highlight)` | Design System Custom Token |
 | `--kind-client` | `#ff6fae` | Color / Atmospheric Token |
 | `--kind-personal` | `#ff5a36` | Color / Atmospheric Token |
-| `--font-wordmark` | `var(--font-wordmark-face,"Gossip"), Georgia, serif` | Typography / Scale Token |
-| `--font-mono` | `var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace` | Typography / Scale Token |
+| `--font-wordmark` | `var(--font-wordmark-face, "Gossip"), Georgia, serif` | Typography / Scale Token |
+| `--font-mono` | `var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace` | Typography / Scale Token |
 | `--gutter` | `3vw` | Layout / Spatial Grid Token |
 | `--gap` | `11px` | Layout / Spatial Grid Token |
 | `--header-h` | `52px` | Layout / Spatial Grid Token |
@@ -100,8 +101,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 37.44px`, `line-height: 38.9376px`, `font-weight: 400`, `letter-spacing: -1.3104px`); CSS variables `--fs-display: clamp(36px, 4vw, 72px)`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 57.6px`, `line-height: 59.904px`, `font-weight: 400`, `letter-spacing: -2.592px`); CSS variables `--fs-lg: clamp(24px, 2.4vw, 40px)`.
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `,.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.45`, `letter-spacing: -.01em`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`).
 
 ---
 
@@ -115,10 +116,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Selector `.icon`**: `transition: transform .4s var(--ease-out)` extracted from `ellioteriksson-com` stylesheet.
 - **Selector `.skip-link`**: `transition: transform .2s` extracted from `ellioteriksson-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.showcase>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7424px`, deepest scrollY reached `6522px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 - **Hover Physics (`primary_cta` · `elliot eriksson elliot eriksson`)**: Computed transition `0s` / `ease` (no static color/transform shift captured at rest).
 - **Hover Physics (`first_card` · `iris-card`)**: `transform`: `matrix(0.89094, 0, 0, 0...` -> `matrix(0.929883, 0, 0,...`; `opacity`: `0.795074` -> `0.868254` (`transition-duration: 0s`, `timing: ease`).
 - **Route Transition Architecture**: First internal navigation (`/cases`) measured as `SPA` in `1663ms`.
@@ -136,7 +137,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: I’m elliot, an award winning design technologist...            | │
-│ | Substrate: #ffffff | Ink: #0c0c0c | Accent: #c6f432                | │
+│ | Substrate: #ffffff | Ink: #0c0c0c | Accent: #6b6b6b                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.showcase>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,15 +172,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `ellioteriksson-com`)**:
-   - Landmark `<header class="site-header">` (`1440x53px`) hosting `Elliot Eriksson — UI/UX, web & brand` navigation (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="site-header">` (`1440x53px`) hosting `Elliot Eriksson — UI/UX, web & brand` navigation (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), DOM attributes (`data-reveal`, `data-layout="featured"`, `data-cursor="View case"`, `data-wide`), and stylesheet rule `img { max-width:100%;height:auto;display:block }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `I’m elliot, an award winning desig`)**:
    - Landmark `<section class="hero">` presenting display lead `I’m elliot, an award winning design technologist...` and copy excerpt *"CURRENTLY IN STOCKHOLM14:22"* over `#ffffff` canvas and `#0c0c0c` ink.
 3. **Primary Showcase & Content Grid (<section.showcase> — `I’m Elliot , an award winning desi`)**:
-   - Landmark `<section class="showcase showcase--roomy">` rendering section `I’m Elliot , an award winning design technologist...` with copy *"Design technologist"*, asset references (`1dm-4pi_h5ujm.js`, `41lrt_djk18al.js`, `1x62cbew_54xo.js`, `2jqd0dpb7brv_.js`), and grid rule `img { max-width:100%;height:auto;display:block }`.
+   - Landmark `<section class="showcase showcase--roomy">` rendering section `I’m Elliot , an award winning design technologist...` with copy *"Based in Stockholm B a s e d i n S t o c k h o l m"*, asset references (`cdn.sanity.io`, `ellioteriksson.com`, `apple-icon-196xyf.png`, `797e433ab948586e-s.p.1v5bejj26fx9...`), and grid rule `.display { font-size:var(--fs-display);letter-spacing:-.045em;line-height:1.04 }`.
 4. **Interactive Detail & Feature Matrix (<section.projects> — `Selected work Selected work`)**:
-   - Landmark `<section class="projects">` framing `Selected work Selected work` and `More projects` (*"Based in Stockholm B a s e d i n S t o c k h o l m"*) with `#f3f3f3` surface cards, `#c6f432` accents, and `button { font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;backgro... }`.
+   - Landmark `<section class="projects">` framing `Selected work Selected work` and `More projects` (*"View all V i e w a l l"*) with `#f3f3f3` surface cards, `#6b6b6b` accents, and `.muted { color:var(--muted) }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://ellioteriksson.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `Elliot Eriksson — UI/UX, web & b` footer links (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), copy *"Based in Stockholm"*, and `#e1e1e1` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `Elliot Eriksson — UI/UX, web & b` footer links (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), copy *"A handful of recent projects across product, web and brand, "*, and `#e1e1e1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `I’m elliot, an award winning design technologist...` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `13%`): Active landmark `Selected work Selected work` · sticky/fixed elements: `1`
@@ -205,13 +206,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `ellioteriksson-com` (**Elliot Eriksson — UI/UX, web & brand design, Stockholm & Åland** — `https://ellioteriksson.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#c6f432` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#0c0c0c` ink, `#6b6b6b` accent).
 - **Identity & Domain Context**: Elliot Eriksson is a design technologist in Stockholm, designing clear, accessible websites and interfaces from first sketch to final pol...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0c0c0c`, **Accent / Highlight**: `#c6f432`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0c0c0c`, **Accent / Highlight**: `#6b6b6b`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0c0c` primary typography and `#c6f432` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c0c0c` primary typography and `#6b6b6b` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`I’m elliot, an award winning design `) and body copy, paired with `Geist Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 6px`, padding `5px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 6px`, padding `5px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `ellioteriksson-com` in your global stylesheet:
@@ -225,8 +226,8 @@ Declare and consume these exact custom properties extracted from `ellioteriksson
   --kind-agency: var(--highlight); /* Design System Custom Token (ellioteriksson-com) */
   --kind-client: #ff6fae; /* Color / Atmospheric Token (ellioteriksson-com) */
   --kind-personal: #ff5a36; /* Color / Atmospheric Token (ellioteriksson-com) */
-  --font-wordmark: var(--font-wordmark-face,"Gossip"), Georgia, serif; /* Typography / Scale Token (ellioteriksson-com) */
-  --font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace; /* Typography / Scale Token (ellioteriksson-com) */
+  --font-wordmark: var(--font-wordmark-face, "Gossip"), Georgia, serif; /* Typography / Scale Token (ellioteriksson-com) */
+  --font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace; /* Typography / Scale Token (ellioteriksson-com) */
   --gutter: 3vw; /* Layout / Spatial Grid Token (ellioteriksson-com) */
   --gap: 11px; /* Layout / Spatial Grid Token (ellioteriksson-com) */
   --header-h: 52px; /* Layout / Spatial Grid Token (ellioteriksson-com) */
@@ -241,9 +242,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#0c0c0c` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f3f3` — grounded in `var(--surface)` in `:root`
-- **Interactive Accent / Highlight**: `#c6f432` — grounded in `var(--accent)` in `:root`
+- **Interactive Accent / Highlight**: `#6b6b6b` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#6b6b6b` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#e1e1e1` — grounded in `var(--rule)` in `:root` (`0c0c0c1f`)
+- **Variable Token (`--accent`)**: `#c6f432` — grounded in `var(--accent)` in `:root`
 - **Variable Token (`--kind-client`)**: `#ff6fae` — grounded in `var(--kind-client)` in `:root`
 - **Variable Token (`--kind-personal`)**: `#ff5a36` — grounded in `var(--kind-personal)` in `:root`
 
@@ -255,7 +257,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 6px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `5px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)`, `@media (max-width:767px)`, `@media (min-width:1024px)`
-- **Corner Radii**: `999px`, `0px 0px 12px 12px`, `6px`, `var(--radius-img)`
+- **Corner Radii**: `999px`, `6px`, `36px`, `10px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
@@ -263,52 +265,53 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Geist Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 37.44px`, `line-height: 38.9376px`, `font-weight: 400`, `letter-spacing: -1.3104px`); CSS variables `--fs-display: clamp(36px, 4vw, 72px)`
 - **H2 Section Rule**: live computed `h2` (`font-size: 57.6px`, `line-height: 59.904px`, `font-weight: 400`, `letter-spacing: -2.592px`); CSS variables `--fs-lg: clamp(24px, 2.4vw, 40px)`
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face,"Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `,.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--fs-body: 16px`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.45`, `letter-spacing: -.01em`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 23.2px`, `font-weight: 400`, `letter-spacing: -0.16px`); CSS variables `--font-mono: var(--font-mono-face, "Geist Mono"), ui-monospace, Menlo, monospace`, `--font-mono-face: "Geist Mono", "Geist Mono Fallback"`; rule `.mono` (`font-size: 12px`, `line-height: 1.4`, `letter-spacing: .02em`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ellioteriksson-com` (`Elliot Eriksson — UI/UX, web & brand design, Stockholm & Åland`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `ellioteriksson-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x53px`) hosting `Elliot Eriksson — UI/UX, web & brand` navigation (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-sdkn="@vercel/analytics/next"`, `data-sdkv="2.0.1"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `ellioteriksson-com`)` (`ellioteriksson-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)`, `@media (max-width:767px)`, `@media (min-width:1024px)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x53px`) hosting `Elliot Eriksson — UI/UX, web & brand` navigation (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), DOM attributes (`data-reveal`, `data-layout="featured"`, `data-cursor="View case"`, `data-wide`), and stylesheet rule `img { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — ellioteriksson-com)** (`ellioteriksson-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)`, `@media (max-width:767px)`, `@media (min-width:1024px)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`.
 2. **Hero Stage & Focal Lead (<section.hero> — `I’m elliot, an award winning desig`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `I’m elliot, an award winning design technologist...` and copy excerpt *"CURRENTLY IN STOCKHOLM14:22"* over `#ffffff` canvas and `#0c0c0c` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#0c0c0c` headline `I’m elliot, an award winning design technologist...`.
 3. **Primary Showcase & Content Grid (<section.showcase> — `I’m Elliot , an award winning desi`)**:
-   - DOM & Selectors: Landmark `<section class="showcase showcase--roomy">` rendering section `I’m Elliot , an award winning design technologist...` with copy *"Design technologist"*, asset references (`1dm-4pi_h5ujm.js`, `41lrt_djk18al.js`, `1x62cbew_54xo.js`, `2jqd0dpb7brv_.js`), and grid rule `img { max-width:100%;height:auto;display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.showcase> — `I’m Elliot , an award winning desi`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 6px`) on desktop and Single-column vertical stack at `390px` viewport width with `5px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="showcase showcase--roomy">` rendering section `I’m Elliot , an award winning design technologist...` with copy *"Based in Stockholm B a s e d i n S t o c k h o l m"*, asset references (`cdn.sanity.io`, `ellioteriksson.com`, `apple-icon-196xyf.png`, `797e433ab948586e-s.p.1v5bejj26fx9...`), and grid rule `.display { font-size:var(--fs-display);letter-spacing:-.045em;line-height:1.04 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.showcase> — I’m Elliot , an award winning desi)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 6px`) on desktop and Single-column vertical stack at `390px` viewport width with `5px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.projects> — `Selected work Selected work`)**:
-   - DOM & Selectors: Landmark `<section class="projects">` framing `Selected work Selected work` and `More projects` (*"Based in Stockholm B a s e d i n S t o c k h o l m"*) with `#f3f3f3` surface cards, `#c6f432` accents, and `button { font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;backgro... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.projects> — `Selected work Selected work`)` uses `999px`, `0px 0px 12px 12px`, `6px`, `var(--radius-img)` radii, `#c6f432` highlights, and assets (1dm-4pi_h5ujm.js, 41lrt_djk18al.js, 1x62cbew_54xo.js).
+   - DOM & Selectors: Landmark `<section class="projects">` framing `Selected work Selected work` and `More projects` (*"View all V i e w a l l"*) with `#f3f3f3` surface cards, `#6b6b6b` accents, and `.muted { color:var(--muted) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.projects> — Selected work Selected work)** uses `999px`, `6px`, `36px`, `10px` radii, `#6b6b6b` highlights, and assets (cdn.sanity.io, ellioteriksson.com, apple-icon-196xyf.png).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://ellioteriksson.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Elliot Eriksson — UI/UX, web & b` footer links (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), copy *"Based in Stockholm"*, and `#e1e1e1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://ellioteriksson.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `5px` lateral canvas padding with `6px` grid gap and attributes (data-precedence="next", data-href="/_next/static/immutab...", data-sdkn="@vercel/analytics/next").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Elliot Eriksson — UI/UX, web & b` footer links (`Home H o m e · Cases C a s e s · EN E N – English · SV S V – Svenska`), copy *"A handful of recent projects across product, web and brand, "*, and `#e1e1e1` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://ellioteriksson.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `5px` lateral canvas padding with `6px` grid gap and attributes (data-reveal, data-layout="featured", data-cursor="View case").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CURRENTLY IN STOCKHOLM14:22"*
-- Copy Excerpt 2: *"Design technologist"*
-- Copy Excerpt 3: *"Based in Stockholm B a s e d i n S t o c k h o l m"*
-- Copy Excerpt 4: *"Based in Stockholm"*
+- Copy Excerpt 2: *"Based in Stockholm B a s e d i n S t o c k h o l m"*
+- Copy Excerpt 3: *"View all V i e w a l l"*
+- Copy Excerpt 4: *"A handful of recent projects across product, web and brand, each with the thinking..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`ellioteriksson-com`)**:
-- `after { box-sizing:border-box }`
 - `img { max-width:100%;height:auto;display:block }`
-- `button { font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;backgro... }`
-- `selection { background:var(--highlight);color:var(--on-highlight) }`
-- `focus-visible { outline:2px solid var(--fg);outline-offset:3px }`
+- `.display { font-size:var(--fs-display);letter-spacing:-.045em;line-height:1.04 }`
+- `.muted { color:var(--muted) }`
+- `.arrow-link { color:var(--muted);transition:color .3s }`
+- `.icon { vertical-align:-.1em;width:.9em;height:.9em;transition:transform .4s var... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.arrow-link`**: `transition: color .3s` extracted from `ellioteriksson-com` stylesheet.
 - **Selector `.icon`**: `transition: transform .4s var(--ease-out)` extracted from `ellioteriksson-com` stylesheet.
 - **Selector `.skip-link`**: `transition: transform .2s` extracted from `ellioteriksson-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.showcase>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7424px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: I’m elliot, an award winnin... (0%) -> Selected work Selected work (13%) -> MORE PROJECTS (26%) -> Pilates Plus (39%) -> Brand & identity (65%) -> Portfolio (78%) -> LET’S TALK LET’S TALK (91%) -> Footer (100%).
-- **Hover Micro-Interaction (`first_card`)**: Animate `transform, opacity` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/cases` (listing, SPA), `/case/the-stash` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ellioteriksson-com`)**: Orchestrate `<section.hero>` (`I’m elliot, an award winning desi...`, `37.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`ellioteriksson-com`)**: Implement `native` progression up to `7424px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ellioteriksson-com`)**: I’m elliot, an award winnin... (0%) -> Selected work Selected work (13%) -> MORE PROJECTS (26%) -> Pilates Plus (39%) -> Brand & identity (65%) -> Portfolio (78%) -> LET’S TALK LET’S TALK (91%) -> Footer (100%).
+- **Hover Micro-Interaction (`ellioteriksson-com` · `first_card`)**: Animate `transform, opacity` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`ellioteriksson-com`)**: Scaffold internal routes `/cases` (listing, SPA), `/case/the-stash` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ellioteriksson-com`.

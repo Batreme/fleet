@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: exspeedia-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "exspeedia-com"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
+capture_quality_note: "preloader text observed during capture (preloader text 'loading' (25 chars visible))"
 archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#005aeb`)"
 ---
 
@@ -31,7 +32,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 
 - **Brand Essence & Persona**: **Official IShowSpeed Travel Site Powered by Expedia** (`https://exspeedia.com`). The official IShowSpeed travel website powered by Expedia. Book trips inspired by Speed’s real travels, enter sweepstakes, and earn rewards.
 - **Final Redirected URL**: [https://speed.expedia.com/](https://speed.expedia.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Capture Quality Note**: preloader text observed during capture (preloader text 'loading' (25 chars visible))
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#005aeb`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#030c1d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#005aeb` accents.
@@ -46,7 +48,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap.
-- **Border Radius Scale**: `.25rem`, `var(--radius-2xl)`, `4px`, `2147483647px`.
+- **Border Radius Scale**: `0.25rem`, `1rem`, `4px`, `9999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`).
@@ -62,14 +64,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#030c1d` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `8 { background-color: black }` (`#000000`) |
+| **Elevated Surface / Card Substrate** | `#008000` | `.bg-green-300 { background-color: green }` (`#008000`) |
 | **Interactive Accent / Highlight** | `#005aeb` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#575b6e` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#808080` | `.text-gray-200 { color: gray }` (`#808080`) |
 | **Structural Hairline Border** | `#808080` | `.border-gray-200 { border-color: #808080 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
+| `--font-sans` | `"Centra No2", ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--font-serif` | `ui-serif, Georgia, Cambria, "Times New Roman", Times, serif` | Typography / Scale Token |
 | `--color-red-50` | `oklch(97.1% .013 17.38)` | Brand / Palette Token |
 | `--color-red-100` | `oklch(93.6% .032 17.717)` | Brand / Palette Token |
@@ -85,7 +88,6 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 | `--color-orange-50` | `oklch(98% .016 73.684)` | Brand / Palette Token |
 | `--color-orange-100` | `oklch(95.4% .038 75.164)` | Brand / Palette Token |
 | `--color-orange-200` | `oklch(90.1% .076 70.697)` | Brand / Palette Token |
-| `--color-orange-300` | `oklch(83.7% .128 66.29)` | Brand / Palette Token |
 
 ---
 
@@ -97,10 +99,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 14.4px`, `font-weight: 800`, `letter-spacing: -3.52px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-size: 1.5rem`, `line-height: 1.2`).
-- **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.5rem`, `line-height: 1.25`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 48px`, `line-height: 1.08`, `font-weight: 800`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `).h1` (`font-size: 48px`).
+- **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `).h2` (`font-size: 40px`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: .75em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 13.008px`, `line-height: 19.512px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 13.008px`, `line-height: 19.512px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,10 +112,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `exspeedia-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `exspeedia-com` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `exspeedia-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.grid>` and `<section.ot-hide>`.
+- **Selector `.fade-leave-active`**: `transition: opacity .25s` extracted from `exspeedia-com` stylesheet.
+- **Selector `.slide-right-leave-active`**: `transition: opacity .3s,transform .3s` extracted from `exspeedia-com` stylesheet.
+- **Selector `.slide-left-leave-active`**: `transition: opacity .3s,transform .3s` extracted from `exspeedia-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.grid>` and `<div.pointer-events-none>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
@@ -130,16 +132,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 │ ====================================================================== │
 │ [ <header.grid> (1440px)              | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.ot-sdk-row> (w=1440px)                        | │
+│ | HERO STAGE: <div.clouds-layer> (w=1440px)                          | │
 │ | H1: GO PLACES LIKE                                                 | │
 │ | Substrate: #030c1d | Ink: #ffffff | Accent: #005aeb                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.ot-hide>) max-w: 96rem                     | │
+│ | SHOWCASE GRID (<div.pointer-events-none>) max-w: 96rem             | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | checkbox label label         |  | exspeedia-com Interactive Ma | | │
+│ | | Go places like               |  | exspeedia-com Interactive Ma | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.fixed>) — exspeedia-com Archive            | │
+│ | DETAIL MODULE (<div.fixed>) — exspeedia-com Archive                | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.inset-0>    ) | https://exspeedia.com                │
 └────────────────────────────────────────────────────────────────────────┘
@@ -152,14 +154,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 │ ====================================================================== │
 │ [ HEADER BAR (<header.grid>           ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.ot-sdk-row>) — 390px Vertical Lead            | │
+│ | HERO STAGE (<div.clouds-layer>) — 390px Vertical Lead              | │
 │ | H1: GO PLACES LIKE                                                 | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.ot-hide>) — 1-Col Stack                   | │
-│ | [ Item 1: checkbox label label                                   ] | │
+│ | SHOWCASE STACK (<div.pointer-events-no) — 1-Col Stack              | │
+│ | [ Item 1: Go places like                                         ] | │
 │ | [ Item 2: exspeedia-com Interactive Matrix                       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.fixed>) — 1-Col (exspeedia-com Arch)        | │
+│ | DETAIL STACK (<div.fixed>) — 1-Col (exspeedia-com Arch)            | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.inset-0>    ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -167,13 +169,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#030c1d` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.grid> — `exspeedia-com`)**:
-   - Landmark `<header class="grid">` (`1440px`) hosting `Official IShowSpeed Travel Site Powe` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-navigate-track="reload"`, `data-document-language="true"`, `data-domain-script="019d9c05-c22b-757a-b8..."`, `data-v-app`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-2. **Hero Stage & Focal Lead (<section.ot-sdk-row> — `GO PLACES LIKE`)**:
-   - Landmark `<section class="ot-sdk-row ot-cat-grp">` presenting display lead `GO PLACES LIKE` and copy excerpt *"checkbox label label"* over `#030c1d` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.ot-hide> — `checkbox label label`)**:
-   - Landmark `<section class="ot-hide ot-pc-scrollbar">` rendering section `checkbox label label` with copy *"GO PLACES LIKE"*, asset references (`speed-cdn.expedia.com`, `d2848tzd1fqvrv.cloudfront.net`, `cdn.usefathom.com`, `favicon-96x96.png`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-4. **Interactive Detail & Feature Matrix (<section.fixed> — `exspeedia-com Interactive Matrix`)**:
-   - Landmark `<section class="fixed">` framing `exspeedia-com Interactive Matrix` and `exspeedia-com Archive & Directory` (*"checkbox label label"*) with `#000000` surface cards, `#005aeb` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<header class="grid">` (`1440px`) hosting `Official IShowSpeed Travel Site Powe` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-app`, `data-v-65e90bfd`, `data-v-d2aff3b9`, `data-engine="three.js r184"`), and stylesheet rule `small { font-size:80% }`.
+2. **Hero Stage & Focal Lead (<div.clouds-layer> — `GO PLACES LIKE`)**:
+   - Landmark `<div class="clouds-layer">` presenting display lead `GO PLACES LIKE` and copy excerpt *"checkbox label label"* over `#030c1d` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<div.pointer-events-none> — `Go places like`)**:
+   - Landmark `<div class="pointer-events-none">` rendering section `Go places like` with copy *"GO PLACES LIKE"*, asset references (`speed-cdn.expedia.com`, `d2848tzd1fqvrv.cloudfront.net`, `cdn.usefathom.com`, `app-Do7lN0eD.css`), and grid rule `sub { bottom:-.25em }`.
+4. **Interactive Detail & Feature Matrix (<div.fixed> — `exspeedia-com Interactive Matrix`)**:
+   - Landmark `<div class="fixed">` framing `exspeedia-com Interactive Matrix` and `exspeedia-com Archive & Directory` (*"Go places like"*) with `#008000` surface cards, `#005aeb` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.inset-0> — `https://exspeedia.com`)**:
    - Landmark `<footer class="inset-0">` anchoring `Official IShowSpeed Travel Site ` footer links (`Overview · Index · Archive · About · Contact`), copy *"exspeedia-com Interactive Matrix"*, and `#808080` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -202,6 +204,7 @@ Declare and consume these exact custom properties extracted from `exspeedia-com`
 
 :root {
   /* Official IShowSpeed Travel Site Powered by Expedia (exspeedia-com) — Live-Grounded CSS Variables */
+  --font-sans: "Centra No2", ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (exspeedia-com) */
   --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; /* Typography / Scale Token (exspeedia-com) */
   --color-red-50: oklch(97.1% .013 17.38); /* Brand / Palette Token (exspeedia-com) */
   --color-red-100: oklch(93.6% .032 17.717); /* Brand / Palette Token (exspeedia-com) */
@@ -217,16 +220,15 @@ Declare and consume these exact custom properties extracted from `exspeedia-com`
   --color-orange-50: oklch(98% .016 73.684); /* Brand / Palette Token (exspeedia-com) */
   --color-orange-100: oklch(95.4% .038 75.164); /* Brand / Palette Token (exspeedia-com) */
   --color-orange-200: oklch(90.1% .076 70.697); /* Brand / Palette Token (exspeedia-com) */
-  --color-orange-300: oklch(83.7% .128 66.29); /* Brand / Palette Token (exspeedia-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#030c1d` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `8 { background-color: black }` (`#000000`)
+- **Elevated Surface / Card Substrate**: `#008000` — grounded in `.bg-green-300 { background-color: green }` (`#008000`)
 - **Interactive Accent / Highlight**: `#005aeb` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#575b6e` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#808080` — grounded in `.text-gray-200 { color: gray }` (`#808080`)
 - **Structural Hairline Border**: `#808080` — grounded in `.border-gray-200 { border-color: #808080 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -237,34 +239,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding
 - **Media Queries**: `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)`
-- **Corner Radii**: `.25rem`, `var(--radius-2xl)`, `4px`, `2147483647px`
+- **Corner Radii**: `0.25rem`, `1rem`, `4px`, `9999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Centra No2`
 - **Body Font Stack**: `Centra No2`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 14.4px`, `font-weight: 800`, `letter-spacing: -3.52px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-size: 1.5rem`, `line-height: 1.2`)
-- **H2 Section Rule**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.5rem`, `line-height: 1.25`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 48px`, `line-height: 1.08`, `font-weight: 800`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `).h1` (`font-size: 48px`)
+- **H2 Section Rule**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `).h2` (`font-size: 40px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: .75em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 13.008px`, `line-height: 19.512px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 13.008px`, `line-height: 19.512px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `exspeedia-com` (`Official IShowSpeed Travel Site Powered by Expedia`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.grid> — `exspeedia-com`)**:
-   - DOM & Selectors: Landmark `<header class="grid">` (`1440px`) hosting `Official IShowSpeed Travel Site Powe` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-navigate-track="reload"`, `data-document-language="true"`, `data-domain-script="019d9c05-c22b-757a-b8..."`, `data-v-app`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.grid> — `exspeedia-com`)` (`exspeedia-com`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<section.ot-sdk-row> — `GO PLACES LIKE`)**:
-   - DOM & Selectors: Landmark `<section class="ot-sdk-row ot-cat-grp">` presenting display lead `GO PLACES LIKE` and copy excerpt *"checkbox label label"* over `#030c1d` canvas and `#ffffff` ink.
+   - DOM & Selectors: Landmark `<header class="grid">` (`1440px`) hosting `Official IShowSpeed Travel Site Powe` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-app`, `data-v-65e90bfd`, `data-v-d2aff3b9`, `data-engine="three.js r184"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.grid> — exspeedia-com)** (`exspeedia-com`) adapts across `@media (width>=40rem)`, `@media (width>=48rem)`, `@media (width>=64rem)`, `@media (width>=80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+2. **Hero Stage & Focal Lead (<div.clouds-layer> — `GO PLACES LIKE`)**:
+   - DOM & Selectors: Landmark `<div class="clouds-layer">` presenting display lead `GO PLACES LIKE` and copy excerpt *"checkbox label label"* over `#030c1d` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#030c1d` background with `#ffffff` headline `GO PLACES LIKE`.
-3. **Primary Showcase & Content Grid (<section.ot-hide> — `checkbox label label`)**:
-   - DOM & Selectors: Landmark `<section class="ot-hide ot-pc-scrollbar">` rendering section `checkbox label label` with copy *"GO PLACES LIKE"*, asset references (`speed-cdn.expedia.com`, `d2848tzd1fqvrv.cloudfront.net`, `cdn.usefathom.com`, `favicon-96x96.png`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.ot-hide> — `checkbox label label`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.fixed> — `exspeedia-com Interactive Matrix`)**:
-   - DOM & Selectors: Landmark `<section class="fixed">` framing `exspeedia-com Interactive Matrix` and `exspeedia-com Archive & Directory` (*"checkbox label label"*) with `#000000` surface cards, `#005aeb` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.fixed> — `exspeedia-com Interactive Matrix`)` uses `.25rem`, `var(--radius-2xl)`, `4px`, `2147483647px` radii, `#005aeb` highlights, and assets (speed-cdn.expedia.com, d2848tzd1fqvrv.cloudfront.net, cdn.usefathom.com).
+3. **Primary Showcase & Content Grid (<div.pointer-events-none> — `Go places like`)**:
+   - DOM & Selectors: Landmark `<div class="pointer-events-none">` rendering section `Go places like` with copy *"GO PLACES LIKE"*, asset references (`speed-cdn.expedia.com`, `d2848tzd1fqvrv.cloudfront.net`, `cdn.usefathom.com`, `app-Do7lN0eD.css`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.pointer-events-none> — Go places like)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<div.fixed> — `exspeedia-com Interactive Matrix`)**:
+   - DOM & Selectors: Landmark `<div class="fixed">` framing `exspeedia-com Interactive Matrix` and `exspeedia-com Archive & Directory` (*"Go places like"*) with `#008000` surface cards, `#005aeb` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.fixed> — exspeedia-com Interactive Matrix)** uses `0.25rem`, `1rem`, `4px`, `9999px` radii, `#005aeb` highlights, and assets (speed-cdn.expedia.com, d2848tzd1fqvrv.cloudfront.net, cdn.usefathom.com).
 5. **Colophon & Global Directory Footer (<footer.inset-0> — `https://exspeedia.com`)**:
    - DOM & Selectors: Landmark `<footer class="inset-0">` anchoring `Official IShowSpeed Travel Site ` footer links (`Overview · Index · Archive · About · Contact`), copy *"exspeedia-com Interactive Matrix"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.inset-0> — `https://exspeedia.com`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-navigate-track="reload", data-document-language="true", data-domain-script="019d9c05-c22b-757a-b8...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.inset-0> — https://exspeedia.com)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-v-app, data-v-65e90bfd, data-v-d2aff3b9).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"checkbox label label"*
@@ -272,20 +274,22 @@ Scaffold `exspeedia-com` (`Official IShowSpeed Travel Site Powered by Expedia`) 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`exspeedia-com`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `exspeedia-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `exspeedia-com` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `exspeedia-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.grid>` and `<section.ot-hide>`.
+- **Selector `.fade-leave-active`**: `transition: opacity .25s` extracted from `exspeedia-com` stylesheet.
+- **Selector `.slide-right-leave-active`**: `transition: opacity .3s,transform .3s` extracted from `exspeedia-com` stylesheet.
+- **Selector `.slide-left-leave-active`**: `transition: opacity .3s,transform .3s` extracted from `exspeedia-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.grid>` and `<div.pointer-events-none>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: GO PLACES LIKE (0%).
+- **Dynamic Hero Entry Choreography (`exspeedia-com`)**: Orchestrate `<div.clouds-layer>` (`GO PLACES LIKE`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`exspeedia-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`exspeedia-com`)**: GO PLACES LIKE (0%).
+- **Hover & State Micro-Physics (`exspeedia-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.clouds-layer>` and `<div.pointer-events-none>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `exspeedia-com`.

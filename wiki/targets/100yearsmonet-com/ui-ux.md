@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: 100yearsmonet-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -40,9 +40,6 @@ http_status: 200
 | **Interactive Accent / Highlight** | `#fbf3c6` | `.mui .mui-gslot .btn--solid { background: #fbf3c6 }` |
 | **Secondary / Muted Copy** | `#e5dce9` | live computed `body` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#8c8c8c` | `.mui .mui-go:active { border-color: #8c8c8c }` |
-| **Variable Token (`--mui-cream`)** | `#fcf4e9` | `var(--mui-cream)` in stylesheet |
-| **Variable Token (`--mui-ink`)** | `#282b36` | `var(--mui-ink)` in stylesheet |
-| **Variable Token (`--mui-night`)** | `#15141f` | `var(--mui-night)` in stylesheet |
 
 ---
 
@@ -56,26 +53,26 @@ http_status: 200
 | `--bx` | `50%` | Dimension / Scale Token |
 | `--by` | `46%` | Dimension / Scale Token |
 | `--ch` | `150px` | Dimension / Scale Token |
-| `--mui-cream` | `#FCF4E9` | Color / Atmospheric Token |
-| `--mui-cream-rgb` | `252 244 233` | Design System Custom Token |
-| `--mui-ink` | `#282B36` | Typography Ink Token |
-| `--mui-night` | `#15141f` | Color / Atmospheric Token |
-| `--mui-serif` | `"Quelia","Iowan Old Style",Georgia,serif` | Typography / Scale Token |
-| `--mui-sans` | `"Manrope","Helvetica Neue",Arial,system-ui,sans-serif` | Typography / Scale Token |
-| `--mui-ui` | `"Manrope","Helvetica Neue",Arial,system-ui,sans-serif` | Dimension / Scale Token |
 | `--100yearsmonet-co-bg` | `#000000` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--100yearsmonet-co-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
+| `--100yearsmonet-co-surface` | `#141006` | Surface Substrate (computed-derived) |
+| `--100yearsmonet-co-accent` | `#fbf3c6` | Interactive Accent (computed-derived) |
+| `--100yearsmonet-co-muted` | `#e5dce9` | Secondary Ink (computed-derived) |
+| `--100yearsmonet-co-border` | `#8c8c8c` | Structural Border (computed-derived) |
+| `--100yearsmonet-co-container` | `1440px` | Container Bound (computed-derived) |
+| `--100yearsmonet-co-gap` | `16px` | Grid Gutter (computed-derived) |
+| `--100yearsmonet-co-pad` | `40px` | Lateral Padding (computed-derived) |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.mui-hud> — `100yearsmonet-com`)**:
-   - Landmark `<header class="mui-hud mui-hud--top">` (`1360x0px`) hosting `Monet 100 — A century without Claude` navigation (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), DOM attributes (`data-title-stay`, `data-enter="sound"`, `data-v="Dawn"`, `data-card="impression"`), and stylesheet rule `body { background:000 }`.
+   - Landmark `<header class="mui-hud mui-hud--top">` (`1360x0px`) hosting `Monet 100 — A century without Claude` navigation (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), DOM attributes (`data-title-stay`, `data-enter="sound"`, `data-v="Dawn"`, `data-card="impression"`), and stylesheet rule `body { margin:0;background:000;color:e5dce9;font:12px Arial,sans-serif }`.
 2. **Hero Stage & Focal Lead (<section.mui-hero> — `100 years without Monet`)**:
    - Landmark `<section class="mui-hero">` presenting display lead `100 years without Monet` and copy excerpt *"He died at Giverny on 5 December 1926. A century later, walk on t"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.mui-card> — `100 Years without Monet`)**:
-   - Landmark `<article class="mui-card">` rendering section `100 Years without Monet` with copy *"Claude Monet died at Giverny on 5 December 1926. A hundred years "*, asset references (`favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`, `quelia.woff2`), and grid rule `canvas { position:fixed;inset:0;width:100%;height:100% }`.
+   - Landmark `<article class="mui-card">` rendering section `100 Years without Monet` with copy *"Claude Monet died at Giverny on 5 December 1926. A hundred years "*, asset references (`site.webmanifest`, `quelia.woff2`, `manrope.woff2`), and grid rule `journey { height:2000vh;pointer-events:none }`.
 4. **Interactive Detail & Feature Matrix (<article.mui-card:nth(2)> — `Claude Monet died at Giverny on 5 `)**:
-   - Landmark `<article class="mui-card">` framing `Claude Monet died at Giverny on 5 December 1926.` and `This experience needs JavaScript and WebGL.` (*"This experience needs JavaScript and WebGL."*) with `#141006` surface cards, `#fbf3c6` accents, and `journey { height:2000vh;pointer-events:none }`.
+   - Landmark `<article class="mui-card">` framing `Claude Monet died at Giverny on 5 December 1926.` and `This experience needs JavaScript and WebGL.` (*"This experience needs JavaScript and WebGL."*) with `#141006` surface cards, `#fbf3c6` accents, and `footer { position:fixed;bottom:28px;left:30px;right:30px;display:flex;justify-con... }`.
 5. **Colophon & Global Directory Footer (<footer.mui> — `https://100yearsmonet.com`)**:
-   - Landmark `<footer class="mui">` anchoring `Monet 100 — A century without Cl` footer links (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), copy *"Claude Monet 1926 — 2026"*, and `#8c8c8c` structural dividers.
+   - Landmark `<footer class="mui">` anchoring `Monet 100 — A century without Cl` footer links (`Musée de l’Orangerie · Musée d’Orsay · The Met · MFA Boston · Museum Barberini`), copy *"or click & hold anywhere"*, and `#8c8c8c` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-arsenals-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -37,10 +37,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#061a2b` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#222222` | `#hud canvas { background: #222222 }` |
+| **Elevated Surface / Card Substrate** | `#1a2c3c` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f0ebde` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#f0ebde` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#273844` | `#footer-cta .cta-box { border: #273844 }` |
+| **Structural Hairline Border** | `#273844` | `#menu.menu-m .menu-box { border: #273844 }` |
 
 ---
 
@@ -69,11 +69,11 @@ http_status: 200
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.el> — `www-arsenals-com`)**:
    - Landmark `<nav class="el">` (`1920x1080px`) hosting `Arsenals · Liberty is built` navigation (`Careers Careers · LinkedIn LinkedIn`), DOM attributes (`data-layout="width"`, `data-hover-style="none"`, `data-btn="frame"`, `data-el="bg-dim"`), and stylesheet rule `body { overflow-x:hidden }`.
-2. **Hero Stage & Focal Lead (<section.el> — `Arsenals`)**:
-   - Landmark `<section class="el copy">` presenting display lead `Arsenals` and copy excerpt *"Liberty is not granted. Not given. It must be built. And today it"* over `#061a2b` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.copy> — `Liberty is built`)**:
-   - Landmark `<section class="el copy">` rendering section `Liberty is built` with copy *"The Harpoon, an autonomous maritime vessel, descends from its han"*, asset references (`favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `stage { pointer-events:none;isolation:isolate;position:fixed;inset:0;overflow:hi... }`.
-4. **Interactive Detail & Feature Matrix (<section.el:nth(2)> — `A modular fleet that adapts to the`)**:
-   - Landmark `<section class="el copy">` framing `A modular fleet that adapts to the mission` and `Liberty is not granted. Not given. It must` (*"Liberty is not granted. Not given. It must"*) with `#222222` surface cards, `#f0ebde` accents, and `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`.
-5. **Colophon & Global Directory Footer (<footer.el> — `http://www.arsenals.com`)**:
-   - Landmark `<footer class="el">` anchoring `Arsenals · Liberty is built` footer links (`Careers Careers · LinkedIn LinkedIn`), copy *"be built. And today it must be rebuilt,"*, and `#273844` structural dividers.
+2. **Hero Stage & Focal Lead (<main.glints> — `Arsenals`)**:
+   - Landmark `<main class="glints">` presenting display lead `Arsenals` and copy excerpt *"Liberty is not granted. Not given. It must be built. And today it"* over `#061a2b` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.frame> — `Liberty is not granted. Not given.`)**:
+   - Landmark `<main class="frame">` rendering section `Liberty is not granted. Not given. It must be bu` with copy *"Contact Us Contact Us"*, asset references (`site.webmanifest`, `BattlingTrial-Medium.otf`, `ClearfaceStd-Regular.otf`, `index-LoZjFEfY.css`), and grid rule `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`.
+4. **Interactive Detail & Feature Matrix (<main.el> — `Contact Us Contact Us`)**:
+   - Landmark `<main class="el">` framing `Contact Us Contact Us` and `Contact Us for more information Contact Us for m` (*"Contact Us for more information Contact Us for more information"*) with `#1a2c3c` surface cards, `#f0ebde` accents, and `dim { background:0003;position:absolute;inset:0 }`.
+5. **Colophon & Global Directory Footer (<footer.has-glint> — `http://www.arsenals.com`)**:
+   - Landmark `<footer class="has-glint">` anchoring `Arsenals · Liberty is built` footer links (`Careers Careers · LinkedIn LinkedIn`), copy *"Contact Us for more information"*, and `#273844` structural dividers.

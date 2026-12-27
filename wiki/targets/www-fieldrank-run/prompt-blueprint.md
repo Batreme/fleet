@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-fieldrank-run"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-fieldrank-run"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 2
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1e1d1a` ink, `#f1efea` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1e1d1a` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-fieldrank-run
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **FieldRank: Trail and ultra rankings** (`https://www.fieldrank.run`). A season ranking of trail and ultra runners, built from race results. Overall and by distance.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1e1d1a` ink, `#f1efea` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1e1d1a` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#1e1d1a` primary typography and `#f1efea` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e1d1a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Trail and ultra rankings`) and body copy, paired with `Geist Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `var(--card-spacing)`) with `cubic-bezier(.4,0,.6,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×1656px` (`assets/desktop-journey.webp`, `2` keyframes up to `y=366px` / doc `1266px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` viewport stage).
 - **Canvas Lateral Padding & Spacing**: `var(--card-spacing)` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `8px`, `.25rem`, `1px`, `2px`.
+- **Border Radius Scale**: `8px`, `0.25rem`, `1px`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`).
@@ -60,9 +60,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1e1d1a` | `var(--foreground)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f1efea` | `var(--background)` in `:root` |
-| **Interactive Accent / Highlight** | `#f1efea` | `var(--primary-foreground)` in `:root` |
+| **Interactive Accent / Highlight** | `#1e1d1a` | `var(--primary)` in `:root` |
 | **Secondary / Muted Copy** | `#66635d` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#ddd9cf` | `var(--border)` in `:root` |
 | **Variable Token (`--card`)** | `#faf9f6` | `var(--card)` in `:root` |
@@ -102,7 +102,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 57.12px`, `font-weight: 600`, `letter-spacing: -1.96px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -112,9 +112,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-fieldrank-run` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-fieldrank-run` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-fieldrank-run` stylesheet.
+- **Selector `<header.top-0>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-fieldrank-run`.
+- **Selector `<div.light>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-fieldrank-run`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<div.min-h-screen>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<div.light>` and `<div.min-h-screen>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -139,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.light> (w=1440px)                                 | │
 │ | H1: Trail and ultra rankings                                       | │
-│ | Substrate: #ffffff | Ink: #1e1d1a | Accent: #f1efea                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #1e1d1a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.min-h-screen>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +173,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top-0> — `www-fieldrank-run`)**:
-   - Landmark `<header class="top-0 z-40">` (`1440x57px`) hosting `FieldRank: Trail and ultra rankings` navigation (`Rankings · Races`), DOM attributes (`data-precedence="next"`, `data-site="KPVLKBUA"`, `data-auto="false"`, `data-slot="button"`), and stylesheet rule `host { --shimmer-angle:20deg }`.
+   - Landmark `<header class="top-0 z-40">` (`1440x57px`) hosting `FieldRank: Trail and ultra rankings` navigation (`Rankings · Races`), DOM attributes (`data-slot="button"`, `data-variant="ghost"`, `data-size="sm"`, `data-slot="button"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<div.light> — `Trail and ultra rankings`)**:
-   - Landmark `<div class="light">` presenting display lead `Trail and ultra rankings` and copy excerpt *"A season ranking of trail and ultra runners, built from race resu"* over `#ffffff` canvas and `#1e1d1a` ink.
+   - Landmark `<div class="light">` presenting display lead `Trail and ultra rankings` and copy excerpt *"A season ranking of trail and ultra runners, built from race resu"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.min-h-screen> — `A season ranking of trail and ultr`)**:
-   - Landmark `<div class="min-h-screen">` rendering section `A season ranking of trail and ultra runners, bui` with copy *"Season in progress"*, asset references (`2oz0lep7db5t2.css`, `0jvhpaew_uadu.js`, `script.js`, `19mx3mg6lkumu.js`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<div class="min-h-screen">` rendering section `A season ranking of trail and ultra runners, bui` with copy *"Season in progress"*, asset references (`2oz0lep7db5t2.css`, `www.fieldrank.run`, `icon.svg`, `icon.png`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<div.bg-background> — `Season in progress`)**:
-   - Landmark `<div class="bg-background">` framing `Season in progress` and `2026-11-15 · Santa Ynez, CA, USA · Short · 422 r` (*"2026-11-15 · Santa Ynez, CA, USA · Short · 422 results"*) with `#f1efea` surface cards, `#f1efea` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<div class="bg-background">` framing `Season in progress` and `2026-11-15 · Santa Ynez, CA, USA · Short · 422 r` (*"2026-11-15 · Santa Ynez, CA, USA · Short · 422 results"*) with `#f1efea` surface cards, `#1e1d1a` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.text-foreground> — `https://www.fieldrank.run`)**:
    - Landmark `<footer class="text-foreground">` anchoring `FieldRank: Trail and ultra ranki` footer links (`Rankings · Races`), copy *"Santa Ynez, CA, USA"*, and `#ddd9cf` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -201,11 +200,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-fieldrank-run` (**FieldRank: Trail and ultra rankings** — `https://www.fieldrank.run`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#1e1d1a` ink, `#f1efea` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1e1d1a` accent).
 - **Identity & Domain Context**: A season ranking of trail and ultra runners, built from race results. Overall and by distance.
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1e1d1a`, **Accent / Highlight**: `#f1efea`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1e1d1a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#1e1d1a` primary typography and `#f1efea` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1e1d1a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`Trail and ultra rankings`) and body copy, paired with `Geist Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `var(--card-spacing)`) with `cubic-bezier(.4,0,.6,1)` easing.
 
@@ -235,9 +234,9 @@ Declare and consume these exact custom properties extracted from `www-fieldrank-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1e1d1a` — grounded in `var(--foreground)` in `:root`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f1efea` — grounded in `var(--background)` in `:root`
-- **Interactive Accent / Highlight**: `#f1efea` — grounded in `var(--primary-foreground)` in `:root`
+- **Interactive Accent / Highlight**: `#1e1d1a` — grounded in `var(--primary)` in `:root`
 - **Secondary / Muted Copy**: `#66635d` — grounded in `var(--muted-foreground)` in `:root`
 - **Structural Hairline Border**: `#ddd9cf` — grounded in `var(--border)` in `:root`
 - **Variable Token (`--card`)**: `#faf9f6` — grounded in `var(--card)` in `:root`
@@ -252,7 +251,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--card-spacing)` horizontal padding
 - **Media Queries**: `@media not all and (min-width:40rem)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`
-- **Corner Radii**: `8px`, `.25rem`, `1px`, `2px`
+- **Corner Radii**: `8px`, `0.25rem`, `1px`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
@@ -261,25 +260,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 56px`, `line-height: 57.12px`, `font-weight: 600`, `letter-spacing: -1.96px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-fieldrank-run` (`FieldRank: Trail and ultra rankings`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top-0> — `www-fieldrank-run`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 z-40">` (`1440x57px`) hosting `FieldRank: Trail and ultra rankings` navigation (`Rankings · Races`), DOM attributes (`data-precedence="next"`, `data-site="KPVLKBUA"`, `data-auto="false"`, `data-slot="button"`), and stylesheet rule `host { --shimmer-angle:20deg }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `www-fieldrank-run`)` (`www-fieldrank-run`) adapts across `@media not all and (min-width:40rem)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Rankings · Races`.
+   - DOM & Selectors: Landmark `<header class="top-0 z-40">` (`1440x57px`) hosting `FieldRank: Trail and ultra rankings` navigation (`Rankings · Races`), DOM attributes (`data-slot="button"`, `data-variant="ghost"`, `data-size="sm"`, `data-slot="button"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top-0> — www-fieldrank-run)** (`www-fieldrank-run`) adapts across `@media not all and (min-width:40rem)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Rankings · Races`.
 2. **Hero Stage & Focal Lead (<div.light> — `Trail and ultra rankings`)**:
-   - DOM & Selectors: Landmark `<div class="light">` presenting display lead `Trail and ultra rankings` and copy excerpt *"A season ranking of trail and ultra runners, built from race resu"* over `#ffffff` canvas and `#1e1d1a` ink.
-   - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#1e1d1a` headline `Trail and ultra rankings`.
+   - DOM & Selectors: Landmark `<div class="light">` presenting display lead `Trail and ultra rankings` and copy excerpt *"A season ranking of trail and ultra runners, built from race resu"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Trail and ultra rankings`.
 3. **Primary Showcase & Content Grid (<div.min-h-screen> — `A season ranking of trail and ultr`)**:
-   - DOM & Selectors: Landmark `<div class="min-h-screen">` rendering section `A season ranking of trail and ultra runners, bui` with copy *"Season in progress"*, asset references (`2oz0lep7db5t2.css`, `0jvhpaew_uadu.js`, `script.js`, `19mx3mg6lkumu.js`), and grid rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.min-h-screen> — `A season ranking of trail and ultr`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--card-spacing)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="min-h-screen">` rendering section `A season ranking of trail and ultra runners, bui` with copy *"Season in progress"*, asset references (`2oz0lep7db5t2.css`, `www.fieldrank.run`, `icon.svg`, `icon.png`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.min-h-screen> — A season ranking of trail and ultr)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--card-spacing)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.bg-background> — `Season in progress`)**:
-   - DOM & Selectors: Landmark `<div class="bg-background">` framing `Season in progress` and `2026-11-15 · Santa Ynez, CA, USA · Short · 422 r` (*"2026-11-15 · Santa Ynez, CA, USA · Short · 422 results"*) with `#f1efea` surface cards, `#f1efea` accents, and `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.bg-background> — `Season in progress`)` uses `8px`, `.25rem`, `1px`, `2px` radii, `#f1efea` highlights, and assets (2oz0lep7db5t2.css, 0jvhpaew_uadu.js, script.js).
+   - DOM & Selectors: Landmark `<div class="bg-background">` framing `Season in progress` and `2026-11-15 · Santa Ynez, CA, USA · Short · 422 r` (*"2026-11-15 · Santa Ynez, CA, USA · Short · 422 results"*) with `#f1efea` surface cards, `#1e1d1a` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.bg-background> — Season in progress)** uses `8px`, `0.25rem`, `1px`, `2px` radii, `#1e1d1a` highlights, and assets (2oz0lep7db5t2.css, www.fieldrank.run, icon.svg).
 5. **Colophon & Global Directory Footer (<footer.text-foreground> — `https://www.fieldrank.run`)**:
    - DOM & Selectors: Landmark `<footer class="text-foreground">` anchoring `FieldRank: Trail and ultra ranki` footer links (`Rankings · Races`), copy *"Santa Ynez, CA, USA"*, and `#ddd9cf` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.text-foreground> — `https://www.fieldrank.run`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `var(--card-spacing)` lateral canvas padding with `4px` grid gap and attributes (data-precedence="next", data-site="KPVLKBUA", data-auto="false").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.text-foreground> — https://www.fieldrank.run)** aligns to `1440px` (full-bleed `100%` viewport stage) with `var(--card-spacing)` lateral canvas padding with `4px` grid gap and attributes (data-slot="button", data-variant="ghost", data-size="sm").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A season ranking of trail and ultra runners, built from race results. Overall and..."*
@@ -290,22 +289,23 @@ Scaffold `www-fieldrank-run` (`FieldRank: Trail and ultra rankings`) with these 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-fieldrank-run`)**:
-- `host { --shimmer-angle:20deg }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-fieldrank-run` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-fieldrank-run` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-fieldrank-run` stylesheet.
+- **Selector `<header.top-0>`**: `transition: opacity 0.3s cubic-bezier(.4,0,.6,1), transform 0.3s cubic-bezier(.4,0,.6,1)` calibrated for `www-fieldrank-run`.
+- **Selector `<div.light>`**: `transition: transform 0.55s cubic-bezier(.4,0,.6,1), opacity 0.55s cubic-bezier(.4,0,.6,1)` calibrated for `www-fieldrank-run`.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<div.min-h-screen>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<div.light>` and `<div.min-h-screen>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `1266px` across 2 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Trail and ultra rankings (0%) -> Footer / Bottom (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Settings`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/rankings` (other, SPA), `/races` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-fieldrank-run`)**: Orchestrate `<div.light>` (`Trail and ultra rankings`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-fieldrank-run`)**: Implement `native` progression up to `1266px` across `2` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-fieldrank-run`)**: Trail and ultra rankings (0%) -> Footer / Bottom (100%).
+- **Navigation Drawer / Menu State (`www-fieldrank-run`)**: Replicate interactive menu toggle (`Settings`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-fieldrank-run`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.light>` and `<div.min-h-screen>` with `cubic-bezier(.4,0,.6,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-fieldrank-run`)**: Scaffold internal routes `/rankings` (other, SPA), `/races` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-fieldrank-run`.

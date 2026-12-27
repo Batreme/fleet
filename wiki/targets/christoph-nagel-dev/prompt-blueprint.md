@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: christoph-nagel-dev"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "christoph-nagel-dev"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#000000`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#ff4b3e`)"
 ---
 
 # UI Design System & Master Generation Blueprint: christoph-nagel-dev
@@ -30,10 +30,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Christoph Nagel · Webentwickler, Fotograf & Videograf in Dorsten** (`https://christoph-nagel.dev/`). Christoph Nagel aus Dorsten: Webentwicklung mit WordPress, HTML, CSS und JavaScript. Einblicke in eigene Projekte, Fotografie und Videogr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#000000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#ff4b3e`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#000000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff4b3e` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Anton` for display copy (`CHRISTOPH NAGEL Webentwickler, Fotog`) with `Manrope`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28.8px`, padding `0.75rem`) with `cubic-bezier(0.19,1,0.22,1)` easing and GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -61,11 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#080808` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0a0a0a` | `.site-shell { background: #0a0a0a }` |
-| **Interactive Accent / Highlight** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#111111` | `body { background: #111111 }` |
+| **Interactive Accent / Highlight** | `#ff4b3e` | `var(--red)` in `:root` |
 | **Secondary / Muted Copy** | `#f4f4f1` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#343434` | `var(--line)` in `:root` (`rgba(255, 255, 255, 0.18)`) |
-| **Variable Token (`--red`)** | `#ff4b3e` | `var(--red)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -97,7 +96,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 15.2px`, `line-height: 22.04px`, `font-weight: 400`, `letter-spacing: 0.608px`); rule `.hero-title` (`font-size: clamp(4rem, 13vw, 12.8rem)`, `line-height: 0.84`, `letter-spacing: -0.005em`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 187.2px`, `line-height: 1.08`, `font-weight: 400`); rule `.hero-title` (`font-size: clamp(4rem, 13vw, 12.8rem)`, `line-height: 0.84`, `letter-spacing: -0.005em`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 187.2px`, `line-height: 157.248px`, `font-weight: 400`, `letter-spacing: -0.936px`); rule `h2` (`font-size: clamp(2.25rem, 4.25vw, 4.7rem)`, `line-height: 1.15`, `letter-spacing: -0.018em`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: clamp(0.9rem, 1vw, 1rem)`, `line-height: 1.68`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--label-width: 150px`, `--label-top: 52%`, `--label-z-index: 40`.
@@ -112,7 +111,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 ### Per-Element Transition & Choreography Rules
 - **Selector `.skip-link`**: `transition: transform 180ms ease` extracted from `christoph-nagel-dev` stylesheet.
 - **Selector `.content-shade`**: `transition: opacity 700ms ease` extracted from `christoph-nagel-dev` stylesheet.
-- **Selector `.home-mark`**: `transition: background-color 200ms ease, border-color 200ms ease, transfor...` extracted from `christoph-nagel-dev` stylesheet.
+- **Selector `.site-nav button`**: `transition: color 120ms ease` extracted from `christoph-nagel-dev` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.19,1,0.22,1)`)**: Governs interactive state transitions across `<header.topbar>` and `<section.panel--content>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -134,7 +133,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.panel> (w=1440px)                             | │
 │ | H1: CHRISTOPH NAGEL Webentwickler, Fotograf und Video...           | │
-│ | Substrate: #080808 | Ink: #ffffff | Accent: #000000                | │
+│ | Substrate: #080808 | Ink: #ffffff | Accent: #ff4b3e                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.panel--content>) max-w: 1440px             | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,15 +168,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.topbar> — `christoph-nagel-dev`)**:
-   - Landmark `<header class="topbar">` (`1400x64px`) hosting `Christoph Nagel · Webentwickler, Fot` navigation (`Kontakt`), DOM attributes (`data-inline-css="/styles.css?v=8b9c708..."`, `data-inline-css="/assets/css/seo-check..."`, `data-inline-css="/assets/css/wind-labe..."`, `data-inline-css="/assets/css/site-enha..."`), and stylesheet rule `html { background: 080808; }`.
+   - Landmark `<header class="topbar">` (`1400x64px`) hosting `Christoph Nagel · Webentwickler, Fot` navigation (`Kontakt`), DOM attributes (`data-section="intro"`, `data-target="intro"`, `data-target="webentwicklung"`, `data-target="fotografie"`), and stylesheet rule `html { background: 080808; }`.
 2. **Hero Stage & Focal Lead (<section.panel> — `CHRISTOPH NAGEL Webentwickler, Fot`)**:
    - Landmark `<section class="panel panel--intro">` presenting display lead `CHRISTOPH NAGEL Webentwickler, Fotograf und Video...` and copy excerpt *"Webentwickler, Fotograf und Videograf aus Dorsten im Ruhrgebiet"* over `#080808` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.panel--content> — `Christoph Nagel Webentwickler, Fot`)**:
-   - Landmark `<section class="panel panel--content">` rendering section `Christoph Nagel Webentwickler, Fotograf und Video...` with copy *"Code. Kamera. Klartext."*, asset references (`intro.jpg`, `anton-v27-latin-regular.woff2`, `site-media.js`, `llms.txt`), and grid rule `body { background: 080808; }`.
+   - Landmark `<section class="panel panel--content">` rendering section `Christoph Nagel Webentwickler, Fotograf und Video...` with copy *"Seit 2001 beschäftige ich mich mit Webdesign und Webentwicklung. "*, asset references (`intro.jpg`, `anton-v27-latin-regular.woff2`, `llms.txt`, `site.webmanifest`), and grid rule `button { font: inherit; }`.
 4. **Interactive Detail & Feature Matrix (<section.panel:nth(2)> — `Code. Kamera. Klartext.`)**:
-   - Landmark `<section class="panel panel--content">` framing `Code. Kamera. Klartext.` and `Digitale Lösungen mit Substanz` (*"Seit 2001 beschäftige ich mich mit Webdesign und Webentwicklung. "*) with `#0a0a0a` surface cards, `#000000` accents, and `button { font: inherit; }`.
+   - Landmark `<section class="panel panel--content">` framing `Code. Kamera. Klartext.` and `Digitale Lösungen mit Substanz` (*"Auf Just a Web-Developer teile ich eigene Projekte, praktische Co"*) with `#111111` surface cards, `#ff4b3e` accents, and `.skip-link:focus { transform: translateY(0); }`.
 5. **Colophon & Global Directory Footer (<footer.legal-links> — `https://christoph-nagel.dev/`)**:
-   - Landmark `<footer class="legal-links">` anchoring `Christoph Nagel · Webentwickler,` footer links (`Kontakt`), copy *"Auf Just a Web-Developer teile ich eigene Projekte, praktisc"*, and `#343434` structural dividers.
+   - Landmark `<footer class="legal-links">` anchoring `Christoph Nagel · Webentwickler,` footer links (`Kontakt`), copy *"Gute Webentwicklung beginnt für mich nicht mit der ersten Ze"*, and `#343434` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `CHRISTOPH NAGEL Webentwickler, Fotograf und Video...` · sticky/fixed elements: `4`
 - **Step 02** (`y=0px`, `8%`): Active landmark `CHRISTOPH NAGEL Webentwickler, Fotograf und Video...` · sticky/fixed elements: `5`
@@ -201,11 +200,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `christoph-nagel-dev` (**Christoph Nagel · Webentwickler, Fotograf & Videograf in Dorsten** — `https://christoph-nagel.dev/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#000000`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#080808` / `#ff4b3e`).
 - **Identity & Domain Context**: Christoph Nagel aus Dorsten: Webentwicklung mit WordPress, HTML, CSS und JavaScript. Einblicke in eigene Projekte, Fotografie und Videogr...
-- **Primary Substrate**: `#080808` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#000000`.
+- **Primary Substrate**: `#080808` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ff4b3e`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#000000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080808` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff4b3e` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Anton` for display copy (`CHRISTOPH NAGEL Webentwickler, Fotog`) with `Manrope`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28.8px`, padding `0.75rem`) with `cubic-bezier(0.19,1,0.22,1)` easing and GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -236,11 +235,10 @@ Declare and consume these exact custom properties extracted from `christoph-nage
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#080808` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#0a0a0a` — grounded in `.site-shell { background: #0a0a0a }`
-- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#111111` — grounded in `body { background: #111111 }`
+- **Interactive Accent / Highlight**: `#ff4b3e` — grounded in `var(--red)` in `:root`
 - **Secondary / Muted Copy**: `#f4f4f1` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#343434` — grounded in `var(--line)` in `:root` (`rgba(255, 255, 255, 0.18)`)
-- **Variable Token (`--red`)**: `#ff4b3e` — grounded in `var(--red)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -256,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Anton`
 - **Body Font Stack**: `Manrope`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 15.2px`, `line-height: 22.04px`, `font-weight: 400`, `letter-spacing: 0.608px`); rule `.hero-title` (`font-size: clamp(4rem, 13vw, 12.8rem)`, `line-height: 0.84`, `letter-spacing: -0.005em`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 187.2px`, `line-height: 1.08`, `font-weight: 400`); rule `.hero-title` (`font-size: clamp(4rem, 13vw, 12.8rem)`, `line-height: 0.84`, `letter-spacing: -0.005em`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 187.2px`, `line-height: 157.248px`, `font-weight: 400`, `letter-spacing: -0.936px`); rule `h2` (`font-size: clamp(2.25rem, 4.25vw, 4.7rem)`, `line-height: 1.15`, `letter-spacing: -0.018em`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: clamp(0.9rem, 1vw, 1rem)`, `line-height: 1.68`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--label-width: 150px`, `--label-top: 52%`, `--label-z-index: 40`
@@ -264,46 +262,47 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `christoph-nagel-dev` (`Christoph Nagel · Webentwickler, Fotograf & Videograf in Dorsten`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.topbar> — `christoph-nagel-dev`)**:
-   - DOM & Selectors: Landmark `<header class="topbar">` (`1400x64px`) hosting `Christoph Nagel · Webentwickler, Fot` navigation (`Kontakt`), DOM attributes (`data-inline-css="/styles.css?v=8b9c708..."`, `data-inline-css="/assets/css/seo-check..."`, `data-inline-css="/assets/css/wind-labe..."`, `data-inline-css="/assets/css/site-enha..."`), and stylesheet rule `html { background: 080808; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.topbar> — `christoph-nagel-dev`)` (`christoph-nagel-dev`) adapts across `@media (min-width: 901px) and (max-width: 1937px)`, `@media (max-width: 900px)`, `@media (max-width: 620px)`, `@media (prefers-reduced-motion: reduce)` with `cubic-bezier(0.19,1,0.22,1)`, `cubic-bezier(.2,.75,.2,1)`, `cubic-bezier(.15,.62,.28,1)` transitions and links `Kontakt`.
+   - DOM & Selectors: Landmark `<header class="topbar">` (`1400x64px`) hosting `Christoph Nagel · Webentwickler, Fot` navigation (`Kontakt`), DOM attributes (`data-section="intro"`, `data-target="intro"`, `data-target="webentwicklung"`, `data-target="fotografie"`), and stylesheet rule `html { background: 080808; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.topbar> — christoph-nagel-dev)** (`christoph-nagel-dev`) adapts across `@media (min-width: 901px) and (max-width: 1937px)`, `@media (max-width: 900px)`, `@media (max-width: 620px)`, `@media (prefers-reduced-motion: reduce)` with `cubic-bezier(0.19,1,0.22,1)`, `cubic-bezier(.2,.75,.2,1)`, `cubic-bezier(.15,.62,.28,1)` transitions and links `Kontakt`.
 2. **Hero Stage & Focal Lead (<section.panel> — `CHRISTOPH NAGEL Webentwickler, Fot`)**:
    - DOM & Selectors: Landmark `<section class="panel panel--intro">` presenting display lead `CHRISTOPH NAGEL Webentwickler, Fotograf und Video...` and copy excerpt *"Webentwickler, Fotograf und Videograf aus Dorsten im Ruhrgebiet"* over `#080808` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#080808` background with `#ffffff` headline `CHRISTOPH NAGEL Webentwickler, Fotograf und Video...`.
 3. **Primary Showcase & Content Grid (<section.panel--content> — `Christoph Nagel Webentwickler, Fot`)**:
-   - DOM & Selectors: Landmark `<section class="panel panel--content">` rendering section `Christoph Nagel Webentwickler, Fotograf und Video...` with copy *"Code. Kamera. Klartext."*, asset references (`intro.jpg`, `anton-v27-latin-regular.woff2`, `site-media.js`, `llms.txt`), and grid rule `body { background: 080808; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.panel--content> — `Christoph Nagel Webentwickler, Fot`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28.8px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.75rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="panel panel--content">` rendering section `Christoph Nagel Webentwickler, Fotograf und Video...` with copy *"Seit 2001 beschäftige ich mich mit Webdesign und Webentwicklung. "*, asset references (`intro.jpg`, `anton-v27-latin-regular.woff2`, `llms.txt`, `site.webmanifest`), and grid rule `button { font: inherit; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.panel--content> — Christoph Nagel Webentwickler, Fot)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28.8px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.75rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.panel:nth(2)> — `Code. Kamera. Klartext.`)**:
-   - DOM & Selectors: Landmark `<section class="panel panel--content">` framing `Code. Kamera. Klartext.` and `Digitale Lösungen mit Substanz` (*"Seit 2001 beschäftige ich mich mit Webdesign und Webentwicklung. "*) with `#0a0a0a` surface cards, `#000000` accents, and `button { font: inherit; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.panel:nth(2)> — `Code. Kamera. Klartext.`)` uses `50%`, `999px`, `0.9rem`, `1.3rem` radii, `#000000` highlights, and assets (intro.jpg, anton-v27-latin-regular.woff2, site-media.js).
+   - DOM & Selectors: Landmark `<section class="panel panel--content">` framing `Code. Kamera. Klartext.` and `Digitale Lösungen mit Substanz` (*"Auf Just a Web-Developer teile ich eigene Projekte, praktische Co"*) with `#111111` surface cards, `#ff4b3e` accents, and `.skip-link:focus { transform: translateY(0); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.panel:nth(2)> — Code. Kamera. Klartext.)** uses `50%`, `999px`, `0.9rem`, `1.3rem` radii, `#ff4b3e` highlights, and assets (intro.jpg, anton-v27-latin-regular.woff2, llms.txt).
 5. **Colophon & Global Directory Footer (<footer.legal-links> — `https://christoph-nagel.dev/`)**:
-   - DOM & Selectors: Landmark `<footer class="legal-links">` anchoring `Christoph Nagel · Webentwickler,` footer links (`Kontakt`), copy *"Auf Just a Web-Developer teile ich eigene Projekte, praktisc"*, and `#343434` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.legal-links> — `https://christoph-nagel.dev/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.75rem` lateral canvas padding with `28.8px` grid gap and attributes (data-inline-css="/styles.css?v=8b9c708...", data-inline-css="/assets/css/seo-check...", data-inline-css="/assets/css/wind-labe...").
+   - DOM & Selectors: Landmark `<footer class="legal-links">` anchoring `Christoph Nagel · Webentwickler,` footer links (`Kontakt`), copy *"Gute Webentwicklung beginnt für mich nicht mit der ersten Ze"*, and `#343434` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.legal-links> — https://christoph-nagel.dev/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.75rem` lateral canvas padding with `28.8px` grid gap and attributes (data-section="intro", data-target="intro", data-target="webentwicklung").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Webentwickler, Fotograf und Videograf aus Dorsten im Ruhrgebiet"*
-- Copy Excerpt 2: *"Code. Kamera. Klartext."*
-- Copy Excerpt 3: *"Seit 2001 beschäftige ich mich mit Webdesign und Webentwicklung. Seit 2014 arbeite..."*
-- Copy Excerpt 4: *"Auf Just a Web-Developer teile ich eigene Projekte, praktische Code-Beispiele und..."*
+- Copy Excerpt 2: *"Seit 2001 beschäftige ich mich mit Webdesign und Webentwicklung. Seit 2014 arbeite..."*
+- Copy Excerpt 3: *"Auf Just a Web-Developer teile ich eigene Projekte, praktische Code-Beispiele und..."*
+- Copy Excerpt 4: *"Gute Webentwicklung beginnt für mich nicht mit der ersten Zeile Code, sondern mit..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.19,1,0.22,1)`, `cubic-bezier(.2,.75,.2,1)`, `cubic-bezier(.15,.62,.28,1)`
 - **Extracted Stylesheet Rules (`christoph-nagel-dev`)**:
 - `html { background: 080808; }`
-- `body { background: 080808; }`
 - `button { font: inherit; }`
-- `h6 { font-family: "Anton", Impact, sans-serif; font-weight: 400; }`
-- `a:focus-visible { outline: 2px solid fff; outline-offset: 4px; }`
+- `.skip-link:focus { transform: translateY(0); }`
+- `.site-shell { position: relative; isolation: isolate; overflow: hidden; background: 0a... }`
+- `.video-stage { z-index: -2; overflow: hidden; background: 101010; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.skip-link`**: `transition: transform 180ms ease` extracted from `christoph-nagel-dev` stylesheet.
 - **Selector `.content-shade`**: `transition: opacity 700ms ease` extracted from `christoph-nagel-dev` stylesheet.
-- **Selector `.home-mark`**: `transition: background-color 200ms ease, border-color 200ms ease, transfor...` extracted from `christoph-nagel-dev` stylesheet.
+- **Selector `.site-nav button`**: `transition: color 120ms ease` extracted from `christoph-nagel-dev` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.19,1,0.22,1)`)**: Governs interactive state transitions across `<header.topbar>` and `<section.panel--content>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: CHRISTOPH NAGEL Webentwickl... (0%) -> CHRISTOPH NAGEL Webentwickl... (8%) -> CHRISTOPH NAGEL Webentwickl... (17%) -> Digitale Lösungen mit Substanz (25%) -> #webentwicklung (33%) -> Ein klarer Blick für den ri... (42%) -> Ein klarer Blick für den ri... (50%) -> Bewegung mit Konzept (58%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.2s, 0.2s, 0.2s ease, ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/seo-schnelltest/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`christoph-nagel-dev`)**: Orchestrate `<section.panel>` (`CHRISTOPH NAGEL Webentwickler, Fo...`, `187.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.19,1,0.22,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`christoph-nagel-dev`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`christoph-nagel-dev`)**: CHRISTOPH NAGEL Webentwickl... (0%) -> CHRISTOPH NAGEL Webentwickl... (8%) -> CHRISTOPH NAGEL Webentwickl... (17%) -> Digitale Lösungen mit Substanz (25%) -> #webentwicklung (33%) -> Ein klarer Blick für den ri... (42%) -> Ein klarer Blick für den ri... (50%) -> Bewegung mit Konzept (58%).
+- **Hover Micro-Interaction (`christoph-nagel-dev` · `primary_cta`)**: Animate `transform` with `0.2s, 0.2s, 0.2s ease, ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`christoph-nagel-dev`)**: Scaffold internal routes `/seo-schnelltest/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `christoph-nagel-dev`.

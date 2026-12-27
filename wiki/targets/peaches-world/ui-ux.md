@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: peaches-world"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,8 +36,8 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a0b0e` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f2ee` | `.sr:focus-within { background: #f2f2ee }` |
-| **Interactive Accent / Highlight** | `#ff5a00` | `html legend em { color: #ff5a00 }` |
+| **Elevated Surface / Card Substrate** | `#1e1f21` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ff5a00` | `.schild.r i { color: #ff5a00 }` |
 | **Secondary / Muted Copy** | `#f2f2ee` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#7e7e7e` | `body.voll #satz { border-color: #7e7e7e }` |
 
@@ -48,7 +48,7 @@ http_status: 200
 |---|---|---|
 | `--peaches-world-bg` | `#0a0b0e` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--peaches-world-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
-| `--peaches-world-surface` | `#f2f2ee` | Surface Substrate (computed-derived) |
+| `--peaches-world-surface` | `#1e1f21` | Surface Substrate (computed-derived) |
 | `--peaches-world-accent` | `#ff5a00` | Interactive Accent (computed-derived) |
 | `--peaches-world-muted` | `#f2f2ee` | Secondary Ink (computed-derived) |
 | `--peaches-world-border` | `#7e7e7e` | Structural Border (computed-derived) |
@@ -67,8 +67,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<div.sr> — `Peaches – Webdesign Pratteln, Base`)**:
    - Landmark `<div class="sr">` presenting display lead `Peaches – Webdesign Pratteln, Basel · Websites w` and copy excerpt *"WEB DESIGN · PRATTELN NEAR BASEL · SWITZERLAND"* over `#0a0b0e` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<div.schild> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<div class="schild">` rendering section `Featured Work & Interactive Showcase` with copy *"Web design · Pratteln near Basel · Switzerland"*, asset references (`logo.svg`, `favicon-192.png`, `favicon-48.png`, `apple-touch-icon.png`), and grid rule `oede a { font-family:var(--f-titel) }`.
+   - Landmark `<div class="schild">` rendering section `Featured Work & Interactive Showcase` with copy *"Web design · Pratteln near Basel · Switzerland"*, asset references (`logo.svg`, `space-mono-700.woff2`, `space-mono-400.woff2`, `jetbrains-mono-400.woff2`), and grid rule `html legend em { font-style:normal;color:ff5a00 }`.
 4. **Interactive Detail & Feature Matrix (<div#kopf> — `Technical Architecture & Narrative`)**:
-   - Landmark `<div id="kopf">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f2f2ee` surface cards, `#ff5a00` accents, and `runter { font-family:var(--f-titel) }`.
+   - Landmark `<div id="kopf">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#1e1f21` surface cards, `#ff5a00` accents, and `canvas { position:fixed;inset:0;width:100%;height:100%;display:block;touch-action... }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://peaches.world/`)**:
    - Landmark `<footer>` landmark anchoring `Peaches – Webdesign Pratteln, Ba` footer links (`Home · Who is talking · Work · References`), copy *"Technical Architecture & Narrative"*, and `#7e7e7e` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: bespokegroup-io"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://bespokegroup.io/"
 final_url: "https://bespokegroup.io/"
 status: analyzed

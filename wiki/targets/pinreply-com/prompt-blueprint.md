@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: pinreply-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "pinreply-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101828` ink, `#5b4cee` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#5b4cee` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: pinreply-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Website Feedback Tool for Chrome · PinReply** (`https://pinreply.com/`). Pin visual comments on websites, share screenshot reviews, and collect client replies without accounts. A free-at-launch website feedback...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101828` ink, `#5b4cee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#5b4cee` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101828` primary typography and `#5b4cee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#5b4cee` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`Website feedback. Without the back-a`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28px`, padding `12px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
@@ -60,11 +60,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#101828` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f8fafc` | `var(--canvas)` in `:root` |
 | **Interactive Accent / Highlight** | `#5b4cee` | `var(--brand)` in `:root` |
 | **Secondary / Muted Copy** | `#667085` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#e4e7ec` | `var(--line)` in `:root` |
+| **Variable Token (`--ink`)** | `#101828` | `var(--ink)` in `:root` |
 | **Variable Token (`--secondary`)** | `#344054` | `var(--secondary)` in `:root` |
 | **Variable Token (`--hover`)** | `#4938d1` | `var(--hover)` in `:root` |
 | **Variable Token (`--soft`)** | `#f5f3ff` | `var(--soft)` in `:root` |
@@ -86,7 +87,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--mint-soft` | `#f0fdf9` | Color / Atmospheric Token |
 | `--radius` | `18px` | Elevation / Border Token |
 | `--pinreply-com-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--pinreply-com-ink` | `#101828` | Primary Typography Ink (computed-derived) |
+| `--pinreply-com-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--pinreply-com-surface` | `#f8fafc` | Surface Substrate (computed-derived) |
 | `--pinreply-com-accent` | `#5b4cee` | Interactive Accent (computed-derived) |
 | `--pinreply-com-muted` | `#667085` | Secondary Ink (computed-derived) |
@@ -101,10 +102,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 82.8px`, `font-weight: 700`, `letter-spacing: -3.24px`); rule `h1` (`font-size: 46px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 700`, `letter-spacing: -1.98px`); rule `h2` (`font-size: 36px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 14px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 22.4px`, `font-weight: 600`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 82.8px`, `font-weight: 700`, `letter-spacing: -3.24px`); rule `)h1` (`font-size: clamp(42px,5.5vw,72px)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 700`, `letter-spacing: -1.98px`); rule `)h2` (`font-size: clamp(30px,4vw,44px)`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: 16px`, `line-height: 1.6`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 22.4px`, `font-weight: 600`); rule `).caption` (`font-size: 11px`).
 
 ---
 
@@ -115,7 +116,6 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.button`**: `transition: background .15s,border-color .15s` extracted from `pinreply-com` stylesheet.
-- **Selector `:after`**: `transition: none!important` extracted from `pinreply-com` stylesheet.
 - **Selector `.guide-card`**: `transition: border-color .15s,box-shadow .15s` extracted from `pinreply-com` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
@@ -139,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Website feedback. Without the back-and-forth.                  | │
-│ | Substrate: #ffffff | Ink: #101828 | Accent: #5b4cee                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #5b4cee                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +174,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `pinreply-com`)**:
-   - Landmark `<header class="header">` (`1440x81px`) hosting `Website Feedback Tool for Chrome · P` navigation (`How it works · For clients · FAQ · Guides · Add to Chrome`), DOM attributes (`data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`, `data-ads-choice="decline"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
+   - Landmark `<header class="header">` (`1440x81px`) hosting `Website Feedback Tool for Chrome · P` navigation (`How it works · For clients · FAQ · Guides · Add to Chrome`), DOM attributes (`data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Website feedback. Without the back`)**:
-   - Landmark `<section class="hero">` presenting display lead `Website feedback. Without the back-and-forth.` and copy excerpt *"A website feedback tool for Chrome. Pin a visual comment, share a"* over `#ffffff` canvas and `#101828` ink.
+   - Landmark `<section class="hero">` presenting display lead `Website feedback. Without the back-and-forth.` and copy excerpt *"A website feedback tool for Chrome. Pin a visual comment, share a"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section> — `1 Spaces for everyday living.`)**:
-   - Landmark `<section class="section">` rendering section `1 Spaces for everyday living.` with copy *"For Chrome on desktop. Free at launch. No account or payment card"*, asset references (`favicon.png`, `site.css`, `ads.js`, `pinreply-mark.svg`), and grid rule `textarea { font:inherit }`.
+   - Landmark `<section class="section">` rendering section `1 Spaces for everyday living.` with copy *"For Chrome on desktop. Free at launch. No account or payment card"*, asset references (`site.css`, `pinreply-mark.svg`, `luma-illustration.svg (Illustrated living room with a sofa a...)`), and grid rule `button { cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<article.card> — `Point. Explain. Move forward.`)**:
-   - Landmark `<article class="card">` framing `Point. Explain. Move forward.` and `Pin the change` (*"Give the headline more room above the button."*) with `#f8fafc` surface cards, `#5b4cee` accents, and `summary { -webkit-tap-highlight-color:transparent }`.
+   - Landmark `<article class="card">` framing `Point. Explain. Move forward.` and `Pin the change` (*"Give the headline more room above the button."*) with `#f8fafc` surface cards, `#5b4cee` accents, and `img { max-width:100%;height:auto }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://pinreply.com/`)**:
    - Landmark `<footer class="footer">` anchoring `Website Feedback Tool for Chrome` footer links (`How it works · For clients · FAQ · Guides · Add to Chrome`), copy *"An example review, with demonstration content."*, and `#e4e7ec` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -206,11 +206,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `pinreply-com` (**Website Feedback Tool for Chrome · PinReply** — `https://pinreply.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#101828` ink, `#5b4cee` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#5b4cee` accent).
 - **Identity & Domain Context**: Pin visual comments on websites, share screenshot reviews, and collect client replies without accounts. A free-at-launch website feedback...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#101828`, **Accent / Highlight**: `#5b4cee`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#5b4cee`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101828` primary typography and `#5b4cee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#5b4cee` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`Website feedback. Without the back-a`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 28px`, padding `12px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
@@ -231,7 +231,7 @@ Declare and consume these exact custom properties extracted from `pinreply-com` 
   --mint-soft: #f0fdf9; /* Color / Atmospheric Token (pinreply-com) */
   --radius: 18px; /* Elevation / Border Token (pinreply-com) */
   --pinreply-com-bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (pinreply-com) */
-  --pinreply-com-ink: #101828; /* Primary Typography Ink (computed-derived) (pinreply-com) */
+  --pinreply-com-ink: #000000; /* Primary Typography Ink (computed-derived) (pinreply-com) */
   --pinreply-com-surface: #f8fafc; /* Surface Substrate (computed-derived) (pinreply-com) */
   --pinreply-com-accent: #5b4cee; /* Interactive Accent (computed-derived) (pinreply-com) */
   --pinreply-com-muted: #667085; /* Secondary Ink (computed-derived) (pinreply-com) */
@@ -240,11 +240,12 @@ Declare and consume these exact custom properties extracted from `pinreply-com` 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#101828` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f8fafc` — grounded in `var(--canvas)` in `:root`
 - **Interactive Accent / Highlight**: `#5b4cee` — grounded in `var(--brand)` in `:root`
 - **Secondary / Muted Copy**: `#667085` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#e4e7ec` — grounded in `var(--line)` in `:root`
+- **Variable Token (`--ink`)**: `#101828` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--secondary`)**: `#344054` — grounded in `var(--secondary)` in `:root`
 - **Variable Token (`--hover`)**: `#4938d1` — grounded in `var(--hover)` in `:root`
 - **Variable Token (`--soft`)**: `#f5f3ff` — grounded in `var(--soft)` in `:root`
@@ -265,28 +266,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 72px`, `line-height: 82.8px`, `font-weight: 700`, `letter-spacing: -3.24px`); rule `h1` (`font-size: 46px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 700`, `letter-spacing: -1.98px`); rule `h2` (`font-size: 36px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `p` (`font-size: 14px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 22.4px`, `font-weight: 600`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 72px`, `line-height: 82.8px`, `font-weight: 700`, `letter-spacing: -3.24px`); rule `)h1` (`font-size: clamp(42px,5.5vw,72px)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 44px`, `line-height: 50.6px`, `font-weight: 700`, `letter-spacing: -1.98px`); rule `)h2` (`font-size: clamp(30px,4vw,44px)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `)body` (`font-size: 16px`, `line-height: 1.6`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 22.4px`, `font-weight: 600`); rule `).caption` (`font-size: 11px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `pinreply-com` (`Website Feedback Tool for Chrome · PinReply`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `pinreply-com`)**:
-   - DOM & Selectors: Landmark `<header class="header">` (`1440x81px`) hosting `Website Feedback Tool for Chrome · P` navigation (`How it works · For clients · FAQ · Guides · Add to Chrome`), DOM attributes (`data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`, `data-ads-choice="decline"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `pinreply-com`)` (`pinreply-com`) adapts across `@media (max-width:900px)`, `@media (max-width:620px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:760px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `How it works · For clients · FAQ · Guides · Add to Chrome`.
+   - DOM & Selectors: Landmark `<header class="header">` (`1440x81px`) hosting `Website Feedback Tool for Chrome · P` navigation (`How it works · For clients · FAQ · Guides · Add to Chrome`), DOM attributes (`data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`, `data-ads-conversion="add-to-chrome"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:100px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — pinreply-com)** (`pinreply-com`) adapts across `@media (max-width:900px)`, `@media (max-width:620px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:760px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `How it works · For clients · FAQ · Guides · Add to Chrome`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Website feedback. Without the back`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Website feedback. Without the back-and-forth.` and copy excerpt *"A website feedback tool for Chrome. Pin a visual comment, share a"* over `#ffffff` canvas and `#101828` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#101828` headline `Website feedback. Without the back-and-forth.`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Website feedback. Without the back-and-forth.` and copy excerpt *"A website feedback tool for Chrome. Pin a visual comment, share a"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Website feedback. Without the back-and-forth.`.
 3. **Primary Showcase & Content Grid (<section.section> — `1 Spaces for everyday living.`)**:
-   - DOM & Selectors: Landmark `<section class="section">` rendering section `1 Spaces for everyday living.` with copy *"For Chrome on desktop. Free at launch. No account or payment card"*, asset references (`favicon.png`, `site.css`, `ads.js`, `pinreply-mark.svg`), and grid rule `textarea { font:inherit }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section> — `1 Spaces for everyday living.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section">` rendering section `1 Spaces for everyday living.` with copy *"For Chrome on desktop. Free at launch. No account or payment card"*, asset references (`site.css`, `pinreply-mark.svg`, `luma-illustration.svg (Illustrated living room with a sofa a...)`), and grid rule `button { cursor:pointer }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section> — 1 Spaces for everyday living.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.card> — `Point. Explain. Move forward.`)**:
-   - DOM & Selectors: Landmark `<article class="card">` framing `Point. Explain. Move forward.` and `Pin the change` (*"Give the headline more room above the button."*) with `#f8fafc` surface cards, `#5b4cee` accents, and `summary { -webkit-tap-highlight-color:transparent }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.card> — `Point. Explain. Move forward.`)` uses `10px`, `100px`, `50%`, `24px` radii, `#5b4cee` highlights, and assets (favicon.png, site.css, ads.js).
+   - DOM & Selectors: Landmark `<article class="card">` framing `Point. Explain. Move forward.` and `Pin the change` (*"Give the headline more room above the button."*) with `#f8fafc` surface cards, `#5b4cee` accents, and `img { max-width:100%;height:auto }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.card> — Point. Explain. Move forward.)** uses `10px`, `100px`, `50%`, `24px` radii, `#5b4cee` highlights, and assets (site.css, pinreply-mark.svg, luma-illustration.svg (Illustrated living room with a sofa a...)).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://pinreply.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Website Feedback Tool for Chrome` footer links (`How it works · For clients · FAQ · Guides · Add to Chrome`), copy *"An example review, with demonstration content."*, and `#e4e7ec` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://pinreply.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `28px` grid gap and attributes (data-ads-conversion="add-to-chrome", data-ads-conversion="add-to-chrome", data-ads-conversion="add-to-chrome").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://pinreply.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `28px` grid gap and attributes (data-ads-conversion="add-to-chrome", data-ads-conversion="add-to-chrome", data-ads-conversion="add-to-chrome").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A website feedback tool for Chrome. Pin a visual comment, share a screenshot revie..."*
@@ -298,21 +299,21 @@ Scaffold `pinreply-com` (`Website Feedback Tool for Chrome · PinReply`) with th
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`pinreply-com`)**:
 - `html { scroll-behavior:smooth;scroll-padding-top:100px }`
-- `textarea { font:inherit }`
-- `summary { -webkit-tap-highlight-color:transparent }`
 - `button { cursor:pointer }`
-- `button:disabled { cursor:wait;opacity:.6 }`
+- `img { max-width:100%;height:auto }`
+- `.wrap { width:min(1184px,calc(100% - 64px));margin:auto }`
+- `.nav { min-height:80px;display:flex;align-items:center;justify-content:space-be... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.button`**: `transition: background .15s,border-color .15s` extracted from `pinreply-com` stylesheet.
-- **Selector `:after`**: `transition: none!important` extracted from `pinreply-com` stylesheet.
 - **Selector `.guide-card`**: `transition: border-color .15s,box-shadow .15s` extracted from `pinreply-com` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.section>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4640px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Website feedback. Without t... (0%) -> Point. Explain. Move forward. (23%) -> The conversation. Not anoth... (45%) -> Clear feedback starts here. (68%) -> A few useful answers. (91%) -> Make the next comment clear. (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.15s, 0.15s ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/guides/how-to-give-website-feedback/` (detail, direct), `/guides/website-feedback-checklist/` (detail, direct), `/guides/annotate-a-website-in-chrome/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`pinreply-com`)**: Orchestrate `<section.hero>` (`Website feedback. Without the bac...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`pinreply-com`)**: Implement `native` progression up to `4640px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`pinreply-com`)**: Website feedback. Without t... (0%) -> Point. Explain. Move forward. (23%) -> The conversation. Not anoth... (45%) -> Clear feedback starts here. (68%) -> A few useful answers. (91%) -> Make the next comment clear. (100%).
+- **Hover Micro-Interaction (`pinreply-com` · `primary_cta`)**: Animate `backgroundColor` with `0.15s, 0.15s ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`pinreply-com`)**: Scaffold internal routes `/guides/how-to-give-website-feedback/` (detail, direct), `/guides/website-feedback-checklist/` (detail, direct), `/guides/annotate-a-website-in-chrome/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `pinreply-com`.

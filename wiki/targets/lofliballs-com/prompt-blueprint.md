@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lofliballs-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lofliballs-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f4da40`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#fafeff` / `#1990c6`)"
 ---
 
 # UI Design System & Master Generation Blueprint: lofliballs-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LoFli Balls—Innovative Training Tools for Youth Athletes – Lofli** (`http://lofliballs.com`). LoFli Balls are weighted training tools with emulated stitching to mimic the feel of a real ball. Flying about half the distance of a sta...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f4da40`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#fafeff` / `#1990c6`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101820` primary typography and `#f4da40` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Alumni Sans` for display copy (`SWING HARD FLY LOW`) with `Assistant`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 64px`, padding `48px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 64px`, padding `48px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=4250px` / doc `7969px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `48px` lateral canvas padding with `64px` grid gap.
-- **Border Radius Scale**: `var(--radius)`, `var(--radius-full)`, `var(--radius-xs)`, `var(--radius-xl)`.
+- **Border Radius Scale**: `4px`, `999px`, `2px`, `24px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 64px`).
@@ -60,17 +60,18 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fafeff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#101820` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `var(--jdgm-snippet-card-color)` in `:root` |
-| **Interactive Accent / Highlight** | `#f4da40` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
 | **Secondary / Muted Copy** | `#7b7b7b` | `var(--jdgm-snippet-lighter-text-color)` in `:root` |
-| **Structural Hairline Border** | `#ffffff` | `.gw-path__reveal { stroke: #ffffff }` |
+| **Structural Hairline Border** | `#108474` | `.jdgm-btn--dark { border: #108474 }` |
 | **Variable Token (`--color-yellow-5`)** | `#fdfbee` | `var(--color-yellow-5)` in `:root` |
 | **Variable Token (`--color-yellow-50`)** | `#f8f4d9` | `var(--color-yellow-50)` in `:root` |
 | **Variable Token (`--color-yellow-100`)** | `#f6eec2` | `var(--color-yellow-100)` in `:root` |
 | **Variable Token (`--color-yellow-200`)** | `#f5e9a9` | `var(--color-yellow-200)` in `:root` |
 | **Variable Token (`--color-yellow-300`)** | `#f4e48d` | `var(--color-yellow-300)` in `:root` |
 | **Variable Token (`--color-yellow-400`)** | `#f4df6c` | `var(--color-yellow-400)` in `:root` |
+| **Variable Token (`--color-yellow-500`)** | `#f4da40` | `var(--color-yellow-500)` in `:root` |
 | **Variable Token (`--color-yellow-600`)** | `#c9940d` | `var(--color-yellow-600)` in `:root` |
 | **Variable Token (`--color-yellow-700`)** | `#8e5a0b` | `var(--color-yellow-700)` in `:root` |
 | **Variable Token (`--color-yellow-800`)** | `#5d3309` | `var(--color-yellow-800)` in `:root` |
@@ -111,8 +112,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 259.2px`, `line-height: 168.48px`, `font-weight: 700`, `letter-spacing: -7.776px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 47.52px`, `line-height: 41.3424px`, `font-weight: 900`, `letter-spacing: -1.9008px`); rule `h2` (`font-size: calc(var(--kl-reviews-reviews...`, `line-height: 122%`, `font-weight: calc(var(--kl...`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 259.2px`, `line-height: 168.48px`, `font-weight: 700`, `letter-spacing: -7.776px`); rule `)h1` (`font-size: calc(1rem * var(--type-scale)...`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 47.52px`, `line-height: 41.3424px`, `font-weight: 900`, `letter-spacing: -1.9008px`); rule `)h2` (`font-size: calc(1rem * var(--type-scale)...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--gw-ball-body: var(--bg-brand)`, `--font-body: Assistant, sans-serif`, `--jm-body-lg-size: var(--jm-font-size-450)`; rule `p` (`font-size: medium`, `line-height: normal`, `letter-spacing: normal`, `font-weight: normal`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `small` (`font-size: calc(var(--kl-reviews-reviews...`, `font-weight: var(--kl-revi...`).
 
@@ -125,10 +126,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.gw-model__poster`**: `transition: opacity .3s` extracted from `lofliballs-com` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none` extracted from `lofliballs-com` stylesheet.
-- **Selector `.gw-btn`**: `transition: background-color .18s ease, color .18s ease, border-color .18s...` extracted from `lofliballs-com` stylesheet.
+- **Selector `.gw-showcase-card__img`**: `transition: transform .4s ease` extracted from `lofliballs-com` stylesheet.
+- **Selector `.gw-header__link:has(.gw-header__ball)`**: `transition: padding .22s cubic-bezier(.34,1.56,.64,1)` extracted from `lofliballs-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.gw-header>` and `<section.gw-hero>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7969px`, deepest scrollY reached `4250px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -148,7 +149,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-section> (w=1440px)                   | │
 │ | H1: SWING HARD FLY LOW                                             | │
-│ | Substrate: #fafeff | Ink: #101820 | Accent: #f4da40                | │
+│ | Substrate: #fafeff | Ink: #000000 | Accent: #1990c6                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.gw-hero>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -183,15 +184,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.gw-header> — `lofliballs-com`)**:
-   - Landmark `<header class="gw-header gw-header--dark">` (`1440x65px`) hosting `LoFli Balls—Innovative Training Tool` navigation (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shop-id="77292208214"`, `data-venmo-supported="false"`, `data-environment="production"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="gw-header gw-header--dark">` (`1440x65px`) hosting `LoFli Balls—Innovative Training Tool` navigation (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), DOM attributes (`data-gw-smooth-scroll`, `data-gw-nav`, `data-gw-cart-section="sections--24228952539..."`, `data-gw-nav-hover`), and stylesheet rule `.gw-type-h1 { font-size:calc(1rem * var(--type-scale) * var(--type-scale) * var(--type... }`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `SWING HARD FLY LOW`)**:
-   - Landmark `<section class="shopify-section">` presenting display lead `SWING HARD FLY LOW` and copy excerpt *"HITS LIKE A REAL BALL, BUT TRAVELS ABOUT HALF AS FAR."* over `#fafeff` canvas and `#101820` ink.
+   - Landmark `<section class="shopify-section">` presenting display lead `SWING HARD FLY LOW` and copy excerpt *"HITS LIKE A REAL BALL, BUT TRAVELS ABOUT HALF AS FAR."* over `#fafeff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.gw-hero> — `Swing hard Fly low`)**:
-   - Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`destination`, `1129077949490951`, `fbevents.js`, `lofli-favicon.png`), and grid rule `.gw-type-h1 { font-size:calc(1rem * var(--type-scale) * var(--type-scale) * var(--type... }`.
+   - Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`shop.app`, `accelerated-checkout-backwards-co...`, `albert-sans-var.woff2`, `alumni-sans-var.woff2`), and grid rule `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Less Chasing. More Hitting.`)**:
-   - Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#f4da40` accents, and `.gw-type-h2 { font-size:calc(1rem * var(--type-scale) * var(--type-scale)) }`.
+   - Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`.
 5. **Colophon & Global Directory Footer (<footer.gw-footer> — `http://lofliballs.com`)**:
-   - Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#108474` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `SWING HARD FLY LOW` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `12%`): Active landmark `Less Chasing. More Hitting.` · sticky/fixed elements: `3`
@@ -215,13 +216,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `lofliballs-com` (**LoFli Balls—Innovative Training Tools for Youth Athletes – Lofli** — `http://lofliballs.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fafeff` / `#f4da40`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#fafeff` / `#1990c6`).
 - **Identity & Domain Context**: LoFli Balls are weighted training tools with emulated stitching to mimic the feel of a real ball. Flying about half the distance of a sta...
-- **Primary Substrate**: `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#101820`, **Accent / Highlight**: `#f4da40`.
+- **Primary Substrate**: `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1990c6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#101820` primary typography and `#f4da40` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fafeff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Alumni Sans` for display copy (`SWING HARD FLY LOW`) with `Assistant`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 64px`, padding `48px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 64px`, padding `48px`) with `cubic-bezier(.34,1.56,.64,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `lofliballs-com` in your global stylesheet:
@@ -249,17 +250,18 @@ Declare and consume these exact custom properties extracted from `lofliballs-com
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fafeff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#101820` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `var(--jdgm-snippet-card-color)` in `:root`
-- **Interactive Accent / Highlight**: `#f4da40` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#1990c6` — grounded in `.shopify-payment-button__button... { background-color: #1990c6 }`
 - **Secondary / Muted Copy**: `#7b7b7b` — grounded in `var(--jdgm-snippet-lighter-text-color)` in `:root`
-- **Structural Hairline Border**: `#ffffff` — grounded in `.gw-path__reveal { stroke: #ffffff }`
+- **Structural Hairline Border**: `#108474` — grounded in `.jdgm-btn--dark { border: #108474 }`
 - **Variable Token (`--color-yellow-5`)**: `#fdfbee` — grounded in `var(--color-yellow-5)` in `:root`
 - **Variable Token (`--color-yellow-50`)**: `#f8f4d9` — grounded in `var(--color-yellow-50)` in `:root`
 - **Variable Token (`--color-yellow-100`)**: `#f6eec2` — grounded in `var(--color-yellow-100)` in `:root`
 - **Variable Token (`--color-yellow-200`)**: `#f5e9a9` — grounded in `var(--color-yellow-200)` in `:root`
 - **Variable Token (`--color-yellow-300`)**: `#f4e48d` — grounded in `var(--color-yellow-300)` in `:root`
 - **Variable Token (`--color-yellow-400`)**: `#f4df6c` — grounded in `var(--color-yellow-400)` in `:root`
+- **Variable Token (`--color-yellow-500`)**: `#f4da40` — grounded in `var(--color-yellow-500)` in `:root`
 - **Variable Token (`--color-yellow-600`)**: `#c9940d` — grounded in `var(--color-yellow-600)` in `:root`
 - **Variable Token (`--color-yellow-700`)**: `#8e5a0b` — grounded in `var(--color-yellow-700)` in `:root`
 - **Variable Token (`--color-yellow-800`)**: `#5d3309` — grounded in `var(--color-yellow-800)` in `:root`
@@ -278,34 +280,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 64px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `48px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (max-width:749px)`, `@media (max-width: 749px)`, `@media (min-width: 750px)`
-- **Corner Radii**: `var(--radius)`, `var(--radius-full)`, `var(--radius-xs)`, `var(--radius-xl)`
+- **Corner Radii**: `4px`, `999px`, `2px`, `24px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Alumni Sans`
 - **Body Font Stack**: `Assistant`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 259.2px`, `line-height: 168.48px`, `font-weight: 700`, `letter-spacing: -7.776px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 47.52px`, `line-height: 41.3424px`, `font-weight: 900`, `letter-spacing: -1.9008px`); rule `h2` (`font-size: calc(var(--kl-reviews-reviews...`, `line-height: 122%`, `font-weight: calc(var(--kl...`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 259.2px`, `line-height: 168.48px`, `font-weight: 700`, `letter-spacing: -7.776px`); rule `)h1` (`font-size: calc(1rem * var(--type-scale)...`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 47.52px`, `line-height: 41.3424px`, `font-weight: 900`, `letter-spacing: -1.9008px`); rule `)h2` (`font-size: calc(1rem * var(--type-scale)...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--gw-ball-body: var(--bg-brand)`, `--font-body: Assistant, sans-serif`, `--jm-body-lg-size: var(--jm-font-size-450)`; rule `p` (`font-size: medium`, `line-height: normal`, `letter-spacing: normal`, `font-weight: normal`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `small` (`font-size: calc(var(--kl-reviews-reviews...`, `font-weight: var(--kl-revi...`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `lofliballs-com` (`LoFli Balls—Innovative Training Tools for Youth Athletes – Lofli`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.gw-header> — `lofliballs-com`)**:
-   - DOM & Selectors: Landmark `<header class="gw-header gw-header--dark">` (`1440x65px`) hosting `LoFli Balls—Innovative Training Tool` navigation (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shop-id="77292208214"`, `data-venmo-supported="false"`, `data-environment="production"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.gw-header> — `lofliballs-com`)` (`lofliballs-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:749px)`, `@media (max-width: 749px)`, `@media (min-width: 750px)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.55,0,.68,.3)` transitions and links `Shop · Shop All · LoFli Baseball · LoFli Softball · About`.
+   - DOM & Selectors: Landmark `<header class="gw-header gw-header--dark">` (`1440x65px`) hosting `LoFli Balls—Innovative Training Tool` navigation (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), DOM attributes (`data-gw-smooth-scroll`, `data-gw-nav`, `data-gw-cart-section="sections--24228952539..."`, `data-gw-nav-hover`), and stylesheet rule `.gw-type-h1 { font-size:calc(1rem * var(--type-scale) * var(--type-scale) * var(--type... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.gw-header> — lofliballs-com)** (`lofliballs-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:749px)`, `@media (max-width: 749px)`, `@media (min-width: 750px)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.55,0,.68,.3)` transitions and links `Shop · Shop All · LoFli Baseball · LoFli Softball · About`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `SWING HARD FLY LOW`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section">` presenting display lead `SWING HARD FLY LOW` and copy excerpt *"HITS LIKE A REAL BALL, BUT TRAVELS ABOUT HALF AS FAR."* over `#fafeff` canvas and `#101820` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#fafeff` background with `#101820` headline `SWING HARD FLY LOW`.
+   - DOM & Selectors: Landmark `<section class="shopify-section">` presenting display lead `SWING HARD FLY LOW` and copy excerpt *"HITS LIKE A REAL BALL, BUT TRAVELS ABOUT HALF AS FAR."* over `#fafeff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#fafeff` background with `#000000` headline `SWING HARD FLY LOW`.
 3. **Primary Showcase & Content Grid (<section.gw-hero> — `Swing hard Fly low`)**:
-   - DOM & Selectors: Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`destination`, `1129077949490951`, `fbevents.js`, `lofli-favicon.png`), and grid rule `.gw-type-h1 { font-size:calc(1rem * var(--type-scale) * var(--type-scale) * var(--type... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.gw-hero> — `Swing hard Fly low`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 64px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="gw-hero color-scheme-1">` rendering section `Swing hard Fly low` with copy *"Hits like a real ball, but travels about half as far."*, asset references (`shop.app`, `accelerated-checkout-backwards-co...`, `albert-sans-var.woff2`, `alumni-sans-var.woff2`), and grid rule `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.gw-hero> — Swing hard Fly low)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 64px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Less Chasing. More Hitting.`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#f4da40` accents, and `.gw-type-h2 { font-size:calc(1rem * var(--type-scale) * var(--type-scale)) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Less Chasing. More Hitting.`)` uses `var(--radius)`, `var(--radius-full)`, `var(--radius-xs)`, `var(--radius-xl)` radii, `#f4da40` highlights, and assets (destination, 1129077949490951, fbevents.js).
+   - DOM & Selectors: Landmark `<section class="shopify-section">` framing `Less Chasing. More Hitting.` and `Made For The Whole Game.` (*"We built the LoFli ball to fly like a real baseball when thrown a"*) with `#ffffff` surface cards, `#1990c6` accents, and `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — Less Chasing. More Hitting.)** uses `4px`, `999px`, `2px`, `24px` radii, `#1990c6` highlights, and assets (shop.app, accelerated-checkout-backwards-co..., albert-sans-var.woff2).
 5. **Colophon & Global Directory Footer (<footer.gw-footer> — `http://lofliballs.com`)**:
-   - DOM & Selectors: Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.gw-footer> — `http://lofliballs.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `48px` lateral canvas padding with `64px` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-shop-id="77292208214", data-venmo-supported="false").
+   - DOM & Selectors: Landmark `<footer class="gw-footer gw-footer--black">` anchoring `LoFli Balls—Innovative Training ` footer links (`Shop · Shop All · LoFli Baseball · LoFli Softball · About`), copy *"Not just for hitting. LoFli has the weight of a real ball, w"*, and `#108474` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.gw-footer> — http://lofliballs.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `48px` lateral canvas padding with `64px` grid gap and attributes (data-gw-smooth-scroll, data-gw-nav, data-gw-cart-section="sections--24228952539...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"HITS LIKE A REAL BALL, BUT TRAVELS ABOUT HALF AS FAR."*
@@ -316,21 +318,23 @@ Scaffold `lofliballs-com` (`LoFli Balls—Innovative Training Tools for Youth At
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.55,0,.68,.3)`
 - **Extracted Stylesheet Rules (`lofliballs-com`)**:
-- `after { box-sizing:border-box }`
 - `.gw-type-h1 { font-size:calc(1rem * var(--type-scale) * var(--type-scale) * var(--type... }`
-- `.gw-type-h2 { font-size:calc(1rem * var(--type-scale) * var(--type-scale)) }`
 - `.gw-type-h3 { font-size:calc(1rem * var(--type-scale)) }`
-- `img { max-width:100%;height:auto;display:block }`
+- `.gw-container { max-width:var(--page-width);margin-inline:auto;padding-inline:calc(var(-... }`
+- `.gw-word { display:inline-block }`
+- `.gw-marquee__track { display:flex;width:max-content }`
 - **Per-Selector Transition Rules**:
 - **Selector `.gw-model__poster`**: `transition: opacity .3s` extracted from `lofliballs-com` stylesheet.
-- **Selector `media(prefers-reduced-motion:reduce)`**: `transition: none` extracted from `lofliballs-com` stylesheet.
-- **Selector `.gw-btn`**: `transition: background-color .18s ease, color .18s ease, border-color .18s...` extracted from `lofliballs-com` stylesheet.
+- **Selector `.gw-showcase-card__img`**: `transition: transform .4s ease` extracted from `lofliballs-com` stylesheet.
+- **Selector `.gw-header__link:has(.gw-header__ball)`**: `transition: padding .22s cubic-bezier(.34,1.56,.64,1)` extracted from `lofliballs-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.gw-header>` and `<section.gw-hero>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7969px` across 6 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: SWING HARD FLY LOW (0%) -> Less Chasing. More Hitting. (12%) -> #shopify-section-template--... (24%) -> LoFli Baseball (36%) -> THE INSIDE STORY. (48%) -> Play Anywhere (60%).
-- **Multi-Page Routes**: Scaffold internal routes `/collections/all` (detail, direct), `/products/lofli-baseball` (detail, direct), `/products/lofli-softball` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`lofliballs-com`)**: Orchestrate `<section.shopify-section>` (`SWING HARD FLY LOW`, `259.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`lofliballs-com`)**: Implement `native` progression up to `7969px` across `6` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`lofliballs-com`)**: SWING HARD FLY LOW (0%) -> Less Chasing. More Hitting. (12%) -> #shopify-section-template--... (24%) -> LoFli Baseball (36%) -> THE INSIDE STORY. (48%) -> Play Anywhere (60%).
+- **Hover & State Micro-Physics (`lofliballs-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.gw-hero>` with `cubic-bezier(.34,1.56,.64,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`lofliballs-com`)**: Scaffold internal routes `/collections/all` (detail, direct), `/products/lofli-baseball` (detail, direct), `/products/lofli-softball` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `lofliballs-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: thetiebreak-merci-michel-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "thetiebreak-merci-michel-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#fff302`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#142a48`)"
 ---
 
 # UI Design System & Master Generation Blueprint: thetiebreak-merci-michel-com
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Tie-break!** (`https://thetiebreak.merci-michel.com/`). Play the game and discover the latest New Balance X Miu Miu collection with Coco Gauff.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#fff302`)**.
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#142a48`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fff302` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#142a48` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Instrument` for display copy (`The Tie-break!`) with `WorkSans`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `0px`) with `cubic-bezier(.19,1,.22,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (live computed `main` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `0px` lateral canvas padding with `0px (flush layout)` grid gap.
-- **Border Radius Scale**: `3.57px`, `50%`.
+- **Border Radius Scale**: `3.57px`, `0.476em`, `0.234em`, `2em`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`).
@@ -60,12 +60,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#000000` | `::-moz-selection { color: #000000 }` |
-| **Elevated Surface / Card Substrate** | `#05152d` | `#preloader .preloader-background { background: #05152d }` |
-| **Interactive Accent / Highlight** | `#fff302` | `var(--ui-color-primary-hover)` in `:root` |
-| **Secondary / Muted Copy** | `#000000` | secondary opacity step of `::-moz-selection { color: #000000 }` |
-| **Structural Hairline Border** | `#000000` | hairline divider derived from secondary opacity step of `::-moz-selection { color: #000000 }` |
-| **Variable Token (`--ui-colors`)** | `#142a48` | `var(--ui-colors)` in `:root` |
+| **Primary Typography Ink** | `#000000` | `::selection { color: #000000 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#142a48` | `var(--ui-color-blue)` in `:root` |
+| **Secondary / Muted Copy** | `#595959` | contrast-calibrated secondary step of `::selection { color: #000000 }` |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
+| **Variable Token (`--ui-colors`)** | `#fff302` | `var(--ui-colors)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -111,8 +111,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.button[data-v-7fa37a60]`**: `transition: .3s border-color cubic-bezier(.19,1,.22,1)` extracted from `thetiebreak-merci-michel-com` stylesheet.
-- **Selector `.button__wrapper[data-v-7fa37a60]...`**: `transition: .3s transform cubic-bezier(.19,1,.22,1)` extracted from `thetiebreak-merci-michel-com` stylesheet.
-- **Selector `e.enter-active .home__logo[data-v...`**: `transition: opacity 2s` extracted from `thetiebreak-merci-michel-com` stylesheet.
+- **Selector `.button__wrapper[data-v-7fa37a60]:before`**: `transition: .3s transform cubic-bezier(.19,1,.22,1)` extracted from `thetiebreak-merci-michel-com` stylesheet.
+- **Selector `#preloader .logo.hide`**: `transition: .3s opacity` extracted from `thetiebreak-merci-michel-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.desktop>` and `<section.view-home>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -132,7 +132,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.view> (w=1440px)                              | │
 │ | H1: The Tie-break!                                                 | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #fff302                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #142a48                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.view-home>) max-w: 1440px                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,11 +171,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 2. **Hero Stage & Focal Lead (<section.view> — `The Tie-break!`)**:
    - Landmark `<section class="view view-home">` presenting display lead `The Tie-break!` and copy excerpt *"Play the game and discover the latest New Balance X Miu Miu colle"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.view-home> — `Play the game and discover the lat`)**:
-   - Landmark `<section class="view view-home">` rendering section `Play the game and discover the latest New Balanc` with copy *"The Tie-break!"*, asset references (`utag.js`, `favicon.ico`, `favicon_dark.svg`, `favicon_light.svg`), and grid rule `hover { border-color:transparent }`.
+   - Landmark `<section class="view view-home">` rendering section `Play the game and discover the latest New Balanc` with copy *"The Tie-break!"*, asset references (`icon_180.png`, `manifest.webmanifest`, `vendor.DSbQUwak6b4d5903.css`, `0oeDBxfoBHli.avif`), and grid rule `preloader .logo { position:fixed;top:50px;z-index:1;width:max(89px,4.6vw) }`.
 4. **Interactive Detail & Feature Matrix (<section.view:nth(2)> — `thetiebreak-merci-michel-com Inter`)**:
-   - Landmark `<section class="view view-home">` framing `thetiebreak-merci-michel-com Interactive Matrix` and `thetiebreak-merci-michel-com Archive & Directory` (*"Play the game and discover the latest New Balanc"*) with `#05152d` surface cards, `#fff302` accents, and `before { transform:scale(1.1) }`.
+   - Landmark `<section class="view view-home">` framing `thetiebreak-merci-michel-com Interactive Matrix` and `thetiebreak-merci-michel-com Archive & Directory` (*"Play the game and discover the latest New Balanc"*) with `#f2f2f2` surface cards, `#142a48` accents, and `preloader .ball { display:block;width:100%;height:100%;-o-object-fit:contain;object-fit:co... }`.
 5. **Colophon & Global Directory Footer (<footer.ui> — `https://thetiebreak.merci-michel.com/`)**:
-   - Landmark `<footer class="ui">` anchoring `The Tie-break!` footer links (`Overview · Index · Archive · About · Contact`), copy *"thetiebreak-merci-michel-com Interactive Matrix"*, and `#000000` structural dividers.
+   - Landmark `<footer class="ui">` anchoring `The Tie-break!` footer links (`Overview · Index · Archive · About · Contact`), copy *"thetiebreak-merci-michel-com Interactive Matrix"*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 
@@ -189,11 +189,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `thetiebreak-merci-michel-com` (**The Tie-break!** — `https://thetiebreak.merci-michel.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#fff302`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#142a48`).
 - **Identity & Domain Context**: Play the game and discover the latest New Balance X Miu Miu collection with Coco Gauff.
-- **Primary Substrate**: `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#fff302`.
+- **Primary Substrate**: `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#142a48`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fff302` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#142a48` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Instrument` for display copy (`The Tie-break!`) with `WorkSans`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 0px (flush layout)`, padding `0px`) with `cubic-bezier(.19,1,.22,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -223,12 +223,12 @@ Declare and consume these exact custom properties extracted from `thetiebreak-me
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#000000` — grounded in `::-moz-selection { color: #000000 }`
-- **Elevated Surface / Card Substrate**: `#05152d` — grounded in `#preloader .preloader-background { background: #05152d }`
-- **Interactive Accent / Highlight**: `#fff302` — grounded in `var(--ui-color-primary-hover)` in `:root`
-- **Secondary / Muted Copy**: `#000000` — grounded in secondary opacity step of `::-moz-selection { color: #000000 }`
-- **Structural Hairline Border**: `#000000` — grounded in hairline divider derived from secondary opacity step of `::-moz-selection { color: #000000 }`
-- **Variable Token (`--ui-colors`)**: `#142a48` — grounded in `var(--ui-colors)` in `:root`
+- **Primary Typography Ink**: `#000000` — grounded in `::selection { color: #000000 }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#142a48` — grounded in `var(--ui-color-blue)` in `:root`
+- **Secondary / Muted Copy**: `#595959` — grounded in contrast-calibrated secondary step of `::selection { color: #000000 }`
+- **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
+- **Variable Token (`--ui-colors`)**: `#fff302` — grounded in `var(--ui-colors)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -238,7 +238,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `0px` horizontal padding
 - **Media Queries**: `@media only screen and (max-width:1080px)and (orientation:portrait)`, `@media (prefers-reduced-motion:reduce)`
-- **Corner Radii**: `3.57px`, `50%`
+- **Corner Radii**: `3.57px`, `0.476em`, `0.234em`, `2em`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Instrument`
@@ -253,19 +253,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `thetiebreak-merci-michel-com` (`The Tie-break!`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.desktop> — `thetiebreak-merci-michel-com`)**:
    - DOM & Selectors: Landmark `<header class="desktop">` (`1440px`) hosting `The Tie-break!` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-active-route="Home"`, `data-v-app`, `data-v-04734283`, `data-v-7fa37a60`), and stylesheet rule `.webgl-canvas { outline:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.desktop> — `thetiebreak-merci-michel-com`)` (`thetiebreak-merci-michel-com`) adapts across `@media only screen and (max-width:1080px)and (orientation:portrait)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.55,.085,.68,.53)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.desktop> — thetiebreak-merci-michel-com)** (`thetiebreak-merci-michel-com`) adapts across `@media only screen and (max-width:1080px)and (orientation:portrait)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.55,.085,.68,.53)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.view> — `The Tie-break!`)**:
    - DOM & Selectors: Landmark `<section class="view view-home">` presenting display lead `The Tie-break!` and copy excerpt *"Play the game and discover the latest New Balance X Miu Miu colle"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `The Tie-break!`.
 3. **Primary Showcase & Content Grid (<section.view-home> — `Play the game and discover the lat`)**:
-   - DOM & Selectors: Landmark `<section class="view view-home">` rendering section `Play the game and discover the latest New Balanc` with copy *"The Tie-break!"*, asset references (`utag.js`, `favicon.ico`, `favicon_dark.svg`, `favicon_light.svg`), and grid rule `hover { border-color:transparent }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.view-home> — `Play the game and discover the lat`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `0px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="view view-home">` rendering section `Play the game and discover the latest New Balanc` with copy *"The Tie-break!"*, asset references (`icon_180.png`, `manifest.webmanifest`, `vendor.DSbQUwak6b4d5903.css`, `0oeDBxfoBHli.avif`), and grid rule `preloader .logo { position:fixed;top:50px;z-index:1;width:max(89px,4.6vw) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.view-home> — Play the game and discover the lat)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `0px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.view:nth(2)> — `thetiebreak-merci-michel-com Inter`)**:
-   - DOM & Selectors: Landmark `<section class="view view-home">` framing `thetiebreak-merci-michel-com Interactive Matrix` and `thetiebreak-merci-michel-com Archive & Directory` (*"Play the game and discover the latest New Balanc"*) with `#05152d` surface cards, `#fff302` accents, and `before { transform:scale(1.1) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.view:nth(2)> — `thetiebreak-merci-michel-com Inter`)` uses `3.57px`, `50%` radii, `#fff302` highlights, and assets (utag.js, favicon.ico, favicon_dark.svg).
+   - DOM & Selectors: Landmark `<section class="view view-home">` framing `thetiebreak-merci-michel-com Interactive Matrix` and `thetiebreak-merci-michel-com Archive & Directory` (*"Play the game and discover the latest New Balanc"*) with `#f2f2f2` surface cards, `#142a48` accents, and `preloader .ball { display:block;width:100%;height:100%;-o-object-fit:contain;object-fit:co... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.view:nth(2)> — thetiebreak-merci-michel-com Inter)** uses `3.57px`, `0.476em`, `0.234em`, `2em` radii, `#142a48` highlights, and assets (icon_180.png, manifest.webmanifest, vendor.DSbQUwak6b4d5903.css).
 5. **Colophon & Global Directory Footer (<footer.ui> — `https://thetiebreak.merci-michel.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="ui">` anchoring `The Tie-break!` footer links (`Overview · Index · Archive · About · Contact`), copy *"thetiebreak-merci-michel-com Interactive Matrix"*, and `#000000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.ui> — `https://thetiebreak.merci-michel.com/`)` aligns to `1440px` (live computed `main` `max-width`) with `0px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-active-route="Home", data-v-app, data-v-04734283).
+   - DOM & Selectors: Landmark `<footer class="ui">` anchoring `The Tie-break!` footer links (`Overview · Index · Archive · About · Contact`), copy *"thetiebreak-merci-michel-com Interactive Matrix"*, and `#c7c7c7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.ui> — https://thetiebreak.merci-michel.com/)** aligns to `1440px` (live computed `main` `max-width`) with `0px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-active-route="Home", data-v-app, data-v-04734283).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Play the game and discover the latest New Balance X Miu Miu collection with Coco G..."*
@@ -274,19 +274,21 @@ Scaffold `thetiebreak-merci-michel-com` (`The Tie-break!`) with these exact stru
 - **Primary Easing Functions**: `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.25,.46,.45,.94)`, `cubic-bezier(.55,.085,.68,.53)`
 - **Extracted Stylesheet Rules (`thetiebreak-merci-michel-com`)**:
 - `.webgl-canvas { outline:none }`
-- `hover { border-color:transparent }`
-- `before { transform:scale(1.1) }`
-- `img { width:1.35em }`
-- `svg { width:1.35em;height:auto }`
+- `preloader .logo { position:fixed;top:50px;z-index:1;width:max(89px,4.6vw) }`
+- `preloader .ball { display:block;width:100%;height:100%;-o-object-fit:contain;object-fit:co... }`
+- `preloader .preloader-background { position:absolute;top:0;left:0;z-index:0;width:100%;height:100%;backgrou... }`
+- `html { -webkit-tap-highlight-color:rgba(255,255,255,0);-webkit-touch-callout:no... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.button[data-v-7fa37a60]`**: `transition: .3s border-color cubic-bezier(.19,1,.22,1)` extracted from `thetiebreak-merci-michel-com` stylesheet.
-- **Selector `.button__wrapper[data-v-7fa37a60]...`**: `transition: .3s transform cubic-bezier(.19,1,.22,1)` extracted from `thetiebreak-merci-michel-com` stylesheet.
-- **Selector `e.enter-active .home__logo[data-v...`**: `transition: opacity 2s` extracted from `thetiebreak-merci-michel-com` stylesheet.
+- **Selector `.button__wrapper[data-v-7fa37a60]:before`**: `transition: .3s transform cubic-bezier(.19,1,.22,1)` extracted from `thetiebreak-merci-michel-com` stylesheet.
+- **Selector `#preloader .logo.hide`**: `transition: .3s opacity` extracted from `thetiebreak-merci-michel-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.desktop>` and `<section.view-home>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`thetiebreak-merci-michel-com`)**: Orchestrate `<section.view>` (`The Tie-break!`, `112.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`thetiebreak-merci-michel-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`thetiebreak-merci-michel-com`)**: Hero (0%).
+- **Hover & State Micro-Physics (`thetiebreak-merci-michel-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.view>` and `<section.view-home>` with `cubic-bezier(.19,1,.22,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `thetiebreak-merci-michel-com`.

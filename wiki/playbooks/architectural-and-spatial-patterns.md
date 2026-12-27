@@ -57,7 +57,7 @@ flowchart TD
     end
 ```
 
-### 1. Blueprint-Style Framing & Tectonic Enclosures
+### 1. Blueprint-Style Framing, Optical Inversion Headers & Tectonic Enclosures
 Architectural web layouts reject floating drop-shadow "cards." Instead, structural framing treats the screen as an architect's drawing board or physical gallery enclosure:
 - **Tripartite Structural Rows**: As observed in `www-aat-architecten-be`, the interface is partitioned into continuous horizontal tectonic registers:
   ```css
@@ -85,7 +85,7 @@ Architectural web layouts reject floating drop-shadow "cards." Instead, structur
     pointer-events: auto;
   }
   ```
-  Text dynamically inverts—appearing white over dark stone/timber imagery and jet-black over stark white daylight renderings—without JavaScript scroll listeners or background calculations.
+  Text dynamically inverts—appearing white over dark stone/timber imagery and jet-black over stark white daylight renderings—without JavaScript scroll listeners or background calculations. Over bright full-bleed photography or high-key sky plates, layer a calibrated top gradient scrim (`linear-gradient(to bottom, rgba(0, 0, 0, 0.32) 0%, rgba(0, 0, 0, 0) 22%)`, `pointer-events: none`) inside the hero stage so navigation links maintain `>= 4.5:1` WCAG AA legibility.
 - **Physical Depth & Cabinetry Tokens**: In `edisonfangworkshop-com`, spatial objects are housed within mechanical container units governed by physical dimension tokens:
   ```css
   :root {
@@ -99,7 +99,7 @@ Architectural web layouts reject floating drop-shadow "cards." Instead, structur
   }
   ```
 
-### 2. Modular Grid Mathematics & Spatial Fluidity
+### 2. Modular Grid Mathematics & Asymmetric Spatial Offsets
 - **Viewport-Derived Grid Columns**: In `montarville-ca`, layout column widths are calculated precisely using modular arithmetic rather than arbitrary percentage estimates:
   ```css
   :root {
@@ -119,7 +119,7 @@ Architectural web layouts reject floating drop-shadow "cards." Instead, structur
   - `--inner-xl`: `1760px` (full site plan panoramic plates)
 - **Asymmetric Offsets & Zero-Gap Bandings**: In `pda-archi_en`, layout columns use asymmetric offsets (`col-start-4 col-end-6` on a 12-column grid), leaving columns 1–3 as intentional architectural negative space. In `lpas-com`, `--row-gap: 0` creates contiguous bands of imagery touching without margins, emulating contact sheets and drafting elevations.
 
-### 3. Elevation Viewports & Scrubbable Spatial Kinematics
+### 3. Scrubbable Elevation Viewports & Scale Progress Telemetry
 Rather than standard image slideshows, high-end studios employ interactive elevation scrubbers:
 - **Chunked Frame Sequence Manifests**: Reverse-engineered from `santalarch-com`, interactive 3D rooms and elevation sweeps load structured JSON chunk manifests:
   ```json
@@ -142,7 +142,7 @@ Rather than standard image slideshows, high-end studios employ interactive eleva
   A scroll-linked HTML5 `<canvas>` decodes and paints the chunked frames based on normalized scroll progress (`0.0` to `1.0`), allowing users to orbit around an architectural volume or scrub an elevation section cut interactively.
 - **Scale Transform Progress Tracking**: `www-palaraiffeisen-ch` drives subtle linear telemetry meters (`--scaleX: calc(var(--scroll-percent) / 100)`) anchored to bottom borders, indicating the user's progress through an architectural dossier.
 
-### 4. Rigorous Project Taxonomy Structures
+### 4. Dual-Mode Project Taxonomy (Elevation Grid vs. Tabular Spec Index)
 Architectural portfolios do not treat case studies like blog posts. Real architectural workflows follow strict lifecycle phases and taxonomy primitives:
 - **Dual Presentation Modes (Grid vs List)**: In `pda-archi_en`, the user can toggle between:
   1. *Grid Elevation View*: High-resolution architectural photography, line drawings, and section cuts.
@@ -281,7 +281,7 @@ Define root CSS custom properties containing:
 ### Step 2: Implement the Floating Optical Inversion Header
 1. Anchor `<header>` fixed at the top with `width: 100%`, `z-index: 50`.
 2. Apply `mix-blend-mode: difference` and `color: #ffffff`.
-3. Keep the header transparent (no background color or backdrop filter).
+3. Keep the header transparent (no background color or backdrop filter), and back full-bleed bright photography hero stages with a subtle top gradient scrim (`rgba(0,0,0,0.32) → transparent` over the top `22%`, `pointer-events: none`) to guarantee `>= 4.5:1` link contrast.
 4. Use monoline or monospace styling for brand identifier and navigation links.
 
 ### Step 3: Construct the Technical Case Study Title Block
@@ -322,7 +322,7 @@ For primary featured works:
   /* Inks & Lines */
   --ink-primary: #171814;
   --ink-secondary: #404044;
-  --ink-muted: #818486;
+  --ink-muted: #56595b; /* Calibrated from #818486 for WCAG AA (>= 4.5:1) on #f7f7f4 */
   --line-hairline: rgba(23, 24, 20, 0.12);
   --line-hairline-dark: rgba(255, 255, 255, 0.08);
 
@@ -363,10 +363,10 @@ export function ArchitecturalHeader() {
       </div>
 
       <nav className="flex items-center gap-6 md:gap-10 font-mono text-xs uppercase tracking-wider">
-        <Link href="/projects" className="hover:line-through transition-all">Projects</Link>
-        <Link href="/practice" className="hover:line-through transition-all">Practice</Link>
-        <Link href="/research" className="hover:line-through transition-all">R&D Lab</Link>
-        <Link href="/contact" className="hover:line-through transition-all">Inquiries</Link>
+        <Link href="/projects" className="hover:line-through transition-opacity duration-200">Projects</Link>
+        <Link href="/practice" className="hover:line-through transition-opacity duration-200">Practice</Link>
+        <Link href="/research" className="hover:line-through transition-opacity duration-200">R&D Lab</Link>
+        <Link href="/contact" className="hover:line-through transition-opacity duration-200">Inquiries</Link>
       </nav>
     </header>
   );
@@ -426,7 +426,7 @@ export function ProjectCatalog({ projects }: { projects: ArchitecturalProject[] 
         </div>
 
         <div className="flex items-center gap-3 self-end md:self-auto uppercase tracking-wider">
-          <span className="text-zinc-400">View:</span>
+          <span className="text-[#56595b]">View:</span>
           <button
             onClick={() => setViewMode('grid')}
             className={`px-2 py-1 ${viewMode === 'grid' ? 'bg-black text-white' : 'bg-transparent text-black border border-black/20'}`}
@@ -452,7 +452,7 @@ export function ProjectCatalog({ projects }: { projects: ArchitecturalProject[] 
                   src={proj.heroImage}
                   alt={proj.title}
                   fill
-                  className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
+                  className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-[transform,filter] duration-700 ease-out"
                 />
                 <span className="absolute top-3 left-3 font-mono text-[10px] bg-black/80 text-white px-2 py-0.5 uppercase tracking-widest">
                   {proj.code}
@@ -475,7 +475,7 @@ export function ProjectCatalog({ projects }: { projects: ArchitecturalProject[] 
         <div className="w-full overflow-x-auto pt-8">
           <table className="w-full text-left font-mono text-xs border-collapse">
             <thead>
-              <tr className="border-b border-black/20 text-zinc-400 uppercase tracking-widest pb-3">
+              <tr className="border-b border-black/20 text-[#56595b] uppercase tracking-widest pb-3">
                 <th className="py-3 px-2">Code</th>
                 <th className="py-3 px-2">Project Name</th>
                 <th className="py-3 px-2">Location</th>
@@ -546,8 +546,12 @@ export function ElevationScrubber({ manifest }: { manifest: FrameManifest }) {
     imagesRef.current = loadedImages;
   }, [manifest]);
 
-  // Handle scroll progress
+  // Handle scroll progress (respecting prefers-reduced-motion)
   useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setCurrentFrame(0);
+      return;
+    }
     const handleScroll = () => {
       if (!containerRef.current) return;
       const rect = containerRef.current.getBoundingClientRect();
@@ -613,21 +617,23 @@ export function ElevationScrubber({ manifest }: { manifest: FrameManifest }) {
 ## Related Ventures & Production Targets
 
 ### Reverse-Engineered Targets
-- [[citadelgroup-org/overview|citadelgroup-org]]: Industrial construction management, hazard orange tokens, Bebas Neue tabular figures.
-- [[nakagawa-corp-com/overview|nakagawa-corp-com]]: Japanese timber architecture, 720px–1760px container sizing, 160px spatial padding.
-- [[edisonfangworkshop-com/overview|edisonfangworkshop-com]]: Spatial objects, cabinet case depth (`11.9px`), tray kinesthesis, terracotta red.
-- [[pda-archi_en/overview|pda-archi_en]]: Parisian practice, dual grid/list presentation, lifecycle taxonomy (`statusDelivered`, `statusInProgress`, `statusContest`, `statusRnD`).
-- [[patmos-studio/overview|patmos-studio]]: Full-grid overlapping coordinate layout (`col-[1/1] row-span-full`).
-- [[www-palaraiffeisen-ch/overview|www-palaraiffeisen-ch]]: Swiss arena architecture, 10-step monochrome alpha ladders, horizontal scale progress meters.
-- [[www-aat-architecten-be/overview|www-aat-architecten-be]]: Tripartite tectonic row primitive (`site-wrapper__row--header`, `--main`, `--footer`).
-- [[stillform-homes/overview|stillform-homes]]: Contemporary pavilions, `Instrument Serif` + `Familjen Grotesk`, `mix-blend-difference` header, `#EDE6D6` linen canvas.
-- [[bcgbuildingdesign-com-au/overview|bcgbuildingdesign-com-au]]: `Neue Haas Grotesk Display Pro`, ultra-tight leading tokens, sandstone beige palette.
-- [[structureengineering-com-au/overview|structureengineering-com-au]]: Structural engineering drafting monospace (`PP Fraktion Mono`), anodized gold accents.
-- [[santalarch-com/overview|santalarch-com]]: Chunked frame sequence scrubber (`/sequences/room.json`), 5%–20% hairline borders.
-- [[www-undplus-com/overview|www-undplus-com]]: Brand architecture and spatial design studio, Framer Motion transitions, interactive hover switches.
-- [[montarville-ca/overview|montarville-ca]]: Modular math grid calculations (`--grid-col-width`), monumental 128px typography, drafting vector iconography.
+- [citadelgroup-org](../targets/citadelgroup-org/overview.md): Industrial construction management, hazard orange tokens, Bebas Neue tabular figures.
+- [nakagawa-corp-com](../targets/nakagawa-corp-com/overview.md): Japanese timber architecture, 720px–1760px container sizing, 160px spatial padding.
+- [edisonfangworkshop-com](../targets/edisonfangworkshop-com/overview.md): Spatial objects, cabinet case depth (`11.9px`), tray kinesthesis, terracotta red.
+- [pda-archi_en](../targets/pda-archi_en/overview.md): Parisian practice, dual grid/list presentation, lifecycle taxonomy (`statusDelivered`, `statusInProgress`, `statusContest`, `statusRnD`).
+- [patmos-studio](../targets/patmos-studio/overview.md): Full-grid overlapping coordinate layout (`col-[1/1] row-span-full`).
+- [www-palaraiffeisen-ch](../targets/www-palaraiffeisen-ch/overview.md): Swiss arena architecture, 10-step monochrome alpha ladders, horizontal scale progress meters.
+- [www-aat-architecten-be](../targets/www-aat-architecten-be/overview.md): Tripartite tectonic row primitive (`site-wrapper__row--header`, `--main`, `--footer`).
+- [stillform-homes](../targets/stillform-homes/overview.md): Contemporary pavilions, `Instrument Serif` + `Familjen Grotesk`, `mix-blend-difference` header, `#EDE6D6` linen canvas.
+- [bcgbuildingdesign-com-au](../targets/bcgbuildingdesign-com-au/overview.md): `Neue Haas Grotesk Display Pro`, ultra-tight leading tokens, sandstone beige palette.
+- [structureengineering-com-au](../targets/structureengineering-com-au/overview.md): Structural engineering drafting monospace (`PP Fraktion Mono`), anodized gold accents.
+- [santalarch-com](../targets/santalarch-com/overview.md): Chunked frame sequence scrubber (`/sequences/room.json`), 5%–20% hairline borders.
+- [www-undplus-com](../targets/www-undplus-com/overview.md): Brand architecture and spatial design studio, Framer Motion transitions, interactive hover switches.
+- [montarville-ca](../targets/montarville-ca/overview.md): Modular math grid calculations (`--grid-col-width`), monumental 128px typography, drafting vector iconography.
+- [lpas-com](../targets/lpas-com/overview.md): Sectoral market color attributes (`[data-marketcolor]`) and zero-gap elevation bandings.
 
 ### Historical Ventures & Playbooks
-- [[agent-harness-principles]]: Fundamental harness principles, decoupled external project boundaries, and markdown-based knowledge structures.
-- [[2026-10-31-cinematic-studio-portfolio]]: Pinned scroll-scrubbing optics, camera EXIF telemetry, and slide-over inquiry drawers.
-- [[2026-11-14-awwwards-photography-expansion]]: Production reverse-engineering methodologies and high-aesthetic web architectures.
+- [Motion & Hero Choreography](motion-and-hero-choreography.md): Dynamic hero entry timelines, Framer Motion (`motion/react`) spring calibration, and `prefers-reduced-motion` fallbacks.
+- [Agent Harness Principles](agent-harness-principles.md): Fundamental harness principles, decoupled external project boundaries, and markdown-based knowledge structures.
+- [Cinematic 35mm Studio Portfolio](../ventures/2026-10-31-cinematic-studio-portfolio.md): Pinned scroll-scrubbing optics, camera EXIF telemetry, and slide-over inquiry drawers.
+- [Awwwards Photography Expansion](../ventures/2026-11-14-awwwards-photography-expansion.md): Production reverse-engineering methodologies and high-aesthetic web architectures.

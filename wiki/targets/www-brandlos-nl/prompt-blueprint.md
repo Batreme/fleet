@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-brandlos-nl"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-brandlos-nl"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#040404` ink, `#0082f3` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#000000` ink, `#0082f3` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-brandlos-nl
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Brandlos · Het creatieve bureau van Limburg** (`https://www.brandlos.nl`). Creatief bureau in Limburg. Wij bouwen merken met lef en karakter: van strategie en identiteit tot campagnes die opvallen. Geen grijze mu...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#040404` ink, `#0082f3` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#000000` ink, `#0082f3` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#040404` primary typography and `#0082f3` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Vastagogrotesk` across display (`Omdat gewoon te gewoontjes is`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1190px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(0,0,0.25,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
@@ -60,10 +60,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4f4f4` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#040404` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffff00` | `mark { background: #ffff00 }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffdede` | `.w-form-fail { background-color: #ffdede }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
+| **Secondary / Muted Copy** | `#040404` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 | **Variable Token (`--_global-vars---accent-1`)** | `#fbd050` | `var(--_global-vars---accent-1)` in `:root` |
 | **Variable Token (`--_global-vars---accent-2`)** | `#3a39ff` | `var(--_global-vars---accent-2)` in `:root` |
@@ -71,8 +71,6 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 | **Variable Token (`--_global-vars---accent-3`)** | `#ade6ed` | `var(--_global-vars---accent-3)` in `:root` |
 | **Variable Token (`--_global-vars---accent-4`)** | `#e9a2e4` | `var(--_global-vars---accent-4)` in `:root` |
 | **Variable Token (`--_global-vars---grey`)** | `#b7b7b7` | `var(--_global-vars---grey)` in `:root` |
-| **Variable Token (`--swiper-theme-color`)** | `#007aff` | `var(--swiper-theme-color)` in stylesheet |
-| **Variable Token (`--swiper-preloader-color`)** | `#ffffff` | `var(--swiper-preloader-color)` in stylesheet |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -88,11 +86,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 | `--w-backdrop-animation` | `initial` | Motion / Easing Token |
 | `--underline-scale` | `1` | Design System Custom Token |
 | `--pt-color` | `#fbd050` | Brand / Palette Token |
-| `--swiper-theme-color` | `#007aff` | Brand / Palette Token |
-| `--swiper-preloader-color` | `#fff` | Brand / Palette Token |
-| `--swiper-navigation-size` | `44px` | Layout / Spatial Grid Token |
 | `--www-brandlos-nl-bg` | `#f4f4f4` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--www-brandlos-nl-ink` | `#040404` | Primary Typography Ink (computed-derived) |
+| `--www-brandlos-nl-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--www-brandlos-nl-surface` | `#ffdede` | Surface Substrate (computed-derived) |
+| `--www-brandlos-nl-accent` | `#0082f3` | Interactive Accent (computed-derived) |
+| `--www-brandlos-nl-muted` | `#040404` | Secondary Ink (computed-derived) |
 
 ---
 
@@ -117,9 +115,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,1,0.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `www-brandlos-nl` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `www-brandlos-nl` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-brandlos-nl` stylesheet.
+- **Selector `.home-approach-service-div.blue`**: `transition: all .2s` extracted from `www-brandlos-nl` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,0.25,1)`)**: Governs interactive state transitions across `<header.w-mod-js>` and `<section.home-showreel>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -141,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.home-hero> (w=1440px)                         | │
 │ | H1: Omdat gewoon te gewoontjes is                                  | │
-│ | Substrate: #f4f4f4 | Ink: #040404 | Accent: #0082f3                | │
+│ | Substrate: #f4f4f4 | Ink: #000000 | Accent: #0082f3                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.home-showreel>) max-w: 1190px              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -150,7 +148,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.home-about>) — Wij zijn Brandlos®. E       | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.CybotCookieb) | https://www.brandlos.nl              │
+│ [ FOOTER (<footer.header-outer) | https://www.brandlos.nl              │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -170,21 +168,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.home-about>) — 1-Col (Wij zijn Brandlos®)   | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.CybotCookieb) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.header-outer) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.w-mod-js> — `www-brandlos-nl`)**:
-   - Landmark `<header class="w-mod-js">` (`1440px`) hosting `Brandlos · Het creatieve bureau van ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.brandlos.nl"`, `data-wf-page="6a60a2741f0d39e46e0880df"`, `data-wf-site="6a60a2731f0d39e46e0880dc"`, `data-nosnippet`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
+   - Landmark `<header class="w-mod-js">` (`1440px`) hosting `Brandlos · Het creatieve bureau van ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.brandlos.nl"`, `data-wf-page="6a60a2741f0d39e46e0880df"`, `data-wf-site="6a60a2731f0d39e46e0880dc"`, `data-wf--header-nav--variant="base"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `Omdat gewoon te gewoontjes is`)**:
-   - Landmark `<section class="home-hero">` presenting display lead `Omdat gewoon te gewoontjes is` and copy excerpt *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karak"* over `#f4f4f4` canvas and `#040404` ink.
+   - Landmark `<section class="home-hero">` presenting display lead `Omdat gewoon te gewoontjes is` and copy excerpt *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karak"* over `#f4f4f4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home-showreel> — `Grijze muizen zijn er al genoeg. W`)**:
-   - Landmark `<section class="home-showreel">` rendering section `Grijze muizen zijn er al genoeg. Wij bouwen merk` with copy *"L a a t m a a r e e n s z i e n d a n !"*, asset references (`cdn.prod.website-files.com`, `brandlos-nl.webflow.shared.973e1c...`, `widgetIcon.min.js`, `state.js`), and grid rule `body { margin: 0; }`.
+   - Landmark `<section class="home-showreel">` rendering section `Grijze muizen zijn er al genoeg. Wij bouwen merk` with copy *"L a a t m a a r e e n s z i e n d a n !"*, asset references (`cdn.prod.website-files.com`, `brandlos-nl.webflow.shared.973e1c...`, `6aa54193c5ff40486968e93d_Group%20...`, `6aa5419e39b0c59548577356_Group%20...`), and grid rule `dfn { font-style: italic; }`.
 4. **Interactive Detail & Feature Matrix (<section.home-about> — `L a a t m a a r e e n s z i e n d `)**:
-   - Landmark `<section class="home-about">` framing `L a a t m a a r e e n s z i e n d a n !` and `Wij zijn Brandlos®. Een creatief bureau in Limbu` (*"Wij zijn Brandlos®. Een creatief bureau in Limburg. We gaan altij"*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
-5. **Colophon & Global Directory Footer (<footer.CybotCookiebotScrollAreaSide> — `https://www.brandlos.nl`)**:
-   - Landmark `<footer class="CybotCookiebotScrollAreaSide">` anchoring `Brandlos · Het creatieve bureau ` footer links (`Overview · Index · Archive · About · Contact`), copy *"T e l l m e m o o o o o o r e"*, and `#e2e2e2` structural dividers.
+   - Landmark `<section class="home-about">` framing `L a a t m a a r e e n s z i e n d a n !` and `Wij zijn Brandlos®. Een creatief bureau in Limbu` (*"Wij zijn Brandlos®. Een creatief bureau in Limburg. We gaan altij"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+5. **Colophon & Global Directory Footer (<footer.header-outer> — `https://www.brandlos.nl`)**:
+   - Landmark `<footer class="header-outer">` anchoring `Brandlos · Het creatieve bureau ` footer links (`Overview · Index · Archive · About · Contact`), copy *"T e l l m e m o o o o o o r e"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Omdat gewoon te gewoontjes is` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `10%`): Active landmark `#hero-showreel` · sticky/fixed elements: `0`
@@ -210,11 +208,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-brandlos-nl` (**Brandlos · Het creatieve bureau van Limburg** — `https://www.brandlos.nl`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#040404` ink, `#0082f3` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f4f4` canvas, `#000000` ink, `#0082f3` accent).
 - **Identity & Domain Context**: Creatief bureau in Limburg. Wij bouwen merken met lef en karakter: van strategie en identiteit tot campagnes die opvallen. Geen grijze mu...
-- **Primary Substrate**: `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#040404`, **Accent / Highlight**: `#0082f3`.
+- **Primary Substrate**: `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0082f3`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#040404` primary typography and `#0082f3` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f4f4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Uses `Vastagogrotesk` across display (`Omdat gewoon te gewoontjes is`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1190px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(0,0,0.25,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
@@ -234,20 +232,20 @@ Declare and consume these exact custom properties extracted from `www-brandlos-n
   --w-backdrop-animation: initial; /* Motion / Easing Token (www-brandlos-nl) */
   --underline-scale: 1; /* Design System Custom Token (www-brandlos-nl) */
   --pt-color: #fbd050; /* Brand / Palette Token (www-brandlos-nl) */
-  --swiper-theme-color: #007aff; /* Brand / Palette Token (www-brandlos-nl) */
-  --swiper-preloader-color: #fff; /* Brand / Palette Token (www-brandlos-nl) */
-  --swiper-navigation-size: 44px; /* Layout / Spatial Grid Token (www-brandlos-nl) */
   --www-brandlos-nl-bg: #f4f4f4; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (www-brandlos-nl) */
-  --www-brandlos-nl-ink: #040404; /* Primary Typography Ink (computed-derived) (www-brandlos-nl) */
+  --www-brandlos-nl-ink: #000000; /* Primary Typography Ink (computed-derived) (www-brandlos-nl) */
+  --www-brandlos-nl-surface: #ffdede; /* Surface Substrate (computed-derived) (www-brandlos-nl) */
+  --www-brandlos-nl-accent: #0082f3; /* Interactive Accent (computed-derived) (www-brandlos-nl) */
+  --www-brandlos-nl-muted: #040404; /* Secondary Ink (computed-derived) (www-brandlos-nl) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f4f4` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#040404` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffff00` — grounded in `mark { background: #ffff00 }`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
-- **Secondary / Muted Copy**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffdede` — grounded in `.w-form-fail { background-color: #ffdede }`
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
+- **Secondary / Muted Copy**: `#040404` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
 - **Variable Token (`--_global-vars---accent-1`)**: `#fbd050` — grounded in `var(--_global-vars---accent-1)` in `:root`
 - **Variable Token (`--_global-vars---accent-2`)**: `#3a39ff` — grounded in `var(--_global-vars---accent-2)` in `:root`
@@ -255,8 +253,6 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Variable Token (`--_global-vars---accent-3`)**: `#ade6ed` — grounded in `var(--_global-vars---accent-3)` in `:root`
 - **Variable Token (`--_global-vars---accent-4`)**: `#e9a2e4` — grounded in `var(--_global-vars---accent-4)` in `:root`
 - **Variable Token (`--_global-vars---grey`)**: `#b7b7b7` — grounded in `var(--_global-vars---grey)` in `:root`
-- **Variable Token (`--swiper-theme-color`)**: `#007aff` — grounded in `var(--swiper-theme-color)` in stylesheet
-- **Variable Token (`--swiper-preloader-color`)**: `#ffffff` — grounded in `var(--swiper-preloader-color)` in stylesheet
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -280,20 +276,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-brandlos-nl` (`Brandlos · Het creatieve bureau van Limburg`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.w-mod-js> — `www-brandlos-nl`)**:
-   - DOM & Selectors: Landmark `<header class="w-mod-js">` (`1440px`) hosting `Brandlos · Het creatieve bureau van ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.brandlos.nl"`, `data-wf-page="6a60a2741f0d39e46e0880df"`, `data-wf-site="6a60a2731f0d39e46e0880dc"`, `data-nosnippet`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.w-mod-js> — `www-brandlos-nl`)` (`www-brandlos-nl`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="w-mod-js">` (`1440px`) hosting `Brandlos · Het creatieve bureau van ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-wf-domain="www.brandlos.nl"`, `data-wf-page="6a60a2741f0d39e46e0880df"`, `data-wf-site="6a60a2731f0d39e46e0880dc"`, `data-wf--header-nav--variant="base"`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.w-mod-js> — www-brandlos-nl)** (`www-brandlos-nl`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.home-hero> — `Omdat gewoon te gewoontjes is`)**:
-   - DOM & Selectors: Landmark `<section class="home-hero">` presenting display lead `Omdat gewoon te gewoontjes is` and copy excerpt *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karak"* over `#f4f4f4` canvas and `#040404` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f4f4` background with `#040404` headline `Omdat gewoon te gewoontjes is`.
+   - DOM & Selectors: Landmark `<section class="home-hero">` presenting display lead `Omdat gewoon te gewoontjes is` and copy excerpt *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karak"* over `#f4f4f4` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f4f4` background with `#000000` headline `Omdat gewoon te gewoontjes is`.
 3. **Primary Showcase & Content Grid (<section.home-showreel> — `Grijze muizen zijn er al genoeg. W`)**:
-   - DOM & Selectors: Landmark `<section class="home-showreel">` rendering section `Grijze muizen zijn er al genoeg. Wij bouwen merk` with copy *"L a a t m a a r e e n s z i e n d a n !"*, asset references (`cdn.prod.website-files.com`, `brandlos-nl.webflow.shared.973e1c...`, `widgetIcon.min.js`, `state.js`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home-showreel> — `Grijze muizen zijn er al genoeg. W`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1190px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home-showreel">` rendering section `Grijze muizen zijn er al genoeg. Wij bouwen merk` with copy *"L a a t m a a r e e n s z i e n d a n !"*, asset references (`cdn.prod.website-files.com`, `brandlos-nl.webflow.shared.973e1c...`, `6aa54193c5ff40486968e93d_Group%20...`, `6aa5419e39b0c59548577356_Group%20...`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home-showreel> — Grijze muizen zijn er al genoeg. W)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1190px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home-about> — `L a a t m a a r e e n s z i e n d `)**:
-   - DOM & Selectors: Landmark `<section class="home-about">` framing `L a a t m a a r e e n s z i e n d a n !` and `Wij zijn Brandlos®. Een creatief bureau in Limbu` (*"Wij zijn Brandlos®. Een creatief bureau in Limburg. We gaan altij"*) with `#ffff00` surface cards, `#0082f3` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home-about> — `L a a t m a a r e e n s z i e n d `)` uses `3px`, `100%`, `50%`, `15px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, brandlos-nl.webflow.shared.973e1c..., widgetIcon.min.js).
-5. **Colophon & Global Directory Footer (<footer.CybotCookiebotScrollAreaSide> — `https://www.brandlos.nl`)**:
-   - DOM & Selectors: Landmark `<footer class="CybotCookiebotScrollAreaSide">` anchoring `Brandlos · Het creatieve bureau ` footer links (`Overview · Index · Archive · About · Contact`), copy *"T e l l m e m o o o o o o r e"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.CybotCookiebotScrollAreaSide> — `https://www.brandlos.nl`)` aligns to `1190px` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.brandlos.nl", data-wf-page="6a60a2741f0d39e46e0880df", data-wf-site="6a60a2731f0d39e46e0880dc").
+   - DOM & Selectors: Landmark `<section class="home-about">` framing `L a a t m a a r e e n s z i e n d a n !` and `Wij zijn Brandlos®. Een creatief bureau in Limbu` (*"Wij zijn Brandlos®. Een creatief bureau in Limburg. We gaan altij"*) with `#ffdede` surface cards, `#0082f3` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home-about> — L a a t m a a r e e n s z i e n d )** uses `3px`, `100%`, `50%`, `15px` radii, `#0082f3` highlights, and assets (cdn.prod.website-files.com, brandlos-nl.webflow.shared.973e1c..., 6aa54193c5ff40486968e93d_Group%20...).
+5. **Colophon & Global Directory Footer (<footer.header-outer> — `https://www.brandlos.nl`)**:
+   - DOM & Selectors: Landmark `<footer class="header-outer">` anchoring `Brandlos · Het creatieve bureau ` footer links (`Overview · Index · Archive · About · Contact`), copy *"T e l l m e m o o o o o o r e"*, and `#e2e2e2` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.header-outer> — https://www.brandlos.nl)** aligns to `1190px` (non-`@media` desktop container stylesheet rule) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.brandlos.nl", data-wf-page="6a60a2741f0d39e46e0880df", data-wf-site="6a60a2731f0d39e46e0880dc").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Grijze muizen zijn er al genoeg. Wij bouwen merken met lef, karakter en met een ve..."*
@@ -305,20 +301,22 @@ Scaffold `www-brandlos-nl` (`Brandlos · Het creatieve bureau van Limburg`) with
 - **Primary Easing Functions**: `cubic-bezier(0,0,0.25,1)`, `cubic-bezier(0.22,1,0.36,1)`
 - **Extracted Stylesheet Rules (`www-brandlos-nl`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `www-brandlos-nl` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `www-brandlos-nl` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-brandlos-nl` stylesheet.
+- **Selector `.home-approach-service-div.blue`**: `transition: all .2s` extracted from `www-brandlos-nl` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,0.25,1)`)**: Governs interactive state transitions across `<header.w-mod-js>` and `<section.home-showreel>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9670px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Omdat gewoon te gewoontjes is (0%) -> #hero-showreel (10%) -> Kijk mam, dit hebben wij ge... (30%) -> Strategisch sterk, grafisch... (49%) -> Strategisch sterk, grafisch... (58%) -> Strategisch sterk, grafisch... (78%) -> Hej, bonjour, hallo, konnic... (97%) -> Hej, bonjour, hallo, konnic... (98%).
-- **Multi-Page Routes**: Scaffold internal routes `/portfolio` (listing, MPA), `/cases/traject` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-brandlos-nl`)**: Orchestrate `<section.home-hero>` (`Omdat gewoon te gewoontjes is`, `74.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,0.25,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-brandlos-nl`)**: Implement `native` progression up to `9670px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-brandlos-nl`)**: Omdat gewoon te gewoontjes is (0%) -> #hero-showreel (10%) -> Kijk mam, dit hebben wij ge... (30%) -> Strategisch sterk, grafisch... (49%) -> Strategisch sterk, grafisch... (58%) -> Strategisch sterk, grafisch... (78%) -> Hej, bonjour, hallo, konnic... (97%) -> Hej, bonjour, hallo, konnic... (98%).
+- **Hover & State Micro-Physics (`www-brandlos-nl`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home-hero>` and `<section.home-showreel>` with `cubic-bezier(0,0,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-brandlos-nl`)**: Scaffold internal routes `/portfolio` (listing, MPA), `/cases/traject` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-brandlos-nl`.

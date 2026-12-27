@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: brand-helloasso-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://brand.helloasso.com/"
 final_url: "https://brand.helloasso.com/"
 status: analyzed

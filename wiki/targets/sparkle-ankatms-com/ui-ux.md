@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: sparkle-ankatms-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -35,17 +35,18 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fbfaf6` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1c1736` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `p` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff3b30` | `.ctl-badge.is-hot { background: #ff3b30 }` |
-| **Secondary / Muted Copy** | `#b85f00` | `var(--amber-ink)` in `:root` |
-| **Structural Hairline Border** | `#e3dfef` | `.search-steps li { border: #e3dfef }` |
+| **Secondary / Muted Copy** | `#68637d` | `var(--ink-3)` in `:root` |
+| **Structural Hairline Border** | `#e3dfef` | `.search-article td { border-bottom: #e3dfef }` |
+| **Variable Token (`--ink`)** | `#1c1736` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-2`)** | `#48425f` | `var(--ink-2)` in `:root` |
-| **Variable Token (`--ink-3`)** | `#68637d` | `var(--ink-3)` in `:root` |
 | **Variable Token (`--violet`)** | `#6b4ff0` | `var(--violet)` in `:root` |
 | **Variable Token (`--violet-2`)** | `#8d75ff` | `var(--violet-2)` in `:root` |
 | **Variable Token (`--gold`)** | `#f5a623` | `var(--gold)` in `:root` |
 | **Variable Token (`--gold-2`)** | `#ffcf4a` | `var(--gold-2)` in `:root` |
+| **Variable Token (`--amber-ink`)** | `#b85f00` | `var(--amber-ink)` in `:root` |
 | **Variable Token (`--rose`)** | `#e2478f` | `var(--rose)` in `:root` |
 | **Variable Token (`--mint`)** | `#22c55e` | `var(--mint)` in `:root` |
 | **Variable Token (`--night-ink`)** | `#f5f2ff` | `var(--night-ink)` in `:root` |
@@ -76,12 +77,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.nav> — `sparkle-ankatms-com`)**:
-   - Landmark `<header class="nav">` (`1440x76px`) hosting `Kids Reward Chart & Chore App · Spar` navigation (`English · Deutsch · Español · Français · Türkçe`), DOM attributes (`data-nav`, `data-logo`, `data-hud`, `data-hud-count`), and stylesheet rule `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`.
+   - Landmark `<header class="nav">` (`1440x76px`) hosting `Kids Reward Chart & Chore App · Spar` navigation (`English · Deutsch · Español · Français · Türkçe`), DOM attributes (`data-nav`, `data-logo`, `data-langs`, `data-sound`), and stylesheet rule `.search-languages a { color:inherit;text-decoration:underline;text-underline-offset:.2em }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Stars Today. Habits Tomorrow.`)**:
-   - Landmark `<section class="hero">` presenting display lead `Stars Today. Habits Tomorrow.` and copy excerpt *"A reward-chart app for families and groups"* over `#fbfaf6` canvas and `#1c1736` ink.
+   - Landmark `<section class="hero">` presenting display lead `Stars Today. Habits Tomorrow.` and copy excerpt *"A reward-chart app for families and groups"* over `#fbfaf6` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.scene> — `S t a r s T o d a y . H a b i t s `)**:
-   - Landmark `<section class="scene scene--tasks">` rendering section `S t a r s T o d a y . H a b i t s T o m o r r o w .` with copy *"Sparkle turns everyday tasks into stars children can see, collect"*, asset references (`favicon-32.png`, `apple-touch-icon.png`, `avatar-luca.jpg`, `sparkle-story.css`), and grid rule `.search-page img { display:block;max-width:100%;height:auto }`.
-4. **Interactive Detail & Feature Matrix (<article.tcard> — `Everyday tasks become achievements`)**:
-   - Landmark `<article class="tcard">` framing `Everyday tasks become achievements.` and `Write something` (*"Watch the film 0:30"*) with `#ffffff` surface cards, `#ff3b30` accents, and `.search-page a { color:4c3fba;text-underline-offset:.2em }`.
+   - Landmark `<section class="scene scene--tasks">` rendering section `S t a r s T o d a y . H a b i t s T o m o r r o w .` with copy *"Sparkle turns everyday tasks into stars children can see, collect"*, asset references (`avatar-luca.jpg`, `sparkle-story.css`, `sparkle-search.css`, `sparkle-icon-112.webp`), and grid rule `.search-page img { display:block;max-width:100%;height:auto }`.
+4. **Interactive Detail & Feature Matrix (<section.scene--road> — `Everyday tasks become achievements`)**:
+   - Landmark `<section class="scene scene--road">` framing `Everyday tasks become achievements.` and `Progress you can actually see.` (*"Watch the film 0:30"*) with `#ffffff` surface cards, `#ff3b30` accents, and `.search-page :focus-visible { outline:3px solid 1679d3;outline-offset:5px }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://sparkle.ankatms.com`)**:
    - Landmark `<footer class="foot">` anchoring `Kids Reward Chart & Chore App · ` footer links (`English · Deutsch · Español · Français · Türkçe`), copy *"Get Moving 30 minutes of movement. Sport, dance… 30 min 3 st"*, and `#e3dfef` structural dividers.

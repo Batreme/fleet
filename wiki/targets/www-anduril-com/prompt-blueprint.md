@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-anduril-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-anduril-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff3535`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#dff140`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-anduril-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Transforming U.S. Defense Capabilities with Advanced Technology · Anduril** (`https://www.anduril.com/`). Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces. Creating the future of nati...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff3535`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#dff140`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff3535` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `HelveticaNowDisplay` for display copy (`@[shortTitle]`) with `Elios`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `8px`) with `cubic-bezier(.215,.62,.34,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#dff140` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `HelveticaNowDisplay` for display copy (`Steelfin`) with `Elios`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `8px`) with `cubic-bezier(.215,.62,.34,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,9 +62,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#010101` | `var(--theme-color-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff3535` | `FormInput.FormInput .errorMessa... { color: #ff3535 }` |
-| **Secondary / Muted Copy** | `#010101` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#010101` | `.AlgoliaPagination .next { border: #010101 }` |
+| **Interactive Accent / Highlight** | `#dff140` | `.BookHeaderLink:hover { color: #dff140 }` |
+| **Secondary / Muted Copy** | `#b0b0a9` | `.SecondaryNavigationLink { color: #b0b0a9 }` |
+| **Structural Hairline Border** | `#565654` | `.LocationCard .location-card__l... { border-bottom: #565654 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -96,9 +96,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 12px`, `line-height: 12.6px`, `font-weight: 500`, `letter-spacing: 0.48px`); rule `.title` (`font-size: 3rem`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 27.6px`, `font-weight: 700`, `letter-spacing: -0.24px`); rule `h2` (`font-size: 8.75rem`, `line-height: 95%`, `letter-spacing: -.0875rem`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 1.5rem`, `line-height: 115%`, `letter-spacing: -.015rem`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 80px`, `line-height: 1.08`, `font-weight: 500`); rule `)h1` (`font-size: 5rem`, `line-height: 105%`, `letter-spacing: -.1rem`, `font-weight: 700`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 27.6px`, `font-weight: 700`, `letter-spacing: -0.24px`); rule `)h2` (`font-size: 4rem`, `line-height: 105%`, `letter-spacing: -.08rem`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)p` (`font-size: 1.05rem`, `line-height: 120%`, `letter-spacing: -.009rem`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `.label` (`font-size: .75rem`, `line-height: 105%`, `letter-spacing: .03rem`, `font-weight: 500`).
 
 ---
@@ -110,10 +110,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.AlgoliaPagination .next`**: `transition: background-color .5s,border-color .5s` extracted from `www-anduril-com` stylesheet.
-- **Selector `.AlgoliaPagination .next svg`**: `transition: color .5s` extracted from `www-anduril-com` stylesheet.
 - **Selector `.AlgoliaPagination .pageButton`**: `transition: opacity .5s` extracted from `www-anduril-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.215,.62,.34,1)`)**: Governs interactive state transitions across `<header.header>` and `<main.Header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.CircleButton .button`**: `transition: background-color .5s,color .5s` extracted from `www-anduril-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.215,.62,.34,1)`)**: Governs interactive state transitions across `<header.header>` and `<main.HeaderDesktop>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5230px`, deepest scrollY reached `4330px` across `7` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -130,16 +130,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ====================================================================== │
 │ [ <header.header> (1440px)            | Anduril Logo · Subterranean  ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <main.GLA11y> (w=1425px)                               | │
-│ | H1: @[shortTitle]                                                  | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #ff3535                | │
+│ | HERO STAGE: <main.Header> (w=1425px)                               | │
+│ | H1: Steelfin                                                       | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #dff140                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<main.Header>) max-w: 1440px                        | │
+│ | SHOWCASE GRID (<main.HeaderDesktop>) max-w: 1440px                 | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | @[title]                     |  | Steelfin                     | | │
+│ | | Barracuda                    |  | Lattice                      | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<main.HeaderDesktop>) — Barracuda                   | │
+│ | DETAIL MODULE (<main.navOverlay>) — Roadrunner                     | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.Footer>     ) | https://www.anduril.com/             │
 └────────────────────────────────────────────────────────────────────────┘
@@ -152,14 +152,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ====================================================================== │
 │ [ HEADER BAR (<header.header>         ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<main.GLA11y>) — 390px Vertical Lead                   | │
-│ | H1: @[shortTitle]                                                  | │
+│ | HERO STAGE (<main.Header>) — 390px Vertical Lead                   | │
+│ | H1: Steelfin                                                       | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<main.Header>) — 1-Col Stack                       | │
-│ | [ Item 1: @[title]                                               ] | │
-│ | [ Item 2: Steelfin                                               ] | │
+│ | SHOWCASE STACK (<main.HeaderDesktop>) — 1-Col Stack                | │
+│ | [ Item 1: Barracuda                                              ] | │
+│ | [ Item 2: Lattice                                                ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<main.HeaderDesktop>) — 1-Col (Barracuda)            | │
+│ | DETAIL STACK (<main.navOverlay>) — 1-Col (Roadrunner)              | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.Footer>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -167,15 +167,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `www-anduril-com`)**:
-   - Landmark `<header class="header">` (`1440px`) hosting `Transforming U.S. Defense Capabiliti` navigation (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), DOM attributes (`data-path="/"`, `data-path="subterranean/future-s..."`, `data-label="Subterranean"`, `data-domain="Sea"`), and stylesheet rule `root { --is-mob:0 }`.
-2. **Hero Stage & Focal Lead (<main.GLA11y> — `@[shortTitle]`)**:
-   - Landmark `<main class="GLA11y">` presenting display lead `@[shortTitle]` and copy excerpt *"THE DIGITAL BACKBONE OF MODERN DEFENSE MANUFACTURING"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<main.Header> — `@[title]`)**:
-   - Landmark `<main class="Header">` rendering section `@[title]` with copy *"The Digital Backbone of Modern Defense Manufacturing"*, asset references (`feed.xml`, `favicon.xxWKiVhdqu.ico`, `favicon.xxQR7xb3fo.svg`, `apple-touch-icon.xxx1TpF2gg.png`), and grid rule `Stage { width:100%;height:100%;margin:0;padding:0;overflow-x:clip }`.
-4. **Interactive Detail & Feature Matrix (<main.HeaderDesktop> — `Steelfin`)**:
-   - Landmark `<main class="HeaderDesktop">` framing `Steelfin` and `Barracuda` (*"A New Standard in Defense Manufacturing"*) with `#010101` surface cards, `#ff3535` accents, and `html { scrollbar-gutter:stable }`.
+   - Landmark `<header class="header">` (`1440px`) hosting `Transforming U.S. Defense Capabiliti` navigation (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), DOM attributes (`data-path="/"`, `data-path="subterranean/future-s..."`, `data-label="Subterranean"`, `data-domain="Sea"`), and stylesheet rule `html { scrollbar-gutter:stable }`.
+2. **Hero Stage & Focal Lead (<main.Header> — `Steelfin`)**:
+   - Landmark `<main class="Header">` presenting display lead `Steelfin` and copy excerpt *"THE DIGITAL BACKBONE OF MODERN DEFENSE MANUFACTURING"* over `#000000` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.HeaderDesktop> — `Barracuda`)**:
+   - Landmark `<main class="HeaderDesktop">` rendering section `Barracuda` with copy *"The Digital Backbone of Modern Defense Manufacturing"*, asset references (`cb21015c90b01ff45e416a1cf8766ec64...`, `style.xxm1rdGSvb.css`, `compiled.xxi1kjjiXN.vs`, `uil.xxpaD5Cn-W.json`), and grid rule `Stage::selection { background:rgba(223,241,64,.333) }`.
+4. **Interactive Detail & Feature Matrix (<main.navOverlay> — `Lattice`)**:
+   - Landmark `<main class="navOverlay">` framing `Lattice` and `Roadrunner` (*"A New Standard in Defense Manufacturing"*) with `#010101` surface cards, `#dff140` accents, and `Stage :before { box-sizing:border-box }`.
 5. **Colophon & Global Directory Footer (<footer.Footer> — `https://www.anduril.com/`)**:
-   - Landmark `<footer class="Footer">` anchoring `Transforming U.S. Defense Capabi` footer links (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), copy *"Anduril, U.S. Navy Invest $6.6 Billion to Expand America's S"*, and `#010101` structural dividers.
+   - Landmark `<footer class="Footer">` anchoring `Transforming U.S. Defense Capabi` footer links (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), copy *"Anduril, U.S. Navy Invest $6.6 Billion to Expand America's S"*, and `#565654` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `20%`): Active landmark `Arsenal-2` · sticky/fixed elements: `1`
@@ -200,13 +200,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-anduril-com` (**Transforming U.S. Defense Capabilities with Advanced Technology · Anduril** — `https://www.anduril.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff3535`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#dff140`).
 - **Identity & Domain Context**: Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces. Creating the future of nati...
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ff3535`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#dff140`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff3535` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `HelveticaNowDisplay` for display copy (`@[shortTitle]`) with `Elios`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `8px`) with `cubic-bezier(.215,.62,.34,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#dff140` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `HelveticaNowDisplay` for display copy (`Steelfin`) with `Elios`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 1rem`, padding `8px`) with `cubic-bezier(.215,.62,.34,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-anduril-com` in your global stylesheet:
@@ -236,9 +236,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#010101` — grounded in `var(--theme-color-background)` in `:root`
-- **Interactive Accent / Highlight**: `#ff3535` — grounded in `FormInput.FormInput .errorMessa... { color: #ff3535 }`
-- **Secondary / Muted Copy**: `#010101` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#010101` — grounded in `.AlgoliaPagination .next { border: #010101 }`
+- **Interactive Accent / Highlight**: `#dff140` — grounded in `.BookHeaderLink:hover { color: #dff140 }`
+- **Secondary / Muted Copy**: `#b0b0a9` — grounded in `.SecondaryNavigationLink { color: #b0b0a9 }`
+- **Structural Hairline Border**: `#565654` — grounded in `.LocationCard .location-card__l... { border-bottom: #565654 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×5796px` (multi-frame vertical journey filmstrip (5796px), `1440px` standard desktop width).
@@ -254,28 +254,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `HelveticaNowDisplay`
 - **Body Font Stack**: `Elios`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 12px`, `line-height: 12.6px`, `font-weight: 500`, `letter-spacing: 0.48px`); rule `.title` (`font-size: 3rem`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: 27.6px`, `font-weight: 700`, `letter-spacing: -0.24px`); rule `h2` (`font-size: 8.75rem`, `line-height: 95%`, `letter-spacing: -.0875rem`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 1.5rem`, `line-height: 115%`, `letter-spacing: -.015rem`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 80px`, `line-height: 1.08`, `font-weight: 500`); rule `)h1` (`font-size: 5rem`, `line-height: 105%`, `letter-spacing: -.1rem`, `font-weight: 700`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: 27.6px`, `font-weight: 700`, `letter-spacing: -0.24px`); rule `)h2` (`font-size: 4rem`, `line-height: 105%`, `letter-spacing: -.08rem`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `)p` (`font-size: 1.05rem`, `line-height: 120%`, `letter-spacing: -.009rem`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `.label` (`font-size: .75rem`, `line-height: 105%`, `letter-spacing: .03rem`, `font-weight: 500`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-anduril-com` (`Transforming U.S. Defense Capabilities with Advanced Technology · Anduril`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `www-anduril-com`)**:
-   - DOM & Selectors: Landmark `<header class="header">` (`1440px`) hosting `Transforming U.S. Defense Capabiliti` navigation (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), DOM attributes (`data-path="/"`, `data-path="subterranean/future-s..."`, `data-label="Subterranean"`, `data-domain="Sea"`), and stylesheet rule `root { --is-mob:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `www-anduril-com`)` (`www-anduril-com`) adapts across `@media (max-width:768px)`, `@media (min-width:400px)`, `@media (min-width:768px)`, `@media (min-width:1280px)` with `cubic-bezier(.215,.62,.34,1)`, `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(0.19,1,0.22,1)` transitions and links `Anduril Logo · Subterranean · Space · Arsenal · Seapower`.
-2. **Hero Stage & Focal Lead (<main.GLA11y> — `@[shortTitle]`)**:
-   - DOM & Selectors: Landmark `<main class="GLA11y">` presenting display lead `@[shortTitle]` and copy excerpt *"THE DIGITAL BACKBONE OF MODERN DEFENSE MANUFACTURING"* over `#000000` canvas and `#ffffff` ink.
-   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `@[shortTitle]`.
-3. **Primary Showcase & Content Grid (<main.Header> — `@[title]`)**:
-   - DOM & Selectors: Landmark `<main class="Header">` rendering section `@[title]` with copy *"The Digital Backbone of Modern Defense Manufacturing"*, asset references (`feed.xml`, `favicon.xxWKiVhdqu.ico`, `favicon.xxQR7xb3fo.svg`, `apple-touch-icon.xxx1TpF2gg.png`), and grid rule `Stage { width:100%;height:100%;margin:0;padding:0;overflow-x:clip }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.Header> — `@[title]`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<main.HeaderDesktop> — `Steelfin`)**:
-   - DOM & Selectors: Landmark `<main class="HeaderDesktop">` framing `Steelfin` and `Barracuda` (*"A New Standard in Defense Manufacturing"*) with `#010101` surface cards, `#ff3535` accents, and `html { scrollbar-gutter:stable }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.HeaderDesktop> — `Steelfin`)` uses `2px`, `100px`, `50%`, `5px` radii, `#ff3535` highlights, and assets (feed.xml, favicon.xxWKiVhdqu.ico, favicon.xxQR7xb3fo.svg).
+   - DOM & Selectors: Landmark `<header class="header">` (`1440px`) hosting `Transforming U.S. Defense Capabiliti` navigation (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), DOM attributes (`data-path="/"`, `data-path="subterranean/future-s..."`, `data-label="Subterranean"`, `data-domain="Sea"`), and stylesheet rule `html { scrollbar-gutter:stable }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — www-anduril-com)** (`www-anduril-com`) adapts across `@media (max-width:768px)`, `@media (min-width:400px)`, `@media (min-width:768px)`, `@media (min-width:1280px)` with `cubic-bezier(.215,.62,.34,1)`, `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(0.19,1,0.22,1)` transitions and links `Anduril Logo · Subterranean · Space · Arsenal · Seapower`.
+2. **Hero Stage & Focal Lead (<main.Header> — `Steelfin`)**:
+   - DOM & Selectors: Landmark `<main class="Header">` presenting display lead `Steelfin` and copy excerpt *"THE DIGITAL BACKBONE OF MODERN DEFENSE MANUFACTURING"* over `#000000` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Steelfin`.
+3. **Primary Showcase & Content Grid (<main.HeaderDesktop> — `Barracuda`)**:
+   - DOM & Selectors: Landmark `<main class="HeaderDesktop">` rendering section `Barracuda` with copy *"The Digital Backbone of Modern Defense Manufacturing"*, asset references (`cb21015c90b01ff45e416a1cf8766ec64...`, `style.xxm1rdGSvb.css`, `compiled.xxi1kjjiXN.vs`, `uil.xxpaD5Cn-W.json`), and grid rule `Stage::selection { background:rgba(223,241,64,.333) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.HeaderDesktop> — Barracuda)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.navOverlay> — `Lattice`)**:
+   - DOM & Selectors: Landmark `<main class="navOverlay">` framing `Lattice` and `Roadrunner` (*"A New Standard in Defense Manufacturing"*) with `#010101` surface cards, `#dff140` accents, and `Stage :before { box-sizing:border-box }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.navOverlay> — Lattice)** uses `2px`, `100px`, `50%`, `5px` radii, `#dff140` highlights, and assets (cb21015c90b01ff45e416a1cf8766ec64..., style.xxm1rdGSvb.css, compiled.xxi1kjjiXN.vs).
 5. **Colophon & Global Directory Footer (<footer.Footer> — `https://www.anduril.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="Footer">` anchoring `Transforming U.S. Defense Capabi` footer links (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), copy *"Anduril, U.S. Navy Invest $6.6 Billion to Expand America's S"*, and `#010101` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.Footer> — `https://www.anduril.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8px` lateral canvas padding with `1rem` grid gap and attributes (data-path="/", data-path="subterranean/future-s...", data-label="Subterranean").
+   - DOM & Selectors: Landmark `<footer class="Footer">` anchoring `Transforming U.S. Defense Capabi` footer links (`Anduril Logo · Subterranean · Space · Arsenal · Seapower`), copy *"Anduril, U.S. Navy Invest $6.6 Billion to Expand America's S"*, and `#565654` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.Footer> — https://www.anduril.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8px` lateral canvas padding with `1rem` grid gap and attributes (data-path="/", data-path="subterranean/future-s...", data-label="Subterranean").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"THE DIGITAL BACKBONE OF MODERN DEFENSE MANUFACTURING"*
@@ -286,21 +286,23 @@ Scaffold `www-anduril-com` (`Transforming U.S. Defense Capabilities with Advance
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.215,.62,.34,1)`, `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(0.19,1,0.22,1)`
 - **Extracted Stylesheet Rules (`www-anduril-com`)**:
-- `root { --is-mob:0 }`
-- `Stage { width:100%;height:100%;margin:0;padding:0;overflow-x:clip }`
 - `html { scrollbar-gutter:stable }`
-- `.mob { height:100vh;position:relative }`
-- `.GLA11y { clip:rect(0 0 0 0);width:0;height:100%;position:absolute;overflow:hidden }`
+- `Stage::selection { background:rgba(223,241,64,.333) }`
+- `Stage :before { box-sizing:border-box }`
+- `.lenis.lenis-stopped { overflow:clip }`
+- `.theme-dark { --theme-color-background:010101;--theme-color-text:fff }`
 - **Per-Selector Transition Rules**:
 - **Selector `.AlgoliaPagination .next`**: `transition: background-color .5s,border-color .5s` extracted from `www-anduril-com` stylesheet.
-- **Selector `.AlgoliaPagination .next svg`**: `transition: color .5s` extracted from `www-anduril-com` stylesheet.
 - **Selector `.AlgoliaPagination .pageButton`**: `transition: opacity .5s` extracted from `www-anduril-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.215,.62,.34,1)`)**: Governs interactive state transitions across `<header.header>` and `<main.Header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.CircleButton .button`**: `transition: background-color .5s,color .5s` extracted from `www-anduril-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.215,.62,.34,1)`)**: Governs interactive state transitions across `<header.header>` and `<main.HeaderDesktop>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5230px` across 7 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Arsenal-2 (20%) -> Steelfin (39%) -> Roadrunner (59%) -> Section @ 79% (79%) -> Footer (98%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/news` (listing, direct), `/space/space` (detail, direct), `/careers` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-anduril-com`)**: Orchestrate `<main.Header>` (`Steelfin`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.62,.34,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-anduril-com`)**: Implement `native` progression up to `5230px` across `7` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-anduril-com`)**: Hero (0%) -> Arsenal-2 (20%) -> Steelfin (39%) -> Roadrunner (59%) -> Section @ 79% (79%) -> Footer (98%) -> Footer (100%).
+- **Hover & State Micro-Physics (`www-anduril-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.Header>` and `<main.HeaderDesktop>` with `cubic-bezier(.215,.62,.34,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-anduril-com`)**: Scaffold internal routes `/news` (listing, direct), `/space/space` (detail, direct), `/careers` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-anduril-com`.

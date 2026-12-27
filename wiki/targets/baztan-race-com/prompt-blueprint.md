@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: baztan-race-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "baztan-race-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1ea9ea` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: baztan-race-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Baztan Race** (`https://baztan-race.com`). Venez affronter la route mythique de la vallée du Baztan entre Bayonne et Pampelune. Entre cols somptueux et forêts mystérieuses, vivez l...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1ea9ea` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1ea9ea` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Apple Color Emoji` across display (`Sur les traces du basajaun`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `1.25rem`) with `cubic-bezier(0.16,1,0.3,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Preon` for display copy (`Sur les traces du basajaun`) with `Outfit Bold` and `SFMono-Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `1.25rem`) with `cubic-bezier(0.16,1,0.3,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10495px` / doc `11395px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (live computed `body` `max-width`).
 - **Canvas Lateral Padding & Spacing**: `1.25rem` lateral canvas padding with `12px` grid gap.
-- **Border Radius Scale**: `3.35544e+07px`, `50%`, `20px`, `9999px`.
+- **Border Radius Scale**: `9999px`, `6px`, `8px`, `1em`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`).
@@ -62,8 +62,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#eeeeee` | `.wpml-ls-legacy-dropdown a:hover { background: #eeeeee }` |
-| **Interactive Accent / Highlight** | `#1ea9ea` | `.jBox-content .nf-button.primary { background: #1ea9ea }` |
-| **Secondary / Muted Copy** | `#979797` | `var(--color-text-secondary)` in `:root` |
+| **Interactive Accent / Highlight** | `#008000` | `.green-flash-button:hover { color: green }` (`#008000`) |
+| **Secondary / Muted Copy** | `#4a4b2f` | live computed `h2` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dcf241` | `var(--m2ccb-border)` in `:root` |
 | **Variable Token (`--m2ccb-bg`)** | `#1d1d1b` | `var(--m2ccb-bg)` in `:root` |
 | **Variable Token (`--m2ccb-text`)** | `#f4f2e9` | `var(--m2ccb-text)` in `:root` |
@@ -93,15 +93,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 4. Typographic Scale & Editorial Hierarchy
 
 ### Font Family Stacks
-- **Display Typography**: `Apple Color Emoji`.
-- **Primary Body Stack**: `Apple Color Emoji`.
+- **Display Typography**: `Preon`.
+- **Primary Body Stack**: `Outfit Bold`.
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-4xl: 3.5rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 4rem`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 220px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--text-4xl: 3.5rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 4rem`; rule `)h1` (`font-size: var(--text-2xl)`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 220px`, `line-height: 220px`, `font-weight: 400`); CSS variables `--text-2xl: 2.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 3rem`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: 14px`, `font-weight: 300`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--text-xs: 0.875rem`, `--text-xs--line-height: calc(1 / 0.75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--text-xs: 0.875rem`, `--text-xs--line-height: calc(1 / 0.75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,11 +111,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.65,0,0.35,1)`, `cubic-bezier(0.5,0,0.75,0)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media(prefers-reduced-motion:no-p...`**: `transition: left .15s,right .15s` extracted from `baztan-race-com` stylesheet.
-- **Selector `.swiper-wrapper`**: `transition: var(--swiper-wrapper-transition-timing-function,initial)` extracted from `baztan-race-com` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `baztan-race-com` stylesheet.
+- **Selector `.header-logo`**: `transition: opacity 0.5s ease 0.45s,visibility 0s linear 0.45s` extracted from `baztan-race-com` stylesheet.
+- **Selector `#main-menu [data-menu-reveal]`**: `transition: opacity 0.2s ease,transform 0.3s var(--menu-ease-in)` extracted from `baztan-race-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.main-header>` and `<section.text-intro>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11395px`, deepest scrollY reached `10495px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -136,7 +136,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-full> (w=1440px)                         | │
 │ | H1: Sur les traces du basajaun                                     | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #1ea9ea                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #008000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.text-intro>) max-w: 1440px                 | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,13 +171,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.main-header> — `baztan-race-com`)**:
-   - Landmark `<header class="main-header top-0">` (`1440x87px`) hosting `Baztan Race` navigation (`L’épreuve · Les parcours · Galerie · Infos pratiques · Français`), DOM attributes (`data-rocket-prefetch`, `data-rocket-preload`, `data-nowprocket`, `data-cfasync="false"`), and stylesheet rule `m2ccb:focus { outline:none }`.
+   - Landmark `<header class="main-header top-0">` (`1440x87px`) hosting `Baztan Race` navigation (`L’épreuve · Les parcours · Galerie · Infos pratiques · Français`), DOM attributes (`data-intro`, `data-menu-reveal`, `data-lazy-src="https://baztan-race.c..."`, `data-lazy-src="https://baztan-race.c..."`), and stylesheet rule `m2ccb:focus { outline:none }`.
 2. **Hero Stage & Focal Lead (<section.hero-full> — `Sur les traces du basajaun`)**:
    - Landmark `<section class="hero-full z-100">` presenting display lead `Sur les traces du basajaun` and copy excerpt *"MERCI POUR CETTE 1ÈRE ÉDITION !"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.text-intro> — `Sur les traces du B a s a j a u n`)**:
-   - Landmark `<section class="text-intro py-8">` rendering section `Sur les traces du B a s a j a u n` with copy *"Revivez la 1ère édition Voir l'aftermovie"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `1323232575844849`, `fbevents.js`), and grid rule `.m2ccb-ph a { color:var(--m2ccb-link, inherit);text-decoration:underline;text-underlin... }`.
+   - Landmark `<section class="text-intro py-8">` rendering section `Sur les traces du B a s a j a u n` with copy *"Revivez la 1ère édition Voir l'aftermovie"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `connect.facebook.net`, `LexendDeca-VariableFont_wght.woff2`), and grid rule `m2ccb .m2ccb-banner__content { flex:1 1 28rem;min-width:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.title-section> — `Choisis ta course`)**:
-   - Landmark `<section class="title-section relative">` framing `Choisis ta course` and `BAZTAN REAL #1` (*"Une cyclosportive unique, exigeante et inoubliable, au cœur des c"*) with `#eeeeee` surface cards, `#1ea9ea` accents, and `.m2ccb-ph a:hover { text-decoration-thickness:.125em }`.
+   - Landmark `<section class="title-section relative">` framing `Choisis ta course` and `BAZTAN REAL #1` (*"Une cyclosportive unique, exigeante et inoubliable, au cœur des c"*) with `#eeeeee` surface cards, `#008000` accents, and `m2ccb .m2ccb-title { margin-bottom:.35rem;font-size:1.125em;font-weight:700;line-height:1.3 }`.
 5. **Colophon & Global Directory Footer (<footer.bg-dark-1> — `https://baztan-race.com`)**:
    - Landmark `<footer class="bg-dark-1 pb-16">` anchoring `Baztan Race` footer links (`L’épreuve · Les parcours · Galerie · Infos pratiques · Français`), copy *"Ligne de vie basque et chemin de pèlerinage vers Compostelle"*, and `#dcf241` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,13 +205,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `baztan-race-com` (**Baztan Race** — `https://baztan-race.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1ea9ea` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent).
 - **Identity & Domain Context**: Venez affronter la route mythique de la vallée du Baztan entre Bayonne et Pampelune. Entre cols somptueux et forêts mystérieuses, vivez l...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1ea9ea`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#008000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1ea9ea` accents.
-  - **Grounded Typographic Hierarchy**: Uses `Apple Color Emoji` across display (`Sur les traces du basajaun`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `1.25rem`) with `cubic-bezier(0.16,1,0.3,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Preon` for display copy (`Sur les traces du basajaun`) with `Outfit Bold` and `SFMono-Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px`, padding `1.25rem`) with `cubic-bezier(0.16,1,0.3,1)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `baztan-race-com` in your global stylesheet:
@@ -241,8 +241,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#eeeeee` — grounded in `.wpml-ls-legacy-dropdown a:hover { background: #eeeeee }`
-- **Interactive Accent / Highlight**: `#1ea9ea` — grounded in `.jBox-content .nf-button.primary { background: #1ea9ea }`
-- **Secondary / Muted Copy**: `#979797` — grounded in `var(--color-text-secondary)` in `:root`
+- **Interactive Accent / Highlight**: `#008000` — grounded in `.green-flash-button:hover { color: green }` (`#008000`)
+- **Secondary / Muted Copy**: `#4a4b2f` — grounded in live computed `h2` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dcf241` — grounded in `var(--m2ccb-border)` in `:root`
 - **Variable Token (`--m2ccb-bg`)**: `#1d1d1b` — grounded in `var(--m2ccb-bg)` in `:root`
 - **Variable Token (`--m2ccb-text`)**: `#f4f2e9` — grounded in `var(--m2ccb-text)` in `:root`
@@ -255,34 +255,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1.25rem` horizontal padding
 - **Media Queries**: `@media (max-height:32em),(max-width:20em)`, `@media (max-width:40em)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (max-width:1023px)`
-- **Corner Radii**: `3.35544e+07px`, `50%`, `20px`, `9999px`
+- **Corner Radii**: `9999px`, `6px`, `8px`, `1em`
 
 ### 5. Typography & Editorial Scale Contract
-- **Display Font Stack**: `Apple Color Emoji`
-- **Body Font Stack**: `Apple Color Emoji`
+- **Display Font Stack**: `Preon`
+- **Body Font Stack**: `Outfit Bold`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-4xl: 3.5rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 4rem`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 220px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--text-4xl: 3.5rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 4rem`; rule `)h1` (`font-size: var(--text-2xl)`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 220px`, `line-height: 220px`, `font-weight: 400`); CSS variables `--text-2xl: 2.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 3rem`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: 14px`, `font-weight: 300`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--text-xs: 0.875rem`, `--text-xs--line-height: calc(1 / 0.75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--text-xs: 0.875rem`, `--text-xs--line-height: calc(1 / 0.75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `baztan-race-com` (`Baztan Race`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.main-header> — `baztan-race-com`)**:
-   - DOM & Selectors: Landmark `<header class="main-header top-0">` (`1440x87px`) hosting `Baztan Race` navigation (`L’épreuve · Les parcours · Galerie · Infos pratiques · Français`), DOM attributes (`data-rocket-prefetch`, `data-rocket-preload`, `data-nowprocket`, `data-cfasync="false"`), and stylesheet rule `m2ccb:focus { outline:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.main-header> — `baztan-race-com`)` (`baztan-race-com`) adapts across `@media (max-height:32em),(max-width:20em)`, `@media (max-width:40em)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (max-width:1023px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.65,0,0.35,1)`, `cubic-bezier(0.5,0,0.75,0)` transitions and links `L’épreuve · Les parcours · Galerie · Infos pratiques · Français`.
+   - DOM & Selectors: Landmark `<header class="main-header top-0">` (`1440x87px`) hosting `Baztan Race` navigation (`L’épreuve · Les parcours · Galerie · Infos pratiques · Français`), DOM attributes (`data-intro`, `data-menu-reveal`, `data-lazy-src="https://baztan-race.c..."`, `data-lazy-src="https://baztan-race.c..."`), and stylesheet rule `m2ccb:focus { outline:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.main-header> — baztan-race-com)** (`baztan-race-com`) adapts across `@media (max-height:32em),(max-width:20em)`, `@media (max-width:40em)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (max-width:1023px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.65,0,0.35,1)`, `cubic-bezier(0.5,0,0.75,0)` transitions and links `L’épreuve · Les parcours · Galerie · Infos pratiques · Français`.
 2. **Hero Stage & Focal Lead (<section.hero-full> — `Sur les traces du basajaun`)**:
    - DOM & Selectors: Landmark `<section class="hero-full z-100">` presenting display lead `Sur les traces du basajaun` and copy excerpt *"MERCI POUR CETTE 1ÈRE ÉDITION !"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Sur les traces du basajaun`.
 3. **Primary Showcase & Content Grid (<section.text-intro> — `Sur les traces du B a s a j a u n`)**:
-   - DOM & Selectors: Landmark `<section class="text-intro py-8">` rendering section `Sur les traces du B a s a j a u n` with copy *"Revivez la 1ère édition Voir l'aftermovie"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `1323232575844849`, `fbevents.js`), and grid rule `.m2ccb-ph a { color:var(--m2ccb-link, inherit);text-decoration:underline;text-underlin... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.text-intro> — `Sur les traces du B a s a j a u n`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.25rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="text-intro py-8">` rendering section `Sur les traces du B a s a j a u n` with copy *"Revivez la 1ère édition Voir l'aftermovie"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `connect.facebook.net`, `LexendDeca-VariableFont_wght.woff2`), and grid rule `m2ccb .m2ccb-banner__content { flex:1 1 28rem;min-width:0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.text-intro> — Sur les traces du B a s a j a u n)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.25rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.title-section> — `Choisis ta course`)**:
-   - DOM & Selectors: Landmark `<section class="title-section relative">` framing `Choisis ta course` and `BAZTAN REAL #1` (*"Une cyclosportive unique, exigeante et inoubliable, au cœur des c"*) with `#eeeeee` surface cards, `#1ea9ea` accents, and `.m2ccb-ph a:hover { text-decoration-thickness:.125em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.title-section> — `Choisis ta course`)` uses `3.35544e+07px`, `50%`, `20px`, `9999px` radii, `#1ea9ea` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, 1323232575844849).
+   - DOM & Selectors: Landmark `<section class="title-section relative">` framing `Choisis ta course` and `BAZTAN REAL #1` (*"Une cyclosportive unique, exigeante et inoubliable, au cœur des c"*) with `#eeeeee` surface cards, `#008000` accents, and `m2ccb .m2ccb-title { margin-bottom:.35rem;font-size:1.125em;font-weight:700;line-height:1.3 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.title-section> — Choisis ta course)** uses `9999px`, `6px`, `8px`, `1em` radii, `#008000` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, connect.facebook.net).
 5. **Colophon & Global Directory Footer (<footer.bg-dark-1> — `https://baztan-race.com`)**:
    - DOM & Selectors: Landmark `<footer class="bg-dark-1 pb-16">` anchoring `Baztan Race` footer links (`L’épreuve · Les parcours · Galerie · Infos pratiques · Français`), copy *"Ligne de vie basque et chemin de pèlerinage vers Compostelle"*, and `#dcf241` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-dark-1> — `https://baztan-race.com`)` aligns to `1440px` (live computed `body` `max-width`) with `1.25rem` lateral canvas padding with `12px` grid gap and attributes (data-rocket-prefetch, data-rocket-preload, data-nowprocket).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-dark-1> — https://baztan-race.com)** aligns to `1440px` (live computed `body` `max-width`) with `1.25rem` lateral canvas padding with `12px` grid gap and attributes (data-intro, data-menu-reveal, data-lazy-src="https://baztan-race.c...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"MERCI POUR CETTE 1ÈRE ÉDITION !"*
@@ -294,22 +294,23 @@ Scaffold `baztan-race-com` (`Baztan Race`) with these exact structural regions, 
 - **Primary Easing Functions**: `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(0.65,0,0.35,1)`, `cubic-bezier(0.5,0,0.75,0)`
 - **Extracted Stylesheet Rules (`baztan-race-com`)**:
 - `m2ccb:focus { outline:none }`
-- `.m2ccb-ph a { color:var(--m2ccb-link, inherit);text-decoration:underline;text-underlin... }`
-- `.m2ccb-ph a:hover { text-decoration-thickness:.125em }`
-- `.m2ccb-open-btn:focus-visible { outline:3px solid var(--m2ccb-focus, currentColor);outline-offset:2px }`
-- `.m2ccb-btn:hover { text-decoration:underline;text-underline-offset:.15em }`
+- `m2ccb .m2ccb-banner__content { flex:1 1 28rem;min-width:0 }`
+- `m2ccb .m2ccb-title { margin-bottom:.35rem;font-size:1.125em;font-weight:700;line-height:1.3 }`
+- `m2ccb .m2ccb-actions { display:flex;flex-wrap:wrap;gap:.625rem }`
+- `m2ccb.m2ccb--bar .m2ccb-banner { right:0;left:0;width:100%;border-radius:0 }`
 - **Per-Selector Transition Rules**:
-- **Selector `media(prefers-reduced-motion:no-p...`**: `transition: left .15s,right .15s` extracted from `baztan-race-com` stylesheet.
-- **Selector `.swiper-wrapper`**: `transition: var(--swiper-wrapper-transition-timing-function,initial)` extracted from `baztan-race-com` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `baztan-race-com` stylesheet.
+- **Selector `.header-logo`**: `transition: opacity 0.5s ease 0.45s,visibility 0s linear 0.45s` extracted from `baztan-race-com` stylesheet.
+- **Selector `#main-menu [data-menu-reveal]`**: `transition: opacity 0.2s ease,transform 0.3s var(--menu-ease-in)` extracted from `baztan-race-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.main-header>` and `<section.text-intro>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11395px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Sur les traces du basajaun (0%) -> Section @ 8% (8%) -> CHOISIS TA COURSE (24%) -> départ libre (40%) -> convivialité (65%) -> PRÉPAREZ VOTRE BAZTAN RACE (81%) -> Eau & Environnement (97%) -> RESTEZ INFORMÉ (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Menu`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor, borderColor, opacity` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/course/baztan-real/` (detail, direct), `/contact/` (about, direct), `/course/baztan-ona/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`baztan-race-com`)**: Orchestrate `<section.hero-full>` (`Sur les traces du basajaun`, `220.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`baztan-race-com`)**: Implement `native` progression up to `11395px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`baztan-race-com`)**: Sur les traces du basajaun (0%) -> Section @ 8% (8%) -> CHOISIS TA COURSE (24%) -> départ libre (40%) -> convivialité (65%) -> PRÉPAREZ VOTRE BAZTAN RACE (81%) -> Eau & Environnement (97%) -> RESTEZ INFORMÉ (100%).
+- **Navigation Drawer / Menu State (`baztan-race-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`baztan-race-com` · `primary_cta`)**: Animate `color, backgroundColor, borderColor, opacity` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`baztan-race-com`)**: Scaffold internal routes `/course/baztan-real/` (detail, direct), `/contact/` (about, direct), `/course/baztan-ona/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `baztan-race-com`.

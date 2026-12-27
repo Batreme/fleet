@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: diversify-nz"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -15,7 +15,7 @@ http_status: 200
 - **Production URL**: [https://diversify.nz](https://diversify.nz)
 - **Final Redirected URL**: [https://www.diversify.nz/](https://www.diversify.nz/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4140px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff8900` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ea15bf` accent)
 - **Summary**: Think differently. Act courageously. Create lasting change.
 - **Total Clean CSS Variables Extracted**: `54` (curated live-grounded set below)
 
@@ -25,7 +25,7 @@ http_status: 200
 - **Display Font Stack**: `Montserrat`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: rule `.title` (`font-size: 18px`, `letter-spacing: 0`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 36px`, `line-height: 1.08`, `font-weight: 400`); rule `.title` (`font-size: 18px`, `letter-spacing: 0`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 43.2px`, `font-weight: 400`); rule `h2` (`font-size: 26px`)
 - **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 14px`, `font-weight: 400`); rule `p` (`font-size: 12px`, `line-height: 1.2`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `.label` (`font-size: 20px`)
@@ -38,12 +38,13 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#efefef` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff8900` | `.edit-btn:hover { background-color: #ff8900 }` |
-| **Secondary / Muted Copy** | `#3937b9` | `var(--textColor)` in `:root` |
+| **Interactive Accent / Highlight** | `#ea15bf` | `.edit-btn.purple:hover { background-color: #ea15bf }` |
+| **Secondary / Muted Copy** | `#1d2023` | live computed `h2` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ebebeb` | `.popover-title { border-bottom: #ebebeb }` |
 | **Variable Token (`--main-color`)** | `#21206c` | `var(--main-color)` in `:root` |
 | **Variable Token (`--s-pre-color0`)** | `#09081b` | `var(--s-pre-color0)` in `:root` |
 | **Variable Token (`--s-pre-color1`)** | `#21206a` | `var(--s-pre-color1)` in `:root` |
+| **Variable Token (`--s-pre-color2`)** | `#3937b9` | `var(--s-pre-color2)` in `:root` |
 | **Variable Token (`--s-pre-color3`)** | `#7f7dd8` | `var(--s-pre-color3)` in `:root` |
 | **Variable Token (`--s-pre-color4`)** | `#cdccf0` | `var(--s-pre-color4)` in `:root` |
 
@@ -77,8 +78,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<div.locale-en> — `Think differently.`)**:
    - Landmark `<div class="locale-en">` presenting display lead `Think differently.` and copy excerpt *"CLICK THE PICS ABOVE TO JUMP TO OTHER SITE PAGES."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.s-variation-default> — `Act courageously.`)**:
-   - Landmark `<div class="s-variation-default">` rendering section `Act courageously.` with copy *"… Home About Services Blog Past work Testimonials Media Contact"*, asset references (`ga.js`, `static-fonts-css.strikinglycdn.com`, `main_v4.700681709f0b2a82b40c.bund...`, `650606_331305.png`), and grid rule `.clearfix:after { display:table;content:"";clear:both }`.
+   - Landmark `<div class="s-variation-default">` rendering section `Act courageously.` with copy *"… Home About Services Blog Past work Testimonials Media Contact"*, asset references (`static-fonts-css.strikinglycdn.com`, `main_v4.700681709f0b2a82b40c.bund...`, `650606_331305.png`, `770763_586323.png (thumbnail image)`), and grid rule `.ib { display:inline-block;zoom:1 }`.
 4. **Interactive Detail & Feature Matrix (<div.s-custom-colors> — `Create lasting change.`)**:
-   - Landmark `<div class="s-custom-colors">` framing `Create lasting change.` and `WHAT DIVERSIFY NZ BRINGS` (*"CLICK THE PICS ABOVE TO JUMP TO OTHER SITE PAGES. Whakaanui kē. T"*) with `#efefef` surface cards, `#ff8900` accents, and `.ib { display:inline-block;zoom:1 }`.
+   - Landmark `<div class="s-custom-colors">` framing `Create lasting change.` and `WHAT DIVERSIFY NZ BRINGS` (*"CLICK THE PICS ABOVE TO JUMP TO OTHER SITE PAGES. Whakaanui kē. T"*) with `#efefef` surface cards, `#ea15bf` accents, and `.absolute { position:absolute }`.
 5. **Colophon & Global Directory Footer (<footer.s-font-body-helvetica> — `https://diversify.nz`)**:
    - Landmark `<footer class="s-font-body-helvetica">` anchoring `diversify.nz` footer links (`Home · About · Services · Blog · Past work`), copy *"Think differently."*, and `#ebebeb` structural dividers.

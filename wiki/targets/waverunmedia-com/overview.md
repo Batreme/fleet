@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: waverunmedia-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://waverunmedia.com/"
 final_url: "https://waverunmedia.com/"
 status: analyzed

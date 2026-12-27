@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tabletales-crz-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tabletales-crz-studio"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#08335d` / `#f7b538`)"
 ---
 
 # UI Design System & Master Generation Blueprint: tabletales-crz-studio
@@ -30,10 +30,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Table Tales by CRZ.STUDIO · Board Game Collection & Play Log** (`https://tabletales.crz.studio/`). Table Tales is a digital exhibition of board games as art: a curated collection and a living log of every night at the table. Designed an...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#08335d` / `#f7b538`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#08335d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fdffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#08335d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fdffff` primary typography and `#f7b538` accents.
   - **Grounded Typographic Hierarchy**: Pairs `glowfor` for display copy (`TABLE TALES`) with `grotesk`.
   - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: 24px`, padding `40.032px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -61,10 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#08335d` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fdffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#0000ff` | `.fCnJEG_loader { background: blue }` (`#0000ff`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.AtWhqq_archiveLink { color: blue }` (`#0000ff`) |
+| **Elevated Surface / Card Substrate** | `#1c436a` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#f7b538` | live computed `p` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#f7b538` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#0000ff` | `.J3CQ6a_ledger { border-top: #0000ff }` |
+| **Structural Hairline Border** | `#3e6081` | calibrated hairline divider step between `#08335d` and `#fdffff` |
 | **Variable Token (`--color-ochre`)** | `#c98f2e` | `var(--color-ochre)` in `:root` |
 | **Variable Token (`--color-teal`)** | `#145a86` | `var(--color-teal)` in `:root` |
 | **Variable Token (`--color-night`)** | `#010e1c` | `var(--color-night)` in `:root` |
@@ -113,8 +113,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `._8wxUTq_closeButton`**: `transition: color var(--duration-fast) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
-- **Selector `._8wxUTq_closeButton span:after`**: `transition: transform var(--duration-base) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
 - **Selector `._8wxUTq_pagerArrow`**: `transition: transform var(--duration-base) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
+- **Selector `.O43udq_fillerArrow`**: `transition: transform var(--duration-base) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.LYh_OG_variable>` and `<section.uxasZq_variable>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -136,7 +136,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.q_m67W_hero> (w=1440px)                       | │
 │ | H1: TABLE TALES                                                    | │
-│ | Substrate: #08335d | Ink: #fdffff | Accent: #0000ff                | │
+│ | Substrate: #08335d | Ink: #fdffff | Accent: #f7b538                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.uxasZq_variable>) max-w: 1360px            | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,15 +171,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.LYh_OG_variable> — `tabletales-crz-studio`)**:
-   - Landmark `<header class="LYh_OG_variable">` (`1440x97px`) hosting `Table Tales by CRZ.STUDIO · Board Ga` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`.
+   - Landmark `<header class="LYh_OG_variable">` (`1440x97px`) hosting `Table Tales by CRZ.STUDIO · Board Ga` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-tone="dark"`, `data-hidden="false"`, `data-menu-line="true"`, `data-menu-line="true"`), and stylesheet rule `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`.
 2. **Hero Stage & Focal Lead (<section.q_m67W_hero> — `TABLE TALES`)**:
    - Landmark `<section class="q_m67W_hero">` presenting display lead `TABLE TALES` and copy excerpt *"BOARD GAMES ARE ART MADE ALIVE BY THE HANDS THAT PLAY THEM"* over `#08335d` canvas and `#fdffff` ink.
 3. **Primary Showcase & Content Grid (<section.uxasZq_variable> — `T a b l e T a l e s`)**:
-   - Landmark `<section class="uxasZq_variable">` rendering section `T a b l e T a l e s` with copy *"Board games are art made alive by the hands that play them"*, asset references (`FoundersGrotesk_Bold-s.p.2z72oy2q...`, `FoundersGrotesk_BoldItalic-s.p.2h...`, `FoundersGrotesk_Light-s.p.03ydj7u...`, `FoundersGrotesk_LightItalic-s.p.2...`), and grid rule `.LYh_OG_variable { --font-grotesk:"grotesk", "grotesk Fallback" }`.
+   - Landmark `<section class="uxasZq_variable">` rendering section `T a b l e T a l e s` with copy *"Board games are art made alive by the hands that play them"*, asset references (`FoundersGrotesk_Bold-s.p.2z72oy2q...`, `FoundersGrotesk_BoldItalic-s.p.2h...`, `FoundersGrotesk_Light-s.p.03ydj7u...`, `FoundersGrotesk_LightItalic-s.p.2...`), and grid rule `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`.
 4. **Interactive Detail & Feature Matrix (<section.O43udq_featured> — `Featured Games`)**:
-   - Landmark `<section class="O43udq_featured">` framing `Featured Games` and `The play log` (*"Every game on this shelf began as a picture someone wanted to wal"*) with `#0000ff` surface cards, `#0000ff` accents, and `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`.
+   - Landmark `<section class="O43udq_featured">` framing `Featured Games` and `The play log` (*"Every game on this shelf began as a picture someone wanted to wal"*) with `#1c436a` surface cards, `#f7b538` accents, and `.uxasZq_className { font-family:glowfor,glowfor Fallback;font-style:normal;font-weight:400 }`.
 5. **Colophon & Global Directory Footer (<footer.tUdqrq_footer> — `https://tabletales.crz.studio/`)**:
-   - Landmark `<footer class="tUdqrq_footer">` anchoring `Table Tales by CRZ.STUDIO · Boar` footer links (`Overview · Index · Archive · About · Contact`), copy *"Chosen for the worlds they build and the stories they leave "*, and `#0000ff` structural dividers.
+   - Landmark `<footer class="tUdqrq_footer">` anchoring `Table Tales by CRZ.STUDIO · Boar` footer links (`Overview · Index · Archive · About · Contact`), copy *"Chosen for the worlds they build and the stories they leave "*, and `#3e6081` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `TABLE TALES` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `7%`): Active landmark `Interlude` · sticky/fixed elements: `3`
@@ -204,11 +204,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `tabletales-crz-studio` (**Table Tales by CRZ.STUDIO · Board Game Collection & Play Log** — `https://tabletales.crz.studio/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#08335d` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#08335d` / `#f7b538`).
 - **Identity & Domain Context**: Table Tales is a digital exhibition of board games as art: a curated collection and a living log of every night at the table. Designed an...
-- **Primary Substrate**: `#08335d` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fdffff`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#08335d` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fdffff`, **Accent / Highlight**: `#f7b538`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#08335d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fdffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#08335d` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fdffff` primary typography and `#f7b538` accents.
   - **Grounded Typographic Hierarchy**: Pairs `glowfor` for display copy (`TABLE TALES`) with `grotesk`.
   - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: 24px`, padding `40.032px`) with `cubic-bezier(.16,1,.3,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
@@ -239,10 +239,10 @@ Declare and consume these exact custom properties extracted from `tabletales-crz
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#08335d` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#fdffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#0000ff` — grounded in `.fCnJEG_loader { background: blue }` (`#0000ff`)
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.AtWhqq_archiveLink { color: blue }` (`#0000ff`)
+- **Elevated Surface / Card Substrate**: `#1c436a` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#f7b538` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#f7b538` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#0000ff` — grounded in `.J3CQ6a_ledger { border-top: #0000ff }`
+- **Structural Hairline Border**: `#3e6081` — grounded in calibrated hairline divider step between `#08335d` and `#fdffff`
 - **Variable Token (`--color-ochre`)**: `#c98f2e` — grounded in `var(--color-ochre)` in `:root`
 - **Variable Token (`--color-teal`)**: `#145a86` — grounded in `var(--color-teal)` in `:root`
 - **Variable Token (`--color-night`)**: `#010e1c` — grounded in `var(--color-night)` in `:root`
@@ -269,20 +269,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tabletales-crz-studio` (`Table Tales by CRZ.STUDIO · Board Game Collection & Play Log`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.LYh_OG_variable> — `tabletales-crz-studio`)**:
-   - DOM & Selectors: Landmark `<header class="LYh_OG_variable">` (`1440x97px`) hosting `Table Tales by CRZ.STUDIO · Board Ga` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-sdkn="@vercel/analytics/next"`), and stylesheet rule `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.LYh_OG_variable> — `tabletales-crz-studio`)` (`tabletales-crz-studio`) adapts across `@media (max-width:1200px)`, `@media (max-width:900px)`, `@media (max-width:560px)`, `@media (max-height:700px) and (min-width:901px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.76,0,.24,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="LYh_OG_variable">` (`1440x97px`) hosting `Table Tales by CRZ.STUDIO · Board Ga` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-tone="dark"`, `data-hidden="false"`, `data-menu-line="true"`, `data-menu-line="true"`), and stylesheet rule `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.LYh_OG_variable> — tabletales-crz-studio)** (`tabletales-crz-studio`) adapts across `@media (max-width:1200px)`, `@media (max-width:900px)`, `@media (max-width:560px)`, `@media (max-height:700px) and (min-width:901px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.76,0,.24,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.q_m67W_hero> — `TABLE TALES`)**:
    - DOM & Selectors: Landmark `<section class="q_m67W_hero">` presenting display lead `TABLE TALES` and copy excerpt *"BOARD GAMES ARE ART MADE ALIVE BY THE HANDS THAT PLAY THEM"* over `#08335d` canvas and `#fdffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#08335d` background with `#fdffff` headline `TABLE TALES`.
 3. **Primary Showcase & Content Grid (<section.uxasZq_variable> — `T a b l e T a l e s`)**:
-   - DOM & Selectors: Landmark `<section class="uxasZq_variable">` rendering section `T a b l e T a l e s` with copy *"Board games are art made alive by the hands that play them"*, asset references (`FoundersGrotesk_Bold-s.p.2z72oy2q...`, `FoundersGrotesk_BoldItalic-s.p.2h...`, `FoundersGrotesk_Light-s.p.03ydj7u...`, `FoundersGrotesk_LightItalic-s.p.2...`), and grid rule `.LYh_OG_variable { --font-grotesk:"grotesk", "grotesk Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.uxasZq_variable> — `T a b l e T a l e s`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `40.032px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="uxasZq_variable">` rendering section `T a b l e T a l e s` with copy *"Board games are art made alive by the hands that play them"*, asset references (`FoundersGrotesk_Bold-s.p.2z72oy2q...`, `FoundersGrotesk_BoldItalic-s.p.2h...`, `FoundersGrotesk_Light-s.p.03ydj7u...`, `FoundersGrotesk_LightItalic-s.p.2...`), and grid rule `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.uxasZq_variable> — T a b l e T a l e s)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `40.032px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.O43udq_featured> — `Featured Games`)**:
-   - DOM & Selectors: Landmark `<section class="O43udq_featured">` framing `Featured Games` and `The play log` (*"Every game on this shelf began as a picture someone wanted to wal"*) with `#0000ff` surface cards, `#0000ff` accents, and `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.O43udq_featured> — `Featured Games`)` uses `2px`, `1px`, `50%` radii, `#0000ff` highlights, and assets (FoundersGrotesk_Bold-s.p.2z72oy2q..., FoundersGrotesk_BoldItalic-s.p.2h..., FoundersGrotesk_Light-s.p.03ydj7u...).
+   - DOM & Selectors: Landmark `<section class="O43udq_featured">` framing `Featured Games` and `The play log` (*"Every game on this shelf began as a picture someone wanted to wal"*) with `#1c436a` surface cards, `#f7b538` accents, and `.uxasZq_className { font-family:glowfor,glowfor Fallback;font-style:normal;font-weight:400 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.O43udq_featured> — Featured Games)** uses `2px`, `1px`, `50%` radii, `#f7b538` highlights, and assets (FoundersGrotesk_Bold-s.p.2z72oy2q..., FoundersGrotesk_BoldItalic-s.p.2h..., FoundersGrotesk_Light-s.p.03ydj7u...).
 5. **Colophon & Global Directory Footer (<footer.tUdqrq_footer> — `https://tabletales.crz.studio/`)**:
-   - DOM & Selectors: Landmark `<footer class="tUdqrq_footer">` anchoring `Table Tales by CRZ.STUDIO · Boar` footer links (`Overview · Index · Archive · About · Contact`), copy *"Chosen for the worlds they build and the stories they leave "*, and `#0000ff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.tUdqrq_footer> — `https://tabletales.crz.studio/`)` aligns to `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `40.032px` lateral canvas padding with `24px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="tUdqrq_footer">` anchoring `Table Tales by CRZ.STUDIO · Boar` footer links (`Overview · Index · Archive · About · Contact`), copy *"Chosen for the worlds they build and the stories they leave "*, and `#3e6081` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.tUdqrq_footer> — https://tabletales.crz.studio/)** aligns to `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `40.032px` lateral canvas padding with `24px` grid gap and attributes (data-tone="dark", data-hidden="false", data-menu-line="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"BOARD GAMES ARE ART MADE ALIVE BY THE HANDS THAT PLAY THEM"*
@@ -294,20 +294,22 @@ Scaffold `tabletales-crz-studio` (`Table Tales by CRZ.STUDIO · Board Game Colle
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.76,0,.24,1)`
 - **Extracted Stylesheet Rules (`tabletales-crz-studio`)**:
 - `.LYh_OG_className { font-family:grotesk,grotesk Fallback }`
-- `.LYh_OG_variable { --font-grotesk:"grotesk", "grotesk Fallback" }`
 - `.zL8RMq_className { font-family:display,display Fallback;font-style:normal;font-weight:400 }`
-- `.zL8RMq_variable { --font-display:"display", "display Fallback" }`
 - `.uxasZq_className { font-family:glowfor,glowfor Fallback;font-style:normal;font-weight:400 }`
+- `.fCnJEG_logo { visibility:hidden;width:clamp(120px,18vw,220px);height:auto }`
+- `.bShYSG_root.bShYSG_active { pointer-events:auto }`
 - **Per-Selector Transition Rules**:
 - **Selector `._8wxUTq_closeButton`**: `transition: color var(--duration-fast) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
-- **Selector `._8wxUTq_closeButton span:after`**: `transition: transform var(--duration-base) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
 - **Selector `._8wxUTq_pagerArrow`**: `transition: transform var(--duration-base) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
+- **Selector `.O43udq_fillerArrow`**: `transition: transform var(--duration-base) var(--ease-out)` extracted from `tabletales-crz-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.LYh_OG_variable>` and `<section.uxasZq_variable>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13158px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: TABLE TALES (0%) -> Interlude (7%) -> Interlude (21%) -> Featured Games (42%) -> Plays (55%) -> Play Logs (83%) -> Footer (97%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/collection` (listing, direct), `/plays` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`tabletales-crz-studio`)**: Orchestrate `<section.q_m67W_hero>` (`TABLE TALES`, `144.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`tabletales-crz-studio`)**: Implement `native` progression up to `13158px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tabletales-crz-studio`)**: TABLE TALES (0%) -> Interlude (7%) -> Interlude (21%) -> Featured Games (42%) -> Plays (55%) -> Play Logs (83%) -> Footer (97%) -> Footer (100%).
+- **Hover & State Micro-Physics (`tabletales-crz-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.q_m67W_hero>` and `<section.uxasZq_variable>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`tabletales-crz-studio`)**: Scaffold internal routes `/collection` (listing, direct), `/plays` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tabletales-crz-studio`.

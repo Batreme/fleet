@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-mathildedechiara-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-mathildedechiara-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#000000`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#111111`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-mathildedechiara-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mathilde De Chiara, designer and interior architect** (`https://www.mathildedechiara.com/`). Portfolio of Mathilde De Chiara: interior architecture, scenography and object design, from the Basque Country to Paris. Projects, exhibi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#000000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#111111`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111111` accents.
   - **Grounded Typographic Hierarchy**: Pairs `PP Editorial New` for display copy (`Mathilde De Chiara, designer and int`) with `Helvetica Neue`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `5vw`) with `cubic-bezier(.87,0,.13,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `5vw`) with `cubic-bezier(.87,0,.13,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,9 +62,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 | **Primary Canvas Substrate** | `#f7f5f2` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f0f0f0` | `.editorial-block__image-wrap { background: #f0f0f0 }` |
-| **Interactive Accent / Highlight** | `#000000` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#111111` | live computed `main` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#333333` | live computed `body` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#f8f6f3` | `.grid--rows-overlay .grid__item { border: #f8f6f3 }` |
+| **Structural Hairline Border** | `#dedcda` | `.grid__item { border: #dedcda }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -96,9 +96,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `72px`, `16px`, `14.4px`, `13.3333px`, `100%`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 79.2px`, `font-weight: 500`, `letter-spacing: -1.44px`); rule `,h2` (`font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: 14px`, `letter-spacing: .04em`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 72px`, `line-height: 1.08`, `font-weight: 500`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 79.2px`, `font-weight: 500`, `letter-spacing: -1.44px`); rule `h2` (`font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)body` (`line-height: 1`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`).
 
 ---
@@ -109,11 +109,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(.22,.61,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: .01ms!important` extracted from `www-mathildedechiara-com` stylesheet.
 - **Selector `.slider-overlay__thumb`**: `transition: opacity .3s` extracted from `www-mathildedechiara-com` stylesheet.
 - **Selector `.mode-toggle`**: `transition: opacity .3s` extracted from `www-mathildedechiara-com` stylesheet.
+- **Selector `.mode-toggle__label`**: `transition: color .3s` extracted from `www-mathildedechiara-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.87,0,.13,1)`)**: Governs interactive state transitions across `<nav.home-page__filters>` and `<main.home-page>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -132,7 +132,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <main.page-content> (w=1440px)                         | │
 │ | H1: Mathilde De Chiara, designer and interior archit               | │
-│ | Substrate: #f7f5f2 | Ink: #000000 | Accent: #000000                | │
+│ | Substrate: #f7f5f2 | Ink: #000000 | Accent: #111111                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.home-page>) max-w: 1440px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -167,15 +167,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.home-page__filters> — `www-mathildedechiara-com`)**:
-   - Landmark `<nav class="home-page__filters">` (`274x143px`) hosting `Mathilde De Chiara, designer and int` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-rh="true"`, `data-rh="true"`, `data-rh="true"`, `data-rh="true"`), and stylesheet rule `video { margin:0;padding:0;border:0;font-size:100%;vertical-align:baseline }`.
+   - Landmark `<nav class="home-page__filters">` (`274x143px`) hosting `Mathilde De Chiara, designer and int` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-ogl-canvas`), and stylesheet rule `body { line-height:1 }`.
 2. **Hero Stage & Focal Lead (<main.page-content> — `Mathilde De Chiara, designer and i`)**:
    - Landmark `<main class="page-content home-page">` presenting display lead `Mathilde De Chiara, designer and interior archit` and copy excerpt *"Photography & Communication"* over `#f7f5f2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.home-page> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<main class="page-content home-page">` rendering section `Featured Work & Interactive Showcase` with copy *"Mathilde De Chiara, designer and interior archit"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`, `b2mcdo5v.apicdn.sanity.io`), and grid rule `section { display:block }`.
+   - Landmark `<main class="page-content home-page">` rendering section `Featured Work & Interactive Showcase` with copy *"Mathilde De Chiara, designer and interior archit"*, asset references (`site.webmanifest`, `b2mcdo5v.apicdn.sanity.io`, `cdn.sanity.io`, `PPEditorialNew-Regular.woff2`), and grid rule `table { border-collapse:collapse;border-spacing:0 }`.
 4. **Interactive Detail & Feature Matrix (<main.page-content:nth(2)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<main class="page-content home-page">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f0f0f0` surface cards, `#000000` accents, and `body { line-height:1 }`.
+   - Landmark `<main class="page-content home-page">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f0f0f0` surface cards, `#111111` accents, and `html { scrollbar-width:none;-ms-overflow-style:none;background:var(--bg, f7f5f2... }`.
 5. **Colophon & Global Directory Footer (<footer.home-page> — `https://www.mathildedechiara.com/`)**:
-   - Landmark `<footer class="home-page">` anchoring `Mathilde De Chiara, designer and` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#f8f6f3` structural dividers.
+   - Landmark `<footer class="home-page">` anchoring `Mathilde De Chiara, designer and` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#dedcda` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `5`
 
@@ -189,13 +189,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-mathildedechiara-com` (**Mathilde De Chiara, designer and interior architect** — `https://www.mathildedechiara.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#000000`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f7f5f2` / `#111111`).
 - **Identity & Domain Context**: Portfolio of Mathilde De Chiara: interior architecture, scenography and object design, from the Basque Country to Paris. Projects, exhibi...
-- **Primary Substrate**: `#f7f5f2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
+- **Primary Substrate**: `#f7f5f2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#111111`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f5f2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111111` accents.
   - **Grounded Typographic Hierarchy**: Pairs `PP Editorial New` for display copy (`Mathilde De Chiara, designer and int`) with `Helvetica Neue`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `5vw`) with `cubic-bezier(.87,0,.13,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `5vw`) with `cubic-bezier(.87,0,.13,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-mathildedechiara-com` in your global stylesheet:
@@ -225,9 +225,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f7f5f2` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f0f0f0` — grounded in `.editorial-block__image-wrap { background: #f0f0f0 }`
-- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#111111` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#333333` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#f8f6f3` — grounded in `.grid--rows-overlay .grid__item { border: #f8f6f3 }`
+- **Structural Hairline Border**: `#dedcda` — grounded in `.grid__item { border: #dedcda }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -243,28 +243,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `PP Editorial New`
 - **Body Font Stack**: `Helvetica Neue`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `72px`, `16px`, `14.4px`, `13.3333px`, `100%`
-- **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 79.2px`, `font-weight: 500`, `letter-spacing: -1.44px`); rule `,h2` (`font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: 14px`, `letter-spacing: .04em`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 72px`, `line-height: 1.08`, `font-weight: 500`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 79.2px`, `font-weight: 500`, `letter-spacing: -1.44px`); rule `h2` (`font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-mathildedechiara-com` (`Mathilde De Chiara, designer and interior architect`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.home-page__filters> — `www-mathildedechiara-com`)**:
-   - DOM & Selectors: Landmark `<nav class="home-page__filters">` (`274x143px`) hosting `Mathilde De Chiara, designer and int` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-rh="true"`, `data-rh="true"`, `data-rh="true"`, `data-rh="true"`), and stylesheet rule `video { margin:0;padding:0;border:0;font-size:100%;vertical-align:baseline }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.home-page__filters> — `www-mathildedechiara-com`)` (`www-mathildedechiara-com`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1024px) and (min-width: 769px)`, `@media (max-width: 768px)`, `@media screen and (max-width: 768px)` with `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(.22,.61,.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<nav class="home-page__filters">` (`274x143px`) hosting `Mathilde De Chiara, designer and int` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-ogl-canvas`), and stylesheet rule `body { line-height:1 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.home-page__filters> — www-mathildedechiara-com)** (`www-mathildedechiara-com`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1024px) and (min-width: 769px)`, `@media (max-width: 768px)`, `@media screen and (max-width: 768px)` with `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(.22,.61,.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<main.page-content> — `Mathilde De Chiara, designer and i`)**:
    - DOM & Selectors: Landmark `<main class="page-content home-page">` presenting display lead `Mathilde De Chiara, designer and interior archit` and copy excerpt *"Photography & Communication"* over `#f7f5f2` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#f7f5f2` background with `#000000` headline `Mathilde De Chiara, designer and interior archit`.
 3. **Primary Showcase & Content Grid (<main.home-page> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<main class="page-content home-page">` rendering section `Featured Work & Interactive Showcase` with copy *"Mathilde De Chiara, designer and interior archit"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`, `b2mcdo5v.apicdn.sanity.io`), and grid rule `section { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.home-page> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `5vw` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="page-content home-page">` rendering section `Featured Work & Interactive Showcase` with copy *"Mathilde De Chiara, designer and interior archit"*, asset references (`site.webmanifest`, `b2mcdo5v.apicdn.sanity.io`, `cdn.sanity.io`, `PPEditorialNew-Regular.woff2`), and grid rule `table { border-collapse:collapse;border-spacing:0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.home-page> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `5vw` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.page-content:nth(2)> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<main class="page-content home-page">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f0f0f0` surface cards, `#000000` accents, and `body { line-height:1 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.page-content:nth(2)> — `Technical Architecture & Narrative`)` uses `0px` (sharp unrounded corners) radii, `#000000` highlights, and assets (favicon.svg, apple-touch-icon.png, site.webmanifest).
+   - DOM & Selectors: Landmark `<main class="page-content home-page">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f0f0f0` surface cards, `#111111` accents, and `html { scrollbar-width:none;-ms-overflow-style:none;background:var(--bg, f7f5f2... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.page-content:nth(2)> — Technical Architecture & Narrative)** uses `0px` (sharp unrounded corners) radii, `#111111` highlights, and assets (site.webmanifest, b2mcdo5v.apicdn.sanity.io, cdn.sanity.io).
 5. **Colophon & Global Directory Footer (<footer.home-page> — `https://www.mathildedechiara.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="home-page">` anchoring `Mathilde De Chiara, designer and` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#f8f6f3` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.home-page> — `https://www.mathildedechiara.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `5vw` lateral canvas padding with `4px` grid gap and attributes (data-rh="true", data-rh="true", data-rh="true").
+   - DOM & Selectors: Landmark `<footer class="home-page">` anchoring `Mathilde De Chiara, designer and` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#dedcda` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.home-page> — https://www.mathildedechiara.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `5vw` lateral canvas padding with `4px` grid gap and attributes (data-ogl-canvas).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Photography & Communication"*
@@ -272,20 +272,22 @@ Scaffold `www-mathildedechiara-com` (`Mathilde De Chiara, designer and interior 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.87,0,.13,1)`, `cubic-bezier(.22,.61,.36,1)`
 - **Extracted Stylesheet Rules (`www-mathildedechiara-com`)**:
-- `video { margin:0;padding:0;border:0;font-size:100%;vertical-align:baseline }`
-- `section { display:block }`
 - `body { line-height:1 }`
-- `q:after { content:"";content:none }`
 - `table { border-collapse:collapse;border-spacing:0 }`
+- `html { scrollbar-width:none;-ms-overflow-style:none;background:var(--bg, f7f5f2... }`
+- `main { box-sizing:border-box }`
+- `.hidden { visibility:hidden;opacity:0 }`
 - **Per-Selector Transition Rules**:
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: .01ms!important` extracted from `www-mathildedechiara-com` stylesheet.
 - **Selector `.slider-overlay__thumb`**: `transition: opacity .3s` extracted from `www-mathildedechiara-com` stylesheet.
 - **Selector `.mode-toggle`**: `transition: opacity .3s` extracted from `www-mathildedechiara-com` stylesheet.
+- **Selector `.mode-toggle__label`**: `transition: color .3s` extracted from `www-mathildedechiara-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.87,0,.13,1)`)**: Governs interactive state transitions across `<nav.home-page__filters>` and `<main.home-page>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`www-mathildedechiara-com`)**: Orchestrate `<main.page-content>` (`Mathilde De Chiara, designer and...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.87,0,.13,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-mathildedechiara-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-mathildedechiara-com`)**: Hero (0%).
+- **Hover & State Micro-Physics (`www-mathildedechiara-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.page-content>` and `<main.home-page>` with `cubic-bezier(.87,0,.13,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-mathildedechiara-com`.

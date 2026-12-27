@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: seedjewelry-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "seedjewelry-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Seed Jewelry · Lab-Grown Diamond High Jewelry, Dubai** (`https://seedjewelry.com/`). Lab-grown diamond jewelry and transformable designs, crafted in the UAE. Explore Be Free, Kohana, Be True and Always Be, with a tree plan...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Aire Pro` for display copy (`Born from the earth, refined by art`) with `Poppins` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 10px 40px`, padding `1.5rem`) with `cubic-bezier(.785,.135,.15,.86)` easing and Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 10px 40px`, padding `1.5rem`) with `cubic-bezier(.785,.135,.15,.86)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6902px` / doc `7802px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1536px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `1.5rem` lateral canvas padding with `10px 40px` grid gap.
-- **Border Radius Scale**: `var(--button-border-radius)`, `var(--rounded-full)`, `var(--input-border-radius)`, `2px`.
+- **Border Radius Scale**: `3.125rem`, `9999px`, `2px`, `100%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 10px 40px`).
@@ -63,7 +63,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f0eb` | `var(--seed-pdp-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
-| **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#6b716e` | `var(--seed-pdp-ink-muted)` in `:root` |
 | **Structural Hairline Border** | `#e3e0d8` | `var(--seed-pdp-border)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -96,9 +96,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 400`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 77.23px`, `line-height: 94px`, `font-weight: 400`); rule `h2` (`font-size: 120%`, `font-weight: bold`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--text-base: 1.0rem`, `--modal-body-padding-block: 1.25rem`, `--modal-body-padding-inline: 1.25rem`; rule `,body` (`line-height: 1.5rem`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 400`); rule `)h1` (`font-size: 24px`, `line-height: 26px`, `letter-spacing: -1px`, `font-weight: 600`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 77.23px`, `line-height: 94px`, `font-weight: 400`); rule `)h2` (`font-size: 18px`, `line-height: 20px`, `letter-spacing: -1px`, `font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--text-base: 1.0rem`, `--modal-body-padding-block: 1.25rem`, `--modal-body-padding-inline: 1.25rem`; rule `)body` (`letter-spacing: var(--text-letter-spa...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.0em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.0em`; rule `.label` (`font-size: 14px`).
 
 ---
@@ -110,10 +110,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.accordion :is(svg)`**: `transition: transform .2s` extracted from `seedjewelry-com` stylesheet.
-- **Selector `.shopify-payment-button__button--...`**: `transition: background-size .45s cubic-bezier(.785,.135,.15,.86),backgroun...` extracted from `seedjewelry-com` stylesheet.
-- **Selector `.shopify-payment-button__button--...`**: `transition: background-size .45s cubic-bezier(.785,.135,.15,.86),backgroun...` extracted from `seedjewelry-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.785,.135,.15,.86)`)**: Governs interactive state transitions across `<header.analytics>` and `<section.seed-hero>`.
-- **Runtime Interaction Engine**: Integrates Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.page-dots>*:after`**: `transition: opacity .25s,background .25s` extracted from `seedjewelry-com` stylesheet.
+- **Selector `.floating-controls-container__control`**: `transition: opacity .2s,transform .2s` extracted from `seedjewelry-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.785,.135,.15,.86)`)**: Governs interactive state transitions across `<header.features--button-transition>` and `<section.seed-hero>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.seed-hero>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7802px`, deepest scrollY reached `6902px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -129,7 +129,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Seed Jewelry · Lab-Grown Diamond High Jewe │
 │ ====================================================================== │
-│ [ <header.analytics> (1440x91px)      | Search Search                ] │
+│ [ <header.features--butt (1440x91px)  | Search Search                ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-section> (w=1440px)                   | │
 │ | H1: Born from the earth, refined by art                            | │
@@ -142,7 +142,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.seed-product-grid) — Always Be Round Cut E | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.color-scheme) | https://seedjewelry.com/             │
+│ [ FOOTER (<footer.shopify-pc__) | https://seedjewelry.com/             │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -151,7 +151,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 10px 40p)   │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.analytics>      ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.features--button) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<section.shopify-section) — 390px Vertical Lead        | │
 │ | H1: Born from the earth, refined by art                            | │
@@ -162,21 +162,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.seed-product-gr) — 1-Col (Always Be Round Cu) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.color-scheme) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.shopify-pc__) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.analytics> — `seedjewelry-com`)**:
-   - Landmark `<header class="analytics">` (`1440x91px`) hosting `Seed Jewelry · Lab-Grown Diamond Hig` navigation (`Search Search`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`.
+1. **Brand Header & Navigation Bar (<header.features--button-transition> — `seedjewelry-com`)**:
+   - Landmark `<header class="features--button-transition">` (`1440x91px`) hosting `Seed Jewelry · Lab-Grown Diamond Hig` navigation (`Search Search`), DOM attributes (`data-seed-region-open`, `data-no-instant`, `data-video-playing="true"`, `data-seed-hero-video`), and stylesheet rule `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Born from the earth, refined by ar`)**:
    - Landmark `<section class="shopify-section seed-hero-section">` presenting display lead `Born from the earth, refined by art` and copy excerpt *"Celebrating our launch: 20% off every piece until 30 November."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.seed-hero> — `Best Sellers`)**:
-   - Landmark `<section class="seed-hero">` rendering section `Best Sellers` with copy *"Lab-grown diamonds, transformable designs, and sustainable luxury"*, asset references (`2113812439524310`, `fbevents.js`, `clarity.js`, `zcz4nln3tx`), and grid rule `.page-width-lg { max-width:var(--container-lg-max-width);margin:0 auto;padding:0 25px }`.
+   - Landmark `<section class="seed-hero">` rendering section `Best Sellers` with copy *"Lab-grown diamonds, transformable designs, and sustainable luxury"*, asset references (`fonts.shopifycdn.com`, `plusjakartasans_n4.d80b0f18566978...`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `shop.app`), and grid rule `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 4. **Interactive Detail & Feature Matrix (<section.seed-product-grid-section> — `Kohana Ring , Big Size, Reverse`)**:
-   - Landmark `<section class="shopify-section seed-product-grid-section">` framing `Kohana Ring , Big Size, Reverse` and `Always Be Round Cut Earrings with Removable Halo` (*"Kohana Ring , Big Size, Reverse 18K (750) White Gold · 1 total ca"*) with `#f3f0eb` surface cards, `#1990c6` accents, and `strong { font-weight:bolder }`.
-5. **Colophon & Global Directory Footer (<footer.color-scheme--scheme-1> — `https://seedjewelry.com/`)**:
-   - Landmark `<footer class="color-scheme--scheme-1">` anchoring `Seed Jewelry · Lab-Grown Diamond` footer links (`Search Search`), copy *"18K (750) White Gold · 1 total carat weight ·..."*, and `#e3e0d8` structural dividers.
+   - Landmark `<section class="shopify-section seed-product-grid-section">` framing `Kohana Ring , Big Size, Reverse` and `Always Be Round Cut Earrings with Removable Halo` (*"Kohana Ring , Big Size, Reverse 18K (750) White Gold · 1 total ca"*) with `#f3f0eb` surface cards, `#1990c6` accents, and `facets-form .label { font-size:14px }`.
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — `https://seedjewelry.com/`)**:
+   - Landmark `<footer class="shopify-pc__banner__dialog">` anchoring `Seed Jewelry · Lab-Grown Diamond` footer links (`Search Search`), copy *"18K (750) White Gold · 1 total carat weight ·..."*, and `#e3e0d8` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Seed Jewelry` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `12%`): Active landmark `Best Sellers` · sticky/fixed elements: `1`
@@ -208,7 +208,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Aire Pro` for display copy (`Born from the earth, refined by art`) with `Poppins` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 10px 40px`, padding `1.5rem`) with `cubic-bezier(.785,.135,.15,.86)` easing and Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 10px 40px`, padding `1.5rem`) with `cubic-bezier(.785,.135,.15,.86)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `seedjewelry-com` in your global stylesheet:
@@ -239,7 +239,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3f0eb` — grounded in `var(--seed-pdp-bg)` in `:root`
 - **Interactive Accent / Highlight**: `#1990c6` — grounded in `.shopify-payment-button__button... { background-color: #1990c6 }`
-- **Secondary / Muted Copy**: `#808080` — grounded in live computed `hr` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#6b716e` — grounded in `var(--seed-pdp-ink-muted)` in `:root`
 - **Structural Hairline Border**: `#e3e0d8` — grounded in `var(--seed-pdp-border)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -250,34 +250,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 10px 40px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding
 - **Media Queries**: `@media (min-width:767px)`, `@media (max-width:700px)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (min-width:1000px)`
-- **Corner Radii**: `var(--button-border-radius)`, `var(--rounded-full)`, `var(--input-border-radius)`, `2px`
+- **Corner Radii**: `3.125rem`, `9999px`, `2px`, `100%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Aire Pro`
 - **Body Font Stack**: `Poppins`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 400`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 77.23px`, `line-height: 94px`, `font-weight: 400`); rule `h2` (`font-size: 120%`, `font-weight: bold`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--text-base: 1.0rem`, `--modal-body-padding-block: 1.25rem`, `--modal-body-padding-inline: 1.25rem`; rule `,body` (`line-height: 1.5rem`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 60px`, `line-height: 60px`, `font-weight: 400`); rule `)h1` (`font-size: 24px`, `line-height: 26px`, `letter-spacing: -1px`, `font-weight: 600`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 77.23px`, `line-height: 94px`, `font-weight: 400`); rule `)h2` (`font-size: 18px`, `line-height: 20px`, `letter-spacing: -1px`, `font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--text-base: 1.0rem`, `--modal-body-padding-block: 1.25rem`, `--modal-body-padding-inline: 1.25rem`; rule `)body` (`letter-spacing: var(--text-letter-spa...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--heading-letter-spacing: 0.0em`, `--text-letter-spacing: 0.0em`, `--button-letter-spacing: 0.0em`; rule `.label` (`font-size: 14px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `seedjewelry-com` (`Seed Jewelry · Lab-Grown Diamond High Jewelry, Dubai`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.analytics> — `seedjewelry-com`)**:
-   - DOM & Selectors: Landmark `<header class="analytics">` (`1440x91px`) hosting `Seed Jewelry · Lab-Grown Diamond Hig` navigation (`Search Search`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.analytics> — `seedjewelry-com`)` (`seedjewelry-com`) adapts across `@media (min-width:767px)`, `@media (max-width:700px)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (min-width:1000px)` with `cubic-bezier(.785,.135,.15,.86)`, `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(.45,0,.55,1)` transitions and links `Search Search`.
+1. **Brand Header & Navigation Bar (<header.features--button-transition> — `seedjewelry-com`)**:
+   - DOM & Selectors: Landmark `<header class="features--button-transition">` (`1440x91px`) hosting `Seed Jewelry · Lab-Grown Diamond Hig` navigation (`Search Search`), DOM attributes (`data-seed-region-open`, `data-no-instant`, `data-video-playing="true"`, `data-seed-hero-video`), and stylesheet rule `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.features--button-transition> — seedjewelry-com)** (`seedjewelry-com`) adapts across `@media (min-width:767px)`, `@media (max-width:700px)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (min-width:1000px)` with `cubic-bezier(.785,.135,.15,.86)`, `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(.45,0,.55,1)` transitions and links `Search Search`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Born from the earth, refined by ar`)**:
    - DOM & Selectors: Landmark `<section class="shopify-section seed-hero-section">` presenting display lead `Born from the earth, refined by art` and copy excerpt *"Celebrating our launch: 20% off every piece until 30 November."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Born from the earth, refined by art`.
 3. **Primary Showcase & Content Grid (<section.seed-hero> — `Best Sellers`)**:
-   - DOM & Selectors: Landmark `<section class="seed-hero">` rendering section `Best Sellers` with copy *"Lab-grown diamonds, transformable designs, and sustainable luxury"*, asset references (`2113812439524310`, `fbevents.js`, `clarity.js`, `zcz4nln3tx`), and grid rule `.page-width-lg { max-width:var(--container-lg-max-width);margin:0 auto;padding:0 25px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.seed-hero> — `Best Sellers`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 10px 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="seed-hero">` rendering section `Best Sellers` with copy *"Lab-grown diamonds, transformable designs, and sustainable luxury"*, asset references (`fonts.shopifycdn.com`, `plusjakartasans_n4.d80b0f18566978...`, `poppins_n4.0ba78fa5af9b0e1a374041...`, `shop.app`), and grid rule `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.seed-hero> — Best Sellers)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 10px 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.seed-product-grid-section> — `Kohana Ring , Big Size, Reverse`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section seed-product-grid-section">` framing `Kohana Ring , Big Size, Reverse` and `Always Be Round Cut Earrings with Removable Halo` (*"Kohana Ring , Big Size, Reverse 18K (750) White Gold · 1 total ca"*) with `#f3f0eb` surface cards, `#1990c6` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.seed-product-grid-section> — `Kohana Ring , Big Size, Reverse`)` uses `var(--button-border-radius)`, `var(--rounded-full)`, `var(--input-border-radius)`, `2px` radii, `#1990c6` highlights, and assets (2113812439524310, fbevents.js, clarity.js).
-5. **Colophon & Global Directory Footer (<footer.color-scheme--scheme-1> — `https://seedjewelry.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="color-scheme--scheme-1">` anchoring `Seed Jewelry · Lab-Grown Diamond` footer links (`Search Search`), copy *"18K (750) White Gold · 1 total carat weight ·..."*, and `#e3e0d8` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.color-scheme--scheme-1> — `https://seedjewelry.com/`)` aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `1.5rem` lateral canvas padding with `10px 40px` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-source-attribution="shopify.loadfeatures", data-source-attribution="shopify.dynamic_check...").
+   - DOM & Selectors: Landmark `<section class="shopify-section seed-product-grid-section">` framing `Kohana Ring , Big Size, Reverse` and `Always Be Round Cut Earrings with Removable Halo` (*"Kohana Ring , Big Size, Reverse 18K (750) White Gold · 1 total ca"*) with `#f3f0eb` surface cards, `#1990c6` accents, and `facets-form .label { font-size:14px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.seed-product-grid-section> — Kohana Ring , Big Size, Reverse)** uses `3.125rem`, `9999px`, `2px`, `100%` radii, `#1990c6` highlights, and assets (fonts.shopifycdn.com, plusjakartasans_n4.d80b0f18566978..., poppins_n4.0ba78fa5af9b0e1a374041...).
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — `https://seedjewelry.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="shopify-pc__banner__dialog">` anchoring `Seed Jewelry · Lab-Grown Diamond` footer links (`Search Search`), copy *"18K (750) White Gold · 1 total carat weight ·..."*, and `#e3e0d8` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.shopify-pc__banner__dialog> — https://seedjewelry.com/)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `1.5rem` lateral canvas padding with `10px 40px` grid gap and attributes (data-seed-region-open, data-no-instant, data-video-playing="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Celebrating our launch: 20% off every piece until 30 November."*
@@ -289,21 +289,22 @@ Scaffold `seedjewelry-com` (`Seed Jewelry · Lab-Grown Diamond High Jewelry, Dub
 - **Primary Easing Functions**: `cubic-bezier(.785,.135,.15,.86)`, `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(.45,0,.55,1)`
 - **Extracted Stylesheet Rules (`seedjewelry-com`)**:
 - `.page-width { max-width:var(--container-xl-max-width);margin:0 auto;padding:0 25px }`
-- `.page-width-lg { max-width:var(--container-lg-max-width);margin:0 auto;padding:0 25px }`
-- `strong { font-weight:bolder }`
-- `pre { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation... }`
 - `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `facets-form .label { font-size:14px }`
+- `summary { list-style-type:none }`
+- `fieldset { margin:0;padding:0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.accordion :is(svg)`**: `transition: transform .2s` extracted from `seedjewelry-com` stylesheet.
-- **Selector `.shopify-payment-button__button--...`**: `transition: background-size .45s cubic-bezier(.785,.135,.15,.86),backgroun...` extracted from `seedjewelry-com` stylesheet.
-- **Selector `.shopify-payment-button__button--...`**: `transition: background-size .45s cubic-bezier(.785,.135,.15,.86),backgroun...` extracted from `seedjewelry-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.785,.135,.15,.86)`)**: Governs interactive state transitions across `<header.analytics>` and `<section.seed-hero>`.
-- **Runtime Interaction Engine**: Integrates Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.page-dots>*:after`**: `transition: opacity .25s,background .25s` extracted from `seedjewelry-com` stylesheet.
+- **Selector `.floating-controls-container__control`**: `transition: opacity .2s,transform .2s` extracted from `seedjewelry-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.785,.135,.15,.86)`)**: Governs interactive state transitions across `<header.features--button-transition>` and `<section.seed-hero>`.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.seed-hero>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7802px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Seed Jewelry (0%) -> Best Sellers (12%) -> Seed Jewelry (25%) -> Seed Jewelry (49%) -> Seed Jewelry (62%) -> Seed Jewelry (86%) -> Seed Jewelry (99%) -> Seed Jewelry (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color` with `0.45s, 0.45s, 0.45s, 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), steps(1), cubic-bezier(0.785, 0.135, 0.15, 0.86), cubic-bezier(0.785, 0.135, 0.15, 0.86)`.
-- **Multi-Page Routes**: Scaffold internal routes `/collections` (listing, direct), `/pages/wishlist` (detail, direct), `/collections/be-free` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`seedjewelry-com`)**: Orchestrate `<section.shopify-section>` (`Born from the earth, refined by art`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.785,.135,.15,.86)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`seedjewelry-com`)**: Implement `native` progression up to `7802px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`seedjewelry-com`)**: Seed Jewelry (0%) -> Best Sellers (12%) -> Seed Jewelry (25%) -> Seed Jewelry (49%) -> Seed Jewelry (62%) -> Seed Jewelry (86%) -> Seed Jewelry (99%) -> Seed Jewelry (100%).
+- **Hover Micro-Interaction (`seedjewelry-com` · `primary_cta`)**: Animate `color` with `0.45s, 0.45s, 0.45s, 0.45s cubic-bezier(0.785, 0.135, 0.15, 0.86), steps(1), cubic-bezier(0.785, 0.135, 0.15, 0.86), cubic-bezier(0.785, 0.135, 0.15, 0.86)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`seedjewelry-com`)**: Scaffold internal routes `/collections` (listing, direct), `/pages/wishlist` (detail, direct), `/collections/be-free` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `seedjewelry-com`.

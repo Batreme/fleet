@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: altamedfoundation-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "altamedfoundation-org"
 status: analyzed
 capture: live
@@ -30,11 +30,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AltaMed Foundation · AltaMed Foundation** (`https://altamedfoundation.org/`). AltaMed ensures everyone in our community has access to quality health care, enabling them to live healthy, happy lives.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#242029` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#242029` accents.
-  - **Grounded Typographic Hierarchy**: Uses `proxima-nova` across display (`H.E.L.P. Campaign`) and body copy.
+  - **Grounded Typographic Hierarchy**: Uses `proxima-nova` across display (`H.E.L.P. Campaign`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--spacing)`, padding `var(--spacing)`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4140px` (`assets/desktop-journey.webp`, `5` keyframes up to `y=3282px` / doc `4182px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap.
-- **Border Radius Scale**: `.3125rem`, `.375rem`, `.25rem`, `4px`.
+- **Border Radius Scale**: `0.312rem`, `0.375rem`, `0.25rem`, `4px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`).
@@ -61,7 +61,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `p` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffa500` | `.bg-campaign-orange { background-color: orange }` (`#ffa500`) |
+| **Elevated Surface / Card Substrate** | `#ffa500` | `.bg-campaign-orange-dark { background-color: orange }` (`#ffa500`) |
 | **Interactive Accent / Highlight** | `#242029` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#737373` | `var(--muted-foreground)` in `:root` |
 | **Structural Hairline Border** | `#e5e5e5` | `var(--border)` in `:root` |
@@ -97,13 +97,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Font Family Stacks
 - **Display Typography**: `proxima-nova`.
 - **Primary Body Stack**: `proxima-nova`.
-- **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
+- **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 45px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 45px`, `line-height: 50px`, `font-weight: 600`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`, `--text-title-lg: 34px`.
-- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--font-size-body: 18px`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--font-size-body: 18px`; rule `)body` (`font-size: var(--font-size-body)`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,9 +113,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `altamedfoundation-org` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `altamedfoundation-org` stylesheet.
-- **Selector `color\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `altamedfoundation-org` stylesheet.
+- **Selector `<header.relative>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `altamedfoundation-org`.
+- **Selector `<section.bg-white>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `altamedfoundation-org`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.relative>` and `<section.scroll-mt-24>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.bg-white>` and `<section.scroll-mt-24>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -173,15 +172,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.relative> — `altamedfoundation-org`)**:
-   - Landmark `<header class="relative z-50">` (`1440x129px`) hosting `AltaMed Foundation · AltaMed Foundat` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-scroll-behavior="smooth"`, `data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-nimg="1"`), and stylesheet rule `.tk-proxima-nova { font-family: "proxima-nova",sans-serif; }`.
+   - Landmark `<header class="relative z-50">` (`1440x129px`) hosting `AltaMed Foundation · AltaMed Foundat` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-scroll-behavior="smooth"`, `data-nimg="1"`, `data-orientation="horizontal"`, `data-slot="navigation-menu"`), and stylesheet rule `.tk-proxima-nova { font-family: "proxima-nova",sans-serif; }`.
 2. **Hero Stage & Focal Lead (<section.bg-white> — `H.E.L.P. Campaign`)**:
    - Landmark `<section class="bg-white py-12">` presenting display lead `H.E.L.P. Campaign` and copy excerpt *"AltaMed ensures everyone in our community has access to quality h"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.scroll-mt-24> — `Impact Stories`)**:
-   - Landmark `<section class="scroll-mt-24 bg-purple">` rendering section `Impact Stories` with copy *"Health. Equity. Life. Programs."*, asset references (`vdqo9h3n.api.sanity.io`, `altamed-foundation-logo.svg`, `3kc4s5-t1h7ps.js`, `1h6ujiewnnn1_.js`), and grid rule `.tk-gotham-xnarrow { font-family: "gotham-xnarrow",sans-serif; }`.
+   - Landmark `<section class="scroll-mt-24 bg-purple">` rendering section `Impact Stories` with copy *"Health. Equity. Life. Programs."*, asset references (`vdqo9h3n.api.sanity.io`, `altamed-foundation-logo.svg`, `use.typekit.net`, `p.typekit.net`), and grid rule `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`.
 4. **Interactive Detail & Feature Matrix (<section.py-12> — `Homeward Bound: Preemie Twins’ Inc`)**:
-   - Landmark `<section class="scroll-mt-24 bg-white">` framing `Homeward Bound: Preemie Twins’ Incredible Journey...` and `Make a Difference` (*"Learn More about the H.E.L.P. Campaign"*) with `#ffa500` surface cards, `#242029` accents, and `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`.
+   - Landmark `<section class="scroll-mt-24 bg-white">` framing `Homeward Bound: Preemie Twins’ Incredible Journey...` and `Make a Difference` (*"Learn More about the H.E.L.P. Campaign"*) with `#ffa500` surface cards, `#242029` accents, and `.tk-gotham { font-family: "gotham",sans-serif; }`.
 5. **Colophon & Global Directory Footer (<footer.pt-8> — `https://altamedfoundation.org/`)**:
-   - Landmark `<footer class="pt-8 pb-8">` anchoring `AltaMed Foundation · AltaMed Fou` footer links (`Overview · Index · Archive · About · Contact`), copy *"about the H.E.L.P. Campaign"*, and `#e5e5e5` structural dividers.
+   - Landmark `<footer class="pt-8 pb-8">` anchoring `AltaMed Foundation · AltaMed Fou` footer links (`Overview · Index · Archive · About · Contact`), copy *"Born at just 26 weeks, twins Adam and Aaron faced a fragile "*, and `#e5e5e5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `#campaign` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `26%`): Active landmark `H.E.L.P. Campaign` · sticky/fixed elements: `0`
@@ -209,7 +208,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#242029`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#242029` accents.
-  - **Grounded Typographic Hierarchy**: Uses `proxima-nova` across display (`H.E.L.P. Campaign`) and body copy.
+  - **Grounded Typographic Hierarchy**: Uses `proxima-nova` across display (`H.E.L.P. Campaign`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--spacing)`, padding `var(--spacing)`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
@@ -239,7 +238,7 @@ Declare and consume these exact custom properties extracted from `altamedfoundat
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffa500` — grounded in `.bg-campaign-orange { background-color: orange }` (`#ffa500`)
+- **Elevated Surface / Card Substrate**: `#ffa500` — grounded in `.bg-campaign-orange-dark { background-color: orange }` (`#ffa500`)
 - **Interactive Accent / Highlight**: `#242029` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#737373` — grounded in `var(--muted-foreground)` in `:root`
 - **Structural Hairline Border**: `#e5e5e5` — grounded in `var(--border)` in `:root`
@@ -256,60 +255,61 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `.3125rem`, `.375rem`, `.25rem`, `4px`
+- **Corner Radii**: `0.312rem`, `0.375rem`, `0.25rem`, `4px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `proxima-nova`
 - **Body Font Stack**: `proxima-nova`
-- **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`
+- **Monospace / Technical Font Stack**: `SFMono-Regular`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 45px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`
 - **H2 Section Rule**: live computed `h2` (`font-size: 45px`, `line-height: 50px`, `font-weight: 600`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`, `--text-title-lg: 34px`
-- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--font-size-body: 18px`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`, `--font-size-body: 18px`; rule `)body` (`font-size: var(--font-size-body)`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 20px`, `line-height: 30px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `altamedfoundation-org` (`AltaMed Foundation · AltaMed Foundation`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.relative> — `altamedfoundation-org`)**:
-   - DOM & Selectors: Landmark `<header class="relative z-50">` (`1440x129px`) hosting `AltaMed Foundation · AltaMed Foundat` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-scroll-behavior="smooth"`, `data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-nimg="1"`), and stylesheet rule `.tk-proxima-nova { font-family: "proxima-nova",sans-serif; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.relative> — `altamedfoundation-org`)` (`altamedfoundation-org`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="relative z-50">` (`1440x129px`) hosting `AltaMed Foundation · AltaMed Foundat` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-scroll-behavior="smooth"`, `data-nimg="1"`, `data-orientation="horizontal"`, `data-slot="navigation-menu"`), and stylesheet rule `.tk-proxima-nova { font-family: "proxima-nova",sans-serif; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.relative> — altamedfoundation-org)** (`altamedfoundation-org`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.bg-white> — `H.E.L.P. Campaign`)**:
    - DOM & Selectors: Landmark `<section class="bg-white py-12">` presenting display lead `H.E.L.P. Campaign` and copy excerpt *"AltaMed ensures everyone in our community has access to quality h"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4140px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `H.E.L.P. Campaign`.
 3. **Primary Showcase & Content Grid (<section.scroll-mt-24> — `Impact Stories`)**:
-   - DOM & Selectors: Landmark `<section class="scroll-mt-24 bg-purple">` rendering section `Impact Stories` with copy *"Health. Equity. Life. Programs."*, asset references (`vdqo9h3n.api.sanity.io`, `altamed-foundation-logo.svg`, `3kc4s5-t1h7ps.js`, `1h6ujiewnnn1_.js`), and grid rule `.tk-gotham-xnarrow { font-family: "gotham-xnarrow",sans-serif; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scroll-mt-24> — `Impact Stories`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="scroll-mt-24 bg-purple">` rendering section `Impact Stories` with copy *"Health. Equity. Life. Programs."*, asset references (`vdqo9h3n.api.sanity.io`, `altamed-foundation-logo.svg`, `use.typekit.net`, `p.typekit.net`), and grid rule `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scroll-mt-24> — Impact Stories)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--spacing)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.py-12> — `Homeward Bound: Preemie Twins’ Inc`)**:
-   - DOM & Selectors: Landmark `<section class="scroll-mt-24 bg-white">` framing `Homeward Bound: Preemie Twins’ Incredible Journey...` and `Make a Difference` (*"Learn More about the H.E.L.P. Campaign"*) with `#ffa500` surface cards, `#242029` accents, and `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.py-12> — `Homeward Bound: Preemie Twins’ Inc`)` uses `.3125rem`, `.375rem`, `.25rem`, `4px` radii, `#242029` highlights, and assets (vdqo9h3n.api.sanity.io, altamed-foundation-logo.svg, 3kc4s5-t1h7ps.js).
+   - DOM & Selectors: Landmark `<section class="scroll-mt-24 bg-white">` framing `Homeward Bound: Preemie Twins’ Incredible Journey...` and `Make a Difference` (*"Learn More about the H.E.L.P. Campaign"*) with `#ffa500` surface cards, `#242029` accents, and `.tk-gotham { font-family: "gotham",sans-serif; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.py-12> — Homeward Bound: Preemie Twins’ Inc)** uses `0.312rem`, `0.375rem`, `0.25rem`, `4px` radii, `#242029` highlights, and assets (vdqo9h3n.api.sanity.io, altamed-foundation-logo.svg, use.typekit.net).
 5. **Colophon & Global Directory Footer (<footer.pt-8> — `https://altamedfoundation.org/`)**:
-   - DOM & Selectors: Landmark `<footer class="pt-8 pb-8">` anchoring `AltaMed Foundation · AltaMed Fou` footer links (`Overview · Index · Archive · About · Contact`), copy *"about the H.E.L.P. Campaign"*, and `#e5e5e5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.pt-8> — `https://altamedfoundation.org/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-scroll-behavior="smooth", data-precedence="next", data-href="/_next/static/immutab...").
+   - DOM & Selectors: Landmark `<footer class="pt-8 pb-8">` anchoring `AltaMed Foundation · AltaMed Fou` footer links (`Overview · Index · Archive · About · Contact`), copy *"Born at just 26 weeks, twins Adam and Aaron faced a fragile "*, and `#e5e5e5` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.pt-8> — https://altamedfoundation.org/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `var(--spacing)` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-scroll-behavior="smooth", data-nimg="1", data-orientation="horizontal").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"AltaMed ensures everyone in our community has access to quality health care, enabl..."*
 - Copy Excerpt 2: *"Health. Equity. Life. Programs."*
 - Copy Excerpt 3: *"Learn More about the H.E.L.P. Campaign"*
-- Copy Excerpt 4: *"about the H.E.L.P. Campaign"*
+- Copy Excerpt 4: *"Born at just 26 weeks, twins Adam and Aaron faced a fragile start. Their journey s..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`altamedfoundation-org`)**:
 - `.tk-proxima-nova { font-family: "proxima-nova",sans-serif; }`
-- `.tk-gotham-xnarrow { font-family: "gotham-xnarrow",sans-serif; }`
 - `.tk-gotham-narrow { font-family: "gotham-narrow",sans-serif; }`
-- `.tk-gotham-condensed { font-family: "gotham-condensed",sans-serif; }`
 - `.tk-gotham { font-family: "gotham",sans-serif; }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `altamedfoundation-org` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `altamedfoundation-org` stylesheet.
-- **Selector `color\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `altamedfoundation-org` stylesheet.
+- **Selector `<header.relative>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `altamedfoundation-org`.
+- **Selector `<section.bg-white>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `altamedfoundation-org`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.relative>` and `<section.scroll-mt-24>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.bg-white>` and `<section.scroll-mt-24>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4182px` across 5 distinct viewport chapters.
-- **Vertical Chapter Sequence**: #campaign (0%) -> H.E.L.P. Campaign (26%) -> Homeward Bound: Preemie Twi... (52%) -> Philanthropic Partners (78%) -> Events (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`About Us`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/about/what-we-support` (detail, SPA), `/about` (about, direct), `/about/institutional-partners` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`altamedfoundation-org`)**: Orchestrate `<section.bg-white>` (`H.E.L.P. Campaign`, `45.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`altamedfoundation-org`)**: Implement `native` progression up to `4182px` across `5` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`altamedfoundation-org`)**: #campaign (0%) -> H.E.L.P. Campaign (26%) -> Homeward Bound: Preemie Twi... (52%) -> Philanthropic Partners (78%) -> Events (100%).
+- **Navigation Drawer / Menu State (`altamedfoundation-org`)**: Replicate interactive menu toggle (`About Us`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`altamedfoundation-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.bg-white>` and `<section.scroll-mt-24>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`altamedfoundation-org`)**: Scaffold internal routes `/about/what-we-support` (detail, SPA), `/about` (about, direct), `/about/institutional-partners` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `altamedfoundation-org`.

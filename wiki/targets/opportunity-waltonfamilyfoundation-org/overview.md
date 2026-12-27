@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: opportunity-waltonfamilyfoundation-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://opportunity.waltonfamilyfoundation.org/"
 final_url: "https://opportunity.waltonfamilyfoundation.org/"
 status: analyzed

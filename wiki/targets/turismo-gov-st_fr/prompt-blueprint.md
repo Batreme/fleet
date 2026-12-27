@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: turismo-gov-st_fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "turismo-gov-st_fr"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeedea` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Homepage · São Tomé E Príncipe** (`https://turismo.gov.st/fr`). Ce que vous devez savoir sur la taxe de tourisme
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#eeedea` canvas, `#000000` ink, `#008000` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeedea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
@@ -61,10 +61,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeedea` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#eeedea` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.progress__track { background-color: #ffffff }` |
+| **Elevated Surface / Card Substrate** | `#ededed` | `.webform-readonly textarea { background: #ededed }` |
 | **Interactive Accent / Highlight** | `#008000` | `.button--primary--dark { color: green }` (`#008000`) |
-| **Secondary / Muted Copy** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#6b6b6b` | `.webform-readonly textarea { color: #6b6b6b }` |
 | **Structural Hairline Border** | `#bbbbbb` | `.webform-readonly textarea { border-color: #bbbbbb }` |
+| **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 | **Variable Token (`--color-green--dark`)** | `#38492a` | `var(--color-green--dark)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -97,10 +98,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeedea` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 50px`, `line-height: 55px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--font-display: gyst-variable,serif`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 50px`, `line-height: 55px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--font-display: gyst-variable, serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 35px`, `line-height: 38.5px`, `font-weight: 400`, `letter-spacing: 0.35px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: Outfit,Arial,Helvetica,sans-serif`, `--paragraph-max-width: 100%`, `--paragraph-margin-bottom: 0`; rule `p` (`font-size: var(--fz-size, 1.7rem)`, `line-height: 1.5`, `font-weight: 300`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 300`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: Outfit, Arial, Helvetica, sans-serif`, `--paragraph-max-width: 100%`, `--paragraph-margin-bottom: 0`; rule `)body` (`font-size: 1.6rem`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 300`); rule `)small` (`font-size: 75%`).
 
 ---
 
@@ -110,8 +111,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeedea` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1.08,.38,.98)`, `cubic-bezier(.4,.64,.68,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.plyr`**: `transition: -webkit-box-shadow .3s` extracted from `turismo-gov-st_fr` stylesheet.
-- **Selector `.plyr__captions`**: `transition: -webkit-transform .4s ease-in-out` extracted from `turismo-gov-st_fr` stylesheet.
+- **Selector `.plyr`**: `transition: box-shadow .3s,-webkit-box-shadow .3s` extracted from `turismo-gov-st_fr` stylesheet.
+- **Selector `.plyr__captions`**: `transition: transform .4s ease-in-out` extracted from `turismo-gov-st_fr` stylesheet.
 - **Selector `.plyr__control`**: `transition: .3s` extracted from `turismo-gov-st_fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.Header>` and `<section.ParagraphImmersiveMesh>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
@@ -168,13 +169,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeedea` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.Header> — `turismo-gov-st_fr`)**:
-   - Landmark `<header class="Header">` (`1440x120px`) hosting `Homepage · São Tomé E Príncipe` navigation (`Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`), DOM attributes (`data-barba="wrapper"`, `data-once="form-single-submit we..."`, `data-off-canvas-main-canvas`, `data-container-query-observer-bae45330cd3d4e0e96b60d26b57009b5-1795453191897-0`), and stylesheet rule `.webform-flexbox { display: flex; margin: 1em -0.5em; }`.
+   - Landmark `<header class="Header">` (`1440x120px`) hosting `Homepage · São Tomé E Príncipe` navigation (`Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`), DOM attributes (`data-barba="wrapper"`, `data-once="form-single-submit we..."`, `data-off-canvas-main-canvas`, `data-container-query-observer-bae45330cd3d4e0e96b60d26b57009b5-1795453191897-0`), and stylesheet rule `.webform-flexbox .webform-flexbox { margin: 1em 0; }`.
 2. **Hero Stage & Focal Lead (<section.Homepage> — `São Tomé e Príncipe`)**:
    - Landmark `<section class="Homepage node">` presenting display lead `São Tomé e Príncipe` and copy excerpt *"Ce que vous devez savoir sur la taxe de tourisme"* over `#eeedea` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.ParagraphImmersiveMesh> — `Pourquoi São Tomé?`)**:
-   - Landmark `<section class="ParagraphImmersiveMesh paragraph">` rendering section `Pourquoi São Tomé?` with copy *"expérience sensorielle"*, asset references (`sdk.js`, `gtm.js`, `favicon.png`, `webform.element.flexbox.css`), and grid rule `.webform-flexbox .webform-flexbox { margin: 1em 0; }`.
+   - Landmark `<section class="ParagraphImmersiveMesh paragraph">` rendering section `Pourquoi São Tomé?` with copy *"expérience sensorielle"*, asset references (`webform.element.flexbox.css`, `resize.module.css`, `progress.module.css`, `ajax-progress.module.css`), and grid rule `.webform-flexbox--justify-flex-end { justify-content: flex-end; }`.
 4. **Interactive Detail & Feature Matrix (<section.ParagraphVerticalSlider> — `Une expérience totale, pure et sau`)**:
-   - Landmark `<section class="ParagraphVerticalSlider paragraph">` framing `Une expérience totale, pure et sauvage` and `Nos activités` (*"envoûtement océanique"*) with `#ffffff` surface cards, `#008000` accents, and `.webform-flexbox--justify-flex-start { justify-content: flex-start; }`.
+   - Landmark `<section class="ParagraphVerticalSlider paragraph">` framing `Une expérience totale, pure et sauvage` and `Nos activités` (*"envoûtement océanique"*) with `#ededed` surface cards, `#008000` accents, and `.webform-flexbox--justify-space-b... { justify-content: space-between; }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://turismo.gov.st/fr`)**:
    - Landmark `<footer class="footer">` anchoring `Homepage · São Tomé E Príncipe` footer links (`Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`), copy *"immersion culturelle"*, and `#bbbbbb` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -237,10 +238,11 @@ Declare and consume these exact custom properties extracted from `turismo-gov-st
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#eeedea` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.progress__track { background-color: #ffffff }`
+- **Elevated Surface / Card Substrate**: `#ededed` — grounded in `.webform-readonly textarea { background: #ededed }`
 - **Interactive Accent / Highlight**: `#008000` — grounded in `.button--primary--dark { color: green }` (`#008000`)
-- **Secondary / Muted Copy**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#6b6b6b` — grounded in `.webform-readonly textarea { color: #6b6b6b }`
 - **Structural Hairline Border**: `#bbbbbb` — grounded in `.webform-readonly textarea { border-color: #bbbbbb }`
+- **Variable Token (`--color-white`)**: `#ffffff` — grounded in `var(--color-white)` in `:root`
 - **Variable Token (`--color-green--dark`)**: `#38492a` — grounded in `var(--color-green--dark)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -257,28 +259,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `gyst-variable`
 - **Body Font Stack**: `Outfit`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 50px`, `line-height: 55px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--font-display: gyst-variable,serif`
+- **H1 Display Rule**: live computed `h1` (`font-size: 50px`, `line-height: 55px`, `font-weight: 400`, `letter-spacing: 0.5px`); CSS variables `--font-display: gyst-variable, serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 35px`, `line-height: 38.5px`, `font-weight: 400`, `letter-spacing: 0.35px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: Outfit,Arial,Helvetica,sans-serif`, `--paragraph-max-width: 100%`, `--paragraph-margin-bottom: 0`; rule `p` (`font-size: var(--fz-size, 1.7rem)`, `line-height: 1.5`, `font-weight: 300`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 300`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--font-body: Outfit, Arial, Helvetica, sans-serif`, `--paragraph-max-width: 100%`, `--paragraph-margin-bottom: 0`; rule `)body` (`font-size: 1.6rem`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 300`); rule `)small` (`font-size: 75%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `turismo-gov-st_fr` (`Homepage · São Tomé E Príncipe`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.Header> — `turismo-gov-st_fr`)**:
-   - DOM & Selectors: Landmark `<header class="Header">` (`1440x120px`) hosting `Homepage · São Tomé E Príncipe` navigation (`Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`), DOM attributes (`data-barba="wrapper"`, `data-once="form-single-submit we..."`, `data-off-canvas-main-canvas`, `data-container-query-observer-bae45330cd3d4e0e96b60d26b57009b5-1795453191897-0`), and stylesheet rule `.webform-flexbox { display: flex; margin: 1em -0.5em; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.Header> — `turismo-gov-st_fr`)` (`turismo-gov-st_fr`) adapts across `@media (min-width: 768px)`, `@media screen and (max-width: 600px)`, `@media screen and (max-width:700px)`, `@media (min-width:480px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1.08,.38,.98)`, `cubic-bezier(.4,.64,.68,1)` transitions and links `Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`.
+   - DOM & Selectors: Landmark `<header class="Header">` (`1440x120px`) hosting `Homepage · São Tomé E Príncipe` navigation (`Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`), DOM attributes (`data-barba="wrapper"`, `data-once="form-single-submit we..."`, `data-off-canvas-main-canvas`, `data-container-query-observer-bae45330cd3d4e0e96b60d26b57009b5-1795453191897-0`), and stylesheet rule `.webform-flexbox .webform-flexbox { margin: 1em 0; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.Header> — turismo-gov-st_fr)** (`turismo-gov-st_fr`) adapts across `@media (min-width: 768px)`, `@media screen and (max-width: 600px)`, `@media screen and (max-width:700px)`, `@media (min-width:480px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1.08,.38,.98)`, `cubic-bezier(.4,.64,.68,1)` transitions and links `Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`.
 2. **Hero Stage & Focal Lead (<section.Homepage> — `São Tomé e Príncipe`)**:
    - DOM & Selectors: Landmark `<section class="Homepage node">` presenting display lead `São Tomé e Príncipe` and copy excerpt *"Ce que vous devez savoir sur la taxe de tourisme"* over `#eeedea` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#eeedea` background with `#000000` headline `São Tomé e Príncipe`.
 3. **Primary Showcase & Content Grid (<section.ParagraphImmersiveMesh> — `Pourquoi São Tomé?`)**:
-   - DOM & Selectors: Landmark `<section class="ParagraphImmersiveMesh paragraph">` rendering section `Pourquoi São Tomé?` with copy *"expérience sensorielle"*, asset references (`sdk.js`, `gtm.js`, `favicon.png`, `webform.element.flexbox.css`), and grid rule `.webform-flexbox .webform-flexbox { margin: 1em 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.ParagraphImmersiveMesh> — `Pourquoi São Tomé?`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 84.2rem`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `60px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="ParagraphImmersiveMesh paragraph">` rendering section `Pourquoi São Tomé?` with copy *"expérience sensorielle"*, asset references (`webform.element.flexbox.css`, `resize.module.css`, `progress.module.css`, `ajax-progress.module.css`), and grid rule `.webform-flexbox--justify-flex-end { justify-content: flex-end; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.ParagraphImmersiveMesh> — Pourquoi São Tomé?)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 84.2rem`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `60px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.ParagraphVerticalSlider> — `Une expérience totale, pure et sau`)**:
-   - DOM & Selectors: Landmark `<section class="ParagraphVerticalSlider paragraph">` framing `Une expérience totale, pure et sauvage` and `Nos activités` (*"envoûtement océanique"*) with `#ffffff` surface cards, `#008000` accents, and `.webform-flexbox--justify-flex-start { justify-content: flex-start; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.ParagraphVerticalSlider> — `Une expérience totale, pure et sau`)` uses `7px`, `50%`, `2px`, `4px` radii, `#008000` highlights, and assets (sdk.js, gtm.js, favicon.png).
+   - DOM & Selectors: Landmark `<section class="ParagraphVerticalSlider paragraph">` framing `Une expérience totale, pure et sauvage` and `Nos activités` (*"envoûtement océanique"*) with `#ededed` surface cards, `#008000` accents, and `.webform-flexbox--justify-space-b... { justify-content: space-between; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.ParagraphVerticalSlider> — Une expérience totale, pure et sau)** uses `7px`, `50%`, `2px`, `4px` radii, `#008000` highlights, and assets (webform.element.flexbox.css, resize.module.css, progress.module.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://turismo.gov.st/fr`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Homepage · São Tomé E Príncipe` footer links (`Nature · Un éden insulaire · Une flore luxuriante · Plages de sable doré · Croyances`), copy *"immersion culturelle"*, and `#bbbbbb` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://turismo.gov.st/fr`)` aligns to `84.2rem` (non-`@media` desktop container stylesheet rule) with `60px` lateral canvas padding with `1rem` grid gap and attributes (data-barba="wrapper", data-once="form-single-submit we...", data-off-canvas-main-canvas).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://turismo.gov.st/fr)** aligns to `84.2rem` (non-`@media` desktop container stylesheet rule) with `60px` lateral canvas padding with `1rem` grid gap and attributes (data-barba="wrapper", data-once="form-single-submit we...", data-off-canvas-main-canvas).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Ce que vous devez savoir sur la taxe de tourisme"*
@@ -289,21 +291,23 @@ Scaffold `turismo-gov-st_fr` (`Homepage · São Tomé E Príncipe`) with these e
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1.08,.38,.98)`, `cubic-bezier(.4,.64,.68,1)`
 - **Extracted Stylesheet Rules (`turismo-gov-st_fr`)**:
-- `.webform-flexbox { display: flex; margin: 1em -0.5em; }`
 - `.webform-flexbox .webform-flexbox { margin: 1em 0; }`
-- `.webform-flexbox--justify-flex-start { justify-content: flex-start; }`
 - `.webform-flexbox--justify-flex-end { justify-content: flex-end; }`
-- `.webform-flexbox--justify-center { justify-content: center; }`
+- `.webform-flexbox--justify-space-b... { justify-content: space-between; }`
+- `.webform-flexbox--flex-start { align-items: flex-start; }`
+- `.webform-flexbox--center { align-items: center; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.plyr`**: `transition: -webkit-box-shadow .3s` extracted from `turismo-gov-st_fr` stylesheet.
-- **Selector `.plyr__captions`**: `transition: -webkit-transform .4s ease-in-out` extracted from `turismo-gov-st_fr` stylesheet.
+- **Selector `.plyr`**: `transition: box-shadow .3s,-webkit-box-shadow .3s` extracted from `turismo-gov-st_fr` stylesheet.
+- **Selector `.plyr__captions`**: `transition: transform .4s ease-in-out` extracted from `turismo-gov-st_fr` stylesheet.
 - **Selector `.plyr__control`**: `transition: .3s` extracted from `turismo-gov-st_fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.Header>` and `<section.ParagraphImmersiveMesh>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10549px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: São Tomé e Príncipe (0%) -> São Tomé e Príncipe (14%) -> Pourquoi (18%) -> Pourquoi (26%) -> Pourquoi (35%) -> Pourquoi (44%) -> Pourquoi (53%) -> Deux îles préservées au cœu... (79%).
-- **Multi-Page Routes**: Scaffold internal routes `/fr/pourquoi-sao-tome-et-principe/lexperience-sensorielle` (detail, direct), `/fr/pourquoi-sao-tome-et-principe/lexploration-originelle` (detail, direct), `/fr/decouvrez-sao-tome-et-principe` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`turismo-gov-st_fr`)**: Orchestrate `<section.Homepage>` (`São Tomé e Príncipe`, `50.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`turismo-gov-st_fr`)**: Implement `native` progression up to `10549px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`turismo-gov-st_fr`)**: São Tomé e Príncipe (0%) -> São Tomé e Príncipe (14%) -> Pourquoi (18%) -> Pourquoi (26%) -> Pourquoi (35%) -> Pourquoi (44%) -> Pourquoi (53%) -> Deux îles préservées au cœu... (79%).
+- **Hover & State Micro-Physics (`turismo-gov-st_fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.Homepage>` and `<section.ParagraphImmersiveMesh>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`turismo-gov-st_fr`)**: Scaffold internal routes `/fr/pourquoi-sao-tome-et-principe/lexperience-sensorielle` (detail, direct), `/fr/pourquoi-sao-tome-et-principe/lexploration-originelle` (detail, direct), `/fr/decouvrez-sao-tome-et-principe` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `turismo-gov-st_fr`.

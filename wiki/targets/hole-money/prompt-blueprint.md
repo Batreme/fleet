@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: hole-money"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "hole-money"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#c3c3c3` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Money Hole** (`https://hole.money`). Money Hole is a free personal finance manager for tracking income, expenses, accounts and budgets. Analytics, multi-currency support and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#c3c3c3` / `#18181b`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#c3c3c3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1c1c1c` primary typography and `#18181b` accents.
@@ -63,11 +63,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#c3c3c3` / `#1
 | **Primary Typography Ink** | `#1c1c1c` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e4e4e7` | `var(--bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#18181b` | `var(--primary)` in `:root` |
-| **Secondary / Muted Copy** | `#797986` | `var(--ink2)` in `:root` |
+| **Secondary / Muted Copy** | `#18181b` | `var(--ink)` in `:root` |
 | **Structural Hairline Border** | `#d7d7db` | `var(--divider)` in `:root` |
 | **Variable Token (`--module`)** | `#ffffff` | `var(--module)` in `:root` |
 | **Variable Token (`--grab`)** | `#afafb6` | `var(--grab)` in `:root` |
 | **Variable Token (`--shadow-btn`)** | `#000000` | `var(--shadow-btn)` in `:root` |
+| **Variable Token (`--ink2`)** | `#797986` | `var(--ink2)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -113,8 +114,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#c3c3c3` / `#1
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.splash`**: `transition: opacity .6s var(--ios)` extracted from `hole-money` stylesheet.
-- **Selector `.splash .ico`**: `transition: opacity .7s var(--ios),transform .9s cubic-bezier(.34,1.4,.64,...` extracted from `hole-money` stylesheet.
 - **Selector `.splash.out .ico`**: `transition: opacity .45s ease-in,transform .6s var(--ios),filter .45s` extracted from `hole-money` stylesheet.
+- **Selector `.trk .thumb`**: `transition: transform .15s` extracted from `hole-money` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.32,.72,0,1)`)**: Governs interactive state transitions across `<header.stage>` and `<section.sl:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -175,9 +176,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#c3c3c3` / `#1
 2. **Hero Stage & Focal Lead (<section.sl> — `Manage Your Finance Manage Your Fi`)**:
    - Landmark `<section class="sl">` presenting display lead `Manage Your Finance Manage Your Finance` and copy excerpt *"Spending by Category"* over `#c3c3c3` canvas and `#1c1c1c` ink.
 3. **Primary Showcase & Content Grid (<section.sl:nth(2)> — `Spending by Category`)**:
-   - Landmark `<section class="sl">` rendering section `Spending by Category` with copy *"For example, Salary to Cash, ten thousand dollars"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `favicon.ico`), and grid rule `.device { position:absolute;left:0;top:0;width:432px;height:871px;transform-origin... }`.
+   - Landmark `<section class="sl">` rendering section `Spending by Category` with copy *"For example, Salary to Cash, ten thousand dollars"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `site.webmanifest`), and grid rule `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`.
 4. **Interactive Detail & Feature Matrix (<section.sl:nth(3)> — `For example, Salary to Cash, ten t`)**:
-   - Landmark `<section class="sl">` framing `For example, Salary to Cash, ten thousand dollar` and `Manage Your Finance` (*"Manage Your Finance"*) with `#e4e4e7` surface cards, `#18181b` accents, and `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`.
+   - Landmark `<section class="sl">` framing `For example, Salary to Cash, ten thousand dollar` and `Manage Your Finance` (*"Manage Your Finance"*) with `#e4e4e7` surface cards, `#18181b` accents, and `.dbtn.r { border-radius:0 2px 2px 0;background:linear-gradient(270deg,8a867c,f0ece... }`.
 5. **Colophon & Global Directory Footer (<footer.dcut> — `https://hole.money`)**:
    - Landmark `<footer class="dcut">` anchoring `Money Hole` footer links (`Overview · Index · Archive · About · Contact`), copy *"– no intrusive ads or subscriptions"*, and `#d7d7db` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -237,11 +238,12 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#1c1c1c` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e4e4e7` — grounded in `var(--bg)` in `:root`
 - **Interactive Accent / Highlight**: `#18181b` — grounded in `var(--primary)` in `:root`
-- **Secondary / Muted Copy**: `#797986` — grounded in `var(--ink2)` in `:root`
+- **Secondary / Muted Copy**: `#18181b` — grounded in `var(--ink)` in `:root`
 - **Structural Hairline Border**: `#d7d7db` — grounded in `var(--divider)` in `:root`
 - **Variable Token (`--module`)**: `#ffffff` — grounded in `var(--module)` in `:root`
 - **Variable Token (`--grab`)**: `#afafb6` — grounded in `var(--grab)` in `:root`
 - **Variable Token (`--shadow-btn`)**: `#000000` — grounded in `var(--shadow-btn)` in `:root`
+- **Variable Token (`--ink2`)**: `#797986` — grounded in `var(--ink2)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -266,19 +268,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `hole-money` (`Money Hole`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.stage> — `hole-money`)**:
    - DOM & Selectors: Landmark `<header class="stage">` (`1400x20px`) hosting `Money Hole` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-c="0"`, `data-m="0"`, `data-s="1"`, `data-v="incT"`), and stylesheet rule `.stage { position:relative;width:432px;height:871px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.stage> — `hole-money`)` (`hole-money`) adapts across `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.34,1.4,.64,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.stage> — hole-money)** (`hole-money`) adapts across `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.34,1.4,.64,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.sl> — `Manage Your Finance Manage Your Fi`)**:
    - DOM & Selectors: Landmark `<section class="sl">` presenting display lead `Manage Your Finance Manage Your Finance` and copy excerpt *"Spending by Category"* over `#c3c3c3` canvas and `#1c1c1c` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#c3c3c3` background with `#1c1c1c` headline `Manage Your Finance Manage Your Finance`.
 3. **Primary Showcase & Content Grid (<section.sl:nth(2)> — `Spending by Category`)**:
-   - DOM & Selectors: Landmark `<section class="sl">` rendering section `Spending by Category` with copy *"For example, Salary to Cash, ten thousand dollars"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `favicon.ico`), and grid rule `.device { position:absolute;left:0;top:0;width:432px;height:871px;transform-origin... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sl:nth(2)> — `Spending by Category`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1385px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `7px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="sl">` rendering section `Spending by Category` with copy *"For example, Salary to Cash, ten thousand dollars"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `site.webmanifest`), and grid rule `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.sl:nth(2)> — Spending by Category)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1385px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `7px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sl:nth(3)> — `For example, Salary to Cash, ten t`)**:
-   - DOM & Selectors: Landmark `<section class="sl">` framing `For example, Salary to Cash, ten thousand dollar` and `Manage Your Finance` (*"Manage Your Finance"*) with `#e4e4e7` surface cards, `#18181b` accents, and `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sl:nth(3)> — `For example, Salary to Cash, ten t`)` uses `62px`, `1px`, `60px`, `2px` radii, `#18181b` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
+   - DOM & Selectors: Landmark `<section class="sl">` framing `For example, Salary to Cash, ten thousand dollar` and `Manage Your Finance` (*"Manage Your Finance"*) with `#e4e4e7` surface cards, `#18181b` accents, and `.dbtn.r { border-radius:0 2px 2px 0;background:linear-gradient(270deg,8a867c,f0ece... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sl:nth(3)> — For example, Salary to Cash, ten t)** uses `62px`, `1px`, `60px`, `2px` radii, `#18181b` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.dcut> — `https://hole.money`)**:
    - DOM & Selectors: Landmark `<footer class="dcut">` anchoring `Money Hole` footer links (`Overview · Index · Archive · About · Contact`), copy *"– no intrusive ads or subscriptions"*, and `#d7d7db` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.dcut> — `https://hole.money`)` aligns to `1385px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `7px` lateral canvas padding with `10px` grid gap and attributes (data-c="0", data-m="0", data-s="1").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.dcut> — https://hole.money)** aligns to `1385px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `7px` lateral canvas padding with `10px` grid gap and attributes (data-c="0", data-m="0", data-s="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Spending by Category"*
@@ -290,19 +292,21 @@ Scaffold `hole-money` (`Money Hole`) with these exact structural regions, extrac
 - **Primary Easing Functions**: `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.34,1.4,.64,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`hole-money`)**:
 - `.stage { position:relative;width:432px;height:871px }`
-- `.device { position:absolute;left:0;top:0;width:432px;height:871px;transform-origin... }`
 - `.dcut { position:absolute;background:linear-gradient(817e73,c3beac);border-radiu... }`
-- `.dscreen { position:absolute;left:7px;top:4px;width:418px;height:863px;border-radiu... }`
 - `.dbtn.r { border-radius:0 2px 2px 0;background:linear-gradient(270deg,8a867c,f0ece... }`
+- `.splash { position:absolute;inset:0;background:222991;z-index:200;transition:opaci... }`
+- `.splash.in .ico { opacity:1;transform:none;filter:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.splash`**: `transition: opacity .6s var(--ios)` extracted from `hole-money` stylesheet.
-- **Selector `.splash .ico`**: `transition: opacity .7s var(--ios),transform .9s cubic-bezier(.34,1.4,.64,...` extracted from `hole-money` stylesheet.
 - **Selector `.splash.out .ico`**: `transition: opacity .45s ease-in,transform .6s var(--ios),filter .45s` extracted from `hole-money` stylesheet.
+- **Selector `.trk .thumb`**: `transition: transform .15s` extracted from `hole-money` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.32,.72,0,1)`)**: Governs interactive state transitions across `<header.stage>` and `<section.sl:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Simple and native interface (8%) -> Simple and native interface (17%) -> Drag and record (25%) -> Drag and record (33%) -> Drag and record (42%) -> Dictate and record (50%) -> Dictate and record (58%).
+- **Dynamic Hero Entry Choreography (`hole-money`)**: Orchestrate `<section.sl>` (`Manage Your Finance Manage Your F...`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.32,.72,0,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`hole-money`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`hole-money`)**: Hero (0%) -> Simple and native interface (8%) -> Simple and native interface (17%) -> Drag and record (25%) -> Drag and record (33%) -> Drag and record (42%) -> Dictate and record (50%) -> Dictate and record (58%).
+- **Hover & State Micro-Physics (`hole-money`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.sl>` and `<section.sl:nth(2)>` with `cubic-bezier(.32,.72,0,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `hole-money`.

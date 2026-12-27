@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-jarnket-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Geist Mono`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 151.176px`, `line-height: 123.965px`, `font-weight: 600`, `letter-spacing: -3.02353px`); CSS variables `--font-display: "Chakra Petch", "Chakra Petch Fallback"`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 129.6px`, `line-height: 111.456px`, `font-weight: 600`, `letter-spacing: -1.944px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -35,7 +35,7 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f5f5` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1a1a1a` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f4f5f7` | `var(--jk-bg)` in `:root` |
 | **Interactive Accent / Highlight** | `#2563eb` | `var(--site-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#62666e` | `var(--jk-muted)` in `:root` |
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.inset-x-0> — `www-jarnket-com`)**:
-   - Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `JarnKet · Ketsadaphone Boutpanyda, w` navigation (`Index · Work · Field notes · Gallery · GitHub`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/immutab..."`, `data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`), and stylesheet rule `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`.
+   - Landmark `<header class="inset-x-0 top-0">` (`1440x73px`) hosting `JarnKet · Ketsadaphone Boutpanyda, w` navigation (`JK JarnKet — home`), DOM attributes (`data-site="true"`, `data-menu-item="true"`, `data-menu-item="true"`, `data-menu-item="true"`), and stylesheet rule `._8NX9hq_className { font-family:Geist,Geist Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `JARN KET`)**:
-   - Landmark `<section class="relative">` presenting display lead `JARN KET` and copy excerpt *"Ketsadaphone Boutpanyda — building fast, accessible interfaces wi"* over `#f5f5f5` canvas and `#1a1a1a` ink.
+   - Landmark `<section class="relative">` presenting display lead `JARN KET` and copy excerpt *"Ketsadaphone Boutpanyda — building fast, accessible interfaces wi"* over `#f5f5f5` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.jk-flood> — `J A R N K E T`)**:
-   - Landmark `<section class="jk-flood pb-28">` rendering section `J A R N K E T` with copy *"Web Technologies Expert @ WorldSkills ASEAN 2025"*, asset references (`1ccf8ef962b3f693-s.p.2xt4dxqx4hw9...`, `797e433ab948586e-s.p.1v5bejj26fx9...`, `8457265da2739722-s.p.00okbctd204v...`, `caa3a2e1cccd8315-s.p.0zr6hhvz-h9n...`), and grid rule `._8NX9hq_variable { --font-geist:"Geist", "Geist Fallback" }`.
+   - Landmark `<section class="jk-flood pb-28">` rendering section `J A R N K E T` with copy *"Web Technologies Expert @ WorldSkills ASEAN 2025"*, asset references (`1ccf8ef962b3f693-s.p.2xt4dxqx4hw9...`, `797e433ab948586e-s.p.1v5bejj26fx9...`, `8457265da2739722-s.p.00okbctd204v...`, `caa3a2e1cccd8315-s.p.0zr6hhvz-h9n...`), and grid rule `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`.
 4. **Interactive Detail & Feature Matrix (<section.relative:nth(2)> — `T o o l k i t`)**:
-   - Landmark `<section class="relative">` framing `T o o l k i t` and `UI & Styling` (*"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer"*) with `#f4f5f7` surface cards, `#2563eb` accents, and `.z61v7q_className { font-family:Geist Mono,Geist Mono Fallback;font-style:normal }`.
+   - Landmark `<section class="relative">` framing `T o o l k i t` and `UI & Styling` (*"Web Techologies Expert @World Skills ASEAN 2025 Software Engineer"*) with `#f4f5f7` surface cards, `#2563eb` accents, and `body { line-height:inherit;margin:0 }`.
 5. **Colophon & Global Directory Footer (<footer.jk-flood> — `https://www.jarnket.com/`)**:
-   - Landmark `<footer class="jk-flood relative">` anchoring `JarnKet · Ketsadaphone Boutpanyd` footer links (`Index · Work · Field notes · Gallery · GitHub`), copy *"Web Techologies Expert @World Skills ASEAN 2025"*, and `#d7d9dc` structural dividers.
+   - Landmark `<footer class="jk-flood relative">` anchoring `JarnKet · Ketsadaphone Boutpanyd` footer links (`JK JarnKet — home`), copy *"Ketsadaphone Boutpanyda — building fast, accessible interfac"*, and `#d7d9dc` structural dividers.

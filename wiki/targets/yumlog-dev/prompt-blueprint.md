@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: yumlog-dev"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "yumlog-dev"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc93c` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#f2533a` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: yumlog-dev
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **YumLog — the calorie tracker you can talk to, for Apple Watch and iPhone** (`https://yumlog.dev/`). Say what you ate and YumLog logs the calories, protein, carbs and fat. Voice logging on Apple Watch, chat and photos on iPhone, restauran...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc93c` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#f2533a` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffc93c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f2533a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `ui-rounded` for display copy (`The calorie tracker you can talk to`) with `SF Pro Text`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 28px`, padding `11px`) with `cubic-bezier(0.2,0.7,0.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 28px`, padding `11px`) with `cubic-bezier(0.2,0.7,0.2,1)` easing.
 
 ---
 
@@ -62,12 +62,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e7e8fb` | `var(--panel)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffc93c` | `var(--pineapple)` in `:root` |
+| **Interactive Accent / Highlight** | `#f2533a` | live computed `header` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#6f6d85` | `var(--ink-3)` in `:root` |
 | **Structural Hairline Border** | `#e8e8ea` | `var(--line)` in `:root` (`rgb(29 27 44 / 0.1)`) |
-| **Variable Token (`--coral`)** | `#f2533a` | `var(--coral)` in `:root` |
 | **Variable Token (`--coral-deep`)** | `#e53e30` | `var(--coral-deep)` in `:root` |
 | **Variable Token (`--coral-light`)** | `#ff8d6b` | `var(--coral-light)` in `:root` |
+| **Variable Token (`--pineapple`)** | `#ffc93c` | `var(--pineapple)` in `:root` |
 | **Variable Token (`--nori`)** | `#10231b` | `var(--nori)` in `:root` |
 | **Variable Token (`--nori-2`)** | `#1b3a2d` | `var(--nori-2)` in `:root` |
 | **Variable Token (`--salmon`)** | `#ff8a5c` | `var(--salmon)` in `:root` |
@@ -119,11 +119,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.8,0.2,1)`, `cubic-bezier(0.3,1.6,0.5,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.motion .hearing .w`**: `transition: opacity 0.6s cubic-bezier(0.2,0.7,0.2,1) calc(var(--i) * 75...` extracted from `yumlog-dev` stylesheet.
 - **Selector `.motion .hearing::after`**: `transition: opacity 0.6s cubic-bezier(0.2,0.7,0.2,1) calc(var(--n) * 75ms)` extracted from `yumlog-dev` stylesheet.
-- **Selector `.top`**: `transition: background-color 0.35s ease, color 0.35s ease, box-shadow 0.35...` extracted from `yumlog-dev` stylesheet.
+- **Selector `.brand`**: `transition: color 0.3s ease` extracted from `yumlog-dev` stylesheet.
+- **Selector `.cloud li`**: `transition: transform 0.55s cubic-bezier(0.2,0.7,0.2,1)` extracted from `yumlog-dev` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.2,1)`)**: Governs interactive state transitions across `<header.top>` and `<section.facts>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.facts>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8717px`, deepest scrollY reached `7817px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -144,7 +144,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: The calorie tracker you can talk to                            | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ffc93c                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #f2533a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.facts>) max-w: 1240px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -179,15 +179,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top> — `yumlog-dev`)**:
-   - Landmark `<header class="top">` (`1440x72px`) hosting `YumLog — the calorie tracker you can` navigation (`How it works · Features · Rings · Questions`), DOM attributes (`data-reveal`, `data-sequence="0.5 2.6"`, `data-cycle="8"`, `data-step="1"`), and stylesheet rule `.closing { --ink: 1d1b2c; --ink-2: 4c4a60; --ink-3: 6f6d85; --line: rgb(29 27 44 /... }`.
+   - Landmark `<header class="top">` (`1440x72px`) hosting `YumLog — the calorie tracker you can` navigation (`How it works · Features · Rings · Questions`), DOM attributes (`data-reveal`, `data-sequence="0.5 2.6"`, `data-cycle="8"`, `data-style="sushi"`), and stylesheet rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The calorie tracker you can talk t`)**:
    - Landmark `<section class="hero">` presenting display lead `The calorie tracker you can talk to` and copy excerpt *"Say “two eggs and toast with butter” to your Apple Watch. Breakfa"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.facts> — `Like texting someone what you ate.`)**:
-   - Landmark `<section class="facts wrap">` rendering section `Like texting someone what you ate.` with copy *"“Two eggs and toast”"*, asset references (`favicon.png`, `apple-touch-icon.png`, `home.css`, `site.js`), and grid rule `after { box-sizing: border-box; }`.
+   - Landmark `<section class="facts wrap">` rendering section `Like texting someone what you ate.` with copy *"Log from your wrist"*, asset references (`home.css`, `watch-today.webp (YumLog on Apple Watch: today’s Rainbo...)`, `iphone-today.webp (YumLog’s Today screen on iPhone: 1,28...)`, `yumlog-launch-v8.mp4 (YumLog on iPhone and Apple Watch, a tour)`), and grid rule `main { overflow-x: clip; }`.
 4. **Interactive Detail & Feature Matrix (<section.how> — `Two eggs and toast with butter for`)**:
-   - Landmark `<section class="how wrap">` framing `Two eggs and toast with butter for breakfast.` and `Can I fit a burger and fries in for lunch?` (*"“Actually, three eggs”"*) with `#e7e8fb` surface cards, `#ffc93c` accents, and `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
+   - Landmark `<section class="how wrap">` framing `Two eggs and toast with butter for breakfast.` and `Can I fit a burger and fries in for lunch?` (*"Weigh-ins in, meals out"*) with `#e7e8fb` surface cards, `#f2533a` accents, and `ul { margin: 0; padding: 0; list-style: none; }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://yumlog.dev/`)**:
-   - Landmark `<footer class="foot">` anchoring `YumLog — the calorie tracker you` footer links (`How it works · Features · Rings · Questions`), copy *"“How’s my week going?”"*, and `#e8e8ea` structural dividers.
+   - Landmark `<footer class="foot">` anchoring `YumLog — the calorie tracker you` footer links (`How it works · Features · Rings · Questions`), copy *"Logging by hand is free"*, and `#e8e8ea` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The calorie tracker you can talk to` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `11%`): Active landmark `Like texting someone what you ate.` · sticky/fixed elements: `1`
@@ -211,13 +211,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `yumlog-dev` (**YumLog — the calorie tracker you can talk to, for Apple Watch and iPhone** — `https://yumlog.dev/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc93c` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#f2533a` accent).
 - **Identity & Domain Context**: Say what you ate and YumLog logs the calories, protein, carbs and fat. Voice logging on Apple Watch, chat and photos on iPhone, restauran...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffc93c`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#f2533a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffc93c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#f2533a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `ui-rounded` for display copy (`The calorie tracker you can talk to`) with `SF Pro Text`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 28px`, padding `11px`) with `cubic-bezier(0.2,0.7,0.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 28px`, padding `11px`) with `cubic-bezier(0.2,0.7,0.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `yumlog-dev` in your global stylesheet:
@@ -247,12 +247,12 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e7e8fb` — grounded in `var(--panel)` in `:root`
-- **Interactive Accent / Highlight**: `#ffc93c` — grounded in `var(--pineapple)` in `:root`
+- **Interactive Accent / Highlight**: `#f2533a` — grounded in live computed `header` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#6f6d85` — grounded in `var(--ink-3)` in `:root`
 - **Structural Hairline Border**: `#e8e8ea` — grounded in `var(--line)` in `:root` (`rgb(29 27 44 / 0.1)`)
-- **Variable Token (`--coral`)**: `#f2533a` — grounded in `var(--coral)` in `:root`
 - **Variable Token (`--coral-deep`)**: `#e53e30` — grounded in `var(--coral-deep)` in `:root`
 - **Variable Token (`--coral-light`)**: `#ff8d6b` — grounded in `var(--coral-light)` in `:root`
+- **Variable Token (`--pineapple`)**: `#ffc93c` — grounded in `var(--pineapple)` in `:root`
 - **Variable Token (`--nori`)**: `#10231b` — grounded in `var(--nori)` in `:root`
 - **Variable Token (`--nori-2`)**: `#1b3a2d` — grounded in `var(--nori-2)` in `:root`
 - **Variable Token (`--salmon`)**: `#ff8a5c` — grounded in `var(--salmon)` in `:root`
@@ -283,46 +283,47 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `yumlog-dev` (`YumLog — the calorie tracker you can talk to, for Apple Watch and iPhone`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top> — `yumlog-dev`)**:
-   - DOM & Selectors: Landmark `<header class="top">` (`1440x72px`) hosting `YumLog — the calorie tracker you can` navigation (`How it works · Features · Rings · Questions`), DOM attributes (`data-reveal`, `data-sequence="0.5 2.6"`, `data-cycle="8"`, `data-step="1"`), and stylesheet rule `.closing { --ink: 1d1b2c; --ink-2: 4c4a60; --ink-3: 6f6d85; --line: rgb(29 27 44 /... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top> — `yumlog-dev`)` (`yumlog-dev`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1200px)`, `@media (max-width: 980px)`, `@media (max-width: 640px)` with `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.8,0.2,1)`, `cubic-bezier(0.3,1.6,0.5,1)` transitions and links `How it works · Features · Rings · Questions`.
+   - DOM & Selectors: Landmark `<header class="top">` (`1440x72px`) hosting `YumLog — the calorie tracker you can` navigation (`How it works · Features · Rings · Questions`), DOM attributes (`data-reveal`, `data-sequence="0.5 2.6"`, `data-cycle="8"`, `data-style="sushi"`), and stylesheet rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top> — yumlog-dev)** (`yumlog-dev`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 1200px)`, `@media (max-width: 980px)`, `@media (max-width: 640px)` with `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.8,0.2,1)`, `cubic-bezier(0.3,1.6,0.5,1)` transitions and links `How it works · Features · Rings · Questions`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The calorie tracker you can talk t`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `The calorie tracker you can talk to` and copy excerpt *"Say “two eggs and toast with butter” to your Apple Watch. Breakfa"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `The calorie tracker you can talk to`.
 3. **Primary Showcase & Content Grid (<section.facts> — `Like texting someone what you ate.`)**:
-   - DOM & Selectors: Landmark `<section class="facts wrap">` rendering section `Like texting someone what you ate.` with copy *"“Two eggs and toast”"*, asset references (`favicon.png`, `apple-touch-icon.png`, `home.css`, `site.js`), and grid rule `after { box-sizing: border-box; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.facts> — `Like texting someone what you ate.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `11px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="facts wrap">` rendering section `Like texting someone what you ate.` with copy *"Log from your wrist"*, asset references (`home.css`, `watch-today.webp (YumLog on Apple Watch: today’s Rainbo...)`, `iphone-today.webp (YumLog’s Today screen on iPhone: 1,28...)`, `yumlog-launch-v8.mp4 (YumLog on iPhone and Apple Watch, a tour)`), and grid rule `main { overflow-x: clip; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.facts> — Like texting someone what you ate.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `11px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.how> — `Two eggs and toast with butter for`)**:
-   - DOM & Selectors: Landmark `<section class="how wrap">` framing `Two eggs and toast with butter for breakfast.` and `Can I fit a burger and fries in for lunch?` (*"“Actually, three eggs”"*) with `#e7e8fb` surface cards, `#ffc93c` accents, and `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.how> — `Two eggs and toast with butter for`)` uses `999px`, `21px`, `36px`, `50%` radii, `#ffc93c` highlights, and assets (favicon.png, apple-touch-icon.png, home.css).
+   - DOM & Selectors: Landmark `<section class="how wrap">` framing `Two eggs and toast with butter for breakfast.` and `Can I fit a burger and fries in for lunch?` (*"Weigh-ins in, meals out"*) with `#e7e8fb` surface cards, `#f2533a` accents, and `ul { margin: 0; padding: 0; list-style: none; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.how> — Two eggs and toast with butter for)** uses `999px`, `21px`, `36px`, `50%` radii, `#f2533a` highlights, and assets (home.css, watch-today.webp (YumLog on Apple Watch: today’s Rainbo...), iphone-today.webp (YumLog’s Today screen on iPhone: 1,28...)).
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://yumlog.dev/`)**:
-   - DOM & Selectors: Landmark `<footer class="foot">` anchoring `YumLog — the calorie tracker you` footer links (`How it works · Features · Rings · Questions`), copy *"“How’s my week going?”"*, and `#e8e8ea` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://yumlog.dev/`)` aligns to `1240px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `11px` lateral canvas padding with `28px` grid gap and attributes (data-reveal, data-sequence="0.5 2.6", data-cycle="8").
+   - DOM & Selectors: Landmark `<footer class="foot">` anchoring `YumLog — the calorie tracker you` footer links (`How it works · Features · Rings · Questions`), copy *"Logging by hand is free"*, and `#e8e8ea` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — https://yumlog.dev/)** aligns to `1240px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `11px` lateral canvas padding with `28px` grid gap and attributes (data-reveal, data-sequence="0.5 2.6", data-cycle="8").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Say “two eggs and toast with butter” to your Apple Watch. Breakfast is logged, and..."*
-- Copy Excerpt 2: *"“Two eggs and toast”"*
-- Copy Excerpt 3: *"“Actually, three eggs”"*
-- Copy Excerpt 4: *"“How’s my week going?”"*
+- Copy Excerpt 2: *"Log from your wrist"*
+- Copy Excerpt 3: *"Weigh-ins in, meals out"*
+- Copy Excerpt 4: *"Logging by hand is free"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.8,0.2,1)`, `cubic-bezier(0.3,1.6,0.5,1)`
 - **Extracted Stylesheet Rules (`yumlog-dev`)**:
-- `.closing { --ink: 1d1b2c; --ink-2: 4c4a60; --ink-3: 6f6d85; --line: rgb(29 27 44 /... }`
-- `after { box-sizing: border-box; }`
 - `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`
 - `main { overflow-x: clip; }`
-- `img { display: block; max-width: 100%; height: auto; }`
+- `ul { margin: 0; padding: 0; list-style: none; }`
+- `.quote q::before { margin-left: -0.42em; color: var(--q, var(--coral)); }`
+- `.motion .hearing.heard .w { opacity: 1; filter: none; translate: 0 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.motion .hearing .w`**: `transition: opacity 0.6s cubic-bezier(0.2,0.7,0.2,1) calc(var(--i) * 75...` extracted from `yumlog-dev` stylesheet.
 - **Selector `.motion .hearing::after`**: `transition: opacity 0.6s cubic-bezier(0.2,0.7,0.2,1) calc(var(--n) * 75ms)` extracted from `yumlog-dev` stylesheet.
-- **Selector `.top`**: `transition: background-color 0.35s ease, color 0.35s ease, box-shadow 0.35...` extracted from `yumlog-dev` stylesheet.
+- **Selector `.brand`**: `transition: color 0.3s ease` extracted from `yumlog-dev` stylesheet.
+- **Selector `.cloud li`**: `transition: transform 0.55s cubic-bezier(0.2,0.7,0.2,1)` extracted from `yumlog-dev` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.2,1)`)**: Governs interactive state transitions across `<header.top>` and `<section.facts>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.facts>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8717px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: The calorie tracker you can... (0%) -> Like texting someone what y... (11%) -> Two eggs and toast with but... (33%) -> Can I fit a burger and frie... (43%) -> Log my weight, 172.4. (65%) -> Every meal takes a bite of... (76%) -> Why I made it (98%) -> Why I made it (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/support` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`yumlog-dev`)**: Orchestrate `<section.hero>` (`The calorie tracker you can talk to`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,0.7,0.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`yumlog-dev`)**: Implement `native` progression up to `8717px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`yumlog-dev`)**: The calorie tracker you can... (0%) -> Like texting someone what y... (11%) -> Two eggs and toast with but... (33%) -> Can I fit a burger and frie... (43%) -> Log my weight, 172.4. (65%) -> Every meal takes a bite of... (76%) -> Why I made it (98%) -> Why I made it (100%).
+- **Hover Micro-Interaction (`yumlog-dev` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`yumlog-dev`)**: Scaffold internal routes `/support` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `yumlog-dev`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: estudioniksen-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "estudioniksen-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#2e5fdc` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: estudioniksen-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Estudio Niksen** (`https://estudioniksen.com/`). We are an independent lifestyle brand presenting elevated garments and living-space goods through a mix of influences.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#2e5fdc` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e5fdc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Uses `PP Neue Montreal` across display (`Fall Winter '26`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1800px` container bounds (`gap: 56px`, padding `10px`) with `cubic-bezier(.4,0,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1800px` container bounds (`gap: 56px`, padding `10px`) with `cubic-bezier(.4,0,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10315px` / doc `11215px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1800px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `10px` lateral canvas padding with `56px` grid gap.
-- **Border Radius Scale**: `50%`, `var(--button-radius)`, `10px`, `.3125rem`.
+- **Border Radius Scale**: `50%`, `10px`, `2px`, `0.312rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1800px`, `gap: 56px`).
@@ -61,8 +61,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f3f5` | `.O9AXs { background-color: #f2f3f5 }` |
-| **Interactive Accent / Highlight** | `#2e5fdc` | `.grow_modal__btn-primary { background-color: #2e5fdc }` |
+| **Elevated Surface / Card Substrate** | `#f2f3f5` | `.Q9An4 { background-color: #f2f3f5 }` |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
 | **Secondary / Muted Copy** | `#4f4f4f` | `var(--pswp-icon-color-secondary)` in `:root` |
 | **Structural Hairline Border** | `#4f4f4f` | `var(--pswp-icon-stroke-color)` in `:root` |
 | **Variable Token (`--pswp-placeholder-bg`)** | `#222222` | `var(--pswp-placeholder-bg)` in `:root` |
@@ -100,7 +100,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 42px`, `line-height: 42px`, `font-weight: 400`, `letter-spacing: -1.47px`); CSS variables `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`, `--x-shell-content-display: grid`; rule `h1` (`font-size: var(--x-heading-level1-font-s...`, `line-height: var(--x-typography-li...`, `letter-spacing: var(--x-heading-level...`, `font-weight: var(--x-headi...`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 42px`, `line-height: 42px`, `font-weight: 400`, `letter-spacing: -1.47px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: var(--x-heading-level2-font-s...`, `line-height: var(--x-typography-li...`, `letter-spacing: var(--x-heading-level...`, `font-weight: var(--x-headi...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: var(--text-xxs)`, `line-height: 1.1`, `font-weight: var(--font-we...`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 12px`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 12px`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `estudioniksen-com` stylesheet.
-- **Selector `.swiper-wrapper`**: `transition: var(--swiper-wrapper-transition-timing-function,initial)` extracted from `estudioniksen-com` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `estudioniksen-com` stylesheet.
+- **Selector `.pswp__preloader .pswp__icn`**: `transition: opacity .2s linear` extracted from `estudioniksen-com` stylesheet.
+- **Selector `.c-accordion_summary`**: `transition: background var(--transition-duration) var(--ease)` extracted from `estudioniksen-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.22,1)`)**: Governs interactive state transitions across `<header.c-header_inner>` and `<section.shopify-pc__banner__dialog:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11215px`, deepest scrollY reached `10315px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -135,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-pc__banner__dialog> (w=1440px)        | │
 │ | H1: Fall Winter '26                                                | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #2e5fdc                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #1990c6                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.shopify-pc__banne) max-w: 1800px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.c-header_inner> — `estudioniksen-com`)**:
-   - Landmark `<header class="c-header_inner">` (`1440x900px`) hosting `Estudio Niksen` navigation (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), DOM attributes (`data-template="index"`, `data-smooth-scrolling="true"`, `data-scroll-orientation="vertical"`, `data-source-attribution="shopify.exit_intersti..."`), and stylesheet rule `html.lenis body { height:auto }`.
+   - Landmark `<header class="c-header_inner">` (`1440x900px`) hosting `Estudio Niksen` navigation (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), DOM attributes (`data-template="index"`, `data-smooth-scrolling="true"`, `data-scroll-orientation="vertical"`, `data-design-mode="false"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<section.shopify-pc__banner__dialog> — `Fall Winter '26`)**:
    - Landmark `<section class="shopify-pc__banner__dialog">` presenting display lead `Fall Winter '26` and copy excerpt *"All prices include duties and taxes. No surprises at delivery."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.shopify-pc__banner__dialog:nth(2)> — `New arrivals`)**:
-   - Landmark `<section class="shopify-pc__banner__dialog">` rendering section `New arrivals` with copy *"Shop all new arrivals"*, asset references (`1437315943278764`, `fbevents.js`, `a2f45e7b43c941fd84b3f91a8.js`, `favicon.svg`), and grid rule `.lenis-stopped { overflow:clip }`.
+   - Landmark `<section class="shopify-pc__banner__dialog">` rendering section `New arrivals` with copy *"Shop all new arrivals"*, asset references (`site.webmanifest`, `vite-main-2ulsFZuS.css`, `vite-component-manager.modern-Cn6...`, `vite-intersection-observer-manage...`), and grid rule `.swiper { z-index:1;margin-left:auto;margin-right:auto;padding:0;list-style:none;d... }`.
 4. **Interactive Detail & Feature Matrix (<section.shopify-pc__banner__dialog:nth(3)> — `Shop the Look`)**:
-   - Landmark `<section class="shopify-pc__banner__dialog">` framing `Shop the Look` and `Niksen Projects` (*"View Product : Wool Pocket Coat"*) with `#f2f3f5` surface cards, `#2e5fdc` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Landmark `<section class="shopify-pc__banner__dialog">` framing `Shop the Look` and `Niksen Projects` (*"Longsleeve Contrast Rib Tee"*) with `#f2f3f5` surface cards, `#1990c6` accents, and `.swiper-horizontal { touch-action:pan-y }`.
 5. **Colophon & Global Directory Footer (<footer.mt-fluid-3xl> — `https://estudioniksen.com/`)**:
-   - Landmark `<footer class="mt-fluid-3xl pb-gutter">` anchoring `Estudio Niksen` footer links (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), copy *"View Product : Boxy Wool Jacket"*, and `#4f4f4f` structural dividers.
+   - Landmark `<footer class="mt-fluid-3xl pb-gutter">` anchoring `Estudio Niksen` footer links (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), copy *"Pleated Checkered Trousers"*, and `#4f4f4f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Fall Winter '26` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `8%`): Active landmark `Fall Winter '26` · sticky/fixed elements: `2`
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `estudioniksen-com` (**Estudio Niksen** — `https://estudioniksen.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#2e5fdc` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1990c6` accent).
 - **Identity & Domain Context**: We are an independent lifestyle brand presenting elevated garments and living-space goods through a mix of influences.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2e5fdc`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1990c6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e5fdc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Uses `PP Neue Montreal` across display (`Fall Winter '26`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1800px` container bounds (`gap: 56px`, padding `10px`) with `cubic-bezier(.4,0,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1800px` container bounds (`gap: 56px`, padding `10px`) with `cubic-bezier(.4,0,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `estudioniksen-com` in your global stylesheet:
@@ -239,8 +239,8 @@ Declare and consume these exact custom properties extracted from `estudioniksen-
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f2f3f5` — grounded in `.O9AXs { background-color: #f2f3f5 }`
-- **Interactive Accent / Highlight**: `#2e5fdc` — grounded in `.grow_modal__btn-primary { background-color: #2e5fdc }`
+- **Elevated Surface / Card Substrate**: `#f2f3f5` — grounded in `.Q9An4 { background-color: #f2f3f5 }`
+- **Interactive Accent / Highlight**: `#1990c6` — grounded in `.shopify-payment-button__button... { background-color: #1990c6 }`
 - **Secondary / Muted Copy**: `#4f4f4f` — grounded in `var(--pswp-icon-color-secondary)` in `:root`
 - **Structural Hairline Border**: `#4f4f4f` — grounded in `var(--pswp-icon-stroke-color)` in `:root`
 - **Variable Token (`--pswp-placeholder-bg`)**: `#222222` — grounded in `var(--pswp-placeholder-bg)` in `:root`
@@ -253,7 +253,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1800px`, `gap: 56px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `10px` horizontal padding
 - **Media Queries**: `@media not all and (width>=700px)`, `@media (width>=1000px)`, `@media not all and (width>=1000px)`, `@media (width>=420px)`
-- **Corner Radii**: `50%`, `var(--button-radius)`, `10px`, `.3125rem`
+- **Corner Radii**: `50%`, `10px`, `2px`, `0.312rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `PP Neue Montreal`
@@ -262,50 +262,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 42px`, `line-height: 42px`, `font-weight: 400`, `letter-spacing: -1.47px`); CSS variables `--x-shell-disclosure-display: block`, `--x-shell-order-summary-display: none`, `--x-shell-content-display: grid`; rule `h1` (`font-size: var(--x-heading-level1-font-s...`, `line-height: var(--x-typography-li...`, `letter-spacing: var(--x-heading-level...`, `font-weight: var(--x-headi...`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 42px`, `line-height: 42px`, `font-weight: 400`, `letter-spacing: -1.47px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `h2` (`font-size: var(--x-heading-level2-font-s...`, `line-height: var(--x-typography-li...`, `letter-spacing: var(--x-heading-level...`, `font-weight: var(--x-headi...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: var(--text-xxs)`, `line-height: 1.1`, `font-weight: var(--font-we...`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 12px`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: 12px`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `estudioniksen-com` (`Estudio Niksen`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.c-header_inner> — `estudioniksen-com`)**:
-   - DOM & Selectors: Landmark `<header class="c-header_inner">` (`1440x900px`) hosting `Estudio Niksen` navigation (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), DOM attributes (`data-template="index"`, `data-smooth-scrolling="true"`, `data-scroll-orientation="vertical"`, `data-source-attribution="shopify.exit_intersti..."`), and stylesheet rule `html.lenis body { height:auto }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.c-header_inner> — `estudioniksen-com`)` (`estudioniksen-com`) adapts across `@media not all and (width>=700px)`, `@media (width>=1000px)`, `@media not all and (width>=1000px)`, `@media (width>=420px)` with `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Shop All · Outerwear · All Outerwear · Coats · Jackets`.
+   - DOM & Selectors: Landmark `<header class="c-header_inner">` (`1440x900px`) hosting `Estudio Niksen` navigation (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), DOM attributes (`data-template="index"`, `data-smooth-scrolling="true"`, `data-scroll-orientation="vertical"`, `data-design-mode="false"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.c-header_inner> — estudioniksen-com)** (`estudioniksen-com`) adapts across `@media not all and (width>=700px)`, `@media (width>=1000px)`, `@media not all and (width>=1000px)`, `@media (width>=420px)` with `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Shop All · Outerwear · All Outerwear · Coats · Jackets`.
 2. **Hero Stage & Focal Lead (<section.shopify-pc__banner__dialog> — `Fall Winter '26`)**:
    - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` presenting display lead `Fall Winter '26` and copy excerpt *"All prices include duties and taxes. No surprises at delivery."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Fall Winter '26`.
 3. **Primary Showcase & Content Grid (<section.shopify-pc__banner__dialog:nth(2)> — `New arrivals`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` rendering section `New arrivals` with copy *"Shop all new arrivals"*, asset references (`1437315943278764`, `fbevents.js`, `a2f45e7b43c941fd84b3f91a8.js`, `favicon.svg`), and grid rule `.lenis-stopped { overflow:clip }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.shopify-pc__banner__dialog:nth(2)> — `New arrivals`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1800px`, `gap: 56px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` rendering section `New arrivals` with copy *"Shop all new arrivals"*, asset references (`site.webmanifest`, `vite-main-2ulsFZuS.css`, `vite-component-manager.modern-Cn6...`, `vite-intersection-observer-manage...`), and grid rule `.swiper { z-index:1;margin-left:auto;margin-right:auto;padding:0;list-style:none;d... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.shopify-pc__banner__dialog:nth(2)> — New arrivals)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1800px`, `gap: 56px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.shopify-pc__banner__dialog:nth(3)> — `Shop the Look`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` framing `Shop the Look` and `Niksen Projects` (*"View Product : Wool Pocket Coat"*) with `#f2f3f5` surface cards, `#2e5fdc` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.shopify-pc__banner__dialog:nth(3)> — `Shop the Look`)` uses `50%`, `var(--button-radius)`, `10px`, `.3125rem` radii, `#2e5fdc` highlights, and assets (1437315943278764, fbevents.js, a2f45e7b43c941fd84b3f91a8.js).
+   - DOM & Selectors: Landmark `<section class="shopify-pc__banner__dialog">` framing `Shop the Look` and `Niksen Projects` (*"Longsleeve Contrast Rib Tee"*) with `#f2f3f5` surface cards, `#1990c6` accents, and `.swiper-horizontal { touch-action:pan-y }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.shopify-pc__banner__dialog:nth(3)> — Shop the Look)** uses `50%`, `10px`, `2px`, `0.312rem` radii, `#1990c6` highlights, and assets (site.webmanifest, vite-main-2ulsFZuS.css, vite-component-manager.modern-Cn6...).
 5. **Colophon & Global Directory Footer (<footer.mt-fluid-3xl> — `https://estudioniksen.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="mt-fluid-3xl pb-gutter">` anchoring `Estudio Niksen` footer links (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), copy *"View Product : Boxy Wool Jacket"*, and `#4f4f4f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.mt-fluid-3xl> — `https://estudioniksen.com/`)` aligns to `1800px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `56px` grid gap and attributes (data-template="index", data-smooth-scrolling="true", data-scroll-orientation="vertical").
+   - DOM & Selectors: Landmark `<footer class="mt-fluid-3xl pb-gutter">` anchoring `Estudio Niksen` footer links (`Shop All · Outerwear · All Outerwear · Coats · Jackets`), copy *"Pleated Checkered Trousers"*, and `#4f4f4f` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.mt-fluid-3xl> — https://estudioniksen.com/)** aligns to `1800px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `56px` grid gap and attributes (data-template="index", data-smooth-scrolling="true", data-scroll-orientation="vertical").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"All prices include duties and taxes. No surprises at delivery."*
 - Copy Excerpt 2: *"Shop all new arrivals"*
-- Copy Excerpt 3: *"View Product : Wool Pocket Coat"*
-- Copy Excerpt 4: *"View Product : Boxy Wool Jacket"*
+- Copy Excerpt 3: *"Longsleeve Contrast Rib Tee"*
+- Copy Excerpt 4: *"Pleated Checkered Trousers"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`
 - **Extracted Stylesheet Rules (`estudioniksen-com`)**:
-- `html.lenis body { height:auto }`
-- `.lenis-stopped { overflow:clip }`
 - `.lenis.lenis-smooth iframe { pointer-events:none }`
-- `.lenis.lenis-autoToggle { transition-behavior:allow-discrete;transition-property:overflow;transiti... }`
-- `root { --swiper-theme-color:007aff }`
+- `.swiper { z-index:1;margin-left:auto;margin-right:auto;padding:0;list-style:none;d... }`
+- `.swiper-horizontal { touch-action:pan-y }`
+- `.swiper-slide { flex-shrink:0;width:100%;height:100%;transition-property:transform;displ... }`
+- `.swiper-autoheight .swiper-wrapper { align-items:flex-start;transition-property:transform,height }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `estudioniksen-com` stylesheet.
-- **Selector `.swiper-wrapper`**: `transition: var(--swiper-wrapper-transition-timing-function,initial)` extracted from `estudioniksen-com` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `estudioniksen-com` stylesheet.
+- **Selector `.pswp__preloader .pswp__icn`**: `transition: opacity .2s linear` extracted from `estudioniksen-com` stylesheet.
+- **Selector `.c-accordion_summary`**: `transition: background var(--transition-duration) var(--ease)` extracted from `estudioniksen-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.22,1)`)**: Governs interactive state transitions across `<header.c-header_inner>` and `<section.shopify-pc__banner__dialog:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11215px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Fall Winter '26 (0%) -> Fall Winter '26 (8%) -> Shop the Look (25%) -> Join the family (41%) -> Niksen Selvedge Denim (66%) -> Join the family (82%) -> Niksen Sounds (99%) -> Join the family (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/pages/projects` (detail, MPA), `/pages/about-us` (detail, direct), `/collections/all-products` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`estudioniksen-com`)**: Orchestrate `<section.shopify-pc__banner__dialog>` (`Fall Winter '26`, `42.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.22,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`estudioniksen-com`)**: Implement `native` progression up to `11215px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`estudioniksen-com`)**: Fall Winter '26 (0%) -> Fall Winter '26 (8%) -> Shop the Look (25%) -> Join the family (41%) -> Niksen Selvedge Denim (66%) -> Join the family (82%) -> Niksen Sounds (99%) -> Join the family (100%).
+- **Hover & State Micro-Physics (`estudioniksen-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-pc__banner__dialog>` and `<section.shopify-pc__banner__dialog:nth(2)>` with `cubic-bezier(.4,0,.22,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`estudioniksen-com`)**: Scaffold internal routes `/pages/projects` (detail, MPA), `/pages/about-us` (detail, direct), `/collections/all-products` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `estudioniksen-com`.

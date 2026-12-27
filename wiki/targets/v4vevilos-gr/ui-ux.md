@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: v4vevilos-gr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `Advent Pro`
 - **Body Font Stack**: `Advent Pro`
 - **Monospace / Technical Font Stack**: `Fira Sans Extra Condensed`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 168px`, `line-height: 154.56px`, `font-weight: 300`, `letter-spacing: 3.36px`); CSS variables `--font-display: "Bebas Neue", "Fira Sans Extra Condensed", "Arial Narrow", sans-serif`
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 95.04px`, `line-height: 83.6352px`, `font-weight: 800`, `letter-spacing: -1.4256px`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-body: "Advent Pro", sans-serif`; rule `p` (`font-size: .98rem`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 168px`, `line-height: 154.56px`, `font-weight: 300`, `letter-spacing: 3.36px`); CSS variables `--font-display: "Bebas Neue", "Fira Sans Extra Condensed", "Arial Narrow", sans-serif`; rule `).hero-title` (`font-size: clamp(5rem,18vw,12rem)`, `line-height: .83`, `letter-spacing: 2px`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 95.04px`, `line-height: 83.6352px`, `font-weight: 800`, `letter-spacing: -1.4256px`); rule `).section-title` (`font-size: clamp(2rem,3vw,2.5rem)`, `line-height: .95`, `letter-spacing: 1px`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); CSS variables `--font-body: "Advent Pro", sans-serif`; rule `)body` (`line-height: 1.6`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 25.6px`, `font-weight: 400`); rule `small` (`font-size: .55em`, `font-weight: 500`)
 
 ---
@@ -68,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.topbar> — `v4vevilos-gr`)**:
-   - Landmark `<header class="topbar reveal">` (`1192x126px`) hosting `Βέβηλος • Once dead twice alive` navigation (`EL · EN`), DOM attributes (`data-state="off"`, `data-engine="assets/sound-engine.m..."`, `data-zap="Βέβηλος·Vevilos·V4"`, `data-split`), and stylesheet rule `html { scroll-behavior:smooth }`.
+   - Landmark `<header class="topbar reveal">` (`1192x126px`) hosting `Βέβηλος • Once dead twice alive` navigation (`EL · EN`), DOM attributes (`data-state="off"`, `data-engine="assets/sound-engine.m..."`, `data-zap="Βέβηλος·Vevilos·V4"`, `data-track="gig"`), and stylesheet rule `html { scroll-behavior:smooth }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Βέβηλος Βέβηλος`)**:
    - Landmark `<section class="hero">` presenting display lead `Βέβηλος Βέβηλος` and copy excerpt *"Rap • Hip-hop • Αθήνα"* over `#050507` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.gig-banner> — `Βέβηλος Β έ β η λ ο ς`)**:
-   - Landmark `<section class="gig-banner hero-gig">` rendering section `Βέβηλος Β έ β η λ ο ς` with copy *"Ιδρυτικό μέλος των Βαβυλώνα και Omerta. Rap και hip-hop με βάθος,"*, asset references (`favicon.ico`, `apple-touch-icon.png`, `advent-pro-100-700-greek.woff2`, `advent-pro-100-700-latin.woff2`), and grid rule `body { overflow-x:clip }`.
-4. **Interactive Detail & Feature Matrix (<section.vv-consent> — `Νεκρή Ζώνη V`)**:
-   - Landmark `<section class="vv-consent">` framing `Νεκρή Ζώνη V` and `Η επόμενη σελίδα γράφεται και από σένα.` (*"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.. Αυτή τη φορά, θα σε "*) with `#050506` surface cards, `#ff6a00` accents, and `img { max-width:100%;display:block }`.
-5. **Colophon & Global Directory Footer (<footer.pl-open> — `https://v4vevilos.gr`)**:
-   - Landmark `<footer class="pl-open">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.
+   - Landmark `<section class="gig-banner hero-gig">` rendering section `Βέβηλος Β έ β η λ ο ς` with copy *"Ιδρυτικό μέλος των Βαβυλώνα και Omerta. Rap και hip-hop με βάθος,"*, asset references (`advent-pro-100-700-greek.woff2`, `advent-pro-100-700-latin.woff2`, `logo-224.png`, `nekri-zoni-poster-640.webp (Αφίσα: Βέβηλος, Νεκρή Ζώνη V, Secret...)`), and grid rule `img { max-width:100%;display:block }`.
+4. **Interactive Detail & Feature Matrix (<section.support-banner> — `Νεκρή Ζώνη V`)**:
+   - Landmark `<section class="support-banner col-12">` framing `Νεκρή Ζώνη V` and `Η επόμενη σελίδα γράφεται και από σένα.` (*"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.. Αυτή τη φορά, θα σε "*) with `#050506` surface cards, `#ff6a00` accents, and `preloader.pl-quick { --pl-beat: .45s }`.
+5. **Colophon & Global Directory Footer (<footer.topbar> — `https://v4vevilos.gr`)**:
+   - Landmark `<footer class="topbar">` anchoring `Βέβηλος • Once dead twice alive` footer links (`EL · EN`), copy *"Δεν χρειάζεται πια να ψάξεις τη Νεκρή Ζώνη.."*, and `#1c1c1d` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: newminds-studio_concept-elune"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://newminds.studio/concept-elune"
 final_url: "https://newminds.studio/concept-elune"
 status: analyzed

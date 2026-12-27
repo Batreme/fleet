@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: awards-racing"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "awards-racing"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ffc500`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#587332`)"
 ---
 
 # UI Design System & Master Generation Blueprint: awards-racing
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Awards Racing** (`https://awards.racing`). Customize your car and race through parody award shows and galleries in Awards Racing (also known as Versus Racing and Versus: Design Gra...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ffc500`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#587332`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#2c2c2c` primary typography and `#ffc500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#2c2c2c` primary typography and `#587332` accents.
   - **Grounded Typographic Hierarchy**: Uses `Druk Wide Cy TT` across display (`AWARDS RACING`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: 4px`, padding `32px`) with `cubic-bezier(.33,1,.68,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: 4px`, padding `32px`) with `cubic-bezier(.33,1,.68,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -62,19 +62,20 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#2c2c2c` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e9e9e9` | `var(--color-bg-gray-default)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffc500` | `var(--color-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#d9d9d9` | `var(--color-text-disabled)` in `:root` |
+| **Interactive Accent / Highlight** | `#587332` | `.share__link--primary { color: #587332 }` |
+| **Secondary / Muted Copy** | `#505050` | `var(--color-text-gray-dark)` in `:root` |
 | **Structural Hairline Border** | `#ff6464` | `var(--color-line-4)` in `:root` |
 | **Variable Token (`--color-theme`)** | `#f00000` | `var(--color-theme)` in `:root` |
 | **Variable Token (`--color-theme-dark`)** | `#c00000` | `var(--color-theme-dark)` in `:root` |
 | **Variable Token (`--color-line-3`)** | `#c60000` | `var(--color-line-3)` in `:root` |
+| **Variable Token (`--color-accent`)** | `#ffc500` | `var(--color-accent)` in `:root` |
 | **Variable Token (`--color-text-black`)** | `#000000` | `var(--color-text-black)` in `:root` |
-| **Variable Token (`--color-text-gray-dark`)** | `#505050` | `var(--color-text-gray-dark)` in `:root` |
+| **Variable Token (`--color-text-disabled`)** | `#d9d9d9` | `var(--color-text-disabled)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-primary` | `"Druk Wide Cy TT",sans-serif` | Brand / Palette Token |
+| `--font-primary` | `"Druk Wide Cy TT", sans-serif` | Brand / Palette Token |
 | `--base-font-size` | `16px` | Typography / Scale Token |
 | `--color-theme` | `#f00000` | Brand / Palette Token |
 | `--color-theme-dark` | `#c00000` | Canvas / Surface Token |
@@ -118,7 +119,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 - **Selector `.radio label[data-v-276ba71f]:before`**: `transition: -webkit-box-shadow .3s ease-in-out` extracted from `awards-racing` stylesheet.
 - **Selector `.fade-leave-active`**: `transition: opacity .35s var(--ease-out-cubic)` extracted from `awards-racing` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.33,1,.68,1)`)**: Governs interactive state transitions across `<header.macos>` and `<div.landscape>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -136,7 +137,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.desktop> (w=1440px)                               | │
 │ | H1: AWARDS RACING                                                  | │
-│ | Substrate: #ffffff | Ink: #2c2c2c | Accent: #ffc500                | │
+│ | Substrate: #ffffff | Ink: #2c2c2c | Accent: #587332                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.landscape>) max-w: 1920px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,13 +172,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.macos> — `awards-racing`)**:
-   - Landmark `<header class="macos">` (`1440px`) hosting `Awards Racing` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="green"`, `data-onloadfired="true"`, `data-nuxt-data="nuxt-app"`, `data-ssr="true"`), and stylesheet rule `before { width:16px }`.
+   - Landmark `<header class="macos">` (`1440px`) hosting `Awards Racing` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="green"`), and stylesheet rule `.control__title { font-size:16px;letter-spacing:.02em;line-height:100%;text-transform:uppe... }`.
 2. **Hero Stage & Focal Lead (<div.desktop> — `AWARDS RACING`)**:
    - Landmark `<div class="desktop">` presenting display lead `AWARDS RACING` and copy excerpt *"Customize your car and race through parody award shows and galler"* over `#ffffff` canvas and `#2c2c2c` ink.
 3. **Primary Showcase & Content Grid (<div.landscape> — `awards racing`)**:
-   - Landmark `<div class="landscape">` rendering section `awards racing` with copy *"AWARDS RACING"*, asset references (`entry.BqrIyN9y.css`, `index.B6ocAFgr.css`, `shareState.CxNBlIw1.css`, `useWaitlistAvailable.C-zekLsB.css`), and grid rule `.control { gap:clamp(12px,1.25vw,30px) }`.
+   - Landmark `<div class="landscape">` rendering section `awards racing` with copy *"AWARDS RACING"*, asset references (`entry.BqrIyN9y.css`, `index.B6ocAFgr.css`, `shareState.CxNBlIw1.css`, `useWaitlistAvailable.C-zekLsB.css`), and grid rule `.control__icon { fill:var(--color-white);height:40px }`.
 4. **Interactive Detail & Feature Matrix (<div.view> — `awards-racing Interactive Matrix`)**:
-   - Landmark `<div class="view">` framing `awards-racing Interactive Matrix` and `awards-racing Archive & Directory` (*"awards racing"*) with `#e9e9e9` surface cards, `#ffc500` accents, and `.control__title { font-size:16px;letter-spacing:.02em;line-height:100%;text-transform:uppe... }`.
+   - Landmark `<div class="view">` framing `awards-racing Interactive Matrix` and `awards-racing Archive & Directory` (*"awards racing"*) with `#e9e9e9` surface cards, `#587332` accents, and `.control--sm .control__icon { height:clamp(48px,2.91667vw,62px) }`.
 5. **Colophon & Global Directory Footer (<footer.preloader> — `https://awards.racing`)**:
    - Landmark `<footer class="preloader">` anchoring `Awards Racing` footer links (`Overview · Index · Archive · About · Contact`), copy *"awards-racing Interactive Matrix"*, and `#ff6464` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -200,20 +201,20 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `awards-racing` (**Awards Racing** — `https://awards.racing`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ffc500`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#587332`).
 - **Identity & Domain Context**: Customize your car and race through parody award shows and galleries in Awards Racing (also known as Versus Racing and Versus: Design Gra...
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#2c2c2c`, **Accent / Highlight**: `#ffc500`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#2c2c2c`, **Accent / Highlight**: `#587332`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#2c2c2c` primary typography and `#ffc500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#2c2c2c` primary typography and `#587332` accents.
   - **Grounded Typographic Hierarchy**: Uses `Druk Wide Cy TT` across display (`AWARDS RACING`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: 4px`, padding `32px`) with `cubic-bezier(.33,1,.68,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: 4px`, padding `32px`) with `cubic-bezier(.33,1,.68,1)` easing and Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `awards-racing` in your global stylesheet:
 
 :root {
   /* Awards Racing (awards-racing) — Live-Grounded CSS Variables */
-  --font-primary: "Druk Wide Cy TT",sans-serif; /* Brand / Palette Token (awards-racing) */
+  --font-primary: "Druk Wide Cy TT", sans-serif; /* Brand / Palette Token (awards-racing) */
   --base-font-size: 16px; /* Typography / Scale Token (awards-racing) */
   --color-theme: #f00000; /* Brand / Palette Token (awards-racing) */
   --color-theme-dark: #c00000; /* Canvas / Surface Token (awards-racing) */
@@ -236,14 +237,15 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#2c2c2c` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e9e9e9` — grounded in `var(--color-bg-gray-default)` in `:root`
-- **Interactive Accent / Highlight**: `#ffc500` — grounded in `var(--color-accent)` in `:root`
-- **Secondary / Muted Copy**: `#d9d9d9` — grounded in `var(--color-text-disabled)` in `:root`
+- **Interactive Accent / Highlight**: `#587332` — grounded in `.share__link--primary { color: #587332 }`
+- **Secondary / Muted Copy**: `#505050` — grounded in `var(--color-text-gray-dark)` in `:root`
 - **Structural Hairline Border**: `#ff6464` — grounded in `var(--color-line-4)` in `:root`
 - **Variable Token (`--color-theme`)**: `#f00000` — grounded in `var(--color-theme)` in `:root`
 - **Variable Token (`--color-theme-dark`)**: `#c00000` — grounded in `var(--color-theme-dark)` in `:root`
 - **Variable Token (`--color-line-3`)**: `#c60000` — grounded in `var(--color-line-3)` in `:root`
+- **Variable Token (`--color-accent`)**: `#ffc500` — grounded in `var(--color-accent)` in `:root`
 - **Variable Token (`--color-text-black`)**: `#000000` — grounded in `var(--color-text-black)` in `:root`
-- **Variable Token (`--color-text-gray-dark`)**: `#505050` — grounded in `var(--color-text-gray-dark)` in `:root`
+- **Variable Token (`--color-text-disabled`)**: `#d9d9d9` — grounded in `var(--color-text-disabled)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -267,20 +269,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `awards-racing` (`Awards Racing`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.macos> — `awards-racing`)**:
-   - DOM & Selectors: Landmark `<header class="macos">` (`1440px`) hosting `Awards Racing` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="green"`, `data-onloadfired="true"`, `data-nuxt-data="nuxt-app"`, `data-ssr="true"`), and stylesheet rule `before { width:16px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.macos> — `awards-racing`)` (`awards-racing`) adapts across `@media (min-height:558px)`, `@media (min-width:768px)and (min-height:558px)`, `@media (min-width:380px)`, `@media (min-width:1440px)and (min-height:650px)` with `cubic-bezier(.33,1,.68,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.7,0,.84,0)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="macos">` (`1440px`) hosting `Awards Racing` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="green"`), and stylesheet rule `.control__title { font-size:16px;letter-spacing:.02em;line-height:100%;text-transform:uppe... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.macos> — awards-racing)** (`awards-racing`) adapts across `@media (min-height:558px)`, `@media (min-width:768px)and (min-height:558px)`, `@media (min-width:380px)`, `@media (min-width:1440px)and (min-height:650px)` with `cubic-bezier(.33,1,.68,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.7,0,.84,0)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<div.desktop> — `AWARDS RACING`)**:
    - DOM & Selectors: Landmark `<div class="desktop">` presenting display lead `AWARDS RACING` and copy excerpt *"Customize your car and race through parody award shows and galler"* over `#ffffff` canvas and `#2c2c2c` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ffffff` background with `#2c2c2c` headline `AWARDS RACING`.
 3. **Primary Showcase & Content Grid (<div.landscape> — `awards racing`)**:
-   - DOM & Selectors: Landmark `<div class="landscape">` rendering section `awards racing` with copy *"AWARDS RACING"*, asset references (`entry.BqrIyN9y.css`, `index.B6ocAFgr.css`, `shareState.CxNBlIw1.css`, `useWaitlistAvailable.C-zekLsB.css`), and grid rule `.control { gap:clamp(12px,1.25vw,30px) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.landscape> — `awards racing`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="landscape">` rendering section `awards racing` with copy *"AWARDS RACING"*, asset references (`entry.BqrIyN9y.css`, `index.B6ocAFgr.css`, `shareState.CxNBlIw1.css`, `useWaitlistAvailable.C-zekLsB.css`), and grid rule `.control__icon { fill:var(--color-white);height:40px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.landscape> — awards racing)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.view> — `awards-racing Interactive Matrix`)**:
-   - DOM & Selectors: Landmark `<div class="view">` framing `awards-racing Interactive Matrix` and `awards-racing Archive & Directory` (*"awards racing"*) with `#e9e9e9` surface cards, `#ffc500` accents, and `.control__title { font-size:16px;letter-spacing:.02em;line-height:100%;text-transform:uppe... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.view> — `awards-racing Interactive Matrix`)` uses `50%`, `38px`, `999px`, `48px` radii, `#ffc500` highlights, and assets (entry.BqrIyN9y.css, index.B6ocAFgr.css, shareState.CxNBlIw1.css).
+   - DOM & Selectors: Landmark `<div class="view">` framing `awards-racing Interactive Matrix` and `awards-racing Archive & Directory` (*"awards racing"*) with `#e9e9e9` surface cards, `#587332` accents, and `.control--sm .control__icon { height:clamp(48px,2.91667vw,62px) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.view> — awards-racing Interactive Matrix)** uses `50%`, `38px`, `999px`, `48px` radii, `#587332` highlights, and assets (entry.BqrIyN9y.css, index.B6ocAFgr.css, shareState.CxNBlIw1.css).
 5. **Colophon & Global Directory Footer (<footer.preloader> — `https://awards.racing`)**:
    - DOM & Selectors: Landmark `<footer class="preloader">` anchoring `Awards Racing` footer links (`Overview · Index · Archive · About · Contact`), copy *"awards-racing Interactive Matrix"*, and `#ff6464` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.preloader> — `https://awards.racing`)` aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `4px` grid gap and attributes (data-theme="green", data-onloadfired="true", data-nuxt-data="nuxt-app").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.preloader> — https://awards.racing)** aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `4px` grid gap and attributes (data-theme="green").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Lead Copy: *"Customize your car and race through parody award shows and galleries in Awards Racing (also known as Versus Racing and Versus: Design Gra..."*
@@ -288,20 +290,22 @@ Scaffold `awards-racing` (`Awards Racing`) with these exact structural regions, 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.33,1,.68,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.7,0,.84,0)`
 - **Extracted Stylesheet Rules (`awards-racing`)**:
-- `before { width:16px }`
-- `.control { gap:clamp(12px,1.25vw,30px) }`
 - `.control__title { font-size:16px;letter-spacing:.02em;line-height:100%;text-transform:uppe... }`
 - `.control__icon { fill:var(--color-white);height:40px }`
-- `.control__icon svg { width:auto }`
+- `.control--sm .control__icon { height:clamp(48px,2.91667vw,62px) }`
+- `.text-roll { line-height:1;overflow:hidden }`
+- `.text-roll__line-3 { left:0;position:absolute;top:200% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.radio label[data-v-276ba71f]`**: `transition: color .3s ease-in-out` extracted from `awards-racing` stylesheet.
 - **Selector `.radio label[data-v-276ba71f]:before`**: `transition: -webkit-box-shadow .3s ease-in-out` extracted from `awards-racing` stylesheet.
 - **Selector `.fade-leave-active`**: `transition: opacity .35s var(--ease-out-cubic)` extracted from `awards-racing` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.33,1,.68,1)`)**: Governs interactive state transitions across `<header.macos>` and `<div.landscape>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: AWARDS RACING (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
+- **Dynamic Hero Entry Choreography (`awards-racing`)**: Orchestrate `<div.desktop>` (`AWARDS RACING`, `138.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.33,1,.68,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`awards-racing`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`awards-racing`)**: AWARDS RACING (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
+- **Hover & State Micro-Physics (`awards-racing`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.desktop>` and `<div.landscape>` with `cubic-bezier(.33,1,.68,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `awards-racing`.

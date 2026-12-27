@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-andriimur-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-andriimur-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Andrii Mur** (`https://www.andriimur.com/`). Andrii Mur – Ukrainian street & documentary photographer in Tallinn, Estonia. From the information mess to how it feels to be Alive in an...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas, `#ffffff` ink, `#829f62` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#262626` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#829f62` accents.
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=7119px` / doc `8019px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `64px` lateral canvas padding with `normal 20px` grid gap.
-- **Border Radius Scale**: `.25rem`, `3px`, `var(--radius-lg)`, `var(--radius-md)`.
+- **Border Radius Scale**: `0.25rem`, `3px`, `9999px`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: 2-column persistent left sidebar (`364px`, <nav.inset-0>) + `1076px` main content stage at `1440px` (`max-width: 96rem`, `gap: normal 20px`).
@@ -105,10 +105,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas
 - **Technical / Metadata Stack**: `IBM Plex Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 48px`, `line-height: 1.08`, `font-weight: 800`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 48px`, `font-weight: 800`, `letter-spacing: -1.2px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -118,9 +118,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.22,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-andriimur-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-andriimur-com` stylesheet.
-- **Selector `background-color\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-andriimur-com` stylesheet.
+- **Selector `.fade-in-up-link`**: `transition: transform 1.2s ease-out` extracted from `www-andriimur-com` stylesheet.
+- **Selector `.pswp__preloader .pswp__icn`**: `transition: opacity .2s linear` extracted from `www-andriimur-com` stylesheet.
+- **Selector `.sonner-loader`**: `transition: opacity .2s,transform .2s` extracted from `www-andriimur-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.snap-showcase>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.dark>` and `<section.snap-showcase>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -176,13 +176,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#262626` canvas
 
 ### Granular DOM Region Breakdown
 1. **Persistent Left Sidebar Navigation (<nav.inset-0> — `364×772px` at `x=-388`)**:
-   - Fixed/sticky left rail `<nav class="inset-0 items-end">` (`364px` wide) paired with top bar `<header class="top-0 gap-x-5">` hosting `Andrii Mur` navigation (`About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`), DOM attributes (`data-theme="dark"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Fixed/sticky left rail `<nav class="inset-0 items-end">` (`364px` wide) paired with top bar `<header class="top-0 gap-x-5">` hosting `Andrii Mur` navigation (`About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`), DOM attributes (`data-theme="dark"`, `data-sanity="id=settings;type=sett..."`, `data-sanity="id=settings;type=sett..."`, `data-nimg="1"`), and rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.dark> — `Andrii Mur`)**:
    - Landmark `<section class="dark">` inside `1076px` main stage presenting display lead `Andrii Mur` and copy excerpt *"Black and White singles"* over `#262626` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.snap-showcase> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="snap-showcase">` rendering section `Featured Work & Interactive Showcase` with copy *"Tripod left at Home"*, asset references (`m2ak1cq3.api.sanity.io`, `6ab71d031fe7ae3b-s.p.141jscyq52bj...`, `80bb744e92754df7-s.p.2eihtoujcocl...`, `83afe278b6a6bb3c-s.p.2bn3s6zvc0dy...`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="snap-showcase">` rendering section `Featured Work & Interactive Showcase` with copy *"Tripod left at Home"*, asset references (`m2ak1cq3.api.sanity.io`, `6ab71d031fe7ae3b-s.p.141jscyq52bj...`, `80bb744e92754df7-s.p.2eihtoujcocl...`, `83afe278b6a6bb3c-s.p.2bn3s6zvc0dy...`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.flex> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="flex">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Between duality of Space and Time"*) with `#000000` surface cards, `#829f62` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="flex">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Between duality of Space and Time"*) with `#000000` surface cards, `#829f62` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.bottom-0> — `https://www.andriimur.com/`)**:
    - Landmark `<footer class="bottom-0 bg-neutral-900">` anchoring `Andrii Mur` footer links (`About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`), copy *"a Quiet gaze from Within"*, and `#4f4f4f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -267,34 +267,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: 2-column persistent left sidebar (`364px`, <nav.inset-0>) + `1076px` main content stage at `1440px` (`max-width: 96rem`, `gap: normal 20px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with collapsed `<nav.inset-0>` drawer navigation and `64px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `.25rem`, `3px`, `var(--radius-lg)`, `var(--radius-md)`
+- **Corner Radii**: `0.25rem`, `3px`, `9999px`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
-- **H1 Display Rule**: CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 48px`, `line-height: 1.08`, `font-weight: 800`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 48px`, `font-weight: 800`, `letter-spacing: -1.2px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-andriimur-com` (`Andrii Mur`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Persistent Left Sidebar Navigation (<nav.inset-0> — `364×772px` at `x=-388`)**:
-   - DOM & Selectors: Fixed/sticky left rail `<nav class="inset-0 items-end">` (`364px` wide) paired with top bar `<header class="top-0 gap-x-5">` hosting `Andrii Mur` navigation (`About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`), DOM attributes (`data-theme="dark"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Persistent Left Sidebar Navigation (<nav.inset-0> — `364×772px` at `x=-388`)` (`www-andriimur-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.22,1)` transitions and links `About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`.
+   - DOM & Selectors: Fixed/sticky left rail `<nav class="inset-0 items-end">` (`364px` wide) paired with top bar `<header class="top-0 gap-x-5">` hosting `Andrii Mur` navigation (`About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`), DOM attributes (`data-theme="dark"`, `data-sanity="id=settings;type=sett..."`, `data-sanity="id=settings;type=sett..."`, `data-nimg="1"`), and rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Persistent Left Sidebar Navigation (<nav.inset-0> — 364×772px at x=-388)** (`www-andriimur-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.22,1)` transitions and links `About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`.
 2. **Hero Stage & Focal Lead (<section.dark> — `Andrii Mur`)**:
    - DOM & Selectors: Landmark `<section class="dark">` inside `1076px` main stage presenting display lead `Andrii Mur` and copy excerpt *"Black and White singles"* over `#262626` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#262626` background with `#ffffff` headline `Andrii Mur`.
 3. **Primary Showcase & Content Grid (<section.snap-showcase> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<section class="snap-showcase">` rendering section `Featured Work & Interactive Showcase` with copy *"Tripod left at Home"*, asset references (`m2ak1cq3.api.sanity.io`, `6ab71d031fe7ae3b-s.p.141jscyq52bj...`, `80bb744e92754df7-s.p.2eihtoujcocl...`, `83afe278b6a6bb3c-s.p.2bn3s6zvc0dy...`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.snap-showcase> — `Featured Work & Interactive Showca`)` applies 2-column persistent left sidebar (`364px`, <nav.inset-0>) + `1076px` main content stage at `1440px` (`max-width: 96rem`, `gap: normal 20px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<nav.inset-0>` drawer navigation and `64px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="snap-showcase">` rendering section `Featured Work & Interactive Showcase` with copy *"Tripod left at Home"*, asset references (`m2ak1cq3.api.sanity.io`, `6ab71d031fe7ae3b-s.p.141jscyq52bj...`, `80bb744e92754df7-s.p.2eihtoujcocl...`, `83afe278b6a6bb3c-s.p.2bn3s6zvc0dy...`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.snap-showcase> — Featured Work & Interactive Showca)** applies 2-column persistent left sidebar (`364px`, <nav.inset-0>) + `1076px` main content stage at `1440px` (`max-width: 96rem`, `gap: normal 20px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<nav.inset-0>` drawer navigation and `64px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.flex> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="flex">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Between duality of Space and Time"*) with `#000000` surface cards, `#829f62` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.flex> — `Technical Architecture & Narrative`)` uses `.25rem`, `3px`, `var(--radius-lg)`, `var(--radius-md)` radii, `#829f62` highlights, and assets (m2ak1cq3.api.sanity.io, 6ab71d031fe7ae3b-s.p.141jscyq52bj..., 80bb744e92754df7-s.p.2eihtoujcocl...).
+   - DOM & Selectors: Landmark `<section class="flex">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Between duality of Space and Time"*) with `#000000` surface cards, `#829f62` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.flex> — Technical Architecture & Narrative)** uses `0.25rem`, `3px`, `9999px`, `0.5rem` radii, `#829f62` highlights, and assets (m2ak1cq3.api.sanity.io, 6ab71d031fe7ae3b-s.p.141jscyq52bj..., 80bb744e92754df7-s.p.2eihtoujcocl...).
 5. **Colophon & Global Directory Footer (<footer.bottom-0> — `https://www.andriimur.com/`)**:
    - DOM & Selectors: Landmark `<footer class="bottom-0 bg-neutral-900">` anchoring `Andrii Mur` footer links (`About · Monochrome · Drops of Melancholy · XA-23.4° · After Dusk`), copy *"a Quiet gaze from Within"*, and `#4f4f4f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bottom-0> — `https://www.andriimur.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `64px` lateral canvas padding with `normal 20px` grid gap and attributes (data-theme="dark", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bottom-0> — https://www.andriimur.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `64px` lateral canvas padding with `normal 20px` grid gap and attributes (data-theme="dark", data-sanity="id=settings;type=sett...", data-sanity="id=settings;type=sett...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Black and White singles"*
@@ -305,23 +305,24 @@ Scaffold `www-andriimur-com` (`Andrii Mur`) with these exact structural regions,
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.22,1)`
 - **Extracted Stylesheet Rules (`www-andriimur-com`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-andriimur-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-andriimur-com` stylesheet.
-- **Selector `background-color\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-andriimur-com` stylesheet.
+- **Selector `.fade-in-up-link`**: `transition: transform 1.2s ease-out` extracted from `www-andriimur-com` stylesheet.
+- **Selector `.pswp__preloader .pswp__icn`**: `transition: opacity .2s linear` extracted from `www-andriimur-com` stylesheet.
+- **Selector `.sonner-loader`**: `transition: opacity .2s,transform .2s` extracted from `www-andriimur-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<section.snap-showcase>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.dark>` and `<section.snap-showcase>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8019px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Monochrome (0%) -> Drops of Melancholy (9%) -> After Dusk (28%) -> 35mm (46%) -> The Look From Silence (60%) -> We are Ukrainians (83%) -> Imaginary Friend (92%) -> Colour Street (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Projects`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/projects/monochrome` (detail, direct), `/about` (about, direct), `/projects/drops-of-melancholy` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-andriimur-com`)**: Orchestrate `<section.dark>` (`Andrii Mur`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-andriimur-com`)**: Implement `native` progression up to `8019px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-andriimur-com`)**: Monochrome (0%) -> Drops of Melancholy (9%) -> After Dusk (28%) -> 35mm (46%) -> The Look From Silence (60%) -> We are Ukrainians (83%) -> Imaginary Friend (92%) -> Colour Street (100%).
+- **Navigation Drawer / Menu State (`www-andriimur-com`)**: Replicate interactive menu toggle (`Projects`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`www-andriimur-com` · `primary_cta`)**: Animate `color, borderColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-andriimur-com`)**: Scaffold internal routes `/projects/monochrome` (detail, direct), `/about` (about, direct), `/projects/drops-of-melancholy` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-andriimur-com`.

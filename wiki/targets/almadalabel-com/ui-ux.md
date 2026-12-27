@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: almadalabel-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `almadalabel-com` (**ALMADA LABEL - A modern take on a seasonless wardrobe**)
 - **Production URL**: [https://almadalabel.com/](https://almadalabel.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4140px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0000ee` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0077b3` accent)
 - **Summary**: Seasonless modern wardrobe staples designed with Scandinavian minimalism, resonating beyond trends. Responsibly crafted from high-quality...
 - **Total Clean CSS Variables Extracted**: `107` (curated live-grounded set below)
 
@@ -24,9 +24,9 @@ http_status: 200
 - **Display Font Stack**: `Paragraph Primary Font`
 - **Body Font Stack**: `Paragraph Primary Font`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 14px`, `line-height: 18.2px`, `font-weight: 400`); rule `h1` (`font-size: 32px`, `line-height: normal`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 400`); rule `h1` (`font-size: 32px`, `line-height: normal`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 18px`, `line-height: 24px`, `font-weight: 400`); rule `h2` (`font-size: .875rem`, `line-height: 1.125rem`, `letter-spacing: 0`, `font-weight: 400`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--type_primary_paragraph_font: 'Paragraph Primary Font'`, `--weight_paragraph_font: 400`; rule `p` (`font-size: .75rem`, `line-height: 1.125rem`, `letter-spacing: 0`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20.8px`, `font-weight: 400`); CSS variables `--type_primary_paragraph_font: 'Paragraph Primary Font'`, `--weight_paragraph_font: 400`; rule `)body` (`font-size: .875rem`, `line-height: 1.3`, `letter-spacing: 0`, `font-weight: var(--type_pa...`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 18.2px`, `font-weight: 400`); CSS variables `--mobile-menu-label-gap: .375rem`
 
 ---
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3f2f2` | `var(--background_color_2)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0077b3` | `.country-selector a:hover { color: #0077b3 }` |
 | **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#a6a6a5` | `var(--button-border)` in `:root` |
 | **Variable Token (`--primary_text`)** | `#17140f` | `var(--primary_text)` in `:root` |
@@ -71,13 +71,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.Drawer__header> — `almadalabel-com`)**:
-   - Landmark `<header class="Drawer__header">` (`1440px`) hosting `ALMADA LABEL - A modern take on a se` navigation (`Journal · New Arrivals · Coming Soon · Gift Edit New · Occasion Edit New`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shop-id="25465225306"`, `data-venmo-supported="false"`, `data-environment="production"`), and stylesheet rule `.form-checkbox__label { display:flex;flex-direction:row;align-items:center;gap:.5rem;width:100%;... }`.
-2. **Hero Stage & Focal Lead (<article.favorites-drawer__item> — `ALMADA`)**:
-   - Landmark `<article class="favorites-drawer__item">` presenting display lead `ALMADA` and copy excerpt *"Free shipping to Germany on orders over 300€"* over `#ffffff` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<article.favorites-drawer__item:nth(2)> — `Silk, lustrous satin and delicate `)**:
-   - Landmark `<article class="favorites-drawer__item">` rendering section `Silk, lustrous satin and delicate sheer layers` with copy *"Shop occasion edit"*, asset references (`222020436221013`, `fbevents.js`, `script.js`, `weglot_script_tag.js`), and grid rule `.form-checkbox__label-text p { display:inline }`.
-4. **Interactive Detail & Feature Matrix (<article.favorites-drawer__item:nth(3)> — `Search`)**:
-   - Landmark `<article class="favorites-drawer__item">` framing `Search` and `Search Wishlist Cart 0` (*"Search Wishlist Cart 0"*) with `#f3f2f2` surface cards, `#0000ee` accents, and `.form-checkbox { width:100% }`.
-5. **Colophon & Global Directory Footer (<footer.footer> — `https://almadalabel.com/`)**:
-   - Landmark `<footer class="footer colorGroup--primary">` anchoring `ALMADA LABEL - A modern take on ` footer links (`Journal · New Arrivals · Coming Soon · Gift Edit New · Occasion Edit New`), copy *"Autumn / Winter 26"*, and `#a6a6a5` structural dividers.
+1. **Brand Header & Navigation Bar (<header.header-mobile-group> — `almadalabel-com`)**:
+   - Landmark `<header class="header-mobile-group">` (`1440px`) hosting `ALMADA LABEL - A modern take on a se` navigation (`Shop · Explore · Journal · Search · Wishlist`), DOM attributes (`data-action="toggle-drawer"`, `data-toggle-id="mobile-menu-drawer"`, `data-has-menu`, `data-menu-handle="shop"`), and stylesheet rule `.icon-text-block { display:flex;align-items:center }`.
+2. **Hero Stage & Focal Lead (<div.header-mobile-group> — `ALMADA`)**:
+   - Landmark `<div class="header-mobile-group not_desktop">` presenting display lead `ALMADA` and copy excerpt *"Free shipping to Germany on orders over 300€"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<div.not_desktop> — `Free shipping to Germany on orders`)**:
+   - Landmark `<div class="header-mobile-group not_desktop">` rendering section `Free shipping to Germany on orders over 300€` with copy *"Shop occasion edit"*, asset references (`cdn.shopify.com`, `Henry-Regular.woff2`, `untitled-sans-regular.woff2`, `component-drawer.css`), and grid rule `.adjustment { margin-top:var(--adjustment_m) }`.
+4. **Interactive Detail & Feature Matrix (<div.header-mobile-group:nth(2)> — `Shop occasion edit`)**:
+   - Landmark `<div class="header-mobile-group not_desktop">` framing `Shop occasion edit` and `Search Wishlist Cart 0` (*"Search Wishlist Cart 0"*) with `#f3f2f2` surface cards, `#0077b3` accents, and `.content-alignment--left { text-align:start;margin-right:auto }`.
+5. **Colophon & Global Directory Footer (<footer.Svg> — `https://almadalabel.com/`)**:
+   - Landmark `<footer class="Svg">` anchoring `ALMADA LABEL - A modern take on ` footer links (`Shop · Explore · Journal · Search · Wishlist`), copy *"Autumn / Winter 26"*, and `#a6a6a5` structural dividers.

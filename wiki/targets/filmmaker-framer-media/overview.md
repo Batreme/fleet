@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: filmmaker-framer-media"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://filmmaker.framer.media/"
 final_url: "https://filmmaker.framer.media/"
 status: analyzed

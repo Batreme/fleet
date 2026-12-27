@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-flatlineagency-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-flatlineagency-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#0000ee` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#ff2142` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-flatlineagency-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Shopify, Marketing & AI Agency Amsterdam · Flatline** (`https://www.flatlineagency.com/`). Flatline is a Shopify Platinum Partner in Amsterdam. We build, migrate and grow Shopify Plus stores and run marketing and AI for premium...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#ff2142` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Canela Web Thin` for display copy (`THE LUXURY STANDARD IN DIGITAL`) with `Canela Web Thin Placeholder`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2142` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Canela Web Thin` for display copy (`THE LUXURY STANDARD IN DIGITAL`) with `Suisse Intl Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6142px` / doc `7042px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1200px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `32px` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `20px`, `8px`, `15px`, `0px`.
+- **Border Radius Scale**: `20px`, `8px`, `15px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 16px`).
@@ -61,9 +61,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#f3f0e9` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#050505` | `var(--selection-background-color)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e7e4dd` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ff2142` | `var(--token-523425b1-9af9-406c-86b2-b80d42d167c2)` in `:root` |
+| **Secondary / Muted Copy** | `#050505` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dedbd6` | `var(--border-color)` in `:root` (`8883`) |
 | **Variable Token (`--token-715d5f28-67a4-4211-a580-93fd5f080aaa`)** | `#fdfaf5` | `var(--token-715d5f28-67a4-4211-a580-93fd5f080aaa)` in `:root` |
 | **Variable Token (`--token-a1931803-7cdb-4638-b54d-105fe7944f17`)** | `#ece9e0` | `var(--token-a1931803-7cdb-4638-b54d-105fe7944f17)` in `:root` |
@@ -71,7 +71,6 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 | **Variable Token (`--token-054adc8c-fb63-490f-a5ca-c48666fdfb8c`)** | `#060f23` | `var(--token-054adc8c-fb63-490f-a5ca-c48666fdfb8c)` in `:root` |
 | **Variable Token (`--token-758cee22-2452-4bed-9dbf-0b445d8c6457`)** | `#afdbf6` | `var(--token-758cee22-2452-4bed-9dbf-0b445d8c6457)` in `:root` |
 | **Variable Token (`--token-84e9d4de-a1f9-41a3-90c4-b17803185d3f`)** | `#4cc352` | `var(--token-84e9d4de-a1f9-41a3-90c4-b17803185d3f)` in `:root` |
-| **Variable Token (`--token-523425b1-9af9-406c-86b2-b80d42d167c2`)** | `#ff2142` | `var(--token-523425b1-9af9-406c-86b2-b80d42d167c2)` in `:root` |
 | **Variable Token (`--token-3f6d4d2a-4271-4963-bcc0-922062838b2e`)** | `#0003` | `var(--token-3f6d4d2a-4271-4963-bcc0-922062838b2e)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -100,7 +99,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 
 ### Font Family Stacks
 - **Display Typography**: `Canela Web Thin`.
-- **Primary Body Stack**: `Canela Web Thin Placeholder`.
+- **Primary Body Stack**: `Suisse Intl Regular`.
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
@@ -118,10 +117,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.framer-form-input-wrapper:after`**: `transition: var(--framer-input-focused-transition)` extracted from `www-flatlineagency-com` stylesheet.
-- **Selector `.framer-form-input-wrapper`**: `transition: var(--framer-input-focused-transition)` extracted from `www-flatlineagency-com` stylesheet.
 - **Selector `.framer-form-text-input-clear`**: `transition: color .15s` extracted from `www-flatlineagency-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.44,0,.56,1)`)**: Governs interactive state transitions across `<header.framer-ha9xM>` and `<section.framer-yjze81:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7042px`, deepest scrollY reached `6142px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Framer Motion`.
@@ -142,7 +140,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.framer-yjze81> (w=1440px)                     | │
 │ | H1: THE LUXURY STANDARD IN DIGITAL                                 | │
-│ | Substrate: #f3f0e9 | Ink: #000000 | Accent: #0000ee                | │
+│ | Substrate: #f3f0e9 | Ink: #000000 | Accent: #ff2142                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.framer-yjze81:nth) max-w: 1200px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -177,13 +175,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.framer-ha9xM> — `www-flatlineagency-com`)**:
-   - Landmark `<header class="framer-ha9xM framer-1sgxrsx">` (`1440x100px`) hosting `Shopify, Marketing & AI Agency Amste` navigation (`What we do · Work · About · Insights · Events`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-generated-hreflang`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
+   - Landmark `<header class="framer-ha9xM framer-1sgxrsx">` (`1440x100px`) hosting `Shopify, Marketing & AI Agency Amste` navigation (`What we do · Work · About · Insights · Events`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-20T12:08:15.438Z"`, `data-framer-page-optimized-at="2026-11-20T16:19:37.934Z"`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
 2. **Hero Stage & Focal Lead (<section.framer-yjze81> — `THE LUXURY STANDARD IN DIGITAL`)**:
    - Landmark `<section class="framer-yjze81">` presenting display lead `THE LUXURY STANDARD IN DIGITAL` and copy excerpt *"We build and run the digital side of premium consumer brands."* over `#f3f0e9` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.framer-yjze81:nth(2)> — `Elevating modern menswear through `)**:
-   - Landmark `<section class="framer-yjze81">` rendering section `Elevating modern menswear through a refined digit...` with copy *"350+ Shopify Plus migrations"*, asset references (`goPYDmczsQmWoGJRaZvSdomTZc.png`, `fonts.gstatic.com`, `script`, `gv5TmFnYtTK9GLZ9FjU09gs1guk.mp4`), and grid rule `.hidden-19c8o6d { display:none!important }`.
+   - Landmark `<section class="framer-yjze81">` rendering section `Elevating modern menswear through a refined digit...` with copy *"350+ Shopify Plus migrations"*, asset references (`goPYDmczsQmWoGJRaZvSdomTZc.png`, `fonts.gstatic.com`, `gv5TmFnYtTK9GLZ9FjU09gs1guk.mp4`, `TzQwu4LFvOPbPdTOTsf244SYrw.mp4`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 4. **Interactive Detail & Feature Matrix (<section.framer-yjze81:nth(3)> — `Powering a smoother digital journe`)**:
-   - Landmark `<section class="framer-yjze81">` framing `Powering a smoother digital journey for cycling e...` and `Crafting a premium digital home for contemporary...` (*"2x Agency of the Year"*) with `#050505` surface cards, `#0000ee` accents, and `.hidden-1us1r0u { display:none!important }`.
+   - Landmark `<section class="framer-yjze81">` framing `Powering a smoother digital journey for cycling e...` and `Crafting a premium digital home for contemporary...` (*"2x Agency of the Year"*) with `#e7e4dd` surface cards, `#ff2142` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.framer-uH155> — `https://www.flatlineagency.com/`)**:
    - Landmark `<footer class="framer-uH155 framer-gkoC1">` anchoring `Shopify, Marketing & AI Agency A` footer links (`What we do · Work · About · Insights · Events`), copy *"Omnichannel eCommerce, where every touchpoint is united"*, and `#dedbd6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -211,13 +209,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-flatlineagency-com` (**Shopify, Marketing & AI Agency Amsterdam · Flatline** — `https://www.flatlineagency.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#0000ee` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f3f0e9` canvas, `#000000` ink, `#ff2142` accent).
 - **Identity & Domain Context**: Flatline is a Shopify Platinum Partner in Amsterdam. We build, migrate and grow Shopify Plus stores and run marketing and AI for premium...
-- **Primary Substrate**: `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff2142`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `Canela Web Thin` for display copy (`THE LUXURY STANDARD IN DIGITAL`) with `Canela Web Thin Placeholder`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion Layout Physics.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3f0e9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff2142` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `Canela Web Thin` for display copy (`THE LUXURY STANDARD IN DIGITAL`) with `Suisse Intl Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 16px`, padding `32px`) with `cubic-bezier(.44,0,.56,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-flatlineagency-com` in your global stylesheet:
@@ -246,9 +244,9 @@ Declare and consume these exact custom properties extracted from `www-flatlineag
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f3f0e9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#050505` — grounded in `var(--selection-background-color)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#e7e4dd` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ff2142` — grounded in `var(--token-523425b1-9af9-406c-86b2-b80d42d167c2)` in `:root`
+- **Secondary / Muted Copy**: `#050505` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#dedbd6` — grounded in `var(--border-color)` in `:root` (`8883`)
 - **Variable Token (`--token-715d5f28-67a4-4211-a580-93fd5f080aaa`)**: `#fdfaf5` — grounded in `var(--token-715d5f28-67a4-4211-a580-93fd5f080aaa)` in `:root`
 - **Variable Token (`--token-a1931803-7cdb-4638-b54d-105fe7944f17`)**: `#ece9e0` — grounded in `var(--token-a1931803-7cdb-4638-b54d-105fe7944f17)` in `:root`
@@ -256,7 +254,6 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Variable Token (`--token-054adc8c-fb63-490f-a5ca-c48666fdfb8c`)**: `#060f23` — grounded in `var(--token-054adc8c-fb63-490f-a5ca-c48666fdfb8c)` in `:root`
 - **Variable Token (`--token-758cee22-2452-4bed-9dbf-0b445d8c6457`)**: `#afdbf6` — grounded in `var(--token-758cee22-2452-4bed-9dbf-0b445d8c6457)` in `:root`
 - **Variable Token (`--token-84e9d4de-a1f9-41a3-90c4-b17803185d3f`)**: `#4cc352` — grounded in `var(--token-84e9d4de-a1f9-41a3-90c4-b17803185d3f)` in `:root`
-- **Variable Token (`--token-523425b1-9af9-406c-86b2-b80d42d167c2`)**: `#ff2142` — grounded in `var(--token-523425b1-9af9-406c-86b2-b80d42d167c2)` in `:root`
 - **Variable Token (`--token-3f6d4d2a-4271-4963-bcc0-922062838b2e`)**: `#0003` — grounded in `var(--token-3f6d4d2a-4271-4963-bcc0-922062838b2e)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -267,11 +264,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `32px` horizontal padding
 - **Media Queries**: `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:1199px) and (min-width:810px)`
-- **Corner Radii**: `20px`, `8px`, `15px`, `0px`
+- **Corner Radii**: `20px`, `8px`, `15px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Canela Web Thin`
-- **Body Font Stack**: `Canela Web Thin Placeholder`
+- **Body Font Stack**: `Suisse Intl Regular`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 80px`, `line-height: 72px`, `font-weight: 100`); CSS variables `--text-truncation-display-inline-for-safari-16: inline`, `--text-truncation-display-none-for-safari-16: none`; rule `h1` (`font-size: 80px`, `line-height: 90%`, `letter-spacing: 0em`, `font-weight: 100`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 80px`, `line-height: 72px`, `font-weight: 100`); rule `h2` (`font-size: 40px`, `line-height: 1em`, `letter-spacing: 0px`, `font-weight: 100`)
@@ -281,20 +278,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-flatlineagency-com` (`Shopify, Marketing & AI Agency Amsterdam · Flatline`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.framer-ha9xM> — `www-flatlineagency-com`)**:
-   - DOM & Selectors: Landmark `<header class="framer-ha9xM framer-1sgxrsx">` (`1440x100px`) hosting `Shopify, Marketing & AI Agency Amste` navigation (`What we do · Work · About · Insights · Events`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-generated-hreflang`), and stylesheet rule `.hidden-72rtr7 { display:none!important }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.framer-ha9xM> — `www-flatlineagency-com`)` (`www-flatlineagency-com`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:1199px) and (min-width:810px)` with `cubic-bezier(.44,0,.56,1)` transitions and links `What we do · Work · About · Insights · Events`.
+   - DOM & Selectors: Landmark `<header class="framer-ha9xM framer-1sgxrsx">` (`1440x100px`) hosting `Shopify, Marketing & AI Agency Amste` navigation (`What we do · Work · About · Insights · Events`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"augiA20Il..."`, `data-framer-ssr-released-at="2026-11-20T12:08:15.438Z"`, `data-framer-page-optimized-at="2026-11-20T16:19:37.934Z"`), and stylesheet rule `body { --framer-will-change-filter-override:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.framer-ha9xM> — www-flatlineagency-com)** (`www-flatlineagency-com`) adapts across `@media (min-width: 1200px)`, `@media (min-width: 810px) and (max-width: 1199.98px)`, `@media (max-width: 809.98px)`, `@media (max-width:1199px) and (min-width:810px)` with `cubic-bezier(.44,0,.56,1)` transitions and links `What we do · Work · About · Insights · Events`.
 2. **Hero Stage & Focal Lead (<section.framer-yjze81> — `THE LUXURY STANDARD IN DIGITAL`)**:
    - DOM & Selectors: Landmark `<section class="framer-yjze81">` presenting display lead `THE LUXURY STANDARD IN DIGITAL` and copy excerpt *"We build and run the digital side of premium consumer brands."* over `#f3f0e9` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f3f0e9` background with `#000000` headline `THE LUXURY STANDARD IN DIGITAL`.
 3. **Primary Showcase & Content Grid (<section.framer-yjze81:nth(2)> — `Elevating modern menswear through `)**:
-   - DOM & Selectors: Landmark `<section class="framer-yjze81">` rendering section `Elevating modern menswear through a refined digit...` with copy *"350+ Shopify Plus migrations"*, asset references (`goPYDmczsQmWoGJRaZvSdomTZc.png`, `fonts.gstatic.com`, `script`, `gv5TmFnYtTK9GLZ9FjU09gs1guk.mp4`), and grid rule `.hidden-19c8o6d { display:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.framer-yjze81:nth(2)> — `Elevating modern menswear through `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="framer-yjze81">` rendering section `Elevating modern menswear through a refined digit...` with copy *"350+ Shopify Plus migrations"*, asset references (`goPYDmczsQmWoGJRaZvSdomTZc.png`, `fonts.gstatic.com`, `gv5TmFnYtTK9GLZ9FjU09gs1guk.mp4`, `TzQwu4LFvOPbPdTOTsf244SYrw.mp4`), and grid rule `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.framer-yjze81:nth(2)> — Elevating modern menswear through )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.framer-yjze81:nth(3)> — `Powering a smoother digital journe`)**:
-   - DOM & Selectors: Landmark `<section class="framer-yjze81">` framing `Powering a smoother digital journey for cycling e...` and `Crafting a premium digital home for contemporary...` (*"2x Agency of the Year"*) with `#050505` surface cards, `#0000ee` accents, and `.hidden-1us1r0u { display:none!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.framer-yjze81:nth(3)> — `Powering a smoother digital journe`)` uses `20px`, `8px`, `15px`, `0px` radii, `#0000ee` highlights, and assets (goPYDmczsQmWoGJRaZvSdomTZc.png, fonts.gstatic.com, script).
+   - DOM & Selectors: Landmark `<section class="framer-yjze81">` framing `Powering a smoother digital journey for cycling e...` and `Crafting a premium digital home for contemporary...` (*"2x Agency of the Year"*) with `#e7e4dd` surface cards, `#ff2142` accents, and `.framer-image.framer-text { max-width:100%;height:auto;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.framer-yjze81:nth(3)> — Powering a smoother digital journe)** uses `20px`, `8px`, `15px` radii, `#ff2142` highlights, and assets (goPYDmczsQmWoGJRaZvSdomTZc.png, fonts.gstatic.com, gv5TmFnYtTK9GLZ9FjU09gs1guk.mp4).
 5. **Colophon & Global Directory Footer (<footer.framer-uH155> — `https://www.flatlineagency.com/`)**:
    - DOM & Selectors: Landmark `<footer class="framer-uH155 framer-gkoC1">` anchoring `Shopify, Marketing & AI Agency A` footer links (`What we do · Work · About · Insights · Events`), copy *"Omnichannel eCommerce, where every touchpoint is united"*, and `#dedbd6` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.framer-uH155> — `https://www.flatlineagency.com/`)` aligns to `1200px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `16px` grid gap and attributes (data-redirect-timezone="1", data-framer-generated-canonical, data-framer-font-css).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.framer-uH155> — https://www.flatlineagency.com/)** aligns to `1200px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `16px` grid gap and attributes (data-redirect-timezone="1", data-framer-hydrate-v2="("routeId":"augiA20Il...", data-framer-ssr-released-at="2026-11-20T12:08:15.438Z").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We build and run the digital side of premium consumer brands."*
@@ -305,22 +302,22 @@ Scaffold `www-flatlineagency-com` (`Shopify, Marketing & AI Agency Amsterdam · 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.44,0,.56,1)`
 - **Extracted Stylesheet Rules (`www-flatlineagency-com`)**:
-- `.hidden-72rtr7 { display:none!important }`
-- `.hidden-19c8o6d { display:none!important }`
-- `.hidden-1us1r0u { display:none!important }`
-- `.hidden-ds8oqe { display:none!important }`
-- `.hidden-11hm25s { display:none!important }`
+- `body { --framer-will-change-filter-override:none }`
+- `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`
+- `.framer-image.framer-text { max-width:100%;height:auto;display:block }`
+- `ol.framer-text { --list-style-type:decimal }`
+- `li.framer-text { counter-increment:list-item;padding-inline-start:2ch;list-style:"" }`
 - **Per-Selector Transition Rules**:
 - **Selector `.framer-form-input-wrapper:after`**: `transition: var(--framer-input-focused-transition)` extracted from `www-flatlineagency-com` stylesheet.
-- **Selector `.framer-form-input-wrapper`**: `transition: var(--framer-input-focused-transition)` extracted from `www-flatlineagency-com` stylesheet.
 - **Selector `.framer-form-text-input-clear`**: `transition: color .15s` extracted from `www-flatlineagency-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.44,0,.56,1)`)**: Governs interactive state transitions across `<header.framer-ha9xM>` and `<section.framer-yjze81:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7042px` across 8 distinct viewport chapters using Framer Motion.
-- **Vertical Chapter Sequence**: THE LUXURY STANDARD IN DIGITAL (0%) -> THE LUXURY STANDARD IN DIGITAL (14%) -> Commerce (28%) -> Section @ 55% (55%) -> About us (69%) -> Ecommerce platforms compare... (83%) -> Let’s work together (97%) -> We’d love to hear about you... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `opacity` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/cases` (listing, SPA), `/services/ecommerce` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-flatlineagency-com`)**: Orchestrate `<section.framer-yjze81>` (`THE LUXURY STANDARD IN DIGITAL`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.44,0,.56,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-flatlineagency-com`)**: Implement `native` progression up to `7042px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-flatlineagency-com`)**: THE LUXURY STANDARD IN DIGITAL (0%) -> THE LUXURY STANDARD IN DIGITAL (14%) -> Commerce (28%) -> Section @ 55% (55%) -> About us (69%) -> Ecommerce platforms compare... (83%) -> Let’s work together (97%) -> We’d love to hear about you... (100%).
+- **Hover Micro-Interaction (`www-flatlineagency-com` · `primary_cta`)**: Animate `opacity` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-flatlineagency-com`)**: Scaffold internal routes `/cases` (listing, SPA), `/services/ecommerce` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-flatlineagency-com`.

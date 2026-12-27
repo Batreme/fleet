@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-pragenhatlen-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-pragenhatlen-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0000ff`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ecebea` / `#0c1114`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-pragenhatlen-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Prägen Hätlen · Swiss watchmaking for the crypto community.** (`https://www.pragenhatlen.com/`). Trust, precision, resilience and uncompromising attention to detail.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ecebea` / `#0c1114`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c1114` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0c1114` accents.
   - **Grounded Typographic Hierarchy**: Uses `Manrope` across display (`THE SCARCEST ASSET, ON YOUR WRIST`) and body copy, paired with `RedHatMono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px 168px`, padding `32px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px 168px`, padding `32px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `16667px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `32px` lateral canvas padding with `12px 168px` grid gap.
-- **Border Radius Scale**: `var(--border-radius)`, `100%`, `1rem`, `4px`.
+- **Border Radius Scale**: `100%`, `1rem`, `4px`, `10px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px 168px`).
@@ -60,12 +60,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ecebea` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0c1114` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.BaseButton-module__white__qygOa { background-color: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#0000ff` | `.App-module__link__jsQ7Z:hover { color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#ffffff` | live computed `p` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffffff` | `.BaseButton-module__transparent... { background-color: white }` (`#ffffff`) |
+| **Interactive Accent / Highlight** | `#0c1114` | live computed `button` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#0c1114` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ffffff` | `.StickyModal-module__header__LViCK { border-bottom: #ffffff }` |
-| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,8 +98,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 39.6px`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)body` (`font-size: 16rem`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 1em`).
 
 ---
 
@@ -111,10 +110,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.Header-module__top__mJsjm`**: `transition: .5s ease color` extracted from `www-pragenhatlen-com` stylesheet.
-- **Selector `.Header-module__top_open__BgPji`**: `transition: unset` extracted from `www-pragenhatlen-com` stylesheet.
-- **Selector `media (hover: hover)`**: `transition: .25s cubic-bezier(.215,.61,.355,1) opacity` extracted from `www-pragenhatlen-com` stylesheet.
+- **Selector `.BaseLink-module__number__RJB1e`**: `transition: opacity .3s ease-out` extracted from `www-pragenhatlen-com` stylesheet.
+- **Selector `.BaseLink-module__label__PZfTk`**: `transition: -webkit-transform .4s cubic-bezier(.215,.61,.355,1)` extracted from `www-pragenhatlen-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.Header-module__top__mJsjm>` and `<section.RotateScreen-module__root__m8vUV>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `16667px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -133,14 +132,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.HeroVideo-module__root__FiO (w=1440px)        | │
 │ | H1: THE SCARCEST ASSET, ON YOUR WRIST                              | │
-│ | Substrate: #ecebea | Ink: #0c1114 | Accent: #0000ff                | │
+│ | Substrate: #ecebea | Ink: #000000 | Accent: #0c1114                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.RotateScreen-modu) max-w: 1440px           | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | The scarcest asset, on your  |  | Precision in every layer     | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.RotateScreen-modu) — Plate Customization   | │
+│ | DETAIL MODULE (<section.RotateScreen-modu) — By scanning the watch | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.Footer-modul) | https://www.pragenhatlen.com/        │
 └────────────────────────────────────────────────────────────────────────┘
@@ -160,7 +159,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 │ | [ Item 1: The scarcest asset, on your wrist                      ] | │
 │ | [ Item 2: Precision in every layer                               ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.RotateScreen-mo) — 1-Col (Plate Customizatio) │
+│ | DETAIL STACK (<section.RotateScreen-mo) — 1-Col (By scanning the wa) │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.Footer-modul) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -170,11 +169,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 1. **Brand Header & Navigation Bar (<header.Header-module__top__mJsjm> — `www-pragenhatlen-com`)**:
    - Landmark `<header class="Header-module__top__mJsjm">` (`1440x76px`) hosting `Prägen Hätlen · Swiss watchmaking fo` navigation (`[02] A b o u t · [04] F A Q`), DOM attributes (`data-modal-id="cart"`, `data-lenis-prevent="true"`, `data-lenis-prevent="true"`, `data-lenis-prevent="true"`), and stylesheet rule `.App-module__root__JTuhI { background-color:var(--color-bg) }`.
 2. **Hero Stage & Focal Lead (<section.HeroVideo-module__root__FiOC1> — `THE SCARCEST ASSET, ON YOUR WRIST`)**:
-   - Landmark `<section class="HeroVideo-module__root__FiOC1">` presenting display lead `THE SCARCEST ASSET, ON YOUR WRIST` and copy excerpt *"Limited Edition. Swiss-made. Crypto Native"* over `#ecebea` canvas and `#0c1114` ink.
+   - Landmark `<section class="HeroVideo-module__root__FiOC1">` presenting display lead `THE SCARCEST ASSET, ON YOUR WRIST` and copy excerpt *"Limited Edition. Swiss-made. Crypto Native"* over `#ecebea` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.RotateScreen-module__root__m8vUV> — `The scarcest asset, on your wrist`)**:
    - Landmark `<section class="RotateScreen-module__root__m8vUV">` rendering section `The scarcest asset, on your wrist` with copy *"Prägen Hätlen introduces a new relationship between craftsmanship"*, asset references (`watch-background-drawing-D_cIL0zr...`, `cart-DdlU5Vpi.png`, `engrave_blue-Bx6rooYN.jpg`, `www.pragenhatlen.com`), and grid rule `.App-module__link__jsQ7Z { color:var(--color-black) }`.
 4. **Interactive Detail & Feature Matrix (<section.RotateScreen-module__hidden__pMK7C> — `Precision in every layer`)**:
-   - Landmark `<section class="RotateScreen-module__hidden__pMK7C">` framing `Precision in every layer` and `Plate Customization` (*"By scanning the watch crystal with a smartphone, collectors are c"*) with `#ffffff` surface cards, `#0000ff` accents, and `.App-module__link__jsQ7Z:hover { color:var(--color-blue-cher-ami) }`.
+   - Landmark `<section class="RotateScreen-module__hidden__pMK7C">` framing `Precision in every layer` and `By scanning the watch crystal with a smartphone,...` (*"By scanning the watch crystal with a smartphone, collectors are c"*) with `#ffffff` surface cards, `#0c1114` accents, and `.Loader-module__background__Nbt4d { position:absolute;top:50%;left:50%;-webkit-transform:translate(-50%,-50%... }`.
 5. **Colophon & Global Directory Footer (<footer.Footer-module__root__oib9b> — `https://www.pragenhatlen.com/`)**:
    - Landmark `<footer class="Footer-module__root__oib9b">` anchoring `Prägen Hätlen · Swiss watchmakin` footer links (`[02] A b o u t · [04] F A Q`), copy *"Through this interaction, they can access the associated Pro"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -197,13 +196,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-pragenhatlen-com` (**Prägen Hätlen · Swiss watchmaking for the crypto community.** — `https://www.pragenhatlen.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ecebea` / `#0000ff`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#ecebea` / `#0c1114`).
 - **Identity & Domain Context**: Trust, precision, resilience and uncompromising attention to detail.
-- **Primary Substrate**: `#ecebea` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0c1114`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ecebea` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0c1114`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0c1114` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecebea` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0c1114` accents.
   - **Grounded Typographic Hierarchy**: Uses `Manrope` across display (`THE SCARCEST ASSET, ON YOUR WRIST`) and body copy, paired with `RedHatMono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px 168px`, padding `32px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 12px 168px`, padding `32px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-pragenhatlen-com` in your global stylesheet:
@@ -231,12 +230,11 @@ Declare and consume these exact custom properties extracted from `www-pragenhatl
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ecebea` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0c1114` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.BaseButton-module__white__qygOa { background-color: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.App-module__link__jsQ7Z:hover { color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#ffffff` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `.BaseButton-module__transparent... { background-color: white }` (`#ffffff`)
+- **Interactive Accent / Highlight**: `#0c1114` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#0c1114` — grounded in live computed `footer` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#ffffff` — grounded in `.StickyModal-module__header__LViCK { border-bottom: #ffffff }`
-- **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -246,7 +244,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px 168px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `32px` horizontal padding
 - **Media Queries**: `@media (min-width: 768px) and (min-height: 500px) and (orientati...`, `@media (max-width: 768px)`, `@media (max-width: 768px) and (min-width: 768px) and (min-height...`, `@media (min-width: 768px)`
-- **Corner Radii**: `var(--border-radius)`, `100%`, `1rem`, `4px`
+- **Corner Radii**: `100%`, `1rem`, `4px`, `10px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Manrope`
@@ -254,26 +252,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `RedHatMono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 36px`, `line-height: 39.6px`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)body` (`font-size: 16rem`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 1em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-pragenhatlen-com` (`Prägen Hätlen · Swiss watchmaking for the crypto community.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.Header-module__top__mJsjm> — `www-pragenhatlen-com`)**:
    - DOM & Selectors: Landmark `<header class="Header-module__top__mJsjm">` (`1440x76px`) hosting `Prägen Hätlen · Swiss watchmaking fo` navigation (`[02] A b o u t · [04] F A Q`), DOM attributes (`data-modal-id="cart"`, `data-lenis-prevent="true"`, `data-lenis-prevent="true"`, `data-lenis-prevent="true"`), and stylesheet rule `.App-module__root__JTuhI { background-color:var(--color-bg) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.Header-module__top__mJsjm> — `www-pragenhatlen-com`)` (`www-pragenhatlen-com`) adapts across `@media (min-width: 768px) and (min-height: 500px) and (orientati...`, `@media (max-width: 768px)`, `@media (max-width: 768px) and (min-width: 768px) and (min-height...`, `@media (min-width: 768px)` with `cubic-bezier(.215,.61,.355,1)` transitions and links `[02] A b o u t · [04] F A Q`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.Header-module__top__mJsjm> — www-pragenhatlen-com)** (`www-pragenhatlen-com`) adapts across `@media (min-width: 768px) and (min-height: 500px) and (orientati...`, `@media (max-width: 768px)`, `@media (max-width: 768px) and (min-width: 768px) and (min-height...`, `@media (min-width: 768px)` with `cubic-bezier(.215,.61,.355,1)` transitions and links `[02] A b o u t · [04] F A Q`.
 2. **Hero Stage & Focal Lead (<section.HeroVideo-module__root__FiOC1> — `THE SCARCEST ASSET, ON YOUR WRIST`)**:
-   - DOM & Selectors: Landmark `<section class="HeroVideo-module__root__FiOC1">` presenting display lead `THE SCARCEST ASSET, ON YOUR WRIST` and copy excerpt *"Limited Edition. Swiss-made. Crypto Native"* over `#ecebea` canvas and `#0c1114` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ecebea` background with `#0c1114` headline `THE SCARCEST ASSET, ON YOUR WRIST`.
+   - DOM & Selectors: Landmark `<section class="HeroVideo-module__root__FiOC1">` presenting display lead `THE SCARCEST ASSET, ON YOUR WRIST` and copy excerpt *"Limited Edition. Swiss-made. Crypto Native"* over `#ecebea` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#ecebea` background with `#000000` headline `THE SCARCEST ASSET, ON YOUR WRIST`.
 3. **Primary Showcase & Content Grid (<section.RotateScreen-module__root__m8vUV> — `The scarcest asset, on your wrist`)**:
    - DOM & Selectors: Landmark `<section class="RotateScreen-module__root__m8vUV">` rendering section `The scarcest asset, on your wrist` with copy *"Prägen Hätlen introduces a new relationship between craftsmanship"*, asset references (`watch-background-drawing-D_cIL0zr...`, `cart-DdlU5Vpi.png`, `engrave_blue-Bx6rooYN.jpg`, `www.pragenhatlen.com`), and grid rule `.App-module__link__jsQ7Z { color:var(--color-black) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.RotateScreen-module__root__m8vUV> — `The scarcest asset, on your wrist`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px 168px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.RotateScreen-module__root__m8vUV> — The scarcest asset, on your wrist)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 12px 168px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.RotateScreen-module__hidden__pMK7C> — `Precision in every layer`)**:
-   - DOM & Selectors: Landmark `<section class="RotateScreen-module__hidden__pMK7C">` framing `Precision in every layer` and `Plate Customization` (*"By scanning the watch crystal with a smartphone, collectors are c"*) with `#ffffff` surface cards, `#0000ff` accents, and `.App-module__link__jsQ7Z:hover { color:var(--color-blue-cher-ami) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.RotateScreen-module__hidden__pMK7C> — `Precision in every layer`)` uses `var(--border-radius)`, `100%`, `1rem`, `4px` radii, `#0000ff` highlights, and assets (watch-background-drawing-D_cIL0zr..., cart-DdlU5Vpi.png, engrave_blue-Bx6rooYN.jpg).
+   - DOM & Selectors: Landmark `<section class="RotateScreen-module__hidden__pMK7C">` framing `Precision in every layer` and `By scanning the watch crystal with a smartphone,...` (*"By scanning the watch crystal with a smartphone, collectors are c"*) with `#ffffff` surface cards, `#0c1114` accents, and `.Loader-module__background__Nbt4d { position:absolute;top:50%;left:50%;-webkit-transform:translate(-50%,-50%... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.RotateScreen-module__hidden__pMK7C> — Precision in every layer)** uses `100%`, `1rem`, `4px`, `10px` radii, `#0c1114` highlights, and assets (watch-background-drawing-D_cIL0zr..., cart-DdlU5Vpi.png, engrave_blue-Bx6rooYN.jpg).
 5. **Colophon & Global Directory Footer (<footer.Footer-module__root__oib9b> — `https://www.pragenhatlen.com/`)**:
    - DOM & Selectors: Landmark `<footer class="Footer-module__root__oib9b">` anchoring `Prägen Hätlen · Swiss watchmakin` footer links (`[02] A b o u t · [04] F A Q`), copy *"Through this interaction, they can access the associated Pro"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.Footer-module__root__oib9b> — `https://www.pragenhatlen.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `32px` lateral canvas padding with `12px 168px` grid gap and attributes (data-modal-id="cart", data-lenis-prevent="true", data-lenis-prevent="true").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.Footer-module__root__oib9b> — https://www.pragenhatlen.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `32px` lateral canvas padding with `12px 168px` grid gap and attributes (data-modal-id="cart", data-lenis-prevent="true", data-lenis-prevent="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Limited Edition. Swiss-made. Crypto Native"*
@@ -286,18 +284,20 @@ Scaffold `www-pragenhatlen-com` (`Prägen Hätlen · Swiss watchmaking for the c
 - **Extracted Stylesheet Rules (`www-pragenhatlen-com`)**:
 - `.App-module__root__JTuhI { background-color:var(--color-bg) }`
 - `.App-module__link__jsQ7Z { color:var(--color-black) }`
-- `.App-module__link__jsQ7Z:hover { color:var(--color-blue-cher-ami) }`
 - `.Loader-module__background__Nbt4d { position:absolute;top:50%;left:50%;-webkit-transform:translate(-50%,-50%... }`
-- `.Loader-module__background__Nbt4d... { width:auto;height:72vh }`
+- `.Loader-module__wrapper__LSjfV { display:grid;grid-template-columns:1fr;width:var(--grid-column-4);z-index:1 }`
+- `.Loader-module__logo__35CEf svg { width:auto;height:100% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.Header-module__top__mJsjm`**: `transition: .5s ease color` extracted from `www-pragenhatlen-com` stylesheet.
-- **Selector `.Header-module__top_open__BgPji`**: `transition: unset` extracted from `www-pragenhatlen-com` stylesheet.
-- **Selector `media (hover: hover)`**: `transition: .25s cubic-bezier(.215,.61,.355,1) opacity` extracted from `www-pragenhatlen-com` stylesheet.
+- **Selector `.BaseLink-module__number__RJB1e`**: `transition: opacity .3s ease-out` extracted from `www-pragenhatlen-com` stylesheet.
+- **Selector `.BaseLink-module__label__PZfTk`**: `transition: -webkit-transform .4s cubic-bezier(.215,.61,.355,1)` extracted from `www-pragenhatlen-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.Header-module__top__mJsjm>` and `<section.RotateScreen-module__root__m8vUV>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `16667px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: THE SCARCEST ASSET, ON YOUR... (0%) -> Precision in every layer (5%) -> Section @ 22% (22%) -> By scanning the watch cryst... (32%) -> By scanning the watch cryst... (59%) -> By scanning the watch cryst... (70%) -> #place-your-interest (86%) -> #place-your-interest (91%).
+- **Dynamic Hero Entry Choreography (`www-pragenhatlen-com`)**: Orchestrate `<section.HeroVideo-module__root__FiOC1>` (`THE SCARCEST ASSET, ON YOUR WRIST`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-pragenhatlen-com`)**: Implement `native` progression up to `16667px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-pragenhatlen-com`)**: THE SCARCEST ASSET, ON YOUR... (0%) -> Precision in every layer (5%) -> Section @ 22% (22%) -> By scanning the watch cryst... (32%) -> By scanning the watch cryst... (59%) -> By scanning the watch cryst... (70%) -> #place-your-interest (86%) -> #place-your-interest (91%).
+- **Hover & State Micro-Physics (`www-pragenhatlen-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.HeroVideo-module__root__FiOC1>` and `<section.RotateScreen-module__root__m8vUV>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-pragenhatlen-com`.

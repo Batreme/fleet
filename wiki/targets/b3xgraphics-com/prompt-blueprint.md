@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: b3xgraphics-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "b3xgraphics-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#0073ff` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#04b5ff` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: b3xgraphics-com
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **B3X Graphics · Freelance Sports Art Director & Designer** (`https://b3xgraphics.com/`). B3X Graphics: freelance art direction and design specialising in sport. Branding, campaign design and socials content for some of the big...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#0073ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#04b5ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#02132c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0073ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#02132c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#04b5ff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Palma Heavy` for display copy (`B3X GRAPHICS STUDIO`) with `Aileron`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1377px` container bounds (`gap: 2px`, padding `18px`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1377px` container bounds (`gap: 2px`, padding `18px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
 ---
 
@@ -62,14 +62,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 | **Primary Canvas Substrate** | `#02132c` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#061a3a` | `var(--proj-bg-2)` in `:root` |
-| **Interactive Accent / Highlight** | `#0073ff` | `var(--e-global-color-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#767676` | `var(--wc-subtext)` in `:root` |
+| **Interactive Accent / Highlight** | `#04b5ff` | `.b3xr-navbtn:hover { background: #04b5ff }` |
+| **Secondary / Muted Copy** | `#eaf2ff` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#25344a` | `var(--line)` in `:root` (`rgba(255,255,255,.14)`) |
 | **Variable Token (`--cc-ink`)** | `#031b3d` | `var(--cc-ink)` in `:root` |
-| **Variable Token (`--cc-bone`)** | `#eaf2ff` | `var(--cc-bone)` in `:root` |
 | **Variable Token (`--cc-steel`)** | `#606060` | `var(--cc-steel)` in `:root` |
 | **Variable Token (`--cc-red`)** | `#0474ff` | `var(--cc-red)` in `:root` |
-| **Variable Token (`--cc-gold`)** | `#04b5ff` | `var(--cc-gold)` in `:root` |
 | **Variable Token (`--cc-ui-raised`)** | `#0a2347` | `var(--cc-ui-raised)` in `:root` |
 | **Variable Token (`--cc-ui-raised-2`)** | `#0d2b57` | `var(--cc-ui-raised-2)` in `:root` |
 
@@ -116,11 +114,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.45,0,.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.b3xh .b3xh-bar`**: `transition: left .45s cubic-bezier(.16,1,.3,1),right .45s cubic-bezier(.16...` extracted from `b3xgraphics-com` stylesheet.
 - **Selector `.b3xh .b3xh-burger`**: `transition: .4s` extracted from `b3xgraphics-com` stylesheet.
 - **Selector `.b3xh .b3xh-lines`**: `transition: all .4s ease` extracted from `b3xgraphics-com` stylesheet.
+- **Selector `.b3xh .b3xh-cta`**: `transition: .5s` extracted from `b3xgraphics-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.b3xh-bar>` and `<section.b3xt>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.b3xr-feat>` and `<section.b3xt>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5914px`, deepest scrollY reached `4250px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -137,11 +135,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — B3X Graphics · Freelance Sports Art Direct │
 │ ====================================================================== │
-│ [ <header.b3xh-bar> (1377x88px)       | Home · Projects · The Lab ·  ] │
+│ [ <header.b3xh-bar> (1377x88px)       | Contact                      ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.b3xr-feat> (w=1440px)                         | │
 │ | H1: B3X GRAPHICS STUDIO                                            | │
-│ | Substrate: #02132c | Ink: #ffffff | Accent: #0073ff                | │
+│ | Substrate: #02132c | Ink: #ffffff | Accent: #04b5ff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.b3xt>) max-w: 1377px                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,15 +174,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.b3xh-bar> — `b3xgraphics-com`)**:
-   - Landmark `<header class="b3xh-bar">` (`1377x88px`) hosting `B3X Graphics · Freelance Sports Art ` navigation (`Home · Projects · The Lab · About · Shop`), DOM attributes (`data-b3xh-page="home"`, `data-b3xh-bound="1"`, `data-elementor-type="wp-page"`, `data-elementor-id="1301"`), and stylesheet rule `after { box-sizing:border-box; }`.
+   - Landmark `<header class="b3xh-bar">` (`1377x88px`) hosting `B3X Graphics · Freelance Sports Art ` navigation (`Contact`), DOM attributes (`data-b3xh-page="home"`, `data-b3xh-bound="1"`, `data-elementor-type="wp-page"`, `data-elementor-id="1301"`), and stylesheet rule `.b3xh .b3xh-defs { position:absolute;width:0;height:0;overflow:hidden;pointer-events:none; }`.
 2. **Hero Stage & Focal Lead (<section.b3xr-feat> — `B3X GRAPHICS STUDIO`)**:
    - Landmark `<section class="b3xr-feat">` presenting display lead `B3X GRAPHICS STUDIO` and copy excerpt *"I WORK WITH SOME OF THE BIGGEST BRANDS IN SPORT"* over `#02132c` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.b3xt> — `B3X Graphics Studio`)**:
-   - Landmark `<section class="b3xt b3xt-armed">` rendering section `B3X Graphics Studio` with copy *"I work with some of the biggest brands in sport"*, asset references (`favicon.svg`, `chrome.css`, `fonts.css,qv==1791378108+styles.c...`, `home.css`), and grid rule `.b3xh .b3xh-defs { position:absolute;width:0;height:0;overflow:hidden;pointer-events:none; }`.
+   - Landmark `<section class="b3xt b3xt-armed">` rendering section `B3X Graphics Studio` with copy *"I work with some of the biggest brands in sport"*, asset references (`chrome.css`, `fonts.css,qv==1791378108+styles.c...`, `home.css`, `b-lettermark-white.svg (B3X Graphics)`), and grid rule `.b3xh.is-open .b3xh-lines::before { top:0;transform:rotate(45deg); }`.
 4. **Interactive Detail & Feature Matrix (<section.b3xt-armed> — `Freelance Art Director & Designer`)**:
-   - Landmark `<section class="b3xt b3xt-armed">` framing `Freelance Art Director & Designer` and `Featured projects` (*"2025/26 WSL Champions Social Media"*) with `#061a3a` surface cards, `#0073ff` accents, and `.b3xh .b3xh-burger:active { background:transparent;color:fff;border:0; }`.
+   - Landmark `<section class="b3xt b3xt-armed">` framing `Freelance Art Director & Designer` and `Featured projects` (*"2025/26 WSL Champions Social Media"*) with `#061a3a` surface cards, `#04b5ff` accents, and `.b3xh .b3xh-dotc { display:block;margin:0;padding:0;text-align:center; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://b3xgraphics.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `B3X Graphics · Freelance Sports ` footer links (`Home · Projects · The Lab · About · Shop`), copy *"Spurs 1901 Anniversary Social Media"*, and `#25344a` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `B3X Graphics · Freelance Sports ` footer links (`Contact`), copy *"Spurs 1901 Anniversary Social Media"*, and `#25344a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `B3X GRAPHICS STUDIO` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `17%`): Active landmark `FEATURED PROJECTS` · sticky/fixed elements: `2`
@@ -208,13 +206,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `b3xgraphics-com` (**B3X Graphics · Freelance Sports Art Director & Designer** — `https://b3xgraphics.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#0073ff` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#02132c` canvas, `#ffffff` ink, `#04b5ff` accent).
 - **Identity & Domain Context**: B3X Graphics: freelance art direction and design specialising in sport. Branding, campaign design and socials content for some of the big...
-- **Primary Substrate**: `#02132c` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0073ff`.
+- **Primary Substrate**: `#02132c` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#04b5ff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#02132c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0073ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#02132c` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#04b5ff` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Palma Heavy` for display copy (`B3X GRAPHICS STUDIO`) with `Aileron`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1377px` container bounds (`gap: 2px`, padding `18px`) with `cubic-bezier(.16,1,.3,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1377px` container bounds (`gap: 2px`, padding `18px`) with `cubic-bezier(.16,1,.3,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `b3xgraphics-com` in your global stylesheet:
@@ -244,14 +242,12 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#02132c` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#061a3a` — grounded in `var(--proj-bg-2)` in `:root`
-- **Interactive Accent / Highlight**: `#0073ff` — grounded in `var(--e-global-color-accent)` in `:root`
-- **Secondary / Muted Copy**: `#767676` — grounded in `var(--wc-subtext)` in `:root`
+- **Interactive Accent / Highlight**: `#04b5ff` — grounded in `.b3xr-navbtn:hover { background: #04b5ff }`
+- **Secondary / Muted Copy**: `#eaf2ff` — grounded in live computed `footer` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#25344a` — grounded in `var(--line)` in `:root` (`rgba(255,255,255,.14)`)
 - **Variable Token (`--cc-ink`)**: `#031b3d` — grounded in `var(--cc-ink)` in `:root`
-- **Variable Token (`--cc-bone`)**: `#eaf2ff` — grounded in `var(--cc-bone)` in `:root`
 - **Variable Token (`--cc-steel`)**: `#606060` — grounded in `var(--cc-steel)` in `:root`
 - **Variable Token (`--cc-red`)**: `#0474ff` — grounded in `var(--cc-red)` in `:root`
-- **Variable Token (`--cc-gold`)**: `#04b5ff` — grounded in `var(--cc-gold)` in `:root`
 - **Variable Token (`--cc-ui-raised`)**: `#0a2347` — grounded in `var(--cc-ui-raised)` in `:root`
 - **Variable Token (`--cc-ui-raised-2`)**: `#0d2b57` — grounded in `var(--cc-ui-raised-2)` in `:root`
 
@@ -277,20 +273,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `b3xgraphics-com` (`B3X Graphics · Freelance Sports Art Director & Designer`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.b3xh-bar> — `b3xgraphics-com`)**:
-   - DOM & Selectors: Landmark `<header class="b3xh-bar">` (`1377x88px`) hosting `B3X Graphics · Freelance Sports Art ` navigation (`Home · Projects · The Lab · About · Shop`), DOM attributes (`data-b3xh-page="home"`, `data-b3xh-bound="1"`, `data-elementor-type="wp-page"`, `data-elementor-id="1301"`), and stylesheet rule `after { box-sizing:border-box; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.b3xh-bar> — `b3xgraphics-com`)` (`b3xgraphics-com`) adapts across `@media (min-width:768px)`, `@media (max-width:1366px) and (min-width:768px)`, `@media (max-width:1024px) and (min-width:768px)`, `@media (max-width:1024px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.45,0,.25,1)` transitions and links `Home · Projects · The Lab · About · Shop`.
+   - DOM & Selectors: Landmark `<header class="b3xh-bar">` (`1377x88px`) hosting `B3X Graphics · Freelance Sports Art ` navigation (`Contact`), DOM attributes (`data-b3xh-page="home"`, `data-b3xh-bound="1"`, `data-elementor-type="wp-page"`, `data-elementor-id="1301"`), and stylesheet rule `.b3xh .b3xh-defs { position:absolute;width:0;height:0;overflow:hidden;pointer-events:none; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.b3xh-bar> — b3xgraphics-com)** (`b3xgraphics-com`) adapts across `@media (min-width:768px)`, `@media (max-width:1366px) and (min-width:768px)`, `@media (max-width:1024px) and (min-width:768px)`, `@media (max-width:1024px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.45,0,.25,1)` transitions and links `Contact`.
 2. **Hero Stage & Focal Lead (<section.b3xr-feat> — `B3X GRAPHICS STUDIO`)**:
    - DOM & Selectors: Landmark `<section class="b3xr-feat">` presenting display lead `B3X GRAPHICS STUDIO` and copy excerpt *"I WORK WITH SOME OF THE BIGGEST BRANDS IN SPORT"* over `#02132c` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#02132c` background with `#ffffff` headline `B3X GRAPHICS STUDIO`.
 3. **Primary Showcase & Content Grid (<section.b3xt> — `B3X Graphics Studio`)**:
-   - DOM & Selectors: Landmark `<section class="b3xt b3xt-armed">` rendering section `B3X Graphics Studio` with copy *"I work with some of the biggest brands in sport"*, asset references (`favicon.svg`, `chrome.css`, `fonts.css,qv==1791378108+styles.c...`, `home.css`), and grid rule `.b3xh .b3xh-defs { position:absolute;width:0;height:0;overflow:hidden;pointer-events:none; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.b3xt> — `B3X Graphics Studio`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1377px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="b3xt b3xt-armed">` rendering section `B3X Graphics Studio` with copy *"I work with some of the biggest brands in sport"*, asset references (`chrome.css`, `fonts.css,qv==1791378108+styles.c...`, `home.css`, `b-lettermark-white.svg (B3X Graphics)`), and grid rule `.b3xh.is-open .b3xh-lines::before { top:0;transform:rotate(45deg); }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.b3xt> — B3X Graphics Studio)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1377px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `18px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.b3xt-armed> — `Freelance Art Director & Designer`)**:
-   - DOM & Selectors: Landmark `<section class="b3xt b3xt-armed">` framing `Freelance Art Director & Designer` and `Featured projects` (*"2025/26 WSL Champions Social Media"*) with `#061a3a` surface cards, `#0073ff` accents, and `.b3xh .b3xh-burger:active { background:transparent;color:fff;border:0; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.b3xt-armed> — `Freelance Art Director & Designer`)` uses `26px`, `100px`, `22px`, `16px` radii, `#0073ff` highlights, and assets (favicon.svg, chrome.css, fonts.css,qv==1791378108+styles.c...).
+   - DOM & Selectors: Landmark `<section class="b3xt b3xt-armed">` framing `Freelance Art Director & Designer` and `Featured projects` (*"2025/26 WSL Champions Social Media"*) with `#061a3a` surface cards, `#04b5ff` accents, and `.b3xh .b3xh-dotc { display:block;margin:0;padding:0;text-align:center; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.b3xt-armed> — Freelance Art Director & Designer)** uses `26px`, `100px`, `22px`, `16px` radii, `#04b5ff` highlights, and assets (chrome.css, fonts.css,qv==1791378108+styles.c..., home.css).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://b3xgraphics.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `B3X Graphics · Freelance Sports ` footer links (`Home · Projects · The Lab · About · Shop`), copy *"Spurs 1901 Anniversary Social Media"*, and `#25344a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://b3xgraphics.com/`)` aligns to `1377px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `18px` lateral canvas padding with `2px` grid gap and attributes (data-b3xh-page="home", data-b3xh-bound="1", data-elementor-type="wp-page").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `B3X Graphics · Freelance Sports ` footer links (`Contact`), copy *"Spurs 1901 Anniversary Social Media"*, and `#25344a` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://b3xgraphics.com/)** aligns to `1377px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `18px` lateral canvas padding with `2px` grid gap and attributes (data-b3xh-page="home", data-b3xh-bound="1", data-elementor-type="wp-page").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"I WORK WITH SOME OF THE BIGGEST BRANDS IN SPORT"*
@@ -301,22 +297,24 @@ Scaffold `b3xgraphics-com` (`B3X Graphics · Freelance Sports Art Director & Des
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.45,0,.25,1)`
 - **Extracted Stylesheet Rules (`b3xgraphics-com`)**:
-- `after { box-sizing:border-box; }`
 - `.b3xh .b3xh-defs { position:absolute;width:0;height:0;overflow:hidden;pointer-events:none; }`
-- `.b3xh .b3xh-burger:active { background:transparent;color:fff;border:0; }`
 - `.b3xh.is-open .b3xh-lines::before { top:0;transform:rotate(45deg); }`
-- `.b3xh.is-open .b3xh-lines::after { top:0;transform:rotate(-45deg); }`
+- `.b3xh .b3xh-dotc { display:block;margin:0;padding:0;text-align:center; }`
+- `.b3xh .b3xh-dot::before { content:'\f111';position:absolute;left:50%;transform:translateX(-50%); }`
+- `.b3xh .b3xh-crtag { display:block;width:auto;height:22px;max-width:none;margin:0;padding:0;b... }`
 - **Per-Selector Transition Rules**:
-- **Selector `.b3xh .b3xh-bar`**: `transition: left .45s cubic-bezier(.16,1,.3,1),right .45s cubic-bezier(.16...` extracted from `b3xgraphics-com` stylesheet.
 - **Selector `.b3xh .b3xh-burger`**: `transition: .4s` extracted from `b3xgraphics-com` stylesheet.
 - **Selector `.b3xh .b3xh-lines`**: `transition: all .4s ease` extracted from `b3xgraphics-com` stylesheet.
+- **Selector `.b3xh .b3xh-cta`**: `transition: .5s` extracted from `b3xgraphics-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<header.b3xh-bar>` and `<section.b3xt>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.b3xr-feat>` and `<section.b3xt>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5914px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: B3X GRAPHICS STUDIO (0%) -> FEATURED PROJECTS (17%) -> AI Policy (34%) -> AI Policy (51%) -> AI Policy (68%) -> AI Policy (85%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/projects/` (listing, direct), `/work/wsl-champions/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`b3xgraphics-com`)**: Orchestrate `<section.b3xr-feat>` (`B3X GRAPHICS STUDIO`, `110.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`b3xgraphics-com`)**: Implement `native` progression up to `5914px` across `6` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`b3xgraphics-com`)**: B3X GRAPHICS STUDIO (0%) -> FEATURED PROJECTS (17%) -> AI Policy (34%) -> AI Policy (51%) -> AI Policy (68%) -> AI Policy (85%).
+- **Navigation Drawer / Menu State (`b3xgraphics-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`b3xgraphics-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.b3xr-feat>` and `<section.b3xt>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`b3xgraphics-com`)**: Scaffold internal routes `/projects/` (listing, direct), `/work/wsl-champions/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `b3xgraphics-com`.

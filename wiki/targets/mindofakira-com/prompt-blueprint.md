@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mindofakira-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "mindofakira-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2bd96b`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#5b6bff`)"
 ---
 
 # UI Design System & Master Generation Blueprint: mindofakira-com
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mind of Akira** (`http://mindofakira.com`). Mind of Akira: graphic designer working where streetwear, gaming culture and music meet. Branding, apparel, cover art, type and streaming...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2bd96b`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#5b6bff`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e7e1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#131216` primary typography and `#2bd96b` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e7e1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#5b6bff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Archivo` across display (`MIND OF AKIRA`) and body copy, paired with `JetBrains Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `16px`) with `cubic-bezier(.2,.7,.1,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -60,15 +60,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#e9e7e1` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#131216` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#3ddc84` | `.dot { background: #3ddc84 }` |
-| **Interactive Accent / Highlight** | `#2bd96b` | `.arc-hud #arcTarget { color: #2bd96b }` |
-| **Secondary / Muted Copy** | `#8f8b98` | `var(--muted)` in `:root` |
-| **Structural Hairline Border** | `#e9e8e1` | `var(--line)` in `:root` (`rgba(236, 235, 228, 0.14)`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2c14e` | `.poster-stamp { background: #f2c14e }` |
+| **Interactive Accent / Highlight** | `#5b6bff` | `var(--accent)` in `:root` |
+| **Secondary / Muted Copy** | `#6a6672` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#ffffff` | `.arc-chip:hover { border-color: #ffffff }` |
 | **Variable Token (`--bg`)** | `#0c0b0f` | `var(--bg)` in `:root` |
 | **Variable Token (`--bg-2`)** | `#15131a` | `var(--bg-2)` in `:root` |
 | **Variable Token (`--fg`)** | `#ecebe4` | `var(--fg)` in `:root` |
-| **Variable Token (`--accent`)** | `#5b6bff` | `var(--accent)` in `:root` |
+| **Variable Token (`--muted`)** | `#8f8b98` | `var(--muted)` in `:root` |
 | **Variable Token (`--accent-ink`)** | `#f4f3ff` | `var(--accent-ink)` in `:root` |
 | **Variable Token (`--vinyl`)** | `#050407` | `var(--vinyl)` in `:root` |
 
@@ -138,7 +138,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: MIND OF AKIRA                                                  | │
-│ | Substrate: #e9e7e1 | Ink: #131216 | Accent: #2bd96b                | │
+│ | Substrate: #e9e7e1 | Ink: #000000 | Accent: #5b6bff                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.intro>) max-w: 1440px                      | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,15 +173,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top> — `mindofakira-com`)**:
-   - Landmark `<header class="top">` (`1440x68px`) hosting `Mind of Akira` navigation (`Work · About · Services · Contact`), DOM attributes (`data-cursor="Play"`, `data-cursor="Enter"`, `data-cursor="Go"`, `data-cursor="Go"`), and stylesheet rule `after { box-sizing: border-box; }`.
+   - Landmark `<header class="top">` (`1440x68px`) hosting `Mind of Akira` navigation (`Work · About · Services · Contact`), DOM attributes (`data-cursor="Play"`, `data-cursor="Enter"`, `data-cursor="Go"`, `data-cursor="Go"`), and stylesheet rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `MIND OF AKIRA`)**:
-   - Landmark `<section class="hero">` presenting display lead `MIND OF AKIRA` and copy excerpt *"MOA-001 SIDE A / SIDE B ℗ 2026"* over `#e9e7e1` canvas and `#131216` ink.
+   - Landmark `<section class="hero">` presenting display lead `MIND OF AKIRA` and copy excerpt *"MOA-001 SIDE A / SIDE B ℗ 2026"* over `#e9e7e1` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.intro> — `Visuals for streetwear, gaming and`)**:
-   - Landmark `<section class="intro wrap">` rendering section `Visuals for streetwear, gaming and music that fee...` with copy *"Available for projects"*, asset references (`favicon.svg`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
+   - Landmark `<section class="intro wrap">` rendering section `Visuals for streetwear, gaming and music that fee...` with copy *"Available for projects"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `style.css`), and grid rule `button { font: inherit; color: inherit; }`.
 4. **Interactive Detail & Feature Matrix (<article.tape-note> — `Photoshop and Illustrator, cracked`)**:
-   - Landmark `<article class="tape-note">` framing `Photoshop and Illustrator, cracked open.` and `Mind of Akira starts.` (*"Groove pitch ≈ 0.1 mm"*) with `#3ddc84` surface cards, `#2bd96b` accents, and `canvas { max-width: 100%; display: block; }`.
+   - Landmark `<article class="tape-note">` framing `Photoshop and Illustrator, cracked open.` and `Mind of Akira starts.` (*"Every groove is a waveform. Every Akira project starts the same w"*) with `#f2c14e` surface cards, `#5b6bff` accents, and `.wrap { padding-left: var(--gut); padding-right: var(--gut-r); }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `http://mindofakira.com`)**:
-   - Landmark `<footer class="foot wrap">` anchoring `Mind of Akira` footer links (`Work · About · Services · Contact`), copy *"Every groove is a waveform. Every Akira project starts the s"*, and `#e9e8e1` structural dividers.
+   - Landmark `<footer class="foot wrap">` anchoring `Mind of Akira` footer links (`Work · About · Services · Contact`), copy *"Flip it. Side B is etched."*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `MIND OF AKIRA` · sticky/fixed elements: `3`
 
@@ -195,11 +195,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `mindofakira-com` (**Mind of Akira** — `http://mindofakira.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#2bd96b`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e9e7e1` / `#5b6bff`).
 - **Identity & Domain Context**: Mind of Akira: graphic designer working where streetwear, gaming culture and music meet. Branding, apparel, cover art, type and streaming...
-- **Primary Substrate**: `#e9e7e1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#131216`, **Accent / Highlight**: `#2bd96b`.
+- **Primary Substrate**: `#e9e7e1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#5b6bff`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e7e1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#131216` primary typography and `#2bd96b` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e7e1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#5b6bff` accents.
   - **Grounded Typographic Hierarchy**: Uses `Archivo` across display (`MIND OF AKIRA`) and body copy, paired with `JetBrains Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `16px`) with `cubic-bezier(.2,.7,.1,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -229,15 +229,15 @@ Declare and consume these exact custom properties extracted from `mindofakira-co
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e9e7e1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#131216` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#3ddc84` — grounded in `.dot { background: #3ddc84 }`
-- **Interactive Accent / Highlight**: `#2bd96b` — grounded in `.arc-hud #arcTarget { color: #2bd96b }`
-- **Secondary / Muted Copy**: `#8f8b98` — grounded in `var(--muted)` in `:root`
-- **Structural Hairline Border**: `#e9e8e1` — grounded in `var(--line)` in `:root` (`rgba(236, 235, 228, 0.14)`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2c14e` — grounded in `.poster-stamp { background: #f2c14e }`
+- **Interactive Accent / Highlight**: `#5b6bff` — grounded in `var(--accent)` in `:root`
+- **Secondary / Muted Copy**: `#6a6672` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#ffffff` — grounded in `.arc-chip:hover { border-color: #ffffff }`
 - **Variable Token (`--bg`)**: `#0c0b0f` — grounded in `var(--bg)` in `:root`
 - **Variable Token (`--bg-2`)**: `#15131a` — grounded in `var(--bg-2)` in `:root`
 - **Variable Token (`--fg`)**: `#ecebe4` — grounded in `var(--fg)` in `:root`
-- **Variable Token (`--accent`)**: `#5b6bff` — grounded in `var(--accent)` in `:root`
+- **Variable Token (`--muted`)**: `#8f8b98` — grounded in `var(--muted)` in `:root`
 - **Variable Token (`--accent-ink`)**: `#f4f3ff` — grounded in `var(--accent-ink)` in `:root`
 - **Variable Token (`--vinyl`)**: `#050407` — grounded in `var(--vinyl)` in `:root`
 
@@ -263,35 +263,35 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `mindofakira-com` (`Mind of Akira`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top> — `mindofakira-com`)**:
-   - DOM & Selectors: Landmark `<header class="top">` (`1440x68px`) hosting `Mind of Akira` navigation (`Work · About · Services · Contact`), DOM attributes (`data-cursor="Play"`, `data-cursor="Enter"`, `data-cursor="Go"`, `data-cursor="Go"`), and stylesheet rule `after { box-sizing: border-box; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top> — `mindofakira-com`)` (`mindofakira-com`) adapts across `@media (max-width: 760px)`, `@media (max-width: 480px)`, `@media (max-width: 800px)`, `@media (max-width: 560px)` with `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,1.6,.5,1)` transitions and links `Work · About · Services · Contact`.
+   - DOM & Selectors: Landmark `<header class="top">` (`1440x68px`) hosting `Mind of Akira` navigation (`Work · About · Services · Contact`), DOM attributes (`data-cursor="Play"`, `data-cursor="Enter"`, `data-cursor="Go"`, `data-cursor="Go"`), and stylesheet rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top> — mindofakira-com)** (`mindofakira-com`) adapts across `@media (max-width: 760px)`, `@media (max-width: 480px)`, `@media (max-width: 800px)`, `@media (max-width: 560px)` with `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,1.6,.5,1)` transitions and links `Work · About · Services · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero> — `MIND OF AKIRA`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `MIND OF AKIRA` and copy excerpt *"MOA-001 SIDE A / SIDE B ℗ 2026"* over `#e9e7e1` canvas and `#131216` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#e9e7e1` background with `#131216` headline `MIND OF AKIRA`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `MIND OF AKIRA` and copy excerpt *"MOA-001 SIDE A / SIDE B ℗ 2026"* over `#e9e7e1` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#e9e7e1` background with `#000000` headline `MIND OF AKIRA`.
 3. **Primary Showcase & Content Grid (<section.intro> — `Visuals for streetwear, gaming and`)**:
-   - DOM & Selectors: Landmark `<section class="intro wrap">` rendering section `Visuals for streetwear, gaming and music that fee...` with copy *"Available for projects"*, asset references (`favicon.svg`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.intro> — `Visuals for streetwear, gaming and`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="intro wrap">` rendering section `Visuals for streetwear, gaming and music that fee...` with copy *"Available for projects"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `style.css`), and grid rule `button { font: inherit; color: inherit; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.intro> — Visuals for streetwear, gaming and)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.tape-note> — `Photoshop and Illustrator, cracked`)**:
-   - DOM & Selectors: Landmark `<article class="tape-note">` framing `Photoshop and Illustrator, cracked open.` and `Mind of Akira starts.` (*"Groove pitch ≈ 0.1 mm"*) with `#3ddc84` surface cards, `#2bd96b` accents, and `canvas { max-width: 100%; display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.tape-note> — `Photoshop and Illustrator, cracked`)` uses `99px`, `50%`, `3px`, `10px` radii, `#2bd96b` highlights, and assets (favicon.svg, fonts.googleapis.com, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<article class="tape-note">` framing `Photoshop and Illustrator, cracked open.` and `Mind of Akira starts.` (*"Every groove is a waveform. Every Akira project starts the same w"*) with `#f2c14e` surface cards, `#5b6bff` accents, and `.wrap { padding-left: var(--gut); padding-right: var(--gut-r); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.tape-note> — Photoshop and Illustrator, cracked)** uses `99px`, `50%`, `3px`, `10px` radii, `#5b6bff` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.foot> — `http://mindofakira.com`)**:
-   - DOM & Selectors: Landmark `<footer class="foot wrap">` anchoring `Mind of Akira` footer links (`Work · About · Services · Contact`), copy *"Every groove is a waveform. Every Akira project starts the s"*, and `#e9e8e1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `http://mindofakira.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `16px` lateral canvas padding with `22px` grid gap and attributes (data-cursor="Play", data-cursor="Enter", data-cursor="Go").
+   - DOM & Selectors: Landmark `<footer class="foot wrap">` anchoring `Mind of Akira` footer links (`Work · About · Services · Contact`), copy *"Flip it. Side B is etched."*, and `#ffffff` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — http://mindofakira.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `16px` lateral canvas padding with `22px` grid gap and attributes (data-cursor="Play", data-cursor="Enter", data-cursor="Go").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"MOA-001 SIDE A / SIDE B ℗ 2026"*
 - Copy Excerpt 2: *"Available for projects"*
-- Copy Excerpt 3: *"Groove pitch ≈ 0.1 mm"*
-- Copy Excerpt 4: *"Every groove is a waveform. Every Akira project starts the same way: needle down,..."*
+- Copy Excerpt 3: *"Every groove is a waveform. Every Akira project starts the same way: needle down,..."*
+- Copy Excerpt 4: *"Flip it. Side B is etched."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.1,1)`, `cubic-bezier(.7,0,.2,1)`, `cubic-bezier(.3,1.6,.5,1)`
 - **Extracted Stylesheet Rules (`mindofakira-com`)**:
-- `after { box-sizing: border-box; }`
 - `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`
-- `canvas { max-width: 100%; display: block; }`
 - `button { font: inherit; color: inherit; }`
-- `selection { background: var(--accent); color: var(--accent-ink); }`
+- `.wrap { padding-left: var(--gut); padding-right: var(--gut-r); }`
+- `.skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: va... }`
+- `.hp { position: absolute; left: -9999px; }`
 - **Per-Selector Transition Rules**:
 - **Selector `body`**: `transition: background-color .5s var(--ease), color .5s var(--ease)` extracted from `mindofakira-com` stylesheet.
 - **Selector `.gate`**: `transition: clip-path 1.1s cubic-bezier(.2,.7,.1,1)` extracted from `mindofakira-com` stylesheet.
@@ -299,8 +299,10 @@ Scaffold `mindofakira-com` (`Mind of Akira`) with these exact structural regions
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.1,1)`)**: Governs interactive state transitions across `<header.top>` and `<section.intro>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `24318px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: MIND OF AKIRA (0%).
+- **Dynamic Hero Entry Choreography (`mindofakira-com`)**: Orchestrate `<section.hero>` (`MIND OF AKIRA`, `128.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`mindofakira-com`)**: Implement `wheel` progression up to `24318px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`mindofakira-com`)**: MIND OF AKIRA (0%).
+- **Hover & State Micro-Physics (`mindofakira-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.intro>` with `cubic-bezier(.2,.7,.1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `mindofakira-com`.

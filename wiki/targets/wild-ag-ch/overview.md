@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: wild-ag-ch"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://wild-ag.ch/"
 final_url: "https://wild-ag.ch/"
 status: analyzed

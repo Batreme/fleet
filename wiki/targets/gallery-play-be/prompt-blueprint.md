@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: gallery-play-be"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "gallery-play-be"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#1e1e1e` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Home - Gallery Play** (`https://gallery-play.be/`). We craft bold campaigns, authentic stories and premium collaborations that move sport and culture forward.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#1e1e1e` / `#ff3700`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#1e1e1e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff3700` accents.
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#1e1e1e` / `#
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#840739` | `.jet-tabs__edit-cover:hover { background-color: #840739 }` |
 | **Interactive Accent / Highlight** | `#ff3700` | `var(--gradient-5)` in `:root` |
-| **Secondary / Muted Copy** | `#cc3366` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#a1a2a4` | `.jet-popup-mailchimp select { color: #a1a2a4 }` |
 | **Structural Hairline Border** | `#f2f2f2` | `var(--cmplz_banner_border_color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -96,10 +96,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#1e1e1e` / `#
 - **Technical / Metadata Stack**: `Inconsolata`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 57.6px`, `font-weight: 700`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: var( --e-global-typography-pr...`, `line-height: var( --e-global-typog...`, `font-weight: var( --e-glob...`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 128px`, `line-height: 115.2px`, `font-weight: 700`); rule `h2` (`font-size: 32px`, `line-height: 0.9em`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`); CSS variables `--cmplz_category_body_font_size: 12px`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 57.6px`, `font-weight: 700`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 128px`, `line-height: 115.2px`, `font-weight: 700`); rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`); CSS variables `--cmplz_category_body_font_size: 12px`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,10 +113,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#1e1e1e` / `#
 - **Selector `.jet-tabs__edit-cover`**: `transition: opacity .3s ease` extracted from `gallery-play-be` stylesheet.
 - **Selector `.jet-toggle__content`**: `transition: height .5s ease` extracted from `gallery-play-be` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.44,0.96,0.5,0.98)`)**: Governs interactive state transitions across `<header.elementor>` and `<main.post-15>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10973px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`, `Lenis`.
 
 ---
 
@@ -166,13 +166,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#1e1e1e` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.elementor> — `gallery-play-be`)**:
-   - Landmark `<header class="elementor elementor-100">` (`1440x0px`) hosting `Home - Gallery Play` navigation (`Projects · Services · Athletes · Team · Contact`), DOM attributes (`data-mp="true"`, `data-cfasync="false"`, `data-mp="true"`, `data-cfasync="false"`), and stylesheet rule `lementor-column .elementor-spacer... { height:var(--spacer-size) }`.
+   - Landmark `<header class="elementor elementor-100">` (`1440x0px`) hosting `Home - Gallery Play` navigation (`Projects · Services · Athletes · Team · Contact`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="100"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `.elementor-column .elementor-spac... { height:var(--spacer-size) }`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `CULTURE-SHIFTING CREATIVITY FOR TH`)**:
    - Landmark `<main class="site-main post-15">` presenting display lead `CULTURE-SHIFTING CREATIVITY FOR THE WORLD OF SPORTS` and copy excerpt *"We craft bold campaigns, authentic stories and premium collaborat"* over `#1e1e1e` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<main.post-15> — `Culture-shifting creativity for th`)**:
-   - Landmark `<main class="site-main post-15">` rendering section `Culture-shifting creativity for the world of sports` with copy *"Start the conversation"*, asset references (`player.js`, `recaptcha__en.js`, `embed`, `cookieblocker.min.css`), and grid rule `.e-con { --container-widget-width:100% }`.
+   - Landmark `<main class="site-main post-15">` rendering section `Culture-shifting creativity for the world of sports` with copy *"Start the conversation"*, asset references (`embed`, `cookieblocker.min.css`, `reset.css`, `theme.css`), and grid rule `.jet-tabs__control-wrapper { display:-webkit-box;display:-ms-flexbox;display:flex;background-color:ff... }`.
 4. **Interactive Detail & Feature Matrix (<main.page> — `Rooted in top-level football, flue`)**:
-   - Landmark `<main class="site-main post-15">` framing `Rooted in top-level football, fluent in branding,...` and `Work that speaks louder than words.` (*"From shirt launches and transfer announcements to player branding"*) with `#840739` surface cards, `#ff3700` accents, and `dget-spacer>.elementor-widget-con... { height:100%;width:100% }`.
+   - Landmark `<main class="site-main post-15">` framing `Rooted in top-level football, fluent in branding,...` and `Work that speaks louder than words.` (*"From shirt launches and transfer announcements to player branding"*) with `#840739` surface cards, `#ff3700` accents, and `.jet-tabs__control:focus-visible { outline:auto }`.
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://gallery-play.be/`)**:
    - Landmark `<footer class="elementor elementor-102">` anchoring `Home - Gallery Play` footer links (`Projects · Services · Athletes · Team · Contact`), copy *"We tailor every collaboration to the client. Brands, athlete"*, and `#f2f2f2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -225,7 +225,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#840739` — grounded in `.jet-tabs__edit-cover:hover { background-color: #840739 }`
 - **Interactive Accent / Highlight**: `#ff3700` — grounded in `var(--gradient-5)` in `:root`
-- **Secondary / Muted Copy**: `#cc3366` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#a1a2a4` — grounded in `.jet-popup-mailchimp select { color: #a1a2a4 }`
 - **Structural Hairline Border**: `#f2f2f2` — grounded in `var(--cmplz_banner_border_color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -242,28 +242,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `PP Telegraf`
 - **Body Font Stack**: `PP Telegraf`
 - **Monospace / Technical Font Stack**: `Inconsolata`
-- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 57.6px`, `font-weight: 700`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: var( --e-global-typography-pr...`, `line-height: var( --e-global-typog...`, `font-weight: var( --e-glob...`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 128px`, `line-height: 115.2px`, `font-weight: 700`); rule `h2` (`font-size: 32px`, `line-height: 0.9em`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`); CSS variables `--cmplz_category_body_font_size: 12px`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 57.6px`, `font-weight: 700`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 128px`, `line-height: 115.2px`, `font-weight: 700`); rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`); CSS variables `--cmplz_category_body_font_size: 12px`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 20px`, `font-weight: 300`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `gallery-play-be` (`Home - Gallery Play`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `gallery-play-be`)**:
-   - DOM & Selectors: Landmark `<header class="elementor elementor-100">` (`1440x0px`) hosting `Home - Gallery Play` navigation (`Projects · Services · Athletes · Team · Contact`), DOM attributes (`data-mp="true"`, `data-cfasync="false"`, `data-mp="true"`, `data-cfasync="false"`), and stylesheet rule `lementor-column .elementor-spacer... { height:var(--spacer-size) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `gallery-play-be`)` (`gallery-play-be`) adapts across `@media (max-width: 1440px)`, `@media screen and (min-width: 1px)and (max-width: 767px)`, `@media screen and (min-width: 768px)and (max-width: 1024px)`, `@media (min-width: 1025px)` with `cubic-bezier(0.44,0.96,0.5,0.98)`, `cubic-bezier(0.26,0.69,0.37,0.96)`, `cubic-bezier(0.83,0.08,0.16,0.97)` transitions and links `Projects · Services · Athletes · Team · Contact`.
+   - DOM & Selectors: Landmark `<header class="elementor elementor-100">` (`1440x0px`) hosting `Home - Gallery Play` navigation (`Projects · Services · Athletes · Team · Contact`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="100"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `.elementor-column .elementor-spac... { height:var(--spacer-size) }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — gallery-play-be)** (`gallery-play-be`) adapts across `@media (max-width: 1440px)`, `@media screen and (min-width: 1px)and (max-width: 767px)`, `@media screen and (min-width: 768px)and (max-width: 1024px)`, `@media (min-width: 1025px)` with `cubic-bezier(0.44,0.96,0.5,0.98)`, `cubic-bezier(0.26,0.69,0.37,0.96)`, `cubic-bezier(0.83,0.08,0.16,0.97)` transitions and links `Projects · Services · Athletes · Team · Contact`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `CULTURE-SHIFTING CREATIVITY FOR TH`)**:
    - DOM & Selectors: Landmark `<main class="site-main post-15">` presenting display lead `CULTURE-SHIFTING CREATIVITY FOR THE WORLD OF SPORTS` and copy excerpt *"We craft bold campaigns, authentic stories and premium collaborat"* over `#1e1e1e` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#1e1e1e` background with `#ffffff` headline `CULTURE-SHIFTING CREATIVITY FOR THE WORLD OF SPORTS`.
 3. **Primary Showcase & Content Grid (<main.post-15> — `Culture-shifting creativity for th`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-15">` rendering section `Culture-shifting creativity for the world of sports` with copy *"Start the conversation"*, asset references (`player.js`, `recaptcha__en.js`, `embed`, `cookieblocker.min.css`), and grid rule `.e-con { --container-widget-width:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.post-15> — `Culture-shifting creativity for th`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1800px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="site-main post-15">` rendering section `Culture-shifting creativity for the world of sports` with copy *"Start the conversation"*, asset references (`embed`, `cookieblocker.min.css`, `reset.css`, `theme.css`), and grid rule `.jet-tabs__control-wrapper { display:-webkit-box;display:-ms-flexbox;display:flex;background-color:ff... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.post-15> — Culture-shifting creativity for th)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1800px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.page> — `Rooted in top-level football, flue`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-15">` framing `Rooted in top-level football, fluent in branding,...` and `Work that speaks louder than words.` (*"From shirt launches and transfer announcements to player branding"*) with `#840739` surface cards, `#ff3700` accents, and `dget-spacer>.elementor-widget-con... { height:100%;width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.page> — `Rooted in top-level football, flue`)` uses `4px`, `3px`, `5px`, `50%` radii, `#ff3700` highlights, and assets (player.js, recaptcha__en.js, embed).
+   - DOM & Selectors: Landmark `<main class="site-main post-15">` framing `Rooted in top-level football, fluent in branding,...` and `Work that speaks louder than words.` (*"From shirt launches and transfer announcements to player branding"*) with `#840739` surface cards, `#ff3700` accents, and `.jet-tabs__control:focus-visible { outline:auto }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.page> — Rooted in top-level football, flue)** uses `4px`, `3px`, `5px`, `50%` radii, `#ff3700` highlights, and assets (embed, cookieblocker.min.css, reset.css).
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://gallery-play.be/`)**:
    - DOM & Selectors: Landmark `<footer class="elementor elementor-102">` anchoring `Home - Gallery Play` footer links (`Projects · Services · Athletes · Team · Contact`), copy *"We tailor every collaboration to the client. Brands, athlete"*, and `#f2f2f2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.elementor> — `https://gallery-play.be/`)` aligns to `1800px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `8px` grid gap and attributes (data-mp="true", data-cfasync="false", data-mp="true").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.elementor> — https://gallery-play.be/)** aligns to `1800px` (non-`@media` desktop container stylesheet rule) with `10px` lateral canvas padding with `8px` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="100").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We craft bold campaigns, authentic stories and premium collaborations that move sp..."*
@@ -274,20 +274,22 @@ Scaffold `gallery-play-be` (`Home - Gallery Play`) with these exact structural r
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.44,0.96,0.5,0.98)`, `cubic-bezier(0.26,0.69,0.37,0.96)`, `cubic-bezier(0.83,0.08,0.16,0.97)`
 - **Extracted Stylesheet Rules (`gallery-play-be`)**:
-- `lementor-column .elementor-spacer... { height:var(--spacer-size) }`
-- `.e-con { --container-widget-width:100% }`
-- `dget-spacer>.elementor-widget-con... { height:100%;width:100% }`
-- `ntor-widget-container>.elementor-... { height:100% }`
-- `lementor-spacer>.elementor-spacer... { height:var(--container-widget-height,var(--spacer-size)) }`
+- `.elementor-column .elementor-spac... { height:var(--spacer-size) }`
+- `.jet-tabs__control-wrapper { display:-webkit-box;display:-ms-flexbox;display:flex;background-color:ff... }`
+- `.jet-tabs__control:focus-visible { outline:auto }`
+- `.jet-tabs__label-icon { margin-right:5px;line-height:1 }`
+- `.jet-tabs__label-image { width:25px }`
 - **Per-Selector Transition Rules**:
 - **Selector `.jet-tabs__content-wrapper`**: `transition: height .25s cubic-bezier(0.44,0.96,0.5,0.98)` extracted from `gallery-play-be` stylesheet.
 - **Selector `.jet-tabs__edit-cover`**: `transition: opacity .3s ease` extracted from `gallery-play-be` stylesheet.
 - **Selector `.jet-toggle__content`**: `transition: height .5s ease` extracted from `gallery-play-be` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.44,0.96,0.5,0.98)`)**: Governs interactive state transitions across `<header.elementor>` and `<main.post-15>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10973px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: CULTURE-SHIFTING CREATIVITY... (0%).
+- **Dynamic Hero Entry Choreography (`gallery-play-be`)**: Orchestrate `<main.site-main>` (`CULTURE-SHIFTING CREATIVITY FOR T...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.44,0.96,0.5,0.98)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`gallery-play-be`)**: Implement `native` progression up to `10973px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`gallery-play-be`)**: CULTURE-SHIFTING CREATIVITY... (0%).
+- **Hover & State Micro-Physics (`gallery-play-be`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.site-main>` and `<main.post-15>` with `cubic-bezier(0.44,0.96,0.5,0.98)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `gallery-play-be`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: becore-se"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "becore-se"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#007bff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fc3d54` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: becore-se
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Becore** (`https://becore.se/`). Experience the latest in activewear from our new Becore collection
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#007bff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fc3d54` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007bff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fc3d54` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Inter` for display copy (`Welcome to Becore`) with `Cabin` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `78rem` container bounds (`gap: .75rem`, padding `.875rem`) with `cubic-bezier(.19,1,.22,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `78rem` container bounds (`gap: .75rem`, padding `.875rem`) with `cubic-bezier(.19,1,.22,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5589px` / doc `6489px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `78rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.875rem` lateral canvas padding with `.75rem` grid gap.
-- **Border Radius Scale**: `var(--button-border-radius)`, `100%`, `20px`, `var(--rounded-full)`.
+- **Border Radius Scale**: `100%`, `20px`, `9999px`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 78rem`, `gap: .75rem`).
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#56b6c2` | `.spinner>div { background-color: #56b6c2 }` |
-| **Interactive Accent / Highlight** | `#007bff` | `.btn-primary { background-color: #007bff }` |
+| **Elevated Surface / Card Substrate** | `#f8f9fa` | `.badge-light { background-color: #f8f9fa }` |
+| **Interactive Accent / Highlight** | `#fc3d54` | `.launcher-badge { background: #fc3d54 }` |
 | **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#007bff` | `.btn-primary { border-color: #007bff }` |
+| **Structural Hairline Border** | `#d3d3d3` | `div.healcode .ui-widget-header... { border: #d3d3d3 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -98,7 +98,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 28.8925px`, `line-height: 37.5602px`, `font-weight: 400`, `letter-spacing: 0.288925px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 28.8925px`, `line-height: 37.5602px`, `font-weight: 400`, `letter-spacing: 0.288925px`); rule `h2` (`font-size: 120%`, `font-weight: bold`).
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.14px`); CSS variables `--text-base: 0.875rem`, `--drawer-body-padding-block: min(2rem, var(--container-gutter))`, `--drawer-body-padding-inline: min(2rem, var(--container-gutter))`; rule `p` (`line-height: 1.3`).
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.14px`); CSS variables `--text-base: 0.875rem`, `--drawer-body-padding-block: min(2rem, var(--container-gutter))`, `--drawer-body-padding-inline: min(2rem, var(--container-gutter))`; rule `)body` (`letter-spacing: var(--text-letter-spa...`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.14px`); CSS variables `--subheading-letter-spacing: -0.01em`, `--heading-letter-spacing: 0.01em`, `--text-letter-spacing: -0.01em`.
 
 ---
@@ -110,10 +110,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.accordion`**: `transition: color .2s` extracted from `becore-se` stylesheet.
-- **Selector `.accordion__summary`**: `transition: color .2s` extracted from `becore-se` stylesheet.
-- **Selector `ordion__summary .icon-accordion-s...`**: `transition: transform .3s ease-in-out` extracted from `becore-se` stylesheet.
+- **Selector `.big-link>*`**: `transition: opacity .2s ease-in-out,transform .2s ease-in-out` extracted from `becore-se` stylesheet.
+- **Selector `.big-link--colors`**: `transition: background .2s ease-in-out,color .2s ease-in-out` extracted from `becore-se` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.hydrated>` and `<section.shopify-section--vg-media-tabs>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.shopify-section--vg-media-tabs>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6489px`, deepest scrollY reached `5589px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -131,11 +131,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Becore                                     │
 │ ====================================================================== │
-│ [ <header.hydrated> (1440x48px)       | Overview · Index · Archive · ] │
+│ [ <header.hydrated> (1440x48px)       | Book Class · Studio · Join · ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-section> (w=1440px)                   | │
 │ | H1: Welcome to Becore                                              | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #007bff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #fc3d54                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.shopify-section--) max-w: 78rem            | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.hydrated> — `becore-se`)**:
-   - Landmark `<header class="hydrated">` (`1440x48px`) hosting `Becore` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-locksmith`, `data-styles`, `data-shop-id="85529952592"`), and stylesheet rule `after { box-sizing:border-box;border-style:solid;border-width:0;border-color:rgb... }`.
+   - Landmark `<header class="hydrated">` (`1440x48px`) hosting `Becore` navigation (`Book Class · Studio · Join · Membership & credits · Gift card`), DOM attributes (`data-open-on-hover`, `data-version="0.2"`, `data-site-id="28366"`, `data-mb-site-id="215313"`), and stylesheet rule `hr.horizontal-separator { border-width:0 0 0 1px;width:1px;height:100% }`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Welcome to Becore`)**:
    - Landmark `<section class="shopify-section shopify-section--slideshow">` presenting display lead `Welcome to Becore` and copy excerpt *"Becore is a Swedish boutique fitness and wellness brand, bringing"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.shopify-section--vg-media-tabs> — `Move with us`)**:
-   - Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` rendering section `Move with us` with copy *"Five studios across Stockholm, open seven days a week from early "*, asset references (`255516463088201`, `fbevents.js`, `jquery-3.6.4.min-dad6fdf250e31dfa...`, `jquery-migrate-3.4.1.min-6a381abc...`), and grid rule `hr.horizontal-separator { border-width:0 0 0 1px;width:1px;height:100% }`.
+   - Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` rendering section `Move with us` with copy *"Five studios across Stockholm, open seven days a week from early "*, asset references (`jquery-ui.widget-4c33033ce9288251...`, `modal-3b3a2c344d12be3bef876e9394a...`, `Becore_symbol_black_mini_52a57060...`, `inter_n4.b2a3f24c19b4de56e8871f60...`), and grid rule `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Digital studio`)**:
-   - Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` framing `Digital studio` and `Frequently asked questions` (*"Becore Signature class"*) with `#56b6c2` surface cards, `#007bff` accents, and `strong { font-weight:bolder }`.
-5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__wrapper> — `https://becore.se/`)**:
-   - Landmark `<footer class="shopify-pc__banner__wrapper">` anchoring `Becore` footer links (`Overview · Index · Archive · About · Contact`), copy *"A 50-minute, full-body strength workout on the Becore Reform"*, and `#007bff` structural dividers.
+   - Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` framing `Digital studio` and `Frequently asked questions` (*"Becore Signature class"*) with `#f8f9fa` surface cards, `#fc3d54` accents, and `select { white-space:nowrap;text-overflow:ellipsis }`.
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__body> — `https://becore.se/`)**:
+   - Landmark `<footer class="shopify-pc__banner__body">` anchoring `Becore` footer links (`Book Class · Studio · Join · Membership & credits · Gift card`), copy *"A 50-minute, full-body strength workout on the Becore Reform"*, and `#d3d3d3` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Becore` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `15%`): Active landmark `Becore` · sticky/fixed elements: `2`
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `becore-se` (**Becore** — `https://becore.se/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#007bff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#fc3d54` accent).
 - **Identity & Domain Context**: Experience the latest in activewear from our new Becore collection
-- **Primary Substrate**: `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#007bff`.
+- **Primary Substrate**: `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#fc3d54`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#007bff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fc3d54` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Inter` for display copy (`Welcome to Becore`) with `Cabin` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `78rem` container bounds (`gap: .75rem`, padding `.875rem`) with `cubic-bezier(.19,1,.22,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `78rem` container bounds (`gap: .75rem`, padding `.875rem`) with `cubic-bezier(.19,1,.22,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `becore-se` in your global stylesheet:
@@ -239,10 +239,10 @@ Declare and consume these exact custom properties extracted from `becore-se` in 
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#56b6c2` — grounded in `.spinner>div { background-color: #56b6c2 }`
-- **Interactive Accent / Highlight**: `#007bff` — grounded in `.btn-primary { background-color: #007bff }`
+- **Elevated Surface / Card Substrate**: `#f8f9fa` — grounded in `.badge-light { background-color: #f8f9fa }`
+- **Interactive Accent / Highlight**: `#fc3d54` — grounded in `.launcher-badge { background: #fc3d54 }`
 - **Secondary / Muted Copy**: `#808080` — grounded in live computed `hr` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#007bff` — grounded in `.btn-primary { border-color: #007bff }`
+- **Structural Hairline Border**: `#d3d3d3` — grounded in `div.healcode .ui-widget-header... { border: #d3d3d3 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -252,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 78rem`, `gap: .75rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.875rem` horizontal padding
 - **Media Queries**: `@media screen and (min-width:700px)`, `@media screen and (pointer:fine)`, `@media screen and (min-width:1000px)`, `@media screen and (min-width:1150px)`
-- **Corner Radii**: `var(--button-border-radius)`, `100%`, `20px`, `var(--rounded-full)`
+- **Corner Radii**: `100%`, `20px`, `9999px`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter`
@@ -260,26 +260,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 28.8925px`, `line-height: 37.5602px`, `font-weight: 400`, `letter-spacing: 0.288925px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 28.8925px`, `line-height: 37.5602px`, `font-weight: 400`, `letter-spacing: 0.288925px`); rule `h2` (`font-size: 120%`, `font-weight: bold`)
-- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.14px`); CSS variables `--text-base: 0.875rem`, `--drawer-body-padding-block: min(2rem, var(--container-gutter))`, `--drawer-body-padding-inline: min(2rem, var(--container-gutter))`; rule `p` (`line-height: 1.3`)
+- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.14px`); CSS variables `--text-base: 0.875rem`, `--drawer-body-padding-block: min(2rem, var(--container-gutter))`, `--drawer-body-padding-inline: min(2rem, var(--container-gutter))`; rule `)body` (`letter-spacing: var(--text-letter-spa...`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 19.6px`, `font-weight: 400`, `letter-spacing: -0.14px`); CSS variables `--subheading-letter-spacing: -0.01em`, `--heading-letter-spacing: 0.01em`, `--text-letter-spacing: -0.01em`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `becore-se` (`Becore`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.hydrated> — `becore-se`)**:
-   - DOM & Selectors: Landmark `<header class="hydrated">` (`1440x48px`) hosting `Becore` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-locksmith`, `data-styles`, `data-shop-id="85529952592"`), and stylesheet rule `after { box-sizing:border-box;border-style:solid;border-width:0;border-color:rgb... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.hydrated> — `becore-se`)` (`becore-se`) adapts across `@media screen and (min-width:700px)`, `@media screen and (pointer:fine)`, `@media screen and (min-width:1000px)`, `@media screen and (min-width:1150px)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="hydrated">` (`1440x48px`) hosting `Becore` navigation (`Book Class · Studio · Join · Membership & credits · Gift card`), DOM attributes (`data-open-on-hover`, `data-version="0.2"`, `data-site-id="28366"`, `data-mb-site-id="215313"`), and stylesheet rule `hr.horizontal-separator { border-width:0 0 0 1px;width:1px;height:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.hydrated> — becore-se)** (`becore-se`) adapts across `@media screen and (min-width:700px)`, `@media screen and (pointer:fine)`, `@media screen and (min-width:1000px)`, `@media screen and (min-width:1150px)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Book Class · Studio · Join · Membership & credits · Gift card`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Welcome to Becore`)**:
    - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--slideshow">` presenting display lead `Welcome to Becore` and copy excerpt *"Becore is a Swedish boutique fitness and wellness brand, bringing"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Welcome to Becore`.
 3. **Primary Showcase & Content Grid (<section.shopify-section--vg-media-tabs> — `Move with us`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` rendering section `Move with us` with copy *"Five studios across Stockholm, open seven days a week from early "*, asset references (`255516463088201`, `fbevents.js`, `jquery-3.6.4.min-dad6fdf250e31dfa...`, `jquery-migrate-3.4.1.min-6a381abc...`), and grid rule `hr.horizontal-separator { border-width:0 0 0 1px;width:1px;height:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.shopify-section--vg-media-tabs> — `Move with us`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 78rem`, `gap: .75rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.875rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` rendering section `Move with us` with copy *"Five studios across Stockholm, open seven days a week from early "*, asset references (`jquery-ui.widget-4c33033ce9288251...`, `modal-3b3a2c344d12be3bef876e9394a...`, `Becore_symbol_black_mini_52a57060...`, `inter_n4.b2a3f24c19b4de56e8871f60...`), and grid rule `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.shopify-section--vg-media-tabs> — Move with us)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 78rem`, `gap: .75rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.875rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Digital studio`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` framing `Digital studio` and `Frequently asked questions` (*"Becore Signature class"*) with `#56b6c2` surface cards, `#007bff` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — `Digital studio`)` uses `var(--button-border-radius)`, `100%`, `20px`, `var(--rounded-full)` radii, `#007bff` highlights, and assets (255516463088201, fbevents.js, jquery-3.6.4.min-dad6fdf250e31dfa...).
-5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__wrapper> — `https://becore.se/`)**:
-   - DOM & Selectors: Landmark `<footer class="shopify-pc__banner__wrapper">` anchoring `Becore` footer links (`Overview · Index · Archive · About · Contact`), copy *"A 50-minute, full-body strength workout on the Becore Reform"*, and `#007bff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.shopify-pc__banner__wrapper> — `https://becore.se/`)` aligns to `78rem` (non-`@media` desktop container stylesheet rule) with `.875rem` lateral canvas padding with `.75rem` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-locksmith, data-styles).
+   - DOM & Selectors: Landmark `<section class="shopify-section shopify-section--vg-media-tabs">` framing `Digital studio` and `Frequently asked questions` (*"Becore Signature class"*) with `#f8f9fa` surface cards, `#fc3d54` accents, and `select { white-space:nowrap;text-overflow:ellipsis }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.shopify-section:nth(2)> — Digital studio)** uses `100%`, `20px`, `9999px`, `0.5rem` radii, `#fc3d54` highlights, and assets (jquery-ui.widget-4c33033ce9288251..., modal-3b3a2c344d12be3bef876e9394a..., Becore_symbol_black_mini_52a57060...).
+5. **Colophon & Global Directory Footer (<footer.shopify-pc__banner__body> — `https://becore.se/`)**:
+   - DOM & Selectors: Landmark `<footer class="shopify-pc__banner__body">` anchoring `Becore` footer links (`Book Class · Studio · Join · Membership & credits · Gift card`), copy *"A 50-minute, full-body strength workout on the Becore Reform"*, and `#d3d3d3` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.shopify-pc__banner__body> — https://becore.se/)** aligns to `78rem` (non-`@media` desktop container stylesheet rule) with `.875rem` lateral canvas padding with `.75rem` grid gap and attributes (data-open-on-hover, data-version="0.2", data-site-id="28366").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Becore is a Swedish boutique fitness and wellness brand, bringing together strengt..."*
@@ -290,22 +290,24 @@ Scaffold `becore-se` (`Becore`) with these exact structural regions, extracted c
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.4,0,.22,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`becore-se`)**:
-- `after { box-sizing:border-box;border-style:solid;border-width:0;border-color:rgb... }`
 - `hr.horizontal-separator { border-width:0 0 0 1px;width:1px;height:100% }`
-- `strong { font-weight:bolder }`
-- `pre { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation... }`
 - `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `select { white-space:nowrap;text-overflow:ellipsis }`
+- `summary { list-style-type:none }`
+- `fieldset { margin:0;padding:0 }`
 - **Per-Selector Transition Rules**:
 - **Selector `.accordion`**: `transition: color .2s` extracted from `becore-se` stylesheet.
-- **Selector `.accordion__summary`**: `transition: color .2s` extracted from `becore-se` stylesheet.
-- **Selector `ordion__summary .icon-accordion-s...`**: `transition: transform .3s ease-in-out` extracted from `becore-se` stylesheet.
+- **Selector `.big-link>*`**: `transition: opacity .2s ease-in-out,transform .2s ease-in-out` extracted from `becore-se` stylesheet.
+- **Selector `.big-link--colors`**: `transition: background .2s ease-in-out,color .2s ease-in-out` extracted from `becore-se` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.hydrated>` and `<section.shopify-section--vg-media-tabs>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.shopify-section--vg-media-tabs>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6489px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Becore (0%) -> Becore (15%) -> Digital studio (30%) -> Becore (46%) -> Lifestyle (61%) -> Becore (76%) -> Becore (91%) -> Becore (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Favourites`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/pages/book-a-class` (detail, MPA), `/pages/our-locations` (detail, direct), `/pages/digital-studio` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`becore-se`)**: Orchestrate `<section.shopify-section>` (`Welcome to Becore`, `28.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`becore-se`)**: Implement `native` progression up to `6489px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`becore-se`)**: Becore (0%) -> Becore (15%) -> Digital studio (30%) -> Becore (46%) -> Lifestyle (61%) -> Becore (76%) -> Becore (91%) -> Becore (100%).
+- **Navigation Drawer / Menu State (`becore-se`)**: Replicate interactive menu toggle (`Favourites`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`becore-se`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.shopify-section--vg-media-tabs>` with `cubic-bezier(.19,1,.22,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`becore-se`)**: Scaffold internal routes `/pages/book-a-class` (detail, MPA), `/pages/our-locations` (detail, direct), `/pages/digital-studio` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `becore-se`.

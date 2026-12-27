@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-arsenals-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-arsenals-com"
 status: analyzed
 capture: live
@@ -31,7 +31,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#061a2b` / `#
 
 - **Brand Essence & Persona**: **Arsenals · Liberty is built** (`http://www.arsenals.com`). Liberty is built. Arsenals builds a new maritime arsenal: autonomous, attritable, massed. The Harpoon is our first asset.
 - **Final Redirected URL**: [https://arsenals.com/](https://arsenals.com/)
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#061a2b` / `#f0ebde`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#061a2b` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#f0ebde` accents.
@@ -62,10 +62,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#061a2b` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#061a2b` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#222222` | `#hud canvas { background: #222222 }` |
+| **Elevated Surface / Card Substrate** | `#1a2c3c` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#f0ebde` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#f0ebde` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#273844` | `#footer-cta .cta-box { border: #273844 }` |
+| **Structural Hairline Border** | `#273844` | `#menu.menu-m .menu-box { border: #273844 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -113,7 +113,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#061a2b` / `#
 - **Selector `.hv`**: `transition: transform var(--hv-time) var(--hv-ease)` extracted from `www-arsenals-com` stylesheet.
 - **Selector `.hv-g`**: `transition: transform var(--hv-time) var(--hv-ease)` extracted from `www-arsenals-com` stylesheet.
 - **Selector `.hv-line`**: `transition: transform .45s var(--hv-ease)` extracted from `www-arsenals-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<nav.el>` and `<section.copy>`.
+- **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<nav.el>` and `<main.frame>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9225px`, deepest scrollY reached `0px` across `1` desktop keyframes).
@@ -130,18 +130,18 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#061a2b` / `#
 │ ====================================================================== │
 │ [ <nav.el> (1920x1080px)              | Careers Careers · LinkedIn L ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.el> (w=1920px)                                | │
+│ | HERO STAGE: <main.glints> (w=1920px)                               | │
 │ | H1: Arsenals                                                       | │
 │ | Substrate: #061a2b | Ink: #ffffff | Accent: #f0ebde                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.copy>) max-w: 1440px                       | │
+│ | SHOWCASE GRID (<main.frame>) max-w: 1440px                         | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Liberty is built             |  | A modular fleet that adapts  | | │
+│ | | Liberty is not granted. Not  |  | Contact Us Contact Us        | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.el:nth(2)>) — Liberty is not grante        | │
+│ | DETAIL MODULE (<main.el>) — Contact Us for more i                  | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.el>         ) | http://www.arsenals.com              │
+│ [ FOOTER (<footer.has-glint>  ) | http://www.arsenals.com              │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -152,30 +152,30 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#061a2b` / `#
 │ ====================================================================== │
 │ [ HEADER BAR (<nav.el>                ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.el>) — 390px Vertical Lead                    | │
+│ | HERO STAGE (<main.glints>) — 390px Vertical Lead                   | │
 │ | H1: Arsenals                                                       | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.copy>) — 1-Col Stack                      | │
-│ | [ Item 1: Liberty is built                                       ] | │
-│ | [ Item 2: A modular fleet that adapts to the mission             ] | │
+│ | SHOWCASE STACK (<main.frame>) — 1-Col Stack                        | │
+│ | [ Item 1: Liberty is not granted. Not given. It must be bu       ] | │
+│ | [ Item 2: Contact Us Contact Us                                  ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.el:nth(2)>) — 1-Col (Liberty is not gra)    | │
+│ | DETAIL STACK (<main.el>) — 1-Col (Contact Us for mor)              | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.el>         ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.has-glint>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.el> — `www-arsenals-com`)**:
    - Landmark `<nav class="el">` (`1920x1080px`) hosting `Arsenals · Liberty is built` navigation (`Careers Careers · LinkedIn LinkedIn`), DOM attributes (`data-layout="width"`, `data-hover-style="none"`, `data-btn="frame"`, `data-el="bg-dim"`), and stylesheet rule `body { overflow-x:hidden }`.
-2. **Hero Stage & Focal Lead (<section.el> — `Arsenals`)**:
-   - Landmark `<section class="el copy">` presenting display lead `Arsenals` and copy excerpt *"Liberty is not granted. Not given. It must be built. And today it"* over `#061a2b` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.copy> — `Liberty is built`)**:
-   - Landmark `<section class="el copy">` rendering section `Liberty is built` with copy *"The Harpoon, an autonomous maritime vessel, descends from its han"*, asset references (`favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `stage { pointer-events:none;isolation:isolate;position:fixed;inset:0;overflow:hi... }`.
-4. **Interactive Detail & Feature Matrix (<section.el:nth(2)> — `A modular fleet that adapts to the`)**:
-   - Landmark `<section class="el copy">` framing `A modular fleet that adapts to the mission` and `Liberty is not granted. Not given. It must` (*"Liberty is not granted. Not given. It must"*) with `#222222` surface cards, `#f0ebde` accents, and `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`.
-5. **Colophon & Global Directory Footer (<footer.el> — `http://www.arsenals.com`)**:
-   - Landmark `<footer class="el">` anchoring `Arsenals · Liberty is built` footer links (`Careers Careers · LinkedIn LinkedIn`), copy *"be built. And today it must be rebuilt,"*, and `#273844` structural dividers.
+2. **Hero Stage & Focal Lead (<main.glints> — `Arsenals`)**:
+   - Landmark `<main class="glints">` presenting display lead `Arsenals` and copy excerpt *"Liberty is not granted. Not given. It must be built. And today it"* over `#061a2b` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.frame> — `Liberty is not granted. Not given.`)**:
+   - Landmark `<main class="frame">` rendering section `Liberty is not granted. Not given. It must be bu` with copy *"Contact Us Contact Us"*, asset references (`site.webmanifest`, `BattlingTrial-Medium.otf`, `ClearfaceStd-Regular.otf`, `index-LoZjFEfY.css`), and grid rule `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`.
+4. **Interactive Detail & Feature Matrix (<main.el> — `Contact Us Contact Us`)**:
+   - Landmark `<main class="el">` framing `Contact Us Contact Us` and `Contact Us for more information Contact Us for m` (*"Contact Us for more information Contact Us for more information"*) with `#1a2c3c` surface cards, `#f0ebde` accents, and `dim { background:0003;position:absolute;inset:0 }`.
+5. **Colophon & Global Directory Footer (<footer.has-glint> — `http://www.arsenals.com`)**:
+   - Landmark `<footer class="has-glint">` anchoring `Arsenals · Liberty is built` footer links (`Careers Careers · LinkedIn LinkedIn`), copy *"Contact Us for more information"*, and `#273844` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `ARSENALS` · sticky/fixed elements: `1`
 
@@ -224,10 +224,10 @@ Declare and consume these exact custom properties extracted from `www-arsenals-c
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#061a2b` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#222222` — grounded in `#hud canvas { background: #222222 }`
+- **Elevated Surface / Card Substrate**: `#1a2c3c` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#f0ebde` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#f0ebde` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#273844` — grounded in `#footer-cta .cta-box { border: #273844 }`
+- **Structural Hairline Border**: `#273844` — grounded in `#menu.menu-m .menu-box { border: #273844 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -252,43 +252,45 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `www-arsenals-com` (`Arsenals · Liberty is built`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.el> — `www-arsenals-com`)**:
    - DOM & Selectors: Landmark `<nav class="el">` (`1920x1080px`) hosting `Arsenals · Liberty is built` navigation (`Careers Careers · LinkedIn LinkedIn`), DOM attributes (`data-layout="width"`, `data-hover-style="none"`, `data-btn="frame"`, `data-el="bg-dim"`), and stylesheet rule `body { overflow-x:hidden }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.el> — `www-arsenals-com`)` (`www-arsenals-com`) adapts across `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.65,0,.35,1)` transitions and links `Careers Careers · LinkedIn LinkedIn`.
-2. **Hero Stage & Focal Lead (<section.el> — `Arsenals`)**:
-   - DOM & Selectors: Landmark `<section class="el copy">` presenting display lead `Arsenals` and copy excerpt *"Liberty is not granted. Not given. It must be built. And today it"* over `#061a2b` canvas and `#ffffff` ink.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.el> — www-arsenals-com)** (`www-arsenals-com`) adapts across `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.65,0,.35,1)` transitions and links `Careers Careers · LinkedIn LinkedIn`.
+2. **Hero Stage & Focal Lead (<main.glints> — `Arsenals`)**:
+   - DOM & Selectors: Landmark `<main class="glints">` presenting display lead `Arsenals` and copy excerpt *"Liberty is not granted. Not given. It must be built. And today it"* over `#061a2b` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×1744px` mobile) sets `#061a2b` background with `#ffffff` headline `Arsenals`.
-3. **Primary Showcase & Content Grid (<section.copy> — `Liberty is built`)**:
-   - DOM & Selectors: Landmark `<section class="el copy">` rendering section `Liberty is built` with copy *"The Harpoon, an autonomous maritime vessel, descends from its han"*, asset references (`favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `stage { pointer-events:none;isolation:isolate;position:fixed;inset:0;overflow:hi... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.copy> — `Liberty is built`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.el:nth(2)> — `A modular fleet that adapts to the`)**:
-   - DOM & Selectors: Landmark `<section class="el copy">` framing `A modular fleet that adapts to the mission` and `Liberty is not granted. Not given. It must` (*"Liberty is not granted. Not given. It must"*) with `#222222` surface cards, `#f0ebde` accents, and `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.el:nth(2)> — `A modular fleet that adapts to the`)` uses `4px` radii, `#f0ebde` highlights, and assets (favicon.ico, favicon.svg, favicon-32.png).
-5. **Colophon & Global Directory Footer (<footer.el> — `http://www.arsenals.com`)**:
-   - DOM & Selectors: Landmark `<footer class="el">` anchoring `Arsenals · Liberty is built` footer links (`Careers Careers · LinkedIn LinkedIn`), copy *"be built. And today it must be rebuilt,"*, and `#273844` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.el> — `http://www.arsenals.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-layout="width", data-hover-style="none", data-btn="frame").
+3. **Primary Showcase & Content Grid (<main.frame> — `Liberty is not granted. Not given.`)**:
+   - DOM & Selectors: Landmark `<main class="frame">` rendering section `Liberty is not granted. Not given. It must be bu` with copy *"Contact Us Contact Us"*, asset references (`site.webmanifest`, `BattlingTrial-Medium.otf`, `ClearfaceStd-Regular.otf`, `index-LoZjFEfY.css`), and grid rule `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.frame> — Liberty is not granted. Not given.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 0px (flush layout)`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.el> — `Contact Us Contact Us`)**:
+   - DOM & Selectors: Landmark `<main class="el">` framing `Contact Us Contact Us` and `Contact Us for more information Contact Us for m` (*"Contact Us for more information Contact Us for more information"*) with `#1a2c3c` surface cards, `#f0ebde` accents, and `dim { background:0003;position:absolute;inset:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.el> — Contact Us Contact Us)** uses `4px` radii, `#f0ebde` highlights, and assets (site.webmanifest, BattlingTrial-Medium.otf, ClearfaceStd-Regular.otf).
+5. **Colophon & Global Directory Footer (<footer.has-glint> — `http://www.arsenals.com`)**:
+   - DOM & Selectors: Landmark `<footer class="has-glint">` anchoring `Arsenals · Liberty is built` footer links (`Careers Careers · LinkedIn LinkedIn`), copy *"Contact Us for more information"*, and `#273844` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.has-glint> — http://www.arsenals.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8px` lateral canvas padding with `0px (flush layout)` grid gap and attributes (data-layout="width", data-hover-style="none", data-btn="frame").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Liberty is not granted. Not given. It must be built. And today it must be rebuilt,..."*
-- Copy Excerpt 2: *"The Harpoon, an autonomous maritime vessel, descends from its hangar into the wate..."*
-- Copy Excerpt 3: *"Liberty is not granted. Not given. It must"*
-- Copy Excerpt 4: *"be built. And today it must be rebuilt,"*
+- Copy Excerpt 2: *"Contact Us Contact Us"*
+- Copy Excerpt 3: *"Contact Us for more information Contact Us for more information"*
+- Copy Excerpt 4: *"Contact Us for more information"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.35,1)`
 - **Extracted Stylesheet Rules (`www-arsenals-com`)**:
 - `body { overflow-x:hidden }`
-- `stage { pointer-events:none;isolation:isolate;position:fixed;inset:0;overflow:hi... }`
 - `.frame { transform-origin:0 0;width:1920px;height:1080px;display:block;position:a... }`
-- `stage .grain { pointer-events:none;width:100%;height:100%;display:block;position:absolu... }`
 - `dim { background:0003;position:absolute;inset:0 }`
+- `.t10 { letter-spacing:2px;white-space:nowrap;font-size:10px;line-height:normal;... }`
+- `hero-logo { font-size:inherit }`
 - **Per-Selector Transition Rules**:
 - **Selector `.hv`**: `transition: transform var(--hv-time) var(--hv-ease)` extracted from `www-arsenals-com` stylesheet.
 - **Selector `.hv-g`**: `transition: transform var(--hv-time) var(--hv-ease)` extracted from `www-arsenals-com` stylesheet.
 - **Selector `.hv-line`**: `transition: transform .45s var(--hv-ease)` extracted from `www-arsenals-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<nav.el>` and `<section.copy>`.
+- **Extracted Easing Curve (`cubic-bezier(.65,0,.35,1)`)**: Governs interactive state transitions across `<nav.el>` and `<main.frame>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9225px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: ARSENALS (0%).
+- **Dynamic Hero Entry Choreography (`www-arsenals-com`)**: Orchestrate `<main.glints>` (`Arsenals`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.35,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-arsenals-com`)**: Implement `native` progression up to `9225px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-arsenals-com`)**: ARSENALS (0%).
+- **Hover & State Micro-Physics (`www-arsenals-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.glints>` and `<main.frame>` with `cubic-bezier(.65,0,.35,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-arsenals-com`.

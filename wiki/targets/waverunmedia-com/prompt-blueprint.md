@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: waverunmedia-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "waverunmedia-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ff` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#9c7ff9` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: waverunmedia-com
@@ -30,10 +30,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **WaveRun Media** (`https://waverunmedia.com/`). WaveRun Media captures the pulse of real stories that move markets and shape culture.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#9c7ff9` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#9c7ff9` accents.
   - **Grounded Typographic Hierarchy**: Uses `Satoshi` across display (`the flow of culture`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `100rem` container bounds (`gap: 1rem`, padding `32px`) with `cubic-bezier(.04,.05,.12,1.52)` easing and Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine.
 
@@ -61,10 +61,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#4b4b4b` | `.deco-lines--grey div { background-color: #4b4b4b }` |
-| **Interactive Accent / Highlight** | `#0000ff` | `var(--wndb--color--primary)` in `:root` |
-| **Secondary / Muted Copy** | `#0000ff` | `var(--wndb--color--secondary)` in `:root` |
-| **Structural Hairline Border** | `#00a0d2` | `.wpcf7 form .wpcf7-response-output { border: #00a0d2 }` |
+| **Elevated Surface / Card Substrate** | `#0e0e0e` | `.contact-form { background-color: #0e0e0e }` |
+| **Interactive Accent / Highlight** | `#9c7ff9` | `.btn--purple { background-color: #9c7ff9 }` |
+| **Secondary / Muted Copy** | `#989898` | `.slider-block__social { color: #989898 }` |
+| **Structural Hairline Border** | `#008000` | `.has-vivid-green-cyan-border-color { border-color: #008000 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -111,7 +111,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `.btn`**: `transition: background-color .1s ease,color .1s ease` extracted from `waverunmedia-com` stylesheet.
 - **Selector `.btn__arrow`**: `transition: .3s cubic-bezier(.04,.05,.12,1.52)` extracted from `waverunmedia-com` stylesheet.
-- **Selector `.btn__arrow:after`**: `transition: -webkit-transform .3s cubic-bezier(.04,.05,.12,1.52),-webkit-f...` extracted from `waverunmedia-com` stylesheet.
+- **Selector `.line-link__text`**: `transition: -webkit-transform .4s cubic-bezier(.04,.05,.12,1.52)` extracted from `waverunmedia-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.04,.05,.12,1.52)`)**: Governs interactive state transitions across `<header.header>` and `<section.hero>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -133,7 +133,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.universal> (w=1440px)                         | │
 │ | H1: the flow of culture                                            | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #0000ff                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #9c7ff9                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hero>) max-w: 100rem                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,11 +172,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 2. **Hero Stage & Focal Lead (<article.universal> — `the flow of culture`)**:
    - Landmark `<article class="universal">` presenting display lead `the flow of culture` and copy excerpt *"WaveRun Media captures the pulse of real stories that move market"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.hero> — `Stories in Motion`)**:
-   - Landmark `<section class="hero hero--bottom">` rendering section `Stories in Motion` with copy *"Featuring Rashauna Scott"*, asset references (`apple-icon-57x57.png`, `apple-icon-60x60.png`, `apple-icon-72x72.png`, `apple-icon-76x76.png`), and grid rule `a:active { outline:none }`.
+   - Landmark `<section class="hero hero--bottom">` rendering section `Stories in Motion` with copy *"Featuring Rashauna Scott"*, asset references (`i0.wp.com`, `header.Cklnw-Nc.css`, `footer.B88CEw2X.css`, `block-hero.BfeURHex.css`), and grid rule `img { border:0;-ms-interpolation-mode:bicubic;vertical-align:middle }`.
 4. **Interactive Detail & Feature Matrix (<section.slider-block> — `Flippin’ in Heels`)**:
-   - Landmark `<section class="slider-block">` framing `Flippin’ in Heels` and `The Elevator Pitch` (*"Featuring Kareem Edwards"*) with `#4b4b4b` surface cards, `#0000ff` accents, and `strong { font-weight:700 }`.
+   - Landmark `<section class="slider-block">` framing `Flippin’ in Heels` and `The Elevator Pitch` (*"Featuring Kareem Edwards"*) with `#0e0e0e` surface cards, `#9c7ff9` accents, and `textarea { overflow:auto;vertical-align:top;resize:vertical }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://waverunmedia.com/`)**:
-   - Landmark `<footer class="footer">` anchoring `WaveRun Media` footer links (`Home · About · Partners · KWILL Advisors · ADTV`), copy *"New Killah Priest video"*, and `#00a0d2` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `WaveRun Media` footer links (`Home · About · Partners · KWILL Advisors · ADTV`), copy *"New Killah Priest video"*, and `#008000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `the flow of culture` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `15%`): Active landmark `Stories in Motion` · sticky/fixed elements: `1`
@@ -201,11 +201,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `waverunmedia-com` (**WaveRun Media** — `https://waverunmedia.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#0000ff` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#9c7ff9` accent).
 - **Identity & Domain Context**: WaveRun Media captures the pulse of real stories that move markets and shape culture.
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#9c7ff9`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#9c7ff9` accents.
   - **Grounded Typographic Hierarchy**: Uses `Satoshi` across display (`the flow of culture`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `100rem` container bounds (`gap: 1rem`, padding `32px`) with `cubic-bezier(.04,.05,.12,1.52)` easing and Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine.
 
@@ -236,10 +236,10 @@ Declare and consume these exact custom properties extracted from `waverunmedia-c
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#4b4b4b` — grounded in `.deco-lines--grey div { background-color: #4b4b4b }`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `var(--wndb--color--primary)` in `:root`
-- **Secondary / Muted Copy**: `#0000ff` — grounded in `var(--wndb--color--secondary)` in `:root`
-- **Structural Hairline Border**: `#00a0d2` — grounded in `.wpcf7 form .wpcf7-response-output { border: #00a0d2 }`
+- **Elevated Surface / Card Substrate**: `#0e0e0e` — grounded in `.contact-form { background-color: #0e0e0e }`
+- **Interactive Accent / Highlight**: `#9c7ff9` — grounded in `.btn--purple { background-color: #9c7ff9 }`
+- **Secondary / Muted Copy**: `#989898` — grounded in `.slider-block__social { color: #989898 }`
+- **Structural Hairline Border**: `#008000` — grounded in `.has-vivid-green-cyan-border-color { border-color: #008000 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -264,19 +264,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `waverunmedia-com` (`WaveRun Media`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `waverunmedia-com`)**:
    - DOM & Selectors: Landmark `<header class="header js-header">` (`1440x80px`) hosting `WaveRun Media` navigation (`Home · About · Partners · KWILL Advisors · ADTV`), DOM attributes (`data-globals="("ajax_url":"https://..."`, `data-video-ready="true"`, `data-video-ready="true"`, `data-from="center"`), and stylesheet rule `html { font-size:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `waverunmedia-com`)` (`waverunmedia-com`) adapts across `@media screen and (max-width:480px)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:1921px)`, `@media screen and (min-width:768px)` with `cubic-bezier(.04,.05,.12,1.52)`, `cubic-bezier(.2,1,.8,1)`, `cubic-bezier(.68,.85,.17,1)` transitions and links `Home · About · Partners · KWILL Advisors · ADTV`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — waverunmedia-com)** (`waverunmedia-com`) adapts across `@media screen and (max-width:480px)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:1921px)`, `@media screen and (min-width:768px)` with `cubic-bezier(.04,.05,.12,1.52)`, `cubic-bezier(.2,1,.8,1)`, `cubic-bezier(.68,.85,.17,1)` transitions and links `Home · About · Partners · KWILL Advisors · ADTV`.
 2. **Hero Stage & Focal Lead (<article.universal> — `the flow of culture`)**:
    - DOM & Selectors: Landmark `<article class="universal">` presenting display lead `the flow of culture` and copy excerpt *"WaveRun Media captures the pulse of real stories that move market"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `the flow of culture`.
 3. **Primary Showcase & Content Grid (<section.hero> — `Stories in Motion`)**:
-   - DOM & Selectors: Landmark `<section class="hero hero--bottom">` rendering section `Stories in Motion` with copy *"Featuring Rashauna Scott"*, asset references (`apple-icon-57x57.png`, `apple-icon-60x60.png`, `apple-icon-72x72.png`, `apple-icon-76x76.png`), and grid rule `a:active { outline:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero> — `Stories in Motion`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100rem`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero hero--bottom">` rendering section `Stories in Motion` with copy *"Featuring Rashauna Scott"*, asset references (`i0.wp.com`, `header.Cklnw-Nc.css`, `footer.B88CEw2X.css`, `block-hero.BfeURHex.css`), and grid rule `img { border:0;-ms-interpolation-mode:bicubic;vertical-align:middle }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero> — Stories in Motion)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100rem`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.slider-block> — `Flippin’ in Heels`)**:
-   - DOM & Selectors: Landmark `<section class="slider-block">` framing `Flippin’ in Heels` and `The Elevator Pitch` (*"Featuring Kareem Edwards"*) with `#4b4b4b` surface cards, `#0000ff` accents, and `strong { font-weight:700 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.slider-block> — `Flippin’ in Heels`)` uses `16px`, `10rem`, `50%`, `2px` radii, `#0000ff` highlights, and assets (apple-icon-57x57.png, apple-icon-60x60.png, apple-icon-72x72.png).
+   - DOM & Selectors: Landmark `<section class="slider-block">` framing `Flippin’ in Heels` and `The Elevator Pitch` (*"Featuring Kareem Edwards"*) with `#0e0e0e` surface cards, `#9c7ff9` accents, and `textarea { overflow:auto;vertical-align:top;resize:vertical }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.slider-block> — Flippin’ in Heels)** uses `16px`, `10rem`, `50%`, `2px` radii, `#9c7ff9` highlights, and assets (i0.wp.com, header.Cklnw-Nc.css, footer.B88CEw2X.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://waverunmedia.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `WaveRun Media` footer links (`Home · About · Partners · KWILL Advisors · ADTV`), copy *"New Killah Priest video"*, and `#00a0d2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://waverunmedia.com/`)` aligns to `100rem` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `1rem` grid gap and attributes (data-globals="("ajax_url":"https://...", data-video-ready="true", data-video-ready="true").
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `WaveRun Media` footer links (`Home · About · Partners · KWILL Advisors · ADTV`), copy *"New Killah Priest video"*, and `#008000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://waverunmedia.com/)** aligns to `100rem` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `1rem` grid gap and attributes (data-globals="("ajax_url":"https://...", data-video-ready="true", data-video-ready="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"WaveRun Media captures the pulse of real stories that move markets and shape culture."*
@@ -288,21 +288,22 @@ Scaffold `waverunmedia-com` (`WaveRun Media`) with these exact structural region
 - **Primary Easing Functions**: `cubic-bezier(.04,.05,.12,1.52)`, `cubic-bezier(.2,1,.8,1)`, `cubic-bezier(.68,.85,.17,1)`
 - **Extracted Stylesheet Rules (`waverunmedia-com`)**:
 - `html { font-size:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100% }`
-- `a:active { outline:none }`
-- `strong { font-weight:700 }`
 - `img { border:0;-ms-interpolation-mode:bicubic;vertical-align:middle }`
-- `textarea { vertical-align:middle }`
+- `textarea { overflow:auto;vertical-align:top;resize:vertical }`
+- `table { border-collapse:collapse;border-spacing:0 }`
+- `select { -moz-appearance:none;appearance:none;-webkit-appearance:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.btn`**: `transition: background-color .1s ease,color .1s ease` extracted from `waverunmedia-com` stylesheet.
 - **Selector `.btn__arrow`**: `transition: .3s cubic-bezier(.04,.05,.12,1.52)` extracted from `waverunmedia-com` stylesheet.
-- **Selector `.btn__arrow:after`**: `transition: -webkit-transform .3s cubic-bezier(.04,.05,.12,1.52),-webkit-f...` extracted from `waverunmedia-com` stylesheet.
+- **Selector `.line-link__text`**: `transition: -webkit-transform .4s cubic-bezier(.04,.05,.12,1.52)` extracted from `waverunmedia-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.04,.05,.12,1.52)`)**: Governs interactive state transitions across `<header.header>` and `<section.hero>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6507px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: the flow of culture (0%) -> Stories in Motion (15%) -> The vision behind the flow (30%) -> We move with the people (45%) -> Seamless Digital Flow (61%) -> LinkedIn (76%) -> Ready to Move Forward? (91%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.2s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/about/` (about, MPA), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`waverunmedia-com`)**: Orchestrate `<article.universal>` (`the flow of culture`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.04,.05,.12,1.52)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`waverunmedia-com`)**: Implement `native` progression up to `6507px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`waverunmedia-com`)**: the flow of culture (0%) -> Stories in Motion (15%) -> The vision behind the flow (30%) -> We move with the people (45%) -> Seamless Digital Flow (61%) -> LinkedIn (76%) -> Ready to Move Forward? (91%) -> Footer (100%).
+- **Hover Micro-Interaction (`waverunmedia-com` · `primary_cta`)**: Animate `color, borderColor` with `0.2s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`waverunmedia-com`)**: Scaffold internal routes `/about/` (about, MPA), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `waverunmedia-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-beige-zone"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-beige-zone"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2a1664` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Alex/Avery Beige Artist, Playwright / Creative Technologist / Biohacker** (`https://www.beige.zone`). Avery / Alex Beige is a freelance web developer, biohacker, and playwright based in NYC. They design speculative theater and digital expe...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#2a1664` / `#0082f3`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2a1664` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f4f2` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Avery Display` for display copy (`Alex/Avery Beige ©`) with `Avery` and `Avery Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 4px`, padding `6px`) with `cubic-bezier(0.07,0.83,0.33,0.97)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 4px`, padding `6px`) with `cubic-bezier(0.07,0.83,0.33,0.97)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2a1664` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×2484px` (`assets/desktop-journey.webp`, `3` keyframes up to `y=1157px` / doc `2057px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1480px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `6px` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `6px`, `4px`, `3px`, `var(--bezel-radius)`.
+- **Border Radius Scale**: `6px`, `4px`, `3px`, `1px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1480px`, `gap: 4px`).
@@ -62,7 +62,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2a1664` / `#
 | **Primary Canvas Substrate** | `#2a1664` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f9f4f2` | live computed `p` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#311a7a` | `.bg-blurple { background: #311a7a }` |
-| **Interactive Accent / Highlight** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Interactive Accent / Highlight** | `#0082f3` | `.w-nav-link.w--current { color: #0082f3 }` |
 | **Secondary / Muted Copy** | `#999999` | `.w-select::placeholder { color: #999999 }` |
 | **Structural Hairline Border** | `#f9f4f2` | `var(--light-border)` in `:root` |
 | **Variable Token (`--light-purple`)** | `#e0d9e1` | `var(--light-purple)` in `:root` |
@@ -119,11 +119,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2a1664` / `#
 - **Extracted Timing Functions**: `cubic-bezier(0.07,0.83,0.33,0.97)`, `cubic-bezier(0.165,0.84,0.44,1)`, `cubic-bezier(.215,.61,.355,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.is-possessed`**: `transition: fill var(--possess-fade)` extracted from `www-beige-zone` stylesheet.
-- **Selector `#eye-circle`**: `transition: fill var(--possess-fade), stroke var(--possess-fade), transfor...` extracted from `www-beige-zone` stylesheet.
-- **Selector `.works_heading-wrap path`**: `transition: stroke var(--possess-fade)` extracted from `www-beige-zone` stylesheet.
+- **Selector `.under-construction-close`**: `transition: opacity 200ms cubic-bezier(0.07,0.83,0.33,0.97)` extracted from `www-beige-zone` stylesheet.
+- **Selector `.show-banner`**: `transition: transform 500ms var(--transition-drama-bezier)` extracted from `www-beige-zone` stylesheet.
+- **Selector `.show-banner-close`**: `transition: opacity 200ms cubic-bezier(0.07,0.83,0.33,0.97)` extracted from `www-beige-zone` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.07,0.83,0.33,0.97)`)**: Governs interactive state transitions across `<header.has-show-banner>` and `<main.pagewrapper:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `2057px`, deepest scrollY reached `1157px` across `3` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -179,13 +179,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2a1664` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.has-show-banner> — `www-beige-zone`)**:
-   - Landmark `<header class="has-show-banner">` (`1440px`) hosting `Alex/Avery Beige Artist, Playwright ` navigation (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), DOM attributes (`data-goatcounter="https://abeige.goatco..."`, `data-hide-after="2026-12-22T05:00:00.000Z"`, `data-key="2026-12-21T19:00:00-0..."`, `data-category="playwriting"`), and stylesheet rule `property --blurple { syntax: "<color>"; inherits: true; initial-value: 2a1664; }`.
+   - Landmark `<header class="has-show-banner">` (`1440px`) hosting `Alex/Avery Beige Artist, Playwright ` navigation (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), DOM attributes (`data-hide-after="2026-12-22T05:00:00.000Z"`, `data-key="2026-12-21T19:00:00-0..."`, `data-category="playwriting"`, `data-category="creative-tech"`), and stylesheet rule `.works_heading-wrap path { stroke: ea1010; transition: stroke var(--possess-fade); }`.
 2. **Hero Stage & Focal Lead (<main.pagewrapper> — `Alex/Avery Beige ©`)**:
    - Landmark `<main class="pagewrapper">` presenting display lead `Alex/Avery Beige ©` and copy excerpt *"HyperText Theatre Project: 120 Words, No Intermission Open Call"* over `#2a1664` canvas and `#f9f4f2` ink.
 3. **Primary Showcase & Content Grid (<main.pagewrapper:nth(2)> — `Playwright / Creative Technologist`)**:
-   - Landmark `<main class="pagewrapper">` rendering section `Playwright / Creative Technologist / Biohacker` with copy *"Under Construction!"*, asset references (`favicon.png`, `alex-beige-icon.png`, `Avery-Display-Regular.woff2`, `style.css`), and grid rule `property --purple { syntax: "<color>"; inherits: true; initial-value: 5f2cca; }`.
+   - Landmark `<main class="pagewrapper">` rendering section `Playwright / Creative Technologist / Biohacker` with copy *"Under Construction!"*, asset references (`alex-beige-icon.png`, `Avery-Display-Regular.woff2`, `style.css`, `UwAlHUjBlW-54.svg`), and grid rule `.bio-bubble { border-image: url("/assets/images/border-image-2.png") 25 fill round; }`.
 4. **Interactive Detail & Feature Matrix (<main.pagewrapper:nth(3)> — `Selected Works`)**:
-   - Landmark `<main class="pagewrapper">` framing `Selected Works` and `Blushing Milk Protocol w/ Eyebeam` (*"I'm working on it! Right now! I'll be done by the end of October "*) with `#311a7a` surface cards, `#0082f3` accents, and `property --green { syntax: "<color>"; inherits: true; initial-value: 42d5b6; }`.
+   - Landmark `<main class="pagewrapper">` framing `Selected Works` and `Blushing Milk Protocol w/ Eyebeam` (*"I'm working on it! Right now! I'll be done by the end of October "*) with `#311a7a` surface cards, `#0082f3` accents, and `html { -webkit-text-size-adjust: 100%; }`.
 5. **Colophon & Global Directory Footer (<footer.show-banner> — `https://www.beige.zone`)**:
    - Landmark `<footer class="show-banner">` anchoring `Alex/Avery Beige Artist, Playwri` footer links (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), copy *"Avery / Alex Beige is a creative technologist, biohacker, an"*, and `#f9f4f2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -212,7 +212,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2a1664` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f4f2` primary typography and `#0082f3` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Avery Display` for display copy (`Alex/Avery Beige ©`) with `Avery` and `Avery Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 4px`, padding `6px`) with `cubic-bezier(0.07,0.83,0.33,0.97)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1480px` container bounds (`gap: 4px`, padding `6px`) with `cubic-bezier(0.07,0.83,0.33,0.97)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-beige-zone` in your global stylesheet:
@@ -242,7 +242,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#2a1664` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f9f4f2` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#311a7a` — grounded in `.bg-blurple { background: #311a7a }`
-- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
+- **Interactive Accent / Highlight**: `#0082f3` — grounded in `.w-nav-link.w--current { color: #0082f3 }`
 - **Secondary / Muted Copy**: `#999999` — grounded in `.w-select::placeholder { color: #999999 }`
 - **Structural Hairline Border**: `#f9f4f2` — grounded in `var(--light-border)` in `:root`
 - **Variable Token (`--light-purple`)**: `#e0d9e1` — grounded in `var(--light-purple)` in `:root`
@@ -264,7 +264,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1480px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `6px` horizontal padding
 - **Media Queries**: `@media (min-width: 1600px)`, `@media (max-width: 767px)`, `@media (min-width: 768px)`, `@media (max-width: 1000px)`
-- **Corner Radii**: `6px`, `4px`, `3px`, `var(--bezel-radius)`
+- **Corner Radii**: `6px`, `4px`, `3px`, `1px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Avery Display`
@@ -278,20 +278,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-beige-zone` (`Alex/Avery Beige Artist, Playwright / Creative Technologist / Biohacker`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.has-show-banner> — `www-beige-zone`)**:
-   - DOM & Selectors: Landmark `<header class="has-show-banner">` (`1440px`) hosting `Alex/Avery Beige Artist, Playwright ` navigation (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), DOM attributes (`data-goatcounter="https://abeige.goatco..."`, `data-hide-after="2026-12-22T05:00:00.000Z"`, `data-key="2026-12-21T19:00:00-0..."`, `data-category="playwriting"`), and stylesheet rule `property --blurple { syntax: "<color>"; inherits: true; initial-value: 2a1664; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.has-show-banner> — `www-beige-zone`)` (`www-beige-zone`) adapts across `@media (min-width: 1600px)`, `@media (max-width: 767px)`, `@media (min-width: 768px)`, `@media (max-width: 1000px)` with `cubic-bezier(0.07,0.83,0.33,0.97)`, `cubic-bezier(0.165,0.84,0.44,1)`, `cubic-bezier(.215,.61,.355,1)` transitions and links `Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`.
+   - DOM & Selectors: Landmark `<header class="has-show-banner">` (`1440px`) hosting `Alex/Avery Beige Artist, Playwright ` navigation (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), DOM attributes (`data-hide-after="2026-12-22T05:00:00.000Z"`, `data-key="2026-12-21T19:00:00-0..."`, `data-category="playwriting"`, `data-category="creative-tech"`), and stylesheet rule `.works_heading-wrap path { stroke: ea1010; transition: stroke var(--possess-fade); }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.has-show-banner> — www-beige-zone)** (`www-beige-zone`) adapts across `@media (min-width: 1600px)`, `@media (max-width: 767px)`, `@media (min-width: 768px)`, `@media (max-width: 1000px)` with `cubic-bezier(0.07,0.83,0.33,0.97)`, `cubic-bezier(0.165,0.84,0.44,1)`, `cubic-bezier(.215,.61,.355,1)` transitions and links `Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`.
 2. **Hero Stage & Focal Lead (<main.pagewrapper> — `Alex/Avery Beige ©`)**:
    - DOM & Selectors: Landmark `<main class="pagewrapper">` presenting display lead `Alex/Avery Beige ©` and copy excerpt *"HyperText Theatre Project: 120 Words, No Intermission Open Call"* over `#2a1664` canvas and `#f9f4f2` ink.
    - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×2616px` mobile) sets `#2a1664` background with `#f9f4f2` headline `Alex/Avery Beige ©`.
 3. **Primary Showcase & Content Grid (<main.pagewrapper:nth(2)> — `Playwright / Creative Technologist`)**:
-   - DOM & Selectors: Landmark `<main class="pagewrapper">` rendering section `Playwright / Creative Technologist / Biohacker` with copy *"Under Construction!"*, asset references (`favicon.png`, `alex-beige-icon.png`, `Avery-Display-Regular.woff2`, `style.css`), and grid rule `property --purple { syntax: "<color>"; inherits: true; initial-value: 5f2cca; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.pagewrapper:nth(2)> — `Playwright / Creative Technologist`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1480px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `6px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="pagewrapper">` rendering section `Playwright / Creative Technologist / Biohacker` with copy *"Under Construction!"*, asset references (`alex-beige-icon.png`, `Avery-Display-Regular.woff2`, `style.css`, `UwAlHUjBlW-54.svg`), and grid rule `.bio-bubble { border-image: url("/assets/images/border-image-2.png") 25 fill round; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.pagewrapper:nth(2)> — Playwright / Creative Technologist)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1480px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `6px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.pagewrapper:nth(3)> — `Selected Works`)**:
-   - DOM & Selectors: Landmark `<main class="pagewrapper">` framing `Selected Works` and `Blushing Milk Protocol w/ Eyebeam` (*"I'm working on it! Right now! I'll be done by the end of October "*) with `#311a7a` surface cards, `#0082f3` accents, and `property --green { syntax: "<color>"; inherits: true; initial-value: 42d5b6; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.pagewrapper:nth(3)> — `Selected Works`)` uses `6px`, `4px`, `3px`, `var(--bezel-radius)` radii, `#0082f3` highlights, and assets (favicon.png, alex-beige-icon.png, Avery-Display-Regular.woff2).
+   - DOM & Selectors: Landmark `<main class="pagewrapper">` framing `Selected Works` and `Blushing Milk Protocol w/ Eyebeam` (*"I'm working on it! Right now! I'll be done by the end of October "*) with `#311a7a` surface cards, `#0082f3` accents, and `html { -webkit-text-size-adjust: 100%; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.pagewrapper:nth(3)> — Selected Works)** uses `6px`, `4px`, `3px`, `1px` radii, `#0082f3` highlights, and assets (alex-beige-icon.png, Avery-Display-Regular.woff2, style.css).
 5. **Colophon & Global Directory Footer (<footer.show-banner> — `https://www.beige.zone`)**:
    - DOM & Selectors: Landmark `<footer class="show-banner">` anchoring `Alex/Avery Beige Artist, Playwri` footer links (`Open Call · Oct 21st! · alex@beige.zone · Eyebeam · trailer here`), copy *"Avery / Alex Beige is a creative technologist, biohacker, an"*, and `#f9f4f2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.show-banner> — `https://www.beige.zone`)` aligns to `1480px` (non-`@media` desktop container stylesheet rule) with `6px` lateral canvas padding with `4px` grid gap and attributes (data-goatcounter="https://abeige.goatco...", data-hide-after="2026-12-22T05:00:00.000Z", data-key="2026-12-21T19:00:00-0...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.show-banner> — https://www.beige.zone)** aligns to `1480px` (non-`@media` desktop container stylesheet rule) with `6px` lateral canvas padding with `4px` grid gap and attributes (data-hide-after="2026-12-22T05:00:00.000Z", data-key="2026-12-21T19:00:00-0...", data-category="playwriting").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"HyperText Theatre Project: 120 Words, No Intermission Open Call"*
@@ -302,22 +302,23 @@ Scaffold `www-beige-zone` (`Alex/Avery Beige Artist, Playwright / Creative Techn
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.07,0.83,0.33,0.97)`, `cubic-bezier(0.165,0.84,0.44,1)`, `cubic-bezier(.215,.61,.355,1)`
 - **Extracted Stylesheet Rules (`www-beige-zone`)**:
-- `property --blurple { syntax: "<color>"; inherits: true; initial-value: 2a1664; }`
-- `property --purple { syntax: "<color>"; inherits: true; initial-value: 5f2cca; }`
-- `property --green { syntax: "<color>"; inherits: true; initial-value: 42d5b6; }`
-- `property --blue { syntax: "<color>"; inherits: true; initial-value: 3f74de; }`
-- `property --tag-purple { syntax: "<color>"; inherits: true; initial-value: 8055d9; }`
+- `.works_heading-wrap path { stroke: ea1010; transition: stroke var(--possess-fade); }`
+- `.bio-bubble { border-image: url("/assets/images/border-image-2.png") 25 fill round; }`
+- `html { -webkit-text-size-adjust: 100%; }`
+- `.lenis.lenis-stopped { overflow: clip; }`
+- `input:autofill { color: inherit; background: inherit; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.is-possessed`**: `transition: fill var(--possess-fade)` extracted from `www-beige-zone` stylesheet.
-- **Selector `#eye-circle`**: `transition: fill var(--possess-fade), stroke var(--possess-fade), transfor...` extracted from `www-beige-zone` stylesheet.
-- **Selector `.works_heading-wrap path`**: `transition: stroke var(--possess-fade)` extracted from `www-beige-zone` stylesheet.
+- **Selector `.under-construction-close`**: `transition: opacity 200ms cubic-bezier(0.07,0.83,0.33,0.97)` extracted from `www-beige-zone` stylesheet.
+- **Selector `.show-banner`**: `transition: transform 500ms var(--transition-drama-bezier)` extracted from `www-beige-zone` stylesheet.
+- **Selector `.show-banner-close`**: `transition: opacity 200ms cubic-bezier(0.07,0.83,0.33,0.97)` extracted from `www-beige-zone` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.07,0.83,0.33,0.97)`)**: Governs interactive state transitions across `<header.has-show-banner>` and `<main.pagewrapper:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `2057px` across 3 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Selected Works (0%) -> Website Evangelist: Eulogy... (73%) -> Faerie Milk (10min Play) (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.3s, 0.3s, 0.3s, 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/nrf` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-beige-zone`)**: Orchestrate `<main.pagewrapper>` (`Alex/Avery Beige ©`, `65.9px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.07,0.83,0.33,0.97)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-beige-zone`)**: Implement `native` progression up to `2057px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-beige-zone`)**: Selected Works (0%) -> Website Evangelist: Eulogy... (73%) -> Faerie Milk (10min Play) (100%).
+- **Hover Micro-Interaction (`www-beige-zone` · `primary_cta`)**: Animate `backgroundColor` with `0.3s, 0.3s, 0.3s, 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1), cubic-bezier(0.165, 0.84, 0.44, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-beige-zone`)**: Scaffold internal routes `/nrf` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-beige-zone`.

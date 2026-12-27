@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-norddeutscher-figuralchor-de"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-norddeutscher-figuralchor-de"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native+wheel
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c9a85e` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#191915` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-norddeutscher-figuralchor-de
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Norddeutscher Figuralchor Hannover — Kammerchor seit 1981** (`https://www.norddeutscher-figuralchor.de`). Norddeutscher Figuralchor Hannover — semiprofessioneller Kammerchor seit 1981 unter Jörg Straube. Konzerte, CD-Einspielungen und Mitsinge...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c9a85e` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#191915` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c9a85e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#191915` accents.
   - **Grounded Typographic Hierarchy**: Uses `Syne` across display (`Norddeutscher Figuralchor — Kammerch`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 3.6px`, padding `2vw`) with `cubic-bezier(0.4,0,0.2,1)` easing and GSAP Timeline & ScrollTrigger.
 
@@ -62,8 +62,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e6cac7` | live computed `header` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#c9a85e` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#c9a85e` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#191915` | live computed `a` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#1877f2` | `.social-fb:hover { color: #1877f2 }` |
 | **Structural Hairline Border** | `#e3e3e3` | `#navi-top { border: #e3e3e3 }` |
 | **Variable Token (`--color-gold`)** | `#bd7716` | `var(--color-gold)` in `:root` |
 | **Variable Token (`--color-charcoal`)** | `#404040` | `var(--color-charcoal)` in `:root` |
@@ -73,8 +73,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-sans` | `ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",` | Typography / Scale Token |
-| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",` | Typography / Scale Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"` | Typography / Scale Token |
 | `--color-white` | `#ffffff` | Canvas / Surface Token |
 | `--font-weight-medium` | `500` | Typography / Scale Token |
 | `--font-weight-bold` | `700` | Typography / Scale Token |
@@ -100,10 +100,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--font-display: "Playfair Display", Georgia, serif`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 123.8px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--font-display: "Playfair Display", Georgia, serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 123.84px`, `line-height: 185.76px`, `font-weight: 400`); rule `h2` (`font-size: 8.6vw`, `letter-spacing: 0`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--font-body: "Syne", system-ui, sans-serif`; rule `body` (`font-size: 0`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`).
 
 ---
 
@@ -113,9 +113,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.25,0.46,0.45,0.94)`, `cubic-bezier(0.65,0,0.35,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: 150ms` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease, var(--default-transition-timing-function))` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
-- **Selector `.transition-colors`**: `transition: var(--tw-ease, var(--default-transition-timing-function))` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
+- **Selector `#os-cursor`**: `transition: opacity 0.3s` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
+- **Selector `.quote-glow`**: `transition: text-shadow 1.8s ease` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
+- **Selector `.join-area`**: `transition: background-color 0.5s ease` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.bg-rose>` and `<section.bg-white:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -137,7 +137,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.bg-white> (w=1440px)                          | │
 │ | H1: Norddeutscher Figuralchor — Kammerchor aus Hannover            | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #c9a85e                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #191915                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.bg-white:nth(2)>) max-w: 1440px            | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,13 +172,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.bg-rose> — `www-norddeutscher-figuralchor-de`)**:
-   - Landmark `<header class="bg-rose relative">` (`1425x679px`) hosting `Norddeutscher Figuralchor Hannover —` navigation (`Home · Der Chor · Der Dirigent · Konzerte · CDs`), DOM attributes (`data-infos="konzerte.html"`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`), and stylesheet rule `file-selector-button { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }`.
+   - Landmark `<header class="bg-rose relative">` (`1425x679px`) hosting `Norddeutscher Figuralchor Hannover —` navigation (`Home · Der Chor · Der Dirigent · Konzerte · CDs`), DOM attributes (`data-infos="konzerte.html"`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`), and stylesheet rule `hr { height: 0; color: inherit; border-top-width: 1px; }`.
 2. **Hero Stage & Focal Lead (<section.bg-white> — `Norddeutscher Figuralchor — Kammer`)**:
    - Landmark `<section class="bg-white overflow-hidden">` presenting display lead `Norddeutscher Figuralchor — Kammerchor aus Hannover` and copy excerpt *"Der Maßstab seit 1981"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.bg-white:nth(2)> — `Der Maßstab seit 1981`)**:
-   - Landmark `<section class="bg-white">` rendering section `Der Maßstab seit 1981` with copy *"wird Teil von einem."*, asset references (`favicon-home.svg`, `favicon.ico`, `apple-touch-icon.png`, `PlayfairDisplay-Regular.woff2`), and grid rule `hr { height: 0; color: inherit; border-top-width: 1px; }`.
+   - Landmark `<section class="bg-white">` rendering section `Der Maßstab seit 1981` with copy *"wird Teil von einem."*, asset references (`PlayfairDisplay-Regular.woff2`, `PlayfairDisplay-Italic.woff2`, `Syne-Regular.woff2`, `Syne-Medium.woff2`), and grid rule `small { font-size: 80%; }`.
 4. **Interactive Detail & Feature Matrix (<section.bg-charcoal> — `wird Teil von einem.`)**:
-   - Landmark `<section class="bg-charcoal">` framing `wird Teil von einem.` and `Der Norddeutsche Figuralchor gestaltet seit 1981` (*"Der Norddeutsche Figuralchor gestaltet seit 1981 Konzerte, die Me"*) with `#e6cac7` surface cards, `#c9a85e` accents, and `h6 { font-size: inherit; font-weight: inherit; }`.
+   - Landmark `<section class="bg-charcoal">` framing `wird Teil von einem.` and `Der Norddeutsche Figuralchor gestaltet seit 1981` (*"Der Norddeutsche Figuralchor gestaltet seit 1981 Konzerte, die Me"*) with `#e6cac7` surface cards, `#191915` accents, and `sub { bottom: -0.25em; }`.
 5. **Colophon & Global Directory Footer (<footer.bg-ink> — `https://www.norddeutscher-figuralchor.de`)**:
    - Landmark `<footer class="bg-ink">` anchoring `Norddeutscher Figuralchor Hannov` footer links (`Home · Der Chor · Der Dirigent · Konzerte · CDs`), copy *"// 5 x Echo Klassik // Deutscher Chorwettbewerb // Brahms-We"*, and `#e3e3e3` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,11 +205,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-norddeutscher-figuralchor-de` (**Norddeutscher Figuralchor Hannover — Kammerchor seit 1981** — `https://www.norddeutscher-figuralchor.de`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#c9a85e` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#191915` accent).
 - **Identity & Domain Context**: Norddeutscher Figuralchor Hannover — semiprofessioneller Kammerchor seit 1981 unter Jörg Straube. Konzerte, CD-Einspielungen und Mitsinge...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#c9a85e`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#191915`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c9a85e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#191915` accents.
   - **Grounded Typographic Hierarchy**: Uses `Syne` across display (`Norddeutscher Figuralchor — Kammerch`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 3.6px`, padding `2vw`) with `cubic-bezier(0.4,0,0.2,1)` easing and GSAP Timeline & ScrollTrigger.
 
@@ -218,8 +218,8 @@ Declare and consume these exact custom properties extracted from `www-norddeutsc
 
 :root {
   /* Norddeutscher Figuralchor Hannover — Kammerchor seit 1981 (www-norddeutscher-figuralchor-de) — Live-Grounded CSS Variables */
-  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
   --color-white: #ffffff; /* Canvas / Surface Token (www-norddeutscher-figuralchor-de) */
   --font-weight-medium: 500; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
   --font-weight-bold: 700; /* Typography / Scale Token (www-norddeutscher-figuralchor-de) */
@@ -241,8 +241,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e6cac7` — grounded in live computed `header` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#c9a85e` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#c9a85e` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#191915` — grounded in live computed `a` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#1877f2` — grounded in `.social-fb:hover { color: #1877f2 }`
 - **Structural Hairline Border**: `#e3e3e3` — grounded in `#navi-top { border: #e3e3e3 }`
 - **Variable Token (`--color-gold`)**: `#bd7716` — grounded in `var(--color-gold)` in `:root`
 - **Variable Token (`--color-charcoal`)**: `#404040` — grounded in `var(--color-charcoal)` in `:root`
@@ -263,28 +263,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Syne`
 - **Body Font Stack**: `Syne`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--font-display: "Playfair Display", Georgia, serif`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 123.8px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--font-display: "Playfair Display", Georgia, serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 123.84px`, `line-height: 185.76px`, `font-weight: 400`); rule `h2` (`font-size: 8.6vw`, `letter-spacing: 0`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 0px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--font-body: "Syne", system-ui, sans-serif`; rule `body` (`font-size: 0`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 43.2px`, `line-height: 64.8px`, `font-weight: 400`); CSS variables `--font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono"`, `--default-mono-font-family: var(--font-mono)`; rule `small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-norddeutscher-figuralchor-de` (`Norddeutscher Figuralchor Hannover — Kammerchor seit 1981`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.bg-rose> — `www-norddeutscher-figuralchor-de`)**:
-   - DOM & Selectors: Landmark `<header class="bg-rose relative">` (`1425x679px`) hosting `Norddeutscher Figuralchor Hannover —` navigation (`Home · Der Chor · Der Dirigent · Konzerte · CDs`), DOM attributes (`data-infos="konzerte.html"`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`), and stylesheet rule `file-selector-button { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.bg-rose> — `www-norddeutscher-figuralchor-de`)` (`www-norddeutscher-figuralchor-de`) adapts across `@media (width >= 40rem)`, `@media (width >= 48rem)`, `@media (width >= 64rem)`, `@media (width >= 80rem)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.25,0.46,0.45,0.94)`, `cubic-bezier(0.65,0,0.35,1)` transitions and links `Home · Der Chor · Der Dirigent · Konzerte · CDs`.
+   - DOM & Selectors: Landmark `<header class="bg-rose relative">` (`1425x679px`) hosting `Norddeutscher Figuralchor Hannover —` navigation (`Home · Der Chor · Der Dirigent · Konzerte · CDs`), DOM attributes (`data-infos="konzerte.html"`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`, `data-email="a29udGFrdEBub3JkZGV1d..."`), and stylesheet rule `hr { height: 0; color: inherit; border-top-width: 1px; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bg-rose> — www-norddeutscher-figuralchor-de)** (`www-norddeutscher-figuralchor-de`) adapts across `@media (width >= 40rem)`, `@media (width >= 48rem)`, `@media (width >= 64rem)`, `@media (width >= 80rem)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.25,0.46,0.45,0.94)`, `cubic-bezier(0.65,0,0.35,1)` transitions and links `Home · Der Chor · Der Dirigent · Konzerte · CDs`.
 2. **Hero Stage & Focal Lead (<section.bg-white> — `Norddeutscher Figuralchor — Kammer`)**:
    - DOM & Selectors: Landmark `<section class="bg-white overflow-hidden">` presenting display lead `Norddeutscher Figuralchor — Kammerchor aus Hannover` and copy excerpt *"Der Maßstab seit 1981"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×872px` mobile) sets `#ffffff` background with `#000000` headline `Norddeutscher Figuralchor — Kammerchor aus Hannover`.
 3. **Primary Showcase & Content Grid (<section.bg-white:nth(2)> — `Der Maßstab seit 1981`)**:
-   - DOM & Selectors: Landmark `<section class="bg-white">` rendering section `Der Maßstab seit 1981` with copy *"wird Teil von einem."*, asset references (`favicon-home.svg`, `favicon.ico`, `apple-touch-icon.png`, `PlayfairDisplay-Regular.woff2`), and grid rule `hr { height: 0; color: inherit; border-top-width: 1px; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bg-white:nth(2)> — `Der Maßstab seit 1981`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 3.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `2vw` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bg-white">` rendering section `Der Maßstab seit 1981` with copy *"wird Teil von einem."*, asset references (`PlayfairDisplay-Regular.woff2`, `PlayfairDisplay-Italic.woff2`, `Syne-Regular.woff2`, `Syne-Medium.woff2`), and grid rule `small { font-size: 80%; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bg-white:nth(2)> — Der Maßstab seit 1981)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 3.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `2vw` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.bg-charcoal> — `wird Teil von einem.`)**:
-   - DOM & Selectors: Landmark `<section class="bg-charcoal">` framing `wird Teil von einem.` and `Der Norddeutsche Figuralchor gestaltet seit 1981` (*"Der Norddeutsche Figuralchor gestaltet seit 1981 Konzerte, die Me"*) with `#e6cac7` surface cards, `#c9a85e` accents, and `h6 { font-size: inherit; font-weight: inherit; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.bg-charcoal> — `wird Teil von einem.`)` uses `50%`, `0.25rem`, `16px`, `8px` radii, `#c9a85e` highlights, and assets (favicon-home.svg, favicon.ico, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="bg-charcoal">` framing `wird Teil von einem.` and `Der Norddeutsche Figuralchor gestaltet seit 1981` (*"Der Norddeutsche Figuralchor gestaltet seit 1981 Konzerte, die Me"*) with `#e6cac7` surface cards, `#191915` accents, and `sub { bottom: -0.25em; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-charcoal> — wird Teil von einem.)** uses `50%`, `0.25rem`, `16px`, `8px` radii, `#191915` highlights, and assets (PlayfairDisplay-Regular.woff2, PlayfairDisplay-Italic.woff2, Syne-Regular.woff2).
 5. **Colophon & Global Directory Footer (<footer.bg-ink> — `https://www.norddeutscher-figuralchor.de`)**:
    - DOM & Selectors: Landmark `<footer class="bg-ink">` anchoring `Norddeutscher Figuralchor Hannov` footer links (`Home · Der Chor · Der Dirigent · Konzerte · CDs`), copy *"// 5 x Echo Klassik // Deutscher Chorwettbewerb // Brahms-We"*, and `#e3e3e3` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-ink> — `https://www.norddeutscher-figuralchor.de`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2vw` lateral canvas padding with `3.6px` grid gap and attributes (data-infos="konzerte.html", data-email="a29udGFrdEBub3JkZGV1d...", data-email="a29udGFrdEBub3JkZGV1d...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-ink> — https://www.norddeutscher-figuralchor.de)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `2vw` lateral canvas padding with `3.6px` grid gap and attributes (data-infos="konzerte.html", data-email="a29udGFrdEBub3JkZGV1d...", data-email="a29udGFrdEBub3JkZGV1d...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Der Maßstab seit 1981"*
@@ -295,22 +295,24 @@ Scaffold `www-norddeutscher-figuralchor-de` (`Norddeutscher Figuralchor Hannover
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.25,0.46,0.45,0.94)`, `cubic-bezier(0.65,0,0.35,1)`
 - **Extracted Stylesheet Rules (`www-norddeutscher-figuralchor-de`)**:
-- `file-selector-button { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }`
 - `hr { height: 0; color: inherit; border-top-width: 1px; }`
-- `h6 { font-size: inherit; font-weight: inherit; }`
-- `strong { font-weight: bolder; }`
 - `small { font-size: 80%; }`
+- `sub { bottom: -0.25em; }`
+- `table { text-indent: 0; border-color: inherit; border-collapse: collapse; }`
+- `progress { vertical-align: baseline; }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: 150ms` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease, var(--default-transition-timing-function))` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
-- **Selector `.transition-colors`**: `transition: var(--tw-ease, var(--default-transition-timing-function))` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
+- **Selector `#os-cursor`**: `transition: opacity 0.3s` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
+- **Selector `.quote-glow`**: `transition: text-shadow 1.8s ease` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
+- **Selector `.join-area`**: `transition: background-color 0.5s ease` extracted from `www-norddeutscher-figuralchor-de` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<header.bg-rose>` and `<section.bg-white:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native+wheel` vertical progression up to `4112px` across 7 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: D e r M a ẞ s t a b (0%) -> Section @ 42% (42%) -> Section @ 70% (70%) -> Footer (93%) -> Footer (100%) -> Footer (100%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Navigation öffnen`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/index.html` (other, direct), `/chor.html` (other, direct), `/dirigent.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-norddeutscher-figuralchor-de`)**: Orchestrate `<section.bg-white>` (`Norddeutscher Figuralchor — Kamme...`, `123.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`www-norddeutscher-figuralchor-de`)**: Implement `native+wheel` progression up to `4112px` across `7` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-norddeutscher-figuralchor-de`)**: D e r M a ẞ s t a b (0%) -> Section @ 42% (42%) -> Section @ 70% (70%) -> Footer (93%) -> Footer (100%) -> Footer (100%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`www-norddeutscher-figuralchor-de`)**: Replicate interactive menu toggle (`Navigation öffnen`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-norddeutscher-figuralchor-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.bg-white>` and `<section.bg-white:nth(2)>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-norddeutscher-figuralchor-de`)**: Scaffold internal routes `/index.html` (other, direct), `/chor.html` (other, direct), `/dirigent.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-norddeutscher-figuralchor-de`.

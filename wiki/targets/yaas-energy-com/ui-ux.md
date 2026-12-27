@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: yaas-energy-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -36,10 +36,11 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#0b0a09` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e43a6c` | `var(--card-color)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#1f1e1d` | calibrated elevated surface step over live computed `html` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#e53a6b` | `.screen2-h2-accent { color: #e53a6b }` |
-| **Secondary / Muted Copy** | `#212121` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#212121` | hairline divider derived from live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#e53a6b` | `.screen2-h2-accent { color: #e53a6b }` |
+| **Structural Hairline Border** | `#41403f` | calibrated hairline divider step between `#0b0a09` and `#ffffff` |
+| **Variable Token (`--ink-on-light`)** | `#212121` | `var(--ink-on-light)` in `:root` |
 
 ---
 
@@ -67,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.hero-nav> — `yaas-energy-com`)**:
-   - Landmark `<nav class="hero-nav">` (`1240x34px`) hosting `YAAS Energy — Zero-Sugar Energy Drin` navigation (`Flavors · About us · FAQ · Contacts`), DOM attributes (`data-seo="1"`, `data-seo="1"`, `data-seo="1"`, `data-seo="1"`), and stylesheet rule `root { --block-heading: clamp(30px, 4.17vw, calc(80px * var(--ui-scale))) }`.
+   - Landmark `<nav class="hero-nav">` (`1240x34px`) hosting `YAAS Energy — Zero-Sugar Energy Drin` navigation (`Flavors · About us · FAQ · Contacts`), DOM attributes (`data-drop-piece`, `data-interactive="true"`, `data-interactive="true"`, `data-interactive="true"`), and stylesheet rule `html { background:0b0a09 }`.
 2. **Hero Stage & Focal Lead (<section.intro-wrap> — `YAAS. That feeling when everything`)**:
    - Landmark `<section class="intro-wrap">` presenting display lead `YAAS. That feeling when everything just hits diff...` and copy excerpt *"You don't drink YAAS on a schedule — you drink it when you need t"* over `#0b0a09` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.screen2> — `5 Flavors. 1 Energy.`)**:
-   - Landmark `<section class="screen2 is-arc-running">` rendering section `5 Flavors. 1 Energy.` with copy *"Zero-sugar energy for people who move at their own speed. Flavor "*, asset references (`favicon.svg`, `favicon-32.png`, `favicon-16.png`, `apple-touch-icon.png`), and grid rule `html { background:0b0a09 }`.
+   - Landmark `<section class="screen2 is-arc-running">` rendering section `5 Flavors. 1 Energy.` with copy *"Zero-sugar energy for people who move at their own speed. Flavor "*, asset references (`site.webmanifest`, `Soledago.woff2`, `Bounded-Medium.woff2`, `can.glb`), and grid rule `button { font-family:inherit;color:inherit;background:none;border:none;cursor:poi... }`.
 4. **Interactive Detail & Feature Matrix (<section.screen2-arc> — `Zero-sugar energy for people who m`)**:
-   - Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#e43a6c` surface cards, `#e53a6b` accents, and `button { font-family:inherit;color:inherit;background:none;border:none;cursor:poi... }`.
+   - Landmark `<section class="screen2-arc">` framing `Zero-sugar energy for people who move at their o` and `This isn't about hyping you up. It's about stayi` (*"This isn't about hyping you up. It's about staying locked in to y"*) with `#1f1e1d` surface cards, `#e53a6b` accents, and `.intro-pin { position:sticky;top:0;height:100vh;overflow:hidden;--h2g: 0 }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://yaas-energy.com/`)**:
-   - Landmark `<footer class="site-footer is-reveal">` anchoring `YAAS Energy — Zero-Sugar Energy ` footer links (`Flavors · About us · FAQ · Contacts`), copy *"When the night's just getting started and your battery isn't"*, and `#212121` structural dividers.
+   - Landmark `<footer class="site-footer is-reveal">` anchoring `YAAS Energy — Zero-Sugar Energy ` footer links (`Flavors · About us · FAQ · Contacts`), copy *"When the night's just getting started and your battery isn't"*, and `#41403f` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: runtimewire-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "runtimewire-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#cb3610` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#1a73e8` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: runtimewire-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **RuntimeWire: Breaking tech news. Before everyone else.** (`https://runtimewire.com`). Breaking tech news. Before everyone else. Independent investigations, original reporting and a continuous news feed covering startups and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#cb3610` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#1a73e8` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171a26` primary typography and `#cb3610` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171a26` primary typography and `#1a73e8` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Newsreader` for display copy (`Nvidia's board reinstated Jensen Hua`) with `Inter` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 32px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 32px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=12146px` / doc `13383px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `1px` lateral canvas padding with `32px` grid gap.
-- **Border Radius Scale**: `.3125rem`, `.375rem`, `.25rem`, `var(--radius-2xl)`.
+- **Border Radius Scale**: `0.312rem`, `0.375rem`, `0.25rem`, `1rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 32px`).
@@ -62,9 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 | **Primary Canvas Substrate** | `#f9fafb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#171a26` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffa500` | `.bg-orange-500 { background-color: orange }` (`#ffa500`) |
-| **Interactive Accent / Highlight** | `#cb3610` | `.a11y-signup .bg-primary { background-color: #cb3610 }` |
-| **Secondary / Muted Copy** | `#8a93a6` | `.rw-nojs-footer { color: #8a93a6 }` |
-| **Structural Hairline Border** | `#7fe0a8` | `50 { border-color: #7fe0a8 }` |
+| **Interactive Accent / Highlight** | `#1a73e8` | `.P1ekSe-ZMv3u>div:first-child { background-color: #1a73e8 }` |
+| **Secondary / Muted Copy** | `#000000` | `.text-black { color: black }` (`#000000`) |
+| **Structural Hairline Border** | `#ffa500` | `.border-orange-500 { border-color: #ffa500 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,7 +99,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 44.64px`, `line-height: 46.4256px`, `font-weight: 600`, `letter-spacing: -0.53568px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`letter-spacing: -.028em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 45.792px`, `font-weight: 600`, `letter-spacing: -0.5184px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`letter-spacing: .09em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `p` (`line-height: var(--leading-relaxed)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 15.6px`, `font-weight: 600`, `letter-spacing: 0.12px`); CSS variables `--app-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace`, `--font-mono: var(--app-font-mono)`, `--text-xs: .75rem`; rule `small` (`font-size: 12px`, `line-height: 1.45`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 15.6px`, `font-weight: 600`, `letter-spacing: 0.12px`); CSS variables `--app-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace`, `--font-mono: var(--app-font-mono)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `runtimewire-com` stylesheet.
-- **Selector `.\!transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))!impor...` extracted from `runtimewire-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `runtimewire-com` stylesheet.
+- **Selector `.pro-reveal-on .pro-reveal`**: `transition: opacity .6s ease-out,transform .6s cubic-bezier(0,0,.2,1)` extracted from `runtimewire-com` stylesheet.
+- **Selector `.rw-intake-option`**: `transition: border-color .15s,background-color .15s` extracted from `runtimewire-com` stylesheet.
+- **Selector `.quick-summary-arrow`**: `transition: transform .24s ease` extracted from `runtimewire-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.public-site-header>` and `<article.gap-4>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.border-border>` and `<article.gap-4>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `13383px`, deepest scrollY reached `12146px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -136,7 +136,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.border-border> (w=1440px)                     | │
 │ | H1: Nvidia's board reinstated Jensen Huang on Sunday,...           | │
-│ | Substrate: #f9fafb | Ink: #171a26 | Accent: #cb3610                | │
+│ | Substrate: #f9fafb | Ink: #171a26 | Accent: #1a73e8                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.gap-4>) max-w: 96rem                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -171,15 +171,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.public-site-header> — `runtimewire-com`)**:
-   - Landmark `<header class="public-site-header backdrop-blur-md">` (`1440x114px`) hosting `RuntimeWire: Breaking tech news. Bef` navigation (`Investigations · Stories · AI · Startups · Venture`), DOM attributes (`data-testid="skip-to-content"`, `data-anim="static"`, `data-testid="header-search-button"`, `data-testid="theme-switch"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="public-site-header backdrop-blur-md">` (`1440x114px`) hosting `RuntimeWire: Breaking tech news. Bef` navigation (`Investigations · Stories · AI · Startups · Venture`), DOM attributes (`data-anim="static"`, `data-testid="header-search-button"`, `data-testid="theme-switch"`, `data-state="unchecked"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.border-border> — `Nvidia's board reinstated Jensen H`)**:
    - Landmark `<section class="border-border relative">` presenting display lead `Nvidia's board reinstated Jensen Huang on Sunday,...` and copy excerpt *"An SEC filing dates the board's action to November 22nd, a day be"* over `#f9fafb` canvas and `#171a26` ink.
 3. **Primary Showcase & Content Grid (<article.gap-4> — `OX Security finds prompt injection`)**:
-   - Landmark `<article class="gap-4 flex">` rendering section `OX Security finds prompt injection or tool poison...` with copy *"The Daily Briefing"*, asset references (`investigations.xml`, `stories.xml`, `featured`, `favicon.ico`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<article class="gap-4 flex">` rendering section `OX Security finds prompt injection or tool poison...` with copy *"The Daily Briefing"*, asset references (`investigations.xml`, `stories.xml`, `featured`, `rw-icon-192.png`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<article.border-border> — `Editor’s picks`)**:
-   - Landmark `<article class="gap-4 border-border">` framing `Editor’s picks` and `INVESTIGATIONS` (*"Published 41 minutes ago"*) with `#ffa500` surface cards, `#cb3610` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<article class="gap-4 border-border">` framing `Editor’s picks` and `INVESTIGATIONS` (*"Published 41 minutes ago"*) with `#ffa500` surface cards, `#1a73e8` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.border-border> — `https://runtimewire.com`)**:
-   - Landmark `<footer class="border-border mt-20">` anchoring `RuntimeWire: Breaking tech news.` footer links (`Investigations · Stories · AI · Startups · Venture`), copy *"OX Security, co-founded by Neatsun Ziv, analyzed 542,207 com"*, and `#7fe0a8` structural dividers.
+   - Landmark `<footer class="border-border mt-20">` anchoring `RuntimeWire: Breaking tech news.` footer links (`Investigations · Stories · AI · Startups · Venture`), copy *"OX Security, co-founded by Neatsun Ziv, analyzed 542,207 com"*, and `#ffa500` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Nvidia's board reinstated Jensen Huang on Sunday,...` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `7%`): Active landmark `OX Security finds prompt injection or tool poison...` · sticky/fixed elements: `1`
@@ -204,13 +204,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `runtimewire-com` (**RuntimeWire: Breaking tech news. Before everyone else.** — `https://runtimewire.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#cb3610` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9fafb` canvas, `#171a26` ink, `#1a73e8` accent).
 - **Identity & Domain Context**: Breaking tech news. Before everyone else. Independent investigations, original reporting and a continuous news feed covering startups and...
-- **Primary Substrate**: `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#171a26`, **Accent / Highlight**: `#cb3610`.
+- **Primary Substrate**: `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#171a26`, **Accent / Highlight**: `#1a73e8`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171a26` primary typography and `#cb3610` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9fafb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#171a26` primary typography and `#1a73e8` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Newsreader` for display copy (`Nvidia's board reinstated Jensen Hua`) with `Inter` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 32px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 32px`, padding `1px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `runtimewire-com` in your global stylesheet:
@@ -240,9 +240,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f9fafb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#171a26` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffa500` — grounded in `.bg-orange-500 { background-color: orange }` (`#ffa500`)
-- **Interactive Accent / Highlight**: `#cb3610` — grounded in `.a11y-signup .bg-primary { background-color: #cb3610 }`
-- **Secondary / Muted Copy**: `#8a93a6` — grounded in `.rw-nojs-footer { color: #8a93a6 }`
-- **Structural Hairline Border**: `#7fe0a8` — grounded in `50 { border-color: #7fe0a8 }`
+- **Interactive Accent / Highlight**: `#1a73e8` — grounded in `.P1ekSe-ZMv3u>div:first-child { background-color: #1a73e8 }`
+- **Secondary / Muted Copy**: `#000000` — grounded in `.text-black { color: black }` (`#000000`)
+- **Structural Hairline Border**: `#ffa500` — grounded in `.border-orange-500 { border-color: #ffa500 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -252,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 32px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `.3125rem`, `.375rem`, `.25rem`, `var(--radius-2xl)`
+- **Corner Radii**: `0.312rem`, `0.375rem`, `0.25rem`, `1rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Newsreader`
@@ -261,25 +261,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 44.64px`, `line-height: 46.4256px`, `font-weight: 600`, `letter-spacing: -0.53568px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `h1` (`letter-spacing: -.028em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 43.2px`, `line-height: 45.792px`, `font-weight: 600`, `letter-spacing: -0.5184px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`letter-spacing: .09em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: 1.5`; rule `p` (`line-height: var(--leading-relaxed)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 15.6px`, `font-weight: 600`, `letter-spacing: 0.12px`); CSS variables `--app-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace`, `--font-mono: var(--app-font-mono)`, `--text-xs: .75rem`; rule `small` (`font-size: 12px`, `line-height: 1.45`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 12px`, `line-height: 15.6px`, `font-weight: 600`, `letter-spacing: 0.12px`); CSS variables `--app-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace`, `--font-mono: var(--app-font-mono)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `runtimewire-com` (`RuntimeWire: Breaking tech news. Before everyone else.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.public-site-header> — `runtimewire-com`)**:
-   - DOM & Selectors: Landmark `<header class="public-site-header backdrop-blur-md">` (`1440x114px`) hosting `RuntimeWire: Breaking tech news. Bef` navigation (`Investigations · Stories · AI · Startups · Venture`), DOM attributes (`data-testid="skip-to-content"`, `data-anim="static"`, `data-testid="header-search-button"`, `data-testid="theme-switch"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.public-site-header> — `runtimewire-com`)` (`runtimewire-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Investigations · Stories · AI · Startups · Venture`.
+   - DOM & Selectors: Landmark `<header class="public-site-header backdrop-blur-md">` (`1440x114px`) hosting `RuntimeWire: Breaking tech news. Bef` navigation (`Investigations · Stories · AI · Startups · Venture`), DOM attributes (`data-anim="static"`, `data-testid="header-search-button"`, `data-testid="theme-switch"`, `data-state="unchecked"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.public-site-header> — runtimewire-com)** (`runtimewire-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)` transitions and links `Investigations · Stories · AI · Startups · Venture`.
 2. **Hero Stage & Focal Lead (<section.border-border> — `Nvidia's board reinstated Jensen H`)**:
    - DOM & Selectors: Landmark `<section class="border-border relative">` presenting display lead `Nvidia's board reinstated Jensen Huang on Sunday,...` and copy excerpt *"An SEC filing dates the board's action to November 22nd, a day be"* over `#f9fafb` canvas and `#171a26` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f9fafb` background with `#171a26` headline `Nvidia's board reinstated Jensen Huang on Sunday,...`.
 3. **Primary Showcase & Content Grid (<article.gap-4> — `OX Security finds prompt injection`)**:
-   - DOM & Selectors: Landmark `<article class="gap-4 flex">` rendering section `OX Security finds prompt injection or tool poison...` with copy *"The Daily Briefing"*, asset references (`investigations.xml`, `stories.xml`, `featured`, `favicon.ico`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.gap-4> — `OX Security finds prompt injection`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `1px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="gap-4 flex">` rendering section `OX Security finds prompt injection or tool poison...` with copy *"The Daily Briefing"*, asset references (`investigations.xml`, `stories.xml`, `featured`, `rw-icon-192.png`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.gap-4> — OX Security finds prompt injection)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 32px`) on desktop and Single-column vertical stack at `390px` viewport width with `1px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.border-border> — `Editor’s picks`)**:
-   - DOM & Selectors: Landmark `<article class="gap-4 border-border">` framing `Editor’s picks` and `INVESTIGATIONS` (*"Published 41 minutes ago"*) with `#ffa500` surface cards, `#cb3610` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.border-border> — `Editor’s picks`)` uses `.3125rem`, `.375rem`, `.25rem`, `var(--radius-2xl)` radii, `#cb3610` highlights, and assets (investigations.xml, stories.xml, featured).
+   - DOM & Selectors: Landmark `<article class="gap-4 border-border">` framing `Editor’s picks` and `INVESTIGATIONS` (*"Published 41 minutes ago"*) with `#ffa500` surface cards, `#1a73e8` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.border-border> — Editor’s picks)** uses `0.312rem`, `0.375rem`, `0.25rem`, `1rem` radii, `#1a73e8` highlights, and assets (investigations.xml, stories.xml, featured).
 5. **Colophon & Global Directory Footer (<footer.border-border> — `https://runtimewire.com`)**:
-   - DOM & Selectors: Landmark `<footer class="border-border mt-20">` anchoring `RuntimeWire: Breaking tech news.` footer links (`Investigations · Stories · AI · Startups · Venture`), copy *"OX Security, co-founded by Neatsun Ziv, analyzed 542,207 com"*, and `#7fe0a8` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.border-border> — `https://runtimewire.com`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `1px` lateral canvas padding with `32px` grid gap and attributes (data-testid="skip-to-content", data-anim="static", data-testid="header-search-button").
+   - DOM & Selectors: Landmark `<footer class="border-border mt-20">` anchoring `RuntimeWire: Breaking tech news.` footer links (`Investigations · Stories · AI · Startups · Venture`), copy *"OX Security, co-founded by Neatsun Ziv, analyzed 542,207 com"*, and `#ffa500` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.border-border> — https://runtimewire.com)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `1px` lateral canvas padding with `32px` grid gap and attributes (data-anim="static", data-testid="header-search-button", data-testid="theme-switch").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"An SEC filing dates the board's action to November 22nd, a day before Monday's ann..."*
@@ -290,23 +290,24 @@ Scaffold `runtimewire-com` (`RuntimeWire: Breaking tech news. Before everyone el
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`
 - **Extracted Stylesheet Rules (`runtimewire-com`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `runtimewire-com` stylesheet.
-- **Selector `.\!transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))!impor...` extracted from `runtimewire-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `runtimewire-com` stylesheet.
+- **Selector `.pro-reveal-on .pro-reveal`**: `transition: opacity .6s ease-out,transform .6s cubic-bezier(0,0,.2,1)` extracted from `runtimewire-com` stylesheet.
+- **Selector `.rw-intake-option`**: `transition: border-color .15s,background-color .15s` extracted from `runtimewire-com` stylesheet.
+- **Selector `.quick-summary-arrow`**: `transition: transform .24s ease` extracted from `runtimewire-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.public-site-header>` and `<article.gap-4>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.border-border>` and `<article.gap-4>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `13383px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Nvidia's board reinstated J... (0%) -> OX Security finds prompt in... (7%) -> Listen when you’re too busy... (28%) -> Cloudflare uses DNS probes... (42%) -> Edmund McMillen says he had... (63%) -> MIT lab is running Ferveret... (77%) -> Join RuntimeWire — it’s free. (95%) -> EXPLORE (97%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`PRO`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/article/nvidia-s-board-reinstated-jensen-huang-on-sunday-sec-filing-shows-as-its-spy` (detail, direct), `/article/ox-security-says-22-of-flagged-mcp-servers-used-instructions-to-steer-ai-agents` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`runtimewire-com`)**: Orchestrate `<section.border-border>` (`Nvidia's board reinstated Jensen...`, `44.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`runtimewire-com`)**: Implement `native` progression up to `13383px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`runtimewire-com`)**: Nvidia's board reinstated J... (0%) -> OX Security finds prompt in... (7%) -> Listen when you’re too busy... (28%) -> Cloudflare uses DNS probes... (42%) -> Edmund McMillen says he had... (63%) -> MIT lab is running Ferveret... (77%) -> Join RuntimeWire — it’s free. (95%) -> EXPLORE (97%).
+- **Navigation Drawer / Menu State (`runtimewire-com`)**: Replicate interactive menu toggle (`PRO`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`runtimewire-com` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`runtimewire-com`)**: Scaffold internal routes `/article/nvidia-s-board-reinstated-jensen-huang-on-sunday-sec-filing-shows-as-its-spy` (detail, direct), `/article/ox-security-says-22-of-flagged-mcp-servers-used-instructions-to-steer-ai-agents` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `runtimewire-com`.

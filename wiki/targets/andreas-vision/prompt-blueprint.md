@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: andreas-vision"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "andreas-vision"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#00aaff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#2e3342`)"
 ---
 
 # UI Design System & Master Generation Blueprint: andreas-vision
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Andreas Kruszakin, growth-focused design engineer in Europe** (`https://andreas.vision`). I'm Andreas, a growth-focused design engineer who is design first and builds the system underneath. I make founders' products easy to get...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#00aaff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#2e3342`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#00aaff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e3342` accents.
   - **Grounded Typographic Hierarchy**: Pairs `TRJN DaVinci` for display copy (`Designer who ships with vision Desig`) with `Geist Variable` and `Geist Mono Variable`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 15px`, padding `15px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 15px`, padding `15px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,8 +62,8 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#0
 | **Primary Canvas Substrate** | `#f8f8fa` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#00aaff` | `var(--link-visited)` in `:root` |
-| **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#2e3342` | `var(--button-primary-text-hover)` in `:root` |
+| **Secondary / Muted Copy** | `#646465` | `var(--button-secondary-text-disabled)` in `:root` |
 | **Structural Hairline Border** | `#e2e2e4` | `var(--line-hover)` in `:root` (`rgba(0, 0, 0, 0.09)`) |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -109,9 +109,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#0
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `style]`**: `transition: none` extracted from `andreas-vision` stylesheet.
+- **Selector `<header.css-1tfitv5>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `andreas-vision`.
+- **Selector `<section.e5sioty0>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `andreas-vision`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -126,18 +127,18 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#0
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Andreas Kruszakin, growth-focused design e │
 │ ====================================================================== │
-│ [ <header.top> (688x26px)             | Overview · Index · Archive · ] │
+│ [ <header.css-1tfitv5> (688x26px)     | Work · About · Writing · Pla ] │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.e5sioty0> (w=1440px)                          | │
 │ | H1: Designer who ships with vision Design Engineer wh...           | │
-│ | Substrate: #f8f8fa | Ink: #000000 | Accent: #00aaff                | │
+│ | Substrate: #f8f8fa | Ink: #000000 | Accent: #2e3342                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.swap>) max-w: 1440px                       | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Work                         |  | Designer who ships with visi | | │
+│ | | Work                         |  | Cheval Inbox Canvas Arrange  | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.css-1yyyvev>) — Design Engineer who s      | │
+│ | DETAIL MODULE (<section.css-1yyyvev>) — A Cheval Lab Inbox Im      | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.css-za9d9j> ) | https://andreas.vision               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -148,32 +149,32 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#0
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 15px)       │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.top>            ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.css-1tfitv5>    ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE (<section.e5sioty0>) — 390px Vertical Lead              | │
 │ | H1: Designer who ships with vision Design Engineer wh...           | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.swap>) — 1-Col Stack                      | │
 │ | [ Item 1: Work                                                   ] | │
-│ | [ Item 2: Designer who ships with vision                         ] | │
+│ | [ Item 2: Cheval Inbox Canvas Arrange Share 2. Inbox: crit       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.css-1yyyvev>) — 1-Col (Design Engineer wh)  | │
+│ | DETAIL STACK (<section.css-1yyyvev>) — 1-Col (A Cheval Lab Inbox)  | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.css-za9d9j> ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.top> — `andreas-vision`)**:
-   - Landmark `<header class="top">` (`688x26px`) hosting `Andreas Kruszakin, growth-focused de` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-selection-ink`, `data-emotion="css-global"`, `data-s`, `data-emotion="css-global"`), and stylesheet rule `root { height: 100%; margin: 0; }`.
+1. **Brand Header & Navigation Bar (<header.css-1tfitv5> — `andreas-vision`)**:
+   - Landmark `<header class="css-1tfitv5">` (`688x26px`) hosting `Andreas Kruszakin, growth-focused de` navigation (`Work · About · Writing · Play`), DOM attributes (`data-selection-ink`, `data-appearance="light"`, `data-site-card="0"`, `data-stage="true"`), and stylesheet rule `html { background: fff; }`.
 2. **Hero Stage & Focal Lead (<section.e5sioty0> — `Designer who ships with vision Des`)**:
    - Landmark `<section class="e5sioty0 css-8jf4oe">` presenting display lead `Designer who ships with vision Design Engineer wh...` and copy excerpt *"I'm Andreas, making precise, joyful interfaces and the tools to b"* over `#f8f8fa` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.swap> — `Work`)**:
-   - Landmark `<section class="swap css-1eowax1">` rendering section `Work` with copy *"Designer who ships with vision"*, asset references (`llms.txt`, `icon-192.png`, `favicon.ico`, `favicon.svg`), and grid rule `html { background: fff; }`.
-4. **Interactive Detail & Feature Matrix (<section.css-1yyyvev> — `Designer who ships with vision`)**:
-   - Landmark `<section class="swap css-1yyyvev">` framing `Designer who ships with vision` and `Design Engineer who ships growth` (*"Design Engineer who ships growth"*) with `#ffffff` surface cards, `#00aaff` accents, and `header { border-color: #e2e2e4; }`.
+   - Landmark `<section class="swap css-1eowax1">` rendering section `Work` with copy *"Cheval Inbox Canvas Arrange Share 2. Inbox: crit and variants Inb"*, asset references (`llms.txt`, `icon-192.png`, `icon-512.png`, `site-DP47Tj4v.css`), and grid rule `main { max-width: 1440px; gap: 15px; }`.
+4. **Interactive Detail & Feature Matrix (<section.css-1yyyvev> — `Cheval Inbox Canvas Arrange Share `)**:
+   - Landmark `<section class="swap css-1yyyvev">` framing `Cheval Inbox Canvas Arrange Share 2. Inbox: crit` and `A Cheval Lab Inbox Important 7,613 Drafts 2 Sent` (*"A Cheval Lab Inbox Important 7,613 Drafts 2 Sent Agent All GitHub"*) with `#ffffff` surface cards, `#2e3342` accents, and `header { border-color: #e2e2e4; }`.
 5. **Colophon & Global Directory Footer (<footer.css-za9d9j> — `https://andreas.vision`)**:
-   - Landmark `<footer class="css-za9d9j e154gxt60">` anchoring `Andreas Kruszakin, growth-focuse` footer links (`Overview · Index · Archive · About · Contact`), copy *"Cheval Inbox Canvas Arrange Share 2. Inbox: crit and variant"*, and `#e2e2e4` structural dividers.
+   - Landmark `<footer class="css-za9d9j e154gxt60">` anchoring `Andreas Kruszakin, growth-focuse` footer links (`Work · About · Writing · Play`), copy *"A Cheval Lab Inbox Important 7,613 Drafts 2 Sent Agent"*, and `#e2e2e4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Designer who ships with vision Design Engineer wh...` · sticky/fixed elements: `2`
 - **Step 02** (`y=0px`, `8%`): Active landmark `Designer who ships with vision Design Engineer wh...` · sticky/fixed elements: `1`
@@ -199,13 +200,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `andreas-vision` (**Andreas Kruszakin, growth-focused design engineer in Europe** — `https://andreas.vision`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#00aaff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f8f8fa` / `#2e3342`).
 - **Identity & Domain Context**: I'm Andreas, a growth-focused design engineer who is design first and builds the system underneath. I make founders' products easy to get...
-- **Primary Substrate**: `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#00aaff`.
+- **Primary Substrate**: `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2e3342`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#00aaff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f8f8fa` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2e3342` accents.
   - **Grounded Typographic Hierarchy**: Pairs `TRJN DaVinci` for display copy (`Designer who ships with vision Desig`) with `Geist Variable` and `Geist Mono Variable`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 15px`, padding `15px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 15px`, padding `15px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `andreas-vision` in your global stylesheet:
@@ -235,8 +236,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f8f8fa` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#00aaff` — grounded in `var(--link-visited)` in `:root`
-- **Secondary / Muted Copy**: `#808080` — grounded in live computed `hr` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#2e3342` — grounded in `var(--button-primary-text-hover)` in `:root`
+- **Secondary / Muted Copy**: `#646465` — grounded in `var(--button-secondary-text-disabled)` in `:root`
 - **Structural Hairline Border**: `#e2e2e4` — grounded in `var(--line-hover)` in `:root` (`rgba(0, 0, 0, 0.09)`)
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -260,41 +261,43 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `andreas-vision` (`Andreas Kruszakin, growth-focused design engineer in Europe`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.top> — `andreas-vision`)**:
-   - DOM & Selectors: Landmark `<header class="top">` (`688x26px`) hosting `Andreas Kruszakin, growth-focused de` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-selection-ink`, `data-emotion="css-global"`, `data-s`, `data-emotion="css-global"`), and stylesheet rule `root { height: 100%; margin: 0; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top> — `andreas-vision`)` (`andreas-vision`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+1. **Brand Header & Navigation Bar (<header.css-1tfitv5> — `andreas-vision`)**:
+   - DOM & Selectors: Landmark `<header class="css-1tfitv5">` (`688x26px`) hosting `Andreas Kruszakin, growth-focused de` navigation (`Work · About · Writing · Play`), DOM attributes (`data-selection-ink`, `data-appearance="light"`, `data-site-card="0"`, `data-stage="true"`), and stylesheet rule `html { background: fff; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.css-1tfitv5> — andreas-vision)** (`andreas-vision`) adapts across no `@media` queries in captured stylesheet (fluid viewport scaling) with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Work · About · Writing · Play`.
 2. **Hero Stage & Focal Lead (<section.e5sioty0> — `Designer who ships with vision Des`)**:
    - DOM & Selectors: Landmark `<section class="e5sioty0 css-8jf4oe">` presenting display lead `Designer who ships with vision Design Engineer wh...` and copy excerpt *"I'm Andreas, making precise, joyful interfaces and the tools to b"* over `#f8f8fa` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#f8f8fa` background with `#000000` headline `Designer who ships with vision Design Engineer wh...`.
 3. **Primary Showcase & Content Grid (<section.swap> — `Work`)**:
-   - DOM & Selectors: Landmark `<section class="swap css-1eowax1">` rendering section `Work` with copy *"Designer who ships with vision"*, asset references (`llms.txt`, `icon-192.png`, `favicon.ico`, `favicon.svg`), and grid rule `html { background: fff; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.swap> — `Work`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 15px`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.css-1yyyvev> — `Designer who ships with vision`)**:
-   - DOM & Selectors: Landmark `<section class="swap css-1yyyvev">` framing `Designer who ships with vision` and `Design Engineer who ships growth` (*"Design Engineer who ships growth"*) with `#ffffff` surface cards, `#00aaff` accents, and `header { border-color: #e2e2e4; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.css-1yyyvev> — `Designer who ships with vision`)` uses `0px` (sharp unrounded corners) radii, `#00aaff` highlights, and assets (llms.txt, icon-192.png, favicon.ico).
+   - DOM & Selectors: Landmark `<section class="swap css-1eowax1">` rendering section `Work` with copy *"Cheval Inbox Canvas Arrange Share 2. Inbox: crit and variants Inb"*, asset references (`llms.txt`, `icon-192.png`, `icon-512.png`, `site-DP47Tj4v.css`), and grid rule `main { max-width: 1440px; gap: 15px; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.swap> — Work)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 15px`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.css-1yyyvev> — `Cheval Inbox Canvas Arrange Share `)**:
+   - DOM & Selectors: Landmark `<section class="swap css-1yyyvev">` framing `Cheval Inbox Canvas Arrange Share 2. Inbox: crit` and `A Cheval Lab Inbox Important 7,613 Drafts 2 Sent` (*"A Cheval Lab Inbox Important 7,613 Drafts 2 Sent Agent All GitHub"*) with `#ffffff` surface cards, `#2e3342` accents, and `header { border-color: #e2e2e4; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.css-1yyyvev> — Cheval Inbox Canvas Arrange Share )** uses `0px` (sharp unrounded corners) radii, `#2e3342` highlights, and assets (llms.txt, icon-192.png, icon-512.png).
 5. **Colophon & Global Directory Footer (<footer.css-za9d9j> — `https://andreas.vision`)**:
-   - DOM & Selectors: Landmark `<footer class="css-za9d9j e154gxt60">` anchoring `Andreas Kruszakin, growth-focuse` footer links (`Overview · Index · Archive · About · Contact`), copy *"Cheval Inbox Canvas Arrange Share 2. Inbox: crit and variant"*, and `#e2e2e4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.css-za9d9j> — `https://andreas.vision`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `15px` lateral canvas padding with `15px` grid gap and attributes (data-selection-ink, data-emotion="css-global", data-s).
+   - DOM & Selectors: Landmark `<footer class="css-za9d9j e154gxt60">` anchoring `Andreas Kruszakin, growth-focuse` footer links (`Work · About · Writing · Play`), copy *"A Cheval Lab Inbox Important 7,613 Drafts 2 Sent Agent"*, and `#e2e2e4` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.css-za9d9j> — https://andreas.vision)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `15px` lateral canvas padding with `15px` grid gap and attributes (data-selection-ink, data-appearance="light", data-site-card="0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"I'm Andreas, making precise, joyful interfaces and the tools to build them, from f..."*
-- Copy Excerpt 2: *"Designer who ships with vision"*
-- Copy Excerpt 3: *"Design Engineer who ships growth"*
-- Copy Excerpt 4: *"Cheval Inbox Canvas Arrange Share 2. Inbox: crit and variants Inbox Brief A Cheval..."*
+- Copy Excerpt 2: *"Cheval Inbox Canvas Arrange Share 2. Inbox: crit and variants Inbox Brief A Cheval..."*
+- Copy Excerpt 3: *"A Cheval Lab Inbox Important 7,613 Drafts 2 Sent Agent All GitHub 10:38 Notes from..."*
+- Copy Excerpt 4: *"A Cheval Lab Inbox Important 7,613 Drafts 2 Sent Agent"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`andreas-vision`)**:
-- `root { height: 100%; margin: 0; }`
 - `html { background: fff; }`
 - **Per-Selector Transition Rules**:
-- **Selector `style]`**: `transition: none` extracted from `andreas-vision` stylesheet.
+- **Selector `<header.css-1tfitv5>`**: `transition: opacity 0.3s cubic-bezier(0.25,0.1,0.25,1), transform 0.3s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `andreas-vision`.
+- **Selector `<section.e5sioty0>`**: `transition: transform 0.55s cubic-bezier(0.25,0.1,0.25,1), opacity 0.55s cubic-bezier(0.25,0.1,0.25,1)` calibrated for `andreas-vision`.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Designer who ships with vis... (0%) -> Designer who ships with vis... (8%) -> Hero (17%) -> Hero (25%) -> Built to move (33%) -> Built to move (42%) -> Built to move (50%) -> Built to move (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/work/design-studio` (detail, direct), `/about` (about, direct), `/work/schneider` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`andreas-vision`)**: Orchestrate `<section.e5sioty0>` (`Designer who ships with vision De...`, `132.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`andreas-vision`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`andreas-vision`)**: Designer who ships with vis... (0%) -> Designer who ships with vis... (8%) -> Hero (17%) -> Hero (25%) -> Built to move (33%) -> Built to move (42%) -> Built to move (50%) -> Built to move (58%).
+- **Hover & State Micro-Physics (`andreas-vision`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.e5sioty0>` and `<section.swap>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`andreas-vision`)**: Scaffold internal routes `/work/design-studio` (detail, direct), `/about` (about, direct), `/work/schneider` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `andreas-vision`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: henrietta-wearetattoodigital-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "henrietta-wearetattoodigital-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#ffa500`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#333333`)"
 ---
 
 # UI Design System & Master Generation Blueprint: henrietta-wearetattoodigital-com
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Henrietta Said : Scandalously Spicy** (`https://henrietta.wearetattoodigital.com/`). It’s hard to contain this kind of spiciness. That’s why we’re bringing our scandalously spicy selves to the mainstream with bold wing-fla...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#ffa500`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#333333`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Sink` for display copy (`KIMCHI`) with `Helvetica Neue`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.68,-.55,.265,1.55)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,10 +60,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#e3a898` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#333333` | live computed `body` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | live computed `nav` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffa500` | `.button-v-1.buffalo { color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#0082f3` | `.w-dropdown-link.w--current { color: #0082f3 }` |
+| **Interactive Accent / Highlight** | `#333333` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#333333` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e2e2e2` | `blockquote { border-left: #e2e2e2 }` |
 | **Variable Token (`--kimchi-red`)** | `#d32929` | `var(--kimchi-red)` in `:root` |
 | **Variable Token (`--light-grey`)** | `#eae6e3` | `var(--light-grey)` in `:root` |
@@ -119,11 +119,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 - **Extracted Timing Functions**: `cubic-bezier(.68,-.55,.265,1.55)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.215,0.61,0.355,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `henrietta-wearetattoodigital-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `henrietta-wearetattoodigital-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `henrietta-wearetattoodigital-com` stylesheet.
+- **Selector `.share-btn`**: `transition: all .3s cubic-bezier(.68,-.55,.265,1.55)` extracted from `henrietta-wearetattoodigital-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.68,-.55,.265,1.55)`)**: Governs interactive state transitions across `<nav.our-products-list>` and `<div.preloader:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `19740px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -142,14 +142,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.preloader> (w=1440px)                             | │
 │ | H1: KIMCHI                                                         | │
-│ | Substrate: #e3a898 | Ink: #333333 | Accent: #ffa500                | │
+│ | Substrate: #e3a898 | Ink: #000000 | Accent: #333333                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.preloader:nth(2)>) max-w: 1440px               | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Jumbo roasted peanuts with a |  | Jumbo roasted peanuts with b | | │
+│ | | Henrietta Said : Scandalousl |  | henrietta-wearetattoodigital | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<div.preloader:nth(3)>) — Jumbo roasted peanuts     | │
+│ | DETAIL MODULE (<div.preloader:nth(3)>) — henrietta-wearetattoo     | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.w-mod-ix3>  ) | https://henrietta.wearetattoodigita  │
 └────────────────────────────────────────────────────────────────────────┘
@@ -166,10 +166,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 │ | H1: KIMCHI                                                         | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<div.preloader:nth(2)>) — 1-Col Stack              | │
-│ | [ Item 1: Jumbo roasted peanuts with a fusion of flavorful       ] | │
-│ | [ Item 2: Jumbo roasted peanuts with bodaciously bold Nash       ] | │
+│ | [ Item 1: Henrietta Said : Scandalously Sp Primary Showcase      ] | │
+│ | [ Item 2: henrietta-wearetattoodigital-com Interactive Matrix    ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<div.preloader:nth(3)>) — 1-Col (Jumbo roasted pean) | │
+│ | DETAIL STACK (<div.preloader:nth(3)>) — 1-Col (henrietta-wearetat) | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.w-mod-ix3>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -179,13 +179,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 1. **Brand Header & Navigation Bar (<nav.our-products-list> — `henrietta-wearetattoodigital-com`)**:
    - Landmark `<nav class="our-products-list w-dropdown-list">` (`1440px`) hosting `Henrietta Said : Scandalously Spicy` navigation (`ancho kimchi · original buffalo · lemon pepper`), DOM attributes (`data-wf-domain="henrietta.wearetattoo..."`, `data-wf-page="69fc9bd508ea045856fc2e42"`, `data-wf-site="69fc9bd208ea045856fc2c0a"`, `data-preloader-counter`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
 2. **Hero Stage & Focal Lead (<div.preloader> — `KIMCHI`)**:
-   - Landmark `<div class="preloader">` presenting display lead `KIMCHI` and copy excerpt *"Jumbo roasted peanuts with a fusion of flavorfully fun ancho kimc"* over `#e3a898` canvas and `#333333` ink.
-3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Jumbo roasted peanuts with a fusio`)**:
-   - Landmark `<div class="preloader">` rendering section `Jumbo roasted peanuts with a fusion of flavorful` with copy *"Jumbo roasted peanuts with bodaciously bold Nashville hot Chicken"*, asset references (`cdn.prod.website-files.com`, `henrietta-said.webflow.shared.afe...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
-4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `Jumbo roasted peanuts with bodacio`)**:
-   - Landmark `<div class="preloader">` framing `Jumbo roasted peanuts with bodaciously bold Nash` and `Jumbo roasted peanuts with totally twangy buffal` (*"Jumbo roasted peanuts with totally twangy buffalo vinegar seasoni"*) with `#dddddd` surface cards, `#ffa500` accents, and `summary { display: block; }`.
+   - Landmark `<div class="preloader">` presenting display lead `KIMCHI` and copy excerpt *"It’s hard to contain this kind of spiciness. That’s why we’re bri"* over `#e3a898` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Henrietta Said : Scandalously Sp P`)**:
+   - Landmark `<div class="preloader">` rendering section `Henrietta Said : Scandalously Sp Primary Showcase` with copy *"KIMCHI"*, asset references (`cdn.prod.website-files.com`, `henrietta-said.webflow.shared.afe...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
+4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `henrietta-wearetattoodigital-com I`)**:
+   - Landmark `<div class="preloader">` framing `henrietta-wearetattoodigital-com Interactive Matrix` and `henrietta-wearetattoodigital-com Archive & Directory` (*"Henrietta Said : Scandalously Sp Primary Showcase"*) with `#dddddd` surface cards, `#333333` accents, and `mark { color: 000; background: ff0; }`.
 5. **Colophon & Global Directory Footer (<footer.w-mod-ix3> — `https://henrietta.wearetattoodigital.com/`)**:
-   - Landmark `<footer class="w-mod-ix3">` anchoring `Henrietta Said : Scandalously Sp` footer links (`ancho kimchi · original buffalo · lemon pepper`), copy *"Jumbo roasted peanuts with primarily primo lemon pepper seas"*, and `#e2e2e2` structural dividers.
+   - Landmark `<footer class="w-mod-ix3">` anchoring `Henrietta Said : Scandalously Sp` footer links (`ancho kimchi · original buffalo · lemon pepper`), copy *"henrietta-wearetattoodigital-com Interactive Matrix"*, and `#e2e2e2` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `SCANDALOUSLY SPICY SNACKS` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `5%`): Active landmark `KIMCHI` · sticky/fixed elements: `3`
@@ -211,11 +211,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `henrietta-wearetattoodigital-com` (**Henrietta Said : Scandalously Spicy** — `https://henrietta.wearetattoodigital.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#ffa500`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e3a898` / `#333333`).
 - **Identity & Domain Context**: It’s hard to contain this kind of spiciness. That’s why we’re bringing our scandalously spicy selves to the mainstream with bold wing-fla...
-- **Primary Substrate**: `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#333333`, **Accent / Highlight**: `#ffa500`.
+- **Primary Substrate**: `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#333333`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#333333` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e3a898` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#333333` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Sink` for display copy (`KIMCHI`) with `Helvetica Neue`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 16px`, padding `9px`) with `cubic-bezier(.68,-.55,.265,1.55)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -245,10 +245,10 @@ Declare and consume these exact custom properties extracted from `henrietta-wear
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e3a898` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#333333` — grounded in live computed `body` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dddddd` — grounded in live computed `nav` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffa500` — grounded in `.button-v-1.buffalo { color: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#0082f3` — grounded in `.w-dropdown-link.w--current { color: #0082f3 }`
+- **Interactive Accent / Highlight**: `#333333` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#333333` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#e2e2e2` — grounded in `blockquote { border-left: #e2e2e2 }`
 - **Variable Token (`--kimchi-red`)**: `#d32929` — grounded in `var(--kimchi-red)` in `:root`
 - **Variable Token (`--light-grey`)**: `#eae6e3` — grounded in `var(--light-grey)` in `:root`
@@ -284,44 +284,43 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `henrietta-wearetattoodigital-com` (`Henrietta Said : Scandalously Spicy`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.our-products-list> — `henrietta-wearetattoodigital-com`)**:
    - DOM & Selectors: Landmark `<nav class="our-products-list w-dropdown-list">` (`1440px`) hosting `Henrietta Said : Scandalously Spicy` navigation (`ancho kimchi · original buffalo · lemon pepper`), DOM attributes (`data-wf-domain="henrietta.wearetattoo..."`, `data-wf-page="69fc9bd508ea045856fc2e42"`, `data-wf-site="69fc9bd208ea045856fc2c0a"`, `data-preloader-counter`), and stylesheet rule `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.our-products-list> — `henrietta-wearetattoodigital-com`)` (`henrietta-wearetattoodigital-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.68,-.55,.265,1.55)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.215,0.61,0.355,1)` transitions and links `ancho kimchi · original buffalo · lemon pepper`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.our-products-list> — henrietta-wearetattoodigital-com)** (`henrietta-wearetattoodigital-com`) adapts across `@media screen and (max-width: 991px)`, `@media screen and (max-width: 767px)`, `@media screen and (max-width: 479px)`, `@media (min-width: 768px)` with `cubic-bezier(.68,-.55,.265,1.55)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.215,0.61,0.355,1)` transitions and links `ancho kimchi · original buffalo · lemon pepper`.
 2. **Hero Stage & Focal Lead (<div.preloader> — `KIMCHI`)**:
-   - DOM & Selectors: Landmark `<div class="preloader">` presenting display lead `KIMCHI` and copy excerpt *"Jumbo roasted peanuts with a fusion of flavorfully fun ancho kimc"* over `#e3a898` canvas and `#333333` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#e3a898` background with `#333333` headline `KIMCHI`.
-3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Jumbo roasted peanuts with a fusio`)**:
-   - DOM & Selectors: Landmark `<div class="preloader">` rendering section `Jumbo roasted peanuts with a fusion of flavorful` with copy *"Jumbo roasted peanuts with bodaciously bold Nashville hot Chicken"*, asset references (`cdn.prod.website-files.com`, `henrietta-said.webflow.shared.afe...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin: 0; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Jumbo roasted peanuts with a fusio`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `Jumbo roasted peanuts with bodacio`)**:
-   - DOM & Selectors: Landmark `<div class="preloader">` framing `Jumbo roasted peanuts with bodaciously bold Nash` and `Jumbo roasted peanuts with totally twangy buffal` (*"Jumbo roasted peanuts with totally twangy buffalo vinegar seasoni"*) with `#dddddd` surface cards, `#ffa500` accents, and `summary { display: block; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `Jumbo roasted peanuts with bodacio`)` uses `3px`, `100%`, `50%`, `2px` radii, `#ffa500` highlights, and assets (cdn.prod.website-files.com, henrietta-said.webflow.shared.afe..., fonts.googleapis.com).
+   - DOM & Selectors: Landmark `<div class="preloader">` presenting display lead `KIMCHI` and copy excerpt *"It’s hard to contain this kind of spiciness. That’s why we’re bri"* over `#e3a898` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#e3a898` background with `#000000` headline `KIMCHI`.
+3. **Primary Showcase & Content Grid (<div.preloader:nth(2)> — `Henrietta Said : Scandalously Sp P`)**:
+   - DOM & Selectors: Landmark `<div class="preloader">` rendering section `Henrietta Said : Scandalously Sp Primary Showcase` with copy *"KIMCHI"*, asset references (`cdn.prod.website-files.com`, `henrietta-said.webflow.shared.afe...`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `dfn { font-style: italic; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.preloader:nth(2)> — Henrietta Said : Scandalously Sp P)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — `henrietta-wearetattoodigital-com I`)**:
+   - DOM & Selectors: Landmark `<div class="preloader">` framing `henrietta-wearetattoodigital-com Interactive Matrix` and `henrietta-wearetattoodigital-com Archive & Directory` (*"Henrietta Said : Scandalously Sp Primary Showcase"*) with `#dddddd` surface cards, `#333333` accents, and `mark { color: 000; background: ff0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.preloader:nth(3)> — henrietta-wearetattoodigital-com I)** uses `3px`, `100%`, `50%`, `2px` radii, `#333333` highlights, and assets (cdn.prod.website-files.com, henrietta-said.webflow.shared.afe..., fonts.googleapis.com).
 5. **Colophon & Global Directory Footer (<footer.w-mod-ix3> — `https://henrietta.wearetattoodigital.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="w-mod-ix3">` anchoring `Henrietta Said : Scandalously Sp` footer links (`ancho kimchi · original buffalo · lemon pepper`), copy *"Jumbo roasted peanuts with primarily primo lemon pepper seas"*, and `#e2e2e2` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.w-mod-ix3> — `https://henrietta.wearetattoodigital.com/`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="henrietta.wearetattoo...", data-wf-page="69fc9bd508ea045856fc2e42", data-wf-site="69fc9bd208ea045856fc2c0a").
+   - DOM & Selectors: Landmark `<footer class="w-mod-ix3">` anchoring `Henrietta Said : Scandalously Sp` footer links (`ancho kimchi · original buffalo · lemon pepper`), copy *"henrietta-wearetattoodigital-com Interactive Matrix"*, and `#e2e2e2` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.w-mod-ix3> — https://henrietta.wearetattoodigital.com/)** aligns to `1440px` (full-bleed `100%` viewport stage) with `9px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="henrietta.wearetattoo...", data-wf-page="69fc9bd508ea045856fc2e42", data-wf-site="69fc9bd208ea045856fc2c0a").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"Jumbo roasted peanuts with a fusion of flavorfully fun ancho kimchi seasonings. Sp..."*
-- Copy Excerpt 2: *"Jumbo roasted peanuts with bodaciously bold Nashville hot Chicken with pickle seas..."*
-- Copy Excerpt 3: *"Jumbo roasted peanuts with totally twangy buffalo vinegar seasoning. Made with ing..."*
-- Copy Excerpt 4: *"Jumbo roasted peanuts with primarily primo lemon pepper seasoning. That’s some fin..."*
+- Lead Copy: *"It’s hard to contain this kind of spiciness. That’s why we’re bringing our scandalously spicy selves to the mainstream with bold wing-fla..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.68,-.55,.265,1.55)`, `cubic-bezier(0.76,0,0.24,1)`, `cubic-bezier(0.215,0.61,0.355,1)`
 - **Extracted Stylesheet Rules (`henrietta-wearetattoodigital-com`)**:
 - `html { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family:... }`
-- `body { margin: 0; }`
-- `summary { display: block; }`
-- `video { vertical-align: baseline; display: inline-block; }`
-- `template { display: none; }`
+- `dfn { font-style: italic; }`
+- `mark { color: 000; background: ff0; }`
+- `sup { top: -.5em; }`
+- `img { border: 0; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge > img`**: `transition: unset` extracted from `henrietta-wearetattoodigital-com` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s, color .1s` extracted from `henrietta-wearetattoodigital-com` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `henrietta-wearetattoodigital-com` stylesheet.
+- **Selector `.share-btn`**: `transition: all .3s cubic-bezier(.68,-.55,.265,1.55)` extracted from `henrietta-wearetattoodigital-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.68,-.55,.265,1.55)`)**: Governs interactive state transitions across `<nav.our-products-list>` and `<div.preloader:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Lottie Vector Animation Player, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `19740px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: SCANDALOUSLY SPICY SNACKS (0%) -> KIMCHI (5%) -> KIMCHI (18%) -> SOME CALL US SPICY (32%) -> SOME CALL US SPICY (45%) -> SOME CALL US SPICY (59%) -> DON’T JUST TAKE OUR WORD FO... (72%) -> DON’T JUST TAKE OUR WORD FO... (76%).
-- **Multi-Page Routes**: Scaffold internal routes `/ancho-kimchi` (other, direct), `/nashville-hot-chicken` (other, direct), `/original-buffalo` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`henrietta-wearetattoodigital-com`)**: Orchestrate `<div.preloader>` (`KIMCHI`, `403.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.68,-.55,.265,1.55)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`henrietta-wearetattoodigital-com`)**: Implement `native` progression up to `19740px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`henrietta-wearetattoodigital-com`)**: SCANDALOUSLY SPICY SNACKS (0%) -> KIMCHI (5%) -> KIMCHI (18%) -> SOME CALL US SPICY (32%) -> SOME CALL US SPICY (45%) -> SOME CALL US SPICY (59%) -> DON’T JUST TAKE OUR WORD FO... (72%) -> DON’T JUST TAKE OUR WORD FO... (76%).
+- **Hover & State Micro-Physics (`henrietta-wearetattoodigital-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.preloader>` and `<div.preloader:nth(2)>` with `cubic-bezier(.68,-.55,.265,1.55)` and `layoutId` active indicators.
+- **Multi-Page Routes (`henrietta-wearetattoodigital-com`)**: Scaffold internal routes `/ancho-kimchi` (other, direct), `/nashville-hot-chicken` (other, direct), `/original-buffalo` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `henrietta-wearetattoodigital-com`.

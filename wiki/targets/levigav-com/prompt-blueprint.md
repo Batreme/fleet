@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: levigav-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "levigav-com"
 status: analyzed
 capture: live
@@ -31,12 +31,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 - **Brand Essence & Persona**: **Levi Gavrilut · I build what I want to exist** (`https://levigav.com`). Levi Gavrilut, 16. Designer and developer from Switzerland. Websites, web apps and small tools built with care. I ♥ Jesus.
 - **Final Redirected URL**: [https://www.levigav.com/](https://www.levigav.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffff00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffff00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Instrument Serif` for display copy (`Levi Gavrilut`) with `Inter Variable` and `JetBrains Mono Variable`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 37.44px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 37.44px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -46,7 +46,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `2156px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `43.2px` lateral canvas padding with `37.44px` grid gap.
-- **Border Radius Scale**: `6px`, `8px`, `var(--r-mega)`, `50%`.
+- **Border Radius Scale**: `6px`, `8px`, `50%`, `999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 37.44px`).
@@ -63,7 +63,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Canvas Substrate** | `#000000` | live computed `html` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#121110` | `var(--panel)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffff00` | `.btn--give:hover { background: yellow }` (`#ffff00`) |
+| **Interactive Accent / Highlight** | `#ffff00` | `.footer__cols nav button:hover { color: yellow }` (`#ffff00`) |
 | **Secondary / Muted Copy** | `#8f8a82` | `var(--fg-3)` in `:root` |
 | **Structural Hairline Border** | `#141414` | `var(--line)` in `:root` (`ffffff14`) |
 | **Variable Token (`--panel-2`)** | `#191816` | `var(--panel-2)` in `:root` |
@@ -107,7 +107,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 216px`, `line-height: 172.8px`, `font-weight: 400`, `letter-spacing: -5.4px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 244.8px`, `line-height: 190.944px`, `font-weight: 400`, `letter-spacing: -9.792px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(16px,1.25vw,21px)`, `line-height: 1.2`, `letter-spacing: -.03em`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 16px`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: 9px`, `letter-spacing: .1em`).
 
 ---
@@ -119,13 +119,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.btn`**: `transition: transform .5s var(--ease), background .35s, box-shadow .35s` extracted from `levigav-com` stylesheet.
-- **Selector `.btn svg`**: `transition: transform .45s var(--ease)` extracted from `levigav-com` stylesheet.
 - **Selector `.btn--give:before`**: `transition: transform .9s var(--ease)` extracted from `levigav-com` stylesheet.
+- **Selector `.pill`**: `transition: transform .45s var(--ease), box-shadow .35s, background .35s` extracted from `levigav-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.nav>` and `<article.pro-verse>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `2156px`, deepest scrollY reached `0px` across `1` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Lenis`.
 - **Interactive Control Probe (`accordion`)**: Tested `Everything stored, by name 20` (diff `0.0`).
 
 ---
@@ -176,13 +176,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `levigav-com`)**:
-   - Landmark `<header class="nav">` (`1440x346px`) hosting `Levi Gavrilut · I build what I want ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-edition="gold"`, `data-welcome="out"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="nav">` (`1440x346px`) hosting `Levi Gavrilut · I build what I want ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-edition="gold"`, `data-welcome="out"`, `data-l="en"`, `data-l="ro"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.prologue> — `Levi Gavrilut`)**:
    - Landmark `<section class="prologue is-quiet">` presenting display lead `Levi Gavrilut` and copy excerpt *"G picks Gold, S picks Street. You can switch any time. · G alege "* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.pro-verse> — `07 Gethsemane`)**:
-   - Landmark `<article class="pro-verse">` rendering section `07 Gethsemane` with copy *"Prologue · best with sound"*, asset references (`1sm_p255ynpf-.css`, `2fu8m418vo0kb.css`, `2fo6lh-lqntob.css`, `2w31v64880cal.css`), and grid rule `html { overflow-x:hidden }`.
+   - Landmark `<article class="pro-verse">` rendering section `07 Gethsemane` with copy *"Prologue · best with sound"*, asset references (`1sm_p255ynpf-.css`, `2fu8m418vo0kb.css`, `2fo6lh-lqntob.css`, `2w31v64880cal.css`), and grid rule `img { height:auto }`.
 4. **Interactive Detail & Feature Matrix (<section.hero> — `08 The Cross`)**:
-   - Landmark `<section class="hero shell">` framing `08 The Cross` and `10 The Burial` (*"Faith. Code. A story."*) with `#121110` surface cards, `#ffff00` accents, and `html.lenis body { height:auto }`.
+   - Landmark `<section class="hero shell">` framing `08 The Cross` and `10 The Burial` (*"Faith. Code. A story."*) with `#121110` surface cards, `#ffff00` accents, and `button { cursor:pointer;background:0 0;border:0;padding:0 }`.
 5. **Colophon & Global Directory Footer (<footer.in-prologue> — `https://levigav.com`)**:
    - Landmark `<footer class="in-prologue">` anchoring `Levi Gavrilut · I build what I w` footer links (`Overview · Index · Archive · About · Contact`), copy *"or scroll at your own pace"*, and `#141414` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,7 +204,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffff00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Instrument Serif` for display copy (`Levi Gavrilut`) with `Inter Variable` and `JetBrains Mono Variable`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 37.44px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 37.44px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `levigav-com` in your global stylesheet:
@@ -234,7 +234,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `html` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#121110` — grounded in `var(--panel)` in `:root`
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.btn--give:hover { background: yellow }` (`#ffff00`)
+- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.footer__cols nav button:hover { color: yellow }` (`#ffff00`)
 - **Secondary / Muted Copy**: `#8f8a82` — grounded in `var(--fg-3)` in `:root`
 - **Structural Hairline Border**: `#141414` — grounded in `var(--line)` in `:root` (`ffffff14`)
 - **Variable Token (`--panel-2`)**: `#191816` — grounded in `var(--panel-2)` in `:root`
@@ -254,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 37.44px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding
 - **Media Queries**: `@media (max-width:760px)`, `@media (max-width:1100px)`, `@media (min-width:901px) and (max-width:1100px)`, `@media (max-width:900px)`
-- **Corner Radii**: `6px`, `8px`, `var(--r-mega)`, `50%`
+- **Corner Radii**: `6px`, `8px`, `50%`, `999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Instrument Serif`
@@ -262,26 +262,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `JetBrains Mono Variable`
 - **H1 Display Rule**: live computed `h1` (`font-size: 216px`, `line-height: 172.8px`, `font-weight: 400`, `letter-spacing: -5.4px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 244.8px`, `line-height: 190.944px`, `font-weight: 400`, `letter-spacing: -9.792px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(16px,1.25vw,21px)`, `line-height: 1.2`, `letter-spacing: -.03em`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 16px`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: 9px`, `letter-spacing: .1em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `levigav-com` (`Levi Gavrilut · I build what I want to exist`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `levigav-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1440x346px`) hosting `Levi Gavrilut · I build what I want ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-edition="gold"`, `data-welcome="out"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `levigav-com`)` (`levigav-com`) adapts across `@media (max-width:760px)`, `@media (max-width:1100px)`, `@media (min-width:901px) and (max-width:1100px)`, `@media (max-width:900px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.45,0,.55,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`1440x346px`) hosting `Levi Gavrilut · I build what I want ` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-edition="gold"`, `data-welcome="out"`, `data-l="en"`, `data-l="ro"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — levigav-com)** (`levigav-com`) adapts across `@media (max-width:760px)`, `@media (max-width:1100px)`, `@media (min-width:901px) and (max-width:1100px)`, `@media (max-width:900px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.45,0,.55,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.prologue> — `Levi Gavrilut`)**:
    - DOM & Selectors: Landmark `<section class="prologue is-quiet">` presenting display lead `Levi Gavrilut` and copy excerpt *"G picks Gold, S picks Street. You can switch any time. · G alege "* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#000000` background with `#ffffff` headline `Levi Gavrilut`.
 3. **Primary Showcase & Content Grid (<article.pro-verse> — `07 Gethsemane`)**:
-   - DOM & Selectors: Landmark `<article class="pro-verse">` rendering section `07 Gethsemane` with copy *"Prologue · best with sound"*, asset references (`1sm_p255ynpf-.css`, `2fu8m418vo0kb.css`, `2fo6lh-lqntob.css`, `2w31v64880cal.css`), and grid rule `html { overflow-x:hidden }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.pro-verse> — `07 Gethsemane`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 37.44px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="pro-verse">` rendering section `07 Gethsemane` with copy *"Prologue · best with sound"*, asset references (`1sm_p255ynpf-.css`, `2fu8m418vo0kb.css`, `2fo6lh-lqntob.css`, `2w31v64880cal.css`), and grid rule `img { height:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.pro-verse> — 07 Gethsemane)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 37.44px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.hero> — `08 The Cross`)**:
-   - DOM & Selectors: Landmark `<section class="hero shell">` framing `08 The Cross` and `10 The Burial` (*"Faith. Code. A story."*) with `#121110` surface cards, `#ffff00` accents, and `html.lenis body { height:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hero> — `08 The Cross`)` uses `6px`, `8px`, `var(--r-mega)`, `50%` radii, `#ffff00` highlights, and assets (1sm_p255ynpf-.css, 2fu8m418vo0kb.css, 2fo6lh-lqntob.css).
+   - DOM & Selectors: Landmark `<section class="hero shell">` framing `08 The Cross` and `10 The Burial` (*"Faith. Code. A story."*) with `#121110` surface cards, `#ffff00` accents, and `button { cursor:pointer;background:0 0;border:0;padding:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hero> — 08 The Cross)** uses `6px`, `8px`, `50%`, `999px` radii, `#ffff00` highlights, and assets (1sm_p255ynpf-.css, 2fu8m418vo0kb.css, 2fo6lh-lqntob.css).
 5. **Colophon & Global Directory Footer (<footer.in-prologue> — `https://levigav.com`)**:
    - DOM & Selectors: Landmark `<footer class="in-prologue">` anchoring `Levi Gavrilut · I build what I w` footer links (`Overview · Index · Archive · About · Contact`), copy *"or scroll at your own pace"*, and `#141414` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.in-prologue> — `https://levigav.com`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `37.44px` grid gap and attributes (data-edition="gold", data-welcome="out", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.in-prologue> — https://levigav.com)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `37.44px` grid gap and attributes (data-edition="gold", data-welcome="out", data-l="en").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"G picks Gold, S picks Street. You can switch any time. · G alege Gold, S alege Str..."*
@@ -292,20 +292,22 @@ Scaffold `levigav-com` (`Levi Gavrilut · I build what I want to exist`) with th
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.45,0,.55,1)`
 - **Extracted Stylesheet Rules (`levigav-com`)**:
-- `after { box-sizing:border-box }`
-- `html { overflow-x:hidden }`
-- `html.lenis body { height:auto }`
 - `.lenis.lenis-smooth { scroll-behavior:auto!important }`
-- `.lenis.lenis-stopped { overflow:clip }`
+- `img { height:auto }`
+- `button { cursor:pointer;background:0 0;border:0;padding:0 }`
+- `.sprite { width:0;height:0;position:absolute;overflow:hidden }`
+- `.wrap { width:100%;max-width:var(--max);padding-inline:var(--gutter);margin-inli... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.btn`**: `transition: transform .5s var(--ease), background .35s, box-shadow .35s` extracted from `levigav-com` stylesheet.
-- **Selector `.btn svg`**: `transition: transform .45s var(--ease)` extracted from `levigav-com` stylesheet.
 - **Selector `.btn--give:before`**: `transition: transform .9s var(--ease)` extracted from `levigav-com` stylesheet.
+- **Selector `.pill`**: `transition: transform .45s var(--ease), box-shadow .35s, background .35s` extracted from `levigav-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.nav>` and `<article.pro-verse>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `2156px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Levi Gavrilut (0%).
+- **Dynamic Hero Entry Choreography (`levigav-com`)**: Orchestrate `<section.prologue>` (`Levi Gavrilut`, `216.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`levigav-com`)**: Implement `wheel` progression up to `2156px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`levigav-com`)**: Levi Gavrilut (0%).
+- **Hover & State Micro-Physics (`levigav-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.prologue>` and `<article.pro-verse>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `levigav-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: grail-app-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "grail-app-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Grail: Real-world quests, every day** (`https://grail-app.com/`). Grail pulls you out of autopilot with one real-world quest a day. Grow four stats: Strength, Intellect, Charisma, Wisdom. When you gradua...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#c9a24a`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#c9a24a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `PP Pangaia` for display copy (`RECLAIMYOURLIFE`) with `Switzer` and `SF Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1336px` container bounds (`gap: 24px`, padding `16px`) with `cubic-bezier(.32,.72,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1336px` container bounds (`gap: 24px`, padding `16px`) with `cubic-bezier(.32,.72,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -63,10 +63,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1c1c1e` | `var(--shell-text)` in `:root` |
 | **Interactive Accent / Highlight** | `#c9a24a` | `var(--accent)` in `:root` |
-| **Secondary / Muted Copy** | `#71717a` | `var(--landing-text-secondary)` in `:root` |
-| **Structural Hairline Border** | `#010102` | `var(--landing-border)` in `:root` (`18181b0f`) |
+| **Secondary / Muted Copy** | `#8e8e93` | `var(--text-secondary)` in `:root` |
+| **Structural Hairline Border** | `#242424` | `var(--pill-border)` in `:root` (`ffffff24`) |
 | **Variable Token (`--bg-secondary`)** | `#f2f2f7` | `var(--bg-secondary)` in `:root` |
-| **Variable Token (`--text-secondary`)** | `#8e8e93` | `var(--text-secondary)` in `:root` |
 | **Variable Token (`--text-tertiary`)** | `#c7c7cc` | `var(--text-tertiary)` in `:root` |
 | **Variable Token (`--text-quaternary`)** | `#d1d1d6` | `var(--text-quaternary)` in `:root` |
 | **Variable Token (`--tint`)** | `#007aff` | `var(--tint)` in `:root` |
@@ -118,11 +117,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .001ms!important` extracted from `grail-app-com` stylesheet.
-- **Selector `:root`**: `transition: cubic-bezier(.32,.72,0,1)` extracted from `grail-app-com` stylesheet.
 - **Selector `._decline_1lt29_49`**: `transition: background .2s,transform .2s,border-color .2s,color .2s` extracted from `grail-app-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.32,.72,0,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.sr-only>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `._kicker_1bp3t_50`**: `transition: color .4s` extracted from `grail-app-com` stylesheet.
+- **Selector `._title_1bp3t_40 h1 em`**: `transition: color .4s` extracted from `grail-app-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.32,.72,0,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11728px`, deepest scrollY reached `10828px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -144,12 +143,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ | H1: RECLAIMYOURLIFE                                                | │
 │ | Substrate: #000000 | Ink: #ffffff | Accent: #c9a24a                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.sr-only>) max-w: 1336px                    | │
+│ | SHOWCASE GRID (<section>) max-w: 1336px                            | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Everyone's out living. You'r |  | Same week, over and over, un | | │
+│ | | One real-world quest a day.  |  | Same week, over and over, un | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section>) — Now there’s a clock o                  | │
+│ | DETAIL MODULE (<section:nth(2)>) — It starts as one ques           | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer>            ) | https://grail-app.com/               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -165,11 +164,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ | HERO STAGE (<section.home-root>) — 390px Vertical Lead             | │
 │ | H1: RECLAIMYOURLIFE                                                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.sr-only>) — 1-Col Stack                   | │
-│ | [ Item 1: Everyone's out living. You're watching them do it...   ] | │
+│ | SHOWCASE STACK (<section>) — 1-Col Stack                           | │
+│ | [ Item 1: One real-world quest a day. Four stats that go u       ] | │
 │ | [ Item 2: Same week, over and over, until you can't tell t       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section>) — 1-Col (Now there’s a cloc)              | │
+│ | DETAIL STACK (<section:nth(2)>) — 1-Col (It starts as one q)       | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer>            ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -177,15 +176,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `grail-app-com`)**:
-   - Landmark `<header class="lenis">` (`1440x900px`) hosting `Grail: Real-world quests, every day` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-controls="true"`, `data-guild-title="true"`, `data-tile="true"`, `data-side="right"`), and stylesheet rule `after { box-sizing:border-box;margin:0;padding:0 }`.
+   - Landmark `<header class="lenis">` (`1440x900px`) hosting `Grail: Real-world quests, every day` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-controls="true"`, `data-guild-title="true"`), and stylesheet rule `root { width:100%;height:100% }`.
 2. **Hero Stage & Focal Lead (<section.home-root> — `RECLAIMYOURLIFE`)**:
    - Landmark `<section class="home-root">` presenting display lead `RECLAIMYOURLIFE` and copy excerpt *"One real-world quest a day. Four stats that go up when you do thi"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<section.sr-only> — `Everyone's out living. You're watc`)**:
-   - Landmark `<section class="sr-only">` rendering section `Everyone's out living. You're watching them do it...` with copy *"Same week, over and over, until you can't tell them apart. You ke"*, asset references (`Fav.svg`, `Fav.png`, `Switzer-Variable.woff2`, `PPPangaia-Light.woff2`), and grid rule `root { width:100%;height:100% }`.
-4. **Interactive Detail & Feature Matrix (<section> — `Same week, over and over, until yo`)**:
-   - Landmark `<section>` landmark framing `Same week, over and over, until you can't tell t` and `Now there’s a clock on it. Forty-eight hours to ` (*"Now there’s a clock on it. Forty-eight hours to go do the thing, "*) with `#1c1c1e` surface cards, `#c9a24a` accents, and `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`.
+3. **Primary Showcase & Content Grid (<section> — `One real-world quest a day. Four s`)**:
+   - Landmark `<section>` landmark rendering section `One real-world quest a day. Four stats that go u` with copy *"Same week, over and over, until you can't tell them apart. You ke"*, asset references (`Fav.svg`, `Fav.png`, `Switzer-Variable.woff2`, `PPPangaia-Light.woff2`), and grid rule `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`.
+4. **Interactive Detail & Feature Matrix (<section:nth(2)> — `Same week, over and over, until yo`)**:
+   - Landmark `<section>` landmark framing `Same week, over and over, until you can't tell t` and `It starts as one quest.` (*"It starts as one quest."*) with `#1c1c1e` surface cards, `#c9a24a` accents, and `._copy_1lt29_33 { flex:320px;margin:0;font-size:13px;line-height:1.45 }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://grail-app.com/`)**:
-   - Landmark `<footer>` landmark anchoring `Grail: Real-world quests, every ` footer links (`Overview · Index · Archive · About · Contact`), copy *"Not 24, since a day is too easy to lose to work or weather o"*, and `#010102` structural dividers.
+   - Landmark `<footer>` landmark anchoring `Grail: Real-world quests, every ` footer links (`Overview · Index · Archive · About · Contact`), copy *"It rarely stays that way."*, and `#242424` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `RECLAIMYOURLIFE` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `8%`): Active landmark `QUEST ACCEPTED. CLOCK’S RUNNING.` · sticky/fixed elements: `3`
@@ -212,7 +211,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#c9a24a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `PP Pangaia` for display copy (`RECLAIMYOURLIFE`) with `Switzer` and `SF Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1336px` container bounds (`gap: 24px`, padding `16px`) with `cubic-bezier(.32,.72,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1336px` container bounds (`gap: 24px`, padding `16px`) with `cubic-bezier(.32,.72,0,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `grail-app-com` in your global stylesheet:
@@ -243,10 +242,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#1c1c1e` — grounded in `var(--shell-text)` in `:root`
 - **Interactive Accent / Highlight**: `#c9a24a` — grounded in `var(--accent)` in `:root`
-- **Secondary / Muted Copy**: `#71717a` — grounded in `var(--landing-text-secondary)` in `:root`
-- **Structural Hairline Border**: `#010102` — grounded in `var(--landing-border)` in `:root` (`18181b0f`)
+- **Secondary / Muted Copy**: `#8e8e93` — grounded in `var(--text-secondary)` in `:root`
+- **Structural Hairline Border**: `#242424` — grounded in `var(--pill-border)` in `:root` (`ffffff24`)
 - **Variable Token (`--bg-secondary`)**: `#f2f2f7` — grounded in `var(--bg-secondary)` in `:root`
-- **Variable Token (`--text-secondary`)**: `#8e8e93` — grounded in `var(--text-secondary)` in `:root`
 - **Variable Token (`--text-tertiary`)**: `#c7c7cc` — grounded in `var(--text-tertiary)` in `:root`
 - **Variable Token (`--text-quaternary`)**: `#d1d1d6` — grounded in `var(--text-quaternary)` in `:root`
 - **Variable Token (`--tint`)**: `#007aff` — grounded in `var(--tint)` in `:root`
@@ -277,45 +275,46 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `grail-app-com` (`Grail: Real-world quests, every day`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `grail-app-com`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x900px`) hosting `Grail: Real-world quests, every day` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-controls="true"`, `data-guild-title="true"`, `data-tile="true"`, `data-side="right"`), and stylesheet rule `after { box-sizing:border-box;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `grail-app-com`)` (`grail-app-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:768px)`, `@media (max-width:560px)`, `@media (max-width:720px)` with `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x900px`) hosting `Grail: Real-world quests, every day` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-controls="true"`, `data-guild-title="true"`), and stylesheet rule `root { width:100%;height:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — grail-app-com)** (`grail-app-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:768px)`, `@media (max-width:560px)`, `@media (max-width:720px)` with `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.home-root> — `RECLAIMYOURLIFE`)**:
    - DOM & Selectors: Landmark `<section class="home-root">` presenting display lead `RECLAIMYOURLIFE` and copy excerpt *"One real-world quest a day. Four stats that go up when you do thi"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `RECLAIMYOURLIFE`.
-3. **Primary Showcase & Content Grid (<section.sr-only> — `Everyone's out living. You're watc`)**:
-   - DOM & Selectors: Landmark `<section class="sr-only">` rendering section `Everyone's out living. You're watching them do it...` with copy *"Same week, over and over, until you can't tell them apart. You ke"*, asset references (`Fav.svg`, `Fav.png`, `Switzer-Variable.woff2`, `PPPangaia-Light.woff2`), and grid rule `root { width:100%;height:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sr-only> — `Everyone's out living. You're watc`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1336px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section> — `Same week, over and over, until yo`)**:
-   - DOM & Selectors: Landmark `<section>` landmark framing `Same week, over and over, until you can't tell t` and `Now there’s a clock on it. Forty-eight hours to ` (*"Now there’s a clock on it. Forty-eight hours to go do the thing, "*) with `#1c1c1e` surface cards, `#c9a24a` accents, and `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section> — `Same week, over and over, until yo`)` uses `3px`, `16px`, `999px`, `50%` radii, `#c9a24a` highlights, and assets (Fav.svg, Fav.png, Switzer-Variable.woff2).
+3. **Primary Showcase & Content Grid (<section> — `One real-world quest a day. Four s`)**:
+   - DOM & Selectors: Landmark `<section>` landmark rendering section `One real-world quest a day. Four stats that go u` with copy *"Same week, over and over, until you can't tell them apart. You ke"*, asset references (`Fav.svg`, `Fav.png`, `Switzer-Variable.woff2`, `PPPangaia-Light.woff2`), and grid rule `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section> — One real-world quest a day. Four s)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1336px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section:nth(2)> — `Same week, over and over, until yo`)**:
+   - DOM & Selectors: Landmark `<section>` landmark framing `Same week, over and over, until you can't tell t` and `It starts as one quest.` (*"It starts as one quest."*) with `#1c1c1e` surface cards, `#c9a24a` accents, and `._copy_1lt29_33 { flex:320px;margin:0;font-size:13px;line-height:1.45 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section:nth(2)> — Same week, over and over, until yo)** uses `3px`, `16px`, `999px`, `50%` radii, `#c9a24a` highlights, and assets (Fav.svg, Fav.png, Switzer-Variable.woff2).
 5. **Colophon & Global Directory Footer (<footer> — `https://grail-app.com/`)**:
-   - DOM & Selectors: Landmark `<footer>` landmark anchoring `Grail: Real-world quests, every ` footer links (`Overview · Index · Archive · About · Contact`), copy *"Not 24, since a day is too easy to lose to work or weather o"*, and `#010102` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer> — `https://grail-app.com/`)` aligns to `1336px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `24px` grid gap and attributes (data-controls="true", data-guild-title="true", data-tile="true").
+   - DOM & Selectors: Landmark `<footer>` landmark anchoring `Grail: Real-world quests, every ` footer links (`Overview · Index · Archive · About · Contact`), copy *"It rarely stays that way."*, and `#242424` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer> — https://grail-app.com/)** aligns to `1336px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `16px` lateral canvas padding with `24px` grid gap and attributes (data-controls="true", data-guild-title="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"One real-world quest a day. Four stats that go up when you do things out in the wo..."*
 - Copy Excerpt 2: *"Same week, over and over, until you can't tell them apart. You keep meaning to do..."*
-- Copy Excerpt 3: *"Now there’s a clock on it. Forty-eight hours to go do the thing, because “later” i..."*
-- Copy Excerpt 4: *"Not 24, since a day is too easy to lose to work or weather or a bad mood. Two days..."*
+- Copy Excerpt 3: *"It starts as one quest."*
+- Copy Excerpt 4: *"It rarely stays that way."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.32,.72,0,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`grail-app-com`)**:
-- `after { box-sizing:border-box;margin:0;padding:0 }`
 - `root { width:100%;height:100% }`
 - `button { font-family:var(--font-sans);cursor:pointer;font-size:inherit;background... }`
-- `textarea { font-family:var(--font-sans);background:0 0;border:none;outline:none }`
-- `focus-visible { outline-offset:2px;border-radius:3px;outline:2px solid fffffff2;box-shad... }`
+- `._copy_1lt29_33 { flex:320px;margin:0;font-size:13px;line-height:1.45 }`
+- `._link_1lt29_39:hover { color:fff }`
+- `._accept_1lt29_48 { color:1a1018;background:ecd2f3;border:none }`
 - **Per-Selector Transition Rules**:
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: .001ms!important` extracted from `grail-app-com` stylesheet.
-- **Selector `:root`**: `transition: cubic-bezier(.32,.72,0,1)` extracted from `grail-app-com` stylesheet.
 - **Selector `._decline_1lt29_49`**: `transition: background .2s,transform .2s,border-color .2s,color .2s` extracted from `grail-app-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.32,.72,0,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.sr-only>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `._kicker_1bp3t_50`**: `transition: color .4s` extracted from `grail-app-com` stylesheet.
+- **Selector `._title_1bp3t_40 h1 em`**: `transition: color .4s` extracted from `grail-app-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.32,.72,0,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11728px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: RECLAIMYOURLIFE (0%) -> QUEST ACCEPTED. CLOCK’S RUN... (8%) -> QUEST ACCEPTED. CLOCK’S RUN... (24%) -> WHAT WAS THAT LIKE? (39%) -> THEKNIGHT (63%) -> EVERY QUEST LANDS SOMEWHERE. (79%) -> QUEST ACCEPTED. CLOCK’S RUN... (94%) -> QUEST ACCEPTED. CLOCK’S RUN... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.15s, 0.15s ease, ease`.
+- **Dynamic Hero Entry Choreography (`grail-app-com`)**: Orchestrate `<section.home-root>` (`RECLAIMYOURLIFE`, `145.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.32,.72,0,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`grail-app-com`)**: Implement `native` progression up to `11728px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`grail-app-com`)**: RECLAIMYOURLIFE (0%) -> QUEST ACCEPTED. CLOCK’S RUN... (8%) -> QUEST ACCEPTED. CLOCK’S RUN... (24%) -> WHAT WAS THAT LIKE? (39%) -> THEKNIGHT (63%) -> EVERY QUEST LANDS SOMEWHERE. (79%) -> QUEST ACCEPTED. CLOCK’S RUN... (94%) -> QUEST ACCEPTED. CLOCK’S RUN... (100%).
+- **Hover Micro-Interaction (`grail-app-com` · `primary_cta`)**: Animate `transform, backgroundColor, boxShadow` with `0.15s, 0.15s ease, ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `grail-app-com`.

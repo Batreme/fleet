@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: gpg-dops-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "gpg-dops-agency"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#003c97` ink, `#7fa1d5` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#003c97` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: gpg-dops-agency
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Garvinpromo** (`https://gpg.dops.agency/`). Welcome to Garvin Promotion Group, a leading provider of rebate management, spiffs, and loyalty incentive programs
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#003c97` ink, `#7fa1d5` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#003c97` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#003c97` primary typography and `#7fa1d5` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#003c97` accents.
   - **Grounded Typographic Hierarchy**: Uses `PPMori` across display (`Welcome to Garvin Promotion Group, a`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1181px` container bounds (`gap: 13px`, padding `30px`) with `cubic-bezier(.37,0,.63,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1181px` container bounds (`gap: 13px`, padding `30px`) with `cubic-bezier(.37,0,.63,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -60,12 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#003c97` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#b0c8eb` | `:before { background-color: #b0c8eb }` |
-| **Interactive Accent / Highlight** | `#7fa1d5` | `.btn--point__c { background-color: #7fa1d5 }` |
-| **Secondary / Muted Copy** | `#898995` | live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#7fa1d5` | `:before { border: #7fa1d5 }` |
-| **Variable Token (`--vc-clr-primary`)** | `#000000` | `var(--vc-clr-primary)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#dddddd` | `.input:after { background-color: #dddddd }` |
+| **Interactive Accent / Highlight** | `#003c97` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#686f7a` | live computed `footer` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c0c0c0` | `fieldset { border: #c0c0c0 }` |
 | **Variable Token (`--vc-clr-secondary`)** | `#090f20` | `var(--vc-clr-secondary)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -100,8 +99,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 65.28px`, `font-weight: 400`, `letter-spacing: -3.2px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 96px`, `line-height: 94.08px`, `font-weight: 400`, `letter-spacing: -4.8px`).
-- **Body Copy**: live computed `body` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`); rule `)body` (`line-height: 1`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,11 +110,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.37,0,.63,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media screen and (min-width:1025px)`**: `transition: opacity .4s` extracted from `gpg-dops-agency` stylesheet.
 - **Selector `img.lazy-load[data-v-db3a31aa]`**: `transition: filter .3s,opacity .3s` extracted from `gpg-dops-agency` stylesheet.
 - **Selector `.btn[data-v-db37a4ce]`**: `transition: opacity .4s` extracted from `gpg-dops-agency` stylesheet.
+- **Selector `.btn--point__arrow[data-v-db37a4ce]`**: `transition: transform .55s linear .12s,opacity .15s linear .12s` extracted from `gpg-dops-agency` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.37,0,.63,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.carousel:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `18850px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -135,14 +134,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.carousel> (w=1440px)                          | │
 │ | H1: Welcome to Garvin Promotion Group, a leading prov...           | │
-│ | Substrate: #ffffff | Ink: #003c97 | Accent: #7fa1d5                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #003c97                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.carousel:nth(2)>) max-w: 1181px            | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Garvin Promotion Group       |  | Clients success Clients succ | | │
+│ | | Clients success Clients succ |  | Garvin Promotion Group 10220 | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.preloader--initia) — Garvin Promotion Grou | │
+│ | DETAIL MODULE (<section.c-2>) — Welcome to Garvin Pro              | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer>     ) | https://gpg.dops.agency/             │
 └────────────────────────────────────────────────────────────────────────┘
@@ -159,10 +158,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ | H1: Welcome to Garvin Promotion Group, a leading prov...           | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.carousel:nth() — 1-Col Stack              | │
-│ | [ Item 1: Garvin Promotion Group                                 ] | │
-│ | [ Item 2: Clients success Clients success                        ] | │
+│ | [ Item 1: Clients success Clients success                        ] | │
+│ | [ Item 2: Garvin Promotion Group 10220 South 51st Street P       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.preloader--init) — 1-Col (Garvin Promotion G) │
+│ | DETAIL STACK (<section.c-2>) — 1-Col (Welcome to Garvin )          | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.footer>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -170,15 +169,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `gpg-dops-agency`)**:
-   - Landmark `<header class="header header--light">` (`1430x79px`) hosting `Garvinpromo` navigation (`Services Services · About us About us · Let's Talk`), DOM attributes (`data-v-537c3597`, `data-v-5f87b270`, `data-v-05812e15`, `data-v-f8de3fbd`), and stylesheet rule `svg { display:block;height:100%;width:100% }`.
+   - Landmark `<header class="header header--light">` (`1430x79px`) hosting `Garvinpromo` navigation (`Services Services · About us About us · Let's Talk`), DOM attributes (`data-v-5f87b270`, `data-v-05812e15`, `data-v-f8de3fbd`, `data-v-d171fbed`), and stylesheet rule `.carousel { box-sizing:border-box;overscroll-behavior:none;position:relative;text-al... }`.
 2. **Hero Stage & Focal Lead (<section.carousel> — `Welcome to Garvin Promotion Group,`)**:
-   - Landmark `<section class="carousel home-strategic__carousel">` presenting display lead `Welcome to Garvin Promotion Group, a leading prov...` and copy excerpt *"Garvin Promotion Group"* over `#ffffff` canvas and `#003c97` ink.
-3. **Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Garvin Promotion Group`)**:
-   - Landmark `<section class="carousel">` rendering section `Garvin Promotion Group` with copy *"Clients success Clients success"*, asset references (`garvinpromo.com`, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`), and grid rule `ellipse { animation:circle-5f87b270 1.8s ease infinite }`.
-4. **Interactive Detail & Feature Matrix (<section.preloader--initial> — `Clients success Clients success`)**:
-   - Landmark `<section class="preloader--initial">` framing `Clients success Clients success` and `Garvin Promotion Group 10220 South 51st Street P` (*"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*) with `#b0c8eb` surface cards, `#7fa1d5` accents, and `ellipse:first-child { animation-delay:.12s!important }`.
+   - Landmark `<section class="carousel home-strategic__carousel">` presenting display lead `Welcome to Garvin Promotion Group, a leading prov...` and copy excerpt *"Clients success Clients success"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Clients success Clients success`)**:
+   - Landmark `<section class="carousel">` rendering section `Clients success Clients success` with copy *"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*, asset references (`garvinpromo.com`, `PPMori-Regular.87a8c06a.woff2`, `PPMori-SemiBold.ae7907fb.woff2`, `home-top-poster.webp`), and grid rule `.carousel__track { display:flex;padding:0!important;position:relative }`.
+4. **Interactive Detail & Feature Matrix (<section.c-2> — `Garvin Promotion Group 10220 South`)**:
+   - Landmark `<section class="c-2">` framing `Garvin Promotion Group 10220 South 51st Street P` and `Welcome to Garvin Promotion Group, a leading pro` (*"Welcome to Garvin Promotion Group, a leading provider of rebate m"*) with `#dddddd` surface cards, `#003c97` accents, and `.carousel--rtl .carousel__prev { left:auto;right:0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://gpg.dops.agency/`)**:
-   - Landmark `<footer class="footer bg-dark">` anchoring `Garvinpromo` footer links (`Services Services · About us About us · Let's Talk`), copy *"Welcome to Garvin Promotion Group, a leading provider of reb"*, and `#7fa1d5` structural dividers.
+   - Landmark `<footer class="footer bg-dark">` anchoring `Garvinpromo` footer links (`Services Services · About us About us · Let's Talk`), copy *"Discover our services Discover our services"*, and `#c0c0c0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Welcome to Garvin Promotion Group, a leading prov...` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Section @ 5%` · sticky/fixed elements: `0`
@@ -204,13 +203,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `gpg-dops-agency` (**Garvinpromo** — `https://gpg.dops.agency/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#003c97` ink, `#7fa1d5` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#003c97` accent).
 - **Identity & Domain Context**: Welcome to Garvin Promotion Group, a leading provider of rebate management, spiffs, and loyalty incentive programs
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#003c97`, **Accent / Highlight**: `#7fa1d5`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#003c97`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#003c97` primary typography and `#7fa1d5` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#003c97` accents.
   - **Grounded Typographic Hierarchy**: Uses `PPMori` across display (`Welcome to Garvin Promotion Group, a`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1181px` container bounds (`gap: 13px`, padding `30px`) with `cubic-bezier(.37,0,.63,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1181px` container bounds (`gap: 13px`, padding `30px`) with `cubic-bezier(.37,0,.63,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `gpg-dops-agency` in your global stylesheet:
@@ -238,12 +237,11 @@ Declare and consume these exact custom properties extracted from `gpg-dops-agenc
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#003c97` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#b0c8eb` — grounded in `:before { background-color: #b0c8eb }`
-- **Interactive Accent / Highlight**: `#7fa1d5` — grounded in `.btn--point__c { background-color: #7fa1d5 }`
-- **Secondary / Muted Copy**: `#898995` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#7fa1d5` — grounded in `:before { border: #7fa1d5 }`
-- **Variable Token (`--vc-clr-primary`)**: `#000000` — grounded in `var(--vc-clr-primary)` in `:root`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `.input:after { background-color: #dddddd }`
+- **Interactive Accent / Highlight**: `#003c97` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#686f7a` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#c0c0c0` — grounded in `fieldset { border: #c0c0c0 }`
 - **Variable Token (`--vc-clr-secondary`)**: `#090f20` — grounded in `var(--vc-clr-secondary)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -262,51 +260,53 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 65.28px`, `font-weight: 400`, `letter-spacing: -3.2px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 96px`, `line-height: 94.08px`, `font-weight: 400`, `letter-spacing: -4.8px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `gpg-dops-agency` (`Garvinpromo`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `gpg-dops-agency`)**:
-   - DOM & Selectors: Landmark `<header class="header header--light">` (`1430x79px`) hosting `Garvinpromo` navigation (`Services Services · About us About us · Let's Talk`), DOM attributes (`data-v-537c3597`, `data-v-5f87b270`, `data-v-05812e15`, `data-v-f8de3fbd`), and stylesheet rule `svg { display:block;height:100%;width:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `gpg-dops-agency`)` (`gpg-dops-agency`) adapts across `@media screen and (min-width:1025px)`, `@media screen and (max-width:1850px)`, `@media (max-width:1024px)`, `@media screen and (max-width:960px)` with `cubic-bezier(.37,0,.63,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Services Services · About us About us · Let's Talk`.
+   - DOM & Selectors: Landmark `<header class="header header--light">` (`1430x79px`) hosting `Garvinpromo` navigation (`Services Services · About us About us · Let's Talk`), DOM attributes (`data-v-5f87b270`, `data-v-05812e15`, `data-v-f8de3fbd`, `data-v-d171fbed`), and stylesheet rule `.carousel { box-sizing:border-box;overscroll-behavior:none;position:relative;text-al... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — gpg-dops-agency)** (`gpg-dops-agency`) adapts across `@media screen and (min-width:1025px)`, `@media screen and (max-width:1850px)`, `@media (max-width:1024px)`, `@media screen and (max-width:960px)` with `cubic-bezier(.37,0,.63,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Services Services · About us About us · Let's Talk`.
 2. **Hero Stage & Focal Lead (<section.carousel> — `Welcome to Garvin Promotion Group,`)**:
-   - DOM & Selectors: Landmark `<section class="carousel home-strategic__carousel">` presenting display lead `Welcome to Garvin Promotion Group, a leading prov...` and copy excerpt *"Garvin Promotion Group"* over `#ffffff` canvas and `#003c97` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#003c97` headline `Welcome to Garvin Promotion Group, a leading prov...`.
-3. **Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Garvin Promotion Group`)**:
-   - DOM & Selectors: Landmark `<section class="carousel">` rendering section `Garvin Promotion Group` with copy *"Clients success Clients success"*, asset references (`garvinpromo.com`, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`), and grid rule `ellipse { animation:circle-5f87b270 1.8s ease infinite }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Garvin Promotion Group`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1181px`, `gap: 13px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.preloader--initial> — `Clients success Clients success`)**:
-   - DOM & Selectors: Landmark `<section class="preloader--initial">` framing `Clients success Clients success` and `Garvin Promotion Group 10220 South 51st Street P` (*"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*) with `#b0c8eb` surface cards, `#7fa1d5` accents, and `ellipse:first-child { animation-delay:.12s!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.preloader--initial> — `Clients success Clients success`)` uses `90px`, `50%`, `4px`, `35px` radii, `#7fa1d5` highlights, and assets (garvinpromo.com, favicon.ico, favicon-16x16.png).
+   - DOM & Selectors: Landmark `<section class="carousel home-strategic__carousel">` presenting display lead `Welcome to Garvin Promotion Group, a leading prov...` and copy excerpt *"Clients success Clients success"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Welcome to Garvin Promotion Group, a leading prov...`.
+3. **Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Clients success Clients success`)**:
+   - DOM & Selectors: Landmark `<section class="carousel">` rendering section `Clients success Clients success` with copy *"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*, asset references (`garvinpromo.com`, `PPMori-Regular.87a8c06a.woff2`, `PPMori-SemiBold.ae7907fb.woff2`, `home-top-poster.webp`), and grid rule `.carousel__track { display:flex;padding:0!important;position:relative }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.carousel:nth(2)> — Clients success Clients success)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1181px`, `gap: 13px`) on desktop and Single-column vertical stack at `390px` viewport width with `30px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.c-2> — `Garvin Promotion Group 10220 South`)**:
+   - DOM & Selectors: Landmark `<section class="c-2">` framing `Garvin Promotion Group 10220 South 51st Street P` and `Welcome to Garvin Promotion Group, a leading pro` (*"Welcome to Garvin Promotion Group, a leading provider of rebate m"*) with `#dddddd` surface cards, `#003c97` accents, and `.carousel--rtl .carousel__prev { left:auto;right:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.c-2> — Garvin Promotion Group 10220 South)** uses `90px`, `50%`, `4px`, `35px` radii, `#003c97` highlights, and assets (garvinpromo.com, PPMori-Regular.87a8c06a.woff2, PPMori-SemiBold.ae7907fb.woff2).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://gpg.dops.agency/`)**:
-   - DOM & Selectors: Landmark `<footer class="footer bg-dark">` anchoring `Garvinpromo` footer links (`Services Services · About us About us · Let's Talk`), copy *"Welcome to Garvin Promotion Group, a leading provider of reb"*, and `#7fa1d5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://gpg.dops.agency/`)` aligns to `1181px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `30px` lateral canvas padding with `13px` grid gap and attributes (data-v-537c3597, data-v-5f87b270, data-v-05812e15).
+   - DOM & Selectors: Landmark `<footer class="footer bg-dark">` anchoring `Garvinpromo` footer links (`Services Services · About us About us · Let's Talk`), copy *"Discover our services Discover our services"*, and `#c0c0c0` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://gpg.dops.agency/)** aligns to `1181px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `30px` lateral canvas padding with `13px` grid gap and attributes (data-v-5f87b270, data-v-05812e15, data-v-f8de3fbd).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"Garvin Promotion Group"*
-- Copy Excerpt 2: *"Clients success Clients success"*
-- Copy Excerpt 3: *"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*
-- Copy Excerpt 4: *"Welcome to Garvin Promotion Group, a leading provider of rebate management, spiffs..."*
+- Copy Excerpt 1: *"Clients success Clients success"*
+- Copy Excerpt 2: *"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*
+- Copy Excerpt 3: *"Welcome to Garvin Promotion Group, a leading provider of rebate management, spiffs..."*
+- Copy Excerpt 4: *"Discover our services Discover our services"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.37,0,.63,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`gpg-dops-agency`)**:
-- `svg { display:block;height:100%;width:100% }`
-- `ellipse { animation:circle-5f87b270 1.8s ease infinite }`
-- `ellipse:first-child { animation-delay:.12s!important }`
-- `hover ellipse { animation:circle-5f87b270 1s ease infinite forwards;animation-iteration-... }`
-- `before { content:"";display:block;height:100%;position:absolute;top:0;width:100% }`
+- `.carousel { box-sizing:border-box;overscroll-behavior:none;position:relative;text-al... }`
+- `.carousel__track { display:flex;padding:0!important;position:relative }`
+- `.carousel--rtl .carousel__prev { left:auto;right:0 }`
+- `.carousel__pagination { display:flex;justify-content:center;line-height:0;list-style:none;margin... }`
+- `.carousel__pagination-button--act... { background-color:var(--vc-pgn-active-color) }`
 - **Per-Selector Transition Rules**:
-- **Selector `media screen and (min-width:1025px)`**: `transition: opacity .4s` extracted from `gpg-dops-agency` stylesheet.
 - **Selector `img.lazy-load[data-v-db3a31aa]`**: `transition: filter .3s,opacity .3s` extracted from `gpg-dops-agency` stylesheet.
 - **Selector `.btn[data-v-db37a4ce]`**: `transition: opacity .4s` extracted from `gpg-dops-agency` stylesheet.
+- **Selector `.btn--point__arrow[data-v-db37a4ce]`**: `transition: transform .55s linear .12s,opacity .15s linear .12s` extracted from `gpg-dops-agency` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.37,0,.63,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.carousel:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `18850px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Welcome to Garvin Promotion... (0%) -> Section @ 5% (5%) -> Section @ 21% (21%) -> Rebate fulfillment (31%) -> Section @ 52% (52%) -> Section @ 68% (68%) -> Clients Success (76%) -> Liquor Importer Runs Consum... (80%).
-- **Multi-Page Routes**: Scaffold internal routes `/services` (listing, SPA), `/clients-success/liquor-importer-runs-consumer-rebate-with-charity-component-1` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`gpg-dops-agency`)**: Orchestrate `<section.carousel>` (`Welcome to Garvin Promotion Group...`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.37,0,.63,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`gpg-dops-agency`)**: Implement `native` progression up to `18850px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`gpg-dops-agency`)**: Welcome to Garvin Promotion... (0%) -> Section @ 5% (5%) -> Section @ 21% (21%) -> Rebate fulfillment (31%) -> Section @ 52% (52%) -> Section @ 68% (68%) -> Clients Success (76%) -> Liquor Importer Runs Consum... (80%).
+- **Hover & State Micro-Physics (`gpg-dops-agency`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.carousel>` and `<section.carousel:nth(2)>` with `cubic-bezier(.37,0,.63,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`gpg-dops-agency`)**: Scaffold internal routes `/services` (listing, SPA), `/clients-success/liquor-importer-runs-consumer-rebate-with-charity-component-1` (detail, direct), `/about-us` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `gpg-dops-agency`.

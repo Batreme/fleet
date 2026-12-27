@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: lcg-media"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 74.0571px`, `line-height: 99.9771px`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 41.1429px`, `line-height: 57.6px`, `font-weight: 400`)
-- **Body Copy**: live computed `body` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`)
 
 ---
@@ -36,10 +36,10 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#121212` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `.rendered body { background: black }` (`#000000`) |
+| **Elevated Surface / Card Substrate** | `#000000` | `.button { background: black }` (`#000000`) |
 | **Interactive Accent / Highlight** | `#de204e` | `var(--color-highlight)` in `:root` |
-| **Secondary / Muted Copy** | `#777777` | `recaptchaJavascriptChallengeQrF... { color: #777777 }` |
-| **Structural Hairline Border** | `#000000` | `.cursor__bullet { border: #000000 }` |
+| **Secondary / Muted Copy** | `#777777` | `.recaptchaJavascriptChallengeQr... { color: #777777 }` |
+| **Structural Hairline Border** | `#444746` | `.recaptcha-checkbox-spinner-gif { border: #444746 }` |
 
 ---
 
@@ -71,8 +71,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.header> — `The Agency That Fights for America`)**:
    - Landmark `<section class="header header--left">` presenting display lead `The Agency That Fights for American Families Cons...` and copy excerpt *"The Agency That Fights for"* over `#121212` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.logo-video> — `The Agency That Fights for A m e r`)**:
-   - Landmark `<section class="logo-video">` rendering section `The Agency That Fights for A m e r i c a n F a m...` with copy *"C a s e s C a s e s"*, asset references (`mask.svg`, `bundle.ea4ceea.css`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `before { box-sizing:border-box }`.
+   - Landmark `<section class="logo-video">` rendering section `The Agency That Fights for A m e r i c a n F a m...` with copy *"C a s e s C a s e s"*, asset references (`mask.svg`, `bundle.ea4ceea.css`, `file.mp4`, `427c410bb2c576b670d1acb18223db372...`), and grid rule `body { line-height:1;height:100%;left:0;position:fixed;top:0;width:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.subheader> — `C a s e s C a s e s`)**:
-   - Landmark `<section class="subheader subheader--right">` framing `C a s e s C a s e s` and `C a p a b i l i t i e s C a p a b i l i t i e s` (*"C a p a b i l i t i e s C a p a b i l i t i e s"*) with `#000000` surface cards, `#de204e` accents, and `video { margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:b... }`.
+   - Landmark `<section class="subheader subheader--right">` framing `C a s e s C a s e s` and `C a p a b i l i t i e s C a p a b i l i t i e s` (*"C a p a b i l i t i e s C a p a b i l i t i e s"*) with `#000000` surface cards, `#de204e` accents, and `button { cursor:pointer }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://lcg.media`)**:
-   - Landmark `<footer class="footer">` anchoring `LCG · The Agency That Fights for` footer links (`Home · Cases · Capabilities · Creed · Contact`), copy *"C r e e d C r e e d"*, and `#000000` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `LCG · The Agency That Fights for` footer links (`Home · Cases · Capabilities · Creed · Contact`), copy *"C r e e d C r e e d"*, and `#444746` structural dividers.

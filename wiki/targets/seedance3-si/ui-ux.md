@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: seedance3-si"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 82.08px`, `line-height: 88.6464px`, `font-weight: 500`, `letter-spacing: -3.6936px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`; rule `h1` (`font-weight: 800`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 64px`, `line-height: 70.4px`, `font-weight: 500`, `letter-spacing: -2.56px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: "Geist","Geist Fallback"`; rule `p` (`line-height: var(--leading-relaxed)`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: "Geist", "Geist Fallback"`; rule `p` (`line-height: var(--leading-relaxed)`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-mono: var(--font-mono)`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -38,8 +38,8 @@ http_status: 200
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#101718` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#d3ff02` | `var(--theme-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#777970` | `var(--menu-muted)` in `:root` |
-| **Structural Hairline Border** | `#0a0a0c` | `var(--gem-line-strong)` in `:root` (`0f0f0f24`) |
+| **Secondary / Muted Copy** | `#a1a1aa` | live computed `button` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#e5e5e5` | `var(--border)` in `:root` |
 | **Variable Token (`--foreground`)** | `#0a0a0a` | `var(--foreground)` in `:root` |
 | **Variable Token (`--primary`)** | `#171717` | `var(--primary)` in `:root` |
 | **Variable Token (`--primary-foreground`)** | `#fafafa` | `var(--primary-foreground)` in `:root` |
@@ -73,12 +73,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.tool-header> — `seedance3-si`)**:
-   - Landmark `<header class="tool-header inset-x-0">` (`1440x57px`) hosting `Seedance 3.0 AI Video Generator: Mak` navigation (`Pricing`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `anding-video-hero-module__su8PLW_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`.
+   - Landmark `<header class="tool-header inset-x-0">` (`1440x57px`) hosting `Seedance 3.0 AI Video Generator: Mak` navigation (`Pricing`), DOM attributes (`data-state="closed"`, `data-slot="dropdown-menu-trigger"`, `data-state="closed"`, `data-slot="dropdown-menu-trigger"`), and stylesheet rule `.landing-video-hero-module__su8PL... { object-fit:cover }`.
 2. **Hero Stage & Focal Lead (<section.theme-gold> — `Seedance 3.0 AI Video Generator`)**:
    - Landmark `<section class="theme-gold">` presenting display lead `Seedance 3.0 AI Video Generator` and copy excerpt *"Create on Seedance 3.0 with an idea or a picture. Make a characte"* over `#09090b` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.jsx-b8e54b4bef176a21> — `Seedance 3.0 Features`)**:
-   - Landmark `<section class="jsx-b8e54b4bef176a21 generation-panel">` rendering section `Seedance 3.0 Features` with copy *"Click or drag to upload images, videos, or audio"*, asset references (`logo.png`, `712b6ac0fe98f484.css`, `7697b7c0cef68411.css`, `41592914de078ed4.css`), and grid rule `ding-video-hero-module__su8PLW__c... { width:100%;max-width:1200px;padding:100px 32px;position:relative }`.
+   - Landmark `<section class="jsx-b8e54b4bef176a21 generation-panel">` rendering section `Seedance 3.0 Features` with copy *"Click or drag to upload images, videos, or audio"*, asset references (`logo.png`, `712b6ac0fe98f484.css`, `7697b7c0cef68411.css`, `41592914de078ed4.css`), and grid rule `.showcase-module__4DH6dW__section { color:fff;background:09090b;padding:clamp(64px,7vw,112px) clamp(20px,4vw... }`.
 4. **Interactive Detail & Feature Matrix (<section.py-14> — `Multi-Material Input`)**:
-   - Landmark `<section class="py-14 text-white">` framing `Multi-Material Input` and `Precise Editing` (*"— remaining today / 10"*) with `#101718` surface cards, `#d3ff02` accents, and `video-hero-module__su8PLW__descri... { color:ffffffe6;text-wrap:pretty;max-width:720px;margin:28px auto 0;font-... }`.
+   - Landmark `<section class="py-14 text-white">` framing `Multi-Material Input` and `Precise Editing` (*"— remaining today / 10"*) with `#101718` surface cards, `#d3ff02` accents, and `.showcase-module__4DH6dW__indexLine { background:ffffff26;flex:1;height:1px }`.
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://seedance3.si/`)**:
-   - Landmark `<footer class="flex">` anchoring `Seedance 3.0 AI Video Generator:` footer links (`Pricing`), copy *"Two core capabilities: multi-material input and precise edit"*, and `#0a0a0c` structural dividers.
+   - Landmark `<footer class="flex">` anchoring `Seedance 3.0 AI Video Generator:` footer links (`Pricing`), copy *"Two core capabilities: multi-material input and precise edit"*, and `#e5e5e5` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: baztan-race-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://baztan-race.com"
 final_url: "https://baztan-race.com/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: henwoodcourt-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "henwoodcourt-co-uk"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#48265f` ink, `#383737` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#000000` ink, `#48265f` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: henwoodcourt-co-uk
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Henwood Court · Where financial freedom meets fulfilment** (`https://henwoodcourt.co.uk`). You work hard for your money. At Henwood Court we work hard to turn your wealth into a life you love.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#48265f` ink, `#383737` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#000000` ink, `#48265f` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#48265f` primary typography and `#383737` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#48265f` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Moulin Trial` for display copy (`Where financial freedom meets fulfil`) with `Euclid Circular B` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 24px`, padding `.5rem`) with `cubic-bezier(0,0,.2,1)` easing and Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 24px`, padding `.5rem`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5920px` / doc `6820px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1280px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `.5rem` lateral canvas padding with `24px` grid gap.
-- **Border Radius Scale**: `0px 0px 6px 6px`, `100%`, `.3125rem`, `.375rem`.
+- **Border Radius Scale**: `100%`, `0.312rem`, `0.375rem`, `1.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 24px`).
@@ -60,12 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fffbed` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#48265f` | live computed `h2` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `select { background-color: #ffffff }` |
-| **Interactive Accent / Highlight** | `#383737` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#7b7283` | `var(--color-muted-purple)` in `:root` |
+| **Interactive Accent / Highlight** | `#48265f` | live computed `a` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#747373` | `var(--color-form-text)` in `:root` |
 | **Structural Hairline Border** | `#6a7282` | `select { border-color: #6a7282 }` |
-| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -99,8 +98,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 60px`, `line-height: 72px`, `font-weight: 300`); CSS variables `--font-display: "Moulin Trial", Georgia, "Times New Roman", serif`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 60px`, `line-height: 72px`, `font-weight: 300`).
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-body: "Euclid Circular B", Arial, Helvetica, sans-serif`, `--text-body-small: 14px`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-body-small: 14px`, `--text-label: 14px`.
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-body: "Euclid Circular B", Arial, Helvetica, sans-serif`, `--text-body-small: 14px`; rule `)body` (`font-size: 17px`, `line-height: 1.5em`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-body-small: 14px`, `--text-label: 14px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `henwoodcourt-co-uk` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `henwoodcourt-co-uk` stylesheet.
-- **Selector `visibility\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `henwoodcourt-co-uk` stylesheet.
+- **Selector `.xl\:nav-underline:after`**: `transition: transform .3s` extracted from `henwoodcourt-co-uk` stylesheet.
+- **Selector `.anim-height`**: `transition: height .3s` extracted from `henwoodcourt-co-uk` stylesheet.
+- **Selector `.dashicons-before:before`**: `transition: color .1s ease-in` extracted from `henwoodcourt-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<article.p-5>`.
-- **Runtime Interaction Engine**: Integrates Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.shadow-card>` and `<article.p-5>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6820px`, deepest scrollY reached `5920px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -135,7 +134,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.shadow-card> (w=1440px)                       | │
 │ | H1: Where financial freedom meets fulfilment                       | │
-│ | Substrate: #fffbed | Ink: #48265f | Accent: #383737                | │
+│ | Substrate: #fffbed | Ink: #000000 | Accent: #48265f                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.p-5>) max-w: 1280px                        | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,13 +169,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top-0> — `henwoodcourt-co-uk`)**:
-   - Landmark `<header class="top-0 inset-x-0">` (`1440x72px`) hosting `Henwood Court · Where financial free` navigation (`Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`), DOM attributes (`data-theme-url="https://henwoodcourt...."`, `data-ajax-url="https://henwoodcourt...."`, `data-ratio="xMidYMid meet"`, `data-path="https://henwoodcourt...."`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="top-0 inset-x-0">` (`1440x72px`) hosting `Henwood Court · Where financial free` navigation (`Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`), DOM attributes (`data-theme-url="https://henwoodcourt...."`, `data-ajax-url="https://henwoodcourt...."`, `data-ratio="xMidYMid meet"`, `data-path="https://henwoodcourt...."`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<article.shadow-card> — `Where financial freedom meets fulf`)**:
-   - Landmark `<article class="shadow-card p-5">` presenting display lead `Where financial freedom meets fulfilment` and copy excerpt *"You work hard for your money. At Henwood Court we work hard to tu"* over `#fffbed` canvas and `#48265f` ink.
+   - Landmark `<article class="shadow-card p-5">` presenting display lead `Where financial freedom meets fulfilment` and copy excerpt *"You work hard for your money. At Henwood Court we work hard to tu"* over `#fffbed` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.p-5> — `Helping you live a rich life, not `)**:
-   - Landmark `<article class="shadow-card p-5">` rendering section `Helping you live a rich life, not just a wealthy one` with copy *"Great financial planning can change your life."*, asset references (`euclid-circular-b-regular.woff2`, `euclid-circular-b-medium.woff2`, `moulin-light.woff2`, `player.vimeo.com`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<article class="shadow-card p-5">` rendering section `Helping you live a rich life, not just a wealthy one` with copy *"Great financial planning can change your life."*, asset references (`euclid-circular-b-regular.woff2`, `euclid-circular-b-medium.woff2`, `moulin-light.woff2`, `player.vimeo.com`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<article.bg-white> — `I’m a business owner`)**:
-   - Landmark `<article class="shadow-card p-5">` framing `I’m a business owner` and `I’m looking to invest` (*"As award-winning chartered financial planners, we don’t just advi"*) with `#ffffff` surface cards, `#383737` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<article class="shadow-card p-5">` framing `I’m a business owner` and `I’m looking to invest` (*"As award-winning chartered financial planners, we don’t just advi"*) with `#ffffff` surface cards, `#48265f` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.bg-linear-to-b> — `https://henwoodcourt.co.uk`)**:
    - Landmark `<footer class="bg-linear-to-b from-med-purple">` anchoring `Henwood Court · Where financial ` footer links (`Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`), copy *"We know what it’s like to work so hard on your business that"*, and `#6a7282` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,13 +203,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `henwoodcourt-co-uk` (**Henwood Court · Where financial freedom meets fulfilment** — `https://henwoodcourt.co.uk`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#48265f` ink, `#383737` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffbed` canvas, `#000000` ink, `#48265f` accent).
 - **Identity & Domain Context**: You work hard for your money. At Henwood Court we work hard to turn your wealth into a life you love.
-- **Primary Substrate**: `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#48265f`, **Accent / Highlight**: `#383737`.
+- **Primary Substrate**: `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#48265f`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#48265f` primary typography and `#383737` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffbed` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#48265f` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Moulin Trial` for display copy (`Where financial freedom meets fulfil`) with `Euclid Circular B` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 24px`, padding `.5rem`) with `cubic-bezier(0,0,.2,1)` easing and Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 24px`, padding `.5rem`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `henwoodcourt-co-uk` in your global stylesheet:
@@ -238,12 +237,11 @@ Declare and consume these exact custom properties extracted from `henwoodcourt-c
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fffbed` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#48265f` — grounded in live computed `h2` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `select { background-color: #ffffff }`
-- **Interactive Accent / Highlight**: `#383737` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#7b7283` — grounded in `var(--color-muted-purple)` in `:root`
+- **Interactive Accent / Highlight**: `#48265f` — grounded in live computed `a` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#747373` — grounded in `var(--color-form-text)` in `:root`
 - **Structural Hairline Border**: `#6a7282` — grounded in `select { border-color: #6a7282 }`
-- **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -253,7 +251,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 24px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding
 - **Media Queries**: `@media (min-width:48rem)`, `@media (min-width:40rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `0px 0px 6px 6px`, `100%`, `.3125rem`, `.375rem`
+- **Corner Radii**: `100%`, `0.312rem`, `0.375rem`, `1.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Moulin Trial`
@@ -261,26 +259,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 60px`, `line-height: 72px`, `font-weight: 300`); CSS variables `--font-display: "Moulin Trial", Georgia, "Times New Roman", serif`
 - **H2 Section Rule**: live computed `h2` (`font-size: 60px`, `line-height: 72px`, `font-weight: 300`)
-- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-body: "Euclid Circular B", Arial, Helvetica, sans-serif`, `--text-body-small: 14px`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-body-small: 14px`, `--text-label: 14px`
+- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--font-body: "Euclid Circular B", Arial, Helvetica, sans-serif`, `--text-body-small: 14px`; rule `)body` (`font-size: 17px`, `line-height: 1.5em`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--default-mono-font-family: var(--font-mono)`, `--text-body-small: 14px`, `--text-label: 14px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `henwoodcourt-co-uk` (`Henwood Court · Where financial freedom meets fulfilment`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top-0> — `henwoodcourt-co-uk`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 inset-x-0">` (`1440x72px`) hosting `Henwood Court · Where financial free` navigation (`Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`), DOM attributes (`data-theme-url="https://henwoodcourt...."`, `data-ajax-url="https://henwoodcourt...."`, `data-ratio="xMidYMid meet"`, `data-path="https://henwoodcourt...."`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `henwoodcourt-co-uk`)` (`henwoodcourt-co-uk`) adapts across `@media (min-width:48rem)`, `@media (min-width:40rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`.
+   - DOM & Selectors: Landmark `<header class="top-0 inset-x-0">` (`1440x72px`) hosting `Henwood Court · Where financial free` navigation (`Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`), DOM attributes (`data-theme-url="https://henwoodcourt...."`, `data-ajax-url="https://henwoodcourt...."`, `data-ratio="xMidYMid meet"`, `data-path="https://henwoodcourt...."`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top-0> — henwoodcourt-co-uk)** (`henwoodcourt-co-uk`) adapts across `@media (min-width:48rem)`, `@media (min-width:40rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`.
 2. **Hero Stage & Focal Lead (<article.shadow-card> — `Where financial freedom meets fulf`)**:
-   - DOM & Selectors: Landmark `<article class="shadow-card p-5">` presenting display lead `Where financial freedom meets fulfilment` and copy excerpt *"You work hard for your money. At Henwood Court we work hard to tu"* over `#fffbed` canvas and `#48265f` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fffbed` background with `#48265f` headline `Where financial freedom meets fulfilment`.
+   - DOM & Selectors: Landmark `<article class="shadow-card p-5">` presenting display lead `Where financial freedom meets fulfilment` and copy excerpt *"You work hard for your money. At Henwood Court we work hard to tu"* over `#fffbed` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fffbed` background with `#000000` headline `Where financial freedom meets fulfilment`.
 3. **Primary Showcase & Content Grid (<article.p-5> — `Helping you live a rich life, not `)**:
-   - DOM & Selectors: Landmark `<article class="shadow-card p-5">` rendering section `Helping you live a rich life, not just a wealthy one` with copy *"Great financial planning can change your life."*, asset references (`euclid-circular-b-regular.woff2`, `euclid-circular-b-medium.woff2`, `moulin-light.woff2`, `player.vimeo.com`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.p-5> — `Helping you live a rich life, not `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="shadow-card p-5">` rendering section `Helping you live a rich life, not just a wealthy one` with copy *"Great financial planning can change your life."*, asset references (`euclid-circular-b-regular.woff2`, `euclid-circular-b-medium.woff2`, `moulin-light.woff2`, `player.vimeo.com`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.p-5> — Helping you live a rich life, not )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.bg-white> — `I’m a business owner`)**:
-   - DOM & Selectors: Landmark `<article class="shadow-card p-5">` framing `I’m a business owner` and `I’m looking to invest` (*"As award-winning chartered financial planners, we don’t just advi"*) with `#ffffff` surface cards, `#383737` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.bg-white> — `I’m a business owner`)` uses `0px 0px 6px 6px`, `100%`, `.3125rem`, `.375rem` radii, `#383737` highlights, and assets (euclid-circular-b-regular.woff2, euclid-circular-b-medium.woff2, moulin-light.woff2).
+   - DOM & Selectors: Landmark `<article class="shadow-card p-5">` framing `I’m a business owner` and `I’m looking to invest` (*"As award-winning chartered financial planners, we don’t just advi"*) with `#ffffff` surface cards, `#48265f` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.bg-white> — I’m a business owner)** uses `100%`, `0.312rem`, `0.375rem`, `1.5rem` radii, `#48265f` highlights, and assets (euclid-circular-b-regular.woff2, euclid-circular-b-medium.woff2, moulin-light.woff2).
 5. **Colophon & Global Directory Footer (<footer.bg-linear-to-b> — `https://henwoodcourt.co.uk`)**:
    - DOM & Selectors: Landmark `<footer class="bg-linear-to-b from-med-purple">` anchoring `Henwood Court · Where financial ` footer links (`Manage your money · Plan your retirement · Our approach · Investment strategy · FAQs`), copy *"We know what it’s like to work so hard on your business that"*, and `#6a7282` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-linear-to-b> — `https://henwoodcourt.co.uk`)` aligns to `1280px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.5rem` lateral canvas padding with `24px` grid gap and attributes (data-theme-url="https://henwoodcourt....", data-ajax-url="https://henwoodcourt....", data-ratio="xMidYMid meet").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-linear-to-b> — https://henwoodcourt.co.uk)** aligns to `1280px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.5rem` lateral canvas padding with `24px` grid gap and attributes (data-theme-url="https://henwoodcourt....", data-ajax-url="https://henwoodcourt....", data-ratio="xMidYMid meet").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"You work hard for your money. At Henwood Court we work hard to turn your wealth in..."*
@@ -291,23 +289,24 @@ Scaffold `henwoodcourt-co-uk` (`Henwood Court · Where financial freedom meets f
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`henwoodcourt-co-uk`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `henwoodcourt-co-uk` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `henwoodcourt-co-uk` stylesheet.
-- **Selector `visibility\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `henwoodcourt-co-uk` stylesheet.
+- **Selector `.xl\:nav-underline:after`**: `transition: transform .3s` extracted from `henwoodcourt-co-uk` stylesheet.
+- **Selector `.anim-height`**: `transition: height .3s` extracted from `henwoodcourt-co-uk` stylesheet.
+- **Selector `.dashicons-before:before`**: `transition: color .1s ease-in` extracted from `henwoodcourt-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<article.p-5>`.
-- **Runtime Interaction Engine**: Integrates Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.shadow-card>` and `<article.p-5>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6820px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Where financial freedom mee... (0%) -> Helping you live a rich lif... (14%) -> About us (29%) -> Section @ 43% (43%) -> Success stories (57%) -> News and Insights (72%) -> Take the first step to the... (86%) -> Footer (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Financial planning`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/news` (listing, direct), `/financial-planning/manage-your-money` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`henwoodcourt-co-uk`)**: Orchestrate `<article.shadow-card>` (`Where financial freedom meets ful...`, `60.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`henwoodcourt-co-uk`)**: Implement `native` progression up to `6820px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`henwoodcourt-co-uk`)**: Where financial freedom mee... (0%) -> Helping you live a rich lif... (14%) -> About us (29%) -> Section @ 43% (43%) -> Success stories (57%) -> News and Insights (72%) -> Take the first step to the... (86%) -> Footer (100%).
+- **Navigation Drawer / Menu State (`henwoodcourt-co-uk`)**: Replicate interactive menu toggle (`Financial planning`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`henwoodcourt-co-uk` · `primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`henwoodcourt-co-uk`)**: Scaffold internal routes `/news` (listing, direct), `/financial-planning/manage-your-money` (detail, direct), `/contact` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `henwoodcourt-co-uk`.

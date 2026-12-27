@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: zeyraglow-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "zeyraglow-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#375efb` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: zeyraglow-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Zeyra Glow · Natural Body Care Products in the UAE** (`https://zeyraglow.com/`). Discover natural body care products by Zeyra Glow, made with comfortable, skin-friendly ingredients for simple everyday care. Shop online...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `TikTok Sans` for display copy (`Body care you'll actually keep using`) with `Outfit`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: .5rem`, padding `28px`) with `cubic-bezier(.795,-.035,0,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: .5rem`, padding `28px`) with `cubic-bezier(.795,-.035,0,1)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=3620px` / doc `4520px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1680px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `28px` lateral canvas padding with `.5rem` grid gap.
-- **Border Radius Scale**: `3px`, `4px`, `8px`, `var(--wc-form-border-radius)`.
+- **Border Radius Scale**: `3px`, `4px`, `8px`, `100%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: .5rem`).
@@ -62,39 +62,30 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f2f2f2` | `var(--zg-grey-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff0000` | `.woocommerce a.remove { color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#7a7a7a` | `var(--e-global-color-text)` in `:root` |
-| **Structural Hairline Border** | `#4d3939` | `var(--wc-form-border-color)` in `:root` (`rgba(32, 7, 7, 0.8)`) |
+| **Interactive Accent / Highlight** | `#375efb` | `.elementor .e-button-base { background-color: #375efb }` |
+| **Secondary / Muted Copy** | `#050505` | live computed `main` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#cccccc` | `pre { border: #cccccc }` |
 | **Variable Token (`--woocommerce`)** | `#720eec` | `var(--woocommerce)` in `:root` |
-| **Variable Token (`--wc-green`)** | `#007518` | `var(--wc-green)` in `:root` |
-| **Variable Token (`--wc-red`)** | `#aa0000` | `var(--wc-red)` in `:root` |
-| **Variable Token (`--wc-orange`)** | `#ffba00` | `var(--wc-orange)` in `:root` |
-| **Variable Token (`--wc-blue`)** | `#2ea2cc` | `var(--wc-blue)` in `:root` |
-| **Variable Token (`--wc-primary-text`)** | `#fcfbfe` | `var(--wc-primary-text)` in `:root` |
-| **Variable Token (`--wc-secondary`)** | `#e9e6ed` | `var(--wc-secondary)` in `:root` |
-| **Variable Token (`--wc-secondary-text`)** | `#515151` | `var(--wc-secondary-text)` in `:root` |
-| **Variable Token (`--wc-highlight`)** | `#958e09` | `var(--wc-highlight)` in `:root` |
-| **Variable Token (`--wc-subtext`)** | `#767676` | `var(--wc-subtext)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--woocommerce` | `#720eec` | Color / Atmospheric Token |
-| `--wc-green` | `#007518` | Color / Atmospheric Token |
-| `--wc-red` | `#a00` | Color / Atmospheric Token |
-| `--wc-orange` | `#ffba00` | Color / Atmospheric Token |
-| `--wc-blue` | `#2ea2cc` | Color / Atmospheric Token |
-| `--wc-primary` | `#720eec` | Brand / Palette Token |
-| `--wc-primary-text` | `#fcfbfe` | Typography Ink Token |
-| `--wc-secondary` | `#e9e6ed` | Brand / Palette Token |
-| `--wc-secondary-text` | `#515151` | Typography Ink Token |
-| `--wc-highlight` | `#958e09` | Canvas / Surface Token |
-| `--wc-highligh-text` | `white` | Typography Ink Token |
-| `--wc-content-bg` | `#fff` | Canvas / Surface Token |
-| `--wc-subtext` | `#767676` | Typography Ink Token |
-| `--wc-form-border-color` | `rgba(32, 7, 7, 0.8)` | Brand / Palette Token |
-| `--wc-form-border-radius` | `4px` | Elevation / Border Token |
-| `--wc-form-border-width` | `1px` | Layout / Spatial Grid Token |
+| `--direction-multiplier` | `1` | Design System Custom Token |
+| `--page-title-display` | `block` | Design System Custom Token |
+| `--zg-full-100` | `100%` | Dimension / Scale Token |
+| `--zg-site-max-w` | `1680px` | Layout / Spatial Grid Token |
+| `--zg-pad-wide-and-desktop` | `clamp(20px, 0.3811vw + 16.098px, 32px)` | Layout / Spatial Grid Token |
+| `--zg-pad-tablet-to-mob` | `clamp(20px, 3.1746vw + 7.619px, 32px)` | Layout / Spatial Grid Token |
+| `--zg-full-h` | `100dvh` | Dimension / Scale Token |
+| `--za-font-fam` | `TikTok Sans` | Typography / Scale Token |
+| `--zg-h-desk-to-tab` | `clamp(20px, 1.9817vw - 0.2927px, 33px)` | Dimension / Scale Token |
+| `--zg-h-tab-to-mob` | `28px` | Dimension / Scale Token |
+| `--zg-b-desk-to-tab` | `clamp(0.625rem, 0.3612rem + 0.5488vw, 0.9375rem)` | Dimension / Scale Token |
+| `--zg-b-tab-to-mob` | `14px` | Dimension / Scale Token |
+| `--zg-white` | `#ffffff` | Canvas / Surface Token |
+| `--zg-transparent` | `#00000000` | Color / Atmospheric Token |
+| `--zg-black` | `#000000` | Canvas / Surface Token |
 
 ---
 
@@ -106,9 +97,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 20px`, `line-height: 22px`, `font-weight: 500`, `letter-spacing: 0.2px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: 28px`, `line-height: 1.1`, `letter-spacing: 0.01em`, `font-weight: 500`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 20px`, `line-height: 19.2px`, `font-weight: 500`, `letter-spacing: 0.02px`); rule `h2` (`font-size: 28px`, `line-height: .96`, `letter-spacing: 0.001em`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--e-global-typography-v4-zg-body-font-family: var(--za-font-fam)`, `--e-global-typography-v4-zg-body-font-size: var(--zg-b-desk-to-tab)`, `--e-global-typography-v4-zg-body-font-weight: 400`; rule `p` (`font-size: 15px`, `line-height: 1.6`, `font-weight: 300`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 20px`, `line-height: 19.2px`, `font-weight: 500`, `letter-spacing: 0.02px`); rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: 15px`).
 
 ---
@@ -119,11 +110,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(0.22,1,0.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `aceholder]:focus::-webkit-input-p...`**: `transition: opacity .5s .5s ease` extracted from `zeyraglow-com` stylesheet.
-- **Selector `mages .woocommerce-product-galler...`**: `transition: all cubic-bezier(.795,-.035,0,1) .5s` extracted from `zeyraglow-com` stylesheet.
-- **Selector `textarea`**: `transition: all .3s` extracted from `zeyraglow-com` stylesheet.
+- **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `zeyraglow-com` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `zeyraglow-com` stylesheet.
+- **Selector `.elementor-item:before`**: `transition: .3s` extracted from `zeyraglow-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.795,-.035,0,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<article.p-card>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4520px`, deepest scrollY reached `3620px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -142,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.products> (w=1440px)                          | │
 │ | H1: Body care you'll actually keep using                           | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ff0000                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #375efb                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.p-card>) max-w: 1680px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -151,7 +142,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<article.p-card:nth(2)>) — Glow Nila Powder         | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.cart-footer>) | https://zeyraglow.com/               │
+│ [ FOOTER (<footer.footer>     ) | https://zeyraglow.com/               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -171,21 +162,21 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<article.p-card:nth(2)>) — 1-Col (Glow Nila Powder)  | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.cart-footer>) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.footer>     ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.elementor> — `zeyraglow-com`)**:
-   - Landmark `<header class="elementor elementor-1083">` (`424x67px`) hosting `Zeyra Glow · Natural Body Care Produ` navigation (`Our story · Shop`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `.woocommerce form .form-row { padding:3px;margin:0 0 6px }`.
+   - Landmark `<header class="elementor elementor-1083">` (`424x67px`) hosting `Zeyra Glow · Natural Body Care Produ` navigation (`Our story · Shop`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="1083"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `.woocommerce form .form-row { padding:3px;margin:0 0 6px }`.
 2. **Hero Stage & Focal Lead (<section.products> — `Body care you'll actually keep usi`)**:
    - Landmark `<section class="products">` presenting display lead `Body care you'll actually keep using` and copy excerpt *"Taxes, shipping and promos are calculated at checkout."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.p-card> — `Glow Nila Body Cream`)**:
-   - Landmark `<article class="p-card">` rendering section `Glow Nila Body Cream` with copy *"Soft daily moisture, with argan"*, asset references (`fonts.googleapis.com`, `embed`, `woocommerce-layout.css`, `woocommerce-smallscreen.css`), and grid rule `focus::-webkit-input-placeholder { -webkit-transition:opacity .5s .5s ease;transition:opacity .5s .5s ease;... }`.
+   - Landmark `<article class="p-card">` rendering section `Glow Nila Body Cream` with copy *"Soft daily moisture, with argan"*, asset references (`fonts.googleapis.com`, `embed`, `woocommerce-layout.css`, `woocommerce-smallscreen.css`), and grid rule `.woocommerce form .form-row label { line-height:2 }`.
 4. **Interactive Detail & Feature Matrix (<article.p-card:nth(2)> — `Glow Nila Body Scrub`)**:
-   - Landmark `<article class="p-card">` framing `Glow Nila Body Scrub` and `Glow Nila Powder` (*"A rinse-off body scrub with argan, for uneven-feeling"*) with `#f2f2f2` surface cards, `#ff0000` accents, and `.woocommerce form .form-row label { line-height:2 }`.
-5. **Colophon & Global Directory Footer (<footer.cart-footer> — `https://zeyraglow.com/`)**:
-   - Landmark `<footer class="cart-footer cart-footer--empty">` anchoring `Zeyra Glow · Natural Body Care P` footer links (`Our story · Shop`), copy *"A traditional beauty powder with Moroccan roots"*, and `#4d3939` structural dividers.
+   - Landmark `<article class="p-card">` framing `Glow Nila Body Scrub` and `Glow Nila Powder` (*"A rinse-off body scrub with argan, for uneven-feeling"*) with `#f2f2f2` surface cards, `#375efb` accents, and `.woocommerce form .form-row label... { display:inline }`.
+5. **Colophon & Global Directory Footer (<footer.footer> — `https://zeyraglow.com/`)**:
+   - Landmark `<footer class="footer zg-home-official-footer">` anchoring `Zeyra Glow · Natural Body Care P` footer links (`Our story · Shop`), copy *"A traditional beauty powder with Moroccan roots"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Body care you'll actually keep using` · sticky/fixed elements: `10`
 - **Step 02** (`y=850px`, `23%`): Active landmark `Some days are quick. Some aren't` · sticky/fixed elements: `10`
@@ -209,13 +200,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `zeyraglow-com` (**Zeyra Glow · Natural Body Care Products in the UAE** — `https://zeyraglow.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#375efb` accent).
 - **Identity & Domain Context**: Discover natural body care products by Zeyra Glow, made with comfortable, skin-friendly ingredients for simple everyday care. Shop online...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#375efb`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `TikTok Sans` for display copy (`Body care you'll actually keep using`) with `Outfit`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: .5rem`, padding `28px`) with `cubic-bezier(.795,-.035,0,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: .5rem`, padding `28px`) with `cubic-bezier(.795,-.035,0,1)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `zeyraglow-com` in your global stylesheet:
@@ -223,21 +214,21 @@ Declare and consume these exact custom properties extracted from `zeyraglow-com`
 :root {
   /* Zeyra Glow · Natural Body Care Products in the UAE (zeyraglow-com) — Live-Grounded CSS Variables */
   --woocommerce: #720eec; /* Color / Atmospheric Token (zeyraglow-com) */
-  --wc-green: #007518; /* Color / Atmospheric Token (zeyraglow-com) */
-  --wc-red: #a00; /* Color / Atmospheric Token (zeyraglow-com) */
-  --wc-orange: #ffba00; /* Color / Atmospheric Token (zeyraglow-com) */
-  --wc-blue: #2ea2cc; /* Color / Atmospheric Token (zeyraglow-com) */
-  --wc-primary: #720eec; /* Brand / Palette Token (zeyraglow-com) */
-  --wc-primary-text: #fcfbfe; /* Typography Ink Token (zeyraglow-com) */
-  --wc-secondary: #e9e6ed; /* Brand / Palette Token (zeyraglow-com) */
-  --wc-secondary-text: #515151; /* Typography Ink Token (zeyraglow-com) */
-  --wc-highlight: #958e09; /* Canvas / Surface Token (zeyraglow-com) */
-  --wc-highligh-text: white; /* Typography Ink Token (zeyraglow-com) */
-  --wc-content-bg: #fff; /* Canvas / Surface Token (zeyraglow-com) */
-  --wc-subtext: #767676; /* Typography Ink Token (zeyraglow-com) */
-  --wc-form-border-color: rgba(32, 7, 7, 0.8); /* Brand / Palette Token (zeyraglow-com) */
-  --wc-form-border-radius: 4px; /* Elevation / Border Token (zeyraglow-com) */
-  --wc-form-border-width: 1px; /* Layout / Spatial Grid Token (zeyraglow-com) */
+  --direction-multiplier: 1; /* Design System Custom Token (zeyraglow-com) */
+  --page-title-display: block; /* Design System Custom Token (zeyraglow-com) */
+  --zg-full-100: 100%; /* Dimension / Scale Token (zeyraglow-com) */
+  --zg-site-max-w: 1680px; /* Layout / Spatial Grid Token (zeyraglow-com) */
+  --zg-pad-wide-and-desktop: clamp(20px, 0.3811vw + 16.098px, 32px); /* Layout / Spatial Grid Token (zeyraglow-com) */
+  --zg-pad-tablet-to-mob: clamp(20px, 3.1746vw + 7.619px, 32px); /* Layout / Spatial Grid Token (zeyraglow-com) */
+  --zg-full-h: 100dvh; /* Dimension / Scale Token (zeyraglow-com) */
+  --za-font-fam: TikTok Sans; /* Typography / Scale Token (zeyraglow-com) */
+  --zg-h-desk-to-tab: clamp(20px, 1.9817vw - 0.2927px, 33px); /* Dimension / Scale Token (zeyraglow-com) */
+  --zg-h-tab-to-mob: 28px; /* Dimension / Scale Token (zeyraglow-com) */
+  --zg-b-desk-to-tab: clamp(0.625rem, 0.3612rem + 0.5488vw, 0.9375rem); /* Dimension / Scale Token (zeyraglow-com) */
+  --zg-b-tab-to-mob: 14px; /* Dimension / Scale Token (zeyraglow-com) */
+  --zg-white: #ffffff; /* Canvas / Surface Token (zeyraglow-com) */
+  --zg-transparent: #00000000; /* Color / Atmospheric Token (zeyraglow-com) */
+  --zg-black: #000000; /* Canvas / Surface Token (zeyraglow-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -245,19 +236,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in `var(--zg-grey-bg)` in `:root`
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.woocommerce a.remove { color: red }` (`#ff0000`)
-- **Secondary / Muted Copy**: `#7a7a7a` — grounded in `var(--e-global-color-text)` in `:root`
-- **Structural Hairline Border**: `#4d3939` — grounded in `var(--wc-form-border-color)` in `:root` (`rgba(32, 7, 7, 0.8)`)
+- **Interactive Accent / Highlight**: `#375efb` — grounded in `.elementor .e-button-base { background-color: #375efb }`
+- **Secondary / Muted Copy**: `#050505` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#cccccc` — grounded in `pre { border: #cccccc }`
 - **Variable Token (`--woocommerce`)**: `#720eec` — grounded in `var(--woocommerce)` in `:root`
-- **Variable Token (`--wc-green`)**: `#007518` — grounded in `var(--wc-green)` in `:root`
-- **Variable Token (`--wc-red`)**: `#aa0000` — grounded in `var(--wc-red)` in `:root`
-- **Variable Token (`--wc-orange`)**: `#ffba00` — grounded in `var(--wc-orange)` in `:root`
-- **Variable Token (`--wc-blue`)**: `#2ea2cc` — grounded in `var(--wc-blue)` in `:root`
-- **Variable Token (`--wc-primary-text`)**: `#fcfbfe` — grounded in `var(--wc-primary-text)` in `:root`
-- **Variable Token (`--wc-secondary`)**: `#e9e6ed` — grounded in `var(--wc-secondary)` in `:root`
-- **Variable Token (`--wc-secondary-text`)**: `#515151` — grounded in `var(--wc-secondary-text)` in `:root`
-- **Variable Token (`--wc-highlight`)**: `#958e09` — grounded in `var(--wc-highlight)` in `:root`
-- **Variable Token (`--wc-subtext`)**: `#767676` — grounded in `var(--wc-subtext)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×4968px` (multi-frame vertical journey filmstrip (4968px), `1440px` standard desktop width).
@@ -267,34 +249,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: .5rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `28px` horizontal padding
 - **Media Queries**: `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)`
-- **Corner Radii**: `3px`, `4px`, `8px`, `var(--wc-form-border-radius)`
+- **Corner Radii**: `3px`, `4px`, `8px`, `100%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `TikTok Sans`
 - **Body Font Stack**: `Outfit`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 20px`, `line-height: 22px`, `font-weight: 500`, `letter-spacing: 0.2px`); CSS variables `--page-title-display: block`, `--display: flex`; rule `h1` (`font-size: 28px`, `line-height: 1.1`, `letter-spacing: 0.01em`, `font-weight: 500`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 20px`, `line-height: 19.2px`, `font-weight: 500`, `letter-spacing: 0.02px`); rule `h2` (`font-size: 28px`, `line-height: .96`, `letter-spacing: 0.001em`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--e-global-typography-v4-zg-body-font-family: var(--za-font-fam)`, `--e-global-typography-v4-zg-body-font-size: var(--zg-b-desk-to-tab)`, `--e-global-typography-v4-zg-body-font-weight: 400`; rule `p` (`font-size: 15px`, `line-height: 1.6`, `font-weight: 300`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 40px`, `line-height: 1.08`, `font-weight: 500`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 20px`, `line-height: 19.2px`, `font-weight: 500`, `letter-spacing: 0.02px`); rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `small` (`font-size: 15px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `zeyraglow-com` (`Zeyra Glow · Natural Body Care Products in the UAE`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `zeyraglow-com`)**:
-   - DOM & Selectors: Landmark `<header class="elementor elementor-1083">` (`424x67px`) hosting `Zeyra Glow · Natural Body Care Produ` navigation (`Our story · Shop`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `.woocommerce form .form-row { padding:3px;margin:0 0 6px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `zeyraglow-com`)` (`zeyraglow-com`) adapts across `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)` with `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `Our story · Shop`.
+   - DOM & Selectors: Landmark `<header class="elementor elementor-1083">` (`424x67px`) hosting `Zeyra Glow · Natural Body Care Produ` navigation (`Our story · Shop`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="1083"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `.woocommerce form .form-row { padding:3px;margin:0 0 6px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — zeyraglow-com)** (`zeyraglow-com`) adapts across `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)` with `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `Our story · Shop`.
 2. **Hero Stage & Focal Lead (<section.products> — `Body care you'll actually keep usi`)**:
    - DOM & Selectors: Landmark `<section class="products">` presenting display lead `Body care you'll actually keep using` and copy excerpt *"Taxes, shipping and promos are calculated at checkout."* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Body care you'll actually keep using`.
 3. **Primary Showcase & Content Grid (<article.p-card> — `Glow Nila Body Cream`)**:
-   - DOM & Selectors: Landmark `<article class="p-card">` rendering section `Glow Nila Body Cream` with copy *"Soft daily moisture, with argan"*, asset references (`fonts.googleapis.com`, `embed`, `woocommerce-layout.css`, `woocommerce-smallscreen.css`), and grid rule `focus::-webkit-input-placeholder { -webkit-transition:opacity .5s .5s ease;transition:opacity .5s .5s ease;... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.p-card> — `Glow Nila Body Cream`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `28px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="p-card">` rendering section `Glow Nila Body Cream` with copy *"Soft daily moisture, with argan"*, asset references (`fonts.googleapis.com`, `embed`, `woocommerce-layout.css`, `woocommerce-smallscreen.css`), and grid rule `.woocommerce form .form-row label { line-height:2 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.p-card> — Glow Nila Body Cream)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `28px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.p-card:nth(2)> — `Glow Nila Body Scrub`)**:
-   - DOM & Selectors: Landmark `<article class="p-card">` framing `Glow Nila Body Scrub` and `Glow Nila Powder` (*"A rinse-off body scrub with argan, for uneven-feeling"*) with `#f2f2f2` surface cards, `#ff0000` accents, and `.woocommerce form .form-row label { line-height:2 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.p-card:nth(2)> — `Glow Nila Body Scrub`)` uses `3px`, `4px`, `8px`, `var(--wc-form-border-radius)` radii, `#ff0000` highlights, and assets (fonts.googleapis.com, embed, woocommerce-layout.css).
-5. **Colophon & Global Directory Footer (<footer.cart-footer> — `https://zeyraglow.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="cart-footer cart-footer--empty">` anchoring `Zeyra Glow · Natural Body Care P` footer links (`Our story · Shop`), copy *"A traditional beauty powder with Moroccan roots"*, and `#4d3939` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.cart-footer> — `https://zeyraglow.com/`)` aligns to `1680px` (non-`@media` desktop container stylesheet rule) with `28px` lateral canvas padding with `.5rem` grid gap and attributes (data-wp-strategy="defer", data-wp-strategy="defer", data-wp-strategy="defer").
+   - DOM & Selectors: Landmark `<article class="p-card">` framing `Glow Nila Body Scrub` and `Glow Nila Powder` (*"A rinse-off body scrub with argan, for uneven-feeling"*) with `#f2f2f2` surface cards, `#375efb` accents, and `.woocommerce form .form-row label... { display:inline }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.p-card:nth(2)> — Glow Nila Body Scrub)** uses `3px`, `4px`, `8px`, `100%` radii, `#375efb` highlights, and assets (fonts.googleapis.com, embed, woocommerce-layout.css).
+5. **Colophon & Global Directory Footer (<footer.footer> — `https://zeyraglow.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="footer zg-home-official-footer">` anchoring `Zeyra Glow · Natural Body Care P` footer links (`Our story · Shop`), copy *"A traditional beauty powder with Moroccan roots"*, and `#cccccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://zeyraglow.com/)** aligns to `1680px` (non-`@media` desktop container stylesheet rule) with `28px` lateral canvas padding with `.5rem` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="1083").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Taxes, shipping and promos are calculated at checkout."*
@@ -306,20 +288,22 @@ Scaffold `zeyraglow-com` (`Zeyra Glow · Natural Body Care Products in the UAE`)
 - **Primary Easing Functions**: `cubic-bezier(.795,-.035,0,1)`, `cubic-bezier(.58,.3,.005,1)`, `cubic-bezier(0.22,1,0.36,1)`
 - **Extracted Stylesheet Rules (`zeyraglow-com`)**:
 - `.woocommerce form .form-row { padding:3px;margin:0 0 6px }`
-- `focus::-webkit-input-placeholder { -webkit-transition:opacity .5s .5s ease;transition:opacity .5s .5s ease;... }`
 - `.woocommerce form .form-row label { line-height:2 }`
-- `woocommerce form .form-row label.... { visibility:hidden }`
-- `.woocommerce-input-wrapper .descr... { background:1e85be;color:fff;border-radius:3px;padding:1em;margin:.5em 0... }`
+- `.woocommerce form .form-row label... { display:inline }`
+- `.woocommerce form .form-row .inpu... { display:inline;margin:-2px 8px 0 0;text-align:center;vertical-align:middle }`
+- `.woocommerce form .form-row textarea { height:4em;line-height:1.5;box-shadow:none }`
 - **Per-Selector Transition Rules**:
-- **Selector `aceholder]:focus::-webkit-input-p...`**: `transition: opacity .5s .5s ease` extracted from `zeyraglow-com` stylesheet.
-- **Selector `mages .woocommerce-product-galler...`**: `transition: all cubic-bezier(.795,-.035,0,1) .5s` extracted from `zeyraglow-com` stylesheet.
-- **Selector `textarea`**: `transition: all .3s` extracted from `zeyraglow-com` stylesheet.
+- **Selector `.site-navigation-dropdown`**: `transition: max-height .3s,transform .3s` extracted from `zeyraglow-com` stylesheet.
+- **Selector `.site-navigation-dropdown ul.menu>li li`**: `transition: max-height .3s,transform .3s` extracted from `zeyraglow-com` stylesheet.
+- **Selector `.elementor-item:before`**: `transition: .3s` extracted from `zeyraglow-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.795,-.035,0,1)`)**: Governs interactive state transitions across `<header.elementor>` and `<article.p-card>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4520px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Body care you'll actually k... (0%) -> Some days are quick. Some a... (23%) -> Glow Nila Powder (47%) -> Natural ingredients for eve... (70%) -> Footer (94%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/shop/` (listing, MPA), `/product/glow-nila-body-scrub/` (detail, direct), `/product/glow-nila-body-cream/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`zeyraglow-com`)**: Orchestrate `<section.products>` (`Body care you'll actually keep using`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.795,-.035,0,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`zeyraglow-com`)**: Implement `native` progression up to `4520px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`zeyraglow-com`)**: Body care you'll actually k... (0%) -> Some days are quick. Some a... (23%) -> Glow Nila Powder (47%) -> Natural ingredients for eve... (70%) -> Footer (94%) -> Footer (100%).
+- **Hover & State Micro-Physics (`zeyraglow-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.products>` and `<article.p-card>` with `cubic-bezier(.795,-.035,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`zeyraglow-com`)**: Scaffold internal routes `/shop/` (listing, MPA), `/product/glow-nila-body-scrub/` (detail, direct), `/product/glow-nila-body-cream/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `zeyraglow-com`.

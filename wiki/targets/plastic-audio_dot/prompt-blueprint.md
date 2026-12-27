@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: plastic-audio_dot"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "plastic-audio_dot"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0908` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Record internal audio on Mac, with key and BPM · DOT** (`https://plastic.audio/dot/`). Record internal audio on Mac with no BlackHole or Soundflower to set up. DOT gives every clip its key, BPM and chords. Drag it into your...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0a0908` canvas, `#f2f0ea` ink, `#088ef9` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0908` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f2f0ea` primary typography and `#088ef9` accents.
@@ -64,7 +64,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0908` canvas
 | **Elevated Surface / Card Substrate** | `#141414` | `var(--lemon-background)` in `:root` |
 | **Interactive Accent / Highlight** | `#088ef9` | `var(--linkUi-colorInfo400)` in `:root` |
 | **Secondary / Muted Copy** | `#808080` | `var(--lemon-secondary-text)` in `:root` |
-| **Structural Hairline Border** | `#ff0000` | `.dragmock .slot { border: #ff0000 }` |
+| **Structural Hairline Border** | `#2a2928` | `.page .chordmock .cc { border-color: #2a2928 }` |
 | **Variable Token (`--grey`)** | `#86847e` | `var(--grey)` in `:root` |
 | **Variable Token (`--faint`)** | `#5a5853` | `var(--faint)` in `:root` |
 | **Variable Token (`--hair`)** | `#3a3834` | `var(--hair)` in `:root` |
@@ -102,7 +102,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0908` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 88px`, `line-height: 89.76px`, `font-weight: 400`, `letter-spacing: -1.76px`); CSS variables `--listItemCheckMobileDisplay: none`, `--listItemCheckDesktopDisplay: block`; rule `h1` (`font-size: 36px`, `line-height: 48px`, `letter-spacing: -.025em`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 73.44px`, `font-weight: 400`, `letter-spacing: -1.44px`); rule `h2` (`font-size: 30px`, `line-height: 39px`, `letter-spacing: -.025em`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--linkBrandedRoot-fontSizeBodyLg: clamp(14px,1.143em,20px)`, `--linkBrandedRoot-fontLineHeightBodyLg: clamp(17px,1.43em,25px)`, `--linkBrandedRoot-fontSizeBodyMd: clamp(12px,1em,20px)`; rule `p` (`font-size: calc(var(--u)*16/18)`, `line-height: calc(var(--u)*24/18)`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--linkBrandedRoot-fontSizeBodyLg: clamp(14px, 1.143em, 20px)`, `--linkBrandedRoot-fontLineHeightBodyLg: clamp(17px, 1.43em, 25px)`, `--linkBrandedRoot-fontSizeBodyMd: clamp(12px, 1em, 20px)`; rule `p` (`font-size: calc(var(--u)*16/18)`, `line-height: calc(var(--u)*24/18)`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 19px`, `font-weight: 400`); CSS variables `--linkUi-fontSizeLabelLg: var(--linkUi-fontSizeBodyLg)`, `--linkUi-fontSizeLabelMd: var(--linkUi-fontSizeBodyMd)`, `--linkUi-fontSizeLabelSm: var(--linkUi-fontSizeBodySm)`; rule `.label` (`font-size: calc(var(--u)*12/18)`, `line-height: calc(var(--u)*20/18)`, `letter-spacing: .1em`).
 
 ---
@@ -114,8 +114,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0908` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.links a:not(.key)`**: `transition: box-shadow .15s ease` extracted from `plastic-audio_dot` stylesheet.
-- **Selector `.key`**: `transition: background-color .15s ease,transform .24s cubic-bezier(.3,1.7,...` extracted from `plastic-audio_dot` stylesheet.
 - **Selector `.tlink`**: `transition: box-shadow .15s ease` extracted from `plastic-audio_dot` stylesheet.
+- **Selector `.qc`**: `transition: background .25s ease,box-shadow .25s ease` extracted from `plastic-audio_dot` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.3,1.7,.5,1)`)**: Governs interactive state transitions across `<header.pn>` and `<section.intro>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.intro>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -173,15 +173,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0a0908` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.pn> — `plastic-audio_dot`)**:
-   - Landmark `<header class="pn">` (`621x56px`) hosting `Record internal audio on Mac, with k` navigation (`How it works · Pricing`), DOM attributes (`data-cfasync="false"`, `data-state="open"`, `data-loaded="1"`, `data-src="media/demo-av1.mp4?v=..."`), and stylesheet rule `a:hover { color:F2F0EA }`.
+   - Landmark `<header class="pn">` (`621x56px`) hosting `Record internal audio on Mac, with k` navigation (`How it works · Pricing`), DOM attributes (`data-state="open"`, `data-state="open"`, `data-state="open"`, `data-src="/dot/img/dl/dot-mac-1..."`), and stylesheet rule `a:hover { color:F2F0EA }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Catch any sound your Mac plays.`)**:
    - Landmark `<section class="hero">` presenting display lead `Catch any sound your Mac plays.` and copy excerpt *"Press Record in your menu bar, from any app, even your DAW. DOT k"* over `#0a0908` canvas and `#f2f0ea` ink.
 3. **Primary Showcase & Content Grid (<section.intro> — `Press Record in your menu bar, fro`)**:
-   - Landmark `<section class="intro">` rendering section `Press Record in your menu bar, from any app, eve` with copy *"DOT Audio Recorder"*, asset references (`s.js`, `favicon.ico`, `icon.svg`, `apple-touch-icon.png`), and grid rule `.sr { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0) }`.
+   - Landmark `<section class="intro">` rendering section `Press Record in your menu bar, from any app, eve` with copy *"DOT Audio Recorder"*, asset references (`icon.svg`, `uncut-sans-400.woff2`, `style.css`, `demo-1200.webp (DOT Audio Recorder at work: Record, t...)`), and grid rule `.sr { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0) }`.
 4. **Interactive Detail & Feature Matrix (<section.statement> — `DOT Audio Recorder`)**:
    - Landmark `<section class="statement">` framing `DOT Audio Recorder` and `DOT Audio Recorder Catch any sound your Mac play` (*"DOT Audio Recorder Catch any sound your Mac plays."*) with `#141414` surface cards, `#088ef9` accents, and `.rdot.s { width:8px;height:8px;margin:0 10px 0 0;transform:none;vertical-align:1px }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://plastic.audio/dot/`)**:
-   - Landmark `<footer class="foot pfoot">` anchoring `Record internal audio on Mac, wi` footer links (`How it works · Pricing`), copy *"Catch any sound your Mac plays."*, and `#ff0000` structural dividers.
+   - Landmark `<footer class="foot pfoot">` anchoring `Record internal audio on Mac, wi` footer links (`How it works · Pricing`), copy *"Catch any sound your Mac plays."*, and `#2a2928` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Catch any sound your Mac plays.` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `13%`): Active landmark `#app` · sticky/fixed elements: `1`
@@ -244,7 +244,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Elevated Surface / Card Substrate**: `#141414` — grounded in `var(--lemon-background)` in `:root`
 - **Interactive Accent / Highlight**: `#088ef9` — grounded in `var(--linkUi-colorInfo400)` in `:root`
 - **Secondary / Muted Copy**: `#808080` — grounded in `var(--lemon-secondary-text)` in `:root`
-- **Structural Hairline Border**: `#ff0000` — grounded in `.dragmock .slot { border: #ff0000 }`
+- **Structural Hairline Border**: `#2a2928` — grounded in `.page .chordmock .cc { border-color: #2a2928 }`
 - **Variable Token (`--grey`)**: `#86847e` — grounded in `var(--grey)` in `:root`
 - **Variable Token (`--faint`)**: `#5a5853` — grounded in `var(--faint)` in `:root`
 - **Variable Token (`--hair`)**: `#3a3834` — grounded in `var(--hair)` in `:root`
@@ -266,26 +266,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 88px`, `line-height: 89.76px`, `font-weight: 400`, `letter-spacing: -1.76px`); CSS variables `--listItemCheckMobileDisplay: none`, `--listItemCheckDesktopDisplay: block`; rule `h1` (`font-size: 36px`, `line-height: 48px`, `letter-spacing: -.025em`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 73.44px`, `font-weight: 400`, `letter-spacing: -1.44px`); rule `h2` (`font-size: 30px`, `line-height: 39px`, `letter-spacing: -.025em`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--linkBrandedRoot-fontSizeBodyLg: clamp(14px,1.143em,20px)`, `--linkBrandedRoot-fontLineHeightBodyLg: clamp(17px,1.43em,25px)`, `--linkBrandedRoot-fontSizeBodyMd: clamp(12px,1em,20px)`; rule `p` (`font-size: calc(var(--u)*16/18)`, `line-height: calc(var(--u)*24/18)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--linkBrandedRoot-fontSizeBodyLg: clamp(14px, 1.143em, 20px)`, `--linkBrandedRoot-fontLineHeightBodyLg: clamp(17px, 1.43em, 25px)`, `--linkBrandedRoot-fontSizeBodyMd: clamp(12px, 1em, 20px)`; rule `p` (`font-size: calc(var(--u)*16/18)`, `line-height: calc(var(--u)*24/18)`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 19px`, `font-weight: 400`); CSS variables `--linkUi-fontSizeLabelLg: var(--linkUi-fontSizeBodyLg)`, `--linkUi-fontSizeLabelMd: var(--linkUi-fontSizeBodyMd)`, `--linkUi-fontSizeLabelSm: var(--linkUi-fontSizeBodySm)`; rule `.label` (`font-size: calc(var(--u)*12/18)`, `line-height: calc(var(--u)*20/18)`, `letter-spacing: .1em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `plastic-audio_dot` (`Record internal audio on Mac, with key and BPM · DOT`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.pn> — `plastic-audio_dot`)**:
-   - DOM & Selectors: Landmark `<header class="pn">` (`621x56px`) hosting `Record internal audio on Mac, with k` navigation (`How it works · Pricing`), DOM attributes (`data-cfasync="false"`, `data-state="open"`, `data-loaded="1"`, `data-src="media/demo-av1.mp4?v=..."`), and stylesheet rule `a:hover { color:F2F0EA }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.pn> — `plastic-audio_dot`)` (`plastic-audio_dot`) adapts across `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:880px)` with `cubic-bezier(.3,1.7,.5,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.25,1.25,.45,1)` transitions and links `How it works · Pricing`.
+   - DOM & Selectors: Landmark `<header class="pn">` (`621x56px`) hosting `Record internal audio on Mac, with k` navigation (`How it works · Pricing`), DOM attributes (`data-state="open"`, `data-state="open"`, `data-state="open"`, `data-src="/dot/img/dl/dot-mac-1..."`), and stylesheet rule `a:hover { color:F2F0EA }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.pn> — plastic-audio_dot)** (`plastic-audio_dot`) adapts across `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:880px)` with `cubic-bezier(.3,1.7,.5,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.25,1.25,.45,1)` transitions and links `How it works · Pricing`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Catch any sound your Mac plays.`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Catch any sound your Mac plays.` and copy excerpt *"Press Record in your menu bar, from any app, even your DAW. DOT k"* over `#0a0908` canvas and `#f2f0ea` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0a0908` background with `#f2f0ea` headline `Catch any sound your Mac plays.`.
 3. **Primary Showcase & Content Grid (<section.intro> — `Press Record in your menu bar, fro`)**:
-   - DOM & Selectors: Landmark `<section class="intro">` rendering section `Press Record in your menu bar, from any app, eve` with copy *"DOT Audio Recorder"*, asset references (`s.js`, `favicon.ico`, `icon.svg`, `apple-touch-icon.png`), and grid rule `.sr { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.intro> — `Press Record in your menu bar, fro`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `36px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="intro">` rendering section `Press Record in your menu bar, from any app, eve` with copy *"DOT Audio Recorder"*, asset references (`icon.svg`, `uncut-sans-400.woff2`, `style.css`, `demo-1200.webp (DOT Audio Recorder at work: Record, t...)`), and grid rule `.sr { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.intro> — Press Record in your menu bar, fro)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `36px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.statement> — `DOT Audio Recorder`)**:
    - DOM & Selectors: Landmark `<section class="statement">` framing `DOT Audio Recorder` and `DOT Audio Recorder Catch any sound your Mac play` (*"DOT Audio Recorder Catch any sound your Mac plays."*) with `#141414` surface cards, `#088ef9` accents, and `.rdot.s { width:8px;height:8px;margin:0 10px 0 0;transform:none;vertical-align:1px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.statement> — `DOT Audio Recorder`)` uses `22px`, `50%`, `12px`, `999px` radii, `#088ef9` highlights, and assets (s.js, favicon.ico, icon.svg).
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.statement> — DOT Audio Recorder)** uses `22px`, `50%`, `12px`, `999px` radii, `#088ef9` highlights, and assets (icon.svg, uncut-sans-400.woff2, style.css).
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://plastic.audio/dot/`)**:
-   - DOM & Selectors: Landmark `<footer class="foot pfoot">` anchoring `Record internal audio on Mac, wi` footer links (`How it works · Pricing`), copy *"Catch any sound your Mac plays."*, and `#ff0000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://plastic.audio/dot/`)` aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `36px` lateral canvas padding with `16px` grid gap and attributes (data-cfasync="false", data-state="open", data-loaded="1").
+   - DOM & Selectors: Landmark `<footer class="foot pfoot">` anchoring `Record internal audio on Mac, wi` footer links (`How it works · Pricing`), copy *"Catch any sound your Mac plays."*, and `#2a2928` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — https://plastic.audio/dot/)** aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `36px` lateral canvas padding with `16px` grid gap and attributes (data-state="open", data-state="open", data-state="open").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Press Record in your menu bar, from any app, even your DAW. DOT keeps what’s playi..."*
@@ -299,19 +299,20 @@ Scaffold `plastic-audio_dot` (`Record internal audio on Mac, with key and BPM ·
 - `a:hover { color:F2F0EA }`
 - `.sr { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0) }`
 - `.rdot.s { width:8px;height:8px;margin:0 10px 0 0;transform:none;vertical-align:1px }`
-- `.rdot.big { width:.8em;height:.8em;margin:0 .02em;transform:translateY(.02em) }`
 - `.strip { position:relative;height:104px;overflow:hidden }`
+- `.strip .heard { position:absolute;right:0;top:0;height:72px;overflow:hidden }`
 - **Per-Selector Transition Rules**:
 - **Selector `.links a:not(.key)`**: `transition: box-shadow .15s ease` extracted from `plastic-audio_dot` stylesheet.
-- **Selector `.key`**: `transition: background-color .15s ease,transform .24s cubic-bezier(.3,1.7,...` extracted from `plastic-audio_dot` stylesheet.
 - **Selector `.tlink`**: `transition: box-shadow .15s ease` extracted from `plastic-audio_dot` stylesheet.
+- **Selector `.qc`**: `transition: background .25s ease,box-shadow .25s ease` extracted from `plastic-audio_dot` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.3,1.7,.5,1)`)**: Governs interactive state transitions across `<header.pn>` and `<section.intro>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.intro>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7226px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Catch any sound your Mac pl... (0%) -> #app (13%) -> From “what was that?” to a... (27%) -> Know the key and BPM before... (40%) -> Free to try. $29 to keep. (67%) -> #faq (81%) -> Quick answers before you do... (94%) -> Catch the next one. (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, borderColor` with `0.15s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/dot/buy/` (detail, MPA), `/clips/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`plastic-audio_dot`)**: Orchestrate `<section.hero>` (`Catch any sound your Mac plays.`, `88.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.3,1.7,.5,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`plastic-audio_dot`)**: Implement `native` progression up to `7226px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`plastic-audio_dot`)**: Catch any sound your Mac pl... (0%) -> #app (13%) -> From “what was that?” to a... (27%) -> Know the key and BPM before... (40%) -> Free to try. $29 to keep. (67%) -> #faq (81%) -> Quick answers before you do... (94%) -> Catch the next one. (100%).
+- **Hover Micro-Interaction (`plastic-audio_dot` · `primary_cta`)**: Animate `color, borderColor` with `0.15s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`plastic-audio_dot`)**: Scaffold internal routes `/dot/buy/` (detail, MPA), `/clips/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `plastic-audio_dot`.

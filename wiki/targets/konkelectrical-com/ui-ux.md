@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: konkelectrical-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 96.48px`, `line-height: 82.9728px`, `font-weight: 800`, `letter-spacing: -3.3768px`); CSS variables `--cc-font-display: 'Archivo', sans-serif`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 118.4px`, `line-height: 101.824px`, `font-weight: 800`, `letter-spacing: -4.144px`)
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 27.2px`, `font-weight: 400`); rule `p` (`font-size: clamp(1.02rem,1.25vw,1.16rem)`, `line-height: 1.7`)
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 27.2px`, `font-weight: 400`); rule `)body` (`font-size: 17px`, `line-height: 1.6`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 27.2px`, `font-weight: 400`)
 
 ---
@@ -38,10 +38,9 @@ http_status: 200
 | **Primary Typography Ink** | `#f6f3ec` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#121214` | live computed `footer` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#0068a0` | `.sbi-feed-block-cta-btn { background: #0068a0 }` |
-| **Secondary / Muted Copy** | `#808080` | live computed `hr` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#8c8a84` | live computed `button` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#26262a` | `.kv { border-top: #26262a }` |
 | **Variable Token (`--cc-bone`)** | `#f2f0eb` | `var(--cc-bone)` in `:root` |
-| **Variable Token (`--cc-steel`)** | `#8c8a84` | `var(--cc-steel)` in `:root` |
 | **Variable Token (`--cc-red`)** | `#c89446` | `var(--cc-red)` in `:root` |
 | **Variable Token (`--cc-gold`)** | `#e7b96f` | `var(--cc-gold)` in `:root` |
 | **Variable Token (`--ink-3`)** | `#17171a` | `var(--ink-3)` in `:root` |
@@ -75,12 +74,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.hdr> — `konkelectrical-com`)**:
-   - Landmark `<header class="hdr">` (`1440x90px`) hosting `Konk Electrical · Eastern Suburbs El` navigation (`Home · About · Electrical · Automation · Data & Networking`), DOM attributes (`data-section="header"`, `data-label="Header"`, `data-locked`, `data-header`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="hdr">` (`1440x90px`) hosting `Konk Electrical · Eastern Suburbs El` navigation (`Home · About · Electrical · Automation · Data & Networking`), DOM attributes (`data-section="header"`, `data-label="Header"`, `data-locked`, `data-header`), and stylesheet rule `html { -webkit-text-size-adjust:100%;scroll-behavior:smooth }`.
 2. **Hero Stage & Focal Lead (<section.tf> — `ELECTRICAL AND AUTOMATION`)**:
    - Landmark `<section class="tf">` presenting display lead `ELECTRICAL AND AUTOMATION` and copy excerpt *"From repairs and alterations to complete renovations, new builds "* over `#0b0b0c` canvas and `#f6f3ec` ink.
-3. **Primary Showcase & Content Grid (<section.cc-page-home> — `Data & Networking`)**:
-   - Landmark `<section class="cc-page-home">` rendering section `Data & Networking` with copy *"Effortless control"*, asset references (`xfavicon.png,qv=1793266697.pagesp...`, `A.fonts.css,,qv==1793266697+style...`, `xkonk-logo-white.png,qv=179326669... (Konk Electrical)`, `xkonk-logo-white.png,qv=179326669... (Konk Electrical)`), and grid rule `html { -webkit-text-size-adjust:100%;scroll-behavior:smooth }`.
-4. **Interactive Detail & Feature Matrix (<section.konk-load> — `Audio Visual`)**:
-   - Landmark `<section class="konk-load">` framing `Audio Visual` and `Send an enquiry` (*"Lighting, climate, security and entertainment through one intuiti"*) with `#121214` surface cards, `#0068a0` accents, and `video { display:block;max-width:100% }`.
+3. **Primary Showcase & Content Grid (<section.bk> — `Data & Networking`)**:
+   - Landmark `<section class="bk">` rendering section `Data & Networking` with copy *"Effortless control"*, asset references (`A.fonts.css,,qv==1793266697+style...`, `xkonk-logo-white.png,qv=179326669... (Konk Electrical)`, `xkonk-logo-white.png,qv=179326669... (Konk Electrical)`, `ground.DdJHNo5U_ZpokSc.webp,qv=17... (Ground.DdJHNo5U ZpokSc)`), and grid rule `button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`.
+4. **Interactive Detail & Feature Matrix (<section.rail> — `Audio Visual`)**:
+   - Landmark `<section class="rail">` framing `Audio Visual` and `Send an enquiry` (*"Lighting, climate, security and entertainment through one intuiti"*) with `#121214` surface cards, `#0068a0` accents, and `.display { font-variation-settings:"wdth" 112;font-weight:800;line-height:.86;lette... }`.
 5. **Colophon & Global Directory Footer (<footer.ftr> — `https://konkelectrical.com/`)**:
    - Landmark `<footer class="ftr">` anchoring `Konk Electrical · Eastern Suburb` footer links (`Home · About · Electrical · Automation · Data & Networking`), copy *"Structured cabling and whole-home Wi-Fi that keeps every dev"*, and `#26262a` structural dividers.

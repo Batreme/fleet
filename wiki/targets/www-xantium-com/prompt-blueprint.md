@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-xantium-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-xantium-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Xantium** (`https://www.xantium.com`). Xantium
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas, `#f5f5f2` ink, `#c9ff8b` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#221f25` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f2` primary typography and `#c9ff8b` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Space Mono` for display copy (`WE BUILD TECHNOLOGY ENHANCED BY HUMA`) with `Inter` and `Space Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0,0,.2,1)` easing and Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5523px` / doc `6423px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `40px` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `10px`, `4px`, `3px`.
+- **Border Radius Scale**: `10px`, `4px`, `3px`, `9999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 16px`).
@@ -63,15 +63,16 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 | **Primary Typography Ink** | `#f5f5f2` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#000000` | `.bg-cache-black { background-color: black }` (`#000000`) |
 | **Interactive Accent / Highlight** | `#c9ff8b` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#084432` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#413f44` | `15 { border-color: #413f44 }` |
+| **Secondary / Muted Copy** | `#c9ff8b` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c9ff8b` | live computed `button` `border-color` (`computed_styles.json`) |
 | **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-inter` | `"Inter","Inter Fallback"` | Typography / Scale Token |
-| `--font-space-mono` | `"Space Mono","Space Mono Fallback"` | Typography / Scale Token |
+| `--font-inter` | `"Inter", "Inter Fallback"` | Typography / Scale Token |
+| `--font-space-mono` | `"Space Mono", "Space Mono Fallback"` | Typography / Scale Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-white` | `#fff` | Canvas / Surface Token |
 | `--spacing` | `.25rem` | Layout / Spatial Grid Token |
 | `--container-sm` | `24rem` | Layout / Spatial Grid Token |
@@ -85,7 +86,6 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 | `--text-sm--line-height` | `calc(1.25/.875)` | Typography Ink Token |
 | `--text-base` | `1rem` | Typography Ink Token |
 | `--text-base--line-height` | `calc(1.5/1)` | Typography Ink Token |
-| `--text-xl` | `1.25rem` | Typography Ink Token |
 
 ---
 
@@ -99,8 +99,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`.
-- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui,sans-serif`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono","Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`.
+- **Body Copy**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui, sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono", "Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-xantium-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-xantium-com` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-xantium-com` stylesheet.
+- **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `www-xantium-com`.
+- **Selector `<section.z-3>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `www-xantium-com`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<section.py-16>`.
-- **Runtime Interaction Engine**: Integrates Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.z-3>` and `<section.py-16>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6423px`, deepest scrollY reached `5523px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -170,15 +169,15 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#221f25` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.pointer-events-none> — `www-xantium-com`)**:
-   - Landmark `<header class="pointer-events-none inset-x-0">` (`1440x40px`) hosting `Xantium` navigation (`Home · How We Work · Our Culture · Our Team · Careers`), DOM attributes (`data-precedence="next"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `nter_fe8b9d92-module__LINzvG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Landmark `<header class="pointer-events-none inset-x-0">` (`1440x40px`) hosting `Xantium` navigation (`Home · How We Work · Our Culture · Our Team · Careers`), DOM attributes (`data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `.inter_fe8b9d92-module__LINzvG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<section.z-3> — `WE BUILD TECHNOLOGY ENHANCED BY HU`)**:
    - Landmark `<section class="z-3 py-16">` presenting display lead `WE BUILD TECHNOLOGY ENHANCED BY HUMAN INSIGHT TO...` and copy excerpt *"At Xantium, quantitative researchers, developers, fundamental ana"* over `#221f25` canvas and `#f5f5f2` ink.
 3. **Primary Showcase & Content Grid (<section.py-16> — `We build technology enhanced by hu`)**:
-   - Landmark `<section class="z-3 py-16">` rendering section `We build technology enhanced by human insight to...` with copy *"We are a global multi-strategy investment firm integrating quanti"*, asset references (`28e60ca39c9ae554-s.p.7a4e9fcc.woff2`, `83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8d05cfa5faa8406c-s.p.4adea45d.woff2`, `d7a0600e467cf0bd-s.p.20ecb425.woff2`), and grid rule `inter_fe8b9d92-module__LINzvG__va... { --font-inter:"Inter","Inter Fallback" }`.
+   - Landmark `<section class="z-3 py-16">` rendering section `We build technology enhanced by human insight to...` with copy *"We are a global multi-strategy investment firm integrating quanti"*, asset references (`28e60ca39c9ae554-s.p.7a4e9fcc.woff2`, `83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8d05cfa5faa8406c-s.p.4adea45d.woff2`, `d7a0600e467cf0bd-s.p.20ecb425.woff2`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.relative> — `Founded in 2019 as part of Tudor G`)**:
-   - Landmark `<section class="py-16 relative">` framing `Founded in 2019 as part of Tudor Group` and `250+ people across 4 offices` (*"If you're drawn to complex problems and collaborative discovery, "*) with `#000000` surface cards, `#c9ff8b` accents, and `mono_e13c1f09-module__VyLqqa__cla... { font-family:Space Mono,Space Mono Fallback;font-style:normal }`.
+   - Landmark `<section class="py-16 relative">` framing `Founded in 2019 as part of Tudor Group` and `250+ people across 4 offices` (*"If you're drawn to complex problems and collaborative discovery, "*) with `#000000` surface cards, `#c9ff8b` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.bg-cache-black> — `https://www.xantium.com`)**:
-   - Landmark `<footer class="bg-cache-black relative">` anchoring `Xantium` footer links (`Home · How We Work · Our Culture · Our Team · Careers`), copy *"Global presence, market breadth, scale"*, and `#413f44` structural dividers.
+   - Landmark `<footer class="bg-cache-black relative">` anchoring `Xantium` footer links (`Home · How We Work · Our Culture · Our Team · Careers`), copy *"Global presence, market breadth, scale"*, and `#c9ff8b` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `WE BUILD TECHNOLOGY ENHANCED BY HUMAN INSIGHT TO...` · sticky/fixed elements: `0`
 - **Step 02** (`y=850px`, `15%`): Active landmark `WHAT WE DO` · sticky/fixed elements: `0`
@@ -210,15 +209,16 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#221f25` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f5f2` primary typography and `#c9ff8b` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Space Mono` for display copy (`WE BUILD TECHNOLOGY ENHANCED BY HUMA`) with `Inter` and `Space Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0,0,.2,1)` easing and Lottie Vector Animation Player.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-xantium-com` in your global stylesheet:
 
 :root {
   /* Xantium (www-xantium-com) — Live-Grounded CSS Variables */
-  --font-inter: "Inter","Inter Fallback"; /* Typography / Scale Token (www-xantium-com) */
-  --font-space-mono: "Space Mono","Space Mono Fallback"; /* Typography / Scale Token (www-xantium-com) */
+  --font-inter: "Inter", "Inter Fallback"; /* Typography / Scale Token (www-xantium-com) */
+  --font-space-mono: "Space Mono", "Space Mono Fallback"; /* Typography / Scale Token (www-xantium-com) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (www-xantium-com) */
   --color-white: #fff; /* Canvas / Surface Token (www-xantium-com) */
   --spacing: .25rem; /* Layout / Spatial Grid Token (www-xantium-com) */
   --container-sm: 24rem; /* Layout / Spatial Grid Token (www-xantium-com) */
@@ -232,7 +232,6 @@ Declare and consume these exact custom properties extracted from `www-xantium-co
   --text-sm--line-height: calc(1.25/.875); /* Typography Ink Token (www-xantium-com) */
   --text-base: 1rem; /* Typography Ink Token (www-xantium-com) */
   --text-base--line-height: calc(1.5/1); /* Typography Ink Token (www-xantium-com) */
-  --text-xl: 1.25rem; /* Typography Ink Token (www-xantium-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -241,8 +240,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#f5f5f2` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#000000` — grounded in `.bg-cache-black { background-color: black }` (`#000000`)
 - **Interactive Accent / Highlight**: `#c9ff8b` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#084432` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#413f44` — grounded in `15 { border-color: #413f44 }`
+- **Secondary / Muted Copy**: `#c9ff8b` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#c9ff8b` — grounded in live computed `button` `border-color` (`computed_styles.json`)
 - **Variable Token (`--color-white`)**: `#ffffff` — grounded in `var(--color-white)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -253,7 +252,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `40px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `10px`, `4px`, `3px`
+- **Corner Radii**: `10px`, `4px`, `3px`, `9999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Space Mono`
@@ -261,26 +260,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `Space Mono`
 - **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5/2.25)`, `--text-5xl: 3rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 57.6px`, `font-weight: 400`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2/1.5)`, `--text-3xl: 1.875rem`
-- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui,sans-serif`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono","Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`
+- **Body Copy Rule**: live computed `body` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--font-body: system-ui, sans-serif`; rule `)body` (`font-size: 16px`, `line-height: 1.4`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 20px`, `line-height: 28px`, `font-weight: 400`); CSS variables `--font-space-mono: "Space Mono", "Space Mono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-xantium-com` (`Xantium`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.pointer-events-none> — `www-xantium-com`)**:
-   - DOM & Selectors: Landmark `<header class="pointer-events-none inset-x-0">` (`1440x40px`) hosting `Xantium` navigation (`Home · How We Work · Our Culture · Our Team · Careers`), DOM attributes (`data-precedence="next"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `nter_fe8b9d92-module__LINzvG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.pointer-events-none> — `www-xantium-com`)` (`www-xantium-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Home · How We Work · Our Culture · Our Team · Careers`.
+   - DOM & Selectors: Landmark `<header class="pointer-events-none inset-x-0">` (`1440x40px`) hosting `Xantium` navigation (`Home · How We Work · Our Culture · Our Team · Careers`), DOM attributes (`data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`, `data-nimg="fill"`), and stylesheet rule `.inter_fe8b9d92-module__LINzvG__c... { font-family:Inter,Inter Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.pointer-events-none> — www-xantium-com)** (`www-xantium-com`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Home · How We Work · Our Culture · Our Team · Careers`.
 2. **Hero Stage & Focal Lead (<section.z-3> — `WE BUILD TECHNOLOGY ENHANCED BY HU`)**:
    - DOM & Selectors: Landmark `<section class="z-3 py-16">` presenting display lead `WE BUILD TECHNOLOGY ENHANCED BY HUMAN INSIGHT TO...` and copy excerpt *"At Xantium, quantitative researchers, developers, fundamental ana"* over `#221f25` canvas and `#f5f5f2` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#221f25` background with `#f5f5f2` headline `WE BUILD TECHNOLOGY ENHANCED BY HUMAN INSIGHT TO...`.
 3. **Primary Showcase & Content Grid (<section.py-16> — `We build technology enhanced by hu`)**:
-   - DOM & Selectors: Landmark `<section class="z-3 py-16">` rendering section `We build technology enhanced by human insight to...` with copy *"We are a global multi-strategy investment firm integrating quanti"*, asset references (`28e60ca39c9ae554-s.p.7a4e9fcc.woff2`, `83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8d05cfa5faa8406c-s.p.4adea45d.woff2`, `d7a0600e467cf0bd-s.p.20ecb425.woff2`), and grid rule `inter_fe8b9d92-module__LINzvG__va... { --font-inter:"Inter","Inter Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.py-16> — `We build technology enhanced by hu`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="z-3 py-16">` rendering section `We build technology enhanced by human insight to...` with copy *"We are a global multi-strategy investment firm integrating quanti"*, asset references (`28e60ca39c9ae554-s.p.7a4e9fcc.woff2`, `83afe278b6a6bb3c-s.p.3a6ba036.woff2`, `8d05cfa5faa8406c-s.p.4adea45d.woff2`, `d7a0600e467cf0bd-s.p.20ecb425.woff2`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.py-16> — We build technology enhanced by hu)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.relative> — `Founded in 2019 as part of Tudor G`)**:
-   - DOM & Selectors: Landmark `<section class="py-16 relative">` framing `Founded in 2019 as part of Tudor Group` and `250+ people across 4 offices` (*"If you're drawn to complex problems and collaborative discovery, "*) with `#000000` surface cards, `#c9ff8b` accents, and `mono_e13c1f09-module__VyLqqa__cla... { font-family:Space Mono,Space Mono Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.relative> — `Founded in 2019 as part of Tudor G`)` uses `10px`, `4px`, `3px` radii, `#c9ff8b` highlights, and assets (28e60ca39c9ae554-s.p.7a4e9fcc.woff2, 83afe278b6a6bb3c-s.p.3a6ba036.woff2, 8d05cfa5faa8406c-s.p.4adea45d.woff2).
+   - DOM & Selectors: Landmark `<section class="py-16 relative">` framing `Founded in 2019 as part of Tudor Group` and `250+ people across 4 offices` (*"If you're drawn to complex problems and collaborative discovery, "*) with `#000000` surface cards, `#c9ff8b` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.relative> — Founded in 2019 as part of Tudor G)** uses `10px`, `4px`, `3px`, `9999px` radii, `#c9ff8b` highlights, and assets (28e60ca39c9ae554-s.p.7a4e9fcc.woff2, 83afe278b6a6bb3c-s.p.3a6ba036.woff2, 8d05cfa5faa8406c-s.p.4adea45d.woff2).
 5. **Colophon & Global Directory Footer (<footer.bg-cache-black> — `https://www.xantium.com`)**:
-   - DOM & Selectors: Landmark `<footer class="bg-cache-black relative">` anchoring `Xantium` footer links (`Home · How We Work · Our Culture · Our Team · Careers`), copy *"Global presence, market breadth, scale"*, and `#413f44` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-cache-black> — `https://www.xantium.com`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `16px` grid gap and attributes (data-precedence="next", data-nimg="fill", data-nimg="fill").
+   - DOM & Selectors: Landmark `<footer class="bg-cache-black relative">` anchoring `Xantium` footer links (`Home · How We Work · Our Culture · Our Team · Careers`), copy *"Global presence, market breadth, scale"*, and `#c9ff8b` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-cache-black> — https://www.xantium.com)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `16px` grid gap and attributes (data-nimg="fill", data-nimg="fill", data-nimg="fill").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"At Xantium, quantitative researchers, developers, fundamental analysts and traders..."*
@@ -291,22 +290,22 @@ Scaffold `www-xantium-com` (`Xantium`) with these exact structural regions, extr
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-xantium-com`)**:
-- `nter_fe8b9d92-module__LINzvG__cla... { font-family:Inter,Inter Fallback;font-style:normal }`
-- `inter_fe8b9d92-module__LINzvG__va... { --font-inter:"Inter","Inter Fallback" }`
-- `mono_e13c1f09-module__VyLqqa__cla... { font-family:Space Mono,Space Mono Fallback;font-style:normal }`
-- `mono_e13c1f09-module__VyLqqa__var... { --font-space-mono:"Space Mono","Space Mono Fallback" }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
+- `.inter_fe8b9d92-module__LINzvG__c... { font-family:Inter,Inter Fallback;font-style:normal }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `www-xantium-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-xantium-com` stylesheet.
-- **Selector `.transition-all`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `www-xantium-com` stylesheet.
+- **Selector `<header.pointer-events-none>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `www-xantium-com`.
+- **Selector `<section.z-3>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `www-xantium-com`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.pointer-events-none>` and `<section.py-16>`.
-- **Runtime Interaction Engine**: Integrates Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.z-3>` and `<section.py-16>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6423px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WE BUILD TECHNOLOGY ENHANCE... (0%) -> WHAT WE DO (15%) -> AT A GLANCE (31%) -> 250+ PEOPLE ACROSS 4 OFFICES (46%) -> Section @ 62% (62%) -> NEWS & INSIGHTS (77%) -> Footer (92%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/news-insights/xantium-training-week-2026` (detail, direct), `/careers` (about, direct), `/news-insights/xantiums-jacqueline-petts-recognized-among-50-leading-women-in-hedge-funds` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-xantium-com`)**: Orchestrate `<section.z-3>` (`WE BUILD TECHNOLOGY ENHANCED BY H...`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-xantium-com`)**: Implement `native` progression up to `6423px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-xantium-com`)**: WE BUILD TECHNOLOGY ENHANCE... (0%) -> WHAT WE DO (15%) -> AT A GLANCE (31%) -> 250+ PEOPLE ACROSS 4 OFFICES (46%) -> Section @ 62% (62%) -> NEWS & INSIGHTS (77%) -> Footer (92%) -> Footer (100%).
+- **Hover Micro-Interaction (`www-xantium-com` · `primary_cta`)**: Animate `backgroundColor` with `0.3s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-xantium-com`)**: Scaffold internal routes `/news-insights/xantium-training-week-2026` (detail, direct), `/careers` (about, direct), `/news-insights/xantiums-jacqueline-petts-recognized-among-50-leading-women-in-hedge-funds` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-xantium-com`.

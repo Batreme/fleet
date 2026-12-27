@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: thunder-buns-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://thunder-buns.com/"
 final_url: "https://thunder-buns.com/"
 status: analyzed

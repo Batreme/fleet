@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: suho-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -38,8 +38,8 @@ http_status: 200
 | **Primary Typography Ink** | `#f7f7f4` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#07090d` | live computed `nav` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#d7401f` | `var(--film-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#111111` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#898a8d` | `:hover { border-color: #898a8d }` |
+| **Secondary / Muted Copy** | `#f4ece6` | `var(--film-ink)` in `:root` |
+| **Structural Hairline Border** | `#eef1ff` | live computed `nav` `border-color` (`computed_styles.json`) |
 | **Variable Token (`--color-paper`)** | `#f3f3ef` | `var(--color-paper)` in `:root` |
 | **Variable Token (`--color-gallery-paper`)** | `#ebebeb` | `var(--color-gallery-paper)` in `:root` |
 | **Variable Token (`--color-ink`)** | `#10100f` | `var(--color-ink)` in `:root` |
@@ -77,12 +77,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.skip-link> — `suho-studio`)**:
-   - Landmark `<header class="skip-link">` (`240x148px`) hosting `Suho Video Editor` navigation (`Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-skip-link="true"`), and stylesheet rule `scene-module-scss-module__7nHW2G_... { pointer-events:none;width:100%;height:100%;position:absolute;inset:0 }`.
+   - Landmark `<header class="skip-link">` (`240x148px`) hosting `Suho Video Editor` navigation (`Suho eyes Suho home · Home`), DOM attributes (`data-skip-link="true"`, `data-phase="rupturing"`, `data-scene="hero"`, `data-hero-animation="sanctuary"`), and stylesheet rule `.skip-link:focus { transform:none }`.
 2. **Hero Stage & Focal Lead (<section.static-portfolio> — `Suho. VIDEO EDITOR.`)**:
    - Landmark `<section class="static-portfolio">` presenting display lead `Suho. VIDEO EDITOR.` and copy excerpt *"Editing stories through SFX, Storytelling, Motion Design and Soun"* over `#01040b` canvas and `#f7f7f4` ink.
-3. **Primary Showcase & Content Grid (<section.sr-only> — `Suho Video Editor`)**:
-   - Landmark `<section class="sr-only">` rendering section `Suho Video Editor` with copy *"Selected work by Suho, video editor and sound designer."*, asset references (`Figtree-VariableFont_wght.woff2`, `254drbfp0n4_4.css`, `161fswjwr-tnq.css`, `00ierz6vnepx8.css`), and grid rule `cene-module-scss-module__7nHW2G__... { opacity:1;transition:opacity 1.4s }`.
-4. **Interactive Detail & Feature Matrix (<section.undefined> — `Selected work`)**:
-   - Landmark `<section class="undefined">` framing `Selected work` and `Personal edits` (*"Featured commission Screens, text and graphics move together to s"*) with `#07090d` surface cards, `#d7401f` accents, and `module-scss-module__7nHW2G__error... { color:dce6f4;text-shadow:-.5px 0 5fbed280,.65px 0 637cd880 }`.
+3. **Primary Showcase & Content Grid (<section> — `Suho Video Editor`)**:
+   - Landmark `<section>` landmark rendering section `Suho Video Editor` with copy *"Selected work by Suho, video editor and sound designer."*, asset references (`Figtree-VariableFont_wght.woff2`, `254drbfp0n4_4.css`, `161fswjwr-tnq.css`, `00ierz6vnepx8.css`), and grid rule `html::-webkit-scrollbar { display:none }`.
+4. **Interactive Detail & Feature Matrix (<section:nth(2)> — `Selected work`)**:
+   - Landmark `<section>` landmark framing `Selected work` and `Personal edits` (*"Featured commission Screens, text and graphics move together to s"*) with `#07090d` surface cards, `#d7401f` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://suho.studio/`)**:
-   - Landmark `<footer>` landmark anchoring `Suho Video Editor` footer links (`Suho eyes Suho home · Home · Work W W o o r r k k · Get in touch`), copy *"Screens, text and graphics move together to show a product i"*, and `#898a8d` structural dividers.
+   - Landmark `<footer>` landmark anchoring `Suho Video Editor` footer links (`Suho eyes Suho home · Home`), copy *"Screens, text and graphics move together to show a product i"*, and `#eef1ff` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: book-sequel-co"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,7 +24,7 @@ http_status: 200
 - **Display Font Stack**: `Geist Mono`
 - **Body Font Stack**: `Bradford`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **Hero Display (`H1`)**: CSS variables `--display: "HD Colton", "VisueltPro", system-ui, sans-serif`, `--type-display: clamp(4rem, 9vw, 7rem)`; rule `h1` (`font-size: clamp(1.75rem, 2.6vw, 2.5rem)`, `line-height: 1.02`, `letter-spacing: -.02em`, `font-weight: 500`)
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--display: "HD Colton", "VisueltPro", system-ui, sans-serif`, `--type-display: clamp(4rem, 9vw, 7rem)`; rule `h1` (`font-size: clamp(1.75rem, 2.6vw, 2.5rem)`, `line-height: 1.02`, `letter-spacing: -.02em`, `font-weight: 500`)
 - **Section Heading (`H2`)**: rule `h2` (`font-size: clamp(2rem, 4.4vw, 3.5rem)`, `line-height: 1`, `letter-spacing: .01em`, `font-weight: 900`)
 - **Body Copy**: CSS variables `--type-body: 1rem`; rule `body` (`font-size: var(--type-body)`, `line-height: 1.5`)
 - **Metadata & Labels**: CSS variables `--mono: "Geist Mono", ui-monospace, monospace`, `--type-label: .875rem`, `--type-meta: .8125rem`; rule `small` (`font-size: .5625rem`, `letter-spacing: .14em`)
@@ -38,7 +38,7 @@ http_status: 200
 | **Primary Typography Ink** | `#ffffff` | `var(--ink)` in `:root` |
 | **Elevated Surface / Card Substrate** | `#0d0d0d` | `var(--paper)` in `:root` |
 | **Interactive Accent / Highlight** | `#e6e6e6` | `.pill .pill-cta:hover { background: #e6e6e6 }` |
-| **Secondary / Muted Copy** | `#777777` | `.exh-label .el-no { color: #777777 }` |
+| **Secondary / Muted Copy** | `#8a8a8e` | `.co-site { color: #8a8a8e }` |
 | **Structural Hairline Border** | `#333333` | `.bk-rail li { border-left: #333333 }` |
 | **Variable Token (`--dark-grey`)** | `#181818` | `var(--dark-grey)` in `:root` |
 | **Variable Token (`--mid-grey`)** | `#282828` | `var(--mid-grey)` in `:root` |
@@ -73,8 +73,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.chero> — `The First Fifty`)**:
    - Landmark `<section class="chero">` presenting display lead `The First Fifty` and copy excerpt *"The film can't play in this viewer. Open on desktop"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.hero> — `The film can't play in this viewer`)**:
-   - Landmark `<section class="hero">` rendering section `The film can't play in this viewer. Open on desk` with copy *"Limited edition book 01:11"*, asset references (`favicon.png`, `script.js`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `body { margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif... }`.
+   - Landmark `<section class="hero">` rendering section `The film can't play in this viewer. Open on desk` with copy *"Limited edition book 01:11"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `43.webp`), and grid rule `img { max-width:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.page-home> — `Limited edition book 01:11`)**:
-   - Landmark `<section class="page-home">` framing `Limited edition book 01:11` and `VOLUME I · LIMITED EDITION` (*"VOLUME I · LIMITED EDITION"*) with `#0d0d0d` surface cards, `#e6e6e6` accents, and `img { max-width:100% }`.
+   - Landmark `<section class="page-home">` framing `Limited edition book 01:11` and `VOLUME I · LIMITED EDITION` (*"VOLUME I · LIMITED EDITION"*) with `#0d0d0d` surface cards, `#e6e6e6` accents, and `body { font-family: var(--sans); font-size: var(--type-body); line-height: 1.5;... }`.
 5. **Colophon & Global Directory Footer (<footer.sf> — `https://book.sequel.co/`)**:
    - Landmark `<footer class="sf js">` anchoring `The First Fifty` footer links (`Book · Cast · Posters`), copy *"Be first to hear when The First Fifty, the posters and the f"*, and `#333333` structural dividers.

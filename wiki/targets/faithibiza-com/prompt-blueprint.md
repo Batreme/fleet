@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: faithibiza-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "faithibiza-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#4c5b6b` ink, `#204ce5` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#000000` ink, `#204ce5` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: faithibiza-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Faith Ibiza · VIP Ibiza Concierge Services** (`https://faithibiza.com/`). Travelling to Ibiza and looking for a VIP experience? Our concierge services will ensure you experience all that the White Isle has to of...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#4c5b6b` ink, `#204ce5` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#000000` ink, `#204ce5` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#4c5b6b` primary typography and `#204ce5` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#204ce5` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Eastern Harrogate` for display copy (`unforgettable`) with `Afacad Flux`.
   - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: 6.25rem`, padding `15px`) with `cubic-bezier(.25,.25,.75,.75)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,17 +60,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#eeebe4` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#4c5b6b` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
 | **Interactive Accent / Highlight** | `#204ce5` | `var(--gf-color-primary)` in `:root` |
-| **Secondary / Muted Copy** | `#8daeb6` | `var(--c-secondary)` in `:root` |
+| **Secondary / Muted Copy** | `#4c5b6b` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d4c9ff` | `var(--outline-purple)` in `:root` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
-| **Variable Token (`--cookieadmin-primary-color`)** | `#001d39` | `var(--cookieadmin-primary-color)` in `:root` |
-| **Variable Token (`--cookieadmin-primary-hover-color`)** | `#985e23` | `var(--cookieadmin-primary-hover-color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -80,17 +75,17 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
-| `--wp--style--block-gap` | `24px` | Layout / Spatial Grid Token |
-| `--cookieadmin-primary-color` | `#001d39` | Brand / Palette Token |
-| `--cookieadmin-primary-hover-color` | `#985e23` | Brand / Palette Token |
+| `--header-height` | `0px` | Layout / Spatial Grid Token |
+| `--document-width` | `100vw` | Layout / Spatial Grid Token |
+| `--page-size-narrow` | `792px` | Layout / Spatial Grid Token |
+| `--page-size` | `1200px` | Layout / Spatial Grid Token |
+| `--page-size-wide` | `1400px` | Layout / Spatial Grid Token |
+| `--page-padding-narrow` | `1.25rem` | Layout / Spatial Grid Token |
+| `--page-padding` | `1.875rem` | Layout / Spatial Grid Token |
+| `--page-padding-wide` | `2rem` | Layout / Spatial Grid Token |
+| `--modal-size` | `700px` | Layout / Spatial Grid Token |
+| `--modal-size-small` | `500px` | Layout / Spatial Grid Token |
+| `--modal-padding` | `1.5rem` | Layout / Spatial Grid Token |
 
 ---
 
@@ -105,7 +100,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 149.999px`, `line-height: 164.999px`, `font-weight: 400`); rule `h1` (`font-size: 2.5em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 110px`, `line-height: 121px`, `font-weight: 400`); rule `h2` (`font-size: 2em`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 10px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--modal-size-small: 500px`, `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--modal-size-small: 500px`, `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -115,11 +110,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.25,.25,.75,.75)`, `cubic-bezier(.6,-.28,.735,.045)`, `cubic-bezier(.175,.885,.32,1.275)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.block-feature-cards .feature-car...`**: `transition: margin-right 300ms ease-out` extracted from `faithibiza-com` stylesheet.
+- **Selector `.block-feature-cards .feature-card__icon`**: `transition: margin-right 300ms ease-out` extracted from `faithibiza-com` stylesheet.
 - **Selector `.block-features .feature__title`**: `transition: transform 200ms ease-in-out` extracted from `faithibiza-com` stylesheet.
-- **Selector `tures .feature-item .media-wrappe...`**: `transition: opacity 200ms ease-in-out` extracted from `faithibiza-com` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `faithibiza-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.25,.25,.75,.75)`)**: Governs interactive state transitions across `<header.site-header>` and `<main.site-main:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `19768px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -139,7 +134,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <main.site-main> (w=1440px)                            | │
 │ | H1: unforgettable                                                  | │
-│ | Substrate: #eeebe4 | Ink: #4c5b6b | Accent: #204ce5                | │
+│ | Substrate: #eeebe4 | Ink: #000000 | Accent: #204ce5                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.site-main:nth(2)>) max-w: 100vw               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +169,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `faithibiza-com`)**:
-   - Landmark `<header class="site-header">` (`1440x0px`) hosting `Faith Ibiza · VIP Ibiza Concierge Se` navigation (`About · About Us · Charity Work · Latest News · Where to stay`), DOM attributes (`data-optimized="1"`, `data-optimized="1"`, `data-optimized="2"`, `data-optimized="1"`), and stylesheet rule `ideo.background::-webkit-media-co... { display:none!important;opacity:0 }`.
+   - Landmark `<header class="site-header">` (`1440x0px`) hosting `Faith Ibiza · VIP Ibiza Concierge Se` navigation (`About · About Us · Charity Work · Latest News · Where to stay`), DOM attributes (`data-aos-easing="ease-out"`, `data-aos-duration="500"`, `data-aos-delay="0"`, `data-lazyloaded="1"`), and stylesheet rule `video.background::-webkit-media-c... { display:none!important;opacity:0 }`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `unforgettable`)**:
-   - Landmark `<main class="site-main">` presenting display lead `unforgettable` and copy excerpt *"Your holiday shouldn’t be spent worrying about bookings, transfer"* over `#eeebe4` canvas and `#4c5b6b` ink.
+   - Landmark `<main class="site-main">` presenting display lead `unforgettable` and copy excerpt *"Your holiday shouldn’t be spent worrying about bookings, transfer"* over `#eeebe4` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.site-main:nth(2)> — `For the best Ibiza experience...`)**:
-   - Landmark `<main class="site-main">` rendering section `For the best Ibiza experience...` with copy *"Use Up/Down Arrow keys to increase or decrease volume."*, asset references (`recaptcha__en.js`, `cdn.jsdelivr.net`, `unpkg.com`, `www.google.com`), and grid rule `it-media-controls-start-playback-... { display:none!important }`.
+   - Landmark `<main class="site-main">` rendering section `For the best Ibiza experience...` with copy *"Use Up/Down Arrow keys to increase or decrease volume."*, asset references (`cdn.jsdelivr.net`, `unpkg.com`, `www.google.com`, `fonts.googleapis.com`), and grid rule `.wp-element-button { cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<main.site-main:nth(3)> — `Book with Faith`)**:
-   - Landmark `<main class="site-main">` framing `Book with Faith` and `COME FOR THE BEACHES` (*"Exceptional island knowledge to ensure your stay in Ibiza is unfo"*) with `#dddddd` surface cards, `#204ce5` accents, and `root { --wp-admin-border-width-focus:1.5px }`.
+   - Landmark `<main class="site-main">` framing `Book with Faith` and `COME FOR THE BEACHES` (*"Exceptional island knowledge to ensure your stay in Ibiza is unfo"*) with `#dddddd` surface cards, `#204ce5` accents, and `.has-regular-font-size { font-size:1em }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://faithibiza.com/`)**:
    - Landmark `<footer class="site-footer is-dark">` anchoring `Faith Ibiza · VIP Ibiza Concierg` footer links (`About · About Us · Charity Work · Latest News · Where to stay`), copy *"PART OF THE O BEACH GROUP"*, and `#d4c9ff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,11 +203,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `faithibiza-com` (**Faith Ibiza · VIP Ibiza Concierge Services** — `https://faithibiza.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#4c5b6b` ink, `#204ce5` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#eeebe4` canvas, `#000000` ink, `#204ce5` accent).
 - **Identity & Domain Context**: Travelling to Ibiza and looking for a VIP experience? Our concierge services will ensure you experience all that the White Isle has to of...
-- **Primary Substrate**: `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#4c5b6b`, **Accent / Highlight**: `#204ce5`.
+- **Primary Substrate**: `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#204ce5`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#4c5b6b` primary typography and `#204ce5` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#eeebe4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#204ce5` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Eastern Harrogate` for display copy (`unforgettable`) with `Afacad Flux`.
   - **Calibrated Spatial Grid & Motion**: Combines `100vw` container bounds (`gap: 6.25rem`, padding `15px`) with `cubic-bezier(.25,.25,.75,.75)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -226,33 +221,28 @@ Declare and consume these exact custom properties extracted from `faithibiza-com
   --wp-block-synced-color--rgb: 122,0,223; /* Brand / Palette Token (faithibiza-com) */
   --wp-bound-block-color: var(--wp-block-synced-color); /* Brand / Palette Token (faithibiza-com) */
   --wp-editor-canvas-background: #ddd; /* Canvas / Surface Token (faithibiza-com) */
-  --wp-admin-theme-color: #007cba; /* Brand / Palette Token (faithibiza-com) */
-  --wp-admin-theme-color--rgb: 0,124,186; /* Brand / Palette Token (faithibiza-com) */
-  --wp-admin-theme-color-darker-10: #006ba1; /* Canvas / Surface Token (faithibiza-com) */
-  --wp-admin-theme-color-darker-10--rgb: 0,107,160.5; /* Canvas / Surface Token (faithibiza-com) */
-  --wp-admin-theme-color-darker-20: #005a87; /* Canvas / Surface Token (faithibiza-com) */
-  --wp-admin-theme-color-darker-20--rgb: 0,90,135; /* Canvas / Surface Token (faithibiza-com) */
-  --wp-admin-border-width-focus: 2px; /* Layout / Spatial Grid Token (faithibiza-com) */
-  --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height,0px); /* Dimension / Scale Token (faithibiza-com) */
-  --wp--style--block-gap: 24px; /* Layout / Spatial Grid Token (faithibiza-com) */
-  --cookieadmin-primary-color: #001d39; /* Brand / Palette Token (faithibiza-com) */
-  --cookieadmin-primary-hover-color: #985e23; /* Brand / Palette Token (faithibiza-com) */
+  --header-height: 0px; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --document-width: 100vw; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --page-size-narrow: 792px; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --page-size: 1200px; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --page-size-wide: 1400px; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --page-padding-narrow: 1.25rem; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --page-padding: 1.875rem; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --page-padding-wide: 2rem; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --modal-size: 700px; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --modal-size-small: 500px; /* Layout / Spatial Grid Token (faithibiza-com) */
+  --modal-padding: 1.5rem; /* Layout / Spatial Grid Token (faithibiza-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#eeebe4` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#4c5b6b` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
 - **Interactive Accent / Highlight**: `#204ce5` — grounded in `var(--gf-color-primary)` in `:root`
-- **Secondary / Muted Copy**: `#8daeb6` — grounded in `var(--c-secondary)` in `:root`
+- **Secondary / Muted Copy**: `#4c5b6b` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#d4c9ff` — grounded in `var(--outline-purple)` in `:root`
 - **Variable Token (`--wp-block-synced-color`)**: `#7a00df` — grounded in `var(--wp-block-synced-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color`)**: `#007cba` — grounded in `var(--wp-admin-theme-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-10`)**: `#006ba1` — grounded in `var(--wp-admin-theme-color-darker-10)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-20`)**: `#005a87` — grounded in `var(--wp-admin-theme-color-darker-20)` in `:root`
-- **Variable Token (`--cookieadmin-primary-color`)**: `#001d39` — grounded in `var(--cookieadmin-primary-color)` in `:root`
-- **Variable Token (`--cookieadmin-primary-hover-color`)**: `#985e23` — grounded in `var(--cookieadmin-primary-hover-color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -271,25 +261,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 149.999px`, `line-height: 164.999px`, `font-weight: 400`); rule `h1` (`font-size: 2.5em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 110px`, `line-height: 121px`, `font-weight: 400`); rule `h2` (`font-size: 2em`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: 10px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--modal-size-small: 500px`, `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--modal-size-small: 500px`, `--gf-label-width: 30%`, `--gf-label-req-gap: 6px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `faithibiza-com` (`Faith Ibiza · VIP Ibiza Concierge Services`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `faithibiza-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x0px`) hosting `Faith Ibiza · VIP Ibiza Concierge Se` navigation (`About · About Us · Charity Work · Latest News · Where to stay`), DOM attributes (`data-optimized="1"`, `data-optimized="1"`, `data-optimized="2"`, `data-optimized="1"`), and stylesheet rule `ideo.background::-webkit-media-co... { display:none!important;opacity:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `faithibiza-com`)` (`faithibiza-com`) adapts across `@media (min-resolution:192dpi)`, `@media screen and (max-width:600px)`, `@media screen and (width <=620px)`, `@media screen and (orientation:landscape)` with `cubic-bezier(.25,.25,.75,.75)`, `cubic-bezier(.6,-.28,.735,.045)`, `cubic-bezier(.175,.885,.32,1.275)` transitions and links `About · About Us · Charity Work · Latest News · Where to stay`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x0px`) hosting `Faith Ibiza · VIP Ibiza Concierge Se` navigation (`About · About Us · Charity Work · Latest News · Where to stay`), DOM attributes (`data-aos-easing="ease-out"`, `data-aos-duration="500"`, `data-aos-delay="0"`, `data-lazyloaded="1"`), and stylesheet rule `video.background::-webkit-media-c... { display:none!important;opacity:0 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — faithibiza-com)** (`faithibiza-com`) adapts across `@media (min-resolution:192dpi)`, `@media screen and (max-width:600px)`, `@media screen and (width <=620px)`, `@media screen and (orientation:landscape)` with `cubic-bezier(.25,.25,.75,.75)`, `cubic-bezier(.6,-.28,.735,.045)`, `cubic-bezier(.175,.885,.32,1.275)` transitions and links `About · About Us · Charity Work · Latest News · Where to stay`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `unforgettable`)**:
-   - DOM & Selectors: Landmark `<main class="site-main">` presenting display lead `unforgettable` and copy excerpt *"Your holiday shouldn’t be spent worrying about bookings, transfer"* over `#eeebe4` canvas and `#4c5b6b` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#eeebe4` background with `#4c5b6b` headline `unforgettable`.
+   - DOM & Selectors: Landmark `<main class="site-main">` presenting display lead `unforgettable` and copy excerpt *"Your holiday shouldn’t be spent worrying about bookings, transfer"* over `#eeebe4` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#eeebe4` background with `#000000` headline `unforgettable`.
 3. **Primary Showcase & Content Grid (<main.site-main:nth(2)> — `For the best Ibiza experience...`)**:
-   - DOM & Selectors: Landmark `<main class="site-main">` rendering section `For the best Ibiza experience...` with copy *"Use Up/Down Arrow keys to increase or decrease volume."*, asset references (`recaptcha__en.js`, `cdn.jsdelivr.net`, `unpkg.com`, `www.google.com`), and grid rule `it-media-controls-start-playback-... { display:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.site-main:nth(2)> — `For the best Ibiza experience...`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 6.25rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="site-main">` rendering section `For the best Ibiza experience...` with copy *"Use Up/Down Arrow keys to increase or decrease volume."*, asset references (`cdn.jsdelivr.net`, `unpkg.com`, `www.google.com`, `fonts.googleapis.com`), and grid rule `.wp-element-button { cursor:pointer }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.site-main:nth(2)> — For the best Ibiza experience...)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 100vw`, `gap: 6.25rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.site-main:nth(3)> — `Book with Faith`)**:
-   - DOM & Selectors: Landmark `<main class="site-main">` framing `Book with Faith` and `COME FOR THE BEACHES` (*"Exceptional island knowledge to ensure your stay in Ibiza is unfo"*) with `#dddddd` surface cards, `#204ce5` accents, and `root { --wp-admin-border-width-focus:1.5px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.site-main:nth(3)> — `Book with Faith`)` uses `100px`, `50%`, `500px`, `4px` radii, `#204ce5` highlights, and assets (recaptcha__en.js, cdn.jsdelivr.net, unpkg.com).
+   - DOM & Selectors: Landmark `<main class="site-main">` framing `Book with Faith` and `COME FOR THE BEACHES` (*"Exceptional island knowledge to ensure your stay in Ibiza is unfo"*) with `#dddddd` surface cards, `#204ce5` accents, and `.has-regular-font-size { font-size:1em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.site-main:nth(3)> — Book with Faith)** uses `100px`, `50%`, `500px`, `4px` radii, `#204ce5` highlights, and assets (cdn.jsdelivr.net, unpkg.com, www.google.com).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://faithibiza.com/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer is-dark">` anchoring `Faith Ibiza · VIP Ibiza Concierg` footer links (`About · About Us · Charity Work · Latest News · Where to stay`), copy *"PART OF THE O BEACH GROUP"*, and `#d4c9ff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://faithibiza.com/`)` aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `15px` lateral canvas padding with `6.25rem` grid gap and attributes (data-optimized="1", data-optimized="1", data-optimized="2").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://faithibiza.com/)** aligns to `100vw` (non-`@media` desktop container stylesheet rule) with `15px` lateral canvas padding with `6.25rem` grid gap and attributes (data-aos-easing="ease-out", data-aos-duration="500", data-aos-delay="0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Your holiday shouldn’t be spent worrying about bookings, transfers and schedules...."*
@@ -300,21 +290,23 @@ Scaffold `faithibiza-com` (`Faith Ibiza · VIP Ibiza Concierge Services`) with t
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.25,.25,.75,.75)`, `cubic-bezier(.6,-.28,.735,.045)`, `cubic-bezier(.175,.885,.32,1.275)`
 - **Extracted Stylesheet Rules (`faithibiza-com`)**:
-- `ideo.background::-webkit-media-co... { display:none!important;opacity:0 }`
-- `it-media-controls-start-playback-... { display:none!important }`
-- `root { --wp-admin-border-width-focus:1.5px }`
+- `video.background::-webkit-media-c... { display:none!important;opacity:0 }`
 - `.wp-element-button { cursor:pointer }`
-- `t .has-very-light-gray-background... { background-color:eee }`
+- `.has-regular-font-size { font-size:1em }`
+- `.has-normal-font-size { font-size:var(--wp--preset--font-size--normal) }`
+- `.has-text-align-center { text-align:center }`
 - **Per-Selector Transition Rules**:
-- **Selector `.block-feature-cards .feature-car...`**: `transition: margin-right 300ms ease-out` extracted from `faithibiza-com` stylesheet.
+- **Selector `.block-feature-cards .feature-card__icon`**: `transition: margin-right 300ms ease-out` extracted from `faithibiza-com` stylesheet.
 - **Selector `.block-features .feature__title`**: `transition: transform 200ms ease-in-out` extracted from `faithibiza-com` stylesheet.
-- **Selector `tures .feature-item .media-wrappe...`**: `transition: opacity 200ms ease-in-out` extracted from `faithibiza-com` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `faithibiza-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.25,.25,.75,.75)`)**: Governs interactive state transitions across `<header.site-header>` and `<main.site-main:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `19768px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: ENSURE YOUR STAY IN IBIZA IS (0%) -> ENSURE YOUR STAY IN IBIZA IS (5%) -> ENSURE YOUR STAY IN IBIZA IS (18%) -> ENSURE YOUR STAY IN IBIZA IS (32%) -> ENSURE YOUR STAY IN IBIZA IS (45%) -> ENSURE YOUR STAY IN IBIZA IS (59%) -> ENSURE YOUR STAY IN IBIZA IS (72%) -> ENSURE YOUR STAY IN IBIZA IS (76%).
-- **Multi-Page Routes**: Scaffold internal routes `/about/destination-management/` (detail, direct), `/contact/` (about, direct), `/about/corporate-experiences/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`faithibiza-com`)**: Orchestrate `<main.site-main>` (`unforgettable`, `150.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.25,.25,.75,.75)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`faithibiza-com`)**: Implement `native` progression up to `19768px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`faithibiza-com`)**: ENSURE YOUR STAY IN IBIZA IS (0%) -> ENSURE YOUR STAY IN IBIZA IS (5%) -> ENSURE YOUR STAY IN IBIZA IS (18%) -> ENSURE YOUR STAY IN IBIZA IS (32%) -> ENSURE YOUR STAY IN IBIZA IS (45%) -> ENSURE YOUR STAY IN IBIZA IS (59%) -> ENSURE YOUR STAY IN IBIZA IS (72%) -> ENSURE YOUR STAY IN IBIZA IS (76%).
+- **Hover & State Micro-Physics (`faithibiza-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.site-main>` and `<main.site-main:nth(2)>` with `cubic-bezier(.25,.25,.75,.75)` and `layoutId` active indicators.
+- **Multi-Page Routes (`faithibiza-com`)**: Scaffold internal routes `/about/destination-management/` (detail, direct), `/contact/` (about, direct), `/about/corporate-experiences/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `faithibiza-com`.

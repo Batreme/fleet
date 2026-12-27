@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: uimaven-art"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "uimaven-art"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#fe0000`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#0021ba`)"
 ---
 
 # UI Design System & Master Generation Blueprint: uimaven-art
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **uimaven.art** (`https://uimaven.art`). UI/UX design portfolio of Leila Abbassova.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#fe0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#0021ba`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3670e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fe0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3670e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0021ba` accents.
   - **Grounded Typographic Hierarchy**: Uses `Jost` across display (`uimaven.art`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2.63px`, padding `2px`) with `cubic-bezier(.4,0,1,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `2px` lateral canvas padding with `2.63px` grid gap.
-- **Border Radius Scale**: `.25rem`, `1px`, `2px`, `3.5px`.
+- **Border Radius Scale**: `0.25rem`, `1px`, `2px`, `3.5px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2.63px`).
@@ -61,9 +61,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 |---|---|---|
 | **Primary Canvas Substrate** | `#f3670e` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#4a4a4a` | `.bg-neutral-900 { background-color: #4a4a4a }` |
-| **Interactive Accent / Highlight** | `#fe0000` | `var(--color-red-accent)` in `:root` |
-| **Secondary / Muted Copy** | `#002af0` | `var(--color-secondary-300)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#4b6aff` | `.bg-secondary-200 { background-color: #4b6aff }` |
+| **Interactive Accent / Highlight** | `#0021ba` | `var(--color-secondary-400)` in `:root` |
+| **Secondary / Muted Copy** | `#0021ba` | `var(--color-secondary-400)` in `:root` |
 | **Structural Hairline Border** | `#000000` | `var(--color-border-dark)` in `:root` |
 | **Variable Token (`--color-red-100`)** | `#fb3748` | `var(--color-red-100)` in `:root` |
 | **Variable Token (`--color-red-500`)** | `#fb2c36` | `var(--color-red-500)` in `:root` |
@@ -80,7 +80,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
 | `--site-header-h` | `60px` | Layout / Spatial Grid Token |
-| `--font-jost` | `"Jost","Jost Fallback"` | Typography / Scale Token |
+| `--font-jost` | `"Jost", "Jost Fallback"` | Typography / Scale Token |
 | `--type-weight` | `initial` | Typography / Scale Token |
 | `--color-red-100` | `#fb3748` | Brand / Palette Token |
 | `--color-red-500` | `#fb2c36` | Brand / Palette Token |
@@ -106,10 +106,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: CSS variables `--text-display: 64px`, `--text-display--line-height: .95`, `--text-display-phone: 40px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--text-display: 64px`, `--text-display--line-height: .95`, `--text-display-phone: 40px`.
 - **Section Heading (`H2`)**: observed font-size ladder: `16px`, `1em`, `80%`, `75%`, `var(--text-heading)`.
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--text-body: 16px`.
-- **Metadata & Navigation Labels**: CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -119,9 +119,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `uimaven-art` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `uimaven-art` stylesheet.
-- **Selector `translate\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `uimaven-art` stylesheet.
+- **Selector `.site-toolbar`**: `transition: transform .26s ease-out,opacity .2s ease-out,visibility linear` extracted from `uimaven-art` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.shrink-0>` and `<main.bg-primary-300>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -141,7 +139,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <main.mobile-stripes> (w=1440px)                       | │
 │ | H1: uimaven.art                                                    | │
-│ | Substrate: #f3670e | Ink: #000000 | Accent: #fe0000                | │
+│ | Substrate: #f3670e | Ink: #000000 | Accent: #0021ba                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<main.bg-primary-300>) max-w: 96rem                 | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,13 +174,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.shrink-0> — `uimaven-art`)**:
-   - Landmark `<header class="shrink-0 relative">` (`1440x0px`) hosting `uimaven.art` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-home`), and stylesheet rule `jost_bd43172b-module__QzW_JW__cla... { font-family:Jost,Jost Fallback;font-style:normal }`.
+   - Landmark `<header class="shrink-0 relative">` (`1440x0px`) hosting `uimaven.art` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-home`), and stylesheet rule `.jost_bd43172b-module__QzW_JW__cl... { font-family:Jost,Jost Fallback;font-style:normal }`.
 2. **Hero Stage & Focal Lead (<main.mobile-stripes> — `uimaven.art`)**:
    - Landmark `<main class="mobile-stripes bg-primary-300">` presenting display lead `uimaven.art` and copy excerpt *"UI/UX design portfolio of Leila Abbassova."* over `#f3670e` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.bg-primary-300> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<main class="mobile-stripes bg-primary-300">` rendering section `Featured Work & Interactive Showcase` with copy *"uimaven.art"*, asset references (`81cef6a21128489e-s.p.6cf41120.woff2`, `d7f27077a988d3d1.css`, `e48a17b7f69aeb46.js`, `2677990b2b1206f6.js`), and grid rule `.jost_bd43172b-module__QzW_JW__va... { --font-jost:"Jost","Jost Fallback" }`.
+   - Landmark `<main class="mobile-stripes bg-primary-300">` rendering section `Featured Work & Interactive Showcase` with copy *"uimaven.art"*, asset references (`81cef6a21128489e-s.p.6cf41120.woff2`, `d7f27077a988d3d1.css`, `icon.png`, `apple-icon.png`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<main.mobile-stripes:nth(2)> — `Technical Architecture & Narrative`)**:
-   - Landmark `<main class="mobile-stripes bg-primary-300">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#4a4a4a` surface cards, `#fe0000` accents, and `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<main class="mobile-stripes bg-primary-300">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#4b6aff` surface cards, `#0021ba` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.bg-primary-300> — `https://uimaven.art`)**:
    - Landmark `<footer class="bg-primary-300">` anchoring `uimaven.art` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#000000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -198,11 +196,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `uimaven-art` (**uimaven.art** — `https://uimaven.art`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#fe0000`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f3670e` / `#0021ba`).
 - **Identity & Domain Context**: UI/UX design portfolio of Leila Abbassova.
-- **Primary Substrate**: `#f3670e` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#fe0000`.
+- **Primary Substrate**: `#f3670e` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0021ba`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3670e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#fe0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3670e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0021ba` accents.
   - **Grounded Typographic Hierarchy**: Uses `Jost` across display (`uimaven.art`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2.63px`, padding `2px`) with `cubic-bezier(.4,0,1,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -212,7 +210,7 @@ Declare and consume these exact custom properties extracted from `uimaven-art` i
 :root {
   /* uimaven.art (uimaven-art) — Live-Grounded CSS Variables */
   --site-header-h: 60px; /* Layout / Spatial Grid Token (uimaven-art) */
-  --font-jost: "Jost","Jost Fallback"; /* Typography / Scale Token (uimaven-art) */
+  --font-jost: "Jost", "Jost Fallback"; /* Typography / Scale Token (uimaven-art) */
   --type-weight: initial; /* Typography / Scale Token (uimaven-art) */
   --color-red-100: #fb3748; /* Brand / Palette Token (uimaven-art) */
   --color-red-500: #fb2c36; /* Brand / Palette Token (uimaven-art) */
@@ -233,9 +231,9 @@ Declare and consume these exact custom properties extracted from `uimaven-art` i
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f3670e` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#4a4a4a` — grounded in `.bg-neutral-900 { background-color: #4a4a4a }`
-- **Interactive Accent / Highlight**: `#fe0000` — grounded in `var(--color-red-accent)` in `:root`
-- **Secondary / Muted Copy**: `#002af0` — grounded in `var(--color-secondary-300)` in `:root`
+- **Elevated Surface / Card Substrate**: `#4b6aff` — grounded in `.bg-secondary-200 { background-color: #4b6aff }`
+- **Interactive Accent / Highlight**: `#0021ba` — grounded in `var(--color-secondary-400)` in `:root`
+- **Secondary / Muted Copy**: `#0021ba` — grounded in `var(--color-secondary-400)` in `:root`
 - **Structural Hairline Border**: `#000000` — grounded in `var(--color-border-dark)` in `:root`
 - **Variable Token (`--color-red-100`)**: `#fb3748` — grounded in `var(--color-red-100)` in `:root`
 - **Variable Token (`--color-red-500`)**: `#fb2c36` — grounded in `var(--color-red-500)` in `:root`
@@ -256,34 +254,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2.63px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `2px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `.25rem`, `1px`, `2px`, `3.5px`
+- **Corner Radii**: `0.25rem`, `1px`, `2px`, `3.5px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Jost`
 - **Body Font Stack**: `Jost`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: CSS variables `--text-display: 64px`, `--text-display--line-height: .95`, `--text-display-phone: 40px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 44px`, `line-height: 1.08`, `font-weight: 600`); CSS variables `--text-display: 64px`, `--text-display--line-height: .95`, `--text-display-phone: 40px`
 - **H2 Section Rule**: observed font-size ladder: `16px`, `1em`, `80%`, `75%`, `var(--text-heading)`
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5/1)`, `--text-body: 16px`
-- **Metadata & Index Rule**: CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1/.75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `uimaven-art` (`uimaven.art`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.shrink-0> — `uimaven-art`)**:
-   - DOM & Selectors: Landmark `<header class="shrink-0 relative">` (`1440x0px`) hosting `uimaven.art` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-home`), and stylesheet rule `jost_bd43172b-module__QzW_JW__cla... { font-family:Jost,Jost Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.shrink-0> — `uimaven-art`)` (`uimaven-art`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="shrink-0 relative">` (`1440x0px`) hosting `uimaven.art` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-home`), and stylesheet rule `.jost_bd43172b-module__QzW_JW__cl... { font-family:Jost,Jost Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.shrink-0> — uimaven-art)** (`uimaven-art`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<main.mobile-stripes> — `uimaven.art`)**:
    - DOM & Selectors: Landmark `<main class="mobile-stripes bg-primary-300">` presenting display lead `uimaven.art` and copy excerpt *"UI/UX design portfolio of Leila Abbassova."* over `#f3670e` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#f3670e` background with `#000000` headline `uimaven.art`.
 3. **Primary Showcase & Content Grid (<main.bg-primary-300> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<main class="mobile-stripes bg-primary-300">` rendering section `Featured Work & Interactive Showcase` with copy *"uimaven.art"*, asset references (`81cef6a21128489e-s.p.6cf41120.woff2`, `d7f27077a988d3d1.css`, `e48a17b7f69aeb46.js`, `2677990b2b1206f6.js`), and grid rule `.jost_bd43172b-module__QzW_JW__va... { --font-jost:"Jost","Jost Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.bg-primary-300> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2.63px`) on desktop and Single-column vertical stack at `390px` viewport width with `2px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="mobile-stripes bg-primary-300">` rendering section `Featured Work & Interactive Showcase` with copy *"uimaven.art"*, asset references (`81cef6a21128489e-s.p.6cf41120.woff2`, `d7f27077a988d3d1.css`, `icon.png`, `apple-icon.png`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.bg-primary-300> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2.63px`) on desktop and Single-column vertical stack at `390px` viewport width with `2px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.mobile-stripes:nth(2)> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<main class="mobile-stripes bg-primary-300">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#4a4a4a` surface cards, `#fe0000` accents, and `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.mobile-stripes:nth(2)> — `Technical Architecture & Narrative`)` uses `.25rem`, `1px`, `2px`, `3.5px` radii, `#fe0000` highlights, and assets (81cef6a21128489e-s.p.6cf41120.woff2, d7f27077a988d3d1.css, e48a17b7f69aeb46.js).
+   - DOM & Selectors: Landmark `<main class="mobile-stripes bg-primary-300">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#4b6aff` surface cards, `#0021ba` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.mobile-stripes:nth(2)> — Technical Architecture & Narrative)** uses `0.25rem`, `1px`, `2px`, `3.5px` radii, `#0021ba` highlights, and assets (81cef6a21128489e-s.p.6cf41120.woff2, d7f27077a988d3d1.css, icon.png).
 5. **Colophon & Global Directory Footer (<footer.bg-primary-300> — `https://uimaven.art`)**:
    - DOM & Selectors: Landmark `<footer class="bg-primary-300">` anchoring `uimaven.art` footer links (`Overview · Index · Archive · About · Contact`), copy *"Technical Architecture & Narrative"*, and `#000000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-primary-300> — `https://uimaven.art`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `2px` lateral canvas padding with `2.63px` grid gap and attributes (data-precedence="next", data-home).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-primary-300> — https://uimaven.art)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `2px` lateral canvas padding with `2.63px` grid gap and attributes (data-home).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Lead Copy: *"UI/UX design portfolio of Leila Abbassova."*
@@ -291,20 +289,20 @@ Scaffold `uimaven-art` (`uimaven.art`) with these exact structural regions, extr
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`uimaven-art`)**:
-- `jost_bd43172b-module__QzW_JW__cla... { font-family:Jost,Jost Fallback;font-style:normal }`
-- `.jost_bd43172b-module__QzW_JW__va... { --font-jost:"Jost","Jost Fallback" }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
+- `.jost_bd43172b-module__QzW_JW__cl... { font-family:Jost,Jost Fallback;font-style:normal }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `uimaven-art` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `uimaven-art` stylesheet.
-- **Selector `translate\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `uimaven-art` stylesheet.
+- **Selector `.site-toolbar`**: `transition: transform .26s ease-out,opacity .2s ease-out,visibility linear` extracted from `uimaven-art` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.shrink-0>` and `<main.bg-primary-300>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`uimaven-art`)**: Orchestrate `<main.mobile-stripes>` (`uimaven.art`, `44px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`uimaven-art`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`uimaven-art`)**: Hero (0%).
+- **Hover & State Micro-Physics (`uimaven-art`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.mobile-stripes>` and `<main.bg-primary-300>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `uimaven-art`.

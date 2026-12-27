@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-3d-discovery-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-3d-discovery-fr"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native+wheel
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f59e0b`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#525252`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-3d-discovery-fr
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **3D Discovery · Exploring New Dimensions** (`https://www.3d-discovery.fr/`). Turn your spaces, projects and products into immersive web experiences: 3D exploration, content and interaction in one place to showcase,...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f59e0b`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#525252`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#f59e0b` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#525252` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Sora` for display copy (`TURN YOUR SPACES INTO IMMERSIVE EXPE`) with `Inter` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: .5rem`, padding `1rem`) with `cubic-bezier(.8,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: .5rem`, padding `1rem`) with `cubic-bezier(.8,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -60,11 +60,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ebebeb` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1a1a1a` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e2e2e2` | `var(--bg-elevated)` in `:root` |
-| **Interactive Accent / Highlight** | `#f59e0b` | `.badge--solid.badge--warning { background: #f59e0b }` |
+| **Interactive Accent / Highlight** | `#525252` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#666666` | `var(--input-placeholder)` in `:root` |
 | **Structural Hairline Border** | `#d4d4d4` | `var(--border-default)` in `:root` |
+| **Variable Token (`--color-primary`)** | `#1a1a1a` | `var(--color-primary)` in `:root` |
 | **Variable Token (`--color-primary-light`)** | `#2e2e2e` | `var(--color-primary-light)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -97,10 +98,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 - **Technical / Metadata Stack**: `JetBrains Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `,.h1` (`font-size: 2.25rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `,.h2` (`font-size: 1.875rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--tra-body-h: 16rem`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `.h1` (`font-size: 2.25rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `.h2` (`font-size: 1.875rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--tra-body-h: 16rem`; rule `)body` (`line-height: 1.5`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `).label` (`font-size: .875rem`, `letter-spacing: .025em`, `font-weight: 500`).
 
 ---
 
@@ -110,11 +111,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 - **Extracted Timing Functions**: `cubic-bezier(.8,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.65,0,.35,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `:after`**: `transition: .01ms!important` extracted from `www-3d-discovery-fr` stylesheet.
-- **Selector `body`**: `transition: background-color var(--transition-theme),color var(--transitio...` extracted from `www-3d-discovery-fr` stylesheet.
-- **Selector `::-webkit-scrollbar-track`**: `transition: background var(--transition-theme)` extracted from `www-3d-discovery-fr` stylesheet.
+- **Selector `.header__logo`**: `transition: opacity .2s` extracted from `www-3d-discovery-fr` stylesheet.
+- **Selector `.header__logo-svg`**: `transition: fill var(--transition-theme)` extracted from `www-3d-discovery-fr` stylesheet.
+- **Selector `.header__nav-link`**: `transition: color .2s,background .2s` extracted from `www-3d-discovery-fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.8,0,1,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.sg-section--seq>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native+wheel` (max document height `11299px`, deepest scrollY reached `6878px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -135,7 +136,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.sg-section> (w=1440px)                        | │
 │ | H1: TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES                    | │
-│ | Substrate: #ebebeb | Ink: #1a1a1a | Accent: #f59e0b                | │
+│ | Substrate: #ebebeb | Ink: #000000 | Accent: #525252                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.sg-section--seq>) max-w: 1360px            | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,13 +171,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `www-3d-discovery-fr`)**:
-   - Landmark `<header class="header">` (`1440x66px`) hosting `3D Discovery · Exploring New Dimensi` navigation (`Solutions · Experiences · Features · Blog`), DOM attributes (`data-theme="light"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="header">` (`1440x66px`) hosting `3D Discovery · Exploring New Dimensi` navigation (`Solutions · Experiences · Features · Blog`), DOM attributes (`data-theme="light"`, `data-text="A single web experien..."`, `data-text="Spaces and products n..."`, `data-text="Guided journeys, poin..."`), and stylesheet rule `html:focus-within { scroll-behavior:smooth }`.
 2. **Hero Stage & Focal Lead (<section.sg-section> — `TURN YOUR SPACES INTO IMMERSIVE EX`)**:
-   - Landmark `<section class="sg-section">` presenting display lead `TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES` and copy excerpt *"3D DISCOVERY · ©2026"* over `#ebebeb` canvas and `#1a1a1a` ink.
+   - Landmark `<section class="sg-section">` presenting display lead `TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES` and copy excerpt *"3D DISCOVERY · ©2026"* over `#ebebeb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.sg-section--seq> — `Turn your spaces into immersive ex`)**:
-   - Landmark `<section class="sg-section sg-section--seq">` rendering section `Turn your spaces into immersive experiences` with copy *"3D Discovery · ©2026"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `c41ca59f1c34ba31-s.p.0xxb547n1hn7...`, `0ghcmdv7avfm..css`, `04vxxuqck~drg.css`), and grid rule `html:focus-within { scroll-behavior:smooth }`.
+   - Landmark `<section class="sg-section sg-section--seq">` rendering section `Turn your spaces into immersive experiences` with copy *"3D Discovery · ©2026"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `c41ca59f1c34ba31-s.p.0xxb547n1hn7...`, `0ghcmdv7avfm..css`, `04vxxuqck~drg.css`), and grid rule `button { cursor:pointer;background:0 0;border:none }`.
 4. **Interactive Detail & Feature Matrix (<section.sg-solutions> — `Choose your field`)**:
-   - Landmark `<section class="sg-section sg-solutions">` framing `Choose your field` and `Seeing is understanding` (*"Exploring new dimensions"*) with `#e2e2e2` surface cards, `#f59e0b` accents, and `body { min-height:100vh;line-height:1.5 }`.
+   - Landmark `<section class="sg-section sg-solutions">` framing `Choose your field` and `Seeing is understanding` (*"Exploring new dimensions"*) with `#e2e2e2` surface cards, `#525252` accents, and `.animate-delay-1 { animation-delay:.1s }`.
 5. **Colophon & Global Directory Footer (<footer.sg-footer> — `https://www.3d-discovery.fr/`)**:
    - Landmark `<footer class="sg-footer">` anchoring `3D Discovery · Exploring New Dim` footer links (`Solutions · Experiences · Features · Blog`), copy *"A single web experience for 3D exploration, content and inte"*, and `#d4d4d4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -204,13 +205,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-3d-discovery-fr` (**3D Discovery · Exploring New Dimensions** — `https://www.3d-discovery.fr/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#f59e0b`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ebebeb` / `#525252`).
 - **Identity & Domain Context**: Turn your spaces, projects and products into immersive web experiences: 3D exploration, content and interaction in one place to showcase,...
-- **Primary Substrate**: `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1a1a1a`, **Accent / Highlight**: `#f59e0b`.
+- **Primary Substrate**: `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#525252`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#f59e0b` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ebebeb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#525252` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Sora` for display copy (`TURN YOUR SPACES INTO IMMERSIVE EXPE`) with `Inter` and `JetBrains Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: .5rem`, padding `1rem`) with `cubic-bezier(.8,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1360px` container bounds (`gap: .5rem`, padding `1rem`) with `cubic-bezier(.8,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-3d-discovery-fr` in your global stylesheet:
@@ -238,11 +239,12 @@ Declare and consume these exact custom properties extracted from `www-3d-discove
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ebebeb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1a1a1a` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e2e2e2` — grounded in `var(--bg-elevated)` in `:root`
-- **Interactive Accent / Highlight**: `#f59e0b` — grounded in `.badge--solid.badge--warning { background: #f59e0b }`
+- **Interactive Accent / Highlight**: `#525252` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#666666` — grounded in `var(--input-placeholder)` in `:root`
 - **Structural Hairline Border**: `#d4d4d4` — grounded in `var(--border-default)` in `:root`
+- **Variable Token (`--color-primary`)**: `#1a1a1a` — grounded in `var(--color-primary)` in `:root`
 - **Variable Token (`--color-primary-light`)**: `#2e2e2e` — grounded in `var(--color-primary-light)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -259,28 +261,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Sora`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `,.h1` (`font-size: 2.25rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `,.h2` (`font-size: 1.875rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--tra-body-h: 16rem`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `.h1` (`font-size: 2.25rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 80px`, `line-height: 76px`, `font-weight: 500`, `letter-spacing: -1.6px`); rule `.h2` (`font-size: 1.875rem`, `line-height: 1.1`, `letter-spacing: -.025em`, `font-weight: 700`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--tra-body-h: 16rem`; rule `)body` (`line-height: 1.5`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `).label` (`font-size: .875rem`, `letter-spacing: .025em`, `font-weight: 500`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-3d-discovery-fr` (`3D Discovery · Exploring New Dimensions`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `www-3d-discovery-fr`)**:
-   - DOM & Selectors: Landmark `<header class="header">` (`1440x66px`) hosting `3D Discovery · Exploring New Dimensi` navigation (`Solutions · Experiences · Features · Blog`), DOM attributes (`data-theme="light"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `www-3d-discovery-fr`)` (`www-3d-discovery-fr`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.8,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `Solutions · Experiences · Features · Blog`.
+   - DOM & Selectors: Landmark `<header class="header">` (`1440x66px`) hosting `3D Discovery · Exploring New Dimensi` navigation (`Solutions · Experiences · Features · Blog`), DOM attributes (`data-theme="light"`, `data-text="A single web experien..."`, `data-text="Spaces and products n..."`, `data-text="Guided journeys, poin..."`), and stylesheet rule `html:focus-within { scroll-behavior:smooth }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — www-3d-discovery-fr)** (`www-3d-discovery-fr`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.8,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.65,0,.35,1)` transitions and links `Solutions · Experiences · Features · Blog`.
 2. **Hero Stage & Focal Lead (<section.sg-section> — `TURN YOUR SPACES INTO IMMERSIVE EX`)**:
-   - DOM & Selectors: Landmark `<section class="sg-section">` presenting display lead `TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES` and copy excerpt *"3D DISCOVERY · ©2026"* over `#ebebeb` canvas and `#1a1a1a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ebebeb` background with `#1a1a1a` headline `TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES`.
+   - DOM & Selectors: Landmark `<section class="sg-section">` presenting display lead `TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES` and copy excerpt *"3D DISCOVERY · ©2026"* over `#ebebeb` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ebebeb` background with `#000000` headline `TURN YOUR SPACES INTO IMMERSIVE EXPERIENCES`.
 3. **Primary Showcase & Content Grid (<section.sg-section--seq> — `Turn your spaces into immersive ex`)**:
-   - DOM & Selectors: Landmark `<section class="sg-section sg-section--seq">` rendering section `Turn your spaces into immersive experiences` with copy *"3D Discovery · ©2026"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `c41ca59f1c34ba31-s.p.0xxb547n1hn7...`, `0ghcmdv7avfm..css`, `04vxxuqck~drg.css`), and grid rule `html:focus-within { scroll-behavior:smooth }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sg-section--seq> — `Turn your spaces into immersive ex`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="sg-section sg-section--seq">` rendering section `Turn your spaces into immersive experiences` with copy *"3D Discovery · ©2026"*, asset references (`83afe278b6a6bb3c-s.p.0q-301v4kxxn...`, `c41ca59f1c34ba31-s.p.0xxb547n1hn7...`, `0ghcmdv7avfm..css`, `04vxxuqck~drg.css`), and grid rule `button { cursor:pointer;background:0 0;border:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.sg-section--seq> — Turn your spaces into immersive ex)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1360px`, `gap: .5rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.sg-solutions> — `Choose your field`)**:
-   - DOM & Selectors: Landmark `<section class="sg-section sg-solutions">` framing `Choose your field` and `Seeing is understanding` (*"Exploring new dimensions"*) with `#e2e2e2` surface cards, `#f59e0b` accents, and `body { min-height:100vh;line-height:1.5 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sg-solutions> — `Choose your field`)` uses `50%`, `999px` radii, `#f59e0b` highlights, and assets (83afe278b6a6bb3c-s.p.0q-301v4kxxn..., c41ca59f1c34ba31-s.p.0xxb547n1hn7..., 0ghcmdv7avfm..css).
+   - DOM & Selectors: Landmark `<section class="sg-section sg-solutions">` framing `Choose your field` and `Seeing is understanding` (*"Exploring new dimensions"*) with `#e2e2e2` surface cards, `#525252` accents, and `.animate-delay-1 { animation-delay:.1s }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.sg-solutions> — Choose your field)** uses `50%`, `999px` radii, `#525252` highlights, and assets (83afe278b6a6bb3c-s.p.0q-301v4kxxn..., c41ca59f1c34ba31-s.p.0xxb547n1hn7..., 0ghcmdv7avfm..css).
 5. **Colophon & Global Directory Footer (<footer.sg-footer> — `https://www.3d-discovery.fr/`)**:
    - DOM & Selectors: Landmark `<footer class="sg-footer">` anchoring `3D Discovery · Exploring New Dim` footer links (`Solutions · Experiences · Features · Blog`), copy *"A single web experience for 3D exploration, content and inte"*, and `#d4d4d4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sg-footer> — `https://www.3d-discovery.fr/`)` aligns to `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `1rem` lateral canvas padding with `.5rem` grid gap and attributes (data-theme="light", data-precedence="next", data-precedence="next").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sg-footer> — https://www.3d-discovery.fr/)** aligns to `1360px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `1rem` lateral canvas padding with `.5rem` grid gap and attributes (data-theme="light", data-text="A single web experien...", data-text="Spaces and products n...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"3D DISCOVERY · ©2026"*
@@ -291,21 +293,23 @@ Scaffold `www-3d-discovery-fr` (`3D Discovery · Exploring New Dimensions`) with
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.8,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.65,0,.35,1)`
 - **Extracted Stylesheet Rules (`www-3d-discovery-fr`)**:
-- `after { box-sizing:border-box }`
 - `html:focus-within { scroll-behavior:smooth }`
-- `body { min-height:100vh;line-height:1.5 }`
-- `svg { max-width:100%;display:block }`
-- `select { font:inherit;color:inherit }`
+- `button { cursor:pointer;background:0 0;border:none }`
+- `.animate-delay-1 { animation-delay:.1s }`
+- `.animate-delay-3 { animation-delay:.3s }`
+- `.animate-delay-5 { animation-delay:.5s }`
 - **Per-Selector Transition Rules**:
-- **Selector `:after`**: `transition: .01ms!important` extracted from `www-3d-discovery-fr` stylesheet.
-- **Selector `body`**: `transition: background-color var(--transition-theme),color var(--transitio...` extracted from `www-3d-discovery-fr` stylesheet.
-- **Selector `::-webkit-scrollbar-track`**: `transition: background var(--transition-theme)` extracted from `www-3d-discovery-fr` stylesheet.
+- **Selector `.header__logo`**: `transition: opacity .2s` extracted from `www-3d-discovery-fr` stylesheet.
+- **Selector `.header__logo-svg`**: `transition: fill var(--transition-theme)` extracted from `www-3d-discovery-fr` stylesheet.
+- **Selector `.header__nav-link`**: `transition: color .2s,background .2s` extracted from `www-3d-discovery-fr` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.8,0,1,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.sg-section--seq>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native+wheel` vertical progression up to `11299px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: TURN YOUR SPACES INTO IMMER... (0%) -> Section @ 8% (8%) -> Section @ 25% (25%) -> Section @ 33% (33%) -> Section @ 41% (41%) -> Section @ 50% (50%) -> Section @ 58% (58%) -> CHOOSE YOUR FIELD (66%).
-- **Multi-Page Routes**: Scaffold internal routes `/en/solutions` (listing, SPA), `/en/about` (about, direct), `/en/features` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-3d-discovery-fr`)**: Orchestrate `<section.sg-section>` (`TURN YOUR SPACES INTO IMMERSIVE E...`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.8,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-3d-discovery-fr`)**: Implement `native+wheel` progression up to `11299px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-3d-discovery-fr`)**: TURN YOUR SPACES INTO IMMER... (0%) -> Section @ 8% (8%) -> Section @ 25% (25%) -> Section @ 33% (33%) -> Section @ 41% (41%) -> Section @ 50% (50%) -> Section @ 58% (58%) -> CHOOSE YOUR FIELD (66%).
+- **Hover & State Micro-Physics (`www-3d-discovery-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.sg-section>` and `<section.sg-section--seq>` with `cubic-bezier(.8,0,1,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-3d-discovery-fr`)**: Scaffold internal routes `/en/solutions` (listing, SPA), `/en/about` (about, direct), `/en/features` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-3d-discovery-fr`.

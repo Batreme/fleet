@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: bespokegroup-io"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "bespokegroup-io"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffa500` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: bespokegroup-io
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Bespoke Group · Private Wealth & Estate Planning Advisory** (`https://bespokegroup.io/`). Bespoke Group provides expert wealth management, estate planning, and advisory services for HNWIs and families. Tailored strategies for a...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffa500` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Booton` for display copy (`Bespoke Wealth Operating Systems`) with `Segoe UI` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1073px` container bounds (`gap: 16px`, padding `20px`) with `cubic-bezier(0.215,0.61,0.355,1)` easing.
 
@@ -62,9 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fef7f3` | `var(--color-seashell)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffa500` | `.socialButton:hover { background: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#808080` | `.border-grey-300 { border-color: #808080 }` |
+| **Interactive Accent / Highlight** | `#008000` | `.button-avatar__overlay:before { background-color: green }` (`#008000`) |
+| **Secondary / Muted Copy** | `#808080` | `.authorCardGroup__text__metadata { color: grey }` (`#808080`) |
+| **Structural Hairline Border** | `#808080` | `.border-grey-400 { border-color: #808080 }` |
 | **Variable Token (`--color-off-white`)** | `#f4f5f2` | `var(--color-off-white)` in `:root` |
 | **Variable Token (`--color-grey-300`)** | `#cdcdcd` | `var(--color-grey-300)` in `:root` |
 | **Variable Token (`--color-grey-400`)** | `#9c9c9c` | `var(--color-grey-400)` in `:root` |
@@ -110,7 +110,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 78px`, `line-height: 94px`, `font-weight: 300`, `letter-spacing: -1.56px`); rule `h1` (`font-size: 42px`, `line-height: 50px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 67px`, `font-weight: 300`, `letter-spacing: -1.12px`); rule `h2` (`letter-spacing: -.02em`, `font-weight: 300`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `p` (`letter-spacing: 0`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -120,9 +120,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.19,1,.22,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.intersection-active--default`**: `transition: opacity .75s cubic-bezier(0.215,0.61,0.355,1),transform .75s cubi...` extracted from `bespokegroup-io` stylesheet.
-- **Selector `ntrast-override-dark span:not(.no...`**: `transition: color .1s ease` extracted from `bespokegroup-io` stylesheet.
-- **Selector `trast-override-light span:not(.no...`**: `transition: color .1s ease` extracted from `bespokegroup-io` stylesheet.
+- **Selector `.animated-text .animated-text__text`**: `transition: filter 1s ease-out` extracted from `bespokegroup-io` stylesheet.
+- **Selector `.announcementBar__close`**: `transition: opacity .2s cubic-bezier(0.215,0.61,0.355,1)` extracted from `bespokegroup-io` stylesheet.
+- **Selector `.articleCard:before`**: `transition: opacity .3s cubic-bezier(0.215,0.61,0.355,1)` extracted from `bespokegroup-io` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.215,0.61,0.355,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.acf_text-animation>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.acf_hero-scene>` and `<section.acf_text-animation>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -144,7 +144,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.acf_hero-scene> (w=1440px)                    | │
 │ | H1: Bespoke Wealth Operating Systems                               | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ffa500                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #008000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.acf_text-animatio) max-w: 1073px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -179,13 +179,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `bespokegroup-io`)**:
-   - Landmark `<header class="header header--dark">` (`1440x93px`) hosting `Bespoke Group · Private Wealth & Est` navigation (`S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`), DOM attributes (`data-cfasync="false"`, `data-pagespeed-no-defer`, `data-cfasync="false"`, `data-cfasync="false"`), and stylesheet rule `.cfm-episodes-grid:before { content:"";display:table;clear:both }`.
+   - Landmark `<header class="header header--dark">` (`1440x93px`) hosting `Bespoke Group · Private Wealth & Est` navigation (`S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`), DOM attributes (`data-cky-tag="revisit-consent"`, `data-tooltip="Consent Preferences"`, `data-cky-tag="detail"`, `data-cky-tag="detail-title"`), and stylesheet rule `.cfm-episodes-grid .cfm-episode-p... { margin-bottom:20px }`.
 2. **Hero Stage & Focal Lead (<section.acf_hero-scene> — `Bespoke Wealth Operating Systems`)**:
    - Landmark `<section class="acf_hero-scene">` presenting display lead `Bespoke Wealth Operating Systems` and copy excerpt *"Transformational philanthropy"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.acf_text-animation> — `Transform Chaos into Order`)**:
-   - Landmark `<section class="acf_text-animation">` rendering section `Transform Chaos into Order` with copy *"Comprehensive Bitcoin wealth strategies"*, asset references (`gtm.js`, `www.googletagmanager.com`, `hero.home_.webp`, `logomark.png`), and grid rule `episodes-grid .cfm-episode-wrap:b... { content:"";display:table;clear:both }`.
+   - Landmark `<section class="acf_text-animation">` rendering section `Transform Chaos into Order` with copy *"Comprehensive Bitcoin wealth strategies"*, asset references (`www.googletagmanager.com`, `hero.home_.webp`, `logomark.png`, `booton-light.woff2`), and grid rule `.cfm-episodes-grid .cfm-episode-t... { margin-bottom:20px }`.
 4. **Interactive Detail & Feature Matrix (<article.acf_text-animation__content> — `We help the world’s most successfu`)**:
-   - Landmark `<article class="acf_text-animation__content grid">` framing `We help the world’s most successful entrepreneurs...` and `Tailored and Integrated Wealth Systems` (*"Strengthen privacy in life and finance"*) with `#fef7f3` surface cards, `#ffa500` accents, and `d.cfm-episodes-cols-2 .cfm-episod... { width:50%;-webkit-box-flex:0;-ms-flex:0 1 50%;flex:0 1 50% }`.
+   - Landmark `<article class="acf_text-animation__content grid">` framing `We help the world’s most successful entrepreneurs...` and `Tailored and Integrated Wealth Systems` (*"Strengthen privacy in life and finance"*) with `#fef7f3` surface cards, `#008000` accents, and `.cfm-episodes-list { width:100% }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://bespokegroup.io/`)**:
    - Landmark `<footer class="footer footer--no-newsletter">` anchoring `Bespoke Group · Private Wealth &` footer links (`S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`), copy *"Minimize and manage tax exposure"*, and `#808080` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -213,11 +213,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `bespokegroup-io` (**Bespoke Group · Private Wealth & Estate Planning Advisory** — `https://bespokegroup.io/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffa500` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ffffff` canvas, `#000000` ink, `#008000` accent).
 - **Identity & Domain Context**: Bespoke Group provides expert wealth management, estate planning, and advisory services for HNWIs and families. Tailored strategies for a...
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffa500`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#008000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffa500` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#008000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Booton` for display copy (`Bespoke Wealth Operating Systems`) with `Segoe UI` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1073px` container bounds (`gap: 16px`, padding `20px`) with `cubic-bezier(0.215,0.61,0.355,1)` easing.
 
@@ -249,9 +249,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fef7f3` — grounded in `var(--color-seashell)` in `:root`
-- **Interactive Accent / Highlight**: `#ffa500` — grounded in `.socialButton:hover { background: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#808080` — grounded in `.border-grey-300 { border-color: #808080 }`
+- **Interactive Accent / Highlight**: `#008000` — grounded in `.button-avatar__overlay:before { background-color: green }` (`#008000`)
+- **Secondary / Muted Copy**: `#808080` — grounded in `.authorCardGroup__text__metadata { color: grey }` (`#808080`)
+- **Structural Hairline Border**: `#808080` — grounded in `.border-grey-400 { border-color: #808080 }`
 - **Variable Token (`--color-off-white`)**: `#f4f5f2` — grounded in `var(--color-off-white)` in `:root`
 - **Variable Token (`--color-grey-300`)**: `#cdcdcd` — grounded in `var(--color-grey-300)` in `:root`
 - **Variable Token (`--color-grey-400`)**: `#9c9c9c` — grounded in `var(--color-grey-400)` in `:root`
@@ -281,25 +281,25 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 78px`, `line-height: 94px`, `font-weight: 300`, `letter-spacing: -1.56px`); rule `h1` (`font-size: 42px`, `line-height: 50px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 56px`, `line-height: 67px`, `font-weight: 300`, `letter-spacing: -1.12px`); rule `h2` (`letter-spacing: -.02em`, `font-weight: 300`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `p` (`letter-spacing: 0`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 18.4px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `bespokegroup-io` (`Bespoke Group · Private Wealth & Estate Planning Advisory`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `bespokegroup-io`)**:
-   - DOM & Selectors: Landmark `<header class="header header--dark">` (`1440x93px`) hosting `Bespoke Group · Private Wealth & Est` navigation (`S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`), DOM attributes (`data-cfasync="false"`, `data-pagespeed-no-defer`, `data-cfasync="false"`, `data-cfasync="false"`), and stylesheet rule `.cfm-episodes-grid:before { content:"";display:table;clear:both }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `bespokegroup-io`)` (`bespokegroup-io`) adapts across `@media only screen and (max-width:991px)`, `@media only screen and (max-width:767px)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:768px)` with `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.19,1,.22,1)` transitions and links `S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`.
+   - DOM & Selectors: Landmark `<header class="header header--dark">` (`1440x93px`) hosting `Bespoke Group · Private Wealth & Est` navigation (`S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`), DOM attributes (`data-cky-tag="revisit-consent"`, `data-tooltip="Consent Preferences"`, `data-cky-tag="detail"`, `data-cky-tag="detail-title"`), and stylesheet rule `.cfm-episodes-grid .cfm-episode-p... { margin-bottom:20px }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — bespokegroup-io)** (`bespokegroup-io`) adapts across `@media only screen and (max-width:991px)`, `@media only screen and (max-width:767px)`, `@media screen and (min-width:1024px)`, `@media screen and (min-width:768px)` with `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.19,1,.22,1)` transitions and links `S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`.
 2. **Hero Stage & Focal Lead (<section.acf_hero-scene> — `Bespoke Wealth Operating Systems`)**:
    - DOM & Selectors: Landmark `<section class="acf_hero-scene">` presenting display lead `Bespoke Wealth Operating Systems` and copy excerpt *"Transformational philanthropy"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#000000` headline `Bespoke Wealth Operating Systems`.
 3. **Primary Showcase & Content Grid (<section.acf_text-animation> — `Transform Chaos into Order`)**:
-   - DOM & Selectors: Landmark `<section class="acf_text-animation">` rendering section `Transform Chaos into Order` with copy *"Comprehensive Bitcoin wealth strategies"*, asset references (`gtm.js`, `www.googletagmanager.com`, `hero.home_.webp`, `logomark.png`), and grid rule `episodes-grid .cfm-episode-wrap:b... { content:"";display:table;clear:both }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.acf_text-animation> — `Transform Chaos into Order`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1073px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="acf_text-animation">` rendering section `Transform Chaos into Order` with copy *"Comprehensive Bitcoin wealth strategies"*, asset references (`www.googletagmanager.com`, `hero.home_.webp`, `logomark.png`, `booton-light.woff2`), and grid rule `.cfm-episodes-grid .cfm-episode-t... { margin-bottom:20px }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.acf_text-animation> — Transform Chaos into Order)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1073px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.acf_text-animation__content> — `We help the world’s most successfu`)**:
-   - DOM & Selectors: Landmark `<article class="acf_text-animation__content grid">` framing `We help the world’s most successful entrepreneurs...` and `Tailored and Integrated Wealth Systems` (*"Strengthen privacy in life and finance"*) with `#fef7f3` surface cards, `#ffa500` accents, and `d.cfm-episodes-cols-2 .cfm-episod... { width:50%;-webkit-box-flex:0;-ms-flex:0 1 50%;flex:0 1 50% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.acf_text-animation__content> — `We help the world’s most successfu`)` uses `50%`, `100%`, `8px`, `4px` radii, `#ffa500` highlights, and assets (gtm.js, www.googletagmanager.com, hero.home_.webp).
+   - DOM & Selectors: Landmark `<article class="acf_text-animation__content grid">` framing `We help the world’s most successful entrepreneurs...` and `Tailored and Integrated Wealth Systems` (*"Strengthen privacy in life and finance"*) with `#fef7f3` surface cards, `#008000` accents, and `.cfm-episodes-list { width:100% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.acf_text-animation__content> — We help the world’s most successfu)** uses `50%`, `100%`, `8px`, `4px` radii, `#008000` highlights, and assets (www.googletagmanager.com, hero.home_.webp, logomark.png).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://bespokegroup.io/`)**:
    - DOM & Selectors: Landmark `<footer class="footer footer--no-newsletter">` anchoring `Bespoke Group · Private Wealth &` footer links (`S e r v i c e s · A d v i s o r y · A b o u t · P e o p l e · R e s o u r c e s`), copy *"Minimize and manage tax exposure"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://bespokegroup.io/`)` aligns to `1073px` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `16px` grid gap and attributes (data-cfasync="false", data-pagespeed-no-defer, data-cfasync="false").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://bespokegroup.io/)** aligns to `1073px` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `16px` grid gap and attributes (data-cky-tag="revisit-consent", data-tooltip="Consent Preferences", data-cky-tag="detail").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Transformational philanthropy"*
@@ -310,21 +310,23 @@ Scaffold `bespokegroup-io` (`Bespoke Group · Private Wealth & Estate Planning A
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.215,0.61,0.355,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.19,1,.22,1)`
 - **Extracted Stylesheet Rules (`bespokegroup-io`)**:
-- `.cfm-episodes-grid:before { content:"";display:table;clear:both }`
-- `episodes-grid .cfm-episode-wrap:b... { content:"";display:table;clear:both }`
-- `d.cfm-episodes-cols-2 .cfm-episod... { width:50%;-webkit-box-flex:0;-ms-flex:0 1 50%;flex:0 1 50% }`
-- `d.cfm-episodes-cols-3 .cfm-episod... { width:33.33%;-webkit-box-flex:0;-ms-flex:0 1 33.33%;flex:0 1 33.33% }`
-- `d.cfm-episodes-cols-4 .cfm-episod... { width:25%;-webkit-box-flex:0;-ms-flex:0 1 25%;flex:0 1 25% }`
+- `.cfm-episodes-grid .cfm-episode-p... { margin-bottom:20px }`
+- `.cfm-episodes-grid .cfm-episode-t... { margin-bottom:20px }`
+- `.cfm-episodes-list { width:100% }`
+- `.cfm-episodes-list .cfm-episode-wrap { padding-bottom:40px }`
+- `.cfm-episodes-list .cfm-episode-p... { margin-bottom:20px }`
 - **Per-Selector Transition Rules**:
-- **Selector `.intersection-active--default`**: `transition: opacity .75s cubic-bezier(0.215,0.61,0.355,1),transform .75s cubi...` extracted from `bespokegroup-io` stylesheet.
-- **Selector `ntrast-override-dark span:not(.no...`**: `transition: color .1s ease` extracted from `bespokegroup-io` stylesheet.
-- **Selector `trast-override-light span:not(.no...`**: `transition: color .1s ease` extracted from `bespokegroup-io` stylesheet.
+- **Selector `.animated-text .animated-text__text`**: `transition: filter 1s ease-out` extracted from `bespokegroup-io` stylesheet.
+- **Selector `.announcementBar__close`**: `transition: opacity .2s cubic-bezier(0.215,0.61,0.355,1)` extracted from `bespokegroup-io` stylesheet.
+- **Selector `.articleCard:before`**: `transition: opacity .3s cubic-bezier(0.215,0.61,0.355,1)` extracted from `bespokegroup-io` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.215,0.61,0.355,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.acf_text-animation>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.acf_hero-scene>` and `<section.acf_text-animation>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7737px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Bespoke Wealth Operating Sy... (0%) -> We help the world’s most su... (12%) -> Tailored and Integrated Wea... (25%) -> ASSET MANAGEMENT (50%) -> Your Queue (62%) -> Don’t Sell the Family Business (87%) -> We welcome thoughtful conve... (99%) -> We welcome thoughtful conve... (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/services/` (listing, MPA), `/resource/a-better-way-to-prepare-the-rising-gen/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`bespokegroup-io`)**: Orchestrate `<section.acf_hero-scene>` (`Bespoke Wealth Operating Systems`, `78.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.215,0.61,0.355,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`bespokegroup-io`)**: Implement `native` progression up to `7737px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`bespokegroup-io`)**: Bespoke Wealth Operating Sy... (0%) -> We help the world’s most su... (12%) -> Tailored and Integrated Wea... (25%) -> ASSET MANAGEMENT (50%) -> Your Queue (62%) -> Don’t Sell the Family Business (87%) -> We welcome thoughtful conve... (99%) -> We welcome thoughtful conve... (100%).
+- **Hover & State Micro-Physics (`bespokegroup-io`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.acf_hero-scene>` and `<section.acf_text-animation>` with `cubic-bezier(0.215,0.61,0.355,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`bespokegroup-io`)**: Scaffold internal routes `/services/` (listing, MPA), `/resource/a-better-way-to-prepare-the-rising-gen/` (detail, direct), `/about/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `bespokegroup-io`.

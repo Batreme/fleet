@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: mrcresidencesbocaraton-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "mrcresidencesbocaraton-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas, `#ffffff` ink, `#185abc` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#a73c38` canvas, `#ffffff` ink, `#000000` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: mrcresidencesbocaraton-com
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mr. C Residences Boca Raton · New Luxury Residences for Sale** (`https://mrcresidencesbocaraton.com`). 133 impeccably designed two- and three-bedroom residences in Downtown Boca Raton, featuring elevated design and a lifestyle defined by Mr...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas, `#ffffff` ink, `#185abc` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#a73c38` canvas, `#ffffff` ink, `#000000` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#185abc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Montserrat-Regular` for display copy (`COME HOME TO MR. C`) with `Montserrat-SemiBold`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1620px` container bounds (`gap: 40px`, padding `40px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1620px` container bounds (`gap: 40px`, padding `40px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
 
 ---
 
@@ -62,8 +62,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas
 | **Primary Canvas Substrate** | `#a73c38` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#000000` | `.hero_wrap .parallax_wrap .tint... { background: #000000 }` |
-| **Interactive Accent / Highlight** | `#185abc` | `.rc-2fa-submit-button-holder bu... { background-color: #185abc }` |
-| **Secondary / Muted Copy** | `#000000` | live computed `footer` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#f5f5f5` | `.rc-anchor-dark div a:visited { color: #f5f5f5 }` |
 | **Structural Hairline Border** | `#dddddd` | `var(--border-color)` in `:root` |
 | **Variable Token (`--text-color`)** | `#111111` | `var(--text-color)` in `:root` |
 | **Variable Token (`--head-bg-color`)** | `#d9edf7` | `var(--head-bg-color)` in `:root` |
@@ -115,10 +115,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.custom-combobox .cs-option`**: `transition: all 0.4s` extracted from `mrcresidencesbocaraton-com` stylesheet.
-- **Selector `.bottom_image .footer-logo`**: `transition: 0.5s all` extracted from `mrcresidencesbocaraton-com` stylesheet.
-- **Selector `footer .right a:after`**: `transition: transform 0.25s ease-out` extracted from `mrcresidencesbocaraton-com` stylesheet.
+- **Selector `header`**: `transition: all 0.5s` extracted from `mrcresidencesbocaraton-com` stylesheet.
+- **Selector `header .logo img`**: `transition: all 0.5s` extracted from `mrcresidencesbocaraton-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.large>` and `<section.full-width-image>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7365px`, deepest scrollY reached `6465px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -138,7 +138,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.patern_text> (w=1440px)                       | │
 │ | H1: COME HOME TO MR. C                                             | │
-│ | Substrate: #a73c38 | Ink: #ffffff | Accent: #185abc                | │
+│ | Substrate: #a73c38 | Ink: #ffffff | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.full-width-image>) max-w: 1620px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,13 +173,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.large> — `mrcresidencesbocaraton-com`)**:
-   - Landmark `<header class="large">` (`1440x284px`) hosting `Mr. C Residences Boca Raton · New Lu` navigation (`Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`), DOM attributes (`data-key="dss5024"`, `data-domain="stats-dss5024-serving..."`, `data-src="https://mrcresidences..."`, `data-src="https://mrcresidences..."`), and stylesheet rule `body { overscroll-behavior: none; }`.
+   - Landmark `<header class="large">` (`1440x284px`) hosting `Mr. C Residences Boca Raton · New Lu` navigation (`Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`), DOM attributes (`data-src="https://mrcresidences..."`, `data-src="https://mrcresidences..."`, `data-parallax-distance="-15"`, `data-tparallax-allowed`), and stylesheet rule `body { position: relative; -webkit-overflow-scrolling: touch; }`.
 2. **Hero Stage & Focal Lead (<section.patern_text> — `COME HOME TO MR. C`)**:
    - Landmark `<section class="patern_text dark">` presenting display lead `COME HOME TO MR. C` and copy excerpt *"Services & Amenities"* over `#a73c38` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.full-width-image> — `Services & Amenities`)**:
-   - Landmark `<section class="full-width-image">` rendering section `Services & Amenities` with copy *"2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom Plus Den"*, asset references (`xmlrpc.php`, `oaiq.min.js`, `1839718990069567`, `fbevents.js`), and grid rule `strong { font-weight: bold; }`.
+   - Landmark `<section class="full-width-image">` rendering section `Services & Amenities` with copy *"2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom Plus Den"*, asset references (`xmlrpc.php`, `code.jquery.com`, `embed`, `main.css`), and grid rule `.has-bgr { background-size: cover; background-position: center center; background-r... }`.
 4. **Interactive Detail & Feature Matrix (<section.light> — `2 Bedroom 2 Bedroom Plus Den 3 Bed`)**:
-   - Landmark `<section class="patern_text light">` framing `2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom` and `2 Bedroom Plus Den` (*"2 Bedroom Plus Den"*) with `#000000` surface cards, `#185abc` accents, and `.has-bgr { background-size: cover; background-position: center center; background-r... }`.
+   - Landmark `<section class="patern_text light">` framing `2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom` and `2 Bedroom Plus Den` (*"2 Bedroom Plus Den"*) with `#000000` surface cards, `#000000` accents, and `.clearfix:after { clear: both; }`.
 5. **Colophon & Global Directory Footer (<footer.page> — `https://mrcresidencesbocaraton.com`)**:
    - Landmark `<footer class="page">` anchoring `Mr. C Residences Boca Raton · Ne` footer links (`Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`), copy *"3 Bedroom Plus Den"*, and `#dddddd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,13 +207,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `mrcresidencesbocaraton-com` (**Mr. C Residences Boca Raton · New Luxury Residences for Sale** — `https://mrcresidencesbocaraton.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#a73c38` canvas, `#ffffff` ink, `#185abc` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#a73c38` canvas, `#ffffff` ink, `#000000` accent).
 - **Identity & Domain Context**: 133 impeccably designed two- and three-bedroom residences in Downtown Boca Raton, featuring elevated design and a lifestyle defined by Mr...
-- **Primary Substrate**: `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#185abc`.
+- **Primary Substrate**: `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#185abc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#a73c38` (live computed `section` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Montserrat-Regular` for display copy (`COME HOME TO MR. C`) with `Montserrat-SemiBold`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1620px` container bounds (`gap: 40px`, padding `40px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `1620px` container bounds (`gap: 40px`, padding `40px`) with `cubic-bezier(0.16,1,0.3,1)` easing and Swiper Touch Carousel Engine, Lottie Vector Animation Player.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `mrcresidencesbocaraton-com` in your global stylesheet:
@@ -243,8 +243,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#a73c38` — grounded in live computed `section` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#000000` — grounded in `.hero_wrap .parallax_wrap .tint... { background: #000000 }`
-- **Interactive Accent / Highlight**: `#185abc` — grounded in `.rc-2fa-submit-button-holder bu... { background-color: #185abc }`
-- **Secondary / Muted Copy**: `#000000` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#f5f5f5` — grounded in `.rc-anchor-dark div a:visited { color: #f5f5f5 }`
 - **Structural Hairline Border**: `#dddddd` — grounded in `var(--border-color)` in `:root`
 - **Variable Token (`--text-color`)**: `#111111` — grounded in `var(--text-color)` in `:root`
 - **Variable Token (`--head-bg-color`)**: `#d9edf7` — grounded in `var(--head-bg-color)` in `:root`
@@ -274,20 +274,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `mrcresidencesbocaraton-com` (`Mr. C Residences Boca Raton · New Luxury Residences for Sale`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.large> — `mrcresidencesbocaraton-com`)**:
-   - DOM & Selectors: Landmark `<header class="large">` (`1440x284px`) hosting `Mr. C Residences Boca Raton · New Lu` navigation (`Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`), DOM attributes (`data-key="dss5024"`, `data-domain="stats-dss5024-serving..."`, `data-src="https://mrcresidences..."`, `data-src="https://mrcresidences..."`), and stylesheet rule `body { overscroll-behavior: none; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.large> — `mrcresidencesbocaraton-com`)` (`mrcresidencesbocaraton-com`) adapts across `@media (max-width: 600px)`, `@media (max-width: 768px)`, `@media (max-width: 1080px)`, `@media (max-width: 1500px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(.49,.78,.46,1.34)` transitions and links `Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`.
+   - DOM & Selectors: Landmark `<header class="large">` (`1440x284px`) hosting `Mr. C Residences Boca Raton · New Lu` navigation (`Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`), DOM attributes (`data-src="https://mrcresidences..."`, `data-src="https://mrcresidences..."`, `data-parallax-distance="-15"`, `data-tparallax-allowed`), and stylesheet rule `body { position: relative; -webkit-overflow-scrolling: touch; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.large> — mrcresidencesbocaraton-com)** (`mrcresidencesbocaraton-com`) adapts across `@media (max-width: 600px)`, `@media (max-width: 768px)`, `@media (max-width: 1080px)`, `@media (max-width: 1500px)` with `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(.49,.78,.46,1.34)` transitions and links `Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`.
 2. **Hero Stage & Focal Lead (<section.patern_text> — `COME HOME TO MR. C`)**:
    - DOM & Selectors: Landmark `<section class="patern_text dark">` presenting display lead `COME HOME TO MR. C` and copy excerpt *"Services & Amenities"* over `#a73c38` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#a73c38` background with `#ffffff` headline `COME HOME TO MR. C`.
 3. **Primary Showcase & Content Grid (<section.full-width-image> — `Services & Amenities`)**:
-   - DOM & Selectors: Landmark `<section class="full-width-image">` rendering section `Services & Amenities` with copy *"2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom Plus Den"*, asset references (`xmlrpc.php`, `oaiq.min.js`, `1839718990069567`, `fbevents.js`), and grid rule `strong { font-weight: bold; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.full-width-image> — `Services & Amenities`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1620px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="full-width-image">` rendering section `Services & Amenities` with copy *"2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom Plus Den"*, asset references (`xmlrpc.php`, `code.jquery.com`, `embed`, `main.css`), and grid rule `.has-bgr { background-size: cover; background-position: center center; background-r... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.full-width-image> — Services & Amenities)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1620px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.light> — `2 Bedroom 2 Bedroom Plus Den 3 Bed`)**:
-   - DOM & Selectors: Landmark `<section class="patern_text light">` framing `2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom` and `2 Bedroom Plus Den` (*"2 Bedroom Plus Den"*) with `#000000` surface cards, `#185abc` accents, and `.has-bgr { background-size: cover; background-position: center center; background-r... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.light> — `2 Bedroom 2 Bedroom Plus Den 3 Bed`)` uses `50px`, `30px`, `1px`, `3px` radii, `#185abc` highlights, and assets (xmlrpc.php, oaiq.min.js, 1839718990069567).
+   - DOM & Selectors: Landmark `<section class="patern_text light">` framing `2 Bedroom 2 Bedroom Plus Den 3 Bedroom 3 Bedroom` and `2 Bedroom Plus Den` (*"2 Bedroom Plus Den"*) with `#000000` surface cards, `#000000` accents, and `.clearfix:after { clear: both; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.light> — 2 Bedroom 2 Bedroom Plus Den 3 Bed)** uses `50px`, `30px`, `1px`, `3px` radii, `#000000` highlights, and assets (xmlrpc.php, code.jquery.com, embed).
 5. **Colophon & Global Directory Footer (<footer.page> — `https://mrcresidencesbocaraton.com`)**:
    - DOM & Selectors: Landmark `<footer class="page">` anchoring `Mr. C Residences Boca Raton · Ne` footer links (`Home · THE MR. C STORY · Residences · Services & Amenities · Neighborhood`), copy *"3 Bedroom Plus Den"*, and `#dddddd` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.page> — `https://mrcresidencesbocaraton.com`)` aligns to `1620px` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `40px` grid gap and attributes (data-key="dss5024", data-domain="stats-dss5024-serving...", data-src="https://mrcresidences...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.page> — https://mrcresidencesbocaraton.com)** aligns to `1620px` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `40px` grid gap and attributes (data-src="https://mrcresidences...", data-src="https://mrcresidences...", data-parallax-distance="-15").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Services & Amenities"*
@@ -298,22 +298,23 @@ Scaffold `mrcresidencesbocaraton-com` (`Mr. C Residences Boca Raton · New Luxur
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.16,1,0.3,1)`, `cubic-bezier(.49,.78,.46,1.34)`
 - **Extracted Stylesheet Rules (`mrcresidencesbocaraton-com`)**:
-- `body { overscroll-behavior: none; }`
-- `strong { font-weight: bold; }`
+- `body { position: relative; -webkit-overflow-scrolling: touch; }`
 - `.has-bgr { background-size: cover; background-position: center center; background-r... }`
-- `.clearfix { zoom: 1; }`
-- `.clearfix:after { content: "\0020"; display: block; height: 0; overflow: hidden; }`
+- `.clearfix:after { clear: both; }`
+- `.no-scroll { overflow: hidden; }`
+- `h1 { font-size: 2em; margin: 0.67em 0; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.custom-combobox .cs-option`**: `transition: all 0.4s` extracted from `mrcresidencesbocaraton-com` stylesheet.
-- **Selector `.bottom_image .footer-logo`**: `transition: 0.5s all` extracted from `mrcresidencesbocaraton-com` stylesheet.
-- **Selector `footer .right a:after`**: `transition: transform 0.25s ease-out` extracted from `mrcresidencesbocaraton-com` stylesheet.
+- **Selector `header`**: `transition: all 0.5s` extracted from `mrcresidencesbocaraton-com` stylesheet.
+- **Selector `header .logo img`**: `transition: all 0.5s` extracted from `mrcresidencesbocaraton-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.16,1,0.3,1)`)**: Governs interactive state transitions across `<header.large>` and `<section.full-width-image>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7365px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: COME HOME TO MR. C (0%) -> COME HOME TO MR. C (13%) -> COME HOME TO MR. C (26%) -> COME HOME TO MR. C (39%) -> COME HOME TO MR. C (66%) -> COME HOME TO MR. C (79%) -> Section @ 92% (92%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.5s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/news/` (listing, MPA), `/team/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`mrcresidencesbocaraton-com`)**: Orchestrate `<section.patern_text>` (`COME HOME TO MR. C`, `42.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.16,1,0.3,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`mrcresidencesbocaraton-com`)**: Implement `native` progression up to `7365px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`mrcresidencesbocaraton-com`)**: COME HOME TO MR. C (0%) -> COME HOME TO MR. C (13%) -> COME HOME TO MR. C (26%) -> COME HOME TO MR. C (39%) -> COME HOME TO MR. C (66%) -> COME HOME TO MR. C (79%) -> Section @ 92% (92%) -> Footer (100%).
+- **Hover Micro-Interaction (`mrcresidencesbocaraton-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.5s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`mrcresidencesbocaraton-com`)**: Scaffold internal routes `/news/` (listing, MPA), `/team/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `mrcresidencesbocaraton-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: lcg-media"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "lcg-media"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **LCG · The Agency That Fights for American Families** (`https://lcg.media`). LCG provides hands-on consulting and creative solutions to support conservative campaigns and drive results for American Families.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#de204e`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#de204e` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Soehne Breit Kraftig` for display copy (`The Agency That Fights for American `) with `PP Mori`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1249px` container bounds (`gap: 2.4rem`, padding `1.5rem`) with `cubic-bezier(0.47,0,0.745,0.715)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1249px` container bounds (`gap: 2.4rem`, padding `1.5rem`) with `cubic-bezier(0.47,0,0.745,0.715)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -61,10 +61,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#121212` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `.rendered body { background: black }` (`#000000`) |
+| **Elevated Surface / Card Substrate** | `#000000` | `.button { background: black }` (`#000000`) |
 | **Interactive Accent / Highlight** | `#de204e` | `var(--color-highlight)` in `:root` |
-| **Secondary / Muted Copy** | `#777777` | `recaptchaJavascriptChallengeQrF... { color: #777777 }` |
-| **Structural Hairline Border** | `#000000` | `.cursor__bullet { border: #000000 }` |
+| **Secondary / Muted Copy** | `#777777` | `.recaptchaJavascriptChallengeQr... { color: #777777 }` |
+| **Structural Hairline Border** | `#444746` | `.recaptcha-checkbox-spinner-gif { border: #444746 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -98,7 +98,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 74.0571px`, `line-height: 99.9771px`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 41.1429px`, `line-height: 57.6px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`); rule `)body` (`line-height: 1`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`).
 
 ---
@@ -109,14 +109,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 - **Extracted Timing Functions**: `cubic-bezier(0.47,0,0.745,0.715)`, `cubic-bezier(0.39,0.575,0.565,1)`, `cubic-bezier(0.445,0.05,0.55,0.95)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.button`**: `transition: opacity .4s ease` extracted from `lcg-media` stylesheet.
-- **Selector `.button div`**: `transition: transform .8s var(--delay) var(--ease-in-out-quart)` extracted from `lcg-media` stylesheet.
-- **Selector `.cookies`**: `transition: transform .8s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
+- **Selector `.cursor__cross__wrapper`**: `transition: transform .4s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
+- **Selector `.footer__copyright__link`**: `transition: color .4s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
+- **Selector `.menu__container`**: `transition: transform .6s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.47,0,0.745,0.715)`)**: Governs interactive state transitions across `<nav.navigation>` and `<section.logo-video>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
+- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`, `Lenis`.
 - **Hover Physics (`first_card` · `image-cards__medias`)**: Computed transition `0.6s` / `cubic-bezier(0.215, 0.61, 0.355, 1)` (no static color/transform shift captured at rest).
 - **Route Transition Architecture**: First internal navigation (`/cases/`) measured as `direct` in `1122ms`.
 
@@ -172,11 +172,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#121212` / `#
 2. **Hero Stage & Focal Lead (<section.header> — `The Agency That Fights for America`)**:
    - Landmark `<section class="header header--left">` presenting display lead `The Agency That Fights for American Families Cons...` and copy excerpt *"The Agency That Fights for"* over `#121212` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.logo-video> — `The Agency That Fights for A m e r`)**:
-   - Landmark `<section class="logo-video">` rendering section `The Agency That Fights for A m e r i c a n F a m...` with copy *"C a s e s C a s e s"*, asset references (`mask.svg`, `bundle.ea4ceea.css`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `before { box-sizing:border-box }`.
+   - Landmark `<section class="logo-video">` rendering section `The Agency That Fights for A m e r i c a n F a m...` with copy *"C a s e s C a s e s"*, asset references (`mask.svg`, `bundle.ea4ceea.css`, `file.mp4`, `427c410bb2c576b670d1acb18223db372...`), and grid rule `body { line-height:1;height:100%;left:0;position:fixed;top:0;width:100% }`.
 4. **Interactive Detail & Feature Matrix (<section.subheader> — `C a s e s C a s e s`)**:
-   - Landmark `<section class="subheader subheader--right">` framing `C a s e s C a s e s` and `C a p a b i l i t i e s C a p a b i l i t i e s` (*"C a p a b i l i t i e s C a p a b i l i t i e s"*) with `#000000` surface cards, `#de204e` accents, and `video { margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:b... }`.
+   - Landmark `<section class="subheader subheader--right">` framing `C a s e s C a s e s` and `C a p a b i l i t i e s C a p a b i l i t i e s` (*"C a p a b i l i t i e s C a p a b i l i t i e s"*) with `#000000` surface cards, `#de204e` accents, and `button { cursor:pointer }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://lcg.media`)**:
-   - Landmark `<footer class="footer">` anchoring `LCG · The Agency That Fights for` footer links (`Home · Cases · Capabilities · Creed · Contact`), copy *"C r e e d C r e e d"*, and `#000000` structural dividers.
+   - Landmark `<footer class="footer">` anchoring `LCG · The Agency That Fights for` footer links (`Home · Cases · Capabilities · Creed · Contact`), copy *"C r e e d C r e e d"*, and `#444746` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The Agency That Fights for American Families Cons...` · sticky/fixed elements: `2`
 - **Step 02** (`y=0px`, `8%`): Active landmark `Hero` · sticky/fixed elements: `2`
@@ -208,7 +208,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#121212` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#de204e` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Soehne Breit Kraftig` for display copy (`The Agency That Fights for American `) with `PP Mori`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1249px` container bounds (`gap: 2.4rem`, padding `1.5rem`) with `cubic-bezier(0.47,0,0.745,0.715)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1249px` container bounds (`gap: 2.4rem`, padding `1.5rem`) with `cubic-bezier(0.47,0,0.745,0.715)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `lcg-media` in your global stylesheet:
@@ -237,10 +237,10 @@ Declare and consume these exact custom properties extracted from `lcg-media` in 
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#121212` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `.rendered body { background: black }` (`#000000`)
+- **Elevated Surface / Card Substrate**: `#000000` — grounded in `.button { background: black }` (`#000000`)
 - **Interactive Accent / Highlight**: `#de204e` — grounded in `var(--color-highlight)` in `:root`
-- **Secondary / Muted Copy**: `#777777` — grounded in `recaptchaJavascriptChallengeQrF... { color: #777777 }`
-- **Structural Hairline Border**: `#000000` — grounded in `.cursor__bullet { border: #000000 }`
+- **Secondary / Muted Copy**: `#777777` — grounded in `.recaptchaJavascriptChallengeQr... { color: #777777 }`
+- **Structural Hairline Border**: `#444746` — grounded in `.recaptcha-checkbox-spinner-gif { border: #444746 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -258,26 +258,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 74.0571px`, `line-height: 99.9771px`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 41.1429px`, `line-height: 57.6px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 10.2857px`, `line-height: 10.2857px`, `font-weight: 400`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `lcg-media` (`LCG · The Agency That Fights for American Families`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.navigation> — `lcg-media`)**:
    - DOM & Selectors: Landmark `<nav class="navigation">` (`1440px`) hosting `LCG · The Agency That Fights for Ame` navigation (`Home · Cases · Capabilities · Creed · Contact`), DOM attributes (`data-template="page"`, `data-svg-origin="121 36"`, `data-svg-origin="121 36"`, `data-svg-origin="0 0"`), and stylesheet rule `.app { height:100%;overflow:clip;position:relative;width:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.navigation> — `lcg-media`)` (`lcg-media`) adapts across `@media (min-width: 1024px)`, `@media (max-width: 1023px)`, `@media (max-width: 767px)`, `@media (min-width: 1025px)` with `cubic-bezier(0.47,0,0.745,0.715)`, `cubic-bezier(0.39,0.575,0.565,1)`, `cubic-bezier(0.445,0.05,0.55,0.95)` transitions and links `Home · Cases · Capabilities · Creed · Contact`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.navigation> — lcg-media)** (`lcg-media`) adapts across `@media (min-width: 1024px)`, `@media (max-width: 1023px)`, `@media (max-width: 767px)`, `@media (min-width: 1025px)` with `cubic-bezier(0.47,0,0.745,0.715)`, `cubic-bezier(0.39,0.575,0.565,1)`, `cubic-bezier(0.445,0.05,0.55,0.95)` transitions and links `Home · Cases · Capabilities · Creed · Contact`.
 2. **Hero Stage & Focal Lead (<section.header> — `The Agency That Fights for America`)**:
    - DOM & Selectors: Landmark `<section class="header header--left">` presenting display lead `The Agency That Fights for American Families Cons...` and copy excerpt *"The Agency That Fights for"* over `#121212` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#121212` background with `#ffffff` headline `The Agency That Fights for American Families Cons...`.
 3. **Primary Showcase & Content Grid (<section.logo-video> — `The Agency That Fights for A m e r`)**:
-   - DOM & Selectors: Landmark `<section class="logo-video">` rendering section `The Agency That Fights for A m e r i c a n F a m...` with copy *"C a s e s C a s e s"*, asset references (`mask.svg`, `bundle.ea4ceea.css`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `before { box-sizing:border-box }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.logo-video> — `The Agency That Fights for A m e r`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1249px`, `gap: 2.4rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="logo-video">` rendering section `The Agency That Fights for A m e r i c a n F a m...` with copy *"C a s e s C a s e s"*, asset references (`mask.svg`, `bundle.ea4ceea.css`, `file.mp4`, `427c410bb2c576b670d1acb18223db372...`), and grid rule `body { line-height:1;height:100%;left:0;position:fixed;top:0;width:100% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.logo-video> — The Agency That Fights for A m e r)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1249px`, `gap: 2.4rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.subheader> — `C a s e s C a s e s`)**:
-   - DOM & Selectors: Landmark `<section class="subheader subheader--right">` framing `C a s e s C a s e s` and `C a p a b i l i t i e s C a p a b i l i t i e s` (*"C a p a b i l i t i e s C a p a b i l i t i e s"*) with `#000000` surface cards, `#de204e` accents, and `video { margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:b... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.subheader> — `C a s e s C a s e s`)` uses `4rem`, `4.8rem`, `50rem`, `50%` radii, `#de204e` highlights, and assets (mask.svg, bundle.ea4ceea.css, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="subheader subheader--right">` framing `C a s e s C a s e s` and `C a p a b i l i t i e s C a p a b i l i t i e s` (*"C a p a b i l i t i e s C a p a b i l i t i e s"*) with `#000000` surface cards, `#de204e` accents, and `button { cursor:pointer }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.subheader> — C a s e s C a s e s)** uses `4rem`, `4.8rem`, `50rem`, `50%` radii, `#de204e` highlights, and assets (mask.svg, bundle.ea4ceea.css, file.mp4).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://lcg.media`)**:
-   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `LCG · The Agency That Fights for` footer links (`Home · Cases · Capabilities · Creed · Contact`), copy *"C r e e d C r e e d"*, and `#000000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://lcg.media`)` aligns to `1249px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `1.5rem` lateral canvas padding with `2.4rem` grid gap and attributes (data-template="page", data-svg-origin="121 36", data-svg-origin="121 36").
+   - DOM & Selectors: Landmark `<footer class="footer">` anchoring `LCG · The Agency That Fights for` footer links (`Home · Cases · Capabilities · Creed · Contact`), copy *"C r e e d C r e e d"*, and `#444746` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://lcg.media)** aligns to `1249px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `1.5rem` lateral canvas padding with `2.4rem` grid gap and attributes (data-template="page", data-svg-origin="121 36", data-svg-origin="121 36").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The Agency That Fights for"*
@@ -289,20 +289,22 @@ Scaffold `lcg-media` (`LCG · The Agency That Fights for American Families`) wit
 - **Primary Easing Functions**: `cubic-bezier(0.47,0,0.745,0.715)`, `cubic-bezier(0.39,0.575,0.565,1)`, `cubic-bezier(0.445,0.05,0.55,0.95)`
 - **Extracted Stylesheet Rules (`lcg-media`)**:
 - `.app { height:100%;overflow:clip;position:relative;width:100% }`
-- `before { box-sizing:border-box }`
-- `video { margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:b... }`
-- `section { display:block }`
 - `body { line-height:1;height:100%;left:0;position:fixed;top:0;width:100% }`
+- `button { cursor:pointer }`
+- `table { border-collapse:collapse;border-spacing:0 }`
+- `.lenis.lenis-scrolling iframe { pointer-events:none }`
 - **Per-Selector Transition Rules**:
-- **Selector `.button`**: `transition: opacity .4s ease` extracted from `lcg-media` stylesheet.
-- **Selector `.button div`**: `transition: transform .8s var(--delay) var(--ease-in-out-quart)` extracted from `lcg-media` stylesheet.
-- **Selector `.cookies`**: `transition: transform .8s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
+- **Selector `.cursor__cross__wrapper`**: `transition: transform .4s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
+- **Selector `.footer__copyright__link`**: `transition: color .4s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
+- **Selector `.menu__container`**: `transition: transform .6s var(--ease-out-cubic)` extracted from `lcg-media` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.47,0,0.745,0.715)`)**: Governs interactive state transitions across `<nav.navigation>` and `<section.logo-video>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: The Agency That Fights for... (0%) -> Hero (8%) -> Hero (17%) -> Fathers Wanted (25%) -> Hero (33%) -> Fueled by a commitment to s... (42%) -> Fueled by a commitment to s... (50%) -> Fueled by a commitment to s... (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/cases/` (listing, direct), `/cases/fathers-wanted/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`lcg-media`)**: Orchestrate `<section.header>` (`The Agency That Fights for Americ...`, `74.1px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.47,0,0.745,0.715)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`lcg-media`)**: Implement `wheel` progression up to `900px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`lcg-media`)**: The Agency That Fights for... (0%) -> Hero (8%) -> Hero (17%) -> Fathers Wanted (25%) -> Hero (33%) -> Fueled by a commitment to s... (42%) -> Fueled by a commitment to s... (50%) -> Fueled by a commitment to s... (58%).
+- **Hover & State Micro-Physics (`lcg-media`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.header>` and `<section.logo-video>` with `cubic-bezier(0.47,0,0.745,0.715)` and `layoutId` active indicators.
+- **Multi-Page Routes (`lcg-media`)**: Scaffold internal routes `/cases/` (listing, direct), `/cases/fathers-wanted/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `lcg-media`.

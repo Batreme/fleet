@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: skhiladze-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 34px`, `line-height: 51px`, `font-weight: 400`); CSS variables `--s-display: clamp(58px, 9.4vw, 180px)`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 24.96px`, `line-height: 37.44px`, `font-weight: 500`)
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--s-body: clamp(16px, .15vw + 15.4px, 17px)`
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--s-body: clamp(16px, .15vw + 15.4px, 17px)`; rule `)body` (`font-size: var(--s-body)`, `line-height: 1.5`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 16.8px`, `font-weight: 500`); CSS variables `--s-small: 14px`
 
 ---
@@ -69,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.bar> — `skhiladze-com`)**:
-   - Landmark `<header class="bar">` (`1430x64px`) hosting `Luka Skhiladze, motion designer and ` navigation (`01 Work · 02 About`), DOM attributes (`data-base`, `data-av1="loop,film,teaser"`, `data-av1-same="film/bassface film/bo..."`, `data-gl="soft"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="bar">` (`1430x64px`) hosting `Luka Skhiladze, motion designer and ` navigation (`01 Work · 02 About`), DOM attributes (`data-base`, `data-av1="loop,film,teaser"`, `data-av1-same="film/bassface film/bo..."`, `data-gl="soft"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Luka Skhiladze, motion designer an`)**:
    - Landmark `<section class="hero is-top">` presenting display lead `Luka Skhiladze, motion designer and product engineer` and copy excerpt *"Logos, type, characters and interfaces in motion, and explainers "* over `#090c12` canvas and `#f2f2ef` ink.
 3. **Primary Showcase & Content Grid (<section.make> — `What I make`)**:
-   - Landmark `<section class="make">` rendering section `What I make` with copy *"Logicor Park 08 Client, AI"*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `martian-display-lat.woff2`), and grid rule `html.lenis body { height:auto }`.
+   - Landmark `<section class="make">` rendering section `What I make` with copy *"Logicor Park 08 Client, AI"*, asset references (`martian-display-lat.woff2`, `martian-grotesk-lat.woff2`, `site.css`, `teaser.mp4`), and grid rule `.pt { display:inline-block;width:.5em;height:.5em;border-radius:50%;background... }`.
 4. **Interactive Detail & Feature Matrix (<section.op> — `About`)**:
-   - Landmark `<section class="op">` framing `About` and `Coffee prices Spec` (*"Coffee prices Spec"*) with `#11151c` surface cards, `#fb5e28` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Landmark `<section class="op">` framing `About` and `Coffee prices Spec` (*"Coffee prices Spec"*) with `#11151c` surface cards, `#fb5e28` accents, and `.name { font-family:Martian Display,Martian Grotesk,sans-serif;white-space:nowrap }`.
 5. **Colophon & Global Directory Footer (<footer.no-gl> — `https://skhiladze.com`)**:
    - Landmark `<footer class="no-gl">` anchoring `Luka Skhiladze, motion designer ` footer links (`01 Work · 02 About`), copy *"01 Motion design and explainers GemiVexa Spec Logos, type, c"*, and `#25282d` structural dividers.

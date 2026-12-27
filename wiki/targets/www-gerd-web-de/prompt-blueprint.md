@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-gerd-web-de"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-gerd-web-de"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Gerd Web 3 Second - Design** (`https://www.gerd-web.de`). Design ist unsere Leidenschaft. Wir begleiten Ihr Webprojekt ganzheitlich – vom prägnanten Logo über ausdrucksstarke Bildwelten bis hin z...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas, `#f5edff` ink, `#00f0ff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#080c16` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5edff` primary typography and `#00f0ff` accents.
@@ -100,7 +100,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `30px`, `16px`, `13px`, `13.3333px`, `12px`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 30px`, `line-height: 1.08`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 30px`, `line-height: 40.5px`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`).
@@ -113,9 +113,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.3,0,0.2,1)`, `cubic-bezier(0.25,1,0.5,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `#custom-cursor`**: `transition: opacity 0.08s ease, border-color 0.18s ease, box-shadow 0.18s...` extracted from `www-gerd-web-de` stylesheet.
-- **Selector `#cursor-dot`**: `transition: opacity 0.2s ease` extracted from `www-gerd-web-de` stylesheet.
 - **Selector `#cursor-logo`**: `transition: opacity 0.15s ease, transform 0.65s cubic-bezier(0.4,0,0.2,1)` extracted from `www-gerd-web-de` stylesheet.
+- **Selector `html`**: `transition: opacity 0.35s ease` extracted from `www-gerd-web-de` stylesheet.
+- **Selector `.banner-section-wrapper`**: `transition: padding 0.3s ease` extracted from `www-gerd-web-de` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<nav.menu-container>` and `<section.impressum-section:nth(2)>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.impressum-section>` and `<section.impressum-section:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -172,13 +172,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#080c16` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.menu-container> — `www-gerd-web-de`)**:
-   - Landmark `<nav class="menu-container">` (`610x43px`) hosting `Gerd Web 3 Second - Design` navigation (`Home · Web · Plakate · Spiele · Foto`), DOM attributes (`data-target="www-gerd-web-de"`), and stylesheet rule `cursor-dot { opacity: 0 !important; }`.
+   - Landmark `<nav class="menu-container">` (`610x43px`) hosting `Gerd Web 3 Second - Design` navigation (`Home · Web · Plakate · Spiele · Foto`), DOM attributes (`data-target="www-gerd-web-de"`), and stylesheet rule `custom-cursor.hovering { box-shadow: 0 0 18px var(--active-glow), 0 0 28px rgba(168, 85, 247, 0.6); }`.
 2. **Hero Stage & Focal Lead (<section.impressum-section> — `Webdesign mit Charakter`)**:
    - Landmark `<section class="impressum-section">` presenting display lead `Webdesign mit Charakter` and copy excerpt *"Design ist unsere Leidenschaft. Wir begleiten Ihr Webprojekt ganz"* over `#080c16` canvas and `#f5edff` ink.
 3. **Primary Showcase & Content Grid (<section.impressum-section:nth(2)> — `Design für Werbung und Unterhaltun`)**:
-   - Landmark `<section class="impressum-section">` rendering section `Design für Werbung und Unterhaltung` with copy *"Jede Website wird von Grund auf individuell konzipiert und passge"*, asset references (`logo.png (Logo)`, `banner-index.jpg (Willkommen Banner)`, `index-webseite.jpg (Titelbild Startseite)`, `index-design.jpg (Fotografie Startseite)`), and grid rule `custom-cursor.hovering { box-shadow: 0 0 18px var(--active-glow), 0 0 28px rgba(168, 85, 247, 0.6); }`.
+   - Landmark `<section class="impressum-section">` rendering section `Design für Werbung und Unterhaltung` with copy *"Jede Website wird von Grund auf individuell konzipiert und passge"*, asset references (`logo.png (Logo)`, `banner-index.jpg (Willkommen Banner)`, `index-webseite.jpg (Titelbild Startseite)`, `index-design.jpg (Fotografie Startseite)`), and grid rule `cursor-logo.rotated { transform: rotate(90deg); }`.
 4. **Interactive Detail & Feature Matrix (<section.impressum-section:nth(3)> — `Fotografie & Porträts`)**:
-   - Landmark `<section class="impressum-section">` framing `Fotografie & Porträts` and `Über mich` (*"Neben Webseiten gestalten wir unter anderem Interfaces und Visual"*) with `#241038` surface cards, `#00f0ff` accents, and `cursor-logo.rotated { opacity: 1; }`.
+   - Landmark `<section class="impressum-section">` framing `Fotografie & Porträts` and `Über mich` (*"Neben Webseiten gestalten wir unter anderem Interfaces und Visual"*) with `#241038` surface cards, `#00f0ff` accents, and `body.page-fading-out { opacity: 0.15; }`.
 5. **Colophon & Global Directory Footer (<footer.sound-control> — `https://www.gerd-web.de`)**:
    - Landmark `<footer class="sound-control">` anchoring `Gerd Web 3 Second - Design` footer links (`Home · Web · Plakate · Spiele · Foto`), copy *"Ob Smartphone, Tablet oder Desktop: Dank Responsive Design p"*, and `#00f0ff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -260,7 +260,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Dancing Script`
 - **Body Font Stack**: `Segoe UI`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: observed font-size ladder: `30px`, `16px`, `13px`, `13.3333px`, `12px`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 30px`, `line-height: 1.08`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 30px`, `line-height: 40.5px`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`)
@@ -268,20 +268,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-gerd-web-de` (`Gerd Web 3 Second - Design`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.menu-container> — `www-gerd-web-de`)**:
-   - DOM & Selectors: Landmark `<nav class="menu-container">` (`610x43px`) hosting `Gerd Web 3 Second - Design` navigation (`Home · Web · Plakate · Spiele · Foto`), DOM attributes (`data-target="www-gerd-web-de"`), and stylesheet rule `cursor-dot { opacity: 0 !important; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.menu-container> — `www-gerd-web-de`)` (`www-gerd-web-de`) adapts across `@media (max-width: 768px)`, `@media (max-width: 480px)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.3,0,0.2,1)`, `cubic-bezier(0.25,1,0.5,1)` transitions and links `Home · Web · Plakate · Spiele · Foto`.
+   - DOM & Selectors: Landmark `<nav class="menu-container">` (`610x43px`) hosting `Gerd Web 3 Second - Design` navigation (`Home · Web · Plakate · Spiele · Foto`), DOM attributes (`data-target="www-gerd-web-de"`), and stylesheet rule `custom-cursor.hovering { box-shadow: 0 0 18px var(--active-glow), 0 0 28px rgba(168, 85, 247, 0.6); }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.menu-container> — www-gerd-web-de)** (`www-gerd-web-de`) adapts across `@media (max-width: 768px)`, `@media (max-width: 480px)` with `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.3,0,0.2,1)`, `cubic-bezier(0.25,1,0.5,1)` transitions and links `Home · Web · Plakate · Spiele · Foto`.
 2. **Hero Stage & Focal Lead (<section.impressum-section> — `Webdesign mit Charakter`)**:
    - DOM & Selectors: Landmark `<section class="impressum-section">` presenting display lead `Webdesign mit Charakter` and copy excerpt *"Design ist unsere Leidenschaft. Wir begleiten Ihr Webprojekt ganz"* over `#080c16` canvas and `#f5edff` ink.
    - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×2616px` mobile) sets `#080c16` background with `#f5edff` headline `Webdesign mit Charakter`.
 3. **Primary Showcase & Content Grid (<section.impressum-section:nth(2)> — `Design für Werbung und Unterhaltun`)**:
-   - DOM & Selectors: Landmark `<section class="impressum-section">` rendering section `Design für Werbung und Unterhaltung` with copy *"Jede Website wird von Grund auf individuell konzipiert und passge"*, asset references (`logo.png (Logo)`, `banner-index.jpg (Willkommen Banner)`, `index-webseite.jpg (Titelbild Startseite)`, `index-design.jpg (Fotografie Startseite)`), and grid rule `custom-cursor.hovering { box-shadow: 0 0 18px var(--active-glow), 0 0 28px rgba(168, 85, 247, 0.6); }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.impressum-section:nth(2)> — `Design für Werbung und Unterhaltun`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1100px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="impressum-section">` rendering section `Design für Werbung und Unterhaltung` with copy *"Jede Website wird von Grund auf individuell konzipiert und passge"*, asset references (`logo.png (Logo)`, `banner-index.jpg (Willkommen Banner)`, `index-webseite.jpg (Titelbild Startseite)`, `index-design.jpg (Fotografie Startseite)`), and grid rule `cursor-logo.rotated { transform: rotate(90deg); }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.impressum-section:nth(2)> — Design für Werbung und Unterhaltun)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1100px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.impressum-section:nth(3)> — `Fotografie & Porträts`)**:
-   - DOM & Selectors: Landmark `<section class="impressum-section">` framing `Fotografie & Porträts` and `Über mich` (*"Neben Webseiten gestalten wir unter anderem Interfaces und Visual"*) with `#241038` surface cards, `#00f0ff` accents, and `cursor-logo.rotated { opacity: 1; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.impressum-section:nth(3)> — `Fotografie & Porträts`)` uses `8px`, `50%`, `16px`, `12px` radii, `#00f0ff` highlights, and assets (logo.png (Logo), banner-index.jpg (Willkommen Banner), index-webseite.jpg (Titelbild Startseite)).
+   - DOM & Selectors: Landmark `<section class="impressum-section">` framing `Fotografie & Porträts` and `Über mich` (*"Neben Webseiten gestalten wir unter anderem Interfaces und Visual"*) with `#241038` surface cards, `#00f0ff` accents, and `body.page-fading-out { opacity: 0.15; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.impressum-section:nth(3)> — Fotografie & Porträts)** uses `8px`, `50%`, `16px`, `12px` radii, `#00f0ff` highlights, and assets (logo.png (Logo), banner-index.jpg (Willkommen Banner), index-webseite.jpg (Titelbild Startseite)).
 5. **Colophon & Global Directory Footer (<footer.sound-control> — `https://www.gerd-web.de`)**:
    - DOM & Selectors: Landmark `<footer class="sound-control">` anchoring `Gerd Web 3 Second - Design` footer links (`Home · Web · Plakate · Spiele · Foto`), copy *"Ob Smartphone, Tablet oder Desktop: Dank Responsive Design p"*, and `#00f0ff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sound-control> — `https://www.gerd-web.de`)` aligns to `1100px` (live computed `main` `max-width`) with `24px` lateral canvas padding with `40px` grid gap and attributes (www-gerd-web-de).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sound-control> — https://www.gerd-web.de)** aligns to `1100px` (live computed `main` `max-width`) with `24px` lateral canvas padding with `40px` grid gap and attributes (www-gerd-web-de).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Design ist unsere Leidenschaft. Wir begleiten Ihr Webprojekt ganzheitlich – vom pr..."*
@@ -292,21 +292,23 @@ Scaffold `www-gerd-web-de` (`Gerd Web 3 Second - Design`) with these exact struc
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.4,0,0.2,1)`, `cubic-bezier(0.3,0,0.2,1)`, `cubic-bezier(0.25,1,0.5,1)`
 - **Extracted Stylesheet Rules (`www-gerd-web-de`)**:
-- `cursor-dot { opacity: 0 !important; }`
 - `custom-cursor.hovering { box-shadow: 0 0 18px var(--active-glow), 0 0 28px rgba(168, 85, 247, 0.6); }`
-- `cursor-logo.rotated { opacity: 1; }`
+- `cursor-logo.rotated { transform: rotate(90deg); }`
 - `body.page-fading-out { opacity: 0.15; }`
 - `banner-container.scrolled .banner... { top: 10px; }`
+- `.banner-logo.spin-click { animation: none !important; transform: rotate(360deg); }`
 - **Per-Selector Transition Rules**:
-- **Selector `#custom-cursor`**: `transition: opacity 0.08s ease, border-color 0.18s ease, box-shadow 0.18s...` extracted from `www-gerd-web-de` stylesheet.
-- **Selector `#cursor-dot`**: `transition: opacity 0.2s ease` extracted from `www-gerd-web-de` stylesheet.
 - **Selector `#cursor-logo`**: `transition: opacity 0.15s ease, transform 0.65s cubic-bezier(0.4,0,0.2,1)` extracted from `www-gerd-web-de` stylesheet.
+- **Selector `html`**: `transition: opacity 0.35s ease` extracted from `www-gerd-web-de` stylesheet.
+- **Selector `.banner-section-wrapper`**: `transition: padding 0.3s ease` extracted from `www-gerd-web-de` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.4,0,0.2,1)`)**: Governs interactive state transitions across `<nav.menu-container>` and `<section.impressum-section:nth(2)>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.impressum-section>` and `<section.impressum-section:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `2574px` across 4 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Webdesign mit Charakter (0%) -> Design für Werbung und Unte... (7%) -> Über mich (14%) -> Impressum (21%).
-- **Multi-Page Routes**: Scaffold internal routes `/index.html` (other, MPA), `/webseiten.html` (other, direct), `/plakate.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-gerd-web-de`)**: Orchestrate `<section.impressum-section>` (`Webdesign mit Charakter`, `30.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.4,0,0.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-gerd-web-de`)**: Implement `wheel` progression up to `2574px` across `4` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-gerd-web-de`)**: Webdesign mit Charakter (0%) -> Design für Werbung und Unte... (7%) -> Über mich (14%) -> Impressum (21%).
+- **Hover & State Micro-Physics (`www-gerd-web-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.impressum-section>` and `<section.impressum-section:nth(2)>` with `cubic-bezier(0.4,0,0.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-gerd-web-de`)**: Scaffold internal routes `/index.html` (other, MPA), `/webseiten.html` (other, direct), `/plakate.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-gerd-web-de`.

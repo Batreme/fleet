@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: palominoprod-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "palominoprod-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 3
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff0000`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffa500`)"
 ---
 
 # UI Design System & Master Generation Blueprint: palominoprod-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Palomino — Cinematic Sports & Brand Films** (`https://palominoprod.com/`). Cinematic sports and branded films—from global campaigns to athlete documentaries and live events—with strategy, premium production & edi...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffa500`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffa500` accents.
   - **Grounded Typographic Hierarchy**: Uses `HostGrotesk` across display (`SPORTS INTO STORIES`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--gap-x-default)`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--gap-x-default)`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×2484px` (`assets/desktop-journey.webp`, `3` keyframes up to `y=1700px` / doc `8375px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `20px` lateral canvas padding with `var(--gap-x-default)` grid gap.
-- **Border Radius Scale**: `3px`, `var(--radius-lg)`.
+- **Border Radius Scale**: `3px`, `9999px`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--gap-x-default)`).
@@ -62,12 +62,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#008000` | `.bg-green-500 { background-color: green }` (`#008000`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.bg-red-500 { background-color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#008000` | `.text-green-400 { color: green }` (`#008000`) |
-| **Structural Hairline Border** | `#080748` | `30 { border-color: #080748 }` |
+| **Interactive Accent / Highlight** | `#ffa500` | `.text-orange-400 { color: orange }` (`#ffa500`) |
+| **Secondary / Muted Copy** | `#ffa500` | `.text-orange-400 { color: orange }` (`#ffa500`) |
+| **Structural Hairline Border** | `#ffffff` | `.stroke-white { stroke: #ffffff }` |
 | **Variable Token (`--color-red-400`)** | `#ff6568` | `var(--color-red-400)` in `:root` |
 | **Variable Token (`--color-red-500`)** | `#fb2c36` | `var(--color-red-500)` in `:root` |
-| **Variable Token (`--color-orange-400`)** | `#ff8b1a` | `var(--color-orange-400)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -85,9 +84,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 | `--media-control-background` | `transparent` | Canvas / Surface Token |
 | `--media-control-hover-background` | `transparent` | Canvas / Surface Token |
 | `--media-button-icon-width` | `100%` | Layout / Spatial Grid Token |
+| `--font-sans` | `ui-sans-serif, system-ui, sans-serif` | Typography / Scale Token |
 | `--color-red-400` | `#ff6568` | Brand / Palette Token |
 | `--color-red-500` | `#fb2c36` | Brand / Palette Token |
-| `--color-orange-400` | `#ff8b1a` | Brand / Palette Token |
 
 ---
 
@@ -99,10 +98,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 172.8px`, `line-height: 172.8px`, `font-weight: 600`); rule `,h1` (`font-size: clamp(38px,5vw,101px)`, `line-height: 1.2`, `font-weight: 600`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 51.84px`, `font-weight: 600`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`; rule `,h2` (`font-size: clamp(26px,3vw,50px)`, `line-height: 1.2`, `font-weight: 600`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 172.8px`, `line-height: 172.8px`, `font-weight: 600`); rule `h1` (`font-size: clamp(38px,5vw,101px)`, `line-height: 1.2`, `font-weight: 600`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 43.2px`, `line-height: 51.84px`, `font-weight: 600`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`; rule `h2` (`font-size: clamp(26px,3vw,50px)`, `line-height: 1.2`, `font-weight: 600`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 16px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,10 +112,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.mux-full-player::part(pre-play)`**: `transition: transform .2s` extracted from `palominoprod-com` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `palominoprod-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `palominoprod-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.px-x-default>` and `<section.pt-y-default>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8375px`, deepest scrollY reached `1700px` across `3` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -137,7 +134,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.top-0> (w=1440px)                             | │
 │ | H1: SPORTS INTO STORIES                                            | │
-│ | Substrate: #000000 | Ink: #ffffff | Accent: #ff0000                | │
+│ | Substrate: #000000 | Ink: #ffffff | Accent: #ffa500                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.pt-y-default>) max-w: 96rem                | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,15 +169,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.px-x-default> — `palominoprod-com`)**:
-   - Landmark `<header class="px-x-default top-0">` (`1440x75px`) hosting `Palomino — Cinematic Sports & Brand ` navigation (`W O R K W O R K · A B O U T A B O U T`), DOM attributes (`data-next-head`, `data-n-g`, `data-n-css`, `data-nimg="1"`), and stylesheet rule `.animation-sample { will-change:transform;animation:6s ease-in-out infinite sample }`.
+   - Landmark `<header class="px-x-default top-0">` (`1440x75px`) hosting `Palomino — Cinematic Sports & Brand ` navigation (`W O R K W O R K · A B O U T A B O U T`), DOM attributes (`data-next-head`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `.animation-sample { will-change:transform;animation:6s ease-in-out infinite sample }`.
 2. **Hero Stage & Focal Lead (<section.top-0> — `SPORTS INTO STORIES`)**:
    - Landmark `<section class="top-0 min-h-fit">` presenting display lead `SPORTS INTO STORIES` and copy excerpt *"Sports film and photography studio. We turn brand campaigns and a"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.pt-y-default> — `SELECTED PROJECTS`)**:
-   - Landmark `<section class="pt-y-default noise-overlay">` rendering section `SELECTED PROJECTS` with copy *"Where effort meets the light. A glimpse of the stories we've brou"*, asset references (`favicon.ico`, `HostGrotesk-Variable.woff2`, `0d_rtsbnnnoar.css`, `0eydbtu3qzciz.js`), and grid rule `html { scrollbar-width:none;-ms-overflow-style:none }`.
+   - Landmark `<section class="pt-y-default noise-overlay">` rendering section `SELECTED PROJECTS` with copy *"Where effort meets the light. A glimpse of the stories we've brou"*, asset references (`HostGrotesk-Variable.woff2`, `0d_rtsbnnnoar.css`, `582ca625ce4cea0514e6de00aae9fd3a9...`, `95af7eebdaf9738e7ba80f66d6b62cc2a...`), and grid rule `html { scrollbar-width:none;-ms-overflow-style:none }`.
 4. **Interactive Detail & Feature Matrix (<section.px-x-default> — `Running FW26 × Decathlon`)**:
-   - Landmark `<section class="px-x-default pt-y-default">` framing `Running FW26 × Decathlon` and `Mennen TV Spot` (*"S E E A L L W O R K S E E A L L W O R K"*) with `#008000` surface cards, `#ff0000` accents, and `html ::selection { background:var(--color-black);color:var(--color-white) }`.
+   - Landmark `<section class="px-x-default pt-y-default">` framing `Running FW26 × Decathlon` and `Mennen TV Spot` (*"S E E A L L W O R K S E E A L L W O R K"*) with `#008000` surface cards, `#ffa500` accents, and `html::-webkit-scrollbar { display:none }`.
 5. **Colophon & Global Directory Footer (<footer.select-none> — `https://palominoprod.com/`)**:
-   - Landmark `<footer class="select-none bottom-0">` anchoring `Palomino — Cinematic Sports & Br` footer links (`W O R K W O R K · A B O U T A B O U T`), copy *"S E E A L L W O R K"*, and `#080748` structural dividers.
+   - Landmark `<footer class="select-none bottom-0">` anchoring `Palomino — Cinematic Sports & Br` footer links (`W O R K W O R K · A B O U T A B O U T`), copy *"S E E A L L W O R K"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `SPORTS INTO STORIES` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `11%`): Active landmark `OUR CLIENTS` · sticky/fixed elements: `4`
@@ -201,13 +198,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `palominoprod-com` (**Palomino — Cinematic Sports & Brand Films** — `https://palominoprod.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ff0000`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffa500`).
 - **Identity & Domain Context**: Cinematic sports and branded films—from global campaigns to athlete documentaries and live events—with strategy, premium production & edi...
-- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#ffa500`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ffa500` accents.
   - **Grounded Typographic Hierarchy**: Uses `HostGrotesk` across display (`SPORTS INTO STORIES`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--gap-x-default)`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: var(--gap-x-default)`, padding `20px`) with `cubic-bezier(.4,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `palominoprod-com` in your global stylesheet:
@@ -227,9 +224,9 @@ Declare and consume these exact custom properties extracted from `palominoprod-c
   --media-control-background: transparent; /* Canvas / Surface Token (palominoprod-com) */
   --media-control-hover-background: transparent; /* Canvas / Surface Token (palominoprod-com) */
   --media-button-icon-width: 100%; /* Layout / Spatial Grid Token (palominoprod-com) */
+  --font-sans: ui-sans-serif, system-ui, sans-serif; /* Typography / Scale Token (palominoprod-com) */
   --color-red-400: #ff6568; /* Brand / Palette Token (palominoprod-com) */
   --color-red-500: #fb2c36; /* Brand / Palette Token (palominoprod-com) */
-  --color-orange-400: #ff8b1a; /* Brand / Palette Token (palominoprod-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -237,12 +234,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#008000` — grounded in `.bg-green-500 { background-color: green }` (`#008000`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.bg-red-500 { background-color: red }` (`#ff0000`)
-- **Secondary / Muted Copy**: `#008000` — grounded in `.text-green-400 { color: green }` (`#008000`)
-- **Structural Hairline Border**: `#080748` — grounded in `30 { border-color: #080748 }`
+- **Interactive Accent / Highlight**: `#ffa500` — grounded in `.text-orange-400 { color: orange }` (`#ffa500`)
+- **Secondary / Muted Copy**: `#ffa500` — grounded in `.text-orange-400 { color: orange }` (`#ffa500`)
+- **Structural Hairline Border**: `#ffffff` — grounded in `.stroke-white { stroke: #ffffff }`
 - **Variable Token (`--color-red-400`)**: `#ff6568` — grounded in `var(--color-red-400)` in `:root`
 - **Variable Token (`--color-red-500`)**: `#fb2c36` — grounded in `var(--color-red-500)` in `:root`
-- **Variable Token (`--color-orange-400`)**: `#ff8b1a` — grounded in `var(--color-orange-400)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×2484px` (multi-frame vertical journey filmstrip (2484px), `1440px` standard desktop width).
@@ -252,34 +248,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--gap-x-default)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `20px` horizontal padding
 - **Media Queries**: `@media (min-width:380px)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`
-- **Corner Radii**: `3px`, `var(--radius-lg)`
+- **Corner Radii**: `3px`, `9999px`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `HostGrotesk`
 - **Body Font Stack**: `HostGrotesk`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 172.8px`, `line-height: 172.8px`, `font-weight: 600`); rule `,h1` (`font-size: clamp(38px,5vw,101px)`, `line-height: 1.2`, `font-weight: 600`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 43.2px`, `line-height: 51.84px`, `font-weight: 600`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`; rule `,h2` (`font-size: clamp(26px,3vw,50px)`, `line-height: 1.2`, `font-weight: 600`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **H1 Display Rule**: live computed `h1` (`font-size: 172.8px`, `line-height: 172.8px`, `font-weight: 600`); rule `h1` (`font-size: clamp(38px,5vw,101px)`, `line-height: 1.2`, `font-weight: 600`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 43.2px`, `line-height: 51.84px`, `font-weight: 600`); CSS variables `--text-3xl: 1.875rem`, `--text-3xl--line-height: calc(2.25 / 1.875)`; rule `h2` (`font-size: clamp(26px,3vw,50px)`, `line-height: 1.2`, `font-weight: 600`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 16px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `palominoprod-com` (`Palomino — Cinematic Sports & Brand Films`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.px-x-default> — `palominoprod-com`)**:
-   - DOM & Selectors: Landmark `<header class="px-x-default top-0">` (`1440x75px`) hosting `Palomino — Cinematic Sports & Brand ` navigation (`W O R K W O R K · A B O U T A B O U T`), DOM attributes (`data-next-head`, `data-n-g`, `data-n-css`, `data-nimg="1"`), and stylesheet rule `.animation-sample { will-change:transform;animation:6s ease-in-out infinite sample }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.px-x-default> — `palominoprod-com`)` (`palominoprod-com`) adapts across `@media (min-width:380px)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.3,1,.7,1)`, `cubic-bezier(.83,0,.17,1)` transitions and links `W O R K W O R K · A B O U T A B O U T`.
+   - DOM & Selectors: Landmark `<header class="px-x-default top-0">` (`1440x75px`) hosting `Palomino — Cinematic Sports & Brand ` navigation (`W O R K W O R K · A B O U T A B O U T`), DOM attributes (`data-next-head`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `.animation-sample { will-change:transform;animation:6s ease-in-out infinite sample }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.px-x-default> — palominoprod-com)** (`palominoprod-com`) adapts across `@media (min-width:380px)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.3,1,.7,1)`, `cubic-bezier(.83,0,.17,1)` transitions and links `W O R K W O R K · A B O U T A B O U T`.
 2. **Hero Stage & Focal Lead (<section.top-0> — `SPORTS INTO STORIES`)**:
    - DOM & Selectors: Landmark `<section class="top-0 min-h-fit">` presenting display lead `SPORTS INTO STORIES` and copy excerpt *"Sports film and photography studio. We turn brand campaigns and a"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `SPORTS INTO STORIES`.
 3. **Primary Showcase & Content Grid (<section.pt-y-default> — `SELECTED PROJECTS`)**:
-   - DOM & Selectors: Landmark `<section class="pt-y-default noise-overlay">` rendering section `SELECTED PROJECTS` with copy *"Where effort meets the light. A glimpse of the stories we've brou"*, asset references (`favicon.ico`, `HostGrotesk-Variable.woff2`, `0d_rtsbnnnoar.css`, `0eydbtu3qzciz.js`), and grid rule `html { scrollbar-width:none;-ms-overflow-style:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.pt-y-default> — `SELECTED PROJECTS`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--gap-x-default)`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="pt-y-default noise-overlay">` rendering section `SELECTED PROJECTS` with copy *"Where effort meets the light. A glimpse of the stories we've brou"*, asset references (`HostGrotesk-Variable.woff2`, `0d_rtsbnnnoar.css`, `582ca625ce4cea0514e6de00aae9fd3a9...`, `95af7eebdaf9738e7ba80f66d6b62cc2a...`), and grid rule `html { scrollbar-width:none;-ms-overflow-style:none }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.pt-y-default> — SELECTED PROJECTS)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: var(--gap-x-default)`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.px-x-default> — `Running FW26 × Decathlon`)**:
-   - DOM & Selectors: Landmark `<section class="px-x-default pt-y-default">` framing `Running FW26 × Decathlon` and `Mennen TV Spot` (*"S E E A L L W O R K S E E A L L W O R K"*) with `#008000` surface cards, `#ff0000` accents, and `html ::selection { background:var(--color-black);color:var(--color-white) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.px-x-default> — `Running FW26 × Decathlon`)` uses `3px`, `var(--radius-lg)` radii, `#ff0000` highlights, and assets (favicon.ico, HostGrotesk-Variable.woff2, 0d_rtsbnnnoar.css).
+   - DOM & Selectors: Landmark `<section class="px-x-default pt-y-default">` framing `Running FW26 × Decathlon` and `Mennen TV Spot` (*"S E E A L L W O R K S E E A L L W O R K"*) with `#008000` surface cards, `#ffa500` accents, and `html::-webkit-scrollbar { display:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.px-x-default> — Running FW26 × Decathlon)** uses `3px`, `9999px`, `0.5rem` radii, `#ffa500` highlights, and assets (HostGrotesk-Variable.woff2, 0d_rtsbnnnoar.css, 582ca625ce4cea0514e6de00aae9fd3a9...).
 5. **Colophon & Global Directory Footer (<footer.select-none> — `https://palominoprod.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="select-none bottom-0">` anchoring `Palomino — Cinematic Sports & Br` footer links (`W O R K W O R K · A B O U T A B O U T`), copy *"S E E A L L W O R K"*, and `#080748` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.select-none> — `https://palominoprod.com/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `var(--gap-x-default)` grid gap and attributes (data-next-head, data-n-g, data-n-css).
+   - DOM & Selectors: Landmark `<footer class="select-none bottom-0">` anchoring `Palomino — Cinematic Sports & Br` footer links (`W O R K W O R K · A B O U T A B O U T`), copy *"S E E A L L W O R K"*, and `#ffffff` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.select-none> — https://palominoprod.com/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `20px` lateral canvas padding with `var(--gap-x-default)` grid gap and attributes (data-next-head, data-nimg="1", data-nimg="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Sports film and photography studio. We turn brand campaigns and athlete journeys i..."*
@@ -292,19 +288,19 @@ Scaffold `palominoprod-com` (`Palomino — Cinematic Sports & Brand Films`) with
 - **Extracted Stylesheet Rules (`palominoprod-com`)**:
 - `.animation-sample { will-change:transform;animation:6s ease-in-out infinite sample }`
 - `html { scrollbar-width:none;-ms-overflow-style:none }`
-- `html ::selection { background:var(--color-black);color:var(--color-white) }`
 - `html::-webkit-scrollbar { display:none }`
-- `.no-scrollbar { scrollbar-width:none;-ms-overflow-style:none }`
+- `.no-scrollbar::-webkit-scrollbar { display:none }`
+- `.lenis.lenis-smooth { scroll-behavior:auto!important }`
 - **Per-Selector Transition Rules**:
 - **Selector `.mux-full-player::part(pre-play)`**: `transition: transform .2s` extracted from `palominoprod-com` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `palominoprod-com` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `palominoprod-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.px-x-default>` and `<section.pt-y-default>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8375px` across 3 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: SPORTS INTO STORIES (0%) -> OUR CLIENTS (11%) -> KEY FIGURES (23%).
-- **Multi-Page Routes**: Scaffold internal routes `/en/work` (listing, SPA), `/en/work/running-fw26-decathlon` (detail, direct), `/en/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`palominoprod-com`)**: Orchestrate `<section.top-0>` (`SPORTS INTO STORIES`, `172.8px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`palominoprod-com`)**: Implement `native` progression up to `8375px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`palominoprod-com`)**: SPORTS INTO STORIES (0%) -> OUR CLIENTS (11%) -> KEY FIGURES (23%).
+- **Hover & State Micro-Physics (`palominoprod-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.top-0>` and `<section.pt-y-default>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`palominoprod-com`)**: Scaffold internal routes `/en/work` (listing, SPA), `/en/work/running-fw26-decathlon` (detail, direct), `/en/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `palominoprod-com`.

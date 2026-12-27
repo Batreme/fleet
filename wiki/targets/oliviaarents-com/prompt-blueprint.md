@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: oliviaarents-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "oliviaarents-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **OliviaOS 96 — Personal Edition** (`https://oliviaarents.com/`). OliviaOS 96 — Personal Edition. Olivia's personal portfolio, imagined as a late-1990s desktop operating system.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#fffde5` ink, `#9e9eff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#fffde5` primary typography and `#9e9eff` accents.
@@ -63,8 +63,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | **Primary Typography Ink** | `#fffde5` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#163e2e` | live computed `main` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#9e9eff` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#9e9eff` | live computed `a` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#548b59` | `.boot-screen__progress { border: #548b59 }` |
+| **Secondary / Muted Copy** | `#99b79a` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#7a935f` | `.calculator__key--operator { border-color: #7a935f }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -80,8 +80,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 | `--oliviaarents-com-ink` | `#fffde5` | Primary Typography Ink (computed-derived) |
 | `--oliviaarents-com-surface` | `#163e2e` | Surface Substrate (computed-derived) |
 | `--oliviaarents-com-accent` | `#9e9eff` | Interactive Accent (computed-derived) |
-| `--oliviaarents-com-muted` | `#9e9eff` | Secondary Ink (computed-derived) |
-| `--oliviaarents-com-border` | `#548b59` | Structural Border (computed-derived) |
+| `--oliviaarents-com-muted` | `#99b79a` | Secondary Ink (computed-derived) |
+| `--oliviaarents-com-border` | `#7a935f` | Structural Border (computed-derived) |
 | `--oliviaarents-com-container` | `1440px` | Container Bound (computed-derived) |
 | `--oliviaarents-com-gap` | `8px` | Grid Gutter (computed-derived) |
 | `--oliviaarents-com-pad` | `8px` | Lateral Padding (computed-derived) |
@@ -110,10 +110,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.boot-screen`**: `transition: opacity var(--boot-fade-duration) ease-out` extracted from `oliviaarents-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `oliviaarents-com` stylesheet.
 - **Selector `.cat-stack__cat`**: `transition: left .22s ease-out,bottom .22s ease-out` extracted from `oliviaarents-com` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **State & Hover Choreography**: Opacity and transform transitions on `<main.desktop>` and `<main.desktop:nth(2)>` interactive targets.
+- **State & Hover Choreography**: Opacity and transform transitions on `<main.boot-screen>` and `<main.boot-screen:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `1` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -129,20 +128,20 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — OliviaOS 96 — Personal Edition             │
 │ ====================================================================== │
-│ [ <header.desktop> (1440px)           | Overview · Index · Archive · ] │
+│ [ <header.boot-screen> (1440px)       | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <main.desktop> (w=1440px)                              | │
+│ | HERO STAGE: <main.boot-screen> (w=1440px)                          | │
 │ | H1: OLIVIAOS 96                                                    | │
 │ | Substrate: #000000 | Ink: #fffde5 | Accent: #9e9eff                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<main.desktop:nth(2)>) max-w: 1440px                | │
+│ | SHOWCASE GRID (<main.boot-screen:nth(2)>) max-w: 1440px            | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Drag an icon or use arrow ke |  | Click anywhere to boot _     | | │
+│ | | OliviaOS 96                  |  | Click anywhere to boot _     | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<main.desktop:nth(3)>) — oliviaarents-com Arch      | │
+│ | DETAIL MODULE (<main.boot-screen:nth(3)>) — oliviaarents-com Arch  | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.taskbar>    ) | https://oliviaarents.com/            │
+│ [ FOOTER (<footer.boot-screen_) | https://oliviaarents.com/            │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -151,32 +150,32 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 8px)        │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.desktop>        ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.boot-screen>    ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<main.desktop>) — 390px Vertical Lead                  | │
+│ | HERO STAGE (<main.boot-screen>) — 390px Vertical Lead              | │
 │ | H1: OLIVIAOS 96                                                    | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<main.desktop:nth(2)>) — 1-Col Stack               | │
-│ | [ Item 1: Drag an icon or use arrow keys to move it. Hold        ] | │
+│ | SHOWCASE STACK (<main.boot-screen:nth() — 1-Col Stack              | │
+│ | [ Item 1: OliviaOS 96                                            ] | │
 │ | [ Item 2: Click anywhere to boot _                               ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<main.desktop:nth(3)>) — 1-Col (oliviaarents-com A)  | │
+│ | DETAIL STACK (<main.boot-screen:nth(3)) — 1-Col (oliviaarents-com A) │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.taskbar>    ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.boot-screen_) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.desktop> — `oliviaarents-com`)**:
-   - Landmark `<header class="desktop">` (`1440px`) hosting `OliviaOS 96 — Personal Edition` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`, `data-dragging="false"`, `data-dragging="false"`), and stylesheet rule `after { box-sizing:border-box }`.
-2. **Hero Stage & Focal Lead (<main.desktop> — `OLIVIAOS 96`)**:
-   - Landmark `<main class="desktop">` presenting display lead `OLIVIAOS 96` and copy excerpt *"Drag an icon or use arrow keys to move it. Hold Shift for smaller"* over `#000000` canvas and `#fffde5` ink.
-3. **Primary Showcase & Content Grid (<main.desktop:nth(2)> — `Drag an icon or use arrow keys to `)**:
-   - Landmark `<main class="desktop">` rendering section `Drag an icon or use arrow keys to move it. Hold ` with copy *"Click anywhere to boot _"*, asset references (`favicon.svg`, `index-DfR-XKA5.js`, `index-BnFyCq9P.css`, `script.js`), and grid rule `body { overscroll-behavior:none;width:100%;height:100%;overflow:hidden }`.
-4. **Interactive Detail & Feature Matrix (<main.desktop:nth(3)> — `Click anywhere to boot _`)**:
-   - Landmark `<main class="desktop">` framing `Click anywhere to boot _` and `oliviaarents-com Archive & Directory` (*"Drag an icon or use arrow keys to move it. Hold "*) with `#163e2e` surface cards, `#9e9eff` accents, and `root { height:100dvh;overflow:hidden }`.
-5. **Colophon & Global Directory Footer (<footer.taskbar> — `https://oliviaarents.com/`)**:
-   - Landmark `<footer class="taskbar">` anchoring `OliviaOS 96 — Personal Edition` footer links (`Overview · Index · Archive · About · Contact`), copy *"Click anywhere to boot _"*, and `#548b59` structural dividers.
+1. **Brand Header & Navigation Bar (<header.boot-screen> — `oliviaarents-com`)**:
+   - Landmark `<header class="boot-screen">` (`1440px`) hosting `OliviaOS 96 — Personal Edition` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-stage="waiting"`), and stylesheet rule `root { height:100dvh;overflow:hidden }`.
+2. **Hero Stage & Focal Lead (<main.boot-screen> — `OLIVIAOS 96`)**:
+   - Landmark `<main class="boot-screen">` presenting display lead `OLIVIAOS 96` and copy excerpt *"Drag an icon or use arrow keys to move it. Hold Shift for smaller"* over `#000000` canvas and `#fffde5` ink.
+3. **Primary Showcase & Content Grid (<main.boot-screen:nth(2)> — `OliviaOS 96`)**:
+   - Landmark `<main class="boot-screen">` rendering section `OliviaOS 96` with copy *"Click anywhere to boot _"*, asset references (`index-BnFyCq9P.css`), and grid rule `.boot-screen__content { text-align:center;width:100%;max-width:48rem }`.
+4. **Interactive Detail & Feature Matrix (<main.boot-screen:nth(3)> — `Click anywhere to boot _`)**:
+   - Landmark `<main class="boot-screen">` framing `Click anywhere to boot _` and `oliviaarents-com Archive & Directory` (*"OliviaOS 96"*) with `#163e2e` surface cards, `#9e9eff` accents, and `.boot-screen__edition { color:a1afa0;letter-spacing:.12em;margin:.375rem 0 2rem;font-size:1.125rem }`.
+5. **Colophon & Global Directory Footer (<footer.boot-screen__prompt> — `https://oliviaarents.com/`)**:
+   - Landmark `<footer class="boot-screen__prompt">` anchoring `OliviaOS 96 — Personal Edition` footer links (`Overview · Index · Archive · About · Contact`), copy *"Click anywhere to boot _"*, and `#7a935f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `OLIVIAOS 96` · sticky/fixed elements: `4`
 
@@ -214,8 +213,8 @@ Declare and consume these exact custom properties extracted from `oliviaarents-c
   --oliviaarents-com-ink: #fffde5; /* Primary Typography Ink (computed-derived) (oliviaarents-com) */
   --oliviaarents-com-surface: #163e2e; /* Surface Substrate (computed-derived) (oliviaarents-com) */
   --oliviaarents-com-accent: #9e9eff; /* Interactive Accent (computed-derived) (oliviaarents-com) */
-  --oliviaarents-com-muted: #9e9eff; /* Secondary Ink (computed-derived) (oliviaarents-com) */
-  --oliviaarents-com-border: #548b59; /* Structural Border (computed-derived) (oliviaarents-com) */
+  --oliviaarents-com-muted: #99b79a; /* Secondary Ink (computed-derived) (oliviaarents-com) */
+  --oliviaarents-com-border: #7a935f; /* Structural Border (computed-derived) (oliviaarents-com) */
   --oliviaarents-com-container: 1440px; /* Container Bound (computed-derived) (oliviaarents-com) */
   --oliviaarents-com-gap: 8px; /* Grid Gutter (computed-derived) (oliviaarents-com) */
   --oliviaarents-com-pad: 8px; /* Lateral Padding (computed-derived) (oliviaarents-com) */
@@ -227,8 +226,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#fffde5` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#163e2e` — grounded in live computed `main` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#9e9eff` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#9e9eff` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#548b59` — grounded in `.boot-screen__progress { border: #548b59 }`
+- **Secondary / Muted Copy**: `#99b79a` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#7a935f` — grounded in `.calculator__key--operator { border-color: #7a935f }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -251,21 +250,21 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `oliviaarents-com` (`OliviaOS 96 — Personal Edition`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.desktop> — `oliviaarents-com`)**:
-   - DOM & Selectors: Landmark `<header class="desktop">` (`1440px`) hosting `OliviaOS 96 — Personal Edition` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-sdkn="@vercel/analytics/react"`, `data-sdkv="2.0.1"`, `data-dragging="false"`, `data-dragging="false"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.desktop> — `oliviaarents-com`)` (`oliviaarents-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width<=400px)`, `@media (width>=600px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<main.desktop> — `OLIVIAOS 96`)**:
-   - DOM & Selectors: Landmark `<main class="desktop">` presenting display lead `OLIVIAOS 96` and copy excerpt *"Drag an icon or use arrow keys to move it. Hold Shift for smaller"* over `#000000` canvas and `#fffde5` ink.
+1. **Brand Header & Navigation Bar (<header.boot-screen> — `oliviaarents-com`)**:
+   - DOM & Selectors: Landmark `<header class="boot-screen">` (`1440px`) hosting `OliviaOS 96 — Personal Edition` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-stage="waiting"`), and stylesheet rule `root { height:100dvh;overflow:hidden }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.boot-screen> — oliviaarents-com)** (`oliviaarents-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (width<=400px)`, `@media (width>=600px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+2. **Hero Stage & Focal Lead (<main.boot-screen> — `OLIVIAOS 96`)**:
+   - DOM & Selectors: Landmark `<main class="boot-screen">` presenting display lead `OLIVIAOS 96` and copy excerpt *"Drag an icon or use arrow keys to move it. Hold Shift for smaller"* over `#000000` canvas and `#fffde5` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#000000` background with `#fffde5` headline `OLIVIAOS 96`.
-3. **Primary Showcase & Content Grid (<main.desktop:nth(2)> — `Drag an icon or use arrow keys to `)**:
-   - DOM & Selectors: Landmark `<main class="desktop">` rendering section `Drag an icon or use arrow keys to move it. Hold ` with copy *"Click anywhere to boot _"*, asset references (`favicon.svg`, `index-DfR-XKA5.js`, `index-BnFyCq9P.css`, `script.js`), and grid rule `body { overscroll-behavior:none;width:100%;height:100%;overflow:hidden }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.desktop:nth(2)> — `Drag an icon or use arrow keys to `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<main.desktop:nth(3)> — `Click anywhere to boot _`)**:
-   - DOM & Selectors: Landmark `<main class="desktop">` framing `Click anywhere to boot _` and `oliviaarents-com Archive & Directory` (*"Drag an icon or use arrow keys to move it. Hold "*) with `#163e2e` surface cards, `#9e9eff` accents, and `root { height:100dvh;overflow:hidden }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.desktop:nth(3)> — `Click anywhere to boot _`)` uses `3px`, `4px`, `2px`, `50%` radii, `#9e9eff` highlights, and assets (favicon.svg, index-DfR-XKA5.js, index-BnFyCq9P.css).
-5. **Colophon & Global Directory Footer (<footer.taskbar> — `https://oliviaarents.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="taskbar">` anchoring `OliviaOS 96 — Personal Edition` footer links (`Overview · Index · Archive · About · Contact`), copy *"Click anywhere to boot _"*, and `#548b59` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.taskbar> — `https://oliviaarents.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8px` lateral canvas padding with `8px` grid gap and attributes (data-sdkn="@vercel/analytics/react", data-sdkv="2.0.1", data-dragging="false").
+3. **Primary Showcase & Content Grid (<main.boot-screen:nth(2)> — `OliviaOS 96`)**:
+   - DOM & Selectors: Landmark `<main class="boot-screen">` rendering section `OliviaOS 96` with copy *"Click anywhere to boot _"*, asset references (`index-BnFyCq9P.css`), and grid rule `.boot-screen__content { text-align:center;width:100%;max-width:48rem }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.boot-screen:nth(2)> — OliviaOS 96)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `8px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.boot-screen:nth(3)> — `Click anywhere to boot _`)**:
+   - DOM & Selectors: Landmark `<main class="boot-screen">` framing `Click anywhere to boot _` and `oliviaarents-com Archive & Directory` (*"OliviaOS 96"*) with `#163e2e` surface cards, `#9e9eff` accents, and `.boot-screen__edition { color:a1afa0;letter-spacing:.12em;margin:.375rem 0 2rem;font-size:1.125rem }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.boot-screen:nth(3)> — Click anywhere to boot _)** uses `3px`, `4px`, `2px`, `50%` radii, `#9e9eff` highlights, and assets (index-BnFyCq9P.css).
+5. **Colophon & Global Directory Footer (<footer.boot-screen__prompt> — `https://oliviaarents.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="boot-screen__prompt">` anchoring `OliviaOS 96 — Personal Edition` footer links (`Overview · Index · Archive · About · Contact`), copy *"Click anywhere to boot _"*, and `#7a935f` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.boot-screen__prompt> — https://oliviaarents.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `8px` lateral canvas padding with `8px` grid gap and attributes (data-stage="waiting").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Drag an icon or use arrow keys to move it. Hold Shift for smaller steps. Double-cl..."*
@@ -274,20 +273,21 @@ Scaffold `oliviaarents-com` (`OliviaOS 96 — Personal Edition`) with these exac
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`oliviaarents-com`)**:
-- `after { box-sizing:border-box }`
-- `body { overscroll-behavior:none;width:100%;height:100%;overflow:hidden }`
 - `root { height:100dvh;overflow:hidden }`
-- `.sr-only { clip-path:inset(50%);white-space:nowrap;border:0;width:1px;height:1px;pa... }`
 - `.boot-screen__content { text-align:center;width:100%;max-width:48rem }`
+- `.boot-screen__edition { color:a1afa0;letter-spacing:.12em;margin:.375rem 0 2rem;font-size:1.125rem }`
+- `.boot-screen__prompt { letter-spacing:.08em;margin:0;font-size:clamp(1.125rem,5vw,1.5rem);line-... }`
+- `.boot-screen__loading { justify-content:center;align-items:center;gap:.75rem;width:min(100%,23re... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.boot-screen`**: `transition: opacity var(--boot-fade-duration) ease-out` extracted from `oliviaarents-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `oliviaarents-com` stylesheet.
 - **Selector `.cat-stack__cat`**: `transition: left .22s ease-out,bottom .22s ease-out` extracted from `oliviaarents-com` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **State & Hover Choreography**: Opacity and transform transitions on `<main.desktop>` and `<main.desktop:nth(2)>` interactive targets.
+- **State & Hover Choreography**: Opacity and transform transitions on `<main.boot-screen>` and `<main.boot-screen:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters.
-- **Vertical Chapter Sequence**: OLIVIAOS 96 (0%).
+- **Dynamic Hero Entry Choreography (`oliviaarents-com`)**: Orchestrate `<main.boot-screen>` (`OLIVIAOS 96`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`oliviaarents-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`oliviaarents-com`)**: OLIVIAOS 96 (0%).
+- **Hover & State Micro-Physics (`oliviaarents-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.boot-screen>` and `<main.boot-screen:nth(2)>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `oliviaarents-com`.

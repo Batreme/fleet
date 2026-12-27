@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-feelreformed-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-feelreformed-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#ff0000` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#1990c6` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-feelreformed-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Reformed: The biggest thing to happen to Coffee since Coffee.** (`https://www.feelreformed.com/`). Reformed: Arabica coffee and ceremonial matcha, enriched with functionality: collagen or creatine, adaptogens and twenty-one vitamins.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#1990c6` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9f8f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9f8f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Optima` for display copy (`Black Coffee with Collagen`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: var(--gap-md)`, padding `var(--page-margin)`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: var(--gap-md)`, padding `var(--page-margin)`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=3514px` / doc `4414px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1920px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `var(--page-margin)` lateral canvas padding with `var(--gap-md)` grid gap.
-- **Border Radius Scale**: `var(--style-border-radius-inputs)`, `var(--style-border-radius-popover)`, `var(--style-border-radius-buttons-primary)`, `var(--style-border-radius-buttons-secondary)`.
+- **Border Radius Scale**: `4px`, `50%`, `12px`, `7px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: var(--gap-md)`).
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 | **Primary Canvas Substrate** | `#f9f8f6` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e5e5eb` | `var(--oke-avatar-backgroundColor)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff0000` | `.octane-popup__optin-channel-error { color: red }` (`#ff0000`) |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
 | **Secondary / Muted Copy** | `#7b6f65` | `var(--oke-stars-foregroundColor)` in `:root` |
 | **Structural Hairline Border** | `#b3b3b1` | `var(--color-border)` in `:root` (`rgb(0 0 0 / 0.28)`) |
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `:root`**: `transition: .25s` extracted from `www-feelreformed-com` stylesheet.
-- **Selector `.predictive-search-results__card`**: `transition: transform var(--hover-transition-duration) var(--hover-transit...` extracted from `www-feelreformed-com` stylesheet.
-- **Selector `dictive-search-results__card .res...`**: `transition: none` extracted from `www-feelreformed-com` stylesheet.
+- **Selector `.button-secondary:hover`**: `transition: color .3s ease,background-color .3s ease` extracted from `www-feelreformed-com` stylesheet.
+- **Selector `.icon-caret svg`**: `transition: transform var(--animation-speed) var(--animation-easing)` extracted from `www-feelreformed-com` stylesheet.
+- **Selector `summary .svg-wrapper`**: `transition: transform var(--animation-speed) var(--animation-easing)` extracted from `www-feelreformed-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.shopify-section>` and `<section.hero-wrapper>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.hero-wrapper>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4414px`, deepest scrollY reached `3514px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -133,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.shopify-section> (w=1440px)                   | │
 │ | H1: Black Coffee with Collagen                                     | │
-│ | Substrate: #f9f8f6 | Ink: #000000 | Accent: #ff0000                | │
+│ | Substrate: #f9f8f6 | Ink: #000000 | Accent: #1990c6                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hero-wrapper>) max-w: 1920px               | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -168,13 +168,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.shopify-section> — `www-feelreformed-com`)**:
-   - Landmark `<header class="shopify-section shopify-section-group-header-group">` (`1440x0px`) hosting `Reformed: The biggest thing to happe` navigation (`Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shopify`, `data-shop-id="81515184414"`, `data-venmo-supported="false"`), and stylesheet rule `svg { display:block;max-width:100% }`.
+   - Landmark `<header class="shopify-section shopify-section-group-header-group">` (`1440x0px`) hosting `Reformed: The biggest thing to happe` navigation (`Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`), DOM attributes (`data-oke-id="oke-star-symbols"`, `data-skip-node-update`, `data-scroll-direction="none"`, `data-sticky-state="inactive"`), and stylesheet rule `img { width:100%;height:auto }`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Black Coffee with Collagen`)**:
    - Landmark `<section class="shopify-section section-wrapper">` presenting display lead `Black Coffee with Collagen` and copy excerpt *"Our lowest prices of the year."* over `#f9f8f6` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hero-wrapper> — `Matcha with Collagen`)**:
-   - Landmark `<section class="shopify-section hero-wrapper">` rendering section `Matcha with Collagen` with copy *"Experience the next era of Coffee & Matcha"*, asset references (`storefront.js`, `page-load`, `shopify.js`, `klaviyo.js`), and grid rule `img { width:100%;height:auto }`.
+   - Landmark `<section class="shopify-section hero-wrapper">` rendering section `Matcha with Collagen` with copy *"Experience the next era of Coffee & Matcha"*, asset references (`base.css`, `overflow-list.css`, `tablet-overrides.css`, `LOGO_BLACK.png`), and grid rule `input:hover { background-color:var(--color-input-hover-background) }`.
 4. **Interactive Detail & Feature Matrix (<section.section-wrapper> — `Mocha with Collagen`)**:
-   - Landmark `<section class="shopify-section hero-wrapper">` framing `Mocha with Collagen` and `FAQ` (*"Made in the United Kingdom"*) with `#e5e5eb` surface cards, `#ff0000` accents, and `select { font:inherit;border-radius:var(--style-border-radius-inputs) }`.
+   - Landmark `<section class="shopify-section hero-wrapper">` framing `Mocha with Collagen` and `FAQ` (*"Made in the United Kingdom"*) with `#e5e5eb` surface cards, `#1990c6` accents, and `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`.
 5. **Colophon & Global Directory Footer (<footer.shopify-section> — `https://www.feelreformed.com/`)**:
    - Landmark `<footer class="shopify-section shopify-section-group-footer-group">` anchoring `Reformed: The biggest thing to h` footer links (`Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`), copy *"Reformed blends the finest coffee beans or ceremonial-grade "*, and `#b3b3b1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -200,13 +200,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-feelreformed-com` (**Reformed: The biggest thing to happen to Coffee since Coffee.** — `https://www.feelreformed.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#ff0000` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f9f8f6` canvas, `#000000` ink, `#1990c6` accent).
 - **Identity & Domain Context**: Reformed: Arabica coffee and ceremonial matcha, enriched with functionality: collagen or creatine, adaptogens and twenty-one vitamins.
-- **Primary Substrate**: `#f9f8f6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#f9f8f6` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1990c6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9f8f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f9f8f6` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Optima` for display copy (`Black Coffee with Collagen`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: var(--gap-md)`, padding `var(--page-margin)`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1920px` container bounds (`gap: var(--gap-md)`, padding `var(--page-margin)`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-feelreformed-com` in your global stylesheet:
@@ -236,7 +236,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f9f8f6` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e5e5eb` — grounded in `var(--oke-avatar-backgroundColor)` in `:root`
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.octane-popup__optin-channel-error { color: red }` (`#ff0000`)
+- **Interactive Accent / Highlight**: `#1990c6` — grounded in `.shopify-payment-button__button... { background-color: #1990c6 }`
 - **Secondary / Muted Copy**: `#7b6f65` — grounded in `var(--oke-stars-foregroundColor)` in `:root`
 - **Structural Hairline Border**: `#b3b3b1` — grounded in `var(--color-border)` in `:root` (`rgb(0 0 0 / 0.28)`)
 
@@ -248,7 +248,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: var(--gap-md)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `var(--page-margin)` horizontal padding
 - **Media Queries**: `@media (any-pointer:fine)and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (min-width:750px)`, `@media screen and (max-width:749px)`
-- **Corner Radii**: `var(--style-border-radius-inputs)`, `var(--style-border-radius-popover)`, `var(--style-border-radius-buttons-primary)`, `var(--style-border-radius-buttons-secondary)`
+- **Corner Radii**: `4px`, `50%`, `12px`, `7px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Optima`
@@ -262,20 +262,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-feelreformed-com` (`Reformed: The biggest thing to happen to Coffee since Coffee.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.shopify-section> — `www-feelreformed-com`)**:
-   - DOM & Selectors: Landmark `<header class="shopify-section shopify-section-group-header-group">` (`1440x0px`) hosting `Reformed: The biggest thing to happe` navigation (`Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shopify`, `data-shop-id="81515184414"`, `data-venmo-supported="false"`), and stylesheet rule `svg { display:block;max-width:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.shopify-section> — `www-feelreformed-com`)` (`www-feelreformed-com`) adapts across `@media (any-pointer:fine)and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (min-width:750px)`, `@media screen and (max-width:749px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`.
+   - DOM & Selectors: Landmark `<header class="shopify-section shopify-section-group-header-group">` (`1440x0px`) hosting `Reformed: The biggest thing to happe` navigation (`Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`), DOM attributes (`data-oke-id="oke-star-symbols"`, `data-skip-node-update`, `data-scroll-direction="none"`, `data-sticky-state="inactive"`), and stylesheet rule `img { width:100%;height:auto }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.shopify-section> — www-feelreformed-com)** (`www-feelreformed-com`) adapts across `@media (any-pointer:fine)and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:no-preference)`, `@media screen and (min-width:750px)`, `@media screen and (max-width:749px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`.
 2. **Hero Stage & Focal Lead (<section.shopify-section> — `Black Coffee with Collagen`)**:
    - DOM & Selectors: Landmark `<section class="shopify-section section-wrapper">` presenting display lead `Black Coffee with Collagen` and copy excerpt *"Our lowest prices of the year."* over `#f9f8f6` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#f9f8f6` background with `#000000` headline `Black Coffee with Collagen`.
 3. **Primary Showcase & Content Grid (<section.hero-wrapper> — `Matcha with Collagen`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section hero-wrapper">` rendering section `Matcha with Collagen` with copy *"Experience the next era of Coffee & Matcha"*, asset references (`storefront.js`, `page-load`, `shopify.js`, `klaviyo.js`), and grid rule `img { width:100%;height:auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hero-wrapper> — `Matcha with Collagen`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: var(--gap-md)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--page-margin)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="shopify-section hero-wrapper">` rendering section `Matcha with Collagen` with copy *"Experience the next era of Coffee & Matcha"*, asset references (`base.css`, `overflow-list.css`, `tablet-overrides.css`, `LOGO_BLACK.png`), and grid rule `input:hover { background-color:var(--color-input-hover-background) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hero-wrapper> — Matcha with Collagen)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1920px`, `gap: var(--gap-md)`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--page-margin)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section-wrapper> — `Mocha with Collagen`)**:
-   - DOM & Selectors: Landmark `<section class="shopify-section hero-wrapper">` framing `Mocha with Collagen` and `FAQ` (*"Made in the United Kingdom"*) with `#e5e5eb` surface cards, `#ff0000` accents, and `select { font:inherit;border-radius:var(--style-border-radius-inputs) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section-wrapper> — `Mocha with Collagen`)` uses `var(--style-border-radius-inputs)`, `var(--style-border-radius-popover)`, `var(--style-border-radius-buttons-primary)`, `var(--style-border-radius-buttons-secondary)` radii, `#ff0000` highlights, and assets (storefront.js, page-load, shopify.js).
+   - DOM & Selectors: Landmark `<section class="shopify-section hero-wrapper">` framing `Mocha with Collagen` and `FAQ` (*"Made in the United Kingdom"*) with `#e5e5eb` surface cards, `#1990c6` accents, and `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section-wrapper> — Mocha with Collagen)** uses `4px`, `50%`, `12px`, `7px` radii, `#1990c6` highlights, and assets (base.css, overflow-list.css, tablet-overrides.css).
 5. **Colophon & Global Directory Footer (<footer.shopify-section> — `https://www.feelreformed.com/`)**:
    - DOM & Selectors: Landmark `<footer class="shopify-section shopify-section-group-footer-group">` anchoring `Reformed: The biggest thing to h` footer links (`Black Coffee · Mocha · Matcha · Shop All · Mocha with Collagen`), copy *"Reformed blends the finest coffee beans or ceremonial-grade "*, and `#b3b3b1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.shopify-section> — `https://www.feelreformed.com/`)` aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `var(--page-margin)` lateral canvas padding with `var(--gap-md)` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-shopify, data-shop-id="81515184414").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.shopify-section> — https://www.feelreformed.com/)** aligns to `1920px` (non-`@media` desktop container stylesheet rule) with `var(--page-margin)` lateral canvas padding with `var(--gap-md)` grid gap and attributes (data-oke-id="oke-star-symbols", data-skip-node-update, data-scroll-direction="none").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Our lowest prices of the year."*
@@ -286,22 +286,24 @@ Scaffold `www-feelreformed-com` (`Reformed: The biggest thing to happen to Coffe
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-feelreformed-com`)**:
-- `svg { display:block;max-width:100% }`
 - `img { width:100%;height:auto }`
-- `select { font:inherit;border-radius:var(--style-border-radius-inputs) }`
 - `input:hover { background-color:var(--color-input-hover-background) }`
 - `.product-card__link { position:absolute;top:0;right:0;bottom:0;left:0 }`
+- `.product-card__content { cursor:pointer }`
+- `dialog { --backdrop-color-rgb: var(--color-shadow-rgb);background-color:var(--col... }`
 - **Per-Selector Transition Rules**:
-- **Selector `:root`**: `transition: .25s` extracted from `www-feelreformed-com` stylesheet.
-- **Selector `.predictive-search-results__card`**: `transition: transform var(--hover-transition-duration) var(--hover-transit...` extracted from `www-feelreformed-com` stylesheet.
-- **Selector `dictive-search-results__card .res...`**: `transition: none` extracted from `www-feelreformed-com` stylesheet.
+- **Selector `.button-secondary:hover`**: `transition: color .3s ease,background-color .3s ease` extracted from `www-feelreformed-com` stylesheet.
+- **Selector `.icon-caret svg`**: `transition: transform var(--animation-speed) var(--animation-easing)` extracted from `www-feelreformed-com` stylesheet.
+- **Selector `summary .svg-wrapper`**: `transition: transform var(--animation-speed) var(--animation-easing)` extracted from `www-feelreformed-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.shopify-section>` and `<section.hero-wrapper>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.shopify-section>` and `<section.hero-wrapper>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4414px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Black Friday. Now Live. (0%) -> Section @ 24% (24%) -> FAQ (48%) -> #shopify-section-template--... (73%) -> Join us for a better daily... (97%) -> Join us for a better daily... (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open account menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/products/collagen-black-coffee` (detail, direct), `/products/collagen-mocha` (detail, direct), `/products/collagen-matcha` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-feelreformed-com`)**: Orchestrate `<section.shopify-section>` (`Black Coffee with Collagen`, `24.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-feelreformed-com`)**: Implement `native` progression up to `4414px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-feelreformed-com`)**: Black Friday. Now Live. (0%) -> Section @ 24% (24%) -> FAQ (48%) -> #shopify-section-template--... (73%) -> Join us for a better daily... (97%) -> Join us for a better daily... (100%).
+- **Navigation Drawer / Menu State (`www-feelreformed-com`)**: Replicate interactive menu toggle (`Open account menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-feelreformed-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.shopify-section>` and `<section.hero-wrapper>` with `cubic-bezier(.4,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-feelreformed-com`)**: Scaffold internal routes `/products/collagen-black-coffee` (detail, direct), `/products/collagen-mocha` (detail, direct), `/products/collagen-matcha` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-feelreformed-com`.

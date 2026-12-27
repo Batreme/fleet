@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-lapl-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-lapl-org"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#ffff00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#eb4646` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-lapl-org
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Homepage · Los Angeles Public Library** (`https://www.lapl.org/`). The Library will be closed on Thursday, November 26 & Friday, November 27, 2026, in observance of Thanksgiving.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#ffff00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#eb4646` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#eb4646` accents.
   - **Grounded Typographic Hierarchy**: Pairs `gelica` for display copy (`WELCOME TO THE Los Angeles Public Li`) with `niveau-grotesk`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 4px`, padding `10px`) with `cubic-bezier(0.45,0,0.55,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 4px`, padding `10px`) with `cubic-bezier(0.45,0,0.55,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6537px` / doc `7437px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `10px` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `4px`, `0px 0px 4px 4px`, `8px`, `6px`.
+- **Border Radius Scale**: `4px`, `8px`, `6px`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 4px`).
@@ -62,12 +62,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 | **Primary Canvas Substrate** | `#f7f2eb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffff00` | `ton--primary .e-button__suffix.... { background-color: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#ff8fc7` | `var(--lapl-clr-pink)` in `:root` |
+| **Interactive Accent / Highlight** | `#eb4646` | `var(--lapl-gradient-red)` in `:root` |
+| **Secondary / Muted Copy** | `#808080` | `figcaption { color: gray }` (`#808080`) |
 | **Structural Hairline Border** | `#808080` | `textarea:focus { border-color: #808080 }` |
 | **Variable Token (`--lapl-clr-sunburn`)** | `#ffccd5` | `var(--lapl-clr-sunburn)` in `:root` |
 | **Variable Token (`--lapl-clr-coral`)** | `#ff9eaf` | `var(--lapl-clr-coral)` in `:root` |
-| **Variable Token (`--lapl-clr-red`)** | `#eb4646` | `var(--lapl-clr-red)` in `:root` |
 | **Variable Token (`--lapl-clr-brick`)** | `#bf2713` | `var(--lapl-clr-brick)` in `:root` |
 | **Variable Token (`--lapl-clr-peach`)** | `#ffcc99` | `var(--lapl-clr-peach)` in `:root` |
 | **Variable Token (`--lapl-clr-orange`)** | `#ff9326` | `var(--lapl-clr-orange)` in `:root` |
@@ -111,9 +110,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 68px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h1-large: 2.25rem`, `--lapl-fs-heading-h1-regular: 2rem`, `--lapl-fs-heading-h1-small: 1.75rem`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 48px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h2-regular: 1.75rem`, `--lapl-fs-heading-h2-small: 1.5rem`, `--lapl-fs-heading-h2-1xsmall: 1.375rem`; rule `,h2` (`font-weight: var(--lapl-fw...`).
-- **Body Copy**: live computed `body` (`font-size: 22px`, `line-height: 32px`, `font-weight: 400`); CSS variables `--lapl-fs-body-regular: 1rem`, `--lapl-fs-body-small: 0.875rem`, `--lapl-fs-body-1xsmall: 0.875rem`; rule `p` (`font-size: var(--lapl-fs-body-1xsmall)`, `line-height: var(--lapl-lh-body-1x...`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 56px`, `line-height: 68px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h1-large: 2.25rem`, `--lapl-fs-heading-h1-regular: 2rem`, `--lapl-fs-heading-h1-small: 1.75rem`; rule `)h1` (`font-size: var(--lapl-fs-heading-h1-regu...`, `line-height: var(--lapl-lh-heading...`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 40px`, `line-height: 48px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h2-regular: 1.75rem`, `--lapl-fs-heading-h2-small: 1.5rem`, `--lapl-fs-heading-h2-1xsmall: 1.375rem`; rule `h2` (`font-weight: var(--lapl-fw...`).
+- **Body Copy**: live computed `body` (`font-size: 22px`, `line-height: 32px`, `font-weight: 400`); CSS variables `--lapl-fs-body-regular: 1rem`, `--lapl-fs-body-small: 0.875rem`, `--lapl-fs-body-1xsmall: 0.875rem`; rule `)body` (`line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 22px`, `line-height: 32px`, `font-weight: 400`); CSS variables `--lapl-width-small: 1178px`, `--lapl-width-xsmall: 984px`, `--lapl-fs-heading-h1-small: 1.75rem`.
 
 ---
@@ -124,11 +123,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `:before`**: `transition: .01ms!important` extracted from `www-lapl-org` stylesheet.
 - **Selector `.e-button`**: `transition: all .25s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
 - **Selector `.e-button__text`**: `transition: background-size .35s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
+- **Selector `.e-button__suffix`**: `transition: transform .35s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.45,0,0.55,1)`)**: Governs interactive state transitions across `<header.r-site-header>` and `<section.p-homepage__actions>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.p-homepage>` and `<section.p-homepage__actions>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7437px`, deepest scrollY reached `6537px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -149,7 +148,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.p-homepage> (w=1440px)                        | │
 │ | H1: WELCOME TO THE Los Angeles Public Library                      | │
-│ | Substrate: #f7f2eb | Ink: #000000 | Accent: #ffff00                | │
+│ | Substrate: #f7f2eb | Ink: #000000 | Accent: #eb4646                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.p-homepage__actio) max-w: 1320px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -188,9 +187,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 2. **Hero Stage & Focal Lead (<article.p-homepage> — `WELCOME TO THE Los Angeles Public `)**:
    - Landmark `<article class="p-homepage">` presenting display lead `WELCOME TO THE Los Angeles Public Library` and copy excerpt *"The Library will be closed on Thursday, November 26 & Friday, Nov"* over `#f7f2eb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.p-homepage__actions> — `Welcome to the Los Angeles Public `)**:
-   - Landmark `<section class="p-homepage__actions">` rendering section `Welcome to the Los Angeles Public Library` with copy *"Los Angeles Public Library"*, asset references (`challenges.cloudflare.com`, `shim.js`, `zh-hant`, `favicon-default.svg`), and grid rule `.text-align-right { text-align:right; }`.
+   - Landmark `<section class="p-homepage__actions">` rendering section `Welcome to the Los Angeles Public Library` with copy *"Los Angeles Public Library"*, asset references (`challenges.cloudflare.com`, `zh-hant`, `css_Q0-i3cxN2E5NZF1dnOQtQd69D1w-2...`, `ipb1ewg.css`), and grid rule `.text-align-center { text-align:center; }`.
 4. **Interactive Detail & Feature Matrix (<section.p-homepage__section> — `What can we help you find?`)**:
-   - Landmark `<section class="p-homepage__section p-homepage__featured">` framing `What can we help you find?` and `Read, Stream & Borrow` (*"Get a Library Card"*) with `#ffffff` surface cards, `#ffff00` accents, and `.text-align-center { text-align:center; }`.
+   - Landmark `<section class="p-homepage__section p-homepage__featured">` framing `What can we help you find?` and `Read, Stream & Borrow` (*"Get a Library Card"*) with `#ffffff` surface cards, `#eb4646` accents, and `.align-left { float:left; }`.
 5. **Colophon & Global Directory Footer (<footer.r-site-footer> — `https://www.lapl.org/`)**:
    - Landmark `<footer class="r-site-footer">` anchoring `Homepage · Los Angeles Public Li` footer links (`My Account · Get Help · Contact Us · Locations and Hours · Printing`), copy *"Computers & Technology"*, and `#808080` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -218,13 +217,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-lapl-org` (**Homepage · Los Angeles Public Library** — `https://www.lapl.org/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#ffff00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f7f2eb` canvas, `#000000` ink, `#eb4646` accent).
 - **Identity & Domain Context**: The Library will be closed on Thursday, November 26 & Friday, November 27, 2026, in observance of Thanksgiving.
-- **Primary Substrate**: `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffff00`.
+- **Primary Substrate**: `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#eb4646`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f7f2eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#eb4646` accents.
   - **Grounded Typographic Hierarchy**: Pairs `gelica` for display copy (`WELCOME TO THE Los Angeles Public Li`) with `niveau-grotesk`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 4px`, padding `10px`) with `cubic-bezier(0.45,0,0.55,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 4px`, padding `10px`) with `cubic-bezier(0.45,0,0.55,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-lapl-org` in your global stylesheet:
@@ -254,12 +253,11 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f7f2eb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `ton--primary .e-button__suffix.... { background-color: yellow }` (`#ffff00`)
-- **Secondary / Muted Copy**: `#ff8fc7` — grounded in `var(--lapl-clr-pink)` in `:root`
+- **Interactive Accent / Highlight**: `#eb4646` — grounded in `var(--lapl-gradient-red)` in `:root`
+- **Secondary / Muted Copy**: `#808080` — grounded in `figcaption { color: gray }` (`#808080`)
 - **Structural Hairline Border**: `#808080` — grounded in `textarea:focus { border-color: #808080 }`
 - **Variable Token (`--lapl-clr-sunburn`)**: `#ffccd5` — grounded in `var(--lapl-clr-sunburn)` in `:root`
 - **Variable Token (`--lapl-clr-coral`)**: `#ff9eaf` — grounded in `var(--lapl-clr-coral)` in `:root`
-- **Variable Token (`--lapl-clr-red`)**: `#eb4646` — grounded in `var(--lapl-clr-red)` in `:root`
 - **Variable Token (`--lapl-clr-brick`)**: `#bf2713` — grounded in `var(--lapl-clr-brick)` in `:root`
 - **Variable Token (`--lapl-clr-peach`)**: `#ffcc99` — grounded in `var(--lapl-clr-peach)` in `:root`
 - **Variable Token (`--lapl-clr-orange`)**: `#ff9326` — grounded in `var(--lapl-clr-orange)` in `:root`
@@ -281,34 +279,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `10px` horizontal padding
 - **Media Queries**: `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1200px)`
-- **Corner Radii**: `4px`, `0px 0px 4px 4px`, `8px`, `6px`
+- **Corner Radii**: `4px`, `8px`, `6px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `gelica`
 - **Body Font Stack**: `niveau-grotesk`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 56px`, `line-height: 68px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h1-large: 2.25rem`, `--lapl-fs-heading-h1-regular: 2rem`, `--lapl-fs-heading-h1-small: 1.75rem`
-- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 48px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h2-regular: 1.75rem`, `--lapl-fs-heading-h2-small: 1.5rem`, `--lapl-fs-heading-h2-1xsmall: 1.375rem`; rule `,h2` (`font-weight: var(--lapl-fw...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 22px`, `line-height: 32px`, `font-weight: 400`); CSS variables `--lapl-fs-body-regular: 1rem`, `--lapl-fs-body-small: 0.875rem`, `--lapl-fs-body-1xsmall: 0.875rem`; rule `p` (`font-size: var(--lapl-fs-body-1xsmall)`, `line-height: var(--lapl-lh-body-1x...`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 56px`, `line-height: 68px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h1-large: 2.25rem`, `--lapl-fs-heading-h1-regular: 2rem`, `--lapl-fs-heading-h1-small: 1.75rem`; rule `)h1` (`font-size: var(--lapl-fs-heading-h1-regu...`, `line-height: var(--lapl-lh-heading...`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 40px`, `line-height: 48px`, `font-weight: 300`); CSS variables `--lapl-fs-heading-h2-regular: 1.75rem`, `--lapl-fs-heading-h2-small: 1.5rem`, `--lapl-fs-heading-h2-1xsmall: 1.375rem`; rule `h2` (`font-weight: var(--lapl-fw...`)
+- **Body Copy Rule**: live computed `body` (`font-size: 22px`, `line-height: 32px`, `font-weight: 400`); CSS variables `--lapl-fs-body-regular: 1rem`, `--lapl-fs-body-small: 0.875rem`, `--lapl-fs-body-1xsmall: 0.875rem`; rule `)body` (`line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 22px`, `line-height: 32px`, `font-weight: 400`); CSS variables `--lapl-width-small: 1178px`, `--lapl-width-xsmall: 984px`, `--lapl-fs-heading-h1-small: 1.75rem`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-lapl-org` (`Homepage · Los Angeles Public Library`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.r-site-header> — `www-lapl-org`)**:
    - DOM & Selectors: Landmark `<header class="r-site-header">` (`1440x182px`) hosting `Homepage · Los Angeles Public Librar` navigation (`My Account · Get Help · Contact Us · Locations and Hours · Printing`), DOM attributes (`data-once="lapl-remove-is-loadin..."`, `data-off-canvas-main-canvas`, `data-component-id="lapl:alert"`, `data-component-id="lapl:site-header"`), and stylesheet rule `.text-align-left { text-align:left; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.r-site-header> — `www-lapl-org`)` (`www-lapl-org`) adapts across `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1200px)` with `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `My Account · Get Help · Contact Us · Locations and Hours · Printing`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.r-site-header> — www-lapl-org)** (`www-lapl-org`) adapts across `@media (min-width:576px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1200px)` with `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `My Account · Get Help · Contact Us · Locations and Hours · Printing`.
 2. **Hero Stage & Focal Lead (<article.p-homepage> — `WELCOME TO THE Los Angeles Public `)**:
    - DOM & Selectors: Landmark `<article class="p-homepage">` presenting display lead `WELCOME TO THE Los Angeles Public Library` and copy excerpt *"The Library will be closed on Thursday, November 26 & Friday, Nov"* over `#f7f2eb` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f7f2eb` background with `#000000` headline `WELCOME TO THE Los Angeles Public Library`.
 3. **Primary Showcase & Content Grid (<section.p-homepage__actions> — `Welcome to the Los Angeles Public `)**:
-   - DOM & Selectors: Landmark `<section class="p-homepage__actions">` rendering section `Welcome to the Los Angeles Public Library` with copy *"Los Angeles Public Library"*, asset references (`challenges.cloudflare.com`, `shim.js`, `zh-hant`, `favicon-default.svg`), and grid rule `.text-align-right { text-align:right; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.p-homepage__actions> — `Welcome to the Los Angeles Public `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="p-homepage__actions">` rendering section `Welcome to the Los Angeles Public Library` with copy *"Los Angeles Public Library"*, asset references (`challenges.cloudflare.com`, `zh-hant`, `css_Q0-i3cxN2E5NZF1dnOQtQd69D1w-2...`, `ipb1ewg.css`), and grid rule `.text-align-center { text-align:center; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.p-homepage__actions> — Welcome to the Los Angeles Public )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `10px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.p-homepage__section> — `What can we help you find?`)**:
-   - DOM & Selectors: Landmark `<section class="p-homepage__section p-homepage__featured">` framing `What can we help you find?` and `Read, Stream & Borrow` (*"Get a Library Card"*) with `#ffffff` surface cards, `#ffff00` accents, and `.text-align-center { text-align:center; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.p-homepage__section> — `What can we help you find?`)` uses `4px`, `0px 0px 4px 4px`, `8px`, `6px` radii, `#ffff00` highlights, and assets (challenges.cloudflare.com, shim.js, zh-hant).
+   - DOM & Selectors: Landmark `<section class="p-homepage__section p-homepage__featured">` framing `What can we help you find?` and `Read, Stream & Borrow` (*"Get a Library Card"*) with `#ffffff` surface cards, `#eb4646` accents, and `.align-left { float:left; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.p-homepage__section> — What can we help you find?)** uses `4px`, `8px`, `6px`, `50%` radii, `#eb4646` highlights, and assets (challenges.cloudflare.com, zh-hant, css_Q0-i3cxN2E5NZF1dnOQtQd69D1w-2...).
 5. **Colophon & Global Directory Footer (<footer.r-site-footer> — `https://www.lapl.org/`)**:
    - DOM & Selectors: Landmark `<footer class="r-site-footer">` anchoring `Homepage · Los Angeles Public Li` footer links (`My Account · Get Help · Contact Us · Locations and Hours · Printing`), copy *"Computers & Technology"*, and `#808080` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.r-site-footer> — `https://www.lapl.org/`)` aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `10px` lateral canvas padding with `4px` grid gap and attributes (data-once="lapl-remove-is-loadin...", data-off-canvas-main-canvas, data-component-id="lapl:alert").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.r-site-footer> — https://www.lapl.org/)** aligns to `1320px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `10px` lateral canvas padding with `4px` grid gap and attributes (data-once="lapl-remove-is-loadin...", data-off-canvas-main-canvas, data-component-id="lapl:alert").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The Library will be closed on Thursday, November 26 & Friday, November 27, 2026, i..."*
@@ -320,21 +318,22 @@ Scaffold `www-lapl-org` (`Homepage · Los Angeles Public Library`) with these ex
 - **Primary Easing Functions**: `cubic-bezier(0.45,0,0.55,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-lapl-org`)**:
 - `.text-align-left { text-align:left; }`
-- `.text-align-right { text-align:right; }`
 - `.text-align-center { text-align:center; }`
-- `.text-align-justify { text-align:justify; }`
 - `.align-left { float:left; }`
+- `.align-center { display:block;margin-right:auto;margin-left:auto; }`
+- `.container-inline .details-wrapper { display:block; }`
 - **Per-Selector Transition Rules**:
-- **Selector `:before`**: `transition: .01ms!important` extracted from `www-lapl-org` stylesheet.
 - **Selector `.e-button`**: `transition: all .25s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
 - **Selector `.e-button__text`**: `transition: background-size .35s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
+- **Selector `.e-button__suffix`**: `transition: transform .35s var(--lapl-transition-easeInOutQuad)` extracted from `www-lapl-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.45,0,0.55,1)`)**: Governs interactive state transitions across `<header.r-site-header>` and `<section.p-homepage__actions>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.p-homepage>` and `<section.p-homepage__actions>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7437px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WELCOME TO THE Los Angeles... (0%) -> What can we help you find? (13%) -> #NotYourPrincess: Voices of... (26%) -> Central Library is 100 (39%) -> Events (65%) -> Events for Seniors (78%) -> Points of Pride (91%) -> Points of Pride (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.25s, 0.25s cubic-bezier(0.45, 0, 0.55, 1), cubic-bezier(0.45, 0, 0.55, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/library-card/borrowing-policies-and-information` (detail, direct), `/es/homepage` (detail, direct), `/fil/homepage` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-lapl-org`)**: Orchestrate `<article.p-homepage>` (`WELCOME TO THE Los Angeles Public...`, `56.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.45,0,0.55,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-lapl-org`)**: Implement `native` progression up to `7437px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-lapl-org`)**: WELCOME TO THE Los Angeles... (0%) -> What can we help you find? (13%) -> #NotYourPrincess: Voices of... (26%) -> Central Library is 100 (39%) -> Events (65%) -> Events for Seniors (78%) -> Points of Pride (91%) -> Points of Pride (100%).
+- **Hover Micro-Interaction (`www-lapl-org` · `primary_cta`)**: Animate `color, backgroundColor, borderColor` with `0.25s, 0.25s cubic-bezier(0.45, 0, 0.55, 1), cubic-bezier(0.45, 0, 0.55, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-lapl-org`)**: Scaffold internal routes `/library-card/borrowing-policies-and-information` (detail, direct), `/es/homepage` (detail, direct), `/fil/homepage` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-lapl-org`.

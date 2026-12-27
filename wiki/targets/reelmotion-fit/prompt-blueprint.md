@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: reelmotion-fit"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "reelmotion-fit"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 1
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#0e1116` ink, `#0d95e8` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#000000` ink, `#375efb` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: reelmotion-fit
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Reel Motion: Turn Workout Videos Into Exercise Routines** (`https://reelmotion.fit/`). Paste a link from YouTube, Instagram, or TikTok and Reel Motion creates an illustrated, step-by-step workout you can follow on iPhone and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#0e1116` ink, `#0d95e8` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0e1116` primary typography and `#0d95e8` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Inter Tight` for display copy (`Any workout video becomes a routine `) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1304px` container bounds (`gap: var(--row-gap)`, padding `.5rem`) with `cubic-bezier(.47,0,.74,.71)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1304px` container bounds (`gap: var(--row-gap)`, padding `.5rem`) with `cubic-bezier(.47,0,.74,.71)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=4038px` / doc `4938px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1304px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `.5rem` lateral canvas padding with `var(--row-gap)` grid gap.
-- **Border Radius Scale**: `999px`, `3px`, `var(--border-radius)`, `2px`.
+- **Border Radius Scale**: `999px`, `3px`, `2px`, `4px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1304px`, `gap: var(--row-gap)`).
@@ -60,10 +60,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f7fb` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0e1116` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0d95e8` | `.fancybox-share__button--tw:hover { background: #0d95e8 }` |
-| **Secondary / Muted Copy** | `#8a93a3` | `var(--Muted)` in `:root` |
+| **Interactive Accent / Highlight** | `#375efb` | `.elementor .e-button-base { background-color: #375efb }` |
+| **Secondary / Muted Copy** | `#5b6472` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#cccccc` | `pre { border: #cccccc }` |
 | **Variable Token (`--e-gv-d8119ec`)** | `#934cff` | `var(--e-gv-d8119ec)` in `:root` |
 | **Variable Token (`--e-gv-22831a4`)** | `#7a32f0` | `var(--e-gv-22831a4)` in `:root` |
@@ -74,13 +74,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 | **Variable Token (`--e-gv-0105447`)** | `#161a20` | `var(--e-gv-0105447)` in `:root` |
 | **Variable Token (`--e-gv-80cc8b6`)** | `#6b6f7b` | `var(--e-gv-80cc8b6)` in `:root` |
 | **Variable Token (`--e-gv-d4944d5`)** | `#e6e4f0` | `var(--e-gv-d4944d5)` in `:root` |
+| **Variable Token (`--e-gv-98167a3`)** | `#d4d1e4` | `var(--e-gv-98167a3)` in `:root` |
+| **Variable Token (`--e-gv-136523a`)** | `#1fb573` | `var(--e-gv-136523a)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--wp--style--global--content-size` | `800px` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `1200px` | Layout / Spatial Grid Token |
-| `--wp--style--block-gap` | `24px` | Layout / Spatial Grid Token |
 | `--direction-multiplier` | `1` | Design System Custom Token |
 | `--page-title-display` | `block` | Design System Custom Token |
 | `--e-gv-d8119ec` | `#934cff` | Color / Atmospheric Token |
@@ -94,6 +93,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 | `--e-gv-9d9c176` | `#161a20` | Color / Atmospheric Token |
 | `--e-gv-80cc8b6` | `#6b6f7b` | Color / Atmospheric Token |
 | `--e-gv-d4944d5` | `#e6e4f0` | Color / Atmospheric Token |
+| `--e-gv-98167a3` | `#d4d1e4` | Color / Atmospheric Token |
+| `--e-gv-f42758f` | `#2f7cf8` | Color / Atmospheric Token |
+| `--e-gv-136523a` | `#1fb573` | Color / Atmospheric Token |
 
 ---
 
@@ -105,10 +107,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 66px`, `line-height: 68.64px`, `font-weight: 700`, `letter-spacing: -1.65px`); CSS variables `--page-title-display: block`, `--Display: Inter Tight`, `--TextDisplay: clamp(32px, 5.4vw, 66px)`; rule `h1` (`font-size: 35px`, `font-weight: 700`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 50.88px`, `font-weight: 700`, `letter-spacing: -1.2px`); CSS variables `--TextH2: clamp(30px, 3.9vw, 48px)`; rule `h2` (`font-size: var( --e-global-typography-se...`, `line-height: var( --e-global-typog...`, `letter-spacing: var( --e-global-typog...`, `font-weight: var( --e-glob...`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--Body: Inter`, `--TextBody: 16px`; rule `p` (`font-size: 16px`, `line-height: 20px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--TextSmall: 15px`, `--e-global-typography-primary-letter-spacing: -0.025em`, `--e-global-typography-secondary-letter-spacing: -0.025em`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 66px`, `line-height: 68.64px`, `font-weight: 700`, `letter-spacing: -1.65px`); CSS variables `--page-title-display: block`, `--Display: Inter Tight`, `--TextDisplay: clamp(32px, 5.4vw, 66px)`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 48px`, `line-height: 50.88px`, `font-weight: 700`, `letter-spacing: -1.2px`); CSS variables `--TextH2: clamp(30px, 3.9vw, 48px)`; rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--Body: Inter`, `--TextBody: 16px`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--TextSmall: 15px`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -118,11 +120,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.47,0,.74,.71)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.5,0,.14,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `textarea`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
-- **Selector `button`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
-- **Selector `entor .elementor-background-video...`**: `transition: opacity 1s` extracted from `reelmotion-fit` stylesheet.
+- **Selector `.elementor-custom-embed-play svg`**: `transition: all .5s` extracted from `reelmotion-fit` stylesheet.
+- **Selector `.elementor-button`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
+- **Selector `.elementor-icon`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.47,0,.74,.71)`)**: Governs interactive state transitions across `<nav.elementor>` and `<section.elementor-element-rmhowsec>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4938px`, deepest scrollY reached `4038px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -142,7 +144,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.elementor-element> (w=1440px)                 | │
 │ | H1: Any workout video becomes a routine you can                    | │
-│ | Substrate: #f5f7fb | Ink: #0e1116 | Accent: #0d95e8                | │
+│ | Substrate: #f5f7fb | Ink: #000000 | Accent: #375efb                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.elementor-element) max-w: 1304px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -177,13 +179,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.elementor> — `reelmotion-fit`)**:
-   - Landmark `<nav class="elementor elementor-15">` (`1440x0px`) hosting `Reel Motion: Turn Workout Videos Int` navigation (`Reel Motion · Home · Features · How it works · Pricing`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-elementor-device-mode="desktop"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+   - Landmark `<nav class="elementor elementor-15">` (`1440x0px`) hosting `Reel Motion: Turn Workout Videos Int` navigation (`Reel Motion · Home · Features · How it works · Pricing`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="15"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.elementor-element> — `Any workout video becomes a routin`)**:
-   - Landmark `<section class="elementor-element elementor-element-rmfeatsec">` presenting display lead `Any workout video becomes a routine you can` and copy excerpt *"Paste a link from YouTube, Instagram, or TikTok. Get illustrated "* over `#f5f7fb` canvas and `#0e1116` ink.
+   - Landmark `<section class="elementor-element elementor-element-rmfeatsec">` presenting display lead `Any workout video becomes a routine you can` and copy excerpt *"Paste a link from YouTube, Instagram, or TikTok. Get illustrated "* over `#f5f7fb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.elementor-element-rmhowsec> — `Read once, run hands-free`)**:
-   - Landmark `<section class="elementor-element elementor-element-rmhowsec">` rendering section `Read once, run hands-free` with copy *"Reel Motion reads the video for you, then hands back a workout yo"*, asset references (`fonts.googleapis.com`, `embed`, `reset.css`, `theme.css`), and grid rule `before { box-sizing:border-box }`.
+   - Landmark `<section class="elementor-element elementor-element-rmhowsec">` rendering section `Read once, run hands-free` with copy *"Reel Motion reads the video for you, then hands back a workout yo"*, asset references (`fonts.googleapis.com`, `embed`, `reset.css`, `theme.css`), and grid rule `pre { font-family:monospace;font-size:1em;white-space:pre-wrap }`.
 4. **Interactive Detail & Feature Matrix (<section.elementor-element-rmpricesec> — `Illustrated exercises`)**:
-   - Landmark `<section class="elementor-element elementor-element-rmpricesec">` framing `Illustrated exercises` and `Hands-free control` (*"Start and finish positions, drawn for every move."*) with `#ffffff` surface cards, `#0d95e8` accents, and `pre { font-family:monospace;font-size:1em;white-space:pre-wrap }`.
+   - Landmark `<section class="elementor-element elementor-element-rmpricesec">` framing `Illustrated exercises` and `Hands-free control` (*"Start and finish positions, drawn for every move."*) with `#ffffff` surface cards, `#375efb` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://reelmotion.fit/`)**:
    - Landmark `<footer class="elementor elementor-68">` anchoring `Reel Motion: Turn Workout Videos` footer links (`Reel Motion · Home · Features · How it works · Pricing`), copy *"Say start, next, or done. Your phone stays on the floor."*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,22 +209,19 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `reelmotion-fit` (**Reel Motion: Turn Workout Videos Into Exercise Routines** — `https://reelmotion.fit/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#0e1116` ink, `#0d95e8` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5f7fb` canvas, `#000000` ink, `#375efb` accent).
 - **Identity & Domain Context**: Paste a link from YouTube, Instagram, or TikTok and Reel Motion creates an illustrated, step-by-step workout you can follow on iPhone and...
-- **Primary Substrate**: `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0e1116`, **Accent / Highlight**: `#0d95e8`.
+- **Primary Substrate**: `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#375efb`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0e1116` primary typography and `#0d95e8` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f7fb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Inter Tight` for display copy (`Any workout video becomes a routine `) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1304px` container bounds (`gap: var(--row-gap)`, padding `.5rem`) with `cubic-bezier(.47,0,.74,.71)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1304px` container bounds (`gap: var(--row-gap)`, padding `.5rem`) with `cubic-bezier(.47,0,.74,.71)` easing and GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `reelmotion-fit` in your global stylesheet:
 
 :root {
   /* Reel Motion: Turn Workout Videos Into Exercise Routines (reelmotion-fit) — Live-Grounded CSS Variables */
-  --wp--style--global--content-size: 800px; /* Layout / Spatial Grid Token (reelmotion-fit) */
-  --wp--style--global--wide-size: 1200px; /* Layout / Spatial Grid Token (reelmotion-fit) */
-  --wp--style--block-gap: 24px; /* Layout / Spatial Grid Token (reelmotion-fit) */
   --direction-multiplier: 1; /* Design System Custom Token (reelmotion-fit) */
   --page-title-display: block; /* Design System Custom Token (reelmotion-fit) */
   --e-gv-d8119ec: #934cff; /* Color / Atmospheric Token (reelmotion-fit) */
@@ -236,15 +235,18 @@ Declare and consume these exact custom properties extracted from `reelmotion-fit
   --e-gv-9d9c176: #161a20; /* Color / Atmospheric Token (reelmotion-fit) */
   --e-gv-80cc8b6: #6b6f7b; /* Color / Atmospheric Token (reelmotion-fit) */
   --e-gv-d4944d5: #e6e4f0; /* Color / Atmospheric Token (reelmotion-fit) */
+  --e-gv-98167a3: #d4d1e4; /* Color / Atmospheric Token (reelmotion-fit) */
+  --e-gv-f42758f: #2f7cf8; /* Color / Atmospheric Token (reelmotion-fit) */
+  --e-gv-136523a: #1fb573; /* Color / Atmospheric Token (reelmotion-fit) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f7fb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0e1116` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#0d95e8` — grounded in `.fancybox-share__button--tw:hover { background: #0d95e8 }`
-- **Secondary / Muted Copy**: `#8a93a3` — grounded in `var(--Muted)` in `:root`
+- **Interactive Accent / Highlight**: `#375efb` — grounded in `.elementor .e-button-base { background-color: #375efb }`
+- **Secondary / Muted Copy**: `#5b6472` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#cccccc` — grounded in `pre { border: #cccccc }`
 - **Variable Token (`--e-gv-d8119ec`)**: `#934cff` — grounded in `var(--e-gv-d8119ec)` in `:root`
 - **Variable Token (`--e-gv-22831a4`)**: `#7a32f0` — grounded in `var(--e-gv-22831a4)` in `:root`
@@ -255,6 +257,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Variable Token (`--e-gv-0105447`)**: `#161a20` — grounded in `var(--e-gv-0105447)` in `:root`
 - **Variable Token (`--e-gv-80cc8b6`)**: `#6b6f7b` — grounded in `var(--e-gv-80cc8b6)` in `:root`
 - **Variable Token (`--e-gv-d4944d5`)**: `#e6e4f0` — grounded in `var(--e-gv-d4944d5)` in `:root`
+- **Variable Token (`--e-gv-98167a3`)**: `#d4d1e4` — grounded in `var(--e-gv-98167a3)` in `:root`
+- **Variable Token (`--e-gv-136523a`)**: `#1fb573` — grounded in `var(--e-gv-136523a)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×4968px` (multi-frame vertical journey filmstrip (4968px), `1440px` standard desktop width).
@@ -264,34 +268,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1304px`, `gap: var(--row-gap)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding
 - **Media Queries**: `@media (max-width:767px)`, `@media (max-width:1024px)`, `@media (min-width:-1)`, `@media (max-width:-1)`
-- **Corner Radii**: `999px`, `3px`, `var(--border-radius)`, `2px`
+- **Corner Radii**: `999px`, `3px`, `2px`, `4px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter Tight`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 66px`, `line-height: 68.64px`, `font-weight: 700`, `letter-spacing: -1.65px`); CSS variables `--page-title-display: block`, `--Display: Inter Tight`, `--TextDisplay: clamp(32px, 5.4vw, 66px)`; rule `h1` (`font-size: 35px`, `font-weight: 700`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 50.88px`, `font-weight: 700`, `letter-spacing: -1.2px`); CSS variables `--TextH2: clamp(30px, 3.9vw, 48px)`; rule `h2` (`font-size: var( --e-global-typography-se...`, `line-height: var( --e-global-typog...`, `letter-spacing: var( --e-global-typog...`, `font-weight: var( --e-glob...`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--Body: Inter`, `--TextBody: 16px`; rule `p` (`font-size: 16px`, `line-height: 20px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--TextSmall: 15px`, `--e-global-typography-primary-letter-spacing: -0.025em`, `--e-global-typography-secondary-letter-spacing: -0.025em`
+- **H1 Display Rule**: live computed `h1` (`font-size: 66px`, `line-height: 68.64px`, `font-weight: 700`, `letter-spacing: -1.65px`); CSS variables `--page-title-display: block`, `--Display: Inter Tight`, `--TextDisplay: clamp(32px, 5.4vw, 66px)`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 48px`, `line-height: 50.88px`, `font-weight: 700`, `letter-spacing: -1.2px`); CSS variables `--TextH2: clamp(30px, 3.9vw, 48px)`; rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--Body: Inter`, `--TextBody: 16px`; rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24.8px`, `font-weight: 400`); CSS variables `--TextSmall: 15px`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `reelmotion-fit` (`Reel Motion: Turn Workout Videos Into Exercise Routines`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.elementor> — `reelmotion-fit`)**:
-   - DOM & Selectors: Landmark `<nav class="elementor elementor-15">` (`1440x0px`) hosting `Reel Motion: Turn Workout Videos Int` navigation (`Reel Motion · Home · Features · How it works · Pricing`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-elementor-device-mode="desktop"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.elementor> — `reelmotion-fit`)` (`reelmotion-fit`) adapts across `@media (max-width:767px)`, `@media (max-width:1024px)`, `@media (min-width:-1)`, `@media (max-width:-1)` with `cubic-bezier(.47,0,.74,.71)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.5,0,.14,1)` transitions and links `Reel Motion · Home · Features · How it works · Pricing`.
+   - DOM & Selectors: Landmark `<nav class="elementor elementor-15">` (`1440x0px`) hosting `Reel Motion: Turn Workout Videos Int` navigation (`Reel Motion · Home · Features · How it works · Pricing`), DOM attributes (`data-elementor-device-mode="desktop"`, `data-elementor-type="header"`, `data-elementor-id="15"`, `data-elementor-post-type="elementor_library"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.elementor> — reelmotion-fit)** (`reelmotion-fit`) adapts across `@media (max-width:767px)`, `@media (max-width:1024px)`, `@media (min-width:-1)`, `@media (max-width:-1)` with `cubic-bezier(.47,0,.74,.71)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.5,0,.14,1)` transitions and links `Reel Motion · Home · Features · How it works · Pricing`.
 2. **Hero Stage & Focal Lead (<section.elementor-element> — `Any workout video becomes a routin`)**:
-   - DOM & Selectors: Landmark `<section class="elementor-element elementor-element-rmfeatsec">` presenting display lead `Any workout video becomes a routine you can` and copy excerpt *"Paste a link from YouTube, Instagram, or TikTok. Get illustrated "* over `#f5f7fb` canvas and `#0e1116` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#f5f7fb` background with `#0e1116` headline `Any workout video becomes a routine you can`.
+   - DOM & Selectors: Landmark `<section class="elementor-element elementor-element-rmfeatsec">` presenting display lead `Any workout video becomes a routine you can` and copy excerpt *"Paste a link from YouTube, Instagram, or TikTok. Get illustrated "* over `#f5f7fb` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#f5f7fb` background with `#000000` headline `Any workout video becomes a routine you can`.
 3. **Primary Showcase & Content Grid (<section.elementor-element-rmhowsec> — `Read once, run hands-free`)**:
-   - DOM & Selectors: Landmark `<section class="elementor-element elementor-element-rmhowsec">` rendering section `Read once, run hands-free` with copy *"Reel Motion reads the video for you, then hands back a workout yo"*, asset references (`fonts.googleapis.com`, `embed`, `reset.css`, `theme.css`), and grid rule `before { box-sizing:border-box }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.elementor-element-rmhowsec> — `Read once, run hands-free`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1304px`, `gap: var(--row-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="elementor-element elementor-element-rmhowsec">` rendering section `Read once, run hands-free` with copy *"Reel Motion reads the video for you, then hands back a workout yo"*, asset references (`fonts.googleapis.com`, `embed`, `reset.css`, `theme.css`), and grid rule `pre { font-family:monospace;font-size:1em;white-space:pre-wrap }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.elementor-element-rmhowsec> — Read once, run hands-free)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1304px`, `gap: var(--row-gap)`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.elementor-element-rmpricesec> — `Illustrated exercises`)**:
-   - DOM & Selectors: Landmark `<section class="elementor-element elementor-element-rmpricesec">` framing `Illustrated exercises` and `Hands-free control` (*"Start and finish positions, drawn for every move."*) with `#ffffff` surface cards, `#0d95e8` accents, and `pre { font-family:monospace;font-size:1em;white-space:pre-wrap }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.elementor-element-rmpricesec> — `Illustrated exercises`)` uses `999px`, `3px`, `var(--border-radius)`, `2px` radii, `#0d95e8` highlights, and assets (fonts.googleapis.com, embed, reset.css).
+   - DOM & Selectors: Landmark `<section class="elementor-element elementor-element-rmpricesec">` framing `Illustrated exercises` and `Hands-free control` (*"Start and finish positions, drawn for every move."*) with `#ffffff` surface cards, `#375efb` accents, and `small { font-size:80% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.elementor-element-rmpricesec> — Illustrated exercises)** uses `999px`, `3px`, `2px`, `4px` radii, `#375efb` highlights, and assets (fonts.googleapis.com, embed, reset.css).
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://reelmotion.fit/`)**:
    - DOM & Selectors: Landmark `<footer class="elementor elementor-68">` anchoring `Reel Motion: Turn Workout Videos` footer links (`Reel Motion · Home · Features · How it works · Pricing`), copy *"Say start, next, or done. Your phone stays on the floor."*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.elementor> — `https://reelmotion.fit/`)` aligns to `1304px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.5rem` lateral canvas padding with `var(--row-gap)` grid gap and attributes (data-wp-strategy="defer", data-wp-strategy="defer", data-wp-strategy="defer").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.elementor> — https://reelmotion.fit/)** aligns to `1304px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.5rem` lateral canvas padding with `var(--row-gap)` grid gap and attributes (data-elementor-device-mode="desktop", data-elementor-type="header", data-elementor-id="15").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Paste a link from YouTube, Instagram, or TikTok. Get illustrated exercises, step-b..."*
@@ -303,21 +307,22 @@ Scaffold `reelmotion-fit` (`Reel Motion: Turn Workout Videos Into Exercise Routi
 - **Primary Easing Functions**: `cubic-bezier(.47,0,.74,.71)`, `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.5,0,.14,1)`
 - **Extracted Stylesheet Rules (`reelmotion-fit`)**:
 - `html { line-height:1.15;-webkit-text-size-adjust:100% }`
-- `before { box-sizing:border-box }`
 - `pre { font-family:monospace;font-size:1em;white-space:pre-wrap }`
-- `a:hover { color:336 }`
-- `hover { color:inherit;text-decoration:none }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `img { border-style:none;height:auto;max-width:100% }`
 - **Per-Selector Transition Rules**:
-- **Selector `textarea`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
-- **Selector `button`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
-- **Selector `entor .elementor-background-video...`**: `transition: opacity 1s` extracted from `reelmotion-fit` stylesheet.
+- **Selector `.elementor-custom-embed-play svg`**: `transition: all .5s` extracted from `reelmotion-fit` stylesheet.
+- **Selector `.elementor-button`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
+- **Selector `.elementor-icon`**: `transition: all .3s` extracted from `reelmotion-fit` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.47,0,.74,.71)`)**: Governs interactive state transitions across `<nav.elementor>` and `<section.elementor-element-rmhowsec>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4938px` across 6 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Any workout video becomes a... (0%) -> Read once, run hands-free (21%) -> How it works (42%) -> Every plan unlocks the whol... (63%) -> Your next workout is one li... (84%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor, boxShadow` with `0.2s, 0.2s ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/support/` (other, MPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`reelmotion-fit`)**: Orchestrate `<section.elementor-element>` (`Any workout video becomes a routi...`, `66.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.47,0,.74,.71)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`reelmotion-fit`)**: Implement `native` progression up to `4938px` across `6` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`reelmotion-fit`)**: Any workout video becomes a... (0%) -> Read once, run hands-free (21%) -> How it works (42%) -> Every plan unlocks the whol... (63%) -> Your next workout is one li... (84%) -> Footer (100%).
+- **Hover Micro-Interaction (`reelmotion-fit` · `primary_cta`)**: Animate `backgroundColor, boxShadow` with `0.2s, 0.2s ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`reelmotion-fit`)**: Scaffold internal routes `/support/` (other, MPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `reelmotion-fit`.

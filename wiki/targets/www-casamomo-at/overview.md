@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: www-casamomo-at"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://www.casamomo.at/"
 final_url: "https://www.casamomo.at/"
 status: analyzed

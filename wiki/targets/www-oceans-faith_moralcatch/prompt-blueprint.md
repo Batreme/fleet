@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-oceans-faith_moralcatch"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-oceans-faith_moralcatch"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `#000000` ink, `#e4351e` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `#000000` ink, `#e24a4a` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-oceans-faith_moralcatch
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Moral Catch: Fisheries & Ocean Justice — Faiths for Oceans** (`https://www.oceans.faith/moralcatch`). Explore fisheries, ocean life and workers’ rights. Read The Moral Catch report, take the two-minute meal test, and use the faith institut...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `#000000` ink, `#e4351e` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `#000000` ink, `#e24a4a` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3ede1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e4351e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3ede1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e24a4a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Merriweather Sans` for display copy (`Stay Connected`) with `Lato`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.5,0,1,.5)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.5,0,1,.5)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` viewport stage).
 - **Canvas Lateral Padding & Spacing**: `17px` lateral canvas padding with `var(--form-field-checkbox-space-between-icon-and-text)` grid gap.
-- **Border Radius Scale**: `3px`, `.4rem`, `0.4rem`, `var(--pill-border-radius)`.
+- **Border Radius Scale**: `3px`, `0.4rem`, `10px`, `300px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`).
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#f3ede1` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `d .sqs-site-style-form .form-it... { background-color: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#e4351e` | `ontent .buttons .confirmation-b... { background-color: #e4351e }` |
+| **Elevated Surface / Card Substrate** | `#f6f6f6` | `.sqsp-tooltip { background-color: #f6f6f6 }` |
+| **Interactive Accent / Highlight** | `#e24a4a` | `.rc-button-red { background: #e24a4a }` |
 | **Secondary / Muted Copy** | `#0f4157` | live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#e7e7e7` | `rapper .InlineWidgetDropDown-No... { border-right: #e7e7e7 }` |
+| **Structural Hairline Border** | `#d6d1c6` | `.sqs-block-opentable #OT_partyList { border: #d6d1c6 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -97,9 +97,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 40px`, `line-height: 40px`, `font-weight: 700`); CSS variables `--heading-1-size: 4rem`, `--heading-1-size-value: 4`; rule `.title` (`font-size: 1rem`, `line-height: 1.4`, `font-weight: 500`).
-- **Section Heading (`H2`)**: CSS variables `--heading-2-size: 2.8rem`, `--heading-2-size-value: 2.8`.
+- **Section Heading (`H2`)**: CSS variables `--heading-2-size: 2.8rem`, `--heading-2-size-value: 2.8`; rule `)h2` (`line-height: calc(var(--heading-fo...`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font-font-family: "Lato"`, `--body-font-font-style: normal`, `--body-font-font-weight: 400`; rule `p` (`line-height: 1.68em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Poppins"`; rule `.caption` (`font-size: 12px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Poppins"`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.33,1,0.68,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `aption-overlay-hover .image-capti...`**: `transition: opacity .1s ease-out` extracted from `www-oceans-faith_moralcatch` stylesheet.
-- **Selector `layout-caption-overlay-hover .ima...`**: `transition: margin-bottom .1s ease-out` extracted from `www-oceans-faith_moralcatch` stylesheet.
-- **Selector `apper.animation-disabled .sqs-ima...`**: `transition: none!important` extracted from `www-oceans-faith_moralcatch` stylesheet.
+- **Selector `.image-block-v2:not([class*=-animation-])`**: `transition: opacity 1s ease-out` extracted from `www-oceans-faith_moralcatch` stylesheet.
+- **Selector `.product-list .product-list-item`**: `transition: opacity 1s ease,transform 1s ease` extracted from `www-oceans-faith_moralcatch` stylesheet.
+- **Selector `.product-list .category-filter-link`**: `transition: opacity .3s ease` extracted from `www-oceans-faith_moralcatch` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.5,0,1,.5)`)**: Governs interactive state transitions across `<header.bright-inverse>` and `<section.region>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.page-regions>` and `<section.region>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -132,7 +132,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.page-regions> (w=1440px)                      | │
 │ | H1: Stay Connected                                                 | │
-│ | Substrate: #f3ede1 | Ink: #000000 | Accent: #e4351e                | │
+│ | Substrate: #f3ede1 | Ink: #000000 | Accent: #e24a4a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.region>) max-w: 1440px                     | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -167,15 +167,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.bright-inverse> — `www-oceans-faith_moralcatch`)**:
-   - Landmark `<header class="bright-inverse header">` (`1440px`) hosting `The Moral Catch: Fisheries & Ocean J` navigation (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), DOM attributes (`data-sqsp-font-ids="6a3137d3494e3c6626e63..."`, `data-name="static-context"`, `data-animation-state="booted"`, `data-test="header"`), and stylesheet rule `dgetWrapper .TockInlineButton-con... { border-radius:3px }`.
+   - Landmark `<header class="bright-inverse header">` (`1440px`) hosting `The Moral Catch: Fisheries & Ocean J` navigation (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), DOM attributes (`data-animation-state="booted"`, `data-test="header"`, `data-section-theme="bright-inverse"`, `data-controller="Header"`), and stylesheet rule `.sqs-block-form { border-color:var(--tweak-form-block-stroke-color) }`.
 2. **Hero Stage & Focal Lead (<article.page-regions> — `Stay Connected`)**:
    - Landmark `<article class="page-regions">` presenting display lead `Stay Connected` and copy excerpt *"Faiths for Oceans © 2026"* over `#f3ede1` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.region> — `Faiths for Oceans © 2026`)**:
-   - Landmark `<section class="region">` rendering section `Faiths for Oceans © 2026` with copy *"MULTI-FAITH DECLARATION"*, asset references (`popup-overlay-f39ec8cdc95ccd84-mi...`, `tc.min.js`, `popup-overlay-eb69d574e194d111-mi...`, `favicon.ico`), and grid rule `hover { opacity:.8 }`.
+   - Landmark `<section class="region">` rendering section `Faiths for Oceans © 2026` with copy *"MULTI-FAITH DECLARATION"*, asset references (`popup-overlay-f39ec8cdc95ccd84-mi...`, `moralcatch`, `moral-catch-static-og.jpg`, `images.squarespace-cdn.com`), and grid rule `.sqs-block-image .sqs-block-image... { display:block;width:100%;border:0;padding:0;background:0 0 }`.
 4. **Interactive Detail & Feature Matrix (<section.page-section> — `MULTI-FAITH DECLARATION`)**:
-   - Landmark `<section class="page-section full-bleed-section">` framing `MULTI-FAITH DECLARATION` and `The illustrated story needs JavaScript. You can ` (*"The illustrated story needs JavaScript. You can download the repo"*) with `#ffffff` surface cards, `#e4351e` accents, and `.btn:hover { background-color:transparent!important }`.
+   - Landmark `<section class="page-section full-bleed-section">` framing `MULTI-FAITH DECLARATION` and `The illustrated story needs JavaScript. You can ` (*"The illustrated story needs JavaScript. You can download the repo"*) with `#f6f6f6` surface cards, `#e24a4a` accents, and `.sqs-block-image .design-layout-f... { width:100%;height:100%;position:absolute;display:block }`.
 5. **Colophon & Global Directory Footer (<footer.sections> — `https://www.oceans.faith/moralcatch`)**:
-   - Landmark `<footer class="sections">` anchoring `The Moral Catch: Fisheries & Oce` footer links (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), copy *"Join our mailing list to receive the latest news, updates an"*, and `#e7e7e7` structural dividers.
+   - Landmark `<footer class="sections">` anchoring `The Moral Catch: Fisheries & Oce` footer links (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), copy *"Join our mailing list to receive the latest news, updates an"*, and `#d6d1c6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `1`
 - **Step 02** (`y=0px`, `8%`): Active landmark `Hero` · sticky/fixed elements: `1`
@@ -201,13 +201,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-oceans-faith_moralcatch` (**The Moral Catch: Fisheries & Ocean Justice — Faiths for Oceans** — `https://www.oceans.faith/moralcatch`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `#000000` ink, `#e4351e` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f3ede1` canvas, `#000000` ink, `#e24a4a` accent).
 - **Identity & Domain Context**: Explore fisheries, ocean life and workers’ rights. Read The Moral Catch report, take the two-minute meal test, and use the faith institut...
-- **Primary Substrate**: `#f3ede1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e4351e`.
+- **Primary Substrate**: `#f3ede1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e24a4a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3ede1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e4351e` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f3ede1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e24a4a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Merriweather Sans` for display copy (`Stay Connected`) with `Lato`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.5,0,1,.5)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: var(--form-field-checkbox-space-between-icon-and-text)`, padding `17px`) with `cubic-bezier(.5,0,1,.5)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-oceans-faith_moralcatch` in your global stylesheet:
@@ -236,10 +236,10 @@ Declare and consume these exact custom properties extracted from `www-oceans-fai
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f3ede1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `d .sqs-site-style-form .form-it... { background-color: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#e4351e` — grounded in `ontent .buttons .confirmation-b... { background-color: #e4351e }`
+- **Elevated Surface / Card Substrate**: `#f6f6f6` — grounded in `.sqsp-tooltip { background-color: #f6f6f6 }`
+- **Interactive Accent / Highlight**: `#e24a4a` — grounded in `.rc-button-red { background: #e24a4a }`
 - **Secondary / Muted Copy**: `#0f4157` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#e7e7e7` — grounded in `rapper .InlineWidgetDropDown-No... { border-right: #e7e7e7 }`
+- **Structural Hairline Border**: `#d6d1c6` — grounded in `.sqs-block-opentable #OT_partyList { border: #d6d1c6 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -249,34 +249,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `17px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:1024px)`
-- **Corner Radii**: `3px`, `.4rem`, `0.4rem`, `var(--pill-border-radius)`
+- **Corner Radii**: `3px`, `0.4rem`, `10px`, `300px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Merriweather Sans`
 - **Body Font Stack**: `Lato`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 40px`, `line-height: 40px`, `font-weight: 700`); CSS variables `--heading-1-size: 4rem`, `--heading-1-size-value: 4`; rule `.title` (`font-size: 1rem`, `line-height: 1.4`, `font-weight: 500`)
-- **H2 Section Rule**: CSS variables `--heading-2-size: 2.8rem`, `--heading-2-size-value: 2.8`
+- **H2 Section Rule**: CSS variables `--heading-2-size: 2.8rem`, `--heading-2-size-value: 2.8`; rule `)h2` (`line-height: calc(var(--heading-fo...`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--body-font-font-family: "Lato"`, `--body-font-font-style: normal`, `--body-font-font-weight: 400`; rule `p` (`line-height: 1.68em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Poppins"`; rule `.caption` (`font-size: 12px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); CSS variables `--heading-font-letter-spacing: 0em`, `--body-font-letter-spacing: 0em`, `--meta-font-font-family: "Poppins"`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-oceans-faith_moralcatch` (`The Moral Catch: Fisheries & Ocean Justice — Faiths for Oceans`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.bright-inverse> — `www-oceans-faith_moralcatch`)**:
-   - DOM & Selectors: Landmark `<header class="bright-inverse header">` (`1440px`) hosting `The Moral Catch: Fisheries & Ocean J` navigation (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), DOM attributes (`data-sqsp-font-ids="6a3137d3494e3c6626e63..."`, `data-name="static-context"`, `data-animation-state="booted"`, `data-test="header"`), and stylesheet rule `dgetWrapper .TockInlineButton-con... { border-radius:3px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.bright-inverse> — `www-oceans-faith_moralcatch`)` (`www-oceans-faith_moralcatch`) adapts across `@media (prefers-reduced-motion)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:1024px)` with `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.33,1,0.68,1)` transitions and links `EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`.
+   - DOM & Selectors: Landmark `<header class="bright-inverse header">` (`1440px`) hosting `The Moral Catch: Fisheries & Ocean J` navigation (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), DOM attributes (`data-animation-state="booted"`, `data-test="header"`, `data-section-theme="bright-inverse"`, `data-controller="Header"`), and stylesheet rule `.sqs-block-form { border-color:var(--tweak-form-block-stroke-color) }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bright-inverse> — www-oceans-faith_moralcatch)** (`www-oceans-faith_moralcatch`) adapts across `@media (prefers-reduced-motion)`, `@media (prefers-reduced-motion:reduce)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:1024px)` with `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.33,1,0.68,1)` transitions and links `EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`.
 2. **Hero Stage & Focal Lead (<article.page-regions> — `Stay Connected`)**:
    - DOM & Selectors: Landmark `<article class="page-regions">` presenting display lead `Stay Connected` and copy excerpt *"Faiths for Oceans © 2026"* over `#f3ede1` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×872px` mobile) sets `#f3ede1` background with `#000000` headline `Stay Connected`.
 3. **Primary Showcase & Content Grid (<section.region> — `Faiths for Oceans © 2026`)**:
-   - DOM & Selectors: Landmark `<section class="region">` rendering section `Faiths for Oceans © 2026` with copy *"MULTI-FAITH DECLARATION"*, asset references (`popup-overlay-f39ec8cdc95ccd84-mi...`, `tc.min.js`, `popup-overlay-eb69d574e194d111-mi...`, `favicon.ico`), and grid rule `hover { opacity:.8 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.region> — `Faiths for Oceans © 2026`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`) on desktop and Single-column vertical stack at `390px` viewport width with `17px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="region">` rendering section `Faiths for Oceans © 2026` with copy *"MULTI-FAITH DECLARATION"*, asset references (`popup-overlay-f39ec8cdc95ccd84-mi...`, `moralcatch`, `moral-catch-static-og.jpg`, `images.squarespace-cdn.com`), and grid rule `.sqs-block-image .sqs-block-image... { display:block;width:100%;border:0;padding:0;background:0 0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.region> — Faiths for Oceans © 2026)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--form-field-checkbox-space-between-icon-and-text)`) on desktop and Single-column vertical stack at `390px` viewport width with `17px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.page-section> — `MULTI-FAITH DECLARATION`)**:
-   - DOM & Selectors: Landmark `<section class="page-section full-bleed-section">` framing `MULTI-FAITH DECLARATION` and `The illustrated story needs JavaScript. You can ` (*"The illustrated story needs JavaScript. You can download the repo"*) with `#ffffff` surface cards, `#e4351e` accents, and `.btn:hover { background-color:transparent!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.page-section> — `MULTI-FAITH DECLARATION`)` uses `3px`, `.4rem`, `0.4rem`, `var(--pill-border-radius)` radii, `#e4351e` highlights, and assets (popup-overlay-f39ec8cdc95ccd84-mi..., tc.min.js, popup-overlay-eb69d574e194d111-mi...).
+   - DOM & Selectors: Landmark `<section class="page-section full-bleed-section">` framing `MULTI-FAITH DECLARATION` and `The illustrated story needs JavaScript. You can ` (*"The illustrated story needs JavaScript. You can download the repo"*) with `#f6f6f6` surface cards, `#e24a4a` accents, and `.sqs-block-image .design-layout-f... { width:100%;height:100%;position:absolute;display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.page-section> — MULTI-FAITH DECLARATION)** uses `3px`, `0.4rem`, `10px`, `300px` radii, `#e24a4a` highlights, and assets (popup-overlay-f39ec8cdc95ccd84-mi..., moralcatch, moral-catch-static-og.jpg).
 5. **Colophon & Global Directory Footer (<footer.sections> — `https://www.oceans.faith/moralcatch`)**:
-   - DOM & Selectors: Landmark `<footer class="sections">` anchoring `The Moral Catch: Fisheries & Oce` footer links (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), copy *"Join our mailing list to receive the latest news, updates an"*, and `#e7e7e7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.sections> — `https://www.oceans.faith/moralcatch`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `17px` lateral canvas padding with `var(--form-field-checkbox-space-between-icon-and-text)` grid gap and attributes (data-sqsp-font-ids="6a3137d3494e3c6626e63...", data-name="static-context", data-animation-state="booted").
+   - DOM & Selectors: Landmark `<footer class="sections">` anchoring `The Moral Catch: Fisheries & Oce` footer links (`EVENTS · SIGN THE DECLARATION · SIGNATORIES · PUBLICATIONS · GLOSSARY`), copy *"Join our mailing list to receive the latest news, updates an"*, and `#d6d1c6` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.sections> — https://www.oceans.faith/moralcatch)** aligns to `1440px` (full-bleed `100%` viewport stage) with `17px` lateral canvas padding with `var(--form-field-checkbox-space-between-icon-and-text)` grid gap and attributes (data-animation-state="booted", data-test="header", data-section-theme="bright-inverse").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Faiths for Oceans © 2026"*
@@ -287,21 +287,23 @@ Scaffold `www-oceans-faith_moralcatch` (`The Moral Catch: Fisheries & Ocean Just
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.5,0,1,.5)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0.33,1,0.68,1)`
 - **Extracted Stylesheet Rules (`www-oceans-faith_moralcatch`)**:
-- `dgetWrapper .TockInlineButton-con... { border-radius:3px }`
-- `hover { opacity:.8 }`
-- `.btn:hover { background-color:transparent!important }`
-- `n-style-outline .user-items-list-... { background:0 0 }`
-- `e-outline .user-items-list-simple... { background-color:transparent }`
+- `.sqs-block-form { border-color:var(--tweak-form-block-stroke-color) }`
+- `.sqs-block-image .sqs-block-image... { display:block;width:100%;border:0;padding:0;background:0 0 }`
+- `.sqs-block-image .design-layout-f... { width:100%;height:100%;position:absolute;display:block }`
+- `.sqs-image-min-height { min-height:1px }`
+- `.sqs-dynamic-text { min-width:100%;line-height:1em }`
 - **Per-Selector Transition Rules**:
-- **Selector `aption-overlay-hover .image-capti...`**: `transition: opacity .1s ease-out` extracted from `www-oceans-faith_moralcatch` stylesheet.
-- **Selector `layout-caption-overlay-hover .ima...`**: `transition: margin-bottom .1s ease-out` extracted from `www-oceans-faith_moralcatch` stylesheet.
-- **Selector `apper.animation-disabled .sqs-ima...`**: `transition: none!important` extracted from `www-oceans-faith_moralcatch` stylesheet.
+- **Selector `.image-block-v2:not([class*=-animation-])`**: `transition: opacity 1s ease-out` extracted from `www-oceans-faith_moralcatch` stylesheet.
+- **Selector `.product-list .product-list-item`**: `transition: opacity 1s ease,transform 1s ease` extracted from `www-oceans-faith_moralcatch` stylesheet.
+- **Selector `.product-list .category-filter-link`**: `transition: opacity .3s ease` extracted from `www-oceans-faith_moralcatch` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.5,0,1,.5)`)**: Governs interactive state transitions across `<header.bright-inverse>` and `<section.region>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.page-regions>` and `<section.region>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/team` (about, direct), `/about` (about, direct), `/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-oceans-faith_moralcatch`)**: Orchestrate `<article.page-regions>` (`Stay Connected`, `40.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.5,0,1,.5)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-oceans-faith_moralcatch`)**: Implement `wheel` progression up to `900px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-oceans-faith_moralcatch`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
+- **Hover & State Micro-Physics (`www-oceans-faith_moralcatch`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.page-regions>` and `<section.region>` with `cubic-bezier(.5,0,1,.5)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-oceans-faith_moralcatch`)**: Scaffold internal routes `/team` (about, direct), `/about` (about, direct), `/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-oceans-faith_moralcatch`.

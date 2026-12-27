@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: velourproductions-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "velourproductions-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 7
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `#1a1a1a` ink, `#ff0000` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f4f0e5` canvas, `#1a1a1a` ink, `#fe2f00` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: velourproductions-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Velour Productions · Vancouver Video & Photography** (`https://velourproductions.com/`). Velour Productions is a Vancouver production studio creating cinematic video, photography, social content and creative direction for brands.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `#1a1a1a` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f4f0e5` canvas, `#1a1a1a` ink, `#fe2f00` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#fe2f00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Velour Display` for display copy (`WE GIVE YOU A POINT OF VIEW`) with `Velour Mono` and `Velour Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: 46.8px`, padding `34.56px`) with `cubic-bezier(.76,0,.24,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: 46.8px`, padding `34.56px`) with `cubic-bezier(.76,0,.24,1)` easing.
 
 ---
 
@@ -61,11 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4f0e5` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#1a1a1a` | live computed `h2` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#e4e0d6` | `.about-profile__portrait { background: #e4e0d6 }` |
-| **Interactive Accent / Highlight** | `#ff0000` | `.brand-opening__work-link:focus... { color: red }` (`#ff0000`) |
+| **Elevated Surface / Card Substrate** | `#e9e5db` | calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#fe2f00` | live computed `footer` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#202020` | `var(--color-ink-soft)` in `:root` |
-| **Structural Hairline Border** | `#7c7b76` | `.section-kicker { border-bottom: #7c7b76 }` |
-| **Variable Token (`--color-red`)** | `#fe2f00` | `var(--color-red)` in `:root` |
+| **Structural Hairline Border** | `#d8d2c4` | `.client-wall__client { border-top: #d8d2c4 }` |
 | **Variable Token (`--color-blue`)** | `#3a70e6` | `var(--color-blue)` in `:root` |
 | **Variable Token (`--color-taupe`)** | `#a59b87` | `var(--color-taupe)` in `:root` |
 
@@ -113,10 +112,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.site-header`**: `transition: opacity .6s var(--ease-settle), transform .22s var(--ease-settle)` extracted from `velourproductions-com` stylesheet.
-- **Selector `.site-header__mark-layer--ring-pr...`**: `transition: opacity .16s var(--ease-response)` extracted from `velourproductions-com` stylesheet.
-- **Selector `data-opening-bypassed=true])>.sit...`**: `transition: none` extracted from `velourproductions-com` stylesheet.
+- **Selector `.brand-opening__work-link`**: `transition: color .18s` extracted from `velourproductions-com` stylesheet.
+- **Selector `.hero-media-surface__blur`**: `transition: opacity .66s var(--ease-settle)` extracted from `velourproductions-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.76,0,.24,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.work>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.brand-opening>` and `<section.work>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `5154px`, deepest scrollY reached `4254px` across `7` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -135,7 +134,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.brand-opening> (w=1425px)                     | │
 │ | H1: WE GIVE YOU A POINT OF VIEW                                    | │
-│ | Substrate: #f4f0e5 | Ink: #1a1a1a | Accent: #ff0000                | │
+│ | Substrate: #f4f0e5 | Ink: #1a1a1a | Accent: #fe2f00                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.work>) max-w: 120rem                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -170,15 +169,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `velourproductions-com`)**:
-   - Landmark `<header class="site-header">` (`1425x78px`) hosting `Velour Productions · Vancouver Video` navigation (`Work · About · Instagram · LinkedIn`), DOM attributes (`data-velour-hero-opening-seen="true"`, `data-home-theme="paper"`, `data-velour-hero-phase="ready"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="site-header">` (`1425x78px`) hosting `Velour Productions · Vancouver Video` navigation (`Work · About · Instagram · LinkedIn`), DOM attributes (`data-velour-hero-opening-seen="true"`, `data-home-theme="paper"`, `data-velour-hero-phase="ready"`, `data-route-transition="idle"`), and stylesheet rule `smooth-wrapper { overflow-x:clip }`.
 2. **Hero Stage & Focal Lead (<section.brand-opening> — `WE GIVE YOU A POINT OF VIEW`)**:
    - Landmark `<section class="brand-opening">` presenting display lead `WE GIVE YOU A POINT OF VIEW` and copy excerpt *"You’re building a brand with something to say. We translate that "* over `#f4f0e5` canvas and `#1a1a1a` ink.
 3. **Primary Showcase & Content Grid (<section.work> — `We give you a point of view`)**:
-   - Landmark `<section class="work filmstrip">` rendering section `We give you a point of view` with copy *"A selection of films, photographs, campaigns, and brand worlds."*, asset references (`loading-bracket-left.svg`, `loading-dots.svg`, `loading-bracket-right.svg`, `0035rp4bt3s1g.css`), and grid rule `smooth-content { min-height:100% }`.
+   - Landmark `<section class="work filmstrip">` rendering section `We give you a point of view` with copy *"A selection of films, photographs, campaigns, and brand worlds."*, asset references (`loading-bracket-left.svg`, `loading-dots.svg`, `loading-bracket-right.svg`, `0035rp4bt3s1g.css`), and grid rule `.project-transition-surface { z-index:9999;pointer-events:none;visibility:hidden;transform-origin:0 0;... }`.
 4. **Interactive Detail & Feature Matrix (<section.services> — `Selected Work`)**:
-   - Landmark `<section class="services">` framing `Selected Work` and `Good company. Great stories.` (*"View project 01 Rugby Bricks Photography + Videography 2026"*) with `#e4e0d6` surface cards, `#ff0000` accents, and `smooth-wrapper { overflow-x:clip }`.
+   - Landmark `<section class="services">` framing `Selected Work` and `Good company. Great stories.` (*"View project 01 Rugby Bricks Photography + Videography 2026"*) with `#e9e5db` surface cards, `#fe2f00` accents, and `.site-header__mark { width:clamp(2rem,3.1vw,2.75rem);display:block }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://velourproductions.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `Velour Productions · Vancouver V` footer links (`Work · About · Instagram · LinkedIn`), copy *"Photography + Videography"*, and `#7c7b76` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `Velour Productions · Vancouver V` footer links (`Work · About · Instagram · LinkedIn`), copy *"Photography + Videography"*, and `#d8d2c4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `WE GIVE YOU A POINT OF VIEW` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `20%`): Active landmark `SELECTED WORK` · sticky/fixed elements: `2`
@@ -203,13 +202,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `velourproductions-com` (**Velour Productions · Vancouver Video & Photography** — `https://velourproductions.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4f0e5` canvas, `#1a1a1a` ink, `#ff0000` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#f4f0e5` canvas, `#1a1a1a` ink, `#fe2f00` accent).
 - **Identity & Domain Context**: Velour Productions is a Vancouver production studio creating cinematic video, photography, social content and creative direction for brands.
-- **Primary Substrate**: `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1a1a1a`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1a1a1a`, **Accent / Highlight**: `#fe2f00`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f0e5` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1a1a1a` primary typography and `#fe2f00` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Velour Display` for display copy (`WE GIVE YOU A POINT OF VIEW`) with `Velour Mono` and `Velour Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: 46.8px`, padding `34.56px`) with `cubic-bezier(.76,0,.24,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: 46.8px`, padding `34.56px`) with `cubic-bezier(.76,0,.24,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `velourproductions-com` in your global stylesheet:
@@ -238,11 +237,10 @@ Declare and consume these exact custom properties extracted from `velourproducti
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f0e5` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#1a1a1a` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#e4e0d6` — grounded in `.about-profile__portrait { background: #e4e0d6 }`
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.brand-opening__work-link:focus... { color: red }` (`#ff0000`)
+- **Elevated Surface / Card Substrate**: `#e9e5db` — grounded in calibrated elevated surface tint over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#fe2f00` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#202020` — grounded in `var(--color-ink-soft)` in `:root`
-- **Structural Hairline Border**: `#7c7b76` — grounded in `.section-kicker { border-bottom: #7c7b76 }`
-- **Variable Token (`--color-red`)**: `#fe2f00` — grounded in `var(--color-red)` in `:root`
+- **Structural Hairline Border**: `#d8d2c4` — grounded in `.client-wall__client { border-top: #d8d2c4 }`
 - **Variable Token (`--color-blue`)**: `#3a70e6` — grounded in `var(--color-blue)` in `:root`
 - **Variable Token (`--color-taupe`)**: `#a59b87` — grounded in `var(--color-taupe)` in `:root`
 
@@ -268,20 +266,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `velourproductions-com` (`Velour Productions · Vancouver Video & Photography`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `velourproductions-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1425x78px`) hosting `Velour Productions · Vancouver Video` navigation (`Work · About · Instagram · LinkedIn`), DOM attributes (`data-velour-hero-opening-seen="true"`, `data-home-theme="paper"`, `data-velour-hero-phase="ready"`, `data-precedence="next"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `velourproductions-com`)` (`velourproductions-com`) adapts across `@media (max-width:800px)`, `@media (max-width:520px)`, `@media (max-width:760px),(hover:none)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.23,1,.32,1)` transitions and links `Work · About · Instagram · LinkedIn`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1425x78px`) hosting `Velour Productions · Vancouver Video` navigation (`Work · About · Instagram · LinkedIn`), DOM attributes (`data-velour-hero-opening-seen="true"`, `data-home-theme="paper"`, `data-velour-hero-phase="ready"`, `data-route-transition="idle"`), and stylesheet rule `smooth-wrapper { overflow-x:clip }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — velourproductions-com)** (`velourproductions-com`) adapts across `@media (max-width:800px)`, `@media (max-width:520px)`, `@media (max-width:760px),(hover:none)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.23,1,.32,1)` transitions and links `Work · About · Instagram · LinkedIn`.
 2. **Hero Stage & Focal Lead (<section.brand-opening> — `WE GIVE YOU A POINT OF VIEW`)**:
    - DOM & Selectors: Landmark `<section class="brand-opening">` presenting display lead `WE GIVE YOU A POINT OF VIEW` and copy excerpt *"You’re building a brand with something to say. We translate that "* over `#f4f0e5` canvas and `#1a1a1a` ink.
    - Responsive Contract: Hero stage (`1280×5796px` desktop / `390×2616px` mobile) sets `#f4f0e5` background with `#1a1a1a` headline `WE GIVE YOU A POINT OF VIEW`.
 3. **Primary Showcase & Content Grid (<section.work> — `We give you a point of view`)**:
-   - DOM & Selectors: Landmark `<section class="work filmstrip">` rendering section `We give you a point of view` with copy *"A selection of films, photographs, campaigns, and brand worlds."*, asset references (`loading-bracket-left.svg`, `loading-dots.svg`, `loading-bracket-right.svg`, `0035rp4bt3s1g.css`), and grid rule `smooth-content { min-height:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.work> — `We give you a point of view`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: 46.8px`) on desktop and Single-column vertical stack at `390px` viewport width with `34.56px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="work filmstrip">` rendering section `We give you a point of view` with copy *"A selection of films, photographs, campaigns, and brand worlds."*, asset references (`loading-bracket-left.svg`, `loading-dots.svg`, `loading-bracket-right.svg`, `0035rp4bt3s1g.css`), and grid rule `.project-transition-surface { z-index:9999;pointer-events:none;visibility:hidden;transform-origin:0 0;... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.work> — We give you a point of view)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: 46.8px`) on desktop and Single-column vertical stack at `390px` viewport width with `34.56px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.services> — `Selected Work`)**:
-   - DOM & Selectors: Landmark `<section class="services">` framing `Selected Work` and `Good company. Great stories.` (*"View project 01 Rugby Bricks Photography + Videography 2026"*) with `#e4e0d6` surface cards, `#ff0000` accents, and `smooth-wrapper { overflow-x:clip }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.services> — `Selected Work`)` uses `999px`, `50%` radii, `#ff0000` highlights, and assets (loading-bracket-left.svg, loading-dots.svg, loading-bracket-right.svg).
+   - DOM & Selectors: Landmark `<section class="services">` framing `Selected Work` and `Good company. Great stories.` (*"View project 01 Rugby Bricks Photography + Videography 2026"*) with `#e9e5db` surface cards, `#fe2f00` accents, and `.site-header__mark { width:clamp(2rem,3.1vw,2.75rem);display:block }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.services> — Selected Work)** uses `999px`, `50%` radii, `#fe2f00` highlights, and assets (loading-bracket-left.svg, loading-dots.svg, loading-bracket-right.svg).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://velourproductions.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Velour Productions · Vancouver V` footer links (`Work · About · Instagram · LinkedIn`), copy *"Photography + Videography"*, and `#7c7b76` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://velourproductions.com/`)` aligns to `120rem` (non-`@media` desktop container stylesheet rule) with `34.56px` lateral canvas padding with `46.8px` grid gap and attributes (data-velour-hero-opening-seen="true", data-home-theme="paper", data-velour-hero-phase="ready").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Velour Productions · Vancouver V` footer links (`Work · About · Instagram · LinkedIn`), copy *"Photography + Videography"*, and `#d8d2c4` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://velourproductions.com/)** aligns to `120rem` (non-`@media` desktop container stylesheet rule) with `34.56px` lateral canvas padding with `46.8px` grid gap and attributes (data-velour-hero-opening-seen="true", data-home-theme="paper", data-velour-hero-phase="ready").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"You’re building a brand with something to say. We translate that story into cinema..."*
@@ -292,21 +290,23 @@ Scaffold `velourproductions-com` (`Velour Productions · Vancouver Video & Photo
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.76,0,.24,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.23,1,.32,1)`
 - **Extracted Stylesheet Rules (`velourproductions-com`)**:
-- `after { box-sizing:border-box }`
-- `smooth-content { min-height:100% }`
 - `smooth-wrapper { overflow-x:clip }`
-- `.project-transition-backdrop { background:var(--color-paper) }`
 - `.project-transition-surface { z-index:9999;pointer-events:none;visibility:hidden;transform-origin:0 0;... }`
+- `.site-header__mark { width:clamp(2rem,3.1vw,2.75rem);display:block }`
+- `.site-header__mark-layer { background:var(--site-header-mark-color);position:absolute;inset:0 }`
+- `.site-header__mark-layer--ring { filter:blur() }`
 - **Per-Selector Transition Rules**:
 - **Selector `.site-header`**: `transition: opacity .6s var(--ease-settle), transform .22s var(--ease-settle)` extracted from `velourproductions-com` stylesheet.
-- **Selector `.site-header__mark-layer--ring-pr...`**: `transition: opacity .16s var(--ease-response)` extracted from `velourproductions-com` stylesheet.
-- **Selector `data-opening-bypassed=true])>.sit...`**: `transition: none` extracted from `velourproductions-com` stylesheet.
+- **Selector `.brand-opening__work-link`**: `transition: color .18s` extracted from `velourproductions-com` stylesheet.
+- **Selector `.hero-media-surface__blur`**: `transition: opacity .66s var(--ease-settle)` extracted from `velourproductions-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.76,0,.24,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.work>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.brand-opening>` and `<section.work>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `5154px` across 7 distinct viewport chapters.
-- **Vertical Chapter Sequence**: WE GIVE YOU A POINT OF VIEW (0%) -> SELECTED WORK (20%) -> #services (40%) -> #services (60%) -> GOOD COMPANY. GREAT STORIES. (80%) -> Footer (100%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/our-work/smartsweets` (detail, SPA), `/about-us` (about, direct), `/our-work/rugby-bricks` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`velourproductions-com`)**: Orchestrate `<section.brand-opening>` (`WE GIVE YOU A POINT OF VIEW`, `252.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.76,0,.24,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`velourproductions-com`)**: Implement `native` progression up to `5154px` across `7` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`velourproductions-com`)**: WE GIVE YOU A POINT OF VIEW (0%) -> SELECTED WORK (20%) -> #services (40%) -> #services (60%) -> GOOD COMPANY. GREAT STORIES. (80%) -> Footer (100%) -> Footer (100%).
+- **Hover & State Micro-Physics (`velourproductions-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.brand-opening>` and `<section.work>` with `cubic-bezier(.76,0,.24,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`velourproductions-com`)**: Scaffold internal routes `/our-work/smartsweets` (detail, SPA), `/about-us` (about, direct), `/our-work/rugby-bricks` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `velourproductions-com`.

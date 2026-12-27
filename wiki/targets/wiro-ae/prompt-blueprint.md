@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: wiro-ae"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "wiro-ae"
 status: analyzed
 capture: live
@@ -30,11 +30,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Wiro · Operating System for All Agencies** (`https://wiro.ae/`). Projects, clients, invoices, social, ads, influencers and PR in one place. The operating system for marketing agencies and in-house marke...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#efacd4`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f0e4` primary typography and `#efacd4` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `__bricolage_29b70e` for display copy (`Organize Your Chaos`) with `__dmSans_224c19` and `SFMono-Regular`.
+  - **Grounded Typographic Hierarchy**: Pairs `Bricolage` for display copy (`Organize Your Chaos`) with `dmSans` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 4px`, padding `48px`) with `cubic-bezier(.34,1.56,.64,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6778px` / doc `8894px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1536px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `48px` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `10px`, `var(--lp-radius-lg)`, `24%`, `50%`.
+- **Border Radius Scale**: `10px`, `28px`, `24%`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`).
@@ -74,8 +74,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--font-heading` | `var(--font-bricolage),"Bricolage Grotesque",sans-serif` | Typography Ink Token |
-| `--font-ui` | `var(--font-dmsans),"DM Sans",Arial,Helvetica,sans-serif` | Typography / Scale Token |
+| `--font-heading` | `var(--font-bricolage), "Bricolage Grotesque", sans-serif` | Typography Ink Token |
+| `--font-ui` | `var(--font-dmsans), "DM Sans", Arial, Helvetica, sans-serif` | Typography / Scale Token |
 | `--solar-stroke-width` | `2.5` | Layout / Spatial Grid Token |
 | `--wiro-ink` | `#10100f` | Typography Ink Token |
 | `--wiro-muted` | `rgba(16,16,15,.52)` | Color / Atmospheric Token |
@@ -96,15 +96,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 4. Typographic Scale & Editorial Hierarchy
 
 ### Font Family Stacks
-- **Display Typography**: `__bricolage_29b70e`.
-- **Primary Body Stack**: `__dmSans_224c19`.
+- **Display Typography**: `Bricolage`.
+- **Primary Body Stack**: `dmSans`.
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 62px`, `line-height: 62px`, `font-weight: 700`); rule `h1` (`font-size: clamp(27px,4.4vw,62px)`, `line-height: 1`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 158.4px`, `line-height: 148.896px`, `font-weight: 700`); rule `h2` (`font-size: clamp(82px,11vw,220px)`, `line-height: .94`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(16px,1.2vw,19px)`, `line-height: 1.5`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -116,8 +116,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ### Per-Element Transition & Choreography Rules
 - **Selector `.lp-morph-btn`**: `transition: transform .2s ease` extracted from `wiro-ae` stylesheet.
 - **Selector `.lp-btn-square`**: `transition: opacity .2s ease,transform .22s ease,border-radius .22s ease` extracted from `wiro-ae` stylesheet.
-- **Selector `.lp-morph-btn .lp-flower`**: `transition: opacity .18s ease,transform .26s cubic-bezier(.34,1.56,.64,1)` extracted from `wiro-ae` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.mkt-header>` and `<section.lp-hero>`.
+- **Selector `.wiro-side-divider:before`**: `transition: opacity .2s ease,height .36s var(--spring)` extracted from `wiro-ae` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<nav.mkt-nav>` and `<section.lp-section>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8894px`, deepest scrollY reached `6778px` across `8` desktop keyframes).
@@ -135,18 +135,18 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Wiro · Operating System for All Agencies   │
 │ ====================================================================== │
-│ [ <header.mkt-header> (1440x68px)     | Platform · Influencer · Arti ] │
+│ [ <nav.mkt-nav> (1440x68px)           | Platform · Influencer · Arti ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.wi> (w=1440px)                                | │
+│ | HERO STAGE: <section.lp-hero> (w=1440px)                           | │
 │ | H1: Organize Your Chaos                                            | │
 │ | Substrate: #000000 | Ink: #f6f0e4 | Accent: #efacd4                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.lp-hero>) max-w: 1536px                    | │
+│ | SHOWCASE GRID (<section.lp-section>) max-w: 1536px                 | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | One system for every page yo |  | Projects                     | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.lp-section>) — Clients                     | │
+│ | DETAIL MODULE (<article.lp-page-card>) — Clients                   | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.lp-footer>  ) | https://wiro.ae/                     │
 └────────────────────────────────────────────────────────────────────────┘
@@ -157,32 +157,32 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 4px)        │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.mkt-header>     ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<nav.mkt-nav>           ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.wi>) — 390px Vertical Lead                    | │
+│ | HERO STAGE (<section.lp-hero>) — 390px Vertical Lead               | │
 │ | H1: Organize Your Chaos                                            | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.lp-hero>) — 1-Col Stack                   | │
+│ | SHOWCASE STACK (<section.lp-section>) — 1-Col Stack                | │
 │ | [ Item 1: One system for every page your agency runs.            ] | │
 │ | [ Item 2: Projects                                               ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.lp-section>) — 1-Col (Clients)              | │
+│ | DETAIL STACK (<article.lp-page-card>) — 1-Col (Clients)            | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.lp-footer>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.mkt-header> — `wiro-ae`)**:
-   - Landmark `<header class="mkt-header">` (`1440x68px`) hosting `Wiro · Operating System for All Agen` navigation (`Platform · Influencer · Articles · For creators · Free tools`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `html { scroll-behavior:smooth }`.
-2. **Hero Stage & Focal Lead (<section.wi> — `Organize Your Chaos`)**:
-   - Landmark `<section class="wi">` presenting display lead `Organize Your Chaos` and copy excerpt *"The operating system for modern agencies."* over `#000000` canvas and `#f6f0e4` ink.
-3. **Primary Showcase & Content Grid (<section.lp-hero> — `One system for every page your age`)**:
-   - Landmark `<section class="lp-hero">` rendering section `One system for every page your agency runs.` with copy *"Fifteen modules, one shared record of the work. Nothing lives in "*, asset references (`intro-arrow.webp`, `intro-window-2.webp`, `logo-icon.svg`, `landscape-bg.webp`), and grid rule `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`.
-4. **Interactive Detail & Feature Matrix (<section.lp-section> — `Projects`)**:
-   - Landmark `<section class="lp-section lp-pages">` framing `Projects` and `Clients` (*"Progress 7 of 9 8 of 9"*) with `#10100f` surface cards, `#efacd4` accents, and `.lp-page strong { font-family:var(--lp-heading);font-weight:700;letter-spacing:0 }`.
+1. **Brand Header & Navigation Bar (<nav.mkt-nav> — `wiro-ae`)**:
+   - Landmark `<nav class="mkt-nav">` (`1440x68px`) hosting `Wiro · Operating System for All Agen` navigation (`Platform · Influencer · Articles · For creators · Free tools`), DOM attributes (`data-lj-hero="true"`), and stylesheet rule `html { scroll-behavior:smooth }`.
+2. **Hero Stage & Focal Lead (<section.lp-hero> — `Organize Your Chaos`)**:
+   - Landmark `<section class="lp-hero">` presenting display lead `Organize Your Chaos` and copy excerpt *"The operating system for modern agencies."* over `#000000` canvas and `#f6f0e4` ink.
+3. **Primary Showcase & Content Grid (<section.lp-section> — `One system for every page your age`)**:
+   - Landmark `<section class="lp-section lp-pages">` rendering section `One system for every page your agency runs.` with copy *"Fifteen modules, one shared record of the work. Nothing lives in "*, asset references (`intro-arrow.webp`, `intro-window-2.webp`, `logo-icon.svg`, `landscape-bg.webp`), and grid rule `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`.
+4. **Interactive Detail & Feature Matrix (<article.lp-page-card> — `Projects`)**:
+   - Landmark `<article class="lp-page-card has-painting">` framing `Projects` and `Clients` (*"Briefs, timelines, owners and approvals moving through one shared"*) with `#10100f` surface cards, `#efacd4` accents, and `.lp-stars { position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none }`.
 5. **Colophon & Global Directory Footer (<footer.lp-footer> — `https://wiro.ae/`)**:
-   - Landmark `<footer class="lp-footer lp-footer-scatter">` anchoring `Wiro · Operating System for All ` footer links (`Platform · Influencer · Articles · For creators · Free tools`), copy *"Briefs, timelines, owners and approvals moving through one s"*, and `#222220` structural dividers.
+   - Landmark `<footer class="lp-footer lp-footer-scatter">` anchoring `Wiro · Operating System for All ` footer links (`Platform · Influencer · Articles · For creators · Free tools`), copy *"Retainer · Dubai · since 2024"*, and `#222220` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `13%`): Active landmark `Section @ 13%` · sticky/fixed elements: `2`
@@ -213,7 +213,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f6f0e4`, **Accent / Highlight**: `#efacd4`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f0e4` primary typography and `#efacd4` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `__bricolage_29b70e` for display copy (`Organize Your Chaos`) with `__dmSans_224c19` and `SFMono-Regular`.
+  - **Grounded Typographic Hierarchy**: Pairs `Bricolage` for display copy (`Organize Your Chaos`) with `dmSans` and `SFMono-Regular`.
   - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 4px`, padding `48px`) with `cubic-bezier(.34,1.56,.64,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
@@ -221,8 +221,8 @@ Declare and consume these exact custom properties extracted from `wiro-ae` in yo
 
 :root {
   /* Wiro · Operating System for All Agencies (wiro-ae) — Live-Grounded CSS Variables */
-  --font-heading: var(--font-bricolage),"Bricolage Grotesque",sans-serif; /* Typography Ink Token (wiro-ae) */
-  --font-ui: var(--font-dmsans),"DM Sans",Arial,Helvetica,sans-serif; /* Typography / Scale Token (wiro-ae) */
+  --font-heading: var(--font-bricolage), "Bricolage Grotesque", sans-serif; /* Typography Ink Token (wiro-ae) */
+  --font-ui: var(--font-dmsans), "DM Sans", Arial, Helvetica, sans-serif; /* Typography / Scale Token (wiro-ae) */
   --solar-stroke-width: 2.5; /* Layout / Spatial Grid Token (wiro-ae) */
   --wiro-ink: #10100f; /* Typography Ink Token (wiro-ae) */
   --wiro-muted: rgba(16,16,15,.52); /* Color / Atmospheric Token (wiro-ae) */
@@ -261,60 +261,61 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `48px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:1100px)`, `@media (min-width:761px) and (max-width:1100px)`
-- **Corner Radii**: `10px`, `var(--lp-radius-lg)`, `24%`, `50%`
+- **Corner Radii**: `10px`, `28px`, `24%`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
-- **Display Font Stack**: `__bricolage_29b70e`
-- **Body Font Stack**: `__dmSans_224c19`
+- **Display Font Stack**: `Bricolage`
+- **Body Font Stack**: `dmSans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 62px`, `line-height: 62px`, `font-weight: 700`); rule `h1` (`font-size: clamp(27px,4.4vw,62px)`, `line-height: 1`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 158.4px`, `line-height: 148.896px`, `font-weight: 700`); rule `h2` (`font-size: clamp(82px,11vw,220px)`, `line-height: .94`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(16px,1.2vw,19px)`, `line-height: 1.5`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `wiro-ae` (`Wiro · Operating System for All Agencies`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.mkt-header> — `wiro-ae`)**:
-   - DOM & Selectors: Landmark `<header class="mkt-header">` (`1440x68px`) hosting `Wiro · Operating System for All Agen` navigation (`Platform · Influencer · Articles · For creators · Free tools`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `html { scroll-behavior:smooth }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.mkt-header> — `wiro-ae`)` (`wiro-ae`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:1100px)`, `@media (min-width:761px) and (max-width:1100px)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Platform · Influencer · Articles · For creators · Free tools`.
-2. **Hero Stage & Focal Lead (<section.wi> — `Organize Your Chaos`)**:
-   - DOM & Selectors: Landmark `<section class="wi">` presenting display lead `Organize Your Chaos` and copy excerpt *"The operating system for modern agencies."* over `#000000` canvas and `#f6f0e4` ink.
+1. **Brand Header & Navigation Bar (<nav.mkt-nav> — `wiro-ae`)**:
+   - DOM & Selectors: Landmark `<nav class="mkt-nav">` (`1440x68px`) hosting `Wiro · Operating System for All Agen` navigation (`Platform · Influencer · Articles · For creators · Free tools`), DOM attributes (`data-lj-hero="true"`), and stylesheet rule `html { scroll-behavior:smooth }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.mkt-nav> — wiro-ae)** (`wiro-ae`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (max-width:900px)`, `@media (max-width:1100px)`, `@media (min-width:761px) and (max-width:1100px)` with `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Platform · Influencer · Articles · For creators · Free tools`.
+2. **Hero Stage & Focal Lead (<section.lp-hero> — `Organize Your Chaos`)**:
+   - DOM & Selectors: Landmark `<section class="lp-hero">` presenting display lead `Organize Your Chaos` and copy excerpt *"The operating system for modern agencies."* over `#000000` canvas and `#f6f0e4` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#f6f0e4` headline `Organize Your Chaos`.
-3. **Primary Showcase & Content Grid (<section.lp-hero> — `One system for every page your age`)**:
-   - DOM & Selectors: Landmark `<section class="lp-hero">` rendering section `One system for every page your agency runs.` with copy *"Fifteen modules, one shared record of the work. Nothing lives in "*, asset references (`intro-arrow.webp`, `intro-window-2.webp`, `logo-icon.svg`, `landscape-bg.webp`), and grid rule `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.lp-hero> — `One system for every page your age`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.lp-section> — `Projects`)**:
-   - DOM & Selectors: Landmark `<section class="lp-section lp-pages">` framing `Projects` and `Clients` (*"Progress 7 of 9 8 of 9"*) with `#10100f` surface cards, `#efacd4` accents, and `.lp-page strong { font-family:var(--lp-heading);font-weight:700;letter-spacing:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.lp-section> — `Projects`)` uses `10px`, `var(--lp-radius-lg)`, `24%`, `50%` radii, `#efacd4` highlights, and assets (intro-arrow.webp, intro-window-2.webp, logo-icon.svg).
+3. **Primary Showcase & Content Grid (<section.lp-section> — `One system for every page your age`)**:
+   - DOM & Selectors: Landmark `<section class="lp-section lp-pages">` rendering section `One system for every page your agency runs.` with copy *"Fifteen modules, one shared record of the work. Nothing lives in "*, asset references (`intro-arrow.webp`, `intro-window-2.webp`, `logo-icon.svg`, `landscape-bg.webp`), and grid rule `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.lp-section> — One system for every page your age)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.lp-page-card> — `Projects`)**:
+   - DOM & Selectors: Landmark `<article class="lp-page-card has-painting">` framing `Projects` and `Clients` (*"Briefs, timelines, owners and approvals moving through one shared"*) with `#10100f` surface cards, `#efacd4` accents, and `.lp-stars { position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.lp-page-card> — Projects)** uses `10px`, `28px`, `24%`, `50%` radii, `#efacd4` highlights, and assets (intro-arrow.webp, intro-window-2.webp, logo-icon.svg).
 5. **Colophon & Global Directory Footer (<footer.lp-footer> — `https://wiro.ae/`)**:
-   - DOM & Selectors: Landmark `<footer class="lp-footer lp-footer-scatter">` anchoring `Wiro · Operating System for All ` footer links (`Platform · Influencer · Articles · For creators · Free tools`), copy *"Briefs, timelines, owners and approvals moving through one s"*, and `#222220` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.lp-footer> — `https://wiro.ae/`)` aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `48px` lateral canvas padding with `4px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="lp-footer lp-footer-scatter">` anchoring `Wiro · Operating System for All ` footer links (`Platform · Influencer · Articles · For creators · Free tools`), copy *"Retainer · Dubai · since 2024"*, and `#222220` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.lp-footer> — https://wiro.ae/)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `48px` lateral canvas padding with `4px` grid gap and attributes (data-lj-hero="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The operating system for modern agencies."*
 - Copy Excerpt 2: *"Fifteen modules, one shared record of the work. Nothing lives in its own silo."*
-- Copy Excerpt 3: *"Progress 7 of 9 8 of 9"*
-- Copy Excerpt 4: *"Briefs, timelines, owners and approvals moving through one shared board."*
+- Copy Excerpt 3: *"Briefs, timelines, owners and approvals moving through one shared board."*
+- Copy Excerpt 4: *"Retainer · Dubai · since 2024"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`wiro-ae`)**:
 - `html { scroll-behavior:smooth }`
 - `.lp-page { position:relative;min-height:100vh;color:var(--lp-ink);font-family:var(-... }`
-- `.lp-page strong { font-family:var(--lp-heading);font-weight:700;letter-spacing:0 }`
 - `.lp-stars { position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none }`
-- `.lp-stars-canvas { display:block;width:100%;height:100% }`
+- `.lp-butterfly { position:absolute;z-index:2;pointer-events:none }`
+- `.lp-butterfly.b2 { top:22%;right:8%;width:clamp(30px,3.2vw,46px);transform:rotate(10deg) sc... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.lp-morph-btn`**: `transition: transform .2s ease` extracted from `wiro-ae` stylesheet.
 - **Selector `.lp-btn-square`**: `transition: opacity .2s ease,transform .22s ease,border-radius .22s ease` extracted from `wiro-ae` stylesheet.
-- **Selector `.lp-morph-btn .lp-flower`**: `transition: opacity .18s ease,transform .26s cubic-bezier(.34,1.56,.64,1)` extracted from `wiro-ae` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<header.mkt-header>` and `<section.lp-hero>`.
+- **Selector `.wiro-side-divider:before`**: `transition: opacity .2s ease,height .36s var(--spring)` extracted from `wiro-ae` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.34,1.56,.64,1)`)**: Governs interactive state transitions across `<nav.mkt-nav>` and `<section.lp-section>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8894px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 13% (13%) -> Section @ 24% (24%) -> Organize Your Chaos (32%) -> One system for every page y... (53%) -> One system for every page y... (64%) -> Projects (74%) -> #waitlist (85%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.16s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/articles` (listing, direct), `/features/projects` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`wiro-ae`)**: Orchestrate `<section.lp-hero>` (`Organize Your Chaos`, `62.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.34,1.56,.64,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`wiro-ae`)**: Implement `native` progression up to `8894px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`wiro-ae`)**: Hero (0%) -> Section @ 13% (13%) -> Section @ 24% (24%) -> Organize Your Chaos (32%) -> One system for every page y... (53%) -> One system for every page y... (64%) -> Projects (74%) -> #waitlist (85%).
+- **Hover Micro-Interaction (`wiro-ae` · `primary_cta`)**: Animate `transform` with `0.16s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`wiro-ae`)**: Scaffold internal routes `/articles` (listing, direct), `/features/projects` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `wiro-ae`.

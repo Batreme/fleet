@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: twodo-design"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "twodo-design"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#f1ece3` ink, `#b8842a` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#ffffff` ink, `#b8842a` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: twodo-design
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Two-Do** (`https://twodo.design`). Two-Do case study: a voice-first, shared to-do app for couples, where an AI agent does the legwork and nothing happens until you both agree.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#f1ece3` ink, `#b8842a` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#ffffff` ink, `#b8842a` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f1ece3` primary typography and `#b8842a` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#b8842a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Fraunces` for display copy (`The to-do list built for two.`) with `Manrope` and `IBM Plex Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `48px`) with `cubic-bezier(.2,.7,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `48px`) with `cubic-bezier(.2,.7,.2,1)` easing.
 
 ---
 
@@ -60,15 +60,16 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#1b1815` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#f1ece3` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0b0a09` | `.island { background: #0b0a09 }` |
 | **Interactive Accent / Highlight** | `#b8842a` | `var(--glow)` in `:root` |
-| **Secondary / Muted Copy** | `#6e685a` | `var(--ink-faint)` in `:root` |
-| **Structural Hairline Border** | `#1c1915` | `var(--border)` in `:root` (`rgba(33, 29, 24, 0.12)`) |
+| **Secondary / Muted Copy** | `#b3aa9a` | live computed `nav` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#494644` | `.demo-close { border: #494644 }` |
 | **Variable Token (`--bg`)** | `#f6f2e9` | `var(--bg)` in `:root` |
 | **Variable Token (`--bg-deep`)** | `#efe9dc` | `var(--bg-deep)` in `:root` |
 | **Variable Token (`--ink`)** | `#211d18` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-soft`)** | `#57524a` | `var(--ink-soft)` in `:root` |
+| **Variable Token (`--ink-faint`)** | `#6e685a` | `var(--ink-faint)` in `:root` |
 | **Variable Token (`--sage`)** | `#5c6e4e` | `var(--sage)` in `:root` |
 | **Variable Token (`--peach`)** | `#c97a4a` | `var(--peach)` in `:root` |
 | **Variable Token (`--sage-text`)** | `#4e6042` | `var(--sage-text)` in `:root` |
@@ -123,7 +124,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 - **Selector `.bar`**: `transition: background 0.3s, border-color 0.3s` extracted from `twodo-design` stylesheet.
 - **Selector `.bar-link`**: `transition: background 0.2s` extracted from `twodo-design` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.2,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.idea>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.idea>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `10990px`, deepest scrollY reached `6100px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -144,14 +145,14 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: The to-do list built for two.                                  | │
-│ | Substrate: #1b1815 | Ink: #f1ece3 | Accent: #b8842a                | │
+│ | Substrate: #1b1815 | Ink: #ffffff | Accent: #b8842a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.idea>) max-w: 1440px                       | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | The to- do list built for tw |  | A product concept · 2026     | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.grain>) — Two-Do is a shared ho            | │
+│ | DETAIL MODULE (<section.wordmark>) — Two-Do is a shared ho         | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.credits>    ) | https://twodo.design                 │
 └────────────────────────────────────────────────────────────────────────┘
@@ -171,7 +172,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 │ | [ Item 1: The to- do list built for two.                         ] | │
 │ | [ Item 2: A product concept · 2026                               ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.grain>) — 1-Col (Two-Do is a shared)        | │
+│ | DETAIL STACK (<section.wordmark>) — 1-Col (Two-Do is a shared)     | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.credits>    ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -181,13 +182,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 1. **Brand Header & Navigation Bar (<header.bar> — `twodo-design`)**:
    - Landmark `<header class="bar">` (`1440x79px`) hosting `Two-Do` navigation (`The idea · Moments · System`), DOM attributes (`data-theme="dark"`, `data-action="capture"`, `data-arg="checkup"`, `data-title="Say it out loud"`), and stylesheet rule `html { scroll-behavior: smooth; overflow-x: clip; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The to-do list built for two.`)**:
-   - Landmark `<section class="hero">` presenting display lead `The to-do list built for two.` and copy excerpt *"A PRODUCT CONCEPT · 2026"* over `#1b1815` canvas and `#f1ece3` ink.
+   - Landmark `<section class="hero">` presenting display lead `The to-do list built for two.` and copy excerpt *"A PRODUCT CONCEPT · 2026"* over `#1b1815` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.idea> — `The to- do list built for two.`)**:
-   - Landmark `<section class="idea">` rendering section `The to- do list built for two.` with copy *"A product concept · 2026"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `h3 { font-family: "Fraunces", Georgia, serif; font-weight: 380; letter-spacin... }`.
-4. **Interactive Detail & Feature Matrix (<section.grain> — `A product concept · 2026`)**:
-   - Landmark `<section class="grain">` framing `A product concept · 2026` and `Two-Do is a shared home for a couple's projects.` (*"Two-Do is a shared home for a couple's projects. Say what needs d"*) with `#0b0a09` surface cards, `#b8842a` accents, and `button { font-family: inherit; }`.
+   - Landmark `<section class="idea">` rendering section `The to- do list built for two.` with copy *"A product concept · 2026"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `demo.mp4`), and grid rule `button { font-family: inherit; }`.
+4. **Interactive Detail & Feature Matrix (<section.wordmark> — `A product concept · 2026`)**:
+   - Landmark `<section class="wordmark">` framing `A product concept · 2026` and `Two-Do is a shared home for a couple's projects.` (*"Two-Do is a shared home for a couple's projects. Say what needs d"*) with `#0b0a09` surface cards, `#b8842a` accents, and `.skip:focus { top: 16px; }`.
 5. **Colophon & Global Directory Footer (<footer.credits> — `https://twodo.design`)**:
-   - Landmark `<footer class="credits">` anchoring `Two-Do` footer links (`The idea · Moments · System`), copy *"The phone on the right is live — tap anything"*, and `#1c1915` structural dividers.
+   - Landmark `<footer class="credits">` anchoring `Two-Do` footer links (`The idea · Moments · System`), copy *"The phone on the right is live — tap anything"*, and `#494644` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The to-do list built for two.` · sticky/fixed elements: `4`
 - **Step 02** (`y=1600px`, `16%`): Active landmark `Motion means busy. Stillness means it's your call.` · sticky/fixed elements: `4`
@@ -211,13 +212,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `twodo-design` (**Two-Do** — `https://twodo.design`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#f1ece3` ink, `#b8842a` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#1b1815` canvas, `#ffffff` ink, `#b8842a` accent).
 - **Identity & Domain Context**: Two-Do case study: a voice-first, shared to-do app for couples, where an AI agent does the legwork and nothing happens until you both agree.
-- **Primary Substrate**: `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f1ece3`, **Accent / Highlight**: `#b8842a`.
+- **Primary Substrate**: `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#b8842a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f1ece3` primary typography and `#b8842a` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#1b1815` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#b8842a` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Fraunces` for display copy (`The to-do list built for two.`) with `Manrope` and `IBM Plex Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `48px`) with `cubic-bezier(.2,.7,.2,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `48px`) with `cubic-bezier(.2,.7,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `twodo-design` in your global stylesheet:
@@ -245,15 +246,16 @@ Declare and consume these exact custom properties extracted from `twodo-design` 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#1b1815` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#f1ece3` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#ffffff` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#0b0a09` — grounded in `.island { background: #0b0a09 }`
 - **Interactive Accent / Highlight**: `#b8842a` — grounded in `var(--glow)` in `:root`
-- **Secondary / Muted Copy**: `#6e685a` — grounded in `var(--ink-faint)` in `:root`
-- **Structural Hairline Border**: `#1c1915` — grounded in `var(--border)` in `:root` (`rgba(33, 29, 24, 0.12)`)
+- **Secondary / Muted Copy**: `#b3aa9a` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#494644` — grounded in `.demo-close { border: #494644 }`
 - **Variable Token (`--bg`)**: `#f6f2e9` — grounded in `var(--bg)` in `:root`
 - **Variable Token (`--bg-deep`)**: `#efe9dc` — grounded in `var(--bg-deep)` in `:root`
 - **Variable Token (`--ink`)**: `#211d18` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--ink-soft`)**: `#57524a` — grounded in `var(--ink-soft)` in `:root`
+- **Variable Token (`--ink-faint`)**: `#6e685a` — grounded in `var(--ink-faint)` in `:root`
 - **Variable Token (`--sage`)**: `#5c6e4e` — grounded in `var(--sage)` in `:root`
 - **Variable Token (`--peach`)**: `#c97a4a` — grounded in `var(--peach)` in `:root`
 - **Variable Token (`--sage-text`)**: `#4e6042` — grounded in `var(--sage-text)` in `:root`
@@ -284,19 +286,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `twodo-design` (`Two-Do`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.bar> — `twodo-design`)**:
    - DOM & Selectors: Landmark `<header class="bar">` (`1440x79px`) hosting `Two-Do` navigation (`The idea · Moments · System`), DOM attributes (`data-theme="dark"`, `data-action="capture"`, `data-arg="checkup"`, `data-title="Say it out loud"`), and stylesheet rule `html { scroll-behavior: smooth; overflow-x: clip; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.bar> — `twodo-design`)` (`twodo-design`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 359px)`, `@media (max-width: 900px)`, `@media (min-width: 721px)` with `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.3,.7,.3,1.4)`, `cubic-bezier(.3,.6,.3,1)` transitions and links `The idea · Moments · System`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.bar> — twodo-design)** (`twodo-design`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 359px)`, `@media (max-width: 900px)`, `@media (min-width: 721px)` with `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.3,.7,.3,1.4)`, `cubic-bezier(.3,.6,.3,1)` transitions and links `The idea · Moments · System`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The to-do list built for two.`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `The to-do list built for two.` and copy excerpt *"A PRODUCT CONCEPT · 2026"* over `#1b1815` canvas and `#f1ece3` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#1b1815` background with `#f1ece3` headline `The to-do list built for two.`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `The to-do list built for two.` and copy excerpt *"A PRODUCT CONCEPT · 2026"* over `#1b1815` canvas and `#ffffff` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#1b1815` background with `#ffffff` headline `The to-do list built for two.`.
 3. **Primary Showcase & Content Grid (<section.idea> — `The to- do list built for two.`)**:
-   - DOM & Selectors: Landmark `<section class="idea">` rendering section `The to- do list built for two.` with copy *"A product concept · 2026"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `h3 { font-family: "Fraunces", Georgia, serif; font-weight: 380; letter-spacin... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.idea> — `The to- do list built for two.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.grain> — `A product concept · 2026`)**:
-   - DOM & Selectors: Landmark `<section class="grain">` framing `A product concept · 2026` and `Two-Do is a shared home for a couple's projects.` (*"Two-Do is a shared home for a couple's projects. Say what needs d"*) with `#0b0a09` surface cards, `#b8842a` accents, and `button { font-family: inherit; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.grain> — `A product concept · 2026`)` uses `50%`, `10px`, `6px`, `999px` radii, `#b8842a` highlights, and assets (favicon.svg, apple-touch-icon.png, fonts.googleapis.com).
+   - DOM & Selectors: Landmark `<section class="idea">` rendering section `The to- do list built for two.` with copy *"A product concept · 2026"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `demo.mp4`), and grid rule `button { font-family: inherit; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.idea> — The to- do list built for two.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.wordmark> — `A product concept · 2026`)**:
+   - DOM & Selectors: Landmark `<section class="wordmark">` framing `A product concept · 2026` and `Two-Do is a shared home for a couple's projects.` (*"Two-Do is a shared home for a couple's projects. Say what needs d"*) with `#0b0a09` surface cards, `#b8842a` accents, and `.skip:focus { top: 16px; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.wordmark> — A product concept · 2026)** uses `50%`, `10px`, `6px`, `999px` radii, `#b8842a` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.credits> — `https://twodo.design`)**:
-   - DOM & Selectors: Landmark `<footer class="credits">` anchoring `Two-Do` footer links (`The idea · Moments · System`), copy *"The phone on the right is live — tap anything"*, and `#1c1915` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.credits> — `https://twodo.design`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `48px` lateral canvas padding with `22px` grid gap and attributes (data-theme="dark", data-action="capture", data-arg="checkup").
+   - DOM & Selectors: Landmark `<footer class="credits">` anchoring `Two-Do` footer links (`The idea · Moments · System`), copy *"The phone on the right is live — tap anything"*, and `#494644` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.credits> — https://twodo.design)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `48px` lateral canvas padding with `22px` grid gap and attributes (data-theme="dark", data-action="capture", data-arg="checkup").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A PRODUCT CONCEPT · 2026"*
@@ -308,20 +310,22 @@ Scaffold `twodo-design` (`Two-Do`) with these exact structural regions, extracte
 - **Primary Easing Functions**: `cubic-bezier(.2,.7,.2,1)`, `cubic-bezier(.3,.7,.3,1.4)`, `cubic-bezier(.3,.6,.3,1)`
 - **Extracted Stylesheet Rules (`twodo-design`)**:
 - `html { scroll-behavior: smooth; overflow-x: clip; }`
-- `h3 { font-family: "Fraunces", Georgia, serif; font-weight: 380; letter-spacin... }`
 - `button { font-family: inherit; }`
 - `.skip:focus { top: 16px; }`
-- `focus-visible { outline: 2px solid var(--glow); outline-offset: 3px; border-radius: 6px; }`
+- `.ambient { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: h... }`
+- `.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }`
 - **Per-Selector Transition Rules**:
 - **Selector `body`**: `transition: background 0.35s ease, color 0.35s ease` extracted from `twodo-design` stylesheet.
 - **Selector `.bar`**: `transition: background 0.3s, border-color 0.3s` extracted from `twodo-design` stylesheet.
 - **Selector `.bar-link`**: `transition: background 0.2s` extracted from `twodo-design` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.7,.2,1)`)**: Governs interactive state transitions across `<header.bar>` and `<section.idea>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.idea>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `10990px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: The to-do list built for two. (0%) -> Motion means busy. Stillnes... (16%) -> Say it out loud. (23%) -> Busy, or your call. (31%) -> Nothing's booked until you... (38%) -> One of you marks it done. (46%) -> Projects, not piles. (53%) -> Same list, from the other s... (60%).
-- **Multi-Page Routes**: Scaffold internal routes `/app` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`twodo-design`)**: Orchestrate `<section.hero>` (`The to-do list built for two.`, `105.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.7,.2,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`twodo-design`)**: Implement `wheel` progression up to `10990px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`twodo-design`)**: The to-do list built for two. (0%) -> Motion means busy. Stillnes... (16%) -> Say it out loud. (23%) -> Busy, or your call. (31%) -> Nothing's booked until you... (38%) -> One of you marks it done. (46%) -> Projects, not piles. (53%) -> Same list, from the other s... (60%).
+- **Hover & State Micro-Physics (`twodo-design`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.idea>` with `cubic-bezier(.2,.7,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`twodo-design`)**: Scaffold internal routes `/app` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `twodo-design`.

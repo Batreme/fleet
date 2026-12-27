@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tengilemalamala-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tengilemalamala-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#373f1d` ink, `#5c6e21` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#000000` ink, `#373f1d` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: tengilemalamala-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Luxury Safari Experiences in Greater Kruger & Sabi Sand · Tengile MalaMa...** (`https://tengilemalamala.com/`). Discover luxury safari experiences in Greater Kruger and Sabi Sand. Wildlife, luxury accommodation and unforgettable Big Five encounters....
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#373f1d` ink, `#5c6e21` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#000000` ink, `#373f1d` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#373f1d` primary typography and `#5c6e21` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#373f1d` accents.
   - **Grounded Typographic Hierarchy**: Pairs `PP Fragment` for display copy (`UNMATCHED ABUNDANCE`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `12px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `12px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ---
 
@@ -60,11 +60,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5eee9` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#373f1d` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fbf8f6` | live computed `a` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#5c6e21` | `css-module__3-RGkq__cookie a:fo... { color: #5c6e21 }` |
-| **Secondary / Muted Copy** | `#a5a593` | `odule-scss-module__mj8AIq__subm... { color: #a5a593 }` |
-| **Structural Hairline Border** | `#e3e1d4` | `Banner-module-scss-module__3-RG... { border-top: #e3e1d4 }` |
+| **Interactive Accent / Highlight** | `#373f1d` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#373f1d` | live computed `nav` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#5c6e21` | `.Chapters-module-scss-module__e... { border-color: #5c6e21 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -74,17 +74,17 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 | `--offset` | `150dvw` | Dimension / Scale Token |
 | `--size` | `1440` | Layout / Spatial Grid Token |
 | `--duration` | `120s` | Motion / Easing Token |
-| `--plyr-color-main` | `#fbf8f6` | Brand / Palette Token |
-| `--plyr-video-control-color` | `#fbf8f6` | Brand / Palette Token |
-| `--plyr-font-size-small` | `14px` | Typography / Scale Token |
-| `--plyr-range-track-height` | `2px` | Layout / Spatial Grid Token |
-| `--plyr-range-thumb-height` | `0px` | Layout / Spatial Grid Token |
-| `--plyr-video-progress-buffered-background` | `#fbf8f61a` | Canvas / Surface Token |
 | `--tengilemalamala--bg` | `#f5eee9` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
-| `--tengilemalamala--ink` | `#373f1d` | Primary Typography Ink (computed-derived) |
+| `--tengilemalamala--ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--tengilemalamala--surface` | `#fbf8f6` | Surface Substrate (computed-derived) |
-| `--tengilemalamala--accent` | `#5c6e21` | Interactive Accent (computed-derived) |
-| `--tengilemalamala--muted` | `#a5a593` | Secondary Ink (computed-derived) |
+| `--tengilemalamala--accent` | `#373f1d` | Interactive Accent (computed-derived) |
+| `--tengilemalamala--muted` | `#373f1d` | Secondary Ink (computed-derived) |
+| `--tengilemalamala--border` | `#5c6e21` | Structural Border (computed-derived) |
+| `--tengilemalamala--container` | `1440px` | Container Bound (computed-derived) |
+| `--tengilemalamala--gap` | `4px` | Grid Gutter (computed-derived) |
+| `--tengilemalamala--pad` | `12px` | Lateral Padding (computed-derived) |
+| `--tengilemalamala--ease` | `cubic-bezier(.19,1,.22,1)` | Primary Easing Function |
+| `--tengilemalamala--radius` | `2px` | Corner Radius (computed-derived) |
 
 ---
 
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.25,.46,.45,.94)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `Banner-module-scss-module__3-RGkq...`**: `transition: color .3s` extracted from `tengilemalamala-com` stylesheet.
-- **Selector `-module-scss-module__3-RGkq__sett...`**: `transition: background-color .3s` extracted from `tengilemalamala-com` stylesheet.
-- **Selector `e-scss-module__3-RGkq__settingsTo...`**: `transition: all .3s` extracted from `tengilemalamala-com` stylesheet.
+- **Selector `.Pill-module-scss-module__ivIG4a__pill`**: `transition: all .3s` extracted from `tengilemalamala-com` stylesheet.
+- **Selector `.Pill-module-scss-module__ivIG4a__pill svg`**: `transition: fill .3s` extracted from `tengilemalamala-com` stylesheet.
+- **Selector `.Chapters-module-scss-module__exQ1Va__button`**: `transition: all .3s` extracted from `tengilemalamala-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.site-header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11566px`, deepest scrollY reached `10666px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`.
@@ -136,14 +136,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.no-loader> (w=1440px)                         | │
 │ | H1: UNMATCHED ABUNDANCE                                            | │
-│ | Substrate: #f5eee9 | Ink: #373f1d | Accent: #5c6e21                | │
+│ | Substrate: #f5eee9 | Ink: #000000 | Accent: #373f1d                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.site-header>) max-w: 1440px                | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | U N M A T C H E D A B U N D  |  | A Thriving Wilderness        | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.no-lenis>) — Accommodation                 | │
+│ | DETAIL MODULE (<section.parallax-target>) — Accommodation          | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.action-card-) | https://tengilemalamala.com/         │
 └────────────────────────────────────────────────────────────────────────┘
@@ -163,7 +163,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 │ | [ Item 1: U N M A T C H E D A B U N D A N C E                    ] | │
 │ | [ Item 2: A Thriving Wilderness                                  ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.no-lenis>) — 1-Col (Accommodation)          | │
+│ | DETAIL STACK (<section.parallax-target) — 1-Col (Accommodation)    | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.action-card-) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -171,15 +171,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `tengilemalamala-com`)**:
-   - Landmark `<header class="site-header">` (`1440x34px`) hosting `Luxury Safari Experiences in Greater` navigation (`About · Accommodation · Experiences · Conservation · Partner Hub`), DOM attributes (`data-next-head`, `data-nscript="beforeInteractive"`, `data-n-g`, `data-n-css`), and stylesheet rule `nner-module-scss-module__3-RGkq__... { width:auto;right:1.6rem }`.
+   - Landmark `<header class="site-header">` (`1440x34px`) hosting `Luxury Safari Experiences in Greater` navigation (`About · Accommodation · Experiences · Conservation · Partner Hub`), DOM attributes (`data-next-head`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `.Pill-module-scss-module__ivIG4a_... { fill:currentColor;transition:fill .3s }`.
 2. **Hero Stage & Focal Lead (<section.no-loader> — `UNMATCHED ABUNDANCE`)**:
-   - Landmark `<section class="no-loader">` presenting display lead `UNMATCHED ABUNDANCE` and copy excerpt *"A rare opportunity to experience and protect an iconic African wi"* over `#f5eee9` canvas and `#373f1d` ink.
+   - Landmark `<section class="no-loader">` presenting display lead `UNMATCHED ABUNDANCE` and copy excerpt *"A rare opportunity to experience and protect an iconic African wi"* over `#f5eee9` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.site-header> — `U N M A T C H E D A B U N D A N C `)**:
-   - Landmark `<section class="site-header">` rendering section `U N M A T C H E D A B U N D A N C E` with copy *"U N M A T C H E D A B U N D A N C E"*, asset references (`icon-32.png`, `icon-16.png`, `inter-regular.woff2`, `inter-medium.woff2`), and grid rule `er-module-scss-module__3-RGkq__co... { text-decoration:underline;transition:color .3s }`.
-4. **Interactive Detail & Feature Matrix (<section.no-lenis> — `A Thriving Wilderness`)**:
-   - Landmark `<section class="no-lenis">` framing `A Thriving Wilderness` and `Accommodation` (*"Explore Collection"*) with `#fbf8f6` surface cards, `#5c6e21` accents, and `module__3-RGkq__cookie a:focus-vi... { color:5c6e21 }`.
-5. **Colophon & Global Directory Footer (<footer.action-card-click-label> — `https://tengilemalamala.com/`)**:
-   - Landmark `<footer class="action-card-click-label">` anchoring `Luxury Safari Experiences in Gre` footer links (`About · Accommodation · Experiences · Conservation · Partner Hub`), copy *"Along one of the most wildlife-rich stretches of the Sand Ri"*, and `#e3e1d4` structural dividers.
+   - Landmark `<section class="site-header">` rendering section `U N M A T C H E D A B U N D A N C E` with copy *"U N M A T C H E D A B U N D A N C E"*, asset references (`icon-32.png`, `icon-16.png`, `inter-regular.woff2`, `inter-medium.woff2`), and grid rule `.Hero-module-scss-module__4oXE-q_... { position:relative }`.
+4. **Interactive Detail & Feature Matrix (<section.parallax-target> — `A Thriving Wilderness`)**:
+   - Landmark `<section class="parallax-target">` framing `A Thriving Wilderness` and `Accommodation` (*"Explore Collection"*) with `#fbf8f6` surface cards, `#373f1d` accents, and `.Chapters-module-scss-module__exQ... { width:max-content }`.
+5. **Colophon & Global Directory Footer (<footer.action-card-title> — `https://tengilemalamala.com/`)**:
+   - Landmark `<footer class="action-card-title">` anchoring `Luxury Safari Experiences in Gre` footer links (`About · Accommodation · Experiences · Conservation · Partner Hub`), copy *"Along one of the most wildlife-rich stretches of the Sand Ri"*, and `#5c6e21` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `UNMATCHED ABUNDANCE` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `8%`): Active landmark `A THRIVING WILDERNESS` · sticky/fixed elements: `2`
@@ -205,13 +205,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `tengilemalamala-com` (**Luxury Safari Experiences in Greater Kruger & Sabi Sand · Tengile MalaMa...** — `https://tengilemalamala.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#373f1d` ink, `#5c6e21` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f5eee9` canvas, `#000000` ink, `#373f1d` accent).
 - **Identity & Domain Context**: Discover luxury safari experiences in Greater Kruger and Sabi Sand. Wildlife, luxury accommodation and unforgettable Big Five encounters....
-- **Primary Substrate**: `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#373f1d`, **Accent / Highlight**: `#5c6e21`.
+- **Primary Substrate**: `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#373f1d`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#373f1d` primary typography and `#5c6e21` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5eee9` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#373f1d` accents.
   - **Grounded Typographic Hierarchy**: Pairs `PP Fragment` for display copy (`UNMATCHED ABUNDANCE`) with `Inter`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `12px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 4px`, padding `12px`) with `cubic-bezier(.19,1,.22,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `tengilemalamala-com` in your global stylesheet:
@@ -223,27 +223,27 @@ Declare and consume these exact custom properties extracted from `tengilemalamal
   --offset: 150dvw; /* Dimension / Scale Token (tengilemalamala-com) */
   --size: 1440; /* Layout / Spatial Grid Token (tengilemalamala-com) */
   --duration: 120s; /* Motion / Easing Token (tengilemalamala-com) */
-  --plyr-color-main: #fbf8f6; /* Brand / Palette Token (tengilemalamala-com) */
-  --plyr-video-control-color: #fbf8f6; /* Brand / Palette Token (tengilemalamala-com) */
-  --plyr-font-size-small: 14px; /* Typography / Scale Token (tengilemalamala-com) */
-  --plyr-range-track-height: 2px; /* Layout / Spatial Grid Token (tengilemalamala-com) */
-  --plyr-range-thumb-height: 0px; /* Layout / Spatial Grid Token (tengilemalamala-com) */
-  --plyr-video-progress-buffered-background: #fbf8f61a; /* Canvas / Surface Token (tengilemalamala-com) */
   --tengilemalamala--bg: #f5eee9; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (tengilemalamala-com) */
-  --tengilemalamala--ink: #373f1d; /* Primary Typography Ink (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--ink: #000000; /* Primary Typography Ink (computed-derived) (tengilemalamala-com) */
   --tengilemalamala--surface: #fbf8f6; /* Surface Substrate (computed-derived) (tengilemalamala-com) */
-  --tengilemalamala--accent: #5c6e21; /* Interactive Accent (computed-derived) (tengilemalamala-com) */
-  --tengilemalamala--muted: #a5a593; /* Secondary Ink (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--accent: #373f1d; /* Interactive Accent (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--muted: #373f1d; /* Secondary Ink (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--border: #5c6e21; /* Structural Border (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--container: 1440px; /* Container Bound (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--gap: 4px; /* Grid Gutter (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--pad: 12px; /* Lateral Padding (computed-derived) (tengilemalamala-com) */
+  --tengilemalamala--ease: cubic-bezier(.19,1,.22,1); /* Primary Easing Function (tengilemalamala-com) */
+  --tengilemalamala--radius: 2px; /* Corner Radius (computed-derived) (tengilemalamala-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5eee9` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#373f1d` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fbf8f6` — grounded in live computed `a` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#5c6e21` — grounded in `css-module__3-RGkq__cookie a:fo... { color: #5c6e21 }`
-- **Secondary / Muted Copy**: `#a5a593` — grounded in `odule-scss-module__mj8AIq__subm... { color: #a5a593 }`
-- **Structural Hairline Border**: `#e3e1d4` — grounded in `Banner-module-scss-module__3-RG... { border-top: #e3e1d4 }`
+- **Interactive Accent / Highlight**: `#373f1d` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#373f1d` — grounded in live computed `nav` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#5c6e21` — grounded in `.Chapters-module-scss-module__e... { border-color: #5c6e21 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -267,20 +267,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tengilemalamala-com` (`Luxury Safari Experiences in Greater Kruger & Sabi Sand · Tengile MalaMa...`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `tengilemalamala-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x34px`) hosting `Luxury Safari Experiences in Greater` navigation (`About · Accommodation · Experiences · Conservation · Partner Hub`), DOM attributes (`data-next-head`, `data-nscript="beforeInteractive"`, `data-n-g`, `data-n-css`), and stylesheet rule `nner-module-scss-module__3-RGkq__... { width:auto;right:1.6rem }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `tengilemalamala-com`)` (`tengilemalamala-com`) adapts across `@media only screen and (max-width:1023px)`, `@media only screen and (min-width:1920px)`, `@media only screen and (min-width:1024px)`, `@media only screen and (max-width:390px)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.25,.46,.45,.94)` transitions and links `About · Accommodation · Experiences · Conservation · Partner Hub`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x34px`) hosting `Luxury Safari Experiences in Greater` navigation (`About · Accommodation · Experiences · Conservation · Partner Hub`), DOM attributes (`data-next-head`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `.Pill-module-scss-module__ivIG4a_... { fill:currentColor;transition:fill .3s }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — tengilemalamala-com)** (`tengilemalamala-com`) adapts across `@media only screen and (max-width:1023px)`, `@media only screen and (min-width:1920px)`, `@media only screen and (min-width:1024px)`, `@media only screen and (max-width:390px)` with `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.25,.46,.45,.94)` transitions and links `About · Accommodation · Experiences · Conservation · Partner Hub`.
 2. **Hero Stage & Focal Lead (<section.no-loader> — `UNMATCHED ABUNDANCE`)**:
-   - DOM & Selectors: Landmark `<section class="no-loader">` presenting display lead `UNMATCHED ABUNDANCE` and copy excerpt *"A rare opportunity to experience and protect an iconic African wi"* over `#f5eee9` canvas and `#373f1d` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5eee9` background with `#373f1d` headline `UNMATCHED ABUNDANCE`.
+   - DOM & Selectors: Landmark `<section class="no-loader">` presenting display lead `UNMATCHED ABUNDANCE` and copy excerpt *"A rare opportunity to experience and protect an iconic African wi"* over `#f5eee9` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f5eee9` background with `#000000` headline `UNMATCHED ABUNDANCE`.
 3. **Primary Showcase & Content Grid (<section.site-header> — `U N M A T C H E D A B U N D A N C `)**:
-   - DOM & Selectors: Landmark `<section class="site-header">` rendering section `U N M A T C H E D A B U N D A N C E` with copy *"U N M A T C H E D A B U N D A N C E"*, asset references (`icon-32.png`, `icon-16.png`, `inter-regular.woff2`, `inter-medium.woff2`), and grid rule `er-module-scss-module__3-RGkq__co... { text-decoration:underline;transition:color .3s }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.site-header> — `U N M A T C H E D A B U N D A N C `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.no-lenis> — `A Thriving Wilderness`)**:
-   - DOM & Selectors: Landmark `<section class="no-lenis">` framing `A Thriving Wilderness` and `Accommodation` (*"Explore Collection"*) with `#fbf8f6` surface cards, `#5c6e21` accents, and `module__3-RGkq__cookie a:focus-vi... { color:5c6e21 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.no-lenis> — `A Thriving Wilderness`)` uses `2px`, `4px`, `14px`, `50%` radii, `#5c6e21` highlights, and assets (icon-32.png, icon-16.png, inter-regular.woff2).
-5. **Colophon & Global Directory Footer (<footer.action-card-click-label> — `https://tengilemalamala.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="action-card-click-label">` anchoring `Luxury Safari Experiences in Gre` footer links (`About · Accommodation · Experiences · Conservation · Partner Hub`), copy *"Along one of the most wildlife-rich stretches of the Sand Ri"*, and `#e3e1d4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.action-card-click-label> — `https://tengilemalamala.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `4px` grid gap and attributes (data-next-head, data-nscript="beforeInteractive", data-n-g).
+   - DOM & Selectors: Landmark `<section class="site-header">` rendering section `U N M A T C H E D A B U N D A N C E` with copy *"U N M A T C H E D A B U N D A N C E"*, asset references (`icon-32.png`, `icon-16.png`, `inter-regular.woff2`, `inter-medium.woff2`), and grid rule `.Hero-module-scss-module__4oXE-q_... { position:relative }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.site-header> — U N M A T C H E D A B U N D A N C )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.parallax-target> — `A Thriving Wilderness`)**:
+   - DOM & Selectors: Landmark `<section class="parallax-target">` framing `A Thriving Wilderness` and `Accommodation` (*"Explore Collection"*) with `#fbf8f6` surface cards, `#373f1d` accents, and `.Chapters-module-scss-module__exQ... { width:max-content }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.parallax-target> — A Thriving Wilderness)** uses `2px`, `4px`, `14px`, `50%` radii, `#373f1d` highlights, and assets (icon-32.png, icon-16.png, inter-regular.woff2).
+5. **Colophon & Global Directory Footer (<footer.action-card-title> — `https://tengilemalamala.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="action-card-title">` anchoring `Luxury Safari Experiences in Gre` footer links (`About · Accommodation · Experiences · Conservation · Partner Hub`), copy *"Along one of the most wildlife-rich stretches of the Sand Ri"*, and `#5c6e21` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.action-card-title> — https://tengilemalamala.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `12px` lateral canvas padding with `4px` grid gap and attributes (data-next-head, data-nimg="1", data-nimg="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A rare opportunity to experience and protect an iconic African wilderness of extra..."*
@@ -291,22 +291,24 @@ Scaffold `tengilemalamala-com` (`Luxury Safari Experiences in Greater Kruger & S
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.25,.46,.45,.94)`
 - **Extracted Stylesheet Rules (`tengilemalamala-com`)**:
-- `nner-module-scss-module__3-RGkq__... { width:auto;right:1.6rem }`
-- `er-module-scss-module__3-RGkq__co... { text-decoration:underline;transition:color .3s }`
-- `module__3-RGkq__cookie a:focus-vi... { color:5c6e21 }`
-- `ner-module-scss-module__3-RGkq__a... { padding:12px }`
-- `ner-module-scss-module__3-RGkq__c... { padding-bottom:0 }`
+- `.Pill-module-scss-module__ivIG4a_... { fill:currentColor;transition:fill .3s }`
+- `.Hero-module-scss-module__4oXE-q_... { position:relative }`
+- `.Chapters-module-scss-module__exQ... { width:max-content }`
+- `.Table-module-scss-module__VQdivG... { letter-spacing:-.01em;font:500 12px/1 Inter,Helvetica Neue,Helvetica,Ari... }`
+- `.Layout-module-scss-module__q5tE3... { grid-template-rows:auto;grid-template-columns:repeat(4,1fr);column-gap:1... }`
 - **Per-Selector Transition Rules**:
-- **Selector `Banner-module-scss-module__3-RGkq...`**: `transition: color .3s` extracted from `tengilemalamala-com` stylesheet.
-- **Selector `-module-scss-module__3-RGkq__sett...`**: `transition: background-color .3s` extracted from `tengilemalamala-com` stylesheet.
-- **Selector `e-scss-module__3-RGkq__settingsTo...`**: `transition: all .3s` extracted from `tengilemalamala-com` stylesheet.
+- **Selector `.Pill-module-scss-module__ivIG4a__pill`**: `transition: all .3s` extracted from `tengilemalamala-com` stylesheet.
+- **Selector `.Pill-module-scss-module__ivIG4a__pill svg`**: `transition: fill .3s` extracted from `tengilemalamala-com` stylesheet.
+- **Selector `.Chapters-module-scss-module__exQ1Va__button`**: `transition: all .3s` extracted from `tengilemalamala-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.19,1,.22,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.site-header>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11566px` across 8 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: UNMATCHED ABUNDANCE (0%) -> A THRIVING WILDERNESS (8%) -> ACCOMMODATION (24%) -> Khensani River Lodge (40%) -> Khensani River Lodge (64%) -> COMMUNITY (80%) -> PLAN A TRIP (96%) -> Khensani River Lodge (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/accommodation/tengile-river-lodge` (detail, direct), `/about` (about, direct), `/accommodation/rattrays-lodge` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`tengilemalamala-com`)**: Orchestrate `<section.no-loader>` (`UNMATCHED ABUNDANCE`, `120.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.19,1,.22,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`tengilemalamala-com`)**: Implement `native` progression up to `11566px` across `8` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tengilemalamala-com`)**: UNMATCHED ABUNDANCE (0%) -> A THRIVING WILDERNESS (8%) -> ACCOMMODATION (24%) -> Khensani River Lodge (40%) -> Khensani River Lodge (64%) -> COMMUNITY (80%) -> PLAN A TRIP (96%) -> Khensani River Lodge (100%).
+- **Navigation Drawer / Menu State (`tengilemalamala-com`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`tengilemalamala-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.no-loader>` and `<section.site-header>` with `cubic-bezier(.19,1,.22,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`tengilemalamala-com`)**: Scaffold internal routes `/accommodation/tengile-river-lodge` (detail, direct), `/about` (about, direct), `/accommodation/rattrays-lodge` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tengilemalamala-com`.

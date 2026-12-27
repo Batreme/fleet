@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: monument-tv"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://monument.tv/"
 final_url: "https://monument.tv/"
 status: analyzed

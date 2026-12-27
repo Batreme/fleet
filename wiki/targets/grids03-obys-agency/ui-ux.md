@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: grids03-obys-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -37,8 +37,8 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#d9d9d9` | `.grid-entry__picture { background: #d9d9d9 }` |
-| **Interactive Accent / Highlight** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#b2b2b2` | `.about__line--quiet i { color: #b2b2b2 }` |
+| **Interactive Accent / Highlight** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#747474` | contrast-calibrated muted step derived from `.about__line--quiet i { color: #b2b2b2 }` |
 | **Structural Hairline Border** | `#e1e1e1` | `var(--color-rule)` in `:root` |
 | **Variable Token (`--color-ground`)** | `#dedfd9` | `var(--color-ground)` in `:root` |
 
@@ -72,8 +72,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.intro> — `G R I D S S 0 3`)**:
    - Landmark `<section class="intro">` presenting display lead `G R I D S S 0 3` and copy excerpt *"Design Education Series®Obys"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.grid-block> — `G r i d s S 0 3`)**:
-   - Landmark `<section class="grid-block">` rendering section `G r i d s S 0 3` with copy *"Design Education Series® Obys"*, asset references (`favicon.svg`, `favicon-32.png`, `favicon-180.png`, `ObysSans-Regular.woff2`), and grid rule `.stage { width:100%;height:100%;z-index:var(--layer-gl);pointer-events:none;posit... }`.
+   - Landmark `<section class="grid-block">` rendering section `G r i d s S 0 3` with copy *"Design Education Series® Obys"*, asset references (`ObysSans-Regular.woff2`, `index-DESn0ymm.css`, `trailer.mp4`), and grid rule `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`.
 4. **Interactive Detail & Feature Matrix (<section.story> — `4 - C o l u m n`)**:
-   - Landmark `<section class="story">` framing `4 - C o l u m n` and `G r i d` (*"Grids — DES Season 03. 17 lectures."*) with `#d9d9d9` surface cards, `#000000` accents, and `.preloader { z-index:var(--layer-preloader);pointer-events:none;position:fixed;inset:... }`.
+   - Landmark `<section class="story">` framing `4 - C o l u m n` and `G r i d` (*"Grids — DES Season 03. 17 lectures."*) with `#d9d9d9` surface cards, `#000000` accents, and `.preloader__bar { background:var(--color-ink);will-change:transform;height:1px;margin-top:... }`.
 5. **Colophon & Global Directory Footer (<footer.preloader__ground> — `https://grids03.obys.agency/`)**:
    - Landmark `<footer class="preloader__ground">` anchoring `Grids — DES Season 03` footer links (`Grids · More About Season · Enroll Now · Learn for Free · Obys`), copy *"4+ hours on grids and composition."*, and `#e1e1e1` structural dividers.

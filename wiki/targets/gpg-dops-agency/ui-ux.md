@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: gpg-dops-agency"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `gpg-dops-agency` (**Garvinpromo**)
 - **Production URL**: [https://gpg.dops.agency/](https://gpg.dops.agency/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#003c97` ink, `#7fa1d5` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#003c97` accent)
 - **Summary**: Welcome to Garvin Promotion Group, a leading provider of rebate management, spiffs, and loyalty incentive programs
 - **Total Clean CSS Variables Extracted**: `50` (curated live-grounded set below)
 
@@ -26,8 +26,8 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 65.28px`, `font-weight: 400`, `letter-spacing: -3.2px`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 96px`, `line-height: 94.08px`, `font-weight: 400`, `letter-spacing: -4.8px`)
-- **Body Copy**: live computed `body` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 22px`, `line-height: 22px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -35,12 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#003c97` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#b0c8eb` | `:before { background-color: #b0c8eb }` |
-| **Interactive Accent / Highlight** | `#7fa1d5` | `.btn--point__c { background-color: #7fa1d5 }` |
-| **Secondary / Muted Copy** | `#898995` | live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#7fa1d5` | `:before { border: #7fa1d5 }` |
-| **Variable Token (`--vc-clr-primary`)** | `#000000` | `var(--vc-clr-primary)` in `:root` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#dddddd` | `.input:after { background-color: #dddddd }` |
+| **Interactive Accent / Highlight** | `#003c97` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#686f7a` | live computed `footer` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#c0c0c0` | `fieldset { border: #c0c0c0 }` |
 | **Variable Token (`--vc-clr-secondary`)** | `#090f20` | `var(--vc-clr-secondary)` in `:root` |
 
 ---
@@ -69,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `gpg-dops-agency`)**:
-   - Landmark `<header class="header header--light">` (`1430x79px`) hosting `Garvinpromo` navigation (`Services Services · About us About us · Let's Talk`), DOM attributes (`data-v-537c3597`, `data-v-5f87b270`, `data-v-05812e15`, `data-v-f8de3fbd`), and stylesheet rule `svg { display:block;height:100%;width:100% }`.
+   - Landmark `<header class="header header--light">` (`1430x79px`) hosting `Garvinpromo` navigation (`Services Services · About us About us · Let's Talk`), DOM attributes (`data-v-5f87b270`, `data-v-05812e15`, `data-v-f8de3fbd`, `data-v-d171fbed`), and stylesheet rule `.carousel { box-sizing:border-box;overscroll-behavior:none;position:relative;text-al... }`.
 2. **Hero Stage & Focal Lead (<section.carousel> — `Welcome to Garvin Promotion Group,`)**:
-   - Landmark `<section class="carousel home-strategic__carousel">` presenting display lead `Welcome to Garvin Promotion Group, a leading prov...` and copy excerpt *"Garvin Promotion Group"* over `#ffffff` canvas and `#003c97` ink.
-3. **Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Garvin Promotion Group`)**:
-   - Landmark `<section class="carousel">` rendering section `Garvin Promotion Group` with copy *"Clients success Clients success"*, asset references (`garvinpromo.com`, `favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`), and grid rule `ellipse { animation:circle-5f87b270 1.8s ease infinite }`.
-4. **Interactive Detail & Feature Matrix (<section.preloader--initial> — `Clients success Clients success`)**:
-   - Landmark `<section class="preloader--initial">` framing `Clients success Clients success` and `Garvin Promotion Group 10220 South 51st Street P` (*"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*) with `#b0c8eb` surface cards, `#7fa1d5` accents, and `ellipse:first-child { animation-delay:.12s!important }`.
+   - Landmark `<section class="carousel home-strategic__carousel">` presenting display lead `Welcome to Garvin Promotion Group, a leading prov...` and copy excerpt *"Clients success Clients success"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.carousel:nth(2)> — `Clients success Clients success`)**:
+   - Landmark `<section class="carousel">` rendering section `Clients success Clients success` with copy *"Garvin Promotion Group 10220 South 51st Street Phoenix, AZ 85044"*, asset references (`garvinpromo.com`, `PPMori-Regular.87a8c06a.woff2`, `PPMori-SemiBold.ae7907fb.woff2`, `home-top-poster.webp`), and grid rule `.carousel__track { display:flex;padding:0!important;position:relative }`.
+4. **Interactive Detail & Feature Matrix (<section.c-2> — `Garvin Promotion Group 10220 South`)**:
+   - Landmark `<section class="c-2">` framing `Garvin Promotion Group 10220 South 51st Street P` and `Welcome to Garvin Promotion Group, a leading pro` (*"Welcome to Garvin Promotion Group, a leading provider of rebate m"*) with `#dddddd` surface cards, `#003c97` accents, and `.carousel--rtl .carousel__prev { left:auto;right:0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://gpg.dops.agency/`)**:
-   - Landmark `<footer class="footer bg-dark">` anchoring `Garvinpromo` footer links (`Services Services · About us About us · Let's Talk`), copy *"Welcome to Garvin Promotion Group, a leading provider of reb"*, and `#7fa1d5` structural dividers.
+   - Landmark `<footer class="footer bg-dark">` anchoring `Garvinpromo` footer links (`Services Services · About us About us · Let's Talk`), copy *"Discover our services Discover our services"*, and `#c0c0c0` structural dividers.

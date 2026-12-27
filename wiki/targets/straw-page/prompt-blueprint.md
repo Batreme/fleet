@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: straw-page"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "straw-page"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffff00` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#df001d` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: straw-page
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Straw.Page - Extremely simple website builder** (`https://straw.page`). Straw.Page is the world's simplest website builder. Create unique websites from your mobile device.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffff00` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#df001d` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#df001d` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Yantramanav` for display copy (`STRAW.PAGE`) with `Frank Ruhl Libre`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `40px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `40px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=3587px` / doc `4487px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` viewport stage).
 - **Canvas Lateral Padding & Spacing**: `40px` lateral canvas padding with `10px` grid gap.
-- **Border Radius Scale**: `40px`, `50%`, `20px`, `150px`.
+- **Border Radius Scale**: `40px`, `0.1em`, `50%`, `20px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`).
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffff00` | live computed `h2` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffff00` | `.final button:hover { background: yellow }` (`#ffff00`) |
+| **Interactive Accent / Highlight** | `#df001d` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#df001d` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#eeeeee` | `.fa-border { border: #eeeeee }` |
 
@@ -76,7 +76,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--straw-page-bg` | `#ffffff` | Canvas Substrate (from live computed `browser-default` `background-color` (`computed_styles.json`)) |
 | `--straw-page-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--straw-page-surface` | `#ffff00` | Surface Substrate (computed-derived) |
-| `--straw-page-accent` | `#ffff00` | Interactive Accent (computed-derived) |
+| `--straw-page-accent` | `#df001d` | Interactive Accent (computed-derived) |
 | `--straw-page-muted` | `#df001d` | Secondary Ink (computed-derived) |
 | `--straw-page-border` | `#eeeeee` | Structural Border (computed-derived) |
 | `--straw-page-container` | `1440px` | Container Bound (computed-derived) |
@@ -113,7 +113,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Selector `.clouds span`**: `transition: opacity 0.3s ease` extracted from `straw-page` stylesheet.
 - **Selector `.final button`**: `transition: all 0.3s ease` extracted from `straw-page` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<div.first>` and `<div.first:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `4487px`, deepest scrollY reached `3587px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -131,7 +131,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.first> (w=1440px)                                 | │
 │ | H1: STRAW.PAGE                                                     | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ffff00                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #df001d                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.first:nth(2)>) max-w: 1440px                   | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -166,13 +166,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.first> — `straw-page`)**:
-   - Landmark `<header class="first">` (`1440px`) hosting `Straw.Page - Extremely simple websit` navigation (`Pricing · Twitter · Premium · Email · Terms`), DOM attributes (`data-open="signIn"`, `data-open="signUp"`, `data-cf-beacon="("version":"2024.11.0..."`), and stylesheet rule `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`.
+   - Landmark `<header class="first">` (`1440px`) hosting `Straw.Page - Extremely simple websit` navigation (`Pricing · Twitter · Premium · Email · Terms`), DOM attributes (`data-open="signIn"`, `data-open="signUp"`), and stylesheet rule `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`.
 2. **Hero Stage & Focal Lead (<div.first> — `STRAW.PAGE`)**:
    - Landmark `<div class="first">` presenting display lead `STRAW.PAGE` and copy excerpt *"Check your email for a password reset link. Be sure to check your"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.first:nth(2)> — `Forgot password`)**:
-   - Landmark `<div class="first">` rendering section `Forgot password` with copy *"Straw.Page lets you create unique websites straight from your pho"*, asset references (`all.min.css`, `jquery.min.js`, `apple-touch-icon.png`, `favicon-32x32.png`), and grid rule `.fa-xs { font-size:.75em }`.
+   - Landmark `<div class="first">` rendering section `Forgot password` with copy *"Straw.Page lets you create unique websites straight from your pho"*, asset references (`all.min.css`, `straw.page`), and grid rule `.fa-sm { font-size:.875em }`.
 4. **Interactive Detail & Feature Matrix (<div.first:nth(3)> — `Straw.Page`)**:
-   - Landmark `<div class="first">` framing `Straw.Page` and `Extremely simple website builder` (*"Create websites from your phone"*) with `#ffff00` surface cards, `#ffff00` accents, and `.fa-sm { font-size:.875em }`.
+   - Landmark `<div class="first">` framing `Straw.Page` and `Extremely simple website builder` (*"Create websites from your phone"*) with `#ffff00` surface cards, `#df001d` accents, and `.fa-2x { font-size:2em }`.
 5. **Colophon & Global Directory Footer (<footer.innerSun> — `https://straw.page`)**:
    - Landmark `<footer class="innerSun">` anchoring `Straw.Page - Extremely simple we` footer links (`Pricing · Twitter · Premium · Email · Terms`), copy *"A drag and drop website builder that works on mobile."*, and `#eeeeee` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -193,13 +193,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `straw-page` (**Straw.Page - Extremely simple website builder** — `https://straw.page`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffff00` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#df001d` accent).
 - **Identity & Domain Context**: Straw.Page is the world's simplest website builder. Create unique websites from your mobile device.
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ffff00`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#df001d`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ffff00` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#df001d` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Yantramanav` for display copy (`STRAW.PAGE`) with `Frank Ruhl Libre`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `40px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 10px`, padding `40px`) with `cubic-bezier(0.25,0.1,0.25,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `straw-page` in your global stylesheet:
@@ -213,7 +213,7 @@ Declare and consume these exact custom properties extracted from `straw-page` in
   --straw-page-bg: #ffffff; /* Canvas Substrate (from live computed `browser-default` `background-color` (`computed_styles.json`)) (straw-page) */
   --straw-page-ink: #000000; /* Primary Typography Ink (computed-derived) (straw-page) */
   --straw-page-surface: #ffff00; /* Surface Substrate (computed-derived) (straw-page) */
-  --straw-page-accent: #ffff00; /* Interactive Accent (computed-derived) (straw-page) */
+  --straw-page-accent: #df001d; /* Interactive Accent (computed-derived) (straw-page) */
   --straw-page-muted: #df001d; /* Secondary Ink (computed-derived) (straw-page) */
   --straw-page-border: #eeeeee; /* Structural Border (computed-derived) (straw-page) */
   --straw-page-container: 1440px; /* Container Bound (computed-derived) (straw-page) */
@@ -229,7 +229,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffff00` — grounded in live computed `h2` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffff00` — grounded in `.final button:hover { background: yellow }` (`#ffff00`)
+- **Interactive Accent / Highlight**: `#df001d` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#df001d` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#eeeeee` — grounded in `.fa-border { border: #eeeeee }`
 
@@ -241,7 +241,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `40px` horizontal padding
 - **Media Queries**: `@media (max-width: 650px)`, `@media (max-width: 550px)`, `@media (max-width:600px)`, `@media (max-width:700px)`
-- **Corner Radii**: `40px`, `50%`, `20px`, `150px`
+- **Corner Radii**: `40px`, `0.1em`, `50%`, `20px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Yantramanav`
@@ -255,20 +255,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `straw-page` (`Straw.Page - Extremely simple website builder`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.first> — `straw-page`)**:
-   - DOM & Selectors: Landmark `<header class="first">` (`1440px`) hosting `Straw.Page - Extremely simple websit` navigation (`Pricing · Twitter · Premium · Email · Terms`), DOM attributes (`data-open="signIn"`, `data-open="signUp"`, `data-cf-beacon="("version":"2024.11.0..."`), and stylesheet rule `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.first> — `straw-page`)` (`straw-page`) adapts across `@media (max-width: 650px)`, `@media (max-width: 550px)`, `@media (max-width:600px)`, `@media (max-width:700px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Pricing · Twitter · Premium · Email · Terms`.
+   - DOM & Selectors: Landmark `<header class="first">` (`1440px`) hosting `Straw.Page - Extremely simple websit` navigation (`Pricing · Twitter · Premium · Email · Terms`), DOM attributes (`data-open="signIn"`, `data-open="signUp"`), and stylesheet rule `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.first> — straw-page)** (`straw-page`) adapts across `@media (max-width: 650px)`, `@media (max-width: 550px)`, `@media (max-width:600px)`, `@media (max-width:700px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Pricing · Twitter · Premium · Email · Terms`.
 2. **Hero Stage & Focal Lead (<div.first> — `STRAW.PAGE`)**:
    - DOM & Selectors: Landmark `<div class="first">` presenting display lead `STRAW.PAGE` and copy excerpt *"Check your email for a password reset link. Be sure to check your"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `STRAW.PAGE`.
 3. **Primary Showcase & Content Grid (<div.first:nth(2)> — `Forgot password`)**:
-   - DOM & Selectors: Landmark `<div class="first">` rendering section `Forgot password` with copy *"Straw.Page lets you create unique websites straight from your pho"*, asset references (`all.min.css`, `jquery.min.js`, `apple-touch-icon.png`, `favicon-32x32.png`), and grid rule `.fa-xs { font-size:.75em }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.first:nth(2)> — `Forgot password`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="first">` rendering section `Forgot password` with copy *"Straw.Page lets you create unique websites straight from your pho"*, asset references (`all.min.css`, `straw.page`), and grid rule `.fa-sm { font-size:.875em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.first:nth(2)> — Forgot password)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.first:nth(3)> — `Straw.Page`)**:
-   - DOM & Selectors: Landmark `<div class="first">` framing `Straw.Page` and `Extremely simple website builder` (*"Create websites from your phone"*) with `#ffff00` surface cards, `#ffff00` accents, and `.fa-sm { font-size:.875em }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.first:nth(3)> — `Straw.Page`)` uses `40px`, `50%`, `20px`, `150px` radii, `#ffff00` highlights, and assets (all.min.css, jquery.min.js, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<div class="first">` framing `Straw.Page` and `Extremely simple website builder` (*"Create websites from your phone"*) with `#ffff00` surface cards, `#df001d` accents, and `.fa-2x { font-size:2em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.first:nth(3)> — Straw.Page)** uses `40px`, `0.1em`, `50%`, `20px` radii, `#df001d` highlights, and assets (all.min.css, straw.page).
 5. **Colophon & Global Directory Footer (<footer.innerSun> — `https://straw.page`)**:
    - DOM & Selectors: Landmark `<footer class="innerSun">` anchoring `Straw.Page - Extremely simple we` footer links (`Pricing · Twitter · Premium · Email · Terms`), copy *"A drag and drop website builder that works on mobile."*, and `#eeeeee` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.innerSun> — `https://straw.page`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `40px` lateral canvas padding with `10px` grid gap and attributes (data-open="signIn", data-open="signUp", data-cf-beacon="("version":"2024.11.0...").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.innerSun> — https://straw.page)** aligns to `1440px` (full-bleed `100%` viewport stage) with `40px` lateral canvas padding with `10px` grid gap and attributes (data-open="signIn", data-open="signUp").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Check your email for a password reset link. Be sure to check your Spam folder if i..."*
@@ -280,19 +280,21 @@ Scaffold `straw-page` (`Straw.Page - Extremely simple website builder`) with the
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`straw-page`)**:
 - `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`
-- `.fa-xs { font-size:.75em }`
 - `.fa-sm { font-size:.875em }`
-- `.fa-1x { font-size:1em }`
 - `.fa-2x { font-size:2em }`
+- `.fa-4x { font-size:4em }`
+- `.fa-6x { font-size:6em }`
 - **Per-Selector Transition Rules**:
 - **Selector `.first`**: `transition: background 1s ease` extracted from `straw-page` stylesheet.
 - **Selector `.clouds span`**: `transition: opacity 0.3s ease` extracted from `straw-page` stylesheet.
 - **Selector `.final button`**: `transition: all 0.3s ease` extracted from `straw-page` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<div.first>` and `<div.first:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4487px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: EXTREMELY SIMPLE WEBSITE BU... (0%) -> EXTREMELY SIMPLE WEBSITE BU... (24%) -> EXTREMELY SIMPLE WEBSITE BU... (47%) -> EXTREMELY SIMPLE WEBSITE BU... (71%) -> EXTREMELY SIMPLE WEBSITE BU... (95%) -> EXTREMELY SIMPLE WEBSITE BU... (100%).
+- **Dynamic Hero Entry Choreography (`straw-page`)**: Orchestrate `<div.first>` (`STRAW.PAGE`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`straw-page`)**: Implement `native` progression up to `4487px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`straw-page`)**: EXTREMELY SIMPLE WEBSITE BU... (0%) -> EXTREMELY SIMPLE WEBSITE BU... (24%) -> EXTREMELY SIMPLE WEBSITE BU... (47%) -> EXTREMELY SIMPLE WEBSITE BU... (71%) -> EXTREMELY SIMPLE WEBSITE BU... (95%) -> EXTREMELY SIMPLE WEBSITE BU... (100%).
+- **Hover & State Micro-Physics (`straw-page`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.first>` and `<div.first:nth(2)>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `straw-page`.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: equitifyasset-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `equitifyasset-com` (**EquitiFy Assets · Home**)
 - **Production URL**: [https://equitifyasset.com/](https://equitifyasset.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#fbfbfb` canvas, `#000000` ink, `#0000ee` accent)
+- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#fbfbfb` canvas, `#000000` ink, `#c83e07` accent)
 - **Summary**: We source off-market commercial property, run the acquisition end to end, and hand you 100% ownership. No syndicates, no partners.
 - **Total Clean CSS Variables Extracted**: `96` (curated live-grounded set below)
 
@@ -22,7 +22,7 @@ http_status: 200
 
 ## Typography & Hierarchy
 - **Display Font Stack**: `Aspekta Variable Variable`
-- **Body Font Stack**: `Aspekta Variable Variable Placeholder`
+- **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 78.88px`, `line-height: 78.88px`, `font-weight: 400`, `letter-spacing: -2.3664px`); rule `h1` (`font-size: calc(var(--framer-root-font-s...`, `line-height: 1em`, `letter-spacing: -.03em`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 64px`, `line-height: 64px`, `font-weight: 400`, `letter-spacing: -1.92px`); rule `h2` (`font-size: calc(var(--framer-root-font-s...`, `line-height: 1.1em`, `letter-spacing: -.04em`, `font-weight: 400`)
@@ -36,9 +36,9 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#fbfbfb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#c83e07` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#eeeeee` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#c83e07` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#0077c6` | contrast-calibrated muted step derived from `.framer-ebH8S .framer-1kgve6p { color: #0099ff }` |
 | **Structural Hairline Border** | `#e2e2e2` | `var(--border-color)` in `:root` |
 | **Variable Token (`--token-f277370d-904c-4e87-88c6-49451f154e33`)** | `#d1ff00` | `var(--token-f277370d-904c-4e87-88c6-49451f154e33)` in `:root` |
 | **Variable Token (`--token-33c8dbd0-eb94-4e90-8099-e7a3fee4ad2f`)** | `#f4f4e8` | `var(--token-33c8dbd0-eb94-4e90-8099-e7a3fee4ad2f)` in `:root` |
@@ -76,12 +76,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.framer-ebH8S> — `equitifyasset-com`)**:
-   - Landmark `<header class="framer-ebH8S">` (`1440px`) hosting `EquitiFy Assets · Home` navigation (`Home · How We Work · Properties · about us · Contact Us`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-generated-canonical`, `data-framer-font-css`, `data-framer-breakpoint-css`), and stylesheet rule `html.lenis body { height:auto }`.
+   - Landmark `<header class="framer-ebH8S">` (`1440px`) hosting `EquitiFy Assets · Home` navigation (`Home · How We Work · Properties · about us · Contact Us`), DOM attributes (`data-redirect-timezone="1"`, `data-framer-hydrate-v2="("routeId":"YlZkarAqD..."`, `data-framer-ssr-released-at="2026-11-16T18:32:46.632Z"`, `data-framer-page-optimized-at="2026-11-18T18:49:00.223Z"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events:none }`.
 2. **Hero Stage & Focal Lead (<div.framer-7dSme> — `100%`)**:
    - Landmark `<div class="framer-7dSme">` presenting display lead `100%` and copy excerpt *"EquitiFy Assets sources off-market commercial properties built ar"* over `#fbfbfb` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<div.framer-b5Z7g> — `Tax Benefits`)**:
-   - Landmark `<div class="framer-b5Z7g">` rendering section `Tax Benefits` with copy *"We run the deal end-to-end. You keep 100%."*, asset references (`suGqY6sVqYrEl8vVN4Ar3ufRvmw.png`, `p8gmopxLkGo6Ily14ZQSTHPOFo0.png`, `3TkAWwL2xbK4k3fwlVTZWqigw.png`, `script`), and grid rule `.lenis-stopped { overflow:clip }`.
-4. **Interactive Detail & Feature Matrix (<div.framer-4qNhg> — `W h e r e C a p i t a l B e c o m `)**:
-   - Landmark `<div class="framer-4qNhg">` framing `W h e r e C a p i t a l B e c o m e s O w n e r s...` and `Exclusive Access` (*"The best properties never reach a listing. Ours come through an o"*) with `#c83e07` surface cards, `#0000ee` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+3. **Primary Showcase & Content Grid (<div.framer-b5Z7g> — `W h e r e C a p i t a l B e c o m `)**:
+   - Landmark `<div class="framer-b5Z7g">` rendering section `W h e r e C a p i t a l B e c o m e s O w n e r s...` with copy *"We run the deal end-to-end. You keep 100%."*, asset references (`suGqY6sVqYrEl8vVN4Ar3ufRvmw.png`, `p8gmopxLkGo6Ily14ZQSTHPOFo0.png`, `3TkAWwL2xbK4k3fwlVTZWqigw.png`, `lenis.css`), and grid rule `body { --framer-will-change-filter-override:none }`.
+4. **Interactive Detail & Feature Matrix (<div.framer-4qNhg> — `Exclusive Access`)**:
+   - Landmark `<div class="framer-4qNhg">` framing `Exclusive Access` and `Institutional Terms` (*"The best properties never reach a listing. Ours come through an o"*) with `#eeeeee` surface cards, `#c83e07` accents, and `.framer-fit-text .framer-text { white-space:nowrap;white-space-collapse:preserve }`.
 5. **Colophon & Global Directory Footer (<footer.framer-UGi5s> — `https://equitifyasset.com/`)**:
    - Landmark `<footer class="framer-UGi5s framer-m1Hmn">` anchoring `EquitiFy Assets · Home` footer links (`Home · How We Work · Properties · about us · Contact Us`), copy *"We buy the same properties we bring to you, in the same mark"*, and `#e2e2e2` structural dividers.

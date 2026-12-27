@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-3moons-it"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-3moons-it"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **3Moons Studio · App mobile, software enterprise e AI su misura** (`https://www.3moons.it`). Creiamo soluzioni software su misura per aziende e startup tecnologiche, dall’ideazione al prodotto finito: prototipi rapidi, costi conte...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas, `#ffffff` ink, `#2563eb` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#060a14` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#2563eb` accents.
@@ -87,9 +87,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 | `--mustard` | `#FFCC00` | Color / Atmospheric Token |
 | `--chip` | `rgba(255,255,255,.05)` | Color / Atmospheric Token |
 | `--line` | `rgba(255,255,255,.10)` | Color / Atmospheric Token |
-| `--font-display` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
-| `--font-body` | `"DM Sans","Segoe UI",system-ui,-apple-system,sans-serif` | Typography / Scale Token |
-| `--font-mono` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
+| `--font-display` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
+| `--font-body` | `"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
 | `--gutter` | `clamp(16px,4vw,40px)` | Layout / Spatial Grid Token |
 
 ---
@@ -102,10 +102,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 - **Technical / Metadata Stack**: `JetBrains Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `h1` (`line-height: 0`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `h1` (`line-height: 0`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 34px`, `line-height: 39.1px`, `font-weight: 700`, `letter-spacing: -0.68px`); rule `h2` (`font-size: clamp(24px,3.2vw,36px)`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`).
 
 ---
 
@@ -115,9 +115,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `body::before`**: `transition: none!important` extracted from `www-3moons-it` stylesheet.
 - **Selector `.nav a`**: `transition: color .2s` extracted from `www-3moons-it` stylesheet.
 - **Selector `.hero .tags a`**: `transition: border-color .2s,color .2s` extracted from `www-3moons-it` stylesheet.
+- **Selector `.cf-field textarea`**: `transition: border-color .2s,background .2s` extracted from `www-3moons-it` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.panel>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -178,9 +178,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#060a14` canvas
 2. **Hero Stage & Focal Lead (<section.hero> — `Dal desiderio alla realizzazione`)**:
    - Landmark `<section class="hero">` presenting display lead `Dal desiderio alla realizzazione` and copy excerpt *"Creiamo soluzioni software su misura per aziende e startup tecnol"* over `#060a14` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.panel> — `Qualità senza compromessi`)**:
-   - Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `body::before { animation:none!important;transition:none!important }`.
+   - Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.wrap { max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter) }`.
 4. **Interactive Detail & Feature Matrix (<section.flip> — `Tecnologia allo stato dell’arte`)**:
-   - Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.mascot img { animation:float 6s ease-in-out infinite!important }`.
+   - Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.topbar .wrap { display:flex;align-items:center;gap:20px;min-height:60px }`.
 5. **Colophon & Global Directory Footer (<footer.topbar> — `https://www.3moons.it`)**:
    - Landmark `<footer class="topbar">` anchoring `3Moons Studio · App mobile, soft` footer links (`Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`), copy *"Social Communities"*, and `#1f222c` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -233,9 +233,9 @@ Declare and consume these exact custom properties extracted from `www-3moons-it`
   --mustard: #FFCC00; /* Color / Atmospheric Token (www-3moons-it) */
   --chip: rgba(255,255,255,.05); /* Color / Atmospheric Token (www-3moons-it) */
   --line: rgba(255,255,255,.10); /* Color / Atmospheric Token (www-3moons-it) */
-  --font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace; /* Typography / Scale Token (www-3moons-it) */
-  --font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif; /* Typography / Scale Token (www-3moons-it) */
-  --font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace; /* Typography / Scale Token (www-3moons-it) */
+  --font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace; /* Typography / Scale Token (www-3moons-it) */
+  --font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif; /* Typography / Scale Token (www-3moons-it) */
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace; /* Typography / Scale Token (www-3moons-it) */
   --gutter: clamp(16px,4vw,40px); /* Layout / Spatial Grid Token (www-3moons-it) */
 }
 
@@ -268,28 +268,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `DM Sans`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `h1` (`line-height: 0`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `h1` (`line-height: 0`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 34px`, `line-height: 39.1px`, `font-weight: 700`, `letter-spacing: -0.68px`); rule `h2` (`font-size: clamp(24px,3.2vw,36px)`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-3moons-it` (`3Moons Studio · App mobile, software enterprise e AI su misura`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.topbar> — `www-3moons-it`)**:
    - DOM & Selectors: Landmark `<header class="topbar">` (`1440x61px`) hosting `3Moons Studio · App mobile, software` navigation (`Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`), DOM attributes (`data-cert="guru"`, `data-cert="cssda"`, `data-cert="sotd"`, `data-endpoint="/app/ReceiveMessage"`), and stylesheet rule `html { scroll-behavior:smooth;scroll-padding-top:72px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.topbar> — `www-3moons-it`)` (`www-3moons-it`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-width:761px)`, `@media (max-width:520px)`, `@media (max-width:560px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.topbar> — www-3moons-it)** (`www-3moons-it`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-width:761px)`, `@media (max-width:520px)`, `@media (max-width:560px)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Dal desiderio alla realizzazione`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Dal desiderio alla realizzazione` and copy excerpt *"Creiamo soluzioni software su misura per aziende e startup tecnol"* over `#060a14` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#060a14` background with `#ffffff` headline `Dal desiderio alla realizzazione`.
 3. **Primary Showcase & Content Grid (<section.panel> — `Qualità senza compromessi`)**:
-   - DOM & Selectors: Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `body::before { animation:none!important;transition:none!important }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.panel> — `Qualità senza compromessi`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.wrap { max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.panel> — Qualità senza compromessi)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--gutter)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.flip> — `Tecnologia allo stato dell’arte`)**:
-   - DOM & Selectors: Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.mascot img { animation:float 6s ease-in-out infinite!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.flip> — `Tecnologia allo stato dell’arte`)` uses `10px`, `6px`, `999px`, `8px` radii, `#2563eb` highlights, and assets (index_en.html, favicon.ico, favicon-32.png).
+   - DOM & Selectors: Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.topbar .wrap { display:flex;align-items:center;gap:20px;min-height:60px }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.flip> — Tecnologia allo stato dell’arte)** uses `10px`, `6px`, `999px`, `8px` radii, `#2563eb` highlights, and assets (index_en.html, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.topbar> — `https://www.3moons.it`)**:
    - DOM & Selectors: Landmark `<footer class="topbar">` anchoring `3Moons Studio · App mobile, soft` footer links (`Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`), copy *"Social Communities"*, and `#1f222c` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.topbar> — `https://www.3moons.it`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--gutter)` lateral canvas padding with `2px` grid gap and attributes (data-cert="guru", data-cert="cssda", data-cert="sotd").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.topbar> — https://www.3moons.it)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--gutter)` lateral canvas padding with `2px` grid gap and attributes (data-cert="guru", data-cert="cssda", data-cert="sotd").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Creiamo soluzioni software su misura per aziende e startup tecnologiche, dall’idea..."*
@@ -301,20 +301,22 @@ Scaffold `www-3moons-it` (`3Moons Studio · App mobile, software enterprise e AI
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`www-3moons-it`)**:
 - `html { scroll-behavior:smooth;scroll-padding-top:72px }`
-- `body::before { animation:none!important;transition:none!important }`
-- `.mascot img { animation:float 6s ease-in-out infinite!important }`
-- `focus-visible { outline:2px solid var(--cobalt);outline-offset:3px;border-radius:6px }`
 - `.wrap { max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter) }`
+- `.topbar .wrap { display:flex;align-items:center;gap:20px;min-height:60px }`
+- `.brand img { height:18px;width:auto;display:block }`
+- `.nav::-webkit-scrollbar { display:none }`
 - **Per-Selector Transition Rules**:
-- **Selector `body::before`**: `transition: none!important` extracted from `www-3moons-it` stylesheet.
 - **Selector `.nav a`**: `transition: color .2s` extracted from `www-3moons-it` stylesheet.
 - **Selector `.hero .tags a`**: `transition: border-color .2s,color .2s` extracted from `www-3moons-it` stylesheet.
+- **Selector `.cf-field textarea`**: `transition: border-color .2s,background .2s` extracted from `www-3moons-it` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.hero>` and `<section.panel>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7272px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: #moonshot (0%) -> Dal desiderio alla realizza... (13%) -> Qualità senza compromessi (27%) -> Tecnologia allo stato dell’... (40%) -> Diritti e proprietà intelle... (67%) -> Progetti in cantiere (80%) -> Un’idea da realizzare? (93%) -> Il racconto di #MICIA (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/app/micia_storia` (detail, direct), `/index_sun.html` (other, direct), `/index.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-3moons-it`)**: Orchestrate `<section.hero>` (`Dal desiderio alla realizzazione`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-3moons-it`)**: Implement `native` progression up to `7272px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-3moons-it`)**: #moonshot (0%) -> Dal desiderio alla realizza... (13%) -> Qualità senza compromessi (27%) -> Tecnologia allo stato dell’... (40%) -> Diritti e proprietà intelle... (67%) -> Progetti in cantiere (80%) -> Un’idea da realizzare? (93%) -> Il racconto di #MICIA (100%).
+- **Hover & State Micro-Physics (`www-3moons-it`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.panel>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-3moons-it`)**: Scaffold internal routes `/app/micia_storia` (detail, direct), `/index_sun.html` (other, direct), `/index.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-3moons-it`.

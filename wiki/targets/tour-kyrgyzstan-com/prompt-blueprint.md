@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tour-kyrgyzstan-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tour-kyrgyzstan-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Tour Kyrgyzstan — Central Asia, unmapped** (`https://tour-kyrgyzstan.com/`). Discover authentic Kyrgyzstan tours. Mountain trekking, nomadic culture, and professional video production services.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#dc2f02` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#dc2f02` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`CENTRAL ASIA LIKE YOU'VE NEVER IMAGI`) with `Fragment Mono` and `Fragment Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 8px`, padding `40px`) with `cubic-bezier(.16,1,.3,1)` easing and Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 8px`, padding `40px`) with `cubic-bezier(.16,1,.3,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10969px` / doc `11869px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `40px` lateral canvas padding with `8px` grid gap.
-- **Border Radius Scale**: `0%`, `50%`.
+- **Border Radius Scale**: `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 8px`).
@@ -61,10 +61,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#dc2f02` | `.video-feature__watch:hover { background: #dc2f02 }` |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#dc2f02` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#dc2f02` | `.footer__contacts a:hover { color: #dc2f02 }` |
-| **Structural Hairline Border** | `#d1d1d1` | `.founder-grid { border: #d1d1d1 }` |
+| **Structural Hairline Border** | `#d1d1d1` | `.logos-grid { border: #d1d1d1 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -77,7 +77,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--seg-w` | `30px` | Dimension / Scale Token |
 | `--tour-kyrgyzstan--bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--tour-kyrgyzstan--ink` | `#000000` | Primary Typography Ink (computed-derived) |
-| `--tour-kyrgyzstan--surface` | `#dc2f02` | Surface Substrate (computed-derived) |
+| `--tour-kyrgyzstan--surface` | `#f2f2f2` | Surface Substrate (computed-derived) |
 | `--tour-kyrgyzstan--accent` | `#dc2f02` | Interactive Accent (computed-derived) |
 | `--tour-kyrgyzstan--muted` | `#dc2f02` | Secondary Ink (computed-derived) |
 | `--tour-kyrgyzstan--border` | `#d1d1d1` | Structural Border (computed-derived) |
@@ -113,10 +113,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Selector `.nav__burger-line`**: `transition: transform .3s ease, top .3s ease, width .3s ease, left .3s ease` extracted from `tour-kyrgyzstan-com` stylesheet.
 - **Selector `.nav__mobile-menu`**: `transition: opacity .2s ease, transform .2s ease` extracted from `tour-kyrgyzstan-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.section>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11869px`, deepest scrollY reached `10969px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
+- **Detected Scroll / Motion Libraries**: `Framer Motion`.
 - **Interactive Control Probe (`carousel_next`)**: Tested `Next review` (diff `1.303`).
 - **Route Transition Architecture**: First internal navigation (`/index.html`) measured as `direct` in `849ms`.
 
@@ -168,13 +168,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.nav> — `tour-kyrgyzstan-com`)**:
-   - Landmark `<nav class="nav">` (`1400x60px`) hosting `Tour Kyrgyzstan — Central Asia, unma` navigation (`Gallery · Expeditions`), DOM attributes (`data-line="0"`, `data-line="1"`, `data-index="0"`, `data-index="1"`), and stylesheet rule `root { --paper: FFFFFF; --ink: 000000; --ink-soft: rgba(0,0,0,.65); --ink-faint... }`.
+   - Landmark `<nav class="nav">` (`1400x60px`) hosting `Tour Kyrgyzstan — Central Asia, unma` navigation (`Gallery · Expeditions`), DOM attributes (`data-line="0"`, `data-line="1"`, `data-index="0"`, `data-index="1"`), and stylesheet rule `html { scroll-behavior: smooth; overflow-x: hidden; -webkit-text-size-adjust: 1... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `CENTRAL ASIA LIKE YOU'VE NEVER IMA`)**:
    - Landmark `<section class="hero">` presenting display lead `CENTRAL ASIA LIKE YOU'VE NEVER IMAGINED` and copy excerpt *"JOURNEYS WHICH DON'T EXIST IN GUIDEBOOKS. TREKKING, NOMADIC CULTU"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.section> — `Central Asia like you've never ima`)**:
-   - Landmark `<section class="section">` rendering section `Central Asia like you've never imagined` with copy *"K y r g y z s t a n i s h o m e t o u s . W e ' d l o v e t o s h"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `cassette.webp`), and grid rule `html { scroll-behavior: smooth; overflow-x: hidden; -webkit-text-size-adjust: 1... }`.
+   - Landmark `<section class="section">` rendering section `Central Asia like you've never imagined` with copy *"K y r g y z s t a n i s h o m e t o u s . W e ' d l o v e t o s h"*, asset references (`cassette.webp`, `2iSihQrNOUSiGX3EgVqRzzj18c.webm`, `logo-wordmark.svg (Tour Kyrgyzstan)`, `adilet-portrait-v4.png (Adilet Bektursunov)`), and grid rule `img { display: block; max-width: 100%; }`.
 4. **Interactive Detail & Feature Matrix (<section.section:nth(2)> — `K y r g y z s t a n i s h o m e t `)**:
-   - Landmark `<section class="section">` framing `K y r g y z s t a n i s h o m e t o u s . W e ' ` and `K y r g y z s t a n i s h o m e t o u s .` (*"K y r g y z s t a n i s h o m e t o u s ."*) with `#dc2f02` surface cards, `#dc2f02` accents, and `img { display: block; max-width: 100%; }`.
+   - Landmark `<section class="section">` framing `K y r g y z s t a n i s h o m e t o u s . W e ' ` and `K y r g y z s t a n i s h o m e t o u s .` (*"K y r g y z s t a n i s h o m e t o u s ."*) with `#f2f2f2` surface cards, `#dc2f02` accents, and `.nav.nav--dark { color: var(--ink); }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tour-kyrgyzstan.com/`)**:
    - Landmark `<footer class="footer section--dark">` anchoring `Tour Kyrgyzstan — Central Asia, ` footer links (`Gallery · Expeditions`), copy *"W e ' d l o v e t o s h o w i t t o y o u ."*, and `#d1d1d1` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,7 +208,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#dc2f02` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Archivo` for display copy (`CENTRAL ASIA LIKE YOU'VE NEVER IMAGI`) with `Fragment Mono` and `Fragment Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 8px`, padding `40px`) with `cubic-bezier(.16,1,.3,1)` easing and Framer Motion Layout Physics.
+  - **Calibrated Spatial Grid & Motion**: Combines `1400px` container bounds (`gap: 8px`, padding `40px`) with `cubic-bezier(.16,1,.3,1)` easing and Framer Motion (`motion/react`) Layout Physics.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `tour-kyrgyzstan-com` in your global stylesheet:
@@ -223,7 +223,7 @@ Declare and consume these exact custom properties extracted from `tour-kyrgyzsta
   --seg-w: 30px; /* Dimension / Scale Token (tour-kyrgyzstan-com) */
   --tour-kyrgyzstan--bg: #ffffff; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (tour-kyrgyzstan-com) */
   --tour-kyrgyzstan--ink: #000000; /* Primary Typography Ink (computed-derived) (tour-kyrgyzstan-com) */
-  --tour-kyrgyzstan--surface: #dc2f02; /* Surface Substrate (computed-derived) (tour-kyrgyzstan-com) */
+  --tour-kyrgyzstan--surface: #f2f2f2; /* Surface Substrate (computed-derived) (tour-kyrgyzstan-com) */
   --tour-kyrgyzstan--accent: #dc2f02; /* Interactive Accent (computed-derived) (tour-kyrgyzstan-com) */
   --tour-kyrgyzstan--muted: #dc2f02; /* Secondary Ink (computed-derived) (tour-kyrgyzstan-com) */
   --tour-kyrgyzstan--border: #d1d1d1; /* Structural Border (computed-derived) (tour-kyrgyzstan-com) */
@@ -237,10 +237,10 @@ Declare and consume these exact custom properties extracted from `tour-kyrgyzsta
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `body` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#dc2f02` — grounded in `.video-feature__watch:hover { background: #dc2f02 }`
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#dc2f02` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#dc2f02` — grounded in `.footer__contacts a:hover { color: #dc2f02 }`
-- **Structural Hairline Border**: `#d1d1d1` — grounded in `.founder-grid { border: #d1d1d1 }`
+- **Structural Hairline Border**: `#d1d1d1` — grounded in `.logos-grid { border: #d1d1d1 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -250,7 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 8px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `40px` horizontal padding
 - **Media Queries**: `@media (hover: none), (max-width: 900px)`, `@media (max-width: 900px)`
-- **Corner Radii**: `0%`, `50%`
+- **Corner Radii**: `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Archivo`
@@ -264,20 +264,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tour-kyrgyzstan-com` (`Tour Kyrgyzstan — Central Asia, unmapped`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.nav> — `tour-kyrgyzstan-com`)**:
-   - DOM & Selectors: Landmark `<nav class="nav">` (`1400x60px`) hosting `Tour Kyrgyzstan — Central Asia, unma` navigation (`Gallery · Expeditions`), DOM attributes (`data-line="0"`, `data-line="1"`, `data-index="0"`, `data-index="1"`), and stylesheet rule `root { --paper: FFFFFF; --ink: 000000; --ink-soft: rgba(0,0,0,.65); --ink-faint... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.nav> — `tour-kyrgyzstan-com`)` (`tour-kyrgyzstan-com`) adapts across `@media (hover: none), (max-width: 900px)`, `@media (max-width: 900px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.76,0,.24,1)` transitions and links `Gallery · Expeditions`.
+   - DOM & Selectors: Landmark `<nav class="nav">` (`1400x60px`) hosting `Tour Kyrgyzstan — Central Asia, unma` navigation (`Gallery · Expeditions`), DOM attributes (`data-line="0"`, `data-line="1"`, `data-index="0"`, `data-index="1"`), and stylesheet rule `html { scroll-behavior: smooth; overflow-x: hidden; -webkit-text-size-adjust: 1... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.nav> — tour-kyrgyzstan-com)** (`tour-kyrgyzstan-com`) adapts across `@media (hover: none), (max-width: 900px)`, `@media (max-width: 900px)` with `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.76,0,.24,1)` transitions and links `Gallery · Expeditions`.
 2. **Hero Stage & Focal Lead (<section.hero> — `CENTRAL ASIA LIKE YOU'VE NEVER IMA`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `CENTRAL ASIA LIKE YOU'VE NEVER IMAGINED` and copy excerpt *"JOURNEYS WHICH DON'T EXIST IN GUIDEBOOKS. TREKKING, NOMADIC CULTU"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `CENTRAL ASIA LIKE YOU'VE NEVER IMAGINED`.
 3. **Primary Showcase & Content Grid (<section.section> — `Central Asia like you've never ima`)**:
-   - DOM & Selectors: Landmark `<section class="section">` rendering section `Central Asia like you've never imagined` with copy *"K y r g y z s t a n i s h o m e t o u s . W e ' d l o v e t o s h"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `cassette.webp`), and grid rule `html { scroll-behavior: smooth; overflow-x: hidden; -webkit-text-size-adjust: 1... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section> — `Central Asia like you've never ima`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section">` rendering section `Central Asia like you've never imagined` with copy *"K y r g y z s t a n i s h o m e t o u s . W e ' d l o v e t o s h"*, asset references (`cassette.webp`, `2iSihQrNOUSiGX3EgVqRzzj18c.webm`, `logo-wordmark.svg (Tour Kyrgyzstan)`, `adilet-portrait-v4.png (Adilet Bektursunov)`), and grid rule `img { display: block; max-width: 100%; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section> — Central Asia like you've never ima)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1400px`, `gap: 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.section:nth(2)> — `K y r g y z s t a n i s h o m e t `)**:
-   - DOM & Selectors: Landmark `<section class="section">` framing `K y r g y z s t a n i s h o m e t o u s . W e ' ` and `K y r g y z s t a n i s h o m e t o u s .` (*"K y r g y z s t a n i s h o m e t o u s ."*) with `#dc2f02` surface cards, `#dc2f02` accents, and `img { display: block; max-width: 100%; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.section:nth(2)> — `K y r g y z s t a n i s h o m e t `)` uses `0%`, `50%` radii, `#dc2f02` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="section">` framing `K y r g y z s t a n i s h o m e t o u s . W e ' ` and `K y r g y z s t a n i s h o m e t o u s .` (*"K y r g y z s t a n i s h o m e t o u s ."*) with `#f2f2f2` surface cards, `#dc2f02` accents, and `.nav.nav--dark { color: var(--ink); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.section:nth(2)> — K y r g y z s t a n i s h o m e t )** uses `50%` radii, `#dc2f02` highlights, and assets (cassette.webp, 2iSihQrNOUSiGX3EgVqRzzj18c.webm, logo-wordmark.svg (Tour Kyrgyzstan)).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://tour-kyrgyzstan.com/`)**:
    - DOM & Selectors: Landmark `<footer class="footer section--dark">` anchoring `Tour Kyrgyzstan — Central Asia, ` footer links (`Gallery · Expeditions`), copy *"W e ' d l o v e t o s h o w i t t o y o u ."*, and `#d1d1d1` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://tour-kyrgyzstan.com/`)` aligns to `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `40px` lateral canvas padding with `8px` grid gap and attributes (data-line="0", data-line="1", data-index="0").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://tour-kyrgyzstan.com/)** aligns to `1400px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `40px` lateral canvas padding with `8px` grid gap and attributes (data-line="0", data-line="1", data-index="0").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"JOURNEYS WHICH DON'T EXIST IN GUIDEBOOKS. TREKKING, NOMADIC CULTURE, AND EXPEDITIO..."*
@@ -288,21 +288,23 @@ Scaffold `tour-kyrgyzstan-com` (`Tour Kyrgyzstan — Central Asia, unmapped`) wi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.76,0,.24,1)`
 - **Extracted Stylesheet Rules (`tour-kyrgyzstan-com`)**:
-- `root { --paper: FFFFFF; --ink: 000000; --ink-soft: rgba(0,0,0,.65); --ink-faint... }`
 - `html { scroll-behavior: smooth; overflow-x: hidden; -webkit-text-size-adjust: 1... }`
 - `img { display: block; max-width: 100%; }`
-- `body.intro-active .nav { display: none; }`
-- `.nav__mark img { filter: none; }`
+- `.nav.nav--dark { color: var(--ink); }`
+- `.nav__mark img { height: 28px; width: auto; }`
+- `.nav__links a { color: inherit; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.nav`**: `transition: color .35s ease, background .2s ease` extracted from `tour-kyrgyzstan-com` stylesheet.
 - **Selector `.nav__burger-line`**: `transition: transform .3s ease, top .3s ease, width .3s ease, left .3s ease` extracted from `tour-kyrgyzstan-com` stylesheet.
 - **Selector `.nav__mobile-menu`**: `transition: opacity .2s ease, transform .2s ease` extracted from `tour-kyrgyzstan-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.16,1,.3,1)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.section>`.
-- **Runtime Interaction Engine**: Integrates Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Framer Motion (`motion/react`) Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11869px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: CENTRAL ASIA LIKE YOU'VE NE... (0%) -> #founder (8%) -> Section @ 23% (23%) -> Section @ 38% (38%) -> IMMERSIVE NOMADIC EXPERIENCE (62%) -> WE ALSO PROVIDE PROFESSIONA... (77%) -> YOU STILL HAVE QUESTIONS? W... (93%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/index.html` (other, direct), `/gallery.html` (other, direct), `/expeditions.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`tour-kyrgyzstan-com`)**: Orchestrate `<section.hero>` (`CENTRAL ASIA LIKE YOU'VE NEVER IM...`, `49.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.16,1,.3,1)` and spring `{ stiffness: 260, damping: 24, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`tour-kyrgyzstan-com`)**: Implement `native` progression up to `11869px` across `8` chapters via Framer Motion (`motion/react`) (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tour-kyrgyzstan-com`)**: CENTRAL ASIA LIKE YOU'VE NE... (0%) -> #founder (8%) -> Section @ 23% (23%) -> Section @ 38% (38%) -> IMMERSIVE NOMADIC EXPERIENCE (62%) -> WE ALSO PROVIDE PROFESSIONA... (77%) -> YOU STILL HAVE QUESTIONS? W... (93%) -> Footer (100%).
+- **Hover & State Micro-Physics (`tour-kyrgyzstan-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.section>` with `cubic-bezier(.16,1,.3,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`tour-kyrgyzstan-com`)**: Scaffold internal routes `/index.html` (other, direct), `/gallery.html` (other, direct), `/expeditions.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tour-kyrgyzstan-com`.

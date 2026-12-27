@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: opportunity-waltonfamilyfoundation-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "opportunity-waltonfamilyfoundation-org"
 status: analyzed
 capture: live
@@ -14,7 +14,8 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e7e72b`)"
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=6.53)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#12110e`)"
 ---
 
 # UI Design System & Master Generation Blueprint: opportunity-waltonfamilyfoundation-org
@@ -30,12 +31,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Access to Opportunity: Gallup Research · Walton Family Foundation** (`https://opportunity.waltonfamilyfoundation.org/`). Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help oppor...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e7e72b`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=6.53)
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#12110e`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#12110e` primary typography and `#e7e72b` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `SerrifCompressed` for display copy (`WHERE OPPORTUNITY TAKES ROOT`) with `Apple Color Emoji`.
-  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: .25rem`, padding `.25rem`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#12110e` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `SerrifCompressed` for display copy (`WHERE OPPORTUNITY TAKES ROOT`) with `Mona Sans` and `SFMono-Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: .25rem`, padding `.25rem`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -45,7 +47,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `39291px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `120rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.25rem` lateral canvas padding with `.25rem` grid gap.
-- **Border Radius Scale**: `var(--radius-lg)`, `var(--radius-xl)`.
+- **Border Radius Scale**: `9999px`, `0.5rem`, `0.75rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: .25rem`).
@@ -60,11 +62,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#12110e` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffff00` | `.bg-yellow { background-color: yellow }` (`#ffff00`) |
-| **Interactive Accent / Highlight** | `#e7e72b` | `var(--highlight)` in `:root` |
-| **Secondary / Muted Copy** | `#e7e72b` | live computed `h2` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#ff7f7f` | `50 { border-color: #ff7f7f }` |
+| **Interactive Accent / Highlight** | `#12110e` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#12110e` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#808080` | `.border-grey-800 { border-color: #808080 }` |
 | **Variable Token (`--green`)** | `#5f8763` | `var(--green)` in `:root` |
 | **Variable Token (`--teal`)** | `#337c83` | `var(--teal)` in `:root` |
 | **Variable Token (`--blue`)** | `#5a7580` | `var(--blue)` in `:root` |
@@ -96,14 +98,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 
 ### Font Family Stacks
 - **Display Typography**: `SerrifCompressed`.
-- **Primary Body Stack**: `Apple Color Emoji`.
-- **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
+- **Primary Body Stack**: `Mona Sans`.
+- **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 212.543px`, `line-height: 191.289px`, `font-weight: 400`, `letter-spacing: -3.825px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 50.5422px`, `line-height: 50.5422px`, `font-weight: 400`, `letter-spacing: -0.96px`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -113,11 +115,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.56,.64,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `opportunity-waltonfamilyfoundation-org` stylesheet.
-- **Selector `.MenuButton`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `opportunity-waltonfamilyfoundation-org` stylesheet.
-- **Selector `.MenuButton_Inner`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `opportunity-waltonfamilyfoundation-org` stylesheet.
+- **Selector `<header.antialiased>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `opportunity-waltonfamilyfoundation-org`.
+- **Selector `<section.lenis>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `opportunity-waltonfamilyfoundation-org`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.antialiased>` and `<section.bg-background>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `39291px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -138,7 +139,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.lenis> (w=1440px)                             | │
 │ | H1: WHERE OPPORTUNITY TAKES ROOT                                   | │
-│ | Substrate: #ffffff | Ink: #12110e | Accent: #e7e72b                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #12110e                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.bg-background>) max-w: 120rem              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,15 +174,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.antialiased> — `opportunity-waltonfamilyfoundation-org`)**:
-   - Landmark `<header class="antialiased">` (`1440x0px`) hosting `Access to Opportunity: Gallup Resear` navigation (`Privacy Policy · Terms of Use`), DOM attributes (`data-precedence="next"`, `data-lenis-prevent="true"`, `data-gtm-vis-polling-id252455071_20="69"`, `data-menu-background="true"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<header class="antialiased">` (`1440x0px`) hosting `Access to Opportunity: Gallup Resear` navigation (`Privacy Policy · Terms of Use`), DOM attributes (`data-lenis-prevent="true"`, `data-menu-link="true"`, `data-menu-link="true"`, `data-menu-link="true"`), and stylesheet rule `small { font-size:80% }`.
 2. **Hero Stage & Focal Lead (<section.lenis> — `WHERE OPPORTUNITY TAKES ROOT`)**:
-   - Landmark `<section class="lenis">` presenting display lead `WHERE OPPORTUNITY TAKES ROOT` and copy excerpt *"To build choice-filled lives. Our work helps create access to opp"* over `#ffffff` canvas and `#12110e` ink.
+   - Landmark `<section class="lenis">` presenting display lead `WHERE OPPORTUNITY TAKES ROOT` and copy excerpt *"To build choice-filled lives. Our work helps create access to opp"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.bg-background> — `Where opportunity takes root`)**:
-   - Landmark `<section class="bg-background">` rendering section `Where opportunity takes root` with copy *"The conditions that shape opportunity change over time. So we ask"*, asset references (`03_wvljxzi0as.css`, `0ji28_e_~fdtg.js`, `0nz2u-qe8z68i.js`, `0yjw-7sa79pfd.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
+   - Landmark `<section class="bg-background">` rendering section `Where opportunity takes root` with copy *"What Americans say about access to opportunity"*, asset references (`03_wvljxzi0as.css`, `manifest.webmanifest`, `opportunity.waltonfamilyfoundatio...`, `icon`), and grid rule `sub { bottom:-.25em }`.
 4. **Interactive Detail & Feature Matrix (<section.text-foreground> — `Opportunity enables people to fulf`)**:
-   - Landmark `<section class="text-foreground">` framing `Opportunity enables people to fulfill their highe...` and `What does opportunity mean today? What does oppor...` (*"Our partners at Gallup asked the American people to share their i"*) with `#ffff00` surface cards, `#e7e72b` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="text-foreground">` framing `Opportunity enables people to fulfill their highe...` and `What does opportunity mean today? What does oppor...` (*"Education Five-Year Priorities"*) with `#ffff00` surface cards, `#12110e` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
 5. **Colophon & Global Directory Footer (<footer.inset-x-0> — `https://opportunity.waltonfamilyfoundation.org/`)**:
-   - Landmark `<footer class="inset-x-0 bottom-0">` anchoring `Access to Opportunity: Gallup Re` footer links (`Privacy Policy · Terms of Use`), copy *"This is what they had to say."*, and `#ff7f7f` structural dividers.
+   - Landmark `<footer class="inset-x-0 bottom-0">` anchoring `Access to Opportunity: Gallup Re` footer links (`Privacy Policy · Terms of Use`), copy *"Environment Five-Year Priorities"*, and `#808080` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `WHERE OPPORTUNITY TAKES ROOT` · sticky/fixed elements: `3`
 - **Step 02** (`y=850px`, `2%`): Active landmark `Explore related content` · sticky/fixed elements: `1`
@@ -207,13 +208,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `opportunity-waltonfamilyfoundation-org` (**Access to Opportunity: Gallup Research · Walton Family Foundation** — `https://opportunity.waltonfamilyfoundation.org/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#e7e72b`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#12110e`).
 - **Identity & Domain Context**: Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help oppor...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#12110e`, **Accent / Highlight**: `#e7e72b`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#12110e`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#12110e` primary typography and `#e7e72b` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `SerrifCompressed` for display copy (`WHERE OPPORTUNITY TAKES ROOT`) with `Apple Color Emoji`.
-  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: .25rem`, padding `.25rem`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#12110e` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `SerrifCompressed` for display copy (`WHERE OPPORTUNITY TAKES ROOT`) with `Mona Sans` and `SFMono-Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: .25rem`, padding `.25rem`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `opportunity-waltonfamilyfoundation-org` in your global stylesheet:
@@ -241,11 +242,11 @@ Declare and consume these exact custom properties extracted from `opportunity-wa
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#12110e` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffff00` — grounded in `.bg-yellow { background-color: yellow }` (`#ffff00`)
-- **Interactive Accent / Highlight**: `#e7e72b` — grounded in `var(--highlight)` in `:root`
-- **Secondary / Muted Copy**: `#e7e72b` — grounded in live computed `h2` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#ff7f7f` — grounded in `50 { border-color: #ff7f7f }`
+- **Interactive Accent / Highlight**: `#12110e` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#12110e` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#808080` — grounded in `.border-grey-800 { border-color: #808080 }`
 - **Variable Token (`--green`)**: `#5f8763` — grounded in `var(--green)` in `:root`
 - **Variable Token (`--teal`)**: `#337c83` — grounded in `var(--teal)` in `:root`
 - **Variable Token (`--blue`)**: `#5a7580` — grounded in `var(--blue)` in `:root`
@@ -259,60 +260,61 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: .25rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding
 - **Media Queries**: `@media (max-width:640px)`, `@media (min-width:320px)`, `@media (min-width:390px)`, `@media (min-width:1512px)`
-- **Corner Radii**: `var(--radius-lg)`, `var(--radius-xl)`
+- **Corner Radii**: `9999px`, `0.5rem`, `0.75rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `SerrifCompressed`
-- **Body Font Stack**: `Apple Color Emoji`
-- **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
+- **Body Font Stack**: `Mona Sans`
+- **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 212.543px`, `line-height: 191.289px`, `font-weight: 400`, `letter-spacing: -3.825px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 50.5422px`, `line-height: 50.5422px`, `font-weight: 400`, `letter-spacing: -0.96px`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--default-mono-font-family: var(--font-mono)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `opportunity-waltonfamilyfoundation-org` (`Access to Opportunity: Gallup Research · Walton Family Foundation`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.antialiased> — `opportunity-waltonfamilyfoundation-org`)**:
-   - DOM & Selectors: Landmark `<header class="antialiased">` (`1440x0px`) hosting `Access to Opportunity: Gallup Resear` navigation (`Privacy Policy · Terms of Use`), DOM attributes (`data-precedence="next"`, `data-lenis-prevent="true"`, `data-gtm-vis-polling-id252455071_20="69"`, `data-menu-background="true"`), and stylesheet rule `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.antialiased> — `opportunity-waltonfamilyfoundation-org`)` (`opportunity-waltonfamilyfoundation-org`) adapts across `@media (max-width:640px)`, `@media (min-width:320px)`, `@media (min-width:390px)`, `@media (min-width:1512px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Privacy Policy · Terms of Use`.
+   - DOM & Selectors: Landmark `<header class="antialiased">` (`1440x0px`) hosting `Access to Opportunity: Gallup Resear` navigation (`Privacy Policy · Terms of Use`), DOM attributes (`data-lenis-prevent="true"`, `data-menu-link="true"`, `data-menu-link="true"`, `data-menu-link="true"`), and stylesheet rule `small { font-size:80% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.antialiased> — opportunity-waltonfamilyfoundation-org)** (`opportunity-waltonfamilyfoundation-org`) adapts across `@media (max-width:640px)`, `@media (min-width:320px)`, `@media (min-width:390px)`, `@media (min-width:1512px)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Privacy Policy · Terms of Use`.
 2. **Hero Stage & Focal Lead (<section.lenis> — `WHERE OPPORTUNITY TAKES ROOT`)**:
-   - DOM & Selectors: Landmark `<section class="lenis">` presenting display lead `WHERE OPPORTUNITY TAKES ROOT` and copy excerpt *"To build choice-filled lives. Our work helps create access to opp"* over `#ffffff` canvas and `#12110e` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#12110e` headline `WHERE OPPORTUNITY TAKES ROOT`.
+   - DOM & Selectors: Landmark `<section class="lenis">` presenting display lead `WHERE OPPORTUNITY TAKES ROOT` and copy excerpt *"To build choice-filled lives. Our work helps create access to opp"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `WHERE OPPORTUNITY TAKES ROOT`.
 3. **Primary Showcase & Content Grid (<section.bg-background> — `Where opportunity takes root`)**:
-   - DOM & Selectors: Landmark `<section class="bg-background">` rendering section `Where opportunity takes root` with copy *"The conditions that shape opportunity change over time. So we ask"*, asset references (`03_wvljxzi0as.css`, `0ji28_e_~fdtg.js`, `0nz2u-qe8z68i.js`, `0yjw-7sa79pfd.js`), and grid rule `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bg-background> — `Where opportunity takes root`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: .25rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bg-background">` rendering section `Where opportunity takes root` with copy *"What Americans say about access to opportunity"*, asset references (`03_wvljxzi0as.css`, `manifest.webmanifest`, `opportunity.waltonfamilyfoundatio...`, `icon`), and grid rule `sub { bottom:-.25em }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bg-background> — Where opportunity takes root)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: .25rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.text-foreground> — `Opportunity enables people to fulf`)**:
-   - DOM & Selectors: Landmark `<section class="text-foreground">` framing `Opportunity enables people to fulfill their highe...` and `What does opportunity mean today? What does oppor...` (*"Our partners at Gallup asked the American people to share their i"*) with `#ffff00` surface cards, `#e7e72b` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.text-foreground> — `Opportunity enables people to fulf`)` uses `var(--radius-lg)`, `var(--radius-xl)` radii, `#e7e72b` highlights, and assets (03_wvljxzi0as.css, 0ji28_e_~fdtg.js, 0nz2u-qe8z68i.js).
+   - DOM & Selectors: Landmark `<section class="text-foreground">` framing `Opportunity enables people to fulfill their highe...` and `What does opportunity mean today? What does oppor...` (*"Education Five-Year Priorities"*) with `#ffff00` surface cards, `#12110e` accents, and `table { text-indent:0;border-color:inherit;border-collapse:collapse }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.text-foreground> — Opportunity enables people to fulf)** uses `9999px`, `0.5rem`, `0.75rem` radii, `#12110e` highlights, and assets (03_wvljxzi0as.css, manifest.webmanifest, opportunity.waltonfamilyfoundatio...).
 5. **Colophon & Global Directory Footer (<footer.inset-x-0> — `https://opportunity.waltonfamilyfoundation.org/`)**:
-   - DOM & Selectors: Landmark `<footer class="inset-x-0 bottom-0">` anchoring `Access to Opportunity: Gallup Re` footer links (`Privacy Policy · Terms of Use`), copy *"This is what they had to say."*, and `#ff7f7f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.inset-x-0> — `https://opportunity.waltonfamilyfoundation.org/`)` aligns to `120rem` (non-`@media` desktop container stylesheet rule) with `.25rem` lateral canvas padding with `.25rem` grid gap and attributes (data-precedence="next", data-lenis-prevent="true", data-gtm-vis-polling-id252455071_20="69").
+   - DOM & Selectors: Landmark `<footer class="inset-x-0 bottom-0">` anchoring `Access to Opportunity: Gallup Re` footer links (`Privacy Policy · Terms of Use`), copy *"Environment Five-Year Priorities"*, and `#808080` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.inset-x-0> — https://opportunity.waltonfamilyfoundation.org/)** aligns to `120rem` (non-`@media` desktop container stylesheet rule) with `.25rem` lateral canvas padding with `.25rem` grid gap and attributes (data-lenis-prevent="true", data-menu-link="true", data-menu-link="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"To build choice-filled lives. Our work helps create access to opportunity so peopl..."*
-- Copy Excerpt 2: *"The conditions that shape opportunity change over time. So we asked the question:"*
-- Copy Excerpt 3: *"Our partners at Gallup asked the American people to share their insights and exper..."*
-- Copy Excerpt 4: *"This is what they had to say."*
+- Copy Excerpt 2: *"What Americans say about access to opportunity"*
+- Copy Excerpt 3: *"Education Five-Year Priorities"*
+- Copy Excerpt 4: *"Environment Five-Year Priorities"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.34,1.56,.64,1)`
 - **Extracted Stylesheet Rules (`opportunity-waltonfamilyfoundation-org`)**:
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `file-selector-button { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { vertical-align:baseline;font-size:75%;line-height:0;position:relative }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
+- `textarea { resize:vertical }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `opportunity-waltonfamilyfoundation-org` stylesheet.
-- **Selector `.MenuButton`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `opportunity-waltonfamilyfoundation-org` stylesheet.
-- **Selector `.MenuButton_Inner`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `opportunity-waltonfamilyfoundation-org` stylesheet.
+- **Selector `<header.antialiased>`**: `transition: opacity 0.3s cubic-bezier(0,0,.2,1), transform 0.3s cubic-bezier(0,0,.2,1)` calibrated for `opportunity-waltonfamilyfoundation-org`.
+- **Selector `<section.lenis>`**: `transition: transform 0.55s cubic-bezier(0,0,.2,1), opacity 0.55s cubic-bezier(0,0,.2,1)` calibrated for `opportunity-waltonfamilyfoundation-org`.
 - **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<header.antialiased>` and `<section.bg-background>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Lottie Vector Animation Player, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `39291px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: WHERE OPPORTUNITY TAKES ROOT (0%) -> Explore related content (2%) -> What does opportunity mean... (9%) -> Explore related content (15%) -> Lets go deeper... Lets go d... (20%) -> Lets go deeper... Lets go d... (27%) -> Lets go deeper... Lets go d... (33%) -> 50% of adults 50% of adults (38%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/working-with-nature-to-strengthen-opportunity` (other, direct), `/building-opportunity-through-stronger-communities` (other, direct), `/opportunity-grows-when-people-can-shape-their-path` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`opportunity-waltonfamilyfoundation-org`)**: Orchestrate `<section.lenis>` (`WHERE OPPORTUNITY TAKES ROOT`, `212.5px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`opportunity-waltonfamilyfoundation-org`)**: Implement `native` progression up to `39291px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`opportunity-waltonfamilyfoundation-org`)**: WHERE OPPORTUNITY TAKES ROOT (0%) -> Explore related content (2%) -> What does opportunity mean... (9%) -> Explore related content (15%) -> Lets go deeper... Lets go d... (20%) -> Lets go deeper... Lets go d... (27%) -> Lets go deeper... Lets go d... (33%) -> 50% of adults 50% of adults (38%).
+- **Navigation Drawer / Menu State (`opportunity-waltonfamilyfoundation-org`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`opportunity-waltonfamilyfoundation-org`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.lenis>` and `<section.bg-background>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`opportunity-waltonfamilyfoundation-org`)**: Scaffold internal routes `/working-with-nature-to-strengthen-opportunity` (other, direct), `/building-opportunity-through-stronger-communities` (other, direct), `/opportunity-grows-when-people-can-shape-their-path` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `opportunity-waltonfamilyfoundation-org`.

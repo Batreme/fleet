@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: namaha-healthcare"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://namaha.healthcare"
 final_url: "https://www.namaha.healthcare/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: matthisgarnier-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -28,7 +28,7 @@ http_status: 200
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 205.98px`, `line-height: 175.083px`, `font-weight: 400`); rule `h1` (`font-size: 18px`, `letter-spacing: 0`, `font-weight: 500`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 48.96px`, `line-height: 44.064px`, `font-weight: 400`, `letter-spacing: -2.2032px`); rule `h2` (`font-size: 13px`, `line-height: 1.4`, `letter-spacing: 0`, `font-weight: 500`)
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: clamp(26px,3vw,46px)`, `line-height: 1.15`, `letter-spacing: -.025em`, `font-weight: 500`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 16.2px`, `font-weight: 400`); CSS variables `--mono-font: var(--font-areal), system-ui, sans-serif`, `--font-areal-mono: "arealMono", "arealMono Fallback", ui-monospace, monospace`, `--font-mono: var(--font-areal-mono), ui-monospace, monospace`; rule `.meta` (`font-size: 11px`, `line-height: 1.25`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 12px`, `line-height: 16.2px`, `font-weight: 400`); CSS variables `--mono-font: var(--font-areal), system-ui, sans-serif`, `--font-areal-mono: "arealMono", "arealMono Fallback", ui-monospace, monospace`, `--font-mono: var(--font-areal-mono), ui-monospace, monospace`; rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -36,10 +36,10 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ececec` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#181818` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fcfcfc` | live computed `section` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#2c6be7` | `var(--nfl-brand)` in `:root` |
-| **Secondary / Muted Copy** | `#19a4dc` | `var(--room-ink-cyan)` in `:root` |
+| **Secondary / Muted Copy** | `#6a6a6a` | live computed `a` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#c1c1c1` | `.sc-ball-body { stroke: #c1c1c1 }` |
 | **Variable Token (`--g-1`)** | `#fafafa` | `var(--g-1)` in `:root` |
 | **Variable Token (`--g-2`)** | `#f3f3f3` | `var(--g-2)` in `:root` |
@@ -47,11 +47,10 @@ http_status: 200
 | **Variable Token (`--g-5`)** | `#d4d4d4` | `var(--g-5)` in `:root` |
 | **Variable Token (`--g-6`)** | `#bcbcbc` | `var(--g-6)` in `:root` |
 | **Variable Token (`--g-7`)** | `#8e8e8e` | `var(--g-7)` in `:root` |
-| **Variable Token (`--g-8`)** | `#6a6a6a` | `var(--g-8)` in `:root` |
 | **Variable Token (`--g-9`)** | `#474747` | `var(--g-9)` in `:root` |
 | **Variable Token (`--g-10`)** | `#2a2a2a` | `var(--g-10)` in `:root` |
+| **Variable Token (`--g-11`)** | `#181818` | `var(--g-11)` in `:root` |
 | **Variable Token (`--g-12`)** | `#0a0a0a` | `var(--g-12)` in `:root` |
-| **Variable Token (`--shade`)** | `#000000` | `var(--shade)` in `:root` |
 | **Variable Token (`--sticker-paper`)** | `#f7f4ec` | `var(--sticker-paper)` in `:root` |
 
 ---
@@ -80,12 +79,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.topbar> — `matthisgarnier-com`)**:
-   - Landmark `<nav class="topbar">` (`1440x28px`) hosting `Matthis Garnier · Head of Creative E` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="light"`, `data-three="off"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `areal_724eab9-module__J7fCQG__cla... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`.
-2. **Hero Stage & Focal Lead (<section.story-desk-module__g7DRpa__win> — `matthis garnier`)**:
-   - Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__cover">` presenting display lead `matthis garnier` and copy excerpt *"NYC 16:01 LA 13:01 PAR 22:01 TUL 16:01 NYC 16:01 LA 13:01 PAR 22:"* over `#ececec` canvas and `#181818` ink.
-3. **Primary Showcase & Content Grid (<section.story-desk-module__g7DRpa__index> — `Matthis Garnier`)**:
-   - Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__index">` rendering section `Matthis Garnier` with copy *"Head of Creative Engineering at Polymarket"*, asset references (`7ebf22b5a21034f8-s.p.3strvg7o-g5v...`, `ABCArealMonoVariable-s.p.28z6jix4...`, `ABCArealVariable-s.p.0r-_z7ct5is3...`, `DaftFont-s.p.1r6c1opwgow9_.woff2`), and grid rule `.areal_724eab9-module__J7fCQG__va... { --font-areal:"areal", "areal Fallback", system-ui, sans-serif }`.
-4. **Interactive Detail & Feature Matrix (<section.story-desk-module__g7DRpa__year> — `Building for an information market`)**:
-   - Landmark `<section class="story-desk-module__g7DRpa__win story-desk-module__g7DRpa__year">` framing `Building for an information market.` and `questions are everything, on tape` (*"Founded Cohem, a creative and consulting studio for small and mid"*) with `#fcfcfc` surface cards, `#2c6be7` accents, and `lmono_17dd977-module__Rb1R-a__cla... { font-family:arealMono,arealMono Fallback,ui-monospace,monospace;font-sty... }`.
+   - Landmark `<nav class="topbar">` (`1440x28px`) hosting `Matthis Garnier · Head of Creative E` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-theme="light"`, `data-three="off"`, `data-hl`, `data-silent="true"`), and stylesheet rule `.areal_724eab9-module__J7fCQG__cl... { font-family:areal,areal Fallback,system-ui,sans-serif;font-style:normal }`.
+2. **Hero Stage & Focal Lead (<section.mecard> — `matthis garnier`)**:
+   - Landmark `<section class="mecard">` presenting display lead `matthis garnier` and copy excerpt *"Head of Creative Engineering at Polymarket"* over `#ececec` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.mecard:nth(2)> — `Matthis Garnier`)**:
+   - Landmark `<section class="mecard">` rendering section `Matthis Garnier` with copy *"Founded Cohem, a creative and consulting studio for small and mid"*, asset references (`7ebf22b5a21034f8-s.p.3strvg7o-g5v...`, `ABCArealMonoVariable-s.p.28z6jix4...`, `ABCArealVariable-s.p.0r-_z7ct5is3...`, `DaftFont-s.p.1r6c1opwgow9_.woff2`), and grid rule `.arealmono_17dd977-module__Rb1R-a... { --font-areal-mono:"arealMono", "arealMono Fallback", ui-monospace, monos... }`.
+4. **Interactive Detail & Feature Matrix (<section.mecard:nth(3)> — `Building for an information market`)**:
+   - Landmark `<section class="mecard">` framing `Building for an information market.` and `Posters` (*"Finsweet Multidisciplinary Designer"*) with `#fcfcfc` surface cards, `#2c6be7` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.taskbar> — `https://matthisgarnier.com`)**:
-   - Landmark `<footer class="taskbar">` anchoring `Matthis Garnier · Head of Creati` footer links (`Overview · Index · Archive · About · Contact`), copy *"Finsweet Multidisciplinary Designer"*, and `#c1c1c1` structural dividers.
+   - Landmark `<footer class="taskbar">` anchoring `Matthis Garnier · Head of Creati` footer links (`Overview · Index · Archive · About · Contact`), copy *"Multidisciplinary Designer"*, and `#c1c1c1` structural dividers.

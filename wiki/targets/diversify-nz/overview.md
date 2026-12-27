@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: diversify-nz"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://diversify.nz"
 final_url: "https://www.diversify.nz/"
 status: analyzed

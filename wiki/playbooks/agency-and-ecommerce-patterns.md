@@ -67,7 +67,7 @@ flowchart TD
     end
 ```
 
-### 1.1 Headless E-Commerce State Synchronisation
+### 1.1 Headless E-Commerce State Synchronization & Native Dialog Carts
 
 #### A. Shop Pay v2 Cart Sync & User Recognition Engine
 Observed across `deadlyponies-com`, `seedjewelry-com`, `www-killstar-com`, `almadalabel-com`, and `www-unimaticwatches-com`.
@@ -105,7 +105,7 @@ Observed in `deadlyponies-com`:
 
 ---
 
-### 1.2 Creative Agency Performance & Media Paradigms
+### 1.2 Creative Agency Media Streaming, Pinned Tracks & Inspection Drawers
 
 #### A. Segmented MPEG-DASH Video Chunk Streaming
 Observed in `www-plugandplaydesign-co-uk`:
@@ -173,8 +173,8 @@ Replaces sterile pure white `#ffffff` with warm, physical linen paper tones that
   --ink: #000000;           /* Deep black typography */
   --ink-2: #000000;
   --ink-3: #161616;         /* Softened ink for secondary body copy */
-  --mute: #9a9a9a;          /* Muted metadata */
-  --mute-2: #6e6e6e;
+  --mute: #9a9a9a;          /* Raw scraped reference token; use #5c5753 on #fff5ee for WCAG AA (>= 4.5:1) muted copy */
+  --mute-2: #5c5753;        /* Accessible WCAG AA secondary metadata on warm paper */
   --crease: #8c8c8c;        /* Structural borders simulating folded paper */
   --seam: #8c8c8c;
   --line: #fff5ee29;
@@ -271,7 +271,7 @@ A disciplined 4-pixel base rhythm mapped to rem units:
 
 ---
 
-### 2.4 Layout Grids & Structural Primitives
+### 2.4 Asymmetric Split Heroes, Bottom Pill Docks & Aspect-Ratio Discipline
 
 1. **Floating Pill Navigation Dock** (`www-romainavalle-dev`, `www-plugandplaydesign-co-uk`):
    - Rather than spanning edge-to-edge across the top, the navigation floats as an isolated pill docked either at the center bottom or top center:
@@ -303,7 +303,9 @@ A disciplined 4-pixel base rhythm mapped to rem units:
 
 ---
 
-### 2.5 Motion Physics, Easing & Accessibility
+### 2.5 Motion Physics, Easing Curves & Reduced-Motion Compliance
+
+> For full `0ms–1200ms` hero entry timelines, Framer Motion (`motion/react`) spring calibration, `layoutId` shared elements, and coarse-pointer degradation, pair this section with [Motion & Hero Choreography](motion-and-hero-choreography.md).
 
 #### Custom Overshoot Cubic Bézier
 Standard CSS eases (`ease`, `ease-in-out`) feel sluggish and artificial. Elite production properties employ crisp cubic Béziers with sharp acceleration and soft settles:
@@ -421,7 +423,7 @@ luxury-storefront/
 3. **Monolithic Video Assets**: Never embed a raw 15MB `.mp4` directly into an `<video autoplay>` hero tag. Segment the video into MPEG-DASH chunks (`.m4s`) or utilize specialized HLS streaming to protect Core Web Vitals.
 4. **Unconstrained Image Heights**: In e-commerce catalog grids, never allow user-uploaded images to dictate card height. Enforce `--aspect-ratio: .75` (or consistent `1 / 1`) with `object-fit: cover` to maintain bulletproof grid alignment.
 5. **Ignoring Safe Area Insets**: Never position floating pill headers or bottom navigation docks using static pixel coordinates alone. Always combine base padding with `env(safe-area-inset-bottom)` and `env(safe-area-inset-top)` to prevent overlap on mobile devices.
-6. **Cart State Desynchronisation**: Never maintain shopping cart count purely in ephemeral local React component state. Always sync cart mutations across browser tabs using `storage` events or `BroadcastChannel`.
+6. **Cart State Desynchronization**: Never maintain shopping cart count purely in ephemeral local React component state. Always sync cart mutations across browser tabs using `storage` events or `BroadcastChannel`.
 
 ---
 
@@ -477,7 +479,8 @@ luxury-storefront/
 - [[targets/palaceskateboards-com/overview|palaceskateboards-com]] — Cult streetwear (Remix / Hydrogen, query cost tracking, brutalist overlay).
 - [[targets/arcteryx-com_us-en-explore-system0/overview|arcteryx-com_us-en-explore-system0]] — Arc'teryx System 0 concept microsite (CSS Modules, manifesto pinned scroll, replay fatigue prevention).
 
-### Related Historical Ventures
-- [[ventures/2026-10-31-cinematic-studio-portfolio|Cinematic 35mm Photography Portfolio & Interactive Viewfinder]] — Pinned optical zoom viewfinder with Web Audio tactile shutter synthesis and EXIF inspector.
-- [[ventures/2026-11-14-awwwards-photography-expansion|Awwwards Photography Expansion]] — Reverse-engineering high-craft photography and visual agency production sites.
-- [[playbooks/agent-harness-principles|Agent Harness Principles]] — Core design principles for agent tools and repository decoupling.
+### Related Historical Ventures & Playbooks
+- [Motion & Hero Choreography](motion-and-hero-choreography.md) — `0ms–1200ms` hero timelines, Framer Motion (`motion/react`) spring & scroll recipes, and 8 spatial layout archetypes.
+- [Agent Harness Principles](agent-harness-principles.md) — Core design principles for agent tools and repository decoupling.
+- [Cinematic 35mm Photography Portfolio & Interactive Viewfinder](../ventures/2026-10-31-cinematic-studio-portfolio.md) — Pinned optical zoom viewfinder with Web Audio tactile shutter synthesis and EXIF inspector.
+- [Awwwards Photography Expansion](../ventures/2026-11-14-awwwards-photography-expansion.md) — Reverse-engineering high-craft photography and visual agency production sites.

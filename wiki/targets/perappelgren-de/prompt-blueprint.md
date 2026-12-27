@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: perappelgren-de"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "perappelgren-de"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Per Appelgren · Fashion & Beauty Photographer, Paris & Berlin** (`https://perappelgren.de/`). Per Appelgren is a Paris and Berlin based photographer working across fashion, beauty, editorial, and commercial image-making.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#213547`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0f0f15` primary typography and `#213547` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#213547` accents.
   - **Grounded Typographic Hierarchy**: Uses `neueMontreal` across display (`Per Appelgren · Fashion & Beauty Pho`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2px`, padding `216px`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2px`, padding `0px`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ---
 
@@ -44,12 +44,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 ### Viewport Allocation & Container Geometry
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=0px` / doc `900px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
-- **Canvas Lateral Padding & Spacing**: `216px` lateral canvas padding with `2px` grid gap.
-- **Border Radius Scale**: `4px`, `32px`, `var(--radius-lg)`, `999px`.
+- **Canvas Lateral Padding & Spacing**: `0px` lateral canvas padding with `2px` grid gap.
+- **Border Radius Scale**: `4px`, `32px`, `9999px`, `0.5rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2px`).
-- **Mobile Layout**: Single-column vertical stack at `390px` viewport width with `216px` horizontal padding.
+- **Mobile Layout**: Single-column vertical stack at `390px` viewport width with `0px` horizontal padding.
 - **Extracted CSS Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`.
 
 ---
@@ -60,12 +60,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0f0f15` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#1f1f2b` | `:hover { background-color: #1f1f2b }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#f2f2f2` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#213547` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#33333d` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#33333d` | hairline divider derived from live computed `p` `color` (`computed_styles.json`) |
-| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
+| **Structural Hairline Border** | `#c7c7c7` | calibrated hairline divider step between `#ffffff` and `#000000` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -97,10 +96,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: observed font-size ladder: `22px`, `16px`, `29px`, `10px`, `1em`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 29px`, `line-height: 1.08`, `font-weight: 600`).
 - **Section Heading (`H2`)**: live computed `h3 (primary section heading)` (`font-size: 22px`, `line-height: 28px`, `font-weight: 400`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,14 +109,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 - **Extracted Timing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `layer theme`**: `transition: .15s` extracted from `perappelgren-de` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `perappelgren-de` stylesheet.
-- **Selector `transform\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `perappelgren-de` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<nav.home-nav>` and `<section.w-full>`.
+- **Selector `input:-webkit-autofill`**: `transition: background-color 5000s ease-in-out` extracted from `perappelgren-de` stylesheet.
+- **Selector `input:-webkit-autofill:focus`**: `transition: background-color 5000s ease-in-out` extracted from `perappelgren-de` stylesheet.
+- **Selector `textarea:-webkit-autofill`**: `transition: background-color 5000s ease-in-out` extracted from `perappelgren-de` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<nav.home-nav>` and `<section.h-auto>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `8` desktop keyframes).
-- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
+- **Detected Scroll / Motion Libraries**: `WebGL/Canvas`, `Lenis`.
 - **Route Transition Architecture**: First internal navigation (`/work`) measured as `SPA` in `1833ms`.
 
 ---
@@ -133,14 +132,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.relative> (w=1440px)                          | │
 │ | H1: Per Appelgren · Fashion & Beauty Photographer, P               | │
-│ | Substrate: #ffffff | Ink: #0f0f15 | Accent: #213547                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #213547                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.w-full>) max-w: 96rem                      | │
+│ | SHOWCASE GRID (<section.h-auto>) max-w: 96rem                      | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Featured Work & Interactive  |  | Technical Architecture & Nar | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.h-auto>) — Global Directory & Co           | │
+│ | DETAIL MODULE (<section.bg-transparent>) — Global Directory & Co   | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.z-42>       ) | https://perappelgren.de/             │
 └────────────────────────────────────────────────────────────────────────┘
@@ -156,11 +155,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 │ | HERO STAGE (<section.relative>) — 390px Vertical Lead              | │
 │ | H1: Per Appelgren · Fashion & Beauty Photographer, P               | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.w-full>) — 1-Col Stack                    | │
+│ | SHOWCASE STACK (<section.h-auto>) — 1-Col Stack                    | │
 │ | [ Item 1: Featured Work & Interactive Showcase                   ] | │
 │ | [ Item 2: Technical Architecture & Narrative                     ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.h-auto>) — 1-Col (Global Directory &)       | │
+│ | DETAIL STACK (<section.bg-transparent>) — 1-Col (Global Directory &) │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.z-42>       ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -168,15 +167,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#2
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.home-nav> — `perappelgren-de`)**:
-   - Landmark `<nav class="home-nav top-0">` (`1440x40px`) hosting `Per Appelgren · Fashion & Beauty Pho` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r182"`, `data-gallery-title-track="true"`, `data-cursor="arrow"`), and stylesheet rule `real_94799760-module__C5EBEW__cla... { font-family:neueMontreal,neueMontreal Fallback }`.
+   - Landmark `<nav class="home-nav top-0">` (`1440x40px`) hosting `Per Appelgren · Fashion & Beauty Pho` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r182"`, `data-gallery-title-track="true"`, `data-cursor="arrow"`, `data-cursor="arrow"`), and stylesheet rule `.vemior_bd07f20d-module__cotiFq__... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `Per Appelgren · Fashion & Beauty P`)**:
-   - Landmark `<section class="relative w-full">` presenting display lead `Per Appelgren · Fashion & Beauty Photographer, P` and copy excerpt *"Hi! I am Per! I'm a German-Swedish photographer based between Par"* over `#ffffff` canvas and `#0f0f15` ink.
-3. **Primary Showcase & Content Grid (<section.w-full> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<section class="relative w-full">` rendering section `Featured Work & Interactive Showcase` with copy *"CASABLANCA PRE-FALL ´26 CAMPAIGN"*, asset references (`vemior-s.p.0loat6znd6m5-.otf`, `12mrv9~q-_9yg.css`, `0wjx1qarcnur7.js`, `14x4ulv7j4.e5.js`), and grid rule `treal_94799760-module__C5EBEW__va... { --font-neue-montreal:"neueMontreal", "neueMontreal Fallback" }`.
-4. **Interactive Detail & Feature Matrix (<section.h-auto> — `Technical Architecture & Narrative`)**:
-   - Landmark `<section class="h-auto relative">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"ARCHIVE A R C H I V E"*) with `#1f1f2b` surface cards, `#213547` accents, and `mior_bd07f20d-module__cotiFq__cla... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`.
+   - Landmark `<section class="relative w-full">` presenting display lead `Per Appelgren · Fashion & Beauty Photographer, P` and copy excerpt *"Hi! I am Per! I'm a German-Swedish photographer based between Par"* over `#ffffff` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.h-auto> — `Featured Work & Interactive Showca`)**:
+   - Landmark `<section class="h-auto relative">` rendering section `Featured Work & Interactive Showcase` with copy *"ARCHIVE A R C H I V E"*, asset references (`vemior-s.p.0loat6znd6m5-.otf`, `12mrv9~q-_9yg.css`, `perappelgren.de`), and grid rule `small { font-size:80% }`.
+4. **Interactive Detail & Feature Matrix (<section.bg-transparent> — `Technical Architecture & Narrative`)**:
+   - Landmark `<section class="bg-transparent relative">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"CONTACT C O N T A C T"*) with `#f2f2f2` surface cards, `#213547` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.z-42> — `https://perappelgren.de/`)**:
-   - Landmark `<footer class="z-42 relative">` anchoring `Per Appelgren · Fashion & Beauty` footer links (`Overview · Index · Archive · About · Contact`), copy *"CONTACT C O N T A C T"*, and `#33333d` structural dividers.
+   - Landmark `<footer class="z-42 relative">` anchoring `Per Appelgren · Fashion & Beauty` footer links (`Overview · Index · Archive · About · Contact`), copy *"My work blurs between the lines of fashion and beauty, defin"*, and `#c7c7c7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `4`
 - **Step 02** (`y=0px`, `8%`): Active landmark `Hero` · sticky/fixed elements: `4`
@@ -202,11 +201,11 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#213547`).
 - **Identity & Domain Context**: Per Appelgren is a Paris and Berlin based photographer working across fashion, beauty, editorial, and commercial image-making.
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0f0f15`, **Accent / Highlight**: `#213547`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#213547`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0f0f15` primary typography and `#213547` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#213547` accents.
   - **Grounded Typographic Hierarchy**: Uses `neueMontreal` across display (`Per Appelgren · Fashion & Beauty Pho`) and body copy, paired with `SFMono-Regular` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2px`, padding `216px`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: 2px`, padding `0px`) with `cubic-bezier(0,0,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `perappelgren-de` in your global stylesheet:
@@ -234,74 +233,75 @@ Declare and consume these exact custom properties extracted from `perappelgren-d
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0f0f15` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#1f1f2b` — grounded in `:hover { background-color: #1f1f2b }`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#f2f2f2` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#213547` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#33333d` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#33333d` — grounded in hairline divider derived from live computed `p` `color` (`computed_styles.json`)
-- **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
+- **Structural Hairline Border**: `#c7c7c7` — grounded in calibrated hairline divider step between `#ffffff` and `#000000`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
 - **Mobile Viewport Reference**: `390×2616px` (multi-frame vertical journey filmstrip (2616px), `390px` standard mobile width).
 - **Container Max-Width**: `96rem` (non-`@media` desktop container stylesheet rule)
-- **Padding & Gutters**: `216px` lateral canvas padding with `2px` grid gap
+- **Padding & Gutters**: `0px` lateral canvas padding with `2px` grid gap
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2px`)
-- **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `216px` horizontal padding
+- **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `0px` horizontal padding
 - **Media Queries**: `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)`
-- **Corner Radii**: `4px`, `32px`, `var(--radius-lg)`, `999px`
+- **Corner Radii**: `4px`, `32px`, `9999px`, `0.5rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `neueMontreal`
 - **Body Font Stack**: `neueMontreal`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: observed font-size ladder: `22px`, `16px`, `29px`, `10px`, `1em`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 29px`, `line-height: 1.08`, `font-weight: 600`)
 - **H2 Section Rule**: live computed `h3 (primary section heading)` (`font-size: 22px`, `line-height: 28px`, `font-weight: 400`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `perappelgren-de` (`Per Appelgren · Fashion & Beauty Photographer, Paris & Berlin`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.home-nav> — `perappelgren-de`)**:
-   - DOM & Selectors: Landmark `<nav class="home-nav top-0">` (`1440x40px`) hosting `Per Appelgren · Fashion & Beauty Pho` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-engine="three.js r182"`, `data-gallery-title-track="true"`, `data-cursor="arrow"`), and stylesheet rule `real_94799760-module__C5EBEW__cla... { font-family:neueMontreal,neueMontreal Fallback }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.home-nav> — `perappelgren-de`)` (`perappelgren-de`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<nav class="home-nav top-0">` (`1440x40px`) hosting `Per Appelgren · Fashion & Beauty Pho` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-engine="three.js r182"`, `data-gallery-title-track="true"`, `data-cursor="arrow"`, `data-cursor="arrow"`), and stylesheet rule `.vemior_bd07f20d-module__cotiFq__... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.home-nav> — perappelgren-de)** (`perappelgren-de`) adapts across `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`, `@media (min-width:80rem)` with `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.relative> — `Per Appelgren · Fashion & Beauty P`)**:
-   - DOM & Selectors: Landmark `<section class="relative w-full">` presenting display lead `Per Appelgren · Fashion & Beauty Photographer, P` and copy excerpt *"Hi! I am Per! I'm a German-Swedish photographer based between Par"* over `#ffffff` canvas and `#0f0f15` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#0f0f15` headline `Per Appelgren · Fashion & Beauty Photographer, P`.
-3. **Primary Showcase & Content Grid (<section.w-full> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<section class="relative w-full">` rendering section `Featured Work & Interactive Showcase` with copy *"CASABLANCA PRE-FALL ´26 CAMPAIGN"*, asset references (`vemior-s.p.0loat6znd6m5-.otf`, `12mrv9~q-_9yg.css`, `0wjx1qarcnur7.js`, `14x4ulv7j4.e5.js`), and grid rule `treal_94799760-module__C5EBEW__va... { --font-neue-montreal:"neueMontreal", "neueMontreal Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.w-full> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `216px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.h-auto> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<section class="h-auto relative">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"ARCHIVE A R C H I V E"*) with `#1f1f2b` surface cards, `#213547` accents, and `mior_bd07f20d-module__cotiFq__cla... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.h-auto> — `Technical Architecture & Narrative`)` uses `4px`, `32px`, `var(--radius-lg)`, `999px` radii, `#213547` highlights, and assets (vemior-s.p.0loat6znd6m5-.otf, 12mrv9~q-_9yg.css, 0wjx1qarcnur7.js).
+   - DOM & Selectors: Landmark `<section class="relative w-full">` presenting display lead `Per Appelgren · Fashion & Beauty Photographer, P` and copy excerpt *"Hi! I am Per! I'm a German-Swedish photographer based between Par"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Per Appelgren · Fashion & Beauty Photographer, P`.
+3. **Primary Showcase & Content Grid (<section.h-auto> — `Featured Work & Interactive Showca`)**:
+   - DOM & Selectors: Landmark `<section class="h-auto relative">` rendering section `Featured Work & Interactive Showcase` with copy *"ARCHIVE A R C H I V E"*, asset references (`vemior-s.p.0loat6znd6m5-.otf`, `12mrv9~q-_9yg.css`, `perappelgren.de`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.h-auto> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `0px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.bg-transparent> — `Technical Architecture & Narrative`)**:
+   - DOM & Selectors: Landmark `<section class="bg-transparent relative">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"CONTACT C O N T A C T"*) with `#f2f2f2` surface cards, `#213547` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.bg-transparent> — Technical Architecture & Narrative)** uses `4px`, `32px`, `9999px`, `0.5rem` radii, `#213547` highlights, and assets (vemior-s.p.0loat6znd6m5-.otf, 12mrv9~q-_9yg.css, perappelgren.de).
 5. **Colophon & Global Directory Footer (<footer.z-42> — `https://perappelgren.de/`)**:
-   - DOM & Selectors: Landmark `<footer class="z-42 relative">` anchoring `Per Appelgren · Fashion & Beauty` footer links (`Overview · Index · Archive · About · Contact`), copy *"CONTACT C O N T A C T"*, and `#33333d` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.z-42> — `https://perappelgren.de/`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `216px` lateral canvas padding with `2px` grid gap and attributes (data-precedence="next", data-engine="three.js r182", data-gallery-title-track="true").
+   - DOM & Selectors: Landmark `<footer class="z-42 relative">` anchoring `Per Appelgren · Fashion & Beauty` footer links (`Overview · Index · Archive · About · Contact`), copy *"My work blurs between the lines of fashion and beauty, defin"*, and `#c7c7c7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.z-42> — https://perappelgren.de/)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `0px` lateral canvas padding with `2px` grid gap and attributes (data-engine="three.js r182", data-gallery-title-track="true", data-cursor="arrow").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Hi! I am Per! I'm a German-Swedish photographer based between Paris and Berlin, wi..."*
-- Copy Excerpt 2: *"CASABLANCA PRE-FALL ´26 CAMPAIGN"*
-- Copy Excerpt 3: *"ARCHIVE A R C H I V E"*
-- Copy Excerpt 4: *"CONTACT C O N T A C T"*
+- Copy Excerpt 2: *"ARCHIVE A R C H I V E"*
+- Copy Excerpt 3: *"CONTACT C O N T A C T"*
+- Copy Excerpt 4: *"My work blurs between the lines of fashion and beauty, defined by a bold use of co..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`perappelgren-de`)**:
-- `real_94799760-module__C5EBEW__cla... { font-family:neueMontreal,neueMontreal Fallback }`
-- `treal_94799760-module__C5EBEW__va... { --font-neue-montreal:"neueMontreal", "neueMontreal Fallback" }`
-- `mior_bd07f20d-module__cotiFq__cla... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`
-- `emior_bd07f20d-module__cotiFq__va... { --font-vemior:"vemior", "vemior Fallback" }`
-- `backdrop { box-sizing:border-box;border:0 solid;margin:0;padding:0 }`
+- `.vemior_bd07f20d-module__cotiFq__... { font-family:vemior,vemior Fallback;font-style:normal;font-weight:400 }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `layer theme`**: `transition: .15s` extracted from `perappelgren-de` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `perappelgren-de` stylesheet.
-- **Selector `transform\]`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `perappelgren-de` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<nav.home-nav>` and `<section.w-full>`.
+- **Selector `input:-webkit-autofill`**: `transition: background-color 5000s ease-in-out` extracted from `perappelgren-de` stylesheet.
+- **Selector `input:-webkit-autofill:focus`**: `transition: background-color 5000s ease-in-out` extracted from `perappelgren-de` stylesheet.
+- **Selector `textarea:-webkit-autofill`**: `transition: background-color 5000s ease-in-out` extracted from `perappelgren-de` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0,0,.2,1)`)**: Governs interactive state transitions across `<nav.home-nav>` and `<section.h-auto>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
-- **Multi-Page Routes**: Scaffold internal routes `/work` (listing, SPA) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`perappelgren-de`)**: Orchestrate `<section.relative>` (`Per Appelgren · Fashion & Beauty...`, `29.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0,0,.2,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`perappelgren-de`)**: Implement `wheel` progression up to `900px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`perappelgren-de`)**: Hero (0%) -> Hero (8%) -> Hero (17%) -> Hero (25%) -> Hero (33%) -> Hero (42%) -> Hero (50%) -> Hero (58%).
+- **Hover & State Micro-Physics (`perappelgren-de`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.h-auto>` with `cubic-bezier(0,0,.2,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`perappelgren-de`)**: Scaffold internal routes `/work` (listing, SPA) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `perappelgren-de`.

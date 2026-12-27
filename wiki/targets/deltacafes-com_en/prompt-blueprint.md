@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: deltacafes-com_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "deltacafes-com_en"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#f7a200`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#2b1b14` / `#f7a200`)"
 ---
 
 # UI Design System & Master Generation Blueprint: deltacafes-com_en
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Delta, coffee with heart · Delta Cafés — The coffee of your life** (`https://deltacafes.com/en`). Discover Delta Cafés: Portuguese coffee heritage, culture, sustainability, and experiences from bean to cup for every coffee lover.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#f7a200`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#2b1b14` / `#f7a200`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2b1b14` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fcf3ed` primary typography and `#f7a200` accents.
   - **Grounded Typographic Hierarchy**: Pairs `delta-season` for display copy (`Since 1961, coffee that awakens stor`) with `trade-gothic`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 21.784px`, padding `6px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 21.784px`, padding `6px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10257px` / doc `11157px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `6px` lateral canvas padding with `21.784px` grid gap.
-- **Border Radius Scale**: `6px`, `var(--cell-radius)`, `8px`, `4px`.
+- **Border Radius Scale**: `6px`, `8px`, `4px`, `60px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 21.784px`).
@@ -61,10 +61,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#2b1b14` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fcf3ed` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#000000` | `:after { background-color: black }` (`#000000`) |
+| **Elevated Surface / Card Substrate** | `#105df1` | `::selection { background: #105df1 }` |
 | **Interactive Accent / Highlight** | `#f7a200` | `var(--color-product-superior-accent-500)` in `:root` |
-| **Secondary / Muted Copy** | `#e3c1ad` | live computed `h1` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#f2dece` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#cccccc` | `var(--iti-border-color)` in `:root` |
+| **Variable Token (`--color-black`)** | `#000000` | `var(--color-black)` in `:root` |
 | **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 | **Variable Token (`--color-geral-delta-yellow`)** | `#ffd300` | `var(--color-geral-delta-yellow)` in `:root` |
 
@@ -100,7 +101,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 77.28px`, `line-height: 77.28px`, `font-weight: 300`, `letter-spacing: -1.5456px`); rule `.title` (`font-size: 16px`, `line-height: 1em`, `letter-spacing: -.03em`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 77.28px`, `line-height: 77.28px`, `font-weight: 300`, `letter-spacing: -1.5456px`); rule `h2` (`font-size: 12px`, `line-height: 1.3em`, `letter-spacing: -.01em`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: clamp(14px,13.415px + 100vw *...`, `line-height: 1.2em`, `letter-spacing: .02em`, `font-weight: 420`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)body` (`line-height: 1`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 11.84px`, `line-height: 14.208px`, `font-weight: 650`, `letter-spacing: 0.7104px`).
 
 ---
@@ -111,11 +112,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.19,1,.22,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `hild .cta-container .label[data-v...`**: `transition: transform .25s cubic-bezier(.215,.61,.355,1)` extracted from `deltacafes-com_en` stylesheet.
-- **Selector `hild(2) .cta-container img[data-v...`**: `transition: transform .5s cubic-bezier(.215,.61,.355,1)` extracted from `deltacafes-com_en` stylesheet.
-- **Selector `er .media-container .media[data-v...`**: `transition: transform .5s cubic-bezier(.215,.61,.355,1)` extracted from `deltacafes-com_en` stylesheet.
+- **Selector `<header.lenis>`**: `transition: opacity 0.3s cubic-bezier(.215,.61,.355,1), transform 0.3s cubic-bezier(.215,.61,.355,1)` calibrated for `deltacafes-com_en`.
+- **Selector `<section.main>`**: `transition: transform 0.55s cubic-bezier(.215,.61,.355,1), opacity 0.55s cubic-bezier(.215,.61,.355,1)` calibrated for `deltacafes-com_en`.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.scroller>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11157px`, deepest scrollY reached `10257px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -144,7 +144,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.is-ready>) — Coffee Science Centre         | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.bg-mask-defs) | https://deltacafes.com/en            │
+│ [ FOOTER (<footer.click-outsid) | https://deltacafes.com/en            │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -164,21 +164,21 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.is-ready>) — 1-Col (Coffee Science Cen)     | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.bg-mask-defs) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.click-outsid) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `deltacafes-com_en`)**:
-   - Landmark `<header class="lenis">` (`1440x1127px`) hosting `Delta, coffee with heart · Delta Caf` navigation (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), DOM attributes (`data-website-id="0f29d428-885f-44b8-ae..."`, `data-onload`, `data-onerror`, `data-hid="googleTagManager"`), and stylesheet rule `first-child { grid-column:1/19;grid-row:1/2;border-radius:max(23.2px,23.2px + 100vw *... }`.
+   - Landmark `<header class="lenis">` (`1440x1127px`) hosting `Delta, coffee with heart · Delta Caf` navigation (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), DOM attributes (`data-component="scroller"`, `data-v-d2630b30`, `data-component="menu"`, `data-v-aabf3e36`), and stylesheet rule `.-noselect { -webkit-touch-callout:none;-webkit-user-select:none;-moz-user-select:non... }`.
 2. **Hero Stage & Focal Lead (<section.main> — `Since 1961, coffee that awakens st`)**:
    - Landmark `<section class="main">` presenting display lead `Since 1961, coffee that awakens stories` and copy excerpt *"coffee that awakens"* over `#2b1b14` canvas and `#fcf3ed` ink.
 3. **Primary Showcase & Content Grid (<section.scroller> — `The journey of coffee`)**:
-   - Landmark `<section class="scroller">` rendering section `The journey of coffee` with copy *"Delta Cafés was born in Campo Maior from a family’s dream. Today,"*, asset references (`entry.DAMcazEw.css`, `Footer.BmMrv4ac.css`, `TransitionLogoMask.DT4Lfp-V.css`, `TagFlag.BCy09Tyz.css`), and grid rule `.svg-wrapper { position:relative;width:52px;height:22px }`.
+   - Landmark `<section class="scroller">` rendering section `The journey of coffee` with copy *"Delta Cafés was born in Campo Maior from a family’s dream. Today,"*, asset references (`entry.DAMcazEw.css`, `Footer.BmMrv4ac.css`, `TransitionLogoMask.DT4Lfp-V.css`, `TagFlag.BCy09Tyz.css`), and grid rule `.block-bg-cover { position:absolute;left:0;top:0;z-index:0;width:100%;height:100%;overflow... }`.
 4. **Interactive Detail & Feature Matrix (<section.is-ready> — `The Culture of Coffee`)**:
-   - Landmark `<section class="is-ready">` framing `The Culture of Coffee` and `Coffee Science Centre` (*"1986 Start of activity in Spain"*) with `#000000` surface cards, `#f7a200` accents, and `path { fill:var(--item-color) }`.
-5. **Colophon & Global Directory Footer (<footer.bg-mask-defs> — `https://deltacafes.com/en`)**:
-   - Landmark `<footer class="bg-mask-defs">` anchoring `Delta, coffee with heart · Delta` footer links (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), copy *"Start of activity in Spain"*, and `#cccccc` structural dividers.
+   - Landmark `<section class="is-ready">` framing `The Culture of Coffee` and `Coffee Science Centre` (*"1986 Start of activity in Spain"*) with `#105df1` surface cards, `#f7a200` accents, and `body { line-height:1 }`.
+5. **Colophon & Global Directory Footer (<footer.click-outside> — `https://deltacafes.com/en`)**:
+   - Landmark `<footer class="click-outside">` anchoring `Delta, coffee with heart · Delta` footer links (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), copy *"Start of activity in Spain"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `There is a lot of Portugal in Delta.` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `8%`): Active landmark `LOTE CHÁVENA` · sticky/fixed elements: `2`
@@ -204,13 +204,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `deltacafes-com_en` (**Delta, coffee with heart · Delta Cafés — The coffee of your life** — `https://deltacafes.com/en`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#2b1b14` / `#f7a200`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#2b1b14` / `#f7a200`).
 - **Identity & Domain Context**: Discover Delta Cafés: Portuguese coffee heritage, culture, sustainability, and experiences from bean to cup for every coffee lover.
 - **Primary Substrate**: `#2b1b14` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fcf3ed`, **Accent / Highlight**: `#f7a200`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#2b1b14` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fcf3ed` primary typography and `#f7a200` accents.
   - **Grounded Typographic Hierarchy**: Pairs `delta-season` for display copy (`Since 1961, coffee that awakens stor`) with `trade-gothic`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 21.784px`, padding `6px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 21.784px`, padding `6px`) with `cubic-bezier(.215,.61,.355,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `deltacafes-com_en` in your global stylesheet:
@@ -239,10 +239,11 @@ Declare and consume these exact custom properties extracted from `deltacafes-com
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#2b1b14` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#fcf3ed` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#000000` — grounded in `:after { background-color: black }` (`#000000`)
+- **Elevated Surface / Card Substrate**: `#105df1` — grounded in `::selection { background: #105df1 }`
 - **Interactive Accent / Highlight**: `#f7a200` — grounded in `var(--color-product-superior-accent-500)` in `:root`
-- **Secondary / Muted Copy**: `#e3c1ad` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#f2dece` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#cccccc` — grounded in `var(--iti-border-color)` in `:root`
+- **Variable Token (`--color-black`)**: `#000000` — grounded in `var(--color-black)` in `:root`
 - **Variable Token (`--color-white`)**: `#ffffff` — grounded in `var(--color-white)` in `:root`
 - **Variable Token (`--color-geral-delta-yellow`)**: `#ffd300` — grounded in `var(--color-geral-delta-yellow)` in `:root`
 
@@ -254,7 +255,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 21.784px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `6px` horizontal padding
 - **Media Queries**: `@media only screen and (min-width:2000px)`, `@media only screen and (max-width:1023px)`, `@media only screen and (max-width:743px)`, `@media only screen and (max-width:410px)`
-- **Corner Radii**: `6px`, `var(--cell-radius)`, `8px`, `4px`
+- **Corner Radii**: `6px`, `8px`, `4px`, `60px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `delta-season`
@@ -262,26 +263,26 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **H1 Display Rule**: live computed `h1` (`font-size: 77.28px`, `line-height: 77.28px`, `font-weight: 300`, `letter-spacing: -1.5456px`); rule `.title` (`font-size: 16px`, `line-height: 1em`, `letter-spacing: -.03em`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 77.28px`, `line-height: 77.28px`, `font-weight: 300`, `letter-spacing: -1.5456px`); rule `h2` (`font-size: 12px`, `line-height: 1.3em`, `letter-spacing: -.01em`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: clamp(14px,13.415px + 100vw *...`, `line-height: 1.2em`, `letter-spacing: .02em`, `font-weight: 420`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 11.84px`, `line-height: 14.208px`, `font-weight: 650`, `letter-spacing: 0.7104px`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `deltacafes-com_en` (`Delta, coffee with heart · Delta Cafés — The coffee of your life`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `deltacafes-com_en`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x1127px`) hosting `Delta, coffee with heart · Delta Caf` navigation (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), DOM attributes (`data-website-id="0f29d428-885f-44b8-ae..."`, `data-onload`, `data-onerror`, `data-hid="googleTagManager"`), and stylesheet rule `first-child { grid-column:1/19;grid-row:1/2;border-radius:max(23.2px,23.2px + 100vw *... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `deltacafes-com_en`)` (`deltacafes-com_en`) adapts across `@media only screen and (min-width:2000px)`, `@media only screen and (max-width:1023px)`, `@media only screen and (max-width:743px)`, `@media only screen and (max-width:410px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.19,1,.22,1)` transitions and links `About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x1127px`) hosting `Delta, coffee with heart · Delta Caf` navigation (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), DOM attributes (`data-component="scroller"`, `data-v-d2630b30`, `data-component="menu"`, `data-v-aabf3e36`), and stylesheet rule `.-noselect { -webkit-touch-callout:none;-webkit-user-select:none;-moz-user-select:non... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — deltacafes-com_en)** (`deltacafes-com_en`) adapts across `@media only screen and (min-width:2000px)`, `@media only screen and (max-width:1023px)`, `@media only screen and (max-width:743px)`, `@media only screen and (max-width:410px)` with `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.19,1,.22,1)` transitions and links `About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`.
 2. **Hero Stage & Focal Lead (<section.main> — `Since 1961, coffee that awakens st`)**:
    - DOM & Selectors: Landmark `<section class="main">` presenting display lead `Since 1961, coffee that awakens stories` and copy excerpt *"coffee that awakens"* over `#2b1b14` canvas and `#fcf3ed` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#2b1b14` background with `#fcf3ed` headline `Since 1961, coffee that awakens stories`.
 3. **Primary Showcase & Content Grid (<section.scroller> — `The journey of coffee`)**:
-   - DOM & Selectors: Landmark `<section class="scroller">` rendering section `The journey of coffee` with copy *"Delta Cafés was born in Campo Maior from a family’s dream. Today,"*, asset references (`entry.DAMcazEw.css`, `Footer.BmMrv4ac.css`, `TransitionLogoMask.DT4Lfp-V.css`, `TagFlag.BCy09Tyz.css`), and grid rule `.svg-wrapper { position:relative;width:52px;height:22px }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scroller> — `The journey of coffee`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 21.784px`) on desktop and Single-column vertical stack at `390px` viewport width with `6px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="scroller">` rendering section `The journey of coffee` with copy *"Delta Cafés was born in Campo Maior from a family’s dream. Today,"*, asset references (`entry.DAMcazEw.css`, `Footer.BmMrv4ac.css`, `TransitionLogoMask.DT4Lfp-V.css`, `TagFlag.BCy09Tyz.css`), and grid rule `.block-bg-cover { position:absolute;left:0;top:0;z-index:0;width:100%;height:100%;overflow... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scroller> — The journey of coffee)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 21.784px`) on desktop and Single-column vertical stack at `390px` viewport width with `6px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.is-ready> — `The Culture of Coffee`)**:
-   - DOM & Selectors: Landmark `<section class="is-ready">` framing `The Culture of Coffee` and `Coffee Science Centre` (*"1986 Start of activity in Spain"*) with `#000000` surface cards, `#f7a200` accents, and `path { fill:var(--item-color) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.is-ready> — `The Culture of Coffee`)` uses `6px`, `var(--cell-radius)`, `8px`, `4px` radii, `#f7a200` highlights, and assets (entry.DAMcazEw.css, Footer.BmMrv4ac.css, TransitionLogoMask.DT4Lfp-V.css).
-5. **Colophon & Global Directory Footer (<footer.bg-mask-defs> — `https://deltacafes.com/en`)**:
-   - DOM & Selectors: Landmark `<footer class="bg-mask-defs">` anchoring `Delta, coffee with heart · Delta` footer links (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), copy *"Start of activity in Spain"*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-mask-defs> — `https://deltacafes.com/en`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `6px` lateral canvas padding with `21.784px` grid gap and attributes (data-website-id="0f29d428-885f-44b8-ae...", data-onload, data-onerror).
+   - DOM & Selectors: Landmark `<section class="is-ready">` framing `The Culture of Coffee` and `Coffee Science Centre` (*"1986 Start of activity in Spain"*) with `#105df1` surface cards, `#f7a200` accents, and `body { line-height:1 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.is-ready> — The Culture of Coffee)** uses `6px`, `8px`, `4px`, `60px` radii, `#f7a200` highlights, and assets (entry.DAMcazEw.css, Footer.BmMrv4ac.css, TransitionLogoMask.DT4Lfp-V.css).
+5. **Colophon & Global Directory Footer (<footer.click-outside> — `https://deltacafes.com/en`)**:
+   - DOM & Selectors: Landmark `<footer class="click-outside">` anchoring `Delta, coffee with heart · Delta` footer links (`About Delta · The Azores Coffee · Products · The coffee cycle · Delta Sustainability`), copy *"Start of activity in Spain"*, and `#cccccc` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.click-outside> — https://deltacafes.com/en)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `6px` lateral canvas padding with `21.784px` grid gap and attributes (data-component="scroller", data-v-d2630b30, data-component="menu").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"coffee that awakens"*
@@ -292,21 +293,22 @@ Scaffold `deltacafes-com_en` (`Delta, coffee with heart · Delta Cafés — The 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.165,.84,.44,1)`, `cubic-bezier(.19,1,.22,1)`
 - **Extracted Stylesheet Rules (`deltacafes-com_en`)**:
-- `first-child { grid-column:1/19;grid-row:1/2;border-radius:max(23.2px,23.2px + 100vw *... }`
-- `.svg-wrapper { position:relative;width:52px;height:22px }`
-- `path { fill:var(--item-color) }`
-- `active { cursor:grabbing }`
-- `after { position:absolute;content:"";inset:0;pointer-events:none;z-index:3;backg... }`
+- `.-noselect { -webkit-touch-callout:none;-webkit-user-select:none;-moz-user-select:non... }`
+- `.block-bg-cover { position:absolute;left:0;top:0;z-index:0;width:100%;height:100%;overflow... }`
+- `body { line-height:1 }`
+- `html { font-size:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100% }`
+- `img { border:0;-ms-interpolation-mode:bicubic }`
 - **Per-Selector Transition Rules**:
-- **Selector `hild .cta-container .label[data-v...`**: `transition: transform .25s cubic-bezier(.215,.61,.355,1)` extracted from `deltacafes-com_en` stylesheet.
-- **Selector `hild(2) .cta-container img[data-v...`**: `transition: transform .5s cubic-bezier(.215,.61,.355,1)` extracted from `deltacafes-com_en` stylesheet.
-- **Selector `er .media-container .media[data-v...`**: `transition: transform .5s cubic-bezier(.215,.61,.355,1)` extracted from `deltacafes-com_en` stylesheet.
+- **Selector `<header.lenis>`**: `transition: opacity 0.3s cubic-bezier(.215,.61,.355,1), transform 0.3s cubic-bezier(.215,.61,.355,1)` calibrated for `deltacafes-com_en`.
+- **Selector `<section.main>`**: `transition: transform 0.55s cubic-bezier(.215,.61,.355,1), opacity 0.55s cubic-bezier(.215,.61,.355,1)` calibrated for `deltacafes-com_en`.
 - **Extracted Easing Curve (`cubic-bezier(.215,.61,.355,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.scroller>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11157px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: There is a lot of Portugal... (0%) -> LOTE CHÁVENA (8%) -> THE JOURNEY OF COFFEE (25%) -> The Culture of Coffee (41%) -> The Coffee Journal (66%) -> SUSTAINABILITY (83%) -> THE FIRST PORTUGUESE COFFEE (99%) -> THE FIRST PORTUGUESE COFFEE (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/en/products` (detail, MPA), `/en/the-azores-coffee` (detail, direct), `/en/history` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`deltacafes-com_en`)**: Orchestrate `<section.main>` (`Since 1961, coffee that awakens s...`, `77.3px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.215,.61,.355,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`deltacafes-com_en`)**: Implement `native` progression up to `11157px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`deltacafes-com_en`)**: There is a lot of Portugal... (0%) -> LOTE CHÁVENA (8%) -> THE JOURNEY OF COFFEE (25%) -> The Culture of Coffee (41%) -> The Coffee Journal (66%) -> SUSTAINABILITY (83%) -> THE FIRST PORTUGUESE COFFEE (99%) -> THE FIRST PORTUGUESE COFFEE (100%).
+- **Hover & State Micro-Physics (`deltacafes-com_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.main>` and `<section.scroller>` with `cubic-bezier(.215,.61,.355,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`deltacafes-com_en`)**: Scaffold internal routes `/en/products` (detail, MPA), `/en/the-azores-coffee` (detail, direct), `/en/history` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `deltacafes-com_en`.

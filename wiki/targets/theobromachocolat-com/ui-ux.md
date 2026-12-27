@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: theobromachocolat-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `theobromachocolat-com` (**Cure Your Chocolate Craving · Theobroma Chocolate**)
 - **Production URL**: [https://theobromachocolat.com/](https://theobromachocolat.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#ff0000`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#fff4e3` / `#1990c6`)
 - **Summary**: Shop handcrafted fine chocolate online at Theobroma Chocolate. Premium ingredients, small batch quality, and fast shipping. Order yours t...
 - **Total Clean CSS Variables Extracted**: `58` (curated live-grounded set below)
 
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `Bowlby One SC`
 - **Body Font Stack**: `Figtree`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h1: 6vw`; rule `h1` (`font-size: var(--h1)`)
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h2: 52px`; rule `h2` (`font-size: 1rem`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: var(--h4)`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h1: 6vw`; rule `).h1` (`font-size: var(--h1)`)
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h2: 52px`; rule `).h2` (`font-size: var(--h2)`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)p` (`font-size: 16px`, `font-weight: 500`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ---
 
@@ -37,10 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#fff4e3` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f6f7` | `.welcome { background-color: #f6f6f7 }` |
-| **Interactive Accent / Highlight** | `#ff0000` | `ion .hero--product-cta .product... { background-color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#d83594` | `var(--pink)` in `:root` |
-| **Structural Hairline Border** | `#ffffff` | `on.loading>.loading-overlay__sp... { stroke: #ffffff }` |
-| **Variable Token (`--color-foreground`)** | `#2f1b12` | `var(--color-foreground)` in `:root` |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
+| **Secondary / Muted Copy** | `#2f1b12` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#8c9196` | `.highlight a { border: #8c9196 }` |
 | **Variable Token (`--tint-green`)** | `#d7f087` | `var(--tint-green)` in `:root` |
 | **Variable Token (`--tint-eggshell`)** | `#fdf7ee` | `var(--tint-eggshell)` in `:root` |
 | **Variable Token (`--tint-brown`)** | `#452618` | `var(--tint-brown)` in `:root` |
@@ -74,12 +73,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.site-header> — `theobromachocolat-com`)**:
-   - Landmark `<header class="site-header">` (`1440x80px`) hosting `Cure Your Chocolate Craving · Theobr` navigation (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shopify`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `button { background-color:transparent;border:none }`.
+   - Landmark `<header class="site-header">` (`1440x80px`) hosting `Cure Your Chocolate Craving · Theobr` navigation (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), DOM attributes (`data-barba="wrapper"`, `data-section-id="cart-drawer"`, `data-event="toggle-cart"`, `data-link-color`), and stylesheet rule `button { background-color:transparent;border:none }`.
 2. **Hero Stage & Focal Lead (<div.mouse-follow> — `Pause mode: on Flavour: loud`)**:
    - Landmark `<div class="mouse-follow">` presenting display lead `Pause mode: on Flavour: loud` and copy excerpt *"YOUR CART IS CURRENTLY EMPTY."* over `#fff4e3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.mouse-follow:nth(2)> — `YOUR CART IS CURRENTLY EMPTY.`)**:
    - Landmark `<div class="mouse-follow">` rendering section `YOUR CART IS CURRENTLY EMPTY.` with copy *"Your cart is currently empty."*, asset references (`fonts.shopifycdn.com`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.button:hover:after { scale:1.05 }`.
 4. **Interactive Detail & Feature Matrix (<div.mouse-follow:nth(3)> — `Your cart is currently empty.`)**:
-   - Landmark `<div class="mouse-follow">` framing `Your cart is currently empty.` and `FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN ` (*"FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-Y"*) with `#f6f6f7` surface cards, `#ff0000` accents, and `.Accordion .Accordion--tab-trigger { overflow:hidden }`.
+   - Landmark `<div class="mouse-follow">` framing `Your cart is currently empty.` and `FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN ` (*"FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-Y"*) with `#f6f6f7` surface cards, `#1990c6` accents, and `.Accordion .Accordion--tab { max-height:0;transition:max-height .5s var(--gygi-curve) }`.
 5. **Colophon & Global Directory Footer (<footer.full-width> — `https://theobromachocolat.com/`)**:
-   - Landmark `<footer class="full-width full-width-padded">` anchoring `Cure Your Chocolate Craving · Th` footer links (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), copy *"Creamy chocolate bars. Mouthwatering flavours. Just enough f"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="full-width full-width-padded">` anchoring `Cure Your Chocolate Craving · Th` footer links (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), copy *"Creamy chocolate bars. Mouthwatering flavours. Just enough f"*, and `#8c9196` structural dividers.

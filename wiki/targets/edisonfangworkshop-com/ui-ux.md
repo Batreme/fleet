@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: edisonfangworkshop-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,9 +14,9 @@ http_status: 200
 - **Target**: `edisonfangworkshop-com` (**Edison Fang Workshop**)
 - **Production URL**: [https://edisonfangworkshop.com](https://edisonfangworkshop.com)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×2484px`, Mobile `390×1744px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#d8ed42`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#ad573f`)
 - **Summary**: Edison Fang Workshop is a spatial design practice in Taichung, Taiwan, working across interiors, exhibitions, visual identity and spatial...
-- **Total Clean CSS Variables Extracted**: `144` (curated live-grounded set below)
+- **Total Clean CSS Variables Extracted**: `145` (curated live-grounded set below)
 
 ---
 
@@ -35,11 +35,11 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#090909` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#dfddd5` | `var(--paper)` in `:root` |
-| **Interactive Accent / Highlight** | `#d8ed42` | `var(--fourth-accent)` in `:root` |
+| **Interactive Accent / Highlight** | `#ad573f` | `var(--nf-accent)` in `:root` |
 | **Secondary / Muted Copy** | `#8b8982` | `var(--muted)` in `:root` |
-| **Structural Hairline Border** | `#f7f7f5` | `var(--line)` in `:root` (`dfddd53d`) |
+| **Structural Hairline Border** | `#cecece` | `var(--efw-line)` in `:root` (`09090933`) |
 | **Variable Token (`--ink`)** | `#080808` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-soft`)** | `#101010` | `var(--ink-soft)` in `:root` |
 | **Variable Token (`--paper-bright`)** | `#f1efe8` | `var(--paper-bright)` in `:root` |
@@ -71,12 +71,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.portfolio-header> — `edisonfangworkshop-com`)**:
-   - Landmark `<header class="portfolio-header smart-header">` (`1425x100px`) hosting `Edison Fang Workshop` navigation (`H O M E Introduction`), DOM attributes (`data-mood="true"`, `data-overture-boot="true"`, `data-precedence="vite-rsc/client-refer..."`, `data-precedence="vite-rsc/client-refer..."`), and stylesheet rule `.home-form-poster { padding:clamp(1rem,3vw,3rem) var(--home-pad) clamp(2rem,4vw,4rem);color:... }`.
+   - Landmark `<header class="portfolio-header smart-header">` (`1425x100px`) hosting `Edison Fang Workshop` navigation (`H O M E Introduction`), DOM attributes (`data-mood="true"`, `data-overture-boot="true"`, `data-entry-mode="overture"`, `data-scroll-hidden="false"`), and stylesheet rule `.home-form-poster { padding:clamp(1rem,3vw,3rem) var(--home-pad) clamp(2rem,4vw,4rem);color:... }`.
 2. **Hero Stage & Focal Lead (<section.unreleased-home-intro> — `Let’s give it form.`)**:
-   - Landmark `<section class="unreleased-home-intro home-formation">` presenting display lead `Let’s give it form.` and copy excerpt *"EDISON FANG WORKSHOP"* over `#ffffff` canvas and `#090909` ink.
+   - Landmark `<section class="unreleased-home-intro home-formation">` presenting display lead `Let’s give it form.` and copy excerpt *"EDISON FANG WORKSHOP"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home-form-poster> — `Spatial & graphic design`)**:
-   - Landmark `<section class="home-form-poster home-train-poster">` rendering section `Spatial & graphic design` with copy *"MENU CLOSE MENU CLOSE"*, asset references (`source-code-pro-variable-latin.woff2`, `workshop-shell-qHtOR3l2.css`, `page-Cg2bIiDZ.css`, `index-CHG0PVT-.css`), and grid rule `.home-form-stage { isolation:isolate;contain:layout paint;width:100%;height:clamp(440px,47v... }`.
-4. **Interactive Detail & Feature Matrix (<section.portfolio-contact> — `MENU CLOSE MENU CLOSE`)**:
-   - Landmark `<section class="portfolio-contact home-contact-invitation">` framing `MENU CLOSE MENU CLOSE` and `COLLECTION INDEX SPATIAL / GRAPHIC` (*"COLLECTION INDEX SPATIAL / GRAPHIC"*) with `#dfddd5` surface cards, `#d8ed42` accents, and `.home-form-column { transform-origin:0 0;will-change:transform;pointer-events:none;width:1px... }`.
+   - Landmark `<section class="home-form-poster home-train-poster">` rendering section `Spatial & graphic design` with copy *"COLLECTION INDEX SPATIAL / GRAPHIC"*, asset references (`source-code-pro-variable-latin.woff2`, `workshop-shell-qHtOR3l2.css`, `page-Cg2bIiDZ.css`, `index-CHG0PVT-.css`), and grid rule `.home-form-plane { background:color-mix(in srgb,currentColor 11%,transparent);z-index:0 }`.
+4. **Interactive Detail & Feature Matrix (<section.portfolio-contact> — `COLLECTION INDEX SPATIAL / GRAPHIC`)**:
+   - Landmark `<section class="portfolio-contact home-contact-invitation">` framing `COLLECTION INDEX SPATIAL / GRAPHIC` and `H O M E Introduction` (*"H O M E Introduction"*) with `#dfddd5` surface cards, `#ad573f` accents, and `.home-form-fallback { max-width:35rem;padding:2rem 0 }`.
 5. **Colophon & Global Directory Footer (<footer.collection-menu-footer> — `https://edisonfangworkshop.com`)**:
-   - Landmark `<footer class="collection-menu-footer">` anchoring `Edison Fang Workshop` footer links (`H O M E Introduction`), copy *"H O M E Introduction"*, and `#f7f7f5` structural dividers.
+   - Landmark `<footer class="collection-menu-footer">` anchoring `Edison Fang Workshop` footer links (`H O M E Introduction`), copy *"W O R K Selected projects"*, and `#cecece` structural dividers.

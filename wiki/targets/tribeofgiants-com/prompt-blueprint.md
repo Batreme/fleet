@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tribeofgiants-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tribeofgiants-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas, `#e9e5db` ink, `#ffa500` accent)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0c1018` / `#ffa500`)"
 ---
 
 # UI Design System & Master Generation Blueprint: tribeofgiants-com
@@ -30,12 +30,12 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Mindset Coaching & Personal Growth — The Tribe of Giants** (`https://tribeofgiants.com/`). Name the pattern that's been running your life — then outgrow it. 12 guided journeys, Rimi your AI guide, the Mirror, and a tribe that wa...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas, `#e9e5db` ink, `#ffa500` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0c1018` / `#ffa500`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0c1018` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#e9e5db` primary typography and `#ffa500` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Merriweather` for display copy (`Name the pattern that's been running`) with `Lato`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 18px`, padding `20px`) with `cubic-bezier(.3,.6,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 18px`, padding `20px`) with `cubic-bezier(.3,.6,.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -63,7 +63,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas
 | **Primary Typography Ink** | `#e9e5db` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1a222f` | live computed `footer` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffa500` | `.cf-whole>summary.cf-whole-btn:... { background: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#8a5a1a` | `var(--note-ink)` in `:root` |
+| **Secondary / Muted Copy** | `#a9b1bf` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#c2550f` | `var(--gscp-line)` in `:root` |
 | **Variable Token (`--giant-orange`)** | `#fe7624` | `var(--giant-orange)` in `:root` |
 | **Variable Token (`--giant-blue`)** | `#42abdb` | `var(--giant-blue)` in `:root` |
@@ -122,11 +122,11 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas
 - **Extracted Timing Functions**: `cubic-bezier(.3,.6,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.18,1.3,.4,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.spl.spl-moving .spl-ring`**: `transition: left .28s,top .28s,width .28s,height .28s,border-radius .28s` extracted from `tribeofgiants-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `tribeofgiants-com` stylesheet.
 - **Selector `.cf-whole>summary.cf-whole-btn`**: `transition: background .15s,border-color .15s` extracted from `tribeofgiants-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.3,.6,.3,1)`)**: Governs interactive state transitions across `<header.lp-hero-cinema>` and `<section.fbk-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.cf-whole-chev`**: `transition: transform .2s` extracted from `tribeofgiants-com` stylesheet.
+- **Selector `.soap>summary.soap-btn`**: `transition: border-color .15s,background .15s` extracted from `tribeofgiants-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.3,.6,.3,1)`)**: Governs interactive state transitions across `<header.brand-logo-dark>` and `<article.fbk-card:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `16736px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -144,20 +144,20 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Mindset Coaching & Personal Growth — The T │
 │ ====================================================================== │
-│ [ <header.lp-hero-cinema (1440x860px) | Overview · Index · Archive · ] │
+│ [ <header.brand-logo-dar (1440x860px) | Join free → · Get All-Access ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.lp-section> (w=1440px)                        | │
+│ | HERO STAGE: <article.fbk-card> (w=1440px)                          | │
 │ | H1: Name the pattern that's been running your life. T...           | │
 │ | Substrate: #0c1018 | Ink: #e9e5db | Accent: #ffa500                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.fbk-section>) max-w: 1000px                | │
+│ | SHOWCASE GRID (<article.fbk-card:nth(2)>) max-w: 1000px            | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | A day inside the Tribe       |  | One honest question          | | │
+│ | | The Tribe of Giants          |  | Home of the 12 Journeys — wh | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<article.fbk-card>) — Your page, read back          | │
+│ | DETAIL MODULE (<article.candy>) — You've read the books            | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.site-footer>) | https://tribeofgiants.com/           │
+│ [ FOOTER (<footer.lp-welcome-s) | https://tribeofgiants.com/           │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -166,32 +166,32 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 18px)       │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.lp-hero-cinema> ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<header.brand-logo-dark>) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.lp-section>) — 390px Vertical Lead            | │
+│ | HERO STAGE (<article.fbk-card>) — 390px Vertical Lead              | │
 │ | H1: Name the pattern that's been running your life. T...           | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.fbk-section>) — 1-Col Stack               | │
-│ | [ Item 1: A day inside the Tribe                                 ] | │
-│ | [ Item 2: One honest question                                    ] | │
+│ | SHOWCASE STACK (<article.fbk-card:nth() — 1-Col Stack              | │
+│ | [ Item 1: The Tribe of Giants                                    ] | │
+│ | [ Item 2: Home of the 12 Journeys — where every Giant was        ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<article.fbk-card>) — 1-Col (Your page, read ba)     | │
+│ | DETAIL STACK (<article.candy>) — 1-Col (You've read the bo)        | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.site-footer>) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.lp-welcome-s) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.lp-hero-cinema> — `tribeofgiants-com`)**:
-   - Landmark `<header class="lp-hero-cinema">` (`1440x860px`) hosting `Mindset Coaching & Personal Growth —` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-si="1"`, `data-theme="dark"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `ther_2c35139b-module__HfawKa__cla... { font-family:Merriweather,Merriweather Fallback;font-style:normal }`.
-2. **Hero Stage & Focal Lead (<section.lp-section> — `Name the pattern that's been runni`)**:
-   - Landmark `<section class="lp-section ins">` presenting display lead `Name the pattern that's been running your life. T...` and copy excerpt *"The Tribe of Giants"* over `#0c1018` canvas and `#e9e5db` ink.
-3. **Primary Showcase & Content Grid (<section.fbk-section> — `A day inside the Tribe`)**:
-   - Landmark `<section class="lp-section fbk-section">` rendering section `A day inside the Tribe` with copy *"Home of the 12 Journeys — where every Giant was once a Small"*, asset references (`248e1dc0efc99276-s.p.0dq1pb0w2tem...`, `345c85a432359eed-s.p.24jxsbewvqxg...`, `8e451580e5e95631-s.p.0ic9f6t6i9np...`, `9be384ea93fe3f49-s.p.0oq27de-d8s-...`), and grid rule `ather_2c35139b-module__HfawKa__va... { --font-heading:"Merriweather", "Merriweather Fallback" }`.
-4. **Interactive Detail & Feature Matrix (<article.fbk-card> — `One honest question`)**:
-   - Landmark `<article class="fbk-card">` framing `One honest question` and `Your page, read back` (*"You've read the books. You've heard the podcasts. You've collecte"*) with `#1a222f` surface cards, `#ffa500` accents, and `lato_f12e19e3-module__zjPV4q__cla... { font-family:Lato,Lato Fallback;font-style:normal }`.
-5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://tribeofgiants.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `Mindset Coaching & Personal Grow` footer links (`Overview · Index · Archive · About · Contact`), copy *"Join free, for life. Your seat in the Tribe, Journey 1 and t"*, and `#c2550f` structural dividers.
+1. **Brand Header & Navigation Bar (<header.brand-logo-dark> — `tribeofgiants-com`)**:
+   - Landmark `<header class="brand-logo-dark">` (`1440x860px`) hosting `Mindset Coaching & Personal Growth —` navigation (`Join free → · Get All-Access now · The books → · About the book →`), DOM attributes (`data-si="1"`, `data-theme="dark"`, `data-hero-content="true"`, `data-hero-phone="true"`), and stylesheet rule `.lato_f12e19e3-module__zjPV4q__cl... { font-family:Lato,Lato Fallback;font-style:normal }`.
+2. **Hero Stage & Focal Lead (<article.fbk-card> — `Name the pattern that's been runni`)**:
+   - Landmark `<article class="fbk-card">` presenting display lead `Name the pattern that's been running your life. T...` and copy excerpt *"The Tribe of Giants"* over `#0c1018` canvas and `#e9e5db` ink.
+3. **Primary Showcase & Content Grid (<article.fbk-card:nth(2)> — `The Tribe of Giants`)**:
+   - Landmark `<article class="fbk-card">` rendering section `The Tribe of Giants` with copy *"Home of the 12 Journeys — where every Giant was once a Small"*, asset references (`248e1dc0efc99276-s.p.0dq1pb0w2tem...`, `345c85a432359eed-s.p.24jxsbewvqxg...`, `8e451580e5e95631-s.p.0ic9f6t6i9np...`, `9be384ea93fe3f49-s.p.0oq27de-d8s-...`), and grid rule `.caveat_67c642ca-module__LIiTRG__... { font-family:Caveat,Caveat Fallback;font-style:normal }`.
+4. **Interactive Detail & Feature Matrix (<article.candy> — `Home of the 12 Journeys — where ev`)**:
+   - Landmark `<article class="candy compact">` framing `Home of the 12 Journeys — where every Giant was ` and `You've read the books. You've heard the podcasts` (*"You've read the books. You've heard the podcasts. You've collecte"*) with `#1a222f` surface cards, `#ffa500` accents, and `.spl { --spl-dim:080b11b8 }`.
+5. **Colophon & Global Directory Footer (<footer.lp-welcome-sub> — `https://tribeofgiants.com/`)**:
+   - Landmark `<footer class="lp-welcome-sub">` anchoring `Mindset Coaching & Personal Grow` footer links (`Join free → · Get All-Access now · The books → · About the book →`), copy *"Join free, for life. Your seat in the Tribe, Journey 1 and t"*, and `#c2550f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Name the pattern that's been running your life. T...` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `5%`): Active landmark `A day inside the Tribe` · sticky/fixed elements: `1`
@@ -217,13 +217,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `tribeofgiants-com` (**Mindset Coaching & Personal Growth — The Tribe of Giants** — `https://tribeofgiants.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas, `#e9e5db` ink, `#ffa500` accent).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0c1018` / `#ffa500`).
 - **Identity & Domain Context**: Name the pattern that's been running your life — then outgrow it. 12 guided journeys, Rimi your AI guide, the Mirror, and a tribe that wa...
 - **Primary Substrate**: `#0c1018` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#e9e5db`, **Accent / Highlight**: `#ffa500`.
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0c1018` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#e9e5db` primary typography and `#ffa500` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Merriweather` for display copy (`Name the pattern that's been running`) with `Lato`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 18px`, padding `20px`) with `cubic-bezier(.3,.6,.3,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 18px`, padding `20px`) with `cubic-bezier(.3,.6,.3,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `tribeofgiants-com` in your global stylesheet:
@@ -254,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Typography Ink**: `#e9e5db` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#1a222f` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ffa500` — grounded in `.cf-whole>summary.cf-whole-btn:... { background: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#8a5a1a` — grounded in `var(--note-ink)` in `:root`
+- **Secondary / Muted Copy**: `#a9b1bf` — grounded in live computed `footer` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#c2550f` — grounded in `var(--gscp-line)` in `:root`
 - **Variable Token (`--giant-orange`)**: `#fe7624` — grounded in `var(--giant-orange)` in `:root`
 - **Variable Token (`--giant-blue`)**: `#42abdb` — grounded in `var(--giant-blue)` in `:root`
@@ -291,21 +291,21 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tribeofgiants-com` (`Mindset Coaching & Personal Growth — The Tribe of Giants`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.lp-hero-cinema> — `tribeofgiants-com`)**:
-   - DOM & Selectors: Landmark `<header class="lp-hero-cinema">` (`1440x860px`) hosting `Mindset Coaching & Personal Growth —` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-si="1"`, `data-theme="dark"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `ther_2c35139b-module__HfawKa__cla... { font-family:Merriweather,Merriweather Fallback;font-style:normal }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lp-hero-cinema> — `tribeofgiants-com`)` (`tribeofgiants-com`) adapts across `@media (max-width:759px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:760px) and (max-height:780px)`, `@media (min-width:760px)` with `cubic-bezier(.3,.6,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.18,1.3,.4,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<section.lp-section> — `Name the pattern that's been runni`)**:
-   - DOM & Selectors: Landmark `<section class="lp-section ins">` presenting display lead `Name the pattern that's been running your life. T...` and copy excerpt *"The Tribe of Giants"* over `#0c1018` canvas and `#e9e5db` ink.
+1. **Brand Header & Navigation Bar (<header.brand-logo-dark> — `tribeofgiants-com`)**:
+   - DOM & Selectors: Landmark `<header class="brand-logo-dark">` (`1440x860px`) hosting `Mindset Coaching & Personal Growth —` navigation (`Join free → · Get All-Access now · The books → · About the book →`), DOM attributes (`data-si="1"`, `data-theme="dark"`, `data-hero-content="true"`, `data-hero-phone="true"`), and stylesheet rule `.lato_f12e19e3-module__zjPV4q__cl... { font-family:Lato,Lato Fallback;font-style:normal }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.brand-logo-dark> — tribeofgiants-com)** (`tribeofgiants-com`) adapts across `@media (max-width:759px)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:760px) and (max-height:780px)`, `@media (min-width:760px)` with `cubic-bezier(.3,.6,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.18,1.3,.4,1)` transitions and links `Join free → · Get All-Access now · The books → · About the book →`.
+2. **Hero Stage & Focal Lead (<article.fbk-card> — `Name the pattern that's been runni`)**:
+   - DOM & Selectors: Landmark `<article class="fbk-card">` presenting display lead `Name the pattern that's been running your life. T...` and copy excerpt *"The Tribe of Giants"* over `#0c1018` canvas and `#e9e5db` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0c1018` background with `#e9e5db` headline `Name the pattern that's been running your life. T...`.
-3. **Primary Showcase & Content Grid (<section.fbk-section> — `A day inside the Tribe`)**:
-   - DOM & Selectors: Landmark `<section class="lp-section fbk-section">` rendering section `A day inside the Tribe` with copy *"Home of the 12 Journeys — where every Giant was once a Small"*, asset references (`248e1dc0efc99276-s.p.0dq1pb0w2tem...`, `345c85a432359eed-s.p.24jxsbewvqxg...`, `8e451580e5e95631-s.p.0ic9f6t6i9np...`, `9be384ea93fe3f49-s.p.0oq27de-d8s-...`), and grid rule `ather_2c35139b-module__HfawKa__va... { --font-heading:"Merriweather", "Merriweather Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.fbk-section> — `A day inside the Tribe`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1000px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<article.fbk-card> — `One honest question`)**:
-   - DOM & Selectors: Landmark `<article class="fbk-card">` framing `One honest question` and `Your page, read back` (*"You've read the books. You've heard the podcasts. You've collecte"*) with `#1a222f` surface cards, `#ffa500` accents, and `lato_f12e19e3-module__zjPV4q__cla... { font-family:Lato,Lato Fallback;font-style:normal }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.fbk-card> — `One honest question`)` uses `10px`, `16px`, `999px`, `18px` radii, `#ffa500` highlights, and assets (248e1dc0efc99276-s.p.0dq1pb0w2tem..., 345c85a432359eed-s.p.24jxsbewvqxg..., 8e451580e5e95631-s.p.0ic9f6t6i9np...).
-5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://tribeofgiants.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Mindset Coaching & Personal Grow` footer links (`Overview · Index · Archive · About · Contact`), copy *"Join free, for life. Your seat in the Tribe, Journey 1 and t"*, and `#c2550f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://tribeofgiants.com/`)` aligns to `1000px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `20px` lateral canvas padding with `18px` grid gap and attributes (data-si="1", data-theme="dark", data-precedence="next").
+3. **Primary Showcase & Content Grid (<article.fbk-card:nth(2)> — `The Tribe of Giants`)**:
+   - DOM & Selectors: Landmark `<article class="fbk-card">` rendering section `The Tribe of Giants` with copy *"Home of the 12 Journeys — where every Giant was once a Small"*, asset references (`248e1dc0efc99276-s.p.0dq1pb0w2tem...`, `345c85a432359eed-s.p.24jxsbewvqxg...`, `8e451580e5e95631-s.p.0ic9f6t6i9np...`, `9be384ea93fe3f49-s.p.0oq27de-d8s-...`), and grid rule `.caveat_67c642ca-module__LIiTRG__... { font-family:Caveat,Caveat Fallback;font-style:normal }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.fbk-card:nth(2)> — The Tribe of Giants)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1000px`, `gap: 18px`) on desktop and Single-column vertical stack at `390px` viewport width with `20px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.candy> — `Home of the 12 Journeys — where ev`)**:
+   - DOM & Selectors: Landmark `<article class="candy compact">` framing `Home of the 12 Journeys — where every Giant was ` and `You've read the books. You've heard the podcasts` (*"You've read the books. You've heard the podcasts. You've collecte"*) with `#1a222f` surface cards, `#ffa500` accents, and `.spl { --spl-dim:080b11b8 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.candy> — Home of the 12 Journeys — where ev)** uses `10px`, `16px`, `999px`, `18px` radii, `#ffa500` highlights, and assets (248e1dc0efc99276-s.p.0dq1pb0w2tem..., 345c85a432359eed-s.p.24jxsbewvqxg..., 8e451580e5e95631-s.p.0ic9f6t6i9np...).
+5. **Colophon & Global Directory Footer (<footer.lp-welcome-sub> — `https://tribeofgiants.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="lp-welcome-sub">` anchoring `Mindset Coaching & Personal Grow` footer links (`Join free → · Get All-Access now · The books → · About the book →`), copy *"Join free, for life. Your seat in the Tribe, Journey 1 and t"*, and `#c2550f` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.lp-welcome-sub> — https://tribeofgiants.com/)** aligns to `1000px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `20px` lateral canvas padding with `18px` grid gap and attributes (data-si="1", data-theme="dark", data-hero-content="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"The Tribe of Giants"*
@@ -316,22 +316,23 @@ Scaffold `tribeofgiants-com` (`Mindset Coaching & Personal Growth — The Tribe 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.3,.6,.3,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.18,1.3,.4,1)`
 - **Extracted Stylesheet Rules (`tribeofgiants-com`)**:
-- `ther_2c35139b-module__HfawKa__cla... { font-family:Merriweather,Merriweather Fallback;font-style:normal }`
-- `ather_2c35139b-module__HfawKa__va... { --font-heading:"Merriweather", "Merriweather Fallback" }`
-- `lato_f12e19e3-module__zjPV4q__cla... { font-family:Lato,Lato Fallback;font-style:normal }`
-- `.lato_f12e19e3-module__zjPV4q__va... { --font-body:"Lato", "Lato Fallback" }`
-- `veat_67c642ca-module__LIiTRG__cla... { font-family:Caveat,Caveat Fallback;font-style:normal }`
+- `.lato_f12e19e3-module__zjPV4q__cl... { font-family:Lato,Lato Fallback;font-style:normal }`
+- `.caveat_67c642ca-module__LIiTRG__... { font-family:Caveat,Caveat Fallback;font-style:normal }`
+- `.spl { --spl-dim:080b11b8 }`
+- `.spl .spl-corner { pointer-events:none;position:absolute }`
+- `.spl .spl-card:focus { outline:none }`
 - **Per-Selector Transition Rules**:
-- **Selector `.spl.spl-moving .spl-ring`**: `transition: left .28s,top .28s,width .28s,height .28s,border-radius .28s` extracted from `tribeofgiants-com` stylesheet.
-- **Selector `media (prefers-reduced-motion:red...`**: `transition: none` extracted from `tribeofgiants-com` stylesheet.
 - **Selector `.cf-whole>summary.cf-whole-btn`**: `transition: background .15s,border-color .15s` extracted from `tribeofgiants-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.3,.6,.3,1)`)**: Governs interactive state transitions across `<header.lp-hero-cinema>` and `<section.fbk-section>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.cf-whole-chev`**: `transition: transform .2s` extracted from `tribeofgiants-com` stylesheet.
+- **Selector `.soap>summary.soap-btn`**: `transition: border-color .15s,background .15s` extracted from `tribeofgiants-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.3,.6,.3,1)`)**: Governs interactive state transitions across `<header.brand-logo-dark>` and `<article.fbk-card:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `16736px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Name the pattern that's bee... (0%) -> A day inside the Tribe (5%) -> Reach the self you keep pos... (21%) -> One membership. Four kinds... (38%) -> Shoots · Grow toward the light (54%) -> Connect with a 12 Journeys... (70%) -> Coaches & therapists — brin... (86%) -> Asked honestly, answered ho... (91%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.12s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, SPA), `/books/the-giants-and-the-smalls` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`tribeofgiants-com`)**: Orchestrate `<article.fbk-card>` (`Name the pattern that's been runn...`, `41.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.3,.6,.3,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`tribeofgiants-com`)**: Implement `native` progression up to `16736px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tribeofgiants-com`)**: Name the pattern that's bee... (0%) -> A day inside the Tribe (5%) -> Reach the self you keep pos... (21%) -> One membership. Four kinds... (38%) -> Shoots · Grow toward the light (54%) -> Connect with a 12 Journeys... (70%) -> Coaches & therapists — brin... (86%) -> Asked honestly, answered ho... (91%).
+- **Hover Micro-Interaction (`tribeofgiants-com` · `primary_cta`)**: Animate `transform` with `0.12s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`tribeofgiants-com`)**: Scaffold internal routes `/blog` (listing, SPA), `/books/the-giants-and-the-smalls` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tribeofgiants-com`.

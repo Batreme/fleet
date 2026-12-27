@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: effepinnastudio-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://effepinnastudio.com/"
 final_url: "https://effepinnastudio.com/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: agnestoth-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://agnestoth.com"
 final_url: "https://agnestoth.com/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: theobromachocolat-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "theobromachocolat-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#ff0000`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#fff4e3` / `#1990c6`)"
 ---
 
 # UI Design System & Master Generation Blueprint: theobromachocolat-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Cure Your Chocolate Craving · Theobroma Chocolate** (`https://theobromachocolat.com/`). Shop handcrafted fine chocolate online at Theobroma Chocolate. Premium ingredients, small batch quality, and fast shipping. Order yours t...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#ff0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#fff4e3` / `#1990c6`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Bowlby One SC` for display copy (`Pause mode: on Flavour: loud`) with `Figtree` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.38,.19,.18,1)` easing and Swiper Touch Carousel Engine, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.38,.19,.18,1)` easing and GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8513px` / doc `9413px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1536px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `48px` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `var(--radius)`, `60%`, `var(--style-border-radius-inputs)`, `4px`.
+- **Border Radius Scale**: `1rem`, `60%`, `4px`, `2px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 16px`).
@@ -62,10 +62,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 | **Primary Canvas Substrate** | `#fff4e3` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f6f7` | `.welcome { background-color: #f6f6f7 }` |
-| **Interactive Accent / Highlight** | `#ff0000` | `ion .hero--product-cta .product... { background-color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#d83594` | `var(--pink)` in `:root` |
-| **Structural Hairline Border** | `#ffffff` | `on.loading>.loading-overlay__sp... { stroke: #ffffff }` |
-| **Variable Token (`--color-foreground`)** | `#2f1b12` | `var(--color-foreground)` in `:root` |
+| **Interactive Accent / Highlight** | `#1990c6` | `.shopify-payment-button__button... { background-color: #1990c6 }` |
+| **Secondary / Muted Copy** | `#2f1b12` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#8c9196` | `.highlight a { border: #8c9196 }` |
 | **Variable Token (`--tint-green`)** | `#d7f087` | `var(--tint-green)` in `:root` |
 | **Variable Token (`--tint-eggshell`)** | `#fdf7ee` | `var(--tint-eggshell)` in `:root` |
 | **Variable Token (`--tint-brown`)** | `#452618` | `var(--tint-brown)` in `:root` |
@@ -103,10 +102,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h1: 6vw`; rule `h1` (`font-size: var(--h1)`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h2: 52px`; rule `h2` (`font-size: 1rem`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: var(--h4)`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h1: 6vw`; rule `).h1` (`font-size: var(--h1)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h2: 52px`; rule `).h2` (`font-size: var(--h2)`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)p` (`font-size: 16px`, `font-weight: 500`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -117,10 +116,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.button .inner`**: `transition: all .6s var(--curve)` extracted from `theobromachocolat-com` stylesheet.
-- **Selector `.button:after`**: `transition: scale .6s var(--curve)` extracted from `theobromachocolat-com` stylesheet.
 - **Selector `.Accordion .Accordion--tab`**: `transition: max-height .5s var(--gygi-curve)` extracted from `theobromachocolat-com` stylesheet.
+- **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `theobromachocolat-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.38,.19,.18,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<div.mouse-follow:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Barba.js Page Transition Router, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9413px`, deepest scrollY reached `8513px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -140,7 +139,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <div.mouse-follow> (w=1440px)                          | │
 │ | H1: Pause mode: on Flavour: loud                                   | │
-│ | Substrate: #fff4e3 | Ink: #000000 | Accent: #ff0000                | │
+│ | Substrate: #fff4e3 | Ink: #000000 | Accent: #1990c6                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<div.mouse-follow:nth(2)>) max-w: 1536px            | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -175,15 +174,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `theobromachocolat-com`)**:
-   - Landmark `<header class="site-header">` (`1440x80px`) hosting `Cure Your Chocolate Craving · Theobr` navigation (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shopify`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `button { background-color:transparent;border:none }`.
+   - Landmark `<header class="site-header">` (`1440x80px`) hosting `Cure Your Chocolate Craving · Theobr` navigation (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), DOM attributes (`data-barba="wrapper"`, `data-section-id="cart-drawer"`, `data-event="toggle-cart"`, `data-link-color`), and stylesheet rule `button { background-color:transparent;border:none }`.
 2. **Hero Stage & Focal Lead (<div.mouse-follow> — `Pause mode: on Flavour: loud`)**:
    - Landmark `<div class="mouse-follow">` presenting display lead `Pause mode: on Flavour: loud` and copy excerpt *"YOUR CART IS CURRENTLY EMPTY."* over `#fff4e3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.mouse-follow:nth(2)> — `YOUR CART IS CURRENTLY EMPTY.`)**:
    - Landmark `<div class="mouse-follow">` rendering section `YOUR CART IS CURRENTLY EMPTY.` with copy *"Your cart is currently empty."*, asset references (`fonts.shopifycdn.com`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.button:hover:after { scale:1.05 }`.
 4. **Interactive Detail & Feature Matrix (<div.mouse-follow:nth(3)> — `Your cart is currently empty.`)**:
-   - Landmark `<div class="mouse-follow">` framing `Your cart is currently empty.` and `FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN ` (*"FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-Y"*) with `#f6f6f7` surface cards, `#ff0000` accents, and `.Accordion .Accordion--tab-trigger { overflow:hidden }`.
+   - Landmark `<div class="mouse-follow">` framing `Your cart is currently empty.` and `FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN ` (*"FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-Y"*) with `#f6f6f7` surface cards, `#1990c6` accents, and `.Accordion .Accordion--tab { max-height:0;transition:max-height .5s var(--gygi-curve) }`.
 5. **Colophon & Global Directory Footer (<footer.full-width> — `https://theobromachocolat.com/`)**:
-   - Landmark `<footer class="full-width full-width-padded">` anchoring `Cure Your Chocolate Craving · Th` footer links (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), copy *"Creamy chocolate bars. Mouthwatering flavours. Just enough f"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="full-width full-width-padded">` anchoring `Cure Your Chocolate Craving · Th` footer links (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), copy *"Creamy chocolate bars. Mouthwatering flavours. Just enough f"*, and `#8c9196` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Cart` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `10%`): Active landmark `Cart` · sticky/fixed elements: `2`
@@ -209,13 +208,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `theobromachocolat-com` (**Cure Your Chocolate Craving · Theobroma Chocolate** — `https://theobromachocolat.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fff4e3` / `#ff0000`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#fff4e3` / `#1990c6`).
 - **Identity & Domain Context**: Shop handcrafted fine chocolate online at Theobroma Chocolate. Premium ingredients, small batch quality, and fast shipping. Order yours t...
-- **Primary Substrate**: `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1990c6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff4e3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1990c6` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Bowlby One SC` for display copy (`Pause mode: on Flavour: loud`) with `Figtree` and `SFMono-Regular`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.38,.19,.18,1)` easing and Swiper Touch Carousel Engine, Barba.js Page Transition Router.
+  - **Calibrated Spatial Grid & Motion**: Combines `1536px` container bounds (`gap: 16px`, padding `48px`) with `cubic-bezier(.38,.19,.18,1)` easing and GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `theobromachocolat-com` in your global stylesheet:
@@ -245,10 +244,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fff4e3` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f6f7` — grounded in `.welcome { background-color: #f6f6f7 }`
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `ion .hero--product-cta .product... { background-color: red }` (`#ff0000`)
-- **Secondary / Muted Copy**: `#d83594` — grounded in `var(--pink)` in `:root`
-- **Structural Hairline Border**: `#ffffff` — grounded in `on.loading>.loading-overlay__sp... { stroke: #ffffff }`
-- **Variable Token (`--color-foreground`)**: `#2f1b12` — grounded in `var(--color-foreground)` in `:root`
+- **Interactive Accent / Highlight**: `#1990c6` — grounded in `.shopify-payment-button__button... { background-color: #1990c6 }`
+- **Secondary / Muted Copy**: `#2f1b12` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#8c9196` — grounded in `.highlight a { border: #8c9196 }`
 - **Variable Token (`--tint-green`)**: `#d7f087` — grounded in `var(--tint-green)` in `:root`
 - **Variable Token (`--tint-eggshell`)**: `#fdf7ee` — grounded in `var(--tint-eggshell)` in `:root`
 - **Variable Token (`--tint-brown`)**: `#452618` — grounded in `var(--tint-brown)` in `:root`
@@ -264,34 +262,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `48px` horizontal padding
 - **Media Queries**: `@media screen and (min-width:769px)`, `@media screen and (max-width:768px)`, `@media screen and (forced-colors:active)`, `@media screen and (width<=750px)`
-- **Corner Radii**: `var(--radius)`, `60%`, `var(--style-border-radius-inputs)`, `4px`
+- **Corner Radii**: `1rem`, `60%`, `4px`, `2px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Bowlby One SC`
 - **Body Font Stack**: `Figtree`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h1: 6vw`; rule `h1` (`font-size: var(--h1)`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h2: 52px`; rule `h2` (`font-size: 1rem`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `p` (`font-size: var(--h4)`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h1: 6vw`; rule `).h1` (`font-size: var(--h1)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 86.4px`, `line-height: 86.4px`, `font-weight: 400`); CSS variables `--h2: 52px`; rule `).h2` (`font-size: var(--h2)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)p` (`font-size: 16px`, `font-weight: 500`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `theobromachocolat-com` (`Cure Your Chocolate Craving · Theobroma Chocolate`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `theobromachocolat-com`)**:
-   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x80px`) hosting `Cure Your Chocolate Craving · Theobr` navigation (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), DOM attributes (`data-source-attribution="shopify.exit_intersti..."`, `data-shopify`, `data-source-attribution="shopify.loadfeatures"`, `data-source-attribution="shopify.dynamic_check..."`), and stylesheet rule `button { background-color:transparent;border:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `theobromachocolat-com`)` (`theobromachocolat-com`) adapts across `@media screen and (min-width:769px)`, `@media screen and (max-width:768px)`, `@media screen and (forced-colors:active)`, `@media screen and (width<=750px)` with `cubic-bezier(.38,.19,.18,1)`, `cubic-bezier(1,0,.8,.2)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`.
+   - DOM & Selectors: Landmark `<header class="site-header">` (`1440x80px`) hosting `Cure Your Chocolate Craving · Theobr` navigation (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), DOM attributes (`data-barba="wrapper"`, `data-section-id="cart-drawer"`, `data-event="toggle-cart"`, `data-link-color`), and stylesheet rule `button { background-color:transparent;border:none }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — theobromachocolat-com)** (`theobromachocolat-com`) adapts across `@media screen and (min-width:769px)`, `@media screen and (max-width:768px)`, `@media screen and (forced-colors:active)`, `@media screen and (width<=750px)` with `cubic-bezier(.38,.19,.18,1)`, `cubic-bezier(1,0,.8,.2)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`.
 2. **Hero Stage & Focal Lead (<div.mouse-follow> — `Pause mode: on Flavour: loud`)**:
    - DOM & Selectors: Landmark `<div class="mouse-follow">` presenting display lead `Pause mode: on Flavour: loud` and copy excerpt *"YOUR CART IS CURRENTLY EMPTY."* over `#fff4e3` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fff4e3` background with `#000000` headline `Pause mode: on Flavour: loud`.
 3. **Primary Showcase & Content Grid (<div.mouse-follow:nth(2)> — `YOUR CART IS CURRENTLY EMPTY.`)**:
    - DOM & Selectors: Landmark `<div class="mouse-follow">` rendering section `YOUR CART IS CURRENTLY EMPTY.` with copy *"Your cart is currently empty."*, asset references (`fonts.shopifycdn.com`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.button:hover:after { scale:1.05 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.mouse-follow:nth(2)> — `YOUR CART IS CURRENTLY EMPTY.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.mouse-follow:nth(2)> — YOUR CART IS CURRENTLY EMPTY.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1536px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `48px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div.mouse-follow:nth(3)> — `Your cart is currently empty.`)**:
-   - DOM & Selectors: Landmark `<div class="mouse-follow">` framing `Your cart is currently empty.` and `FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN ` (*"FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-Y"*) with `#f6f6f7` surface cards, `#ff0000` accents, and `.Accordion .Accordion--tab-trigger { overflow:hidden }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div.mouse-follow:nth(3)> — `Your cart is currently empty.`)` uses `var(--radius)`, `60%`, `var(--style-border-radius-inputs)`, `4px` radii, `#ff0000` highlights, and assets (fonts.shopifycdn.com, fonts.googleapis.com, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<div class="mouse-follow">` framing `Your cart is currently empty.` and `FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN ` (*"FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-Y"*) with `#f6f6f7` surface cards, `#1990c6` accents, and `.Accordion .Accordion--tab { max-height:0;transition:max-height .5s var(--gygi-curve) }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div.mouse-follow:nth(3)> — Your cart is currently empty.)** uses `1rem`, `60%`, `4px`, `2px` radii, `#1990c6` highlights, and assets (fonts.shopifycdn.com, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.full-width> — `https://theobromachocolat.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="full-width full-width-padded">` anchoring `Cure Your Chocolate Craving · Th` footer links (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), copy *"Creamy chocolate bars. Mouthwatering flavours. Just enough f"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.full-width> — `https://theobromachocolat.com/`)` aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `48px` lateral canvas padding with `16px` grid gap and attributes (data-source-attribution="shopify.exit_intersti...", data-shopify, data-source-attribution="shopify.loadfeatures").
+   - DOM & Selectors: Landmark `<footer class="full-width full-width-padded">` anchoring `Cure Your Chocolate Craving · Th` footer links (`Sticks ▸ · Chunkies ▸ · Minis ▸ · View all · Shop▾`), copy *"Creamy chocolate bars. Mouthwatering flavours. Just enough f"*, and `#8c9196` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.full-width> — https://theobromachocolat.com/)** aligns to `1536px` (non-`@media` desktop container stylesheet rule) with `48px` lateral canvas padding with `16px` grid gap and attributes (data-barba="wrapper", data-section-id="cart-drawer", data-event="toggle-cart").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"YOUR CART IS CURRENTLY EMPTY."*
@@ -304,19 +302,21 @@ Scaffold `theobromachocolat-com` (`Cure Your Chocolate Craving · Theobroma Choc
 - **Extracted Stylesheet Rules (`theobromachocolat-com`)**:
 - `button { background-color:transparent;border:none }`
 - `.button:hover:after { scale:1.05 }`
-- `.Accordion .Accordion--tab-trigger { overflow:hidden }`
 - `.Accordion .Accordion--tab { max-height:0;transition:max-height .5s var(--gygi-curve) }`
-- `.Accordion .Accordion--tab-content { padding-top:1rem }`
+- `.Accordion .Accordion--tab-content p { margin:0;padding:1rem 0 }`
+- `.accent-text { color:var(--green) }`
 - **Per-Selector Transition Rules**:
 - **Selector `.button .inner`**: `transition: all .6s var(--curve)` extracted from `theobromachocolat-com` stylesheet.
-- **Selector `.button:after`**: `transition: scale .6s var(--curve)` extracted from `theobromachocolat-com` stylesheet.
 - **Selector `.Accordion .Accordion--tab`**: `transition: max-height .5s var(--gygi-curve)` extracted from `theobromachocolat-com` stylesheet.
+- **Selector `.shopify-payment-button__button`**: `transition: background .2s ease-in-out` extracted from `theobromachocolat-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.38,.19,.18,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<div.mouse-follow:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine, Barba.js Page Transition Router, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9413px` across 8 distinct viewport chapters using GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Cart (0%) -> Cart (10%) -> Fairtrade (30%) -> Cart (50%) -> Cart (60%) -> Our happy customers (80%) -> THEOBROMA CHOCOLAT (100%) -> THEOBROMA CHOCOLAT (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/collections/sticks` (detail, direct), `/collections/chunkies` (detail, direct), `/collections/minis` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`theobromachocolat-com`)**: Orchestrate `<div.mouse-follow>` (`Pause mode: on Flavour: loud`, `86.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.38,.19,.18,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`theobromachocolat-com`)**: Implement `native` progression up to `9413px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`theobromachocolat-com`)**: Cart (0%) -> Cart (10%) -> Fairtrade (30%) -> Cart (50%) -> Cart (60%) -> Our happy customers (80%) -> THEOBROMA CHOCOLAT (100%) -> THEOBROMA CHOCOLAT (100%).
+- **Hover & State Micro-Physics (`theobromachocolat-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.mouse-follow>` and `<div.mouse-follow:nth(2)>` with `cubic-bezier(.38,.19,.18,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`theobromachocolat-com`)**: Scaffold internal routes `/collections/sticks` (detail, direct), `/collections/chunkies` (detail, direct), `/collections/minis` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `theobromachocolat-com`.

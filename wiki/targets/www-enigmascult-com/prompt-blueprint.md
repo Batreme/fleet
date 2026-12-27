@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-enigmascult-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-enigmascult-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff0000`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#1b8ceb`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-enigmascult-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Enigma – Sneaker Auctions, Mystery Boxes & Reborn Customs** (`https://www.enigmascult.com/`). Enigma is the cult of authenticated streetwear: live sneaker auctions, style-coded mystery boxes and Reborn customs. Decode your style. J...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#1b8ceb`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f9f9` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f9f9` primary typography and `#1b8ceb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Editorial Today` for display copy (`DECODE YOUR STYLE`) with `Helvena`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 10px`, padding `.9rem`) with `cubic-bezier(.45,.05,.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 10px`, padding `.9rem`) with `cubic-bezier(.45,.05,.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -62,18 +62,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 | **Primary Canvas Substrate** | `#0a0a0a` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f9f9f9` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#000000` | live computed `section` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.woocommerce a.remove { color: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#767676` | `var(--wc-subtext)` in `:root` |
+| **Interactive Accent / Highlight** | `#1b8ceb` | `.rfc-btn.rfc-accept-all { background: #1b8ceb }` |
+| **Secondary / Muted Copy** | `#ffffff` | `var(--rfc-text)` in `:root` |
 | **Structural Hairline Border** | `#066aab` | `var(--wpforms-button-border-color)` in `:root` |
 | **Variable Token (`--wp-block-synced-color`)** | `#7a00df` | `var(--wp-block-synced-color)` in `:root` |
 | **Variable Token (`--wp-editor-canvas-background`)** | `#dddddd` | `var(--wp-editor-canvas-background)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color`)** | `#007cba` | `var(--wp-admin-theme-color)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-10`)** | `#006ba1` | `var(--wp-admin-theme-color-darker-10)` in `:root` |
-| **Variable Token (`--wp-admin-theme-color-darker-20`)** | `#005a87` | `var(--wp-admin-theme-color-darker-20)` in `:root` |
 | **Variable Token (`--woocommerce`)** | `#720eec` | `var(--woocommerce)` in `:root` |
-| **Variable Token (`--wc-green`)** | `#007518` | `var(--wc-green)` in `:root` |
-| **Variable Token (`--wc-red`)** | `#aa0000` | `var(--wc-red)` in `:root` |
-| **Variable Token (`--wc-orange`)** | `#ffba00` | `var(--wc-orange)` in `:root` |
+| **Variable Token (`--rfc-bg`)** | `#111111` | `var(--rfc-bg)` in `:root` |
+| **Variable Token (`--rfc-acc-bg`)** | `#1cce31` | `var(--rfc-acc-bg)` in `:root` |
+| **Variable Token (`--rfc-rej-bg`)** | `#d11a1a` | `var(--rfc-rej-bg)` in `:root` |
+| **Variable Token (`--rfc-cus-bg`)** | `#2b2b2b` | `var(--rfc-cus-bg)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -82,18 +80,18 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 | `--wp-block-synced-color--rgb` | `122,0,223` | Brand / Palette Token |
 | `--wp-bound-block-color` | `var(--wp-block-synced-color)` | Brand / Palette Token |
 | `--wp-editor-canvas-background` | `#ddd` | Canvas / Surface Token |
-| `--wp-admin-theme-color` | `#007cba` | Brand / Palette Token |
-| `--wp-admin-theme-color--rgb` | `0,124,186` | Brand / Palette Token |
-| `--wp-admin-theme-color-darker-10` | `#006ba1` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-10--rgb` | `0,107,160.5` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20` | `#005a87` | Canvas / Surface Token |
-| `--wp-admin-theme-color-darker-20--rgb` | `0,90,135` | Canvas / Surface Token |
-| `--wp-admin-border-width-focus` | `2px` | Layout / Spatial Grid Token |
-| `--wp-admin--admin-bar--position-offset` | `var(--wp-admin--admin-bar--height,0px)` | Dimension / Scale Token |
 | `--woocommerce` | `#720eec` | Color / Atmospheric Token |
-| `--wc-green` | `#007518` | Color / Atmospheric Token |
-| `--wc-red` | `#a00` | Color / Atmospheric Token |
-| `--wc-orange` | `#ffba00` | Color / Atmospheric Token |
+| `--container` | `1200px` | Layout / Spatial Grid Token |
+| `--gutter` | `clamp(1.25rem,4vw,2.5rem)` | Layout / Spatial Grid Token |
+| `--radius-pill` | `999px` | Elevation / Border Token |
+| `--rfc-bg` | `#111111` | Canvas / Surface Token |
+| `--rfc-text` | `#ffffff` | Typography Ink Token |
+| `--rfc-acc-bg` | `#1cce31` | Canvas / Surface Token |
+| `--rfc-acc-text` | `#0a0a0a` | Typography Ink Token |
+| `--rfc-rej-bg` | `#d11a1a` | Canvas / Surface Token |
+| `--rfc-rej-text` | `#ffffff` | Typography Ink Token |
+| `--rfc-cus-bg` | `#2b2b2b` | Canvas / Surface Token |
+| `--rfc-cus-text` | `#ffffff` | Typography Ink Token |
 
 ---
 
@@ -120,9 +118,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 ### Per-Element Transition & Choreography Rules
 - **Selector `.page-veil`**: `transition: opacity .45s ease-in-out` extracted from `www-enigmascult-com` stylesheet.
 - **Selector `.is-page-fading .page-veil`**: `transition: opacity .4s ease-in` extracted from `www-enigmascult-com` stylesheet.
-- **Selector `html:not(.is-page-arriving) body:...`**: `transition: opacity .85s ease-in-out .05s,transform 1s ease-out` extracted from `www-enigmascult-com` stylesheet.
+- **Selector `html:not(.is-page-arriving) body:before`**: `transition: opacity .85s ease-in-out .05s,transform 1s ease-out` extracted from `www-enigmascult-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.45,.05,.25,1)`)**: Governs interactive state transitions across `<header.wp-block-template-part>` and `<section.manifesto>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11069px`, deepest scrollY reached `8500px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -143,7 +141,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.block-hero> (w=1440px)                        | │
 │ | H1: DECODE YOUR STYLE                                              | │
-│ | Substrate: #0a0a0a | Ink: #f9f9f9 | Accent: #ff0000                | │
+│ | Substrate: #0a0a0a | Ink: #f9f9f9 | Accent: #1b8ceb                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.manifesto>) max-w: 1000px                  | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -178,13 +176,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.wp-block-template-part> — `www-enigmascult-com`)**:
-   - Landmark `<header class="wp-block-template-part">` (`1440x0px`) hosting `Enigma – Sneaker Auctions, Mystery B` navigation (`My Account · Cart · Wishlist`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `.woocommerce-checkout main .wooco... { max-width:1000px }`.
+   - Landmark `<header class="wp-block-template-part">` (`1440x0px`) hosting `Enigma – Sneaker Auctions, Mystery B` navigation (`My Account · Cart · Wishlist`), DOM attributes (`data-logo-3d`, `data-3d-fit="0.535"`, `data-model="https://www.enigmascu..."`, `data-sound-toggle`), and stylesheet rule `.clear { clear:both }`.
 2. **Hero Stage & Focal Lead (<section.block-hero> — `DECODE YOUR STYLE`)**:
    - Landmark `<section class="block-hero alignfull">` presenting display lead `DECODE YOUR STYLE` and copy excerpt *"CREATED FROM STUNNERS, FOR STUNNERS."* over `#0a0a0a` canvas and `#f9f9f9` ink.
 3. **Primary Showcase & Content Grid (<section.manifesto> — `Decode Your Style`)**:
-   - Landmark `<section class="manifesto alignfull">` rendering section `Decode Your Style` with copy *"Created from stunners, for stunners."*, asset references (`embed`, `woocommerce-blocktheme.css`, `style-index.css`, `woocommerce-layout.css`), and grid rule `.clear { clear:both }`.
+   - Landmark `<section class="manifesto alignfull">` rendering section `Decode Your Style` with copy *"Created from stunners, for stunners."*, asset references (`embed`, `woocommerce-blocktheme.css`, `style-index.css`, `woocommerce-layout.css`), and grid rule `.woocommerce div.product::after { content:"";display:block;clear:both }`.
 4. **Interactive Detail & Feature Matrix (<section.mystery-box> — `Mini Manifesto`)**:
-   - Landmark `<section class="mystery-box alignfull">` framing `Mini Manifesto` and `Honor the Grind` (*"This isn’t fashion — it’s initiation. “we don’t revive fashion. w"*) with `#000000` surface cards, `#ff0000` accents, and `hover { opacity:.5 }`.
+   - Landmark `<section class="mystery-box alignfull">` framing `Mini Manifesto` and `Honor the Grind` (*"This isn’t fashion — it’s initiation. “we don’t revive fashion. w"*) with `#000000` surface cards, `#1b8ceb` accents, and `.woocommerce div.product .related... { margin-top:5em }`.
 5. **Colophon & Global Directory Footer (<footer.wp-block-template-part> — `https://www.enigmascult.com/`)**:
    - Landmark `<footer class="wp-block-template-part">` anchoring `Enigma – Sneaker Auctions, Myste` footer links (`My Account · Cart · Wishlist`), copy *"Enigma is a fashion cult that guards the flame of true hype."*, and `#066aab` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -210,13 +208,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-enigmascult-com` (**Enigma – Sneaker Auctions, Mystery Boxes & Reborn Customs** — `https://www.enigmascult.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#ff0000`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0a0a` / `#1b8ceb`).
 - **Identity & Domain Context**: Enigma is the cult of authenticated streetwear: live sneaker auctions, style-coded mystery boxes and Reborn customs. Decode your style. J...
-- **Primary Substrate**: `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f9f9f9`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f9f9f9`, **Accent / Highlight**: `#1b8ceb`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f9f9` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0a0a` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f9f9f9` primary typography and `#1b8ceb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Editorial Today` for display copy (`DECODE YOUR STYLE`) with `Helvena`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 10px`, padding `.9rem`) with `cubic-bezier(.45,.05,.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1000px` container bounds (`gap: 10px`, padding `.9rem`) with `cubic-bezier(.45,.05,.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-enigmascult-com` in your global stylesheet:
@@ -227,18 +225,18 @@ Declare and consume these exact custom properties extracted from `www-enigmascul
   --wp-block-synced-color--rgb: 122,0,223; /* Brand / Palette Token (www-enigmascult-com) */
   --wp-bound-block-color: var(--wp-block-synced-color); /* Brand / Palette Token (www-enigmascult-com) */
   --wp-editor-canvas-background: #ddd; /* Canvas / Surface Token (www-enigmascult-com) */
-  --wp-admin-theme-color: #007cba; /* Brand / Palette Token (www-enigmascult-com) */
-  --wp-admin-theme-color--rgb: 0,124,186; /* Brand / Palette Token (www-enigmascult-com) */
-  --wp-admin-theme-color-darker-10: #006ba1; /* Canvas / Surface Token (www-enigmascult-com) */
-  --wp-admin-theme-color-darker-10--rgb: 0,107,160.5; /* Canvas / Surface Token (www-enigmascult-com) */
-  --wp-admin-theme-color-darker-20: #005a87; /* Canvas / Surface Token (www-enigmascult-com) */
-  --wp-admin-theme-color-darker-20--rgb: 0,90,135; /* Canvas / Surface Token (www-enigmascult-com) */
-  --wp-admin-border-width-focus: 2px; /* Layout / Spatial Grid Token (www-enigmascult-com) */
-  --wp-admin--admin-bar--position-offset: var(--wp-admin--admin-bar--height,0px); /* Dimension / Scale Token (www-enigmascult-com) */
   --woocommerce: #720eec; /* Color / Atmospheric Token (www-enigmascult-com) */
-  --wc-green: #007518; /* Color / Atmospheric Token (www-enigmascult-com) */
-  --wc-red: #a00; /* Color / Atmospheric Token (www-enigmascult-com) */
-  --wc-orange: #ffba00; /* Color / Atmospheric Token (www-enigmascult-com) */
+  --container: 1200px; /* Layout / Spatial Grid Token (www-enigmascult-com) */
+  --gutter: clamp(1.25rem,4vw,2.5rem); /* Layout / Spatial Grid Token (www-enigmascult-com) */
+  --radius-pill: 999px; /* Elevation / Border Token (www-enigmascult-com) */
+  --rfc-bg: #111111; /* Canvas / Surface Token (www-enigmascult-com) */
+  --rfc-text: #ffffff; /* Typography Ink Token (www-enigmascult-com) */
+  --rfc-acc-bg: #1cce31; /* Canvas / Surface Token (www-enigmascult-com) */
+  --rfc-acc-text: #0a0a0a; /* Typography Ink Token (www-enigmascult-com) */
+  --rfc-rej-bg: #d11a1a; /* Canvas / Surface Token (www-enigmascult-com) */
+  --rfc-rej-text: #ffffff; /* Typography Ink Token (www-enigmascult-com) */
+  --rfc-cus-bg: #2b2b2b; /* Canvas / Surface Token (www-enigmascult-com) */
+  --rfc-cus-text: #ffffff; /* Typography Ink Token (www-enigmascult-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
@@ -246,18 +244,16 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0a0a0a` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f9f9f9` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#000000` — grounded in live computed `section` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.woocommerce a.remove { color: red }` (`#ff0000`)
-- **Secondary / Muted Copy**: `#767676` — grounded in `var(--wc-subtext)` in `:root`
+- **Interactive Accent / Highlight**: `#1b8ceb` — grounded in `.rfc-btn.rfc-accept-all { background: #1b8ceb }`
+- **Secondary / Muted Copy**: `#ffffff` — grounded in `var(--rfc-text)` in `:root`
 - **Structural Hairline Border**: `#066aab` — grounded in `var(--wpforms-button-border-color)` in `:root`
 - **Variable Token (`--wp-block-synced-color`)**: `#7a00df` — grounded in `var(--wp-block-synced-color)` in `:root`
 - **Variable Token (`--wp-editor-canvas-background`)**: `#dddddd` — grounded in `var(--wp-editor-canvas-background)` in `:root`
-- **Variable Token (`--wp-admin-theme-color`)**: `#007cba` — grounded in `var(--wp-admin-theme-color)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-10`)**: `#006ba1` — grounded in `var(--wp-admin-theme-color-darker-10)` in `:root`
-- **Variable Token (`--wp-admin-theme-color-darker-20`)**: `#005a87` — grounded in `var(--wp-admin-theme-color-darker-20)` in `:root`
 - **Variable Token (`--woocommerce`)**: `#720eec` — grounded in `var(--woocommerce)` in `:root`
-- **Variable Token (`--wc-green`)**: `#007518` — grounded in `var(--wc-green)` in `:root`
-- **Variable Token (`--wc-red`)**: `#aa0000` — grounded in `var(--wc-red)` in `:root`
-- **Variable Token (`--wc-orange`)**: `#ffba00` — grounded in `var(--wc-orange)` in `:root`
+- **Variable Token (`--rfc-bg`)**: `#111111` — grounded in `var(--rfc-bg)` in `:root`
+- **Variable Token (`--rfc-acc-bg`)**: `#1cce31` — grounded in `var(--rfc-acc-bg)` in `:root`
+- **Variable Token (`--rfc-rej-bg`)**: `#d11a1a` — grounded in `var(--rfc-rej-bg)` in `:root`
+- **Variable Token (`--rfc-cus-bg`)**: `#2b2b2b` — grounded in `var(--rfc-cus-bg)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×6624px` (multi-frame vertical journey filmstrip (6624px), `1440px` standard desktop width).
@@ -281,20 +277,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-enigmascult-com` (`Enigma – Sneaker Auctions, Mystery Boxes & Reborn Customs`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.wp-block-template-part> — `www-enigmascult-com`)**:
-   - DOM & Selectors: Landmark `<header class="wp-block-template-part">` (`1440x0px`) hosting `Enigma – Sneaker Auctions, Mystery B` navigation (`My Account · Cart · Wishlist`), DOM attributes (`data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `.woocommerce-checkout main .wooco... { max-width:1000px }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.wp-block-template-part> — `www-enigmascult-com`)` (`www-enigmascult-com`) adapts across `@media only screen and (max-width:768px)`, `@media (max-width:782px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:781px)` with `cubic-bezier(.45,.05,.25,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.32,0,.18,1)` transitions and links `My Account · Cart · Wishlist`.
+   - DOM & Selectors: Landmark `<header class="wp-block-template-part">` (`1440x0px`) hosting `Enigma – Sneaker Auctions, Mystery B` navigation (`My Account · Cart · Wishlist`), DOM attributes (`data-logo-3d`, `data-3d-fit="0.535"`, `data-model="https://www.enigmascu..."`, `data-sound-toggle`), and stylesheet rule `.clear { clear:both }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.wp-block-template-part> — www-enigmascult-com)** (`www-enigmascult-com`) adapts across `@media only screen and (max-width:768px)`, `@media (max-width:782px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:781px)` with `cubic-bezier(.45,.05,.25,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.32,0,.18,1)` transitions and links `My Account · Cart · Wishlist`.
 2. **Hero Stage & Focal Lead (<section.block-hero> — `DECODE YOUR STYLE`)**:
    - DOM & Selectors: Landmark `<section class="block-hero alignfull">` presenting display lead `DECODE YOUR STYLE` and copy excerpt *"CREATED FROM STUNNERS, FOR STUNNERS."* over `#0a0a0a` canvas and `#f9f9f9` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0a0a0a` background with `#f9f9f9` headline `DECODE YOUR STYLE`.
 3. **Primary Showcase & Content Grid (<section.manifesto> — `Decode Your Style`)**:
-   - DOM & Selectors: Landmark `<section class="manifesto alignfull">` rendering section `Decode Your Style` with copy *"Created from stunners, for stunners."*, asset references (`embed`, `woocommerce-blocktheme.css`, `style-index.css`, `woocommerce-layout.css`), and grid rule `.clear { clear:both }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.manifesto> — `Decode Your Style`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1000px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `.9rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="manifesto alignfull">` rendering section `Decode Your Style` with copy *"Created from stunners, for stunners."*, asset references (`embed`, `woocommerce-blocktheme.css`, `style-index.css`, `woocommerce-layout.css`), and grid rule `.woocommerce div.product::after { content:"";display:block;clear:both }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.manifesto> — Decode Your Style)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1000px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with `.9rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.mystery-box> — `Mini Manifesto`)**:
-   - DOM & Selectors: Landmark `<section class="mystery-box alignfull">` framing `Mini Manifesto` and `Honor the Grind` (*"This isn’t fashion — it’s initiation. “we don’t revive fashion. w"*) with `#000000` surface cards, `#ff0000` accents, and `hover { opacity:.5 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.mystery-box> — `Mini Manifesto`)` uses `4px`, `8px`, `12px`, `50%` radii, `#ff0000` highlights, and assets (embed, woocommerce-blocktheme.css, style-index.css).
+   - DOM & Selectors: Landmark `<section class="mystery-box alignfull">` framing `Mini Manifesto` and `Honor the Grind` (*"This isn’t fashion — it’s initiation. “we don’t revive fashion. w"*) with `#000000` surface cards, `#1b8ceb` accents, and `.woocommerce div.product .related... { margin-top:5em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.mystery-box> — Mini Manifesto)** uses `4px`, `8px`, `12px`, `50%` radii, `#1b8ceb` highlights, and assets (embed, woocommerce-blocktheme.css, style-index.css).
 5. **Colophon & Global Directory Footer (<footer.wp-block-template-part> — `https://www.enigmascult.com/`)**:
    - DOM & Selectors: Landmark `<footer class="wp-block-template-part">` anchoring `Enigma – Sneaker Auctions, Myste` footer links (`My Account · Cart · Wishlist`), copy *"Enigma is a fashion cult that guards the flame of true hype."*, and `#066aab` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wp-block-template-part> — `https://www.enigmascult.com/`)` aligns to `1000px` (non-`@media` desktop container stylesheet rule) with `.9rem` lateral canvas padding with `10px` grid gap and attributes (data-wp-strategy="defer", data-wp-strategy="defer", data-wp-strategy="defer").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wp-block-template-part> — https://www.enigmascult.com/)** aligns to `1000px` (non-`@media` desktop container stylesheet rule) with `.9rem` lateral canvas padding with `10px` grid gap and attributes (data-logo-3d, data-3d-fit="0.535", data-model="https://www.enigmascu...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CREATED FROM STUNNERS, FOR STUNNERS."*
@@ -305,21 +301,23 @@ Scaffold `www-enigmascult-com` (`Enigma – Sneaker Auctions, Mystery Boxes & Re
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.45,.05,.25,1)`, `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.32,0,.18,1)`
 - **Extracted Stylesheet Rules (`www-enigmascult-com`)**:
-- `.woocommerce-checkout main .wooco... { max-width:1000px }`
 - `.clear { clear:both }`
-- `hover { opacity:.5 }`
-- `.woocommerce input.button:hover { opacity:.9 }`
-- `roduct .woocommerce-loop-product_... { font-size:1.2em }`
+- `.woocommerce div.product::after { content:"";display:block;clear:both }`
+- `.woocommerce div.product .related... { margin-top:5em }`
+- `.woocommerce span.onsale { background-color:var(--wp--preset--color--foreground,958e09);color:var(-... }`
+- `.woocommerce table.variations tr th { padding-right:1em }`
 - **Per-Selector Transition Rules**:
 - **Selector `.page-veil`**: `transition: opacity .45s ease-in-out` extracted from `www-enigmascult-com` stylesheet.
 - **Selector `.is-page-fading .page-veil`**: `transition: opacity .4s ease-in` extracted from `www-enigmascult-com` stylesheet.
-- **Selector `html:not(.is-page-arriving) body:...`**: `transition: opacity .85s ease-in-out .05s,transform 1s ease-out` extracted from `www-enigmascult-com` stylesheet.
+- **Selector `html:not(.is-page-arriving) body:before`**: `transition: opacity .85s ease-in-out .05s,transform 1s ease-out` extracted from `www-enigmascult-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.45,.05,.25,1)`)**: Governs interactive state transitions across `<header.wp-block-template-part>` and `<section.manifesto>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11069px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: DECODE YOUR STYLE (0%) -> MINI MANIFESTO (8%) -> MINI MANIFESTO (25%) -> MINI MANIFESTO (34%) -> MYSTERY BO X (50%) -> Section @ 59% (59%) -> TOP SNEAKERS (75%) -> TRENDING AUCTIONS (84%).
-- **Multi-Page Routes**: Scaffold internal routes `/shop/` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-enigmascult-com`)**: Orchestrate `<section.block-hero>` (`DECODE YOUR STYLE`, `75.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.45,.05,.25,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-enigmascult-com`)**: Implement `native` progression up to `11069px` across `8` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-enigmascult-com`)**: DECODE YOUR STYLE (0%) -> MINI MANIFESTO (8%) -> MINI MANIFESTO (25%) -> MINI MANIFESTO (34%) -> MYSTERY BO X (50%) -> Section @ 59% (59%) -> TOP SNEAKERS (75%) -> TRENDING AUCTIONS (84%).
+- **Hover & State Micro-Physics (`www-enigmascult-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.block-hero>` and `<section.manifesto>` with `cubic-bezier(.45,.05,.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-enigmascult-com`)**: Scaffold internal routes `/shop/` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-enigmascult-com`.

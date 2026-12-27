@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: thenest-pl_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://thenest.pl/en"
 final_url: "https://thenest.pl/en"
 status: analyzed

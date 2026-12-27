@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: boomballtour-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "boomballtour-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `#1f335e` ink, `#0000ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `#000000` ink, `#ff1e96` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: boomballtour-com
@@ -31,12 +31,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 
 - **Brand Essence & Persona**: **Boom Ball Baseball · The Ultimate Family Sports Experience** (`https://boomballtour.com/`). Discover Boom Ball — the interactive, family-friendly baseball show packed with energy, music, and nonstop fun for all ages.
 - **Final Redirected URL**: [https://boomball.com/](https://boomball.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `#1f335e` ink, `#0000ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `#000000` ink, `#ff1e96` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4eddf` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1f335e` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4eddf` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff1e96` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Groundout` for display copy (`Bigger Than Baseball`) with `Inter-400`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0.22,1,0.36,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0.22,1,0.36,1)` easing and GSAP Timeline & ScrollTrigger.
 
 ---
 
@@ -46,7 +46,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5409px` / doc `6339px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1320px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `40px` lateral canvas padding with `16px` grid gap.
-- **Border Radius Scale**: `4px`, `8px`, `var(--bbc-radius)`, `50%`.
+- **Border Radius Scale**: `4px`, `8px`, `10px`, `50%`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 16px`).
@@ -61,14 +61,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4eddf` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1f335e` | live computed `a` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3ebdc` | `var(--bb-color-paper)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.bb-consent-btn--primary:hover { background-color: blue }` (`#0000ff`) |
-| **Secondary / Muted Copy** | `#5ba238` | `var(--fkcart-saving-text-price-color)` in `:root` |
+| **Interactive Accent / Highlight** | `#ff1e96` | live computed `button` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#43433d` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#b8b3a8` | `var(--bb-color-divider)` in `:root` |
-| **Variable Token (`--bb-color-pink`)** | `#ff1e96` | `var(--bb-color-pink)` in `:root` |
+| **Variable Token (`--bb-color-blue`)** | `#1f335e` | `var(--bb-color-blue)` in `:root` |
 | **Variable Token (`--bb-color-gold`)** | `#c2a155` | `var(--bb-color-gold)` in `:root` |
-| **Variable Token (`--bb-color-ink`)** | `#43433d` | `var(--bb-color-ink)` in `:root` |
 | **Variable Token (`--bb-color-white`)** | `#ffffff` | `var(--bb-color-white)` in `:root` |
 | **Variable Token (`--bb-color-slate`)** | `#79859f` | `var(--bb-color-slate)` in `:root` |
 | **Variable Token (`--bb-color-inactive`)** | `#f894c5` | `var(--bb-color-inactive)` in `:root` |
@@ -103,10 +102,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 96px`, `line-height: 76.8px`, `font-weight: 500`); CSS variables `--bb-font-display: "Groundout", Georgia, serif`, `--bbc-font-display: var(--bb-font-display, Georgia, serif)`; rule `,h1` (`font-size: calc(1.375rem + 1.5vw)`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 239.04px`, `line-height: 191.232px`, `font-weight: 400`, `letter-spacing: -3px`); rule `,h2` (`font-size: calc(1.325rem + .9vw)`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-body: "Inter-400", Arial, Helvetica, sans-serif`, `--bb-font-body-medium: "Inter-500", Arial, Helvetica, sans-serif`, `--bs-body-bg-rgb: 255,255,255`; rule `p` (`font-size: 16px`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-mono: "Roboto-600", "Courier New", monospace`, `--bbc-font-label: var(--bb-font-heading, Arial, Helvetica, sans-serif)`, `--wpforms-field-size-sublabel-spacing: 5px`; rule `,small` (`font-size: .875em`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 96px`, `line-height: 76.8px`, `font-weight: 500`); CSS variables `--bb-font-display: "Groundout", Georgia, serif`, `--bbc-font-display: var(--bb-font-display, Georgia, serif)`; rule `h1` (`font-size: calc(1.375rem + 1.5vw)`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 239.04px`, `line-height: 191.232px`, `font-weight: 400`, `letter-spacing: -3px`); rule `h2` (`font-size: calc(1.325rem + .9vw)`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-body: "Inter-400", Arial, Helvetica, sans-serif`, `--bb-font-body-medium: "Inter-500", Arial, Helvetica, sans-serif`, `--bbc-font-body: var(--bb-font-body, Arial, Helvetica, sans-serif)`; rule `)body` (`font-size: var(--bs-body-font-size)`, `line-height: var(--bs-body-line-he...`, `font-weight: var(--bs-body...`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-mono: "Roboto-600", "Courier New", monospace`, `--bbc-font-label: var(--bb-font-heading, Arial, Helvetica, sans-serif)`, `--wpforms-field-size-sublabel-spacing: 5px`; rule `small` (`font-size: .875em`).
 
 ---
 
@@ -116,11 +115,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.22,1,.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.bb-consent-banner`**: `transition: opacity var(--bbc-duration) var(--bbc-ease), transform var(--b...` extracted from `boomballtour-com` stylesheet.
-- **Selector `.bb-consent-banner__expand`**: `transition: background-color 0.25s ease, border-color 0.25s ease` extracted from `boomballtour-com` stylesheet.
-- **Selector `.bb-consent-banner__expand svg`**: `transition: transform var(--bbc-duration) var(--bbc-ease)` extracted from `boomballtour-com` stylesheet.
+- **Selector `.form-floating>label`**: `transition: opacity .1s ease-in-out,transform .1s ease-in-out` extracted from `boomballtour-com` stylesheet.
+- **Selector `.fade`**: `transition: opacity .15s linear` extracted from `boomballtour-com` stylesheet.
+- **Selector `.collapsing`**: `transition: height .35s ease` extracted from `boomballtour-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<nav.footer-nav>` and `<section.bb-feature>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6339px`, deepest scrollY reached `5409px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `GSAP/ScrollTrigger`.
@@ -139,7 +138,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-banner> (w=1440px)                       | │
 │ | H1: Bigger Than Baseball                                           | │
-│ | Substrate: #f4eddf | Ink: #1f335e | Accent: #0000ff                | │
+│ | Substrate: #f4eddf | Ink: #000000 | Accent: #ff1e96                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.bb-feature>) max-w: 1320px                 | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +173,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.footer-nav> — `boomballtour-com`)**:
-   - Landmark `<nav class="footer-nav">` (`273x144px`) hosting `Boom Ball Baseball · The Ultimate Fa` navigation (`What’s Boom Ball · Teams · About · Tickets · Merch`), DOM attributes (`data-id="D8BJ15BC77UDFA3HME2G"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `merce-page .woocommerce-message .... { float:right }`.
+   - Landmark `<nav class="footer-nav">` (`273x144px`) hosting `Boom Ball Baseball · The Ultimate Fa` navigation (`What’s Boom Ball · Teams · About · Tickets · Merch`), DOM attributes (`data-bs-dismiss="offcanvas"`, `data-name="045bc917-cd9c-447e-83..."`, `data-bs-toggle="offcanvas"`, `data-bs-target="#offcanvasMenu"`), and stylesheet rule `.twentyfourteen .tfwc { padding:12px 10px 0;max-width:474px;margin:0 auto }`.
 2. **Hero Stage & Focal Lead (<section.hero-banner> — `Bigger Than Baseball`)**:
-   - Landmark `<section class="hero-banner">` presenting display lead `Bigger Than Baseball` and copy excerpt *"See The Great Bambino take the field and re-create his legendary "* over `#f4eddf` canvas and `#1f335e` ink.
+   - Landmark `<section class="hero-banner">` presenting display lead `Bigger Than Baseball` and copy excerpt *"See The Great Bambino take the field and re-create his legendary "* over `#f4eddf` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.bb-feature> — `See The Great Bambino take the fie`)**:
-   - Landmark `<section class="bb-feature is-enhanced">` rendering section `See The Great Bambino take the field and re-crea` with copy *"EVERY INNING BRINGS"*, asset references (`favicon-96x96.png`, `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `.woocommerce-page .col2-set { width:100% }`.
+   - Landmark `<section class="bb-feature is-enhanced">` rendering section `See The Great Bambino take the field and re-crea` with copy *"EVERY INNING BRINGS"*, asset references (`site.webmanifest`, `hero-thumbnail-loading2.jpg`, `vz-71d7f9cc-3ce.b-cdn.net`, `embed`), and grid rule `.full-width .twentyfourteen .tfwc { margin-right:auto }`.
 4. **Interactive Detail & Feature Matrix (<article.bb-feature__item> — `EVERY INNING BRINGS`)**:
-   - Landmark `<article class="bb-feature__item reveal-slide">` framing `EVERY INNING BRINGS` and `Boom Ball is baseball reimagined for families—a ` (*"Boom Ball is baseball reimagined for families—a fast-paced, high-"*) with `#f3ebdc` surface cards, `#0000ff` accents, and `.woocommerce-page .col2-set::before { content:" ";display:table }`.
+   - Landmark `<article class="bb-feature__item reveal-slide">` framing `EVERY INNING BRINGS` and `Boom Ball is baseball reimagined for families—a ` (*"Boom Ball is baseball reimagined for families—a fast-paced, high-"*) with `#f3ebdc` surface cards, `#ff1e96` accents, and `.twentyfifteen .t15wc .page-title { margin-left:0 }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://boomballtour.com/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Boom Ball Baseball · The Ultimat` footer links (`What’s Boom Ball · Teams · About · Tickets · Merch`), copy *"Babe Ruth Hologram"*, and `#b8b3a8` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,13 +207,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `boomballtour-com` (**Boom Ball Baseball · The Ultimate Family Sports Experience** — `https://boomballtour.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `#1f335e` ink, `#0000ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f4eddf` canvas, `#000000` ink, `#ff1e96` accent).
 - **Identity & Domain Context**: Discover Boom Ball — the interactive, family-friendly baseball show packed with energy, music, and nonstop fun for all ages.
-- **Primary Substrate**: `#f4eddf` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1f335e`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#f4eddf` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff1e96`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4eddf` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#1f335e` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4eddf` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff1e96` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Groundout` for display copy (`Bigger Than Baseball`) with `Inter-400`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0.22,1,0.36,1)` easing and GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1320px` container bounds (`gap: 16px`, padding `40px`) with `cubic-bezier(0.22,1,0.36,1)` easing and GSAP Timeline & ScrollTrigger.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `boomballtour-com` in your global stylesheet:
@@ -242,14 +241,13 @@ Declare and consume these exact custom properties extracted from `boomballtour-c
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4eddf` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1f335e` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3ebdc` — grounded in `var(--bb-color-paper)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.bb-consent-btn--primary:hover { background-color: blue }` (`#0000ff`)
-- **Secondary / Muted Copy**: `#5ba238` — grounded in `var(--fkcart-saving-text-price-color)` in `:root`
+- **Interactive Accent / Highlight**: `#ff1e96` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#43433d` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#b8b3a8` — grounded in `var(--bb-color-divider)` in `:root`
-- **Variable Token (`--bb-color-pink`)**: `#ff1e96` — grounded in `var(--bb-color-pink)` in `:root`
+- **Variable Token (`--bb-color-blue`)**: `#1f335e` — grounded in `var(--bb-color-blue)` in `:root`
 - **Variable Token (`--bb-color-gold`)**: `#c2a155` — grounded in `var(--bb-color-gold)` in `:root`
-- **Variable Token (`--bb-color-ink`)**: `#43433d` — grounded in `var(--bb-color-ink)` in `:root`
 - **Variable Token (`--bb-color-white`)**: `#ffffff` — grounded in `var(--bb-color-white)` in `:root`
 - **Variable Token (`--bb-color-slate`)**: `#79859f` — grounded in `var(--bb-color-slate)` in `:root`
 - **Variable Token (`--bb-color-inactive`)**: `#f894c5` — grounded in `var(--bb-color-inactive)` in `:root`
@@ -262,34 +260,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 16px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `40px` horizontal padding
 - **Media Queries**: `@media screen and (min-width:673px)`, `@media screen and (min-width:1040px)`, `@media screen and (min-width:1110px)`, `@media screen and (min-width:1218px)`
-- **Corner Radii**: `4px`, `8px`, `var(--bbc-radius)`, `50%`
+- **Corner Radii**: `4px`, `8px`, `10px`, `50%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Groundout`
 - **Body Font Stack**: `Inter-400`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 96px`, `line-height: 76.8px`, `font-weight: 500`); CSS variables `--bb-font-display: "Groundout", Georgia, serif`, `--bbc-font-display: var(--bb-font-display, Georgia, serif)`; rule `,h1` (`font-size: calc(1.375rem + 1.5vw)`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 239.04px`, `line-height: 191.232px`, `font-weight: 400`, `letter-spacing: -3px`); rule `,h2` (`font-size: calc(1.325rem + .9vw)`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-body: "Inter-400", Arial, Helvetica, sans-serif`, `--bb-font-body-medium: "Inter-500", Arial, Helvetica, sans-serif`, `--bs-body-bg-rgb: 255,255,255`; rule `p` (`font-size: 16px`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-mono: "Roboto-600", "Courier New", monospace`, `--bbc-font-label: var(--bb-font-heading, Arial, Helvetica, sans-serif)`, `--wpforms-field-size-sublabel-spacing: 5px`; rule `,small` (`font-size: .875em`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 96px`, `line-height: 76.8px`, `font-weight: 500`); CSS variables `--bb-font-display: "Groundout", Georgia, serif`, `--bbc-font-display: var(--bb-font-display, Georgia, serif)`; rule `h1` (`font-size: calc(1.375rem + 1.5vw)`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 239.04px`, `line-height: 191.232px`, `font-weight: 400`, `letter-spacing: -3px`); rule `h2` (`font-size: calc(1.325rem + .9vw)`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-body: "Inter-400", Arial, Helvetica, sans-serif`, `--bb-font-body-medium: "Inter-500", Arial, Helvetica, sans-serif`, `--bbc-font-body: var(--bb-font-body, Arial, Helvetica, sans-serif)`; rule `)body` (`font-size: var(--bs-body-font-size)`, `line-height: var(--bs-body-line-he...`, `font-weight: var(--bs-body...`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 18px`, `line-height: 23.4px`, `font-weight: 400`); CSS variables `--bb-font-mono: "Roboto-600", "Courier New", monospace`, `--bbc-font-label: var(--bb-font-heading, Arial, Helvetica, sans-serif)`, `--wpforms-field-size-sublabel-spacing: 5px`; rule `small` (`font-size: .875em`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `boomballtour-com` (`Boom Ball Baseball · The Ultimate Family Sports Experience`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.footer-nav> — `boomballtour-com`)**:
-   - DOM & Selectors: Landmark `<nav class="footer-nav">` (`273x144px`) hosting `Boom Ball Baseball · The Ultimate Fa` navigation (`What’s Boom Ball · Teams · About · Tickets · Merch`), DOM attributes (`data-id="D8BJ15BC77UDFA3HME2G"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`, `data-wp-strategy="defer"`), and stylesheet rule `merce-page .woocommerce-message .... { float:right }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.footer-nav> — `boomballtour-com`)` (`boomballtour-com`) adapts across `@media screen and (min-width:673px)`, `@media screen and (min-width:1040px)`, `@media screen and (min-width:1110px)`, `@media screen and (min-width:1218px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `What’s Boom Ball · Teams · About · Tickets · Merch`.
+   - DOM & Selectors: Landmark `<nav class="footer-nav">` (`273x144px`) hosting `Boom Ball Baseball · The Ultimate Fa` navigation (`What’s Boom Ball · Teams · About · Tickets · Merch`), DOM attributes (`data-bs-dismiss="offcanvas"`, `data-name="045bc917-cd9c-447e-83..."`, `data-bs-toggle="offcanvas"`, `data-bs-target="#offcanvasMenu"`), and stylesheet rule `.twentyfourteen .tfwc { padding:12px 10px 0;max-width:474px;margin:0 auto }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.footer-nav> — boomballtour-com)** (`boomballtour-com`) adapts across `@media screen and (min-width:673px)`, `@media screen and (min-width:1040px)`, `@media screen and (min-width:1110px)`, `@media screen and (min-width:1218px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `What’s Boom Ball · Teams · About · Tickets · Merch`.
 2. **Hero Stage & Focal Lead (<section.hero-banner> — `Bigger Than Baseball`)**:
-   - DOM & Selectors: Landmark `<section class="hero-banner">` presenting display lead `Bigger Than Baseball` and copy excerpt *"See The Great Bambino take the field and re-create his legendary "* over `#f4eddf` canvas and `#1f335e` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4eddf` background with `#1f335e` headline `Bigger Than Baseball`.
+   - DOM & Selectors: Landmark `<section class="hero-banner">` presenting display lead `Bigger Than Baseball` and copy excerpt *"See The Great Bambino take the field and re-create his legendary "* over `#f4eddf` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4eddf` background with `#000000` headline `Bigger Than Baseball`.
 3. **Primary Showcase & Content Grid (<section.bb-feature> — `See The Great Bambino take the fie`)**:
-   - DOM & Selectors: Landmark `<section class="bb-feature is-enhanced">` rendering section `See The Great Bambino take the field and re-crea` with copy *"EVERY INNING BRINGS"*, asset references (`favicon-96x96.png`, `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `.woocommerce-page .col2-set { width:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bb-feature> — `See The Great Bambino take the fie`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bb-feature is-enhanced">` rendering section `See The Great Bambino take the field and re-crea` with copy *"EVERY INNING BRINGS"*, asset references (`site.webmanifest`, `hero-thumbnail-loading2.jpg`, `vz-71d7f9cc-3ce.b-cdn.net`, `embed`), and grid rule `.full-width .twentyfourteen .tfwc { margin-right:auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bb-feature> — See The Great Bambino take the fie)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1320px`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `40px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.bb-feature__item> — `EVERY INNING BRINGS`)**:
-   - DOM & Selectors: Landmark `<article class="bb-feature__item reveal-slide">` framing `EVERY INNING BRINGS` and `Boom Ball is baseball reimagined for families—a ` (*"Boom Ball is baseball reimagined for families—a fast-paced, high-"*) with `#f3ebdc` surface cards, `#0000ff` accents, and `.woocommerce-page .col2-set::before { content:" ";display:table }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.bb-feature__item> — `EVERY INNING BRINGS`)` uses `4px`, `8px`, `var(--bbc-radius)`, `50%` radii, `#0000ff` highlights, and assets (favicon-96x96.png, favicon.svg, favicon.ico).
+   - DOM & Selectors: Landmark `<article class="bb-feature__item reveal-slide">` framing `EVERY INNING BRINGS` and `Boom Ball is baseball reimagined for families—a ` (*"Boom Ball is baseball reimagined for families—a fast-paced, high-"*) with `#f3ebdc` surface cards, `#ff1e96` accents, and `.twentyfifteen .t15wc .page-title { margin-left:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.bb-feature__item> — EVERY INNING BRINGS)** uses `4px`, `8px`, `10px`, `50%` radii, `#ff1e96` highlights, and assets (site.webmanifest, hero-thumbnail-loading2.jpg, vz-71d7f9cc-3ce.b-cdn.net).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://boomballtour.com/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Boom Ball Baseball · The Ultimat` footer links (`What’s Boom Ball · Teams · About · Tickets · Merch`), copy *"Babe Ruth Hologram"*, and `#b8b3a8` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://boomballtour.com/`)` aligns to `1320px` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `16px` grid gap and attributes (data-id="D8BJ15BC77UDFA3HME2G", data-wp-strategy="defer", data-wp-strategy="defer").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://boomballtour.com/)** aligns to `1320px` (non-`@media` desktop container stylesheet rule) with `40px` lateral canvas padding with `16px` grid gap and attributes (data-bs-dismiss="offcanvas", data-name="045bc917-cd9c-447e-83...", data-bs-toggle="offcanvas").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"See The Great Bambino take the field and re-create his legendary Called Shot momen..."*
@@ -300,21 +298,23 @@ Scaffold `boomballtour-com` (`Boom Ball Baseball · The Ultimate Family Sports E
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.215,.61,.355,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`boomballtour-com`)**:
-- `merce-page .woocommerce-message .... { float:right }`
-- `.woocommerce-page .col2-set { width:100% }`
-- `.woocommerce-page .col2-set::before { content:" ";display:table }`
-- `.woocommerce-page .col2-set::after { clear:both }`
-- `.woocommerce-page .col2-set .col-1 { float:left;width:48% }`
+- `.twentyfourteen .tfwc { padding:12px 10px 0;max-width:474px;margin:0 auto }`
+- `.full-width .twentyfourteen .tfwc { margin-right:auto }`
+- `.twentyfifteen .t15wc .page-title { margin-left:0 }`
+- `.twentysixteen .site-main { margin-right:7.6923%;margin-left:7.6923% }`
+- `.no-sidebar .twentysixteen .site-... { margin-right:15%;margin-left:15% }`
 - **Per-Selector Transition Rules**:
-- **Selector `.bb-consent-banner`**: `transition: opacity var(--bbc-duration) var(--bbc-ease), transform var(--b...` extracted from `boomballtour-com` stylesheet.
-- **Selector `.bb-consent-banner__expand`**: `transition: background-color 0.25s ease, border-color 0.25s ease` extracted from `boomballtour-com` stylesheet.
-- **Selector `.bb-consent-banner__expand svg`**: `transition: transform var(--bbc-duration) var(--bbc-ease)` extracted from `boomballtour-com` stylesheet.
+- **Selector `.form-floating>label`**: `transition: opacity .1s ease-in-out,transform .1s ease-in-out` extracted from `boomballtour-com` stylesheet.
+- **Selector `.fade`**: `transition: opacity .15s linear` extracted from `boomballtour-com` stylesheet.
+- **Selector `.collapsing`**: `transition: height .35s ease` extracted from `boomballtour-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<nav.footer-nav>` and `<section.bb-feature>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6339px` across 8 distinct viewport chapters using GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Bigger Than Baseball (0%) -> BABE RUTH HOLOGRAM (16%) -> WHAT the FANS ARE SAYING (31%) -> MEET THE TEAMS (47%) -> THE FUN STARTS BEFORE the F... (63%) -> THE FUN STARTS BEFORE the F... (79%) -> LIVE MUSIC AND DANCING (94%) -> JOIN THE LOTTERY FOR A CHAN... (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/shop/` (listing, direct), `/what-is-boom-ball/` (other, direct), `/teams/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`boomballtour-com`)**: Orchestrate `<section.hero-banner>` (`Bigger Than Baseball`, `96.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`boomballtour-com`)**: Implement `native` progression up to `6339px` across `8` chapters via GSAP + ScrollTrigger paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`boomballtour-com`)**: Bigger Than Baseball (0%) -> BABE RUTH HOLOGRAM (16%) -> WHAT the FANS ARE SAYING (31%) -> MEET THE TEAMS (47%) -> THE FUN STARTS BEFORE the F... (63%) -> THE FUN STARTS BEFORE the F... (79%) -> LIVE MUSIC AND DANCING (94%) -> JOIN THE LOTTERY FOR A CHAN... (100%).
+- **Hover & State Micro-Physics (`boomballtour-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero-banner>` and `<section.bb-feature>` with `cubic-bezier(0.22,1,0.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`boomballtour-com`)**: Scaffold internal routes `/shop/` (listing, direct), `/what-is-boom-ball/` (other, direct), `/teams/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `boomballtour-com`.

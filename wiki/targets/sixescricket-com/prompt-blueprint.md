@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sixescricket-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sixescricket-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#185abc`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#e24a4a`)"
 ---
 
 # UI Design System & Master Generation Blueprint: sixescricket-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Sixes Party Cricket · Let's Play · Nets & Simulator · Sixes Social Cricket** (`https://sixescricket.com/`). Cricket, but not as you know it. We've re-imagined the age old game of cricket for the modern socialite.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#185abc`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#e24a4a`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff5e0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#590707` primary typography and `#185abc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff5e0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e24a4a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`Sixes Social Cricket`) and body copy, paired with `fontSoehneMono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: var(--spacing)`, padding `32px`) with `cubic-bezier(.28,.84,.42,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: var(--spacing)`, padding `32px`) with `cubic-bezier(.28,.84,.42,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=8186px` / doc `9087px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `120rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `32px` lateral canvas padding with `var(--spacing)` grid gap.
-- **Border Radius Scale**: `4px`, `3px`, `50%`, `100%`.
+- **Border Radius Scale**: `4px`, `3px`, `50%`, `1em`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: var(--spacing)`).
@@ -60,10 +60,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fff5e0` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#590707` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `html { background-color: white }` (`#ffffff`) |
-| **Interactive Accent / Highlight** | `#185abc` | `.rc-2fa-submit-button-holder bu... { background-color: #185abc }` |
-| **Secondary / Muted Copy** | `#02b875` | `:hover { color: #02b875 }` |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#e24a4a` | `.rc-button-red { background: #e24a4a }` |
+| **Secondary / Muted Copy** | `#590707` | live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#6a7282` | `select { border-color: #6a7282 }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -96,10 +96,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 - **Technical / Metadata Stack**: `fontSoehneMono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 164px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`.
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 164px`, `line-height: 131.2px`, `font-weight: 400`, `letter-spacing: 3.28px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.75rem`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`.
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-soehne-mono: "fontSoehneMono", "fontSoehneMono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-soehne-mono: "fontSoehneMono", "fontSoehneMono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,9 +111,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 ### Per-Element Transition & Choreography Rules
 - **Selector `.fnwpv81`**: `transition: opacity .2s ease-in` extracted from `sixescricket-com` stylesheet.
 - **Selector `._14vatmh1`**: `transition: transform .1s` extracted from `sixescricket-com` stylesheet.
-- **Selector `._1jezl1b0`**: `transition: all .2s linear` extracted from `sixescricket-com` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `sixescricket-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.28,.84,.42,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<article.overlay>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `9087px`, deepest scrollY reached `8186px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -134,7 +134,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.stack> (w=1440px)                             | │
 │ | H1: Sixes Social Cricket                                           | │
-│ | Substrate: #fff5e0 | Ink: #590707 | Accent: #185abc                | │
+│ | Substrate: #fff5e0 | Ink: #000000 | Accent: #e24a4a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.overlay>) max-w: 120rem                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -169,13 +169,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.top-0> — `sixescricket-com`)**:
-   - Landmark `<header class="top-0 h-nav">` (`1440x116px`) hosting `Sixes Party Cricket · Let's Play · N` navigation (`Venues · Cricket · Food & Drink · Events · Live Sport`), DOM attributes (`data-scroll-behavior="smooth"`, `data-sentry-component="RootLayout"`, `data-sentry-source-file="layout.tsx"`, `data-precedence="next"`), and stylesheet rule `.elmvdc0 { white-space:nowrap;text-overflow:ellipsis;display:block;overflow:clip }`.
+   - Landmark `<header class="top-0 h-nav">` (`1440x116px`) hosting `Sixes Party Cricket · Let's Play · N` navigation (`Venues · Cricket · Food & Drink · Events · Live Sport`), DOM attributes (`data-scroll-behavior="smooth"`, `data-sentry-component="RootLayout"`, `data-sentry-source-file="layout.tsx"`, `data-sentry-component="MastheadContainer"`), and stylesheet rule `.elmvdc0 { white-space:nowrap;text-overflow:ellipsis;display:block;overflow:clip }`.
 2. **Hero Stage & Focal Lead (<section.stack> — `Sixes Social Cricket`)**:
-   - Landmark `<section class="stack overflow-clip">` presenting display lead `Sixes Social Cricket` and copy excerpt *"Take a swing at Party Cricket. A carnival of fast bowls, flowing "* over `#fff5e0` canvas and `#590707` ink.
+   - Landmark `<section class="stack overflow-clip">` presenting display lead `Sixes Social Cricket` and copy excerpt *"Take a swing at Party Cricket. A carnival of fast bowls, flowing "* over `#fff5e0` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.overlay> — `Nothing Beats Hitting Sixes`)**:
-   - Landmark `<article class="overlay overlay-b">` rendering section `Nothing Beats Hitting Sixes` with copy *"Nothing Beats Hitting Sixes"*, asset references (`0dvybyowk9yut.css`, `341tqej08bq76.css`, `events.js`, `state.js`), and grid rule `._1b6o2se1 { animation:.5s linear infinite _1b6o2se0 }`.
+   - Landmark `<article class="overlay overlay-b">` rendering section `Nothing Beats Hitting Sixes` with copy *"Nothing Beats Hitting Sixes"*, asset references (`0dvybyowk9yut.css`, `341tqej08bq76.css`, `manifest.webmanifest`, `sixescricket.com`), and grid rule `._1lyk8y0 { align-items:center }`.
 4. **Interactive Detail & Feature Matrix (<article.overlay-b> — `Book Party Cricket`)**:
-   - Landmark `<article class="overlay overlay-b">` framing `Book Party Cricket` and `Swing your heart out` (*"Inspired by the Age old game"*) with `#ffffff` surface cards, `#185abc` accents, and `._1lyk8y0 { align-items:center }`.
+   - Landmark `<article class="overlay overlay-b">` framing `Book Party Cricket` and `Swing your heart out` (*"Inspired by the Age old game"*) with `#ffffff` surface cards, `#e24a4a` accents, and `._1lyk8y2 { flex:1;min-width:0;display:block;position:relative }`.
 5. **Colophon & Global Directory Footer (<footer.bg-mahogany-500> — `https://sixescricket.com/`)**:
    - Landmark `<footer class="bg-mahogany-500 px-buffer">` anchoring `Sixes Party Cricket · Let's Play` footer links (`Venues · Cricket · Food & Drink · Events · Live Sport`), copy *"Take a swing at Party Cricket"*, and `#6a7282` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -203,13 +203,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#1
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `sixescricket-com` (**Sixes Party Cricket · Let's Play · Nets & Simulator · Sixes Social Cricket** — `https://sixescricket.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#185abc`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#fff5e0` / `#e24a4a`).
 - **Identity & Domain Context**: Cricket, but not as you know it. We've re-imagined the age old game of cricket for the modern socialite.
-- **Primary Substrate**: `#fff5e0` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#590707`, **Accent / Highlight**: `#185abc`.
+- **Primary Substrate**: `#fff5e0` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#e24a4a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff5e0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#590707` primary typography and `#185abc` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fff5e0` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#e24a4a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Inter` across display (`Sixes Social Cricket`) and body copy, paired with `fontSoehneMono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: var(--spacing)`, padding `32px`) with `cubic-bezier(.28,.84,.42,1)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `120rem` container bounds (`gap: var(--spacing)`, padding `32px`) with `cubic-bezier(.28,.84,.42,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `sixescricket-com` in your global stylesheet:
@@ -237,10 +237,10 @@ Declare and consume these exact custom properties extracted from `sixescricket-c
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fff5e0` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#590707` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `html { background-color: white }` (`#ffffff`)
-- **Interactive Accent / Highlight**: `#185abc` — grounded in `.rc-2fa-submit-button-holder bu... { background-color: #185abc }`
-- **Secondary / Muted Copy**: `#02b875` — grounded in `:hover { color: #02b875 }`
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#e24a4a` — grounded in `.rc-button-red { background: #e24a4a }`
+- **Secondary / Muted Copy**: `#590707` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#6a7282` — grounded in `select { border-color: #6a7282 }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -251,34 +251,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: var(--spacing)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `32px` horizontal padding
 - **Media Queries**: `@media screen and (prefers-reduced-motion:reduce)`, `@media screen and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:48rem)`
-- **Corner Radii**: `4px`, `3px`, `50%`, `100%`
+- **Corner Radii**: `4px`, `3px`, `50%`, `1em`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Inter`
 - **Body Font Stack**: `Inter`
 - **Monospace / Technical Font Stack**: `fontSoehneMono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 164px`, `line-height: 1.08`, `font-weight: 400`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-6xl: 3.75rem`
 - **H2 Section Rule**: live computed `h2` (`font-size: 164px`, `line-height: 131.2px`, `font-weight: 400`, `letter-spacing: 3.28px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: 1.75rem`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-soehne-mono: "fontSoehneMono", "fontSoehneMono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); CSS variables `--font-soehne-mono: "fontSoehneMono", "fontSoehneMono Fallback"`, `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `sixescricket-com` (`Sixes Party Cricket · Let's Play · Nets & Simulator · Sixes Social Cricket`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.top-0> — `sixescricket-com`)**:
-   - DOM & Selectors: Landmark `<header class="top-0 h-nav">` (`1440x116px`) hosting `Sixes Party Cricket · Let's Play · N` navigation (`Venues · Cricket · Food & Drink · Events · Live Sport`), DOM attributes (`data-scroll-behavior="smooth"`, `data-sentry-component="RootLayout"`, `data-sentry-source-file="layout.tsx"`, `data-precedence="next"`), and stylesheet rule `.elmvdc0 { white-space:nowrap;text-overflow:ellipsis;display:block;overflow:clip }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.top-0> — `sixescricket-com`)` (`sixescricket-com`) adapts across `@media screen and (prefers-reduced-motion:reduce)`, `@media screen and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:48rem)` with `cubic-bezier(.28,.84,.42,1)`, `cubic-bezier(.33,0,.66,.33)`, `cubic-bezier(.33,.66,.66,1)` transitions and links `Venues · Cricket · Food & Drink · Events · Live Sport`.
+   - DOM & Selectors: Landmark `<header class="top-0 h-nav">` (`1440x116px`) hosting `Sixes Party Cricket · Let's Play · N` navigation (`Venues · Cricket · Food & Drink · Events · Live Sport`), DOM attributes (`data-scroll-behavior="smooth"`, `data-sentry-component="RootLayout"`, `data-sentry-source-file="layout.tsx"`, `data-sentry-component="MastheadContainer"`), and stylesheet rule `.elmvdc0 { white-space:nowrap;text-overflow:ellipsis;display:block;overflow:clip }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.top-0> — sixescricket-com)** (`sixescricket-com`) adapts across `@media screen and (prefers-reduced-motion:reduce)`, `@media screen and (prefers-reduced-motion:no-preference)`, `@media (prefers-reduced-motion:reduce)`, `@media (min-width:48rem)` with `cubic-bezier(.28,.84,.42,1)`, `cubic-bezier(.33,0,.66,.33)`, `cubic-bezier(.33,.66,.66,1)` transitions and links `Venues · Cricket · Food & Drink · Events · Live Sport`.
 2. **Hero Stage & Focal Lead (<section.stack> — `Sixes Social Cricket`)**:
-   - DOM & Selectors: Landmark `<section class="stack overflow-clip">` presenting display lead `Sixes Social Cricket` and copy excerpt *"Take a swing at Party Cricket. A carnival of fast bowls, flowing "* over `#fff5e0` canvas and `#590707` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fff5e0` background with `#590707` headline `Sixes Social Cricket`.
+   - DOM & Selectors: Landmark `<section class="stack overflow-clip">` presenting display lead `Sixes Social Cricket` and copy excerpt *"Take a swing at Party Cricket. A carnival of fast bowls, flowing "* over `#fff5e0` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#fff5e0` background with `#000000` headline `Sixes Social Cricket`.
 3. **Primary Showcase & Content Grid (<article.overlay> — `Nothing Beats Hitting Sixes`)**:
-   - DOM & Selectors: Landmark `<article class="overlay overlay-b">` rendering section `Nothing Beats Hitting Sixes` with copy *"Nothing Beats Hitting Sixes"*, asset references (`0dvybyowk9yut.css`, `341tqej08bq76.css`, `events.js`, `state.js`), and grid rule `._1b6o2se1 { animation:.5s linear infinite _1b6o2se0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.overlay> — `Nothing Beats Hitting Sixes`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="overlay overlay-b">` rendering section `Nothing Beats Hitting Sixes` with copy *"Nothing Beats Hitting Sixes"*, asset references (`0dvybyowk9yut.css`, `341tqej08bq76.css`, `manifest.webmanifest`, `sixescricket.com`), and grid rule `._1lyk8y0 { align-items:center }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.overlay> — Nothing Beats Hitting Sixes)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 120rem`, `gap: var(--spacing)`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.overlay-b> — `Book Party Cricket`)**:
-   - DOM & Selectors: Landmark `<article class="overlay overlay-b">` framing `Book Party Cricket` and `Swing your heart out` (*"Inspired by the Age old game"*) with `#ffffff` surface cards, `#185abc` accents, and `._1lyk8y0 { align-items:center }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.overlay-b> — `Book Party Cricket`)` uses `4px`, `3px`, `50%`, `100%` radii, `#185abc` highlights, and assets (0dvybyowk9yut.css, 341tqej08bq76.css, events.js).
+   - DOM & Selectors: Landmark `<article class="overlay overlay-b">` framing `Book Party Cricket` and `Swing your heart out` (*"Inspired by the Age old game"*) with `#ffffff` surface cards, `#e24a4a` accents, and `._1lyk8y2 { flex:1;min-width:0;display:block;position:relative }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.overlay-b> — Book Party Cricket)** uses `4px`, `3px`, `50%`, `1em` radii, `#e24a4a` highlights, and assets (0dvybyowk9yut.css, 341tqej08bq76.css, manifest.webmanifest).
 5. **Colophon & Global Directory Footer (<footer.bg-mahogany-500> — `https://sixescricket.com/`)**:
    - DOM & Selectors: Landmark `<footer class="bg-mahogany-500 px-buffer">` anchoring `Sixes Party Cricket · Let's Play` footer links (`Venues · Cricket · Food & Drink · Events · Live Sport`), copy *"Take a swing at Party Cricket"*, and `#6a7282` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.bg-mahogany-500> — `https://sixescricket.com/`)` aligns to `120rem` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-scroll-behavior="smooth", data-sentry-component="RootLayout", data-sentry-source-file="layout.tsx").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.bg-mahogany-500> — https://sixescricket.com/)** aligns to `120rem` (non-`@media` desktop container stylesheet rule) with `32px` lateral canvas padding with `var(--spacing)` grid gap and attributes (data-scroll-behavior="smooth", data-sentry-component="RootLayout", data-sentry-source-file="layout.tsx").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Take a swing at Party Cricket. A carnival of fast bowls, flowing booze and big-hit..."*
@@ -290,21 +290,23 @@ Scaffold `sixescricket-com` (`Sixes Party Cricket · Let's Play · Nets & Simula
 - **Primary Easing Functions**: `cubic-bezier(.28,.84,.42,1)`, `cubic-bezier(.33,0,.66,.33)`, `cubic-bezier(.33,.66,.66,1)`
 - **Extracted Stylesheet Rules (`sixescricket-com`)**:
 - `.elmvdc0 { white-space:nowrap;text-overflow:ellipsis;display:block;overflow:clip }`
-- `._1b6o2se1 { animation:.5s linear infinite _1b6o2se0 }`
 - `._1lyk8y0 { align-items:center }`
 - `._1lyk8y2 { flex:1;min-width:0;display:block;position:relative }`
-- `._8fnjkq0 { position:absolute;top:0;left:0 }`
+- `._8fnjkq1 { position:absolute;top:0;right:0 }`
+- `._62mlcb1 { width:var(--_62mlcb0);height:var(--_62mlcb0);position:absolute }`
 - **Per-Selector Transition Rules**:
 - **Selector `.fnwpv81`**: `transition: opacity .2s ease-in` extracted from `sixescricket-com` stylesheet.
 - **Selector `._14vatmh1`**: `transition: transform .1s` extracted from `sixescricket-com` stylesheet.
-- **Selector `._1jezl1b0`**: `transition: all .2s linear` extracted from `sixescricket-com` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `sixescricket-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.28,.84,.42,1)`)**: Governs interactive state transitions across `<header.top-0>` and `<article.overlay>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `9087px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: NOTHING BEATS HITTING SIXES (0%) -> Section @ 10% (10%) -> FOR BIG HITTERS AND BIG MIS... (31%) -> FOOD & DRINK (42%) -> OUR VENUES ACROSS THE UK (62%) -> CORPORATE TEAM BUILDING EVE... (73%) -> BIG GROUP BOOKING? (93%) -> JOIN OUR COMMUNITY (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, direct), `/london-bridge/offers/black-friday-gift-cards` (detail, direct), `/careers` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`sixescricket-com`)**: Orchestrate `<section.stack>` (`Sixes Social Cricket`, `164.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.28,.84,.42,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`sixescricket-com`)**: Implement `native` progression up to `9087px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sixescricket-com`)**: NOTHING BEATS HITTING SIXES (0%) -> Section @ 10% (10%) -> FOR BIG HITTERS AND BIG MIS... (31%) -> FOOD & DRINK (42%) -> OUR VENUES ACROSS THE UK (62%) -> CORPORATE TEAM BUILDING EVE... (73%) -> BIG GROUP BOOKING? (93%) -> JOIN OUR COMMUNITY (100%).
+- **Navigation Drawer / Menu State (`sixescricket-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`sixescricket-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.stack>` and `<article.overlay>` with `cubic-bezier(.28,.84,.42,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`sixescricket-com`)**: Scaffold internal routes `/blog` (listing, direct), `/london-bridge/offers/black-friday-gift-cards` (detail, direct), `/careers` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sixescricket-com`.

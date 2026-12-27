@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: kelvin-8b-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "kelvin-8b-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `#110d19` ink, `#ffe000` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#f1ede4` canvas, `#000000` ink, `#110d19` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: kelvin-8b-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Kelvin — three nights of music, filmed in heat** (`https://kelvin.8b.com/`). Kelvin is a three-night music festival filmed through thermal cameras and projected back into a former power station in Rotterdam. 23–25...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `#110d19` ink, `#ffe000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#f1ede4` canvas, `#000000` ink, `#110d19` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#110d19` primary typography and `#ffe000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#110d19` accents.
   - **Grounded Typographic Hierarchy**: Uses `Hubot Sans` across display (`Kelvin K E L V I N`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `43.2px`) with `cubic-bezier(0.2,0.7,0.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -60,14 +60,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f1ede4` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#110d19` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f1ede4` | transparent/inherited card surface over live computed `body` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffe000` | `var(--color-6)` in `:root` |
-| **Secondary / Muted Copy** | `#110d19` | secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e5e1d9` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#110d19` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#110d19` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#110d19` | live computed `header` `border-color` (`computed_styles.json`) |
 | **Variable Token (`--color-3`)** | `#2d18a8` | `var(--color-3)` in `:root` |
 | **Variable Token (`--color-4`)** | `#2a5cff` | `var(--color-4)` in `:root` |
 | **Variable Token (`--color-5`)** | `#12c3e3` | `var(--color-5)` in `:root` |
+| **Variable Token (`--color-6`)** | `#ffe000` | `var(--color-6)` in `:root` |
 | **Variable Token (`--color-7`)** | `#ff7a00` | `var(--color-7)` in `:root` |
 | **Variable Token (`--color-8`)** | `#ff2c46` | `var(--color-8)` in `:root` |
 | **Variable Token (`--color-9`)** | `#ff42ad` | `var(--color-9)` in `:root` |
@@ -118,10 +119,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.m-btn-2`**: `transition: color 0.3s` extracted from `kelvin-8b-com` stylesheet.
-- **Selector `.m-btn-2::before`**: `transition: transform 0.5s cubic-bezier(0.2,0.7,0.2,1)` extracted from `kelvin-8b-com` stylesheet.
 - **Selector `.m-link`**: `transition: background-size 0.4s cubic-bezier(0.2,0.7,0.2,1)` extracted from `kelvin-8b-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.heat-defs>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.m-icon-btn::after`**: `transition: transform 0.45s cubic-bezier(0.2,0.7,0.2,1),opacity 0.3s` extracted from `kelvin-8b-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.nav__brand>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `17000px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`.
@@ -141,16 +142,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.m-text> (w=1440px)                            | │
 │ | H1: Kelvin K E L V I N                                             | │
-│ | Substrate: #f1ede4 | Ink: #110d19 | Accent: #ffe000                | │
+│ | Substrate: #f1ede4 | Ink: #000000 | Accent: #110d19                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.heat-defs>) max-w: 1440px                  | │
+│ | SHOWCASE GRID (<section.nav__brand>) max-w: 1440px                 | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | Every set is filmed in heat. |  | Six in the frame, forty‑one  | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.nav__brand>) — Also in the hall            | │
+│ | DETAIL MODULE (<section.m-text-3>) — Also in the hall              | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.m-text-3>   ) | https://kelvin.8b.com/               │
+│ [ FOOTER (<footer.m-text-4>   ) | https://kelvin.8b.com/               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -164,27 +165,27 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `
 │ | HERO STAGE (<section.m-text>) — 390px Vertical Lead                | │
 │ | H1: Kelvin K E L V I N                                             | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.heat-defs>) — 1-Col Stack                 | │
+│ | SHOWCASE STACK (<section.nav__brand>) — 1-Col Stack                | │
 │ | [ Item 1: Every set is filmed in heat. The room paints itself.   ] | │
 │ | [ Item 2: Six in the frame, forty‑one in the hall                ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.nav__brand>) — 1-Col (Also in the hall)     | │
+│ | DETAIL STACK (<section.m-text-3>) — 1-Col (Also in the hall)       | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.m-text-3>   ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.m-text-4>   ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.lenis> — `kelvin-8b-com`)**:
-   - Landmark `<header class="lenis">` (`1440x64px`) hosting `Kelvin — three nights of music, film` navigation (`Lineup · Nights · Archive · Visit`), DOM attributes (`data-8b-contract="4"`, `data-8b-part="fonts"`, `data-8b-part="layers"`, `data-8b-part="tokens"`), and stylesheet rule `after { box-sizing:border-box }`.
+   - Landmark `<header class="lenis">` (`1440x64px`) hosting `Kelvin — three nights of music, film` navigation (`Lineup · Nights · Archive · Visit`), DOM attributes (`data-8b-contract="4"`, `data-8b-section="navigation"`, `data-8b-page-overlay`, `data-lenis-prevent`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<section.m-text> — `Kelvin K E L V I N`)**:
-   - Landmark `<section class="m-text">` presenting display lead `Kelvin K E L V I N` and copy excerpt *"CENTRALE NOORD · ROTTERDAM"* over `#f1ede4` canvas and `#110d19` ink.
-3. **Primary Showcase & Content Grid (<section.heat-defs> — `Every set is filmed in heat. The r`)**:
-   - Landmark `<section class="heat-defs">` rendering section `Every set is filmed in heat. The room paints itself.` with copy *"Centrale Noord · Rotterdam"*, asset references (`images.unsplash.com`, `cdn.jsdelivr.net`, `fonts.gstatic.com`, `pe0rMIiULYxOvxVLbVwhEtCaBg.woff2`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
-4. **Interactive Detail & Feature Matrix (<section.nav__brand> — `Six in the frame, forty‑one in the`)**:
-   - Landmark `<section class="nav__brand">` framing `Six in the frame, forty‑one in the hall` and `Also in the hall` (*"2027 · three nights"*) with `#f1ede4` surface cards, `#ffe000` accents, and `html.lenis body { height:auto }`.
-5. **Colophon & Global Directory Footer (<footer.m-text-3> — `https://kelvin.8b.com/`)**:
-   - Landmark `<footer class="m-text-3">` anchoring `Kelvin — three nights of music, ` footer links (`Lineup · Nights · Archive · Visit`), copy *"Three nights of music, filmed through thermal cameras and pr"*, and `#110d19` structural dividers.
+   - Landmark `<section class="m-text">` presenting display lead `Kelvin K E L V I N` and copy excerpt *"CENTRALE NOORD · ROTTERDAM"* over `#f1ede4` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<section.nav__brand> — `Every set is filmed in heat. The r`)**:
+   - Landmark `<section class="nav__brand">` rendering section `Every set is filmed in heat. The room paints itself.` with copy *"Centrale Noord · Rotterdam"*, asset references (`images.unsplash.com`, `cdn.jsdelivr.net`, `fonts.gstatic.com`, `pe0rMIiULYxOvxVLbVwhEtCaBg.woff2`), and grid rule `.lenis.lenis-stopped { overflow:clip }`.
+4. **Interactive Detail & Feature Matrix (<section.m-text-3> — `Six in the frame, forty‑one in the`)**:
+   - Landmark `<section class="m-text-3">` framing `Six in the frame, forty‑one in the hall` and `Also in the hall` (*"2027 · three nights"*) with `#e5e1d9` surface cards, `#110d19` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+5. **Colophon & Global Directory Footer (<footer.m-text-4> — `https://kelvin.8b.com/`)**:
+   - Landmark `<footer class="m-text-4">` anchoring `Kelvin — three nights of music, ` footer links (`Lineup · Nights · Archive · Visit`), copy *"Three nights of music, filmed through thermal cameras and pr"*, and `#110d19` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Kelvin K E L V I N` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `5%`): Active landmark `Every set is filmed in heat. The room paints itself.` · sticky/fixed elements: `0`
@@ -205,11 +206,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `kelvin-8b-com` (**Kelvin — three nights of music, filmed in heat** — `https://kelvin.8b.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#f1ede4` canvas, `#110d19` ink, `#ffe000` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#f1ede4` canvas, `#000000` ink, `#110d19` accent).
 - **Identity & Domain Context**: Kelvin is a three-night music festival filmed through thermal cameras and projected back into a former power station in Rotterdam. 23–25...
-- **Primary Substrate**: `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#110d19`, **Accent / Highlight**: `#ffe000`.
+- **Primary Substrate**: `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#110d19`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#110d19` primary typography and `#ffe000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f1ede4` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#110d19` accents.
   - **Grounded Typographic Hierarchy**: Uses `Hubot Sans` across display (`Kelvin K E L V I N`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 24px`, padding `43.2px`) with `cubic-bezier(0.2,0.7,0.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -239,14 +240,15 @@ Declare and consume these exact custom properties extracted from `kelvin-8b-com`
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f1ede4` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#110d19` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f1ede4` — grounded in transparent/inherited card surface over live computed `body` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ffe000` — grounded in `var(--color-6)` in `:root`
-- **Secondary / Muted Copy**: `#110d19` — grounded in secondary opacity step of live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#e5e1d9` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#110d19` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#110d19` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#110d19` — grounded in live computed `header` `border-color` (`computed_styles.json`)
 - **Variable Token (`--color-3`)**: `#2d18a8` — grounded in `var(--color-3)` in `:root`
 - **Variable Token (`--color-4`)**: `#2a5cff` — grounded in `var(--color-4)` in `:root`
 - **Variable Token (`--color-5`)**: `#12c3e3` — grounded in `var(--color-5)` in `:root`
+- **Variable Token (`--color-6`)**: `#ffe000` — grounded in `var(--color-6)` in `:root`
 - **Variable Token (`--color-7`)**: `#ff7a00` — grounded in `var(--color-7)` in `:root`
 - **Variable Token (`--color-8`)**: `#ff2c46` — grounded in `var(--color-8)` in `:root`
 - **Variable Token (`--color-9`)**: `#ff42ad` — grounded in `var(--color-9)` in `:root`
@@ -275,20 +277,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `kelvin-8b-com` (`Kelvin — three nights of music, filmed in heat`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.lenis> — `kelvin-8b-com`)**:
-   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x64px`) hosting `Kelvin — three nights of music, film` navigation (`Lineup · Nights · Archive · Visit`), DOM attributes (`data-8b-contract="4"`, `data-8b-part="fonts"`, `data-8b-part="layers"`, `data-8b-part="tokens"`), and stylesheet rule `after { box-sizing:border-box }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.lenis> — `kelvin-8b-com`)` (`kelvin-8b-com`) adapts across `@media (max-width:699px)`, `@media (max-width:899px)`, `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.75,0.2,1)`, `cubic-bezier(0.5,0,0.2,1)` transitions and links `Lineup · Nights · Archive · Visit`.
+   - DOM & Selectors: Landmark `<header class="lenis">` (`1440x64px`) hosting `Kelvin — three nights of music, film` navigation (`Lineup · Nights · Archive · Visit`), DOM attributes (`data-8b-contract="4"`, `data-8b-section="navigation"`, `data-8b-page-overlay`, `data-lenis-prevent`), and stylesheet rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.lenis> — kelvin-8b-com)** (`kelvin-8b-com`) adapts across `@media (max-width:699px)`, `@media (max-width:899px)`, `@media (prefers-reduced-motion:reduce)`, `@media (prefers-reduced-motion:no-preference)` with `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.75,0.2,1)`, `cubic-bezier(0.5,0,0.2,1)` transitions and links `Lineup · Nights · Archive · Visit`.
 2. **Hero Stage & Focal Lead (<section.m-text> — `Kelvin K E L V I N`)**:
-   - DOM & Selectors: Landmark `<section class="m-text">` presenting display lead `Kelvin K E L V I N` and copy excerpt *"CENTRALE NOORD · ROTTERDAM"* over `#f1ede4` canvas and `#110d19` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1ede4` background with `#110d19` headline `Kelvin K E L V I N`.
-3. **Primary Showcase & Content Grid (<section.heat-defs> — `Every set is filmed in heat. The r`)**:
-   - DOM & Selectors: Landmark `<section class="heat-defs">` rendering section `Every set is filmed in heat. The room paints itself.` with copy *"Centrale Noord · Rotterdam"*, asset references (`images.unsplash.com`, `cdn.jsdelivr.net`, `fonts.gstatic.com`, `pe0rMIiULYxOvxVLbVwhEtCaBg.woff2`), and grid rule `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.heat-defs> — `Every set is filmed in heat. The r`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.nav__brand> — `Six in the frame, forty‑one in the`)**:
-   - DOM & Selectors: Landmark `<section class="nav__brand">` framing `Six in the frame, forty‑one in the hall` and `Also in the hall` (*"2027 · three nights"*) with `#f1ede4` surface cards, `#ffe000` accents, and `html.lenis body { height:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.nav__brand> — `Six in the frame, forty‑one in the`)` uses `50%` radii, `#ffe000` highlights, and assets (images.unsplash.com, cdn.jsdelivr.net, fonts.gstatic.com).
-5. **Colophon & Global Directory Footer (<footer.m-text-3> — `https://kelvin.8b.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="m-text-3">` anchoring `Kelvin — three nights of music, ` footer links (`Lineup · Nights · Archive · Visit`), copy *"Three nights of music, filmed through thermal cameras and pr"*, and `#110d19` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.m-text-3> — `https://kelvin.8b.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `24px` grid gap and attributes (data-8b-contract="4", data-8b-part="fonts", data-8b-part="layers").
+   - DOM & Selectors: Landmark `<section class="m-text">` presenting display lead `Kelvin K E L V I N` and copy excerpt *"CENTRALE NOORD · ROTTERDAM"* over `#f1ede4` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f1ede4` background with `#000000` headline `Kelvin K E L V I N`.
+3. **Primary Showcase & Content Grid (<section.nav__brand> — `Every set is filmed in heat. The r`)**:
+   - DOM & Selectors: Landmark `<section class="nav__brand">` rendering section `Every set is filmed in heat. The room paints itself.` with copy *"Centrale Noord · Rotterdam"*, asset references (`images.unsplash.com`, `cdn.jsdelivr.net`, `fonts.gstatic.com`, `pe0rMIiULYxOvxVLbVwhEtCaBg.woff2`), and grid rule `.lenis.lenis-stopped { overflow:clip }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.nav__brand> — Every set is filmed in heat. The r)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 24px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.m-text-3> — `Six in the frame, forty‑one in the`)**:
+   - DOM & Selectors: Landmark `<section class="m-text-3">` framing `Six in the frame, forty‑one in the hall` and `Also in the hall` (*"2027 · three nights"*) with `#e5e1d9` surface cards, `#110d19` accents, and `.lenis.lenis-smooth iframe { pointer-events:none }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.m-text-3> — Six in the frame, forty‑one in the)** uses `50%` radii, `#110d19` highlights, and assets (images.unsplash.com, cdn.jsdelivr.net, fonts.gstatic.com).
+5. **Colophon & Global Directory Footer (<footer.m-text-4> — `https://kelvin.8b.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="m-text-4">` anchoring `Kelvin — three nights of music, ` footer links (`Lineup · Nights · Archive · Visit`), copy *"Three nights of music, filmed through thermal cameras and pr"*, and `#110d19` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.m-text-4> — https://kelvin.8b.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `43.2px` lateral canvas padding with `24px` grid gap and attributes (data-8b-contract="4", data-8b-section="navigation", data-8b-page-overlay).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"CENTRALE NOORD · ROTTERDAM"*
@@ -299,21 +301,22 @@ Scaffold `kelvin-8b-com` (`Kelvin — three nights of music, filmed in heat`) wi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.2,0.7,0.2,1)`, `cubic-bezier(0.2,0.75,0.2,1)`, `cubic-bezier(0.5,0,0.2,1)`
 - **Extracted Stylesheet Rules (`kelvin-8b-com`)**:
-- `after { box-sizing:border-box }`
 - `html { -webkit-text-size-adjust:100%;text-size-adjust:100% }`
-- `html.lenis body { height:auto }`
 - `.lenis.lenis-stopped { overflow:clip }`
 - `.lenis.lenis-smooth iframe { pointer-events:none }`
+- `button { font:inherit;color:inherit }`
+- `.heat-defs { position:absolute;width:0;height:0;overflow:hidden }`
 - **Per-Selector Transition Rules**:
 - **Selector `.m-btn-2`**: `transition: color 0.3s` extracted from `kelvin-8b-com` stylesheet.
-- **Selector `.m-btn-2::before`**: `transition: transform 0.5s cubic-bezier(0.2,0.7,0.2,1)` extracted from `kelvin-8b-com` stylesheet.
 - **Selector `.m-link`**: `transition: background-size 0.4s cubic-bezier(0.2,0.7,0.2,1)` extracted from `kelvin-8b-com` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.heat-defs>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.m-icon-btn::after`**: `transition: transform 0.45s cubic-bezier(0.2,0.7,0.2,1),opacity 0.3s` extracted from `kelvin-8b-com` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(0.2,0.7,0.2,1)`)**: Governs interactive state transitions across `<header.lenis>` and `<section.nav__brand>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `17000px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Kelvin K E L V I N (0%) -> Every set is filmed in heat... (5%) -> Six in the frame, forty‑one... (21%) -> Last July, seen in heat (37%) -> Last July, seen in heat (53%) -> #voices (69%) -> Before you come (84%) -> CENTRALE NOORD (89%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color` with `0.3s ease`.
+- **Dynamic Hero Entry Choreography (`kelvin-8b-com`)**: Orchestrate `<section.m-text>` (`Kelvin K E L V I N`, `34.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.2,0.7,0.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`kelvin-8b-com`)**: Implement `native` progression up to `17000px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`kelvin-8b-com`)**: Kelvin K E L V I N (0%) -> Every set is filmed in heat... (5%) -> Six in the frame, forty‑one... (21%) -> Last July, seen in heat (37%) -> Last July, seen in heat (53%) -> #voices (69%) -> Before you come (84%) -> CENTRALE NOORD (89%).
+- **Hover Micro-Interaction (`kelvin-8b-com` · `primary_cta`)**: Animate `color` with `0.3s ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `kelvin-8b-com`.

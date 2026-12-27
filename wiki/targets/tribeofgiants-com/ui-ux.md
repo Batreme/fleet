@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: tribeofgiants-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `tribeofgiants-com` (**Mindset Coaching & Personal Growth — The Tribe of Giants**)
 - **Production URL**: [https://tribeofgiants.com/](https://tribeofgiants.com/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#0c1018` canvas, `#e9e5db` ink, `#ffa500` accent)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0c1018` / `#ffa500`)
 - **Summary**: Name the pattern that's been running your life — then outgrow it. 12 guided journeys, Rimi your AI guide, the Mirror, and a tribe that wa...
 - **Total Clean CSS Variables Extracted**: `93` (curated live-grounded set below)
 
@@ -38,7 +38,7 @@ http_status: 200
 | **Primary Typography Ink** | `#e9e5db` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1a222f` | live computed `footer` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ffa500` | `.cf-whole>summary.cf-whole-btn:... { background: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#8a5a1a` | `var(--note-ink)` in `:root` |
+| **Secondary / Muted Copy** | `#a9b1bf` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#c2550f` | `var(--gscp-line)` in `:root` |
 | **Variable Token (`--giant-orange`)** | `#fe7624` | `var(--giant-orange)` in `:root` |
 | **Variable Token (`--giant-blue`)** | `#42abdb` | `var(--giant-blue)` in `:root` |
@@ -79,13 +79,13 @@ http_status: 200
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
-1. **Brand Header & Navigation Bar (<header.lp-hero-cinema> — `tribeofgiants-com`)**:
-   - Landmark `<header class="lp-hero-cinema">` (`1440x860px`) hosting `Mindset Coaching & Personal Growth —` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-si="1"`, `data-theme="dark"`, `data-precedence="next"`, `data-precedence="next"`), and stylesheet rule `ther_2c35139b-module__HfawKa__cla... { font-family:Merriweather,Merriweather Fallback;font-style:normal }`.
-2. **Hero Stage & Focal Lead (<section.lp-section> — `Name the pattern that's been runni`)**:
-   - Landmark `<section class="lp-section ins">` presenting display lead `Name the pattern that's been running your life. T...` and copy excerpt *"The Tribe of Giants"* over `#0c1018` canvas and `#e9e5db` ink.
-3. **Primary Showcase & Content Grid (<section.fbk-section> — `A day inside the Tribe`)**:
-   - Landmark `<section class="lp-section fbk-section">` rendering section `A day inside the Tribe` with copy *"Home of the 12 Journeys — where every Giant was once a Small"*, asset references (`248e1dc0efc99276-s.p.0dq1pb0w2tem...`, `345c85a432359eed-s.p.24jxsbewvqxg...`, `8e451580e5e95631-s.p.0ic9f6t6i9np...`, `9be384ea93fe3f49-s.p.0oq27de-d8s-...`), and grid rule `ather_2c35139b-module__HfawKa__va... { --font-heading:"Merriweather", "Merriweather Fallback" }`.
-4. **Interactive Detail & Feature Matrix (<article.fbk-card> — `One honest question`)**:
-   - Landmark `<article class="fbk-card">` framing `One honest question` and `Your page, read back` (*"You've read the books. You've heard the podcasts. You've collecte"*) with `#1a222f` surface cards, `#ffa500` accents, and `lato_f12e19e3-module__zjPV4q__cla... { font-family:Lato,Lato Fallback;font-style:normal }`.
-5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://tribeofgiants.com/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `Mindset Coaching & Personal Grow` footer links (`Overview · Index · Archive · About · Contact`), copy *"Join free, for life. Your seat in the Tribe, Journey 1 and t"*, and `#c2550f` structural dividers.
+1. **Brand Header & Navigation Bar (<header.brand-logo-dark> — `tribeofgiants-com`)**:
+   - Landmark `<header class="brand-logo-dark">` (`1440x860px`) hosting `Mindset Coaching & Personal Growth —` navigation (`Join free → · Get All-Access now · The books → · About the book →`), DOM attributes (`data-si="1"`, `data-theme="dark"`, `data-hero-content="true"`, `data-hero-phone="true"`), and stylesheet rule `.lato_f12e19e3-module__zjPV4q__cl... { font-family:Lato,Lato Fallback;font-style:normal }`.
+2. **Hero Stage & Focal Lead (<article.fbk-card> — `Name the pattern that's been runni`)**:
+   - Landmark `<article class="fbk-card">` presenting display lead `Name the pattern that's been running your life. T...` and copy excerpt *"The Tribe of Giants"* over `#0c1018` canvas and `#e9e5db` ink.
+3. **Primary Showcase & Content Grid (<article.fbk-card:nth(2)> — `The Tribe of Giants`)**:
+   - Landmark `<article class="fbk-card">` rendering section `The Tribe of Giants` with copy *"Home of the 12 Journeys — where every Giant was once a Small"*, asset references (`248e1dc0efc99276-s.p.0dq1pb0w2tem...`, `345c85a432359eed-s.p.24jxsbewvqxg...`, `8e451580e5e95631-s.p.0ic9f6t6i9np...`, `9be384ea93fe3f49-s.p.0oq27de-d8s-...`), and grid rule `.caveat_67c642ca-module__LIiTRG__... { font-family:Caveat,Caveat Fallback;font-style:normal }`.
+4. **Interactive Detail & Feature Matrix (<article.candy> — `Home of the 12 Journeys — where ev`)**:
+   - Landmark `<article class="candy compact">` framing `Home of the 12 Journeys — where every Giant was ` and `You've read the books. You've heard the podcasts` (*"You've read the books. You've heard the podcasts. You've collecte"*) with `#1a222f` surface cards, `#ffa500` accents, and `.spl { --spl-dim:080b11b8 }`.
+5. **Colophon & Global Directory Footer (<footer.lp-welcome-sub> — `https://tribeofgiants.com/`)**:
+   - Landmark `<footer class="lp-welcome-sub">` anchoring `Mindset Coaching & Personal Grow` footer links (`Join free → · Get All-Access now · The books → · About the book →`), copy *"Join free, for life. Your seat in the Tribe, Journey 1 and t"*, and `#c2550f` structural dividers.

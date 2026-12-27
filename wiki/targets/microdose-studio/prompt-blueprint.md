@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: microdose-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "microdose-studio"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0c152a`)"
 ---
 
 # UI Design System & Master Generation Blueprint: microdose-studio
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Microdose Studio - Design & Development Agency for Startups** (`https://microdose.studio/`). Microdose Studio helps tech startups turn ideas into products through strategy, brand and product design, React/Next.js development, and...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0c152a`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#0c152a` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0c152a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`We build AI-first products for start`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1530px` container bounds (`gap: 4px`, padding `195px`) with `cubic-bezier(0.87,0.45,0.33,0.88)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14131px` / doc `15031px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1530px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `195px` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `100px`, `var(--radius-pill)`, `6.25rem`, `1px`.
+- **Border Radius Scale**: `100px`, `6.25rem`, `1px`, `21px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1530px`, `gap: 4px`).
@@ -60,9 +60,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0c152a` | live computed `button` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e8e8ec` | `var(--color-card-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#0000ff` | `.legal-block a:hover { color: blue }` (`#0000ff`) |
+| **Interactive Accent / Highlight** | `#0c152a` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#6b6c71` | `var(--color-muted)` in `:root` |
 | **Structural Hairline Border** | `#eae5e5` | `var(--color-footer-border)` in `:root` (`rgba(116, 84, 84, 0.15)`) |
 | **Variable Token (`--color-black`)** | `#19171b` | `var(--color-black)` in `:root` |
@@ -116,10 +116,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.page-bg--fade`**: `transition: opacity 1.2s ease` extracted from `microdose-studio` stylesheet.
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: none` extracted from `microdose-studio` stylesheet.
 - **Selector `.nav`**: `transition: background 0.3s` extracted from `microdose-studio` stylesheet.
+- **Selector `.nav-logo-bold`**: `transition: color 0.3s` extracted from `microdose-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.87,0.45,0.33,0.88)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.portfolio-carousel>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `15031px`, deepest scrollY reached `14131px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -138,7 +138,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: We build AI-first products for startups and enter...           | │
-│ | Substrate: #ffffff | Ink: #0c152a | Accent: #0000ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0c152a                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.portfolio-carouse) max-w: 1530px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -173,13 +173,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.nav> — `microdose-studio`)**:
-   - Landmark `<nav class="nav blur-fade-in">` (`1440x80px`) hosting `Microdose Studio - Design & Developm` navigation (`microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`), DOM attributes (`data-scroll-indicator="home"`, `data-consent="deny"`, `data-consent="accept"`, `data-chrome="nav"`), and stylesheet rule `after { margin: 0; padding: 0; box-sizing: border-box; }`.
+   - Landmark `<nav class="nav blur-fade-in">` (`1440x80px`) hosting `Microdose Studio - Design & Developm` navigation (`microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`), DOM attributes (`data-scroll-indicator="home"`, `data-chrome="nav"`, `data-gt-open="call"`, `data-btn-hover-ready="true"`), and stylesheet rule `html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `We build AI-first products for sta`)**:
-   - Landmark `<section class="hero blur-fade-in">` presenting display lead `We build AI-first products for startups and enter...` and copy excerpt *"We use cookies to improve experience and performance of our websi"* over `#ffffff` canvas and `#0c152a` ink.
+   - Landmark `<section class="hero blur-fade-in">` presenting display lead `We build AI-first products for startups and enter...` and copy excerpt *"We use cookies to improve experience and performance of our websi"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.portfolio-carousel> — `W e b u i l d A I - f i r s t p r `)**:
-   - Landmark `<section class="portfolio-carousel">` rendering section `W e b u i l d A I - f i r s t p r o d u c t s f o...` with copy *"Accepting new projects"*, asset references (`favicon-96x96.png`, `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `selection { background-color: var(--color-blue-start); color: var(--color-white); te... }`.
+   - Landmark `<section class="portfolio-carousel">` rendering section `W e b u i l d A I - f i r s t p r o d u c t s f o...` with copy *"Accepting new projects"*, asset references (`site.webmanifest`, `bg-gradient-band.webp`, `bg-gradient-band-phone.webp`, `geist-normal-latin.woff2`), and grid rule `.blur-fade-in { opacity: 0; }`.
 4. **Interactive Detail & Feature Matrix (<section.about> — `O u r s e l e c t e d p r o j e c `)**:
-   - Landmark `<section class="about">` framing `O u r s e l e c t e d p r o j e c t s .` and `M o b i l e A p p f o r H y p e r P e r s o n a l...` (*"Your Design & Dev Partner."*) with `#e8e8ec` surface cards, `#0000ff` accents, and `html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;... }`.
+   - Landmark `<section class="about">` framing `O u r s e l e c t e d p r o j e c t s .` and `M o b i l e A p p f o r H y p e r P e r s o n a l...` (*"Your Design & Dev Partner."*) with `#e8e8ec` surface cards, `#0c152a` accents, and `.preloader-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://microdose.studio/`)**:
    - Landmark `<footer class="footer">` anchoring `Microdose Studio - Design & Deve` footer links (`microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`), copy *"e n t e r p r i s e s ."*, and `#eae5e5` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -207,11 +207,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `microdose-studio` (**Microdose Studio - Design & Development Agency for Startups** — `https://microdose.studio/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0000ff`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#ffffff` / `#0c152a`).
 - **Identity & Domain Context**: Microdose Studio helps tech startups turn ideas into products through strategy, brand and product design, React/Next.js development, and...
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0c152a`, **Accent / Highlight**: `#0000ff`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0c152a`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#0c152a` primary typography and `#0000ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0c152a` accents.
   - **Grounded Typographic Hierarchy**: Uses `Geist` across display (`We build AI-first products for start`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1530px` container bounds (`gap: 4px`, padding `195px`) with `cubic-bezier(0.87,0.45,0.33,0.88)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -241,9 +241,9 @@ Declare and consume these exact custom properties extracted from `microdose-stud
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0c152a` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e8e8ec` — grounded in `var(--color-card-bg)` in `:root`
-- **Interactive Accent / Highlight**: `#0000ff` — grounded in `.legal-block a:hover { color: blue }` (`#0000ff`)
+- **Interactive Accent / Highlight**: `#0c152a` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#6b6c71` — grounded in `var(--color-muted)` in `:root`
 - **Structural Hairline Border**: `#eae5e5` — grounded in `var(--color-footer-border)` in `:root` (`rgba(116, 84, 84, 0.15)`)
 - **Variable Token (`--color-black`)**: `#19171b` — grounded in `var(--color-black)` in `:root`
@@ -261,7 +261,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1530px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `195px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 768px) and (max-width: 819px)`, `@media (max-width: 1640px)`, `@media (max-width: 1520px)`
-- **Corner Radii**: `100px`, `var(--radius-pill)`, `6.25rem`, `1px`
+- **Corner Radii**: `100px`, `6.25rem`, `1px`, `21px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
@@ -275,20 +275,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `microdose-studio` (`Microdose Studio - Design & Development Agency for Startups`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.nav> — `microdose-studio`)**:
-   - DOM & Selectors: Landmark `<nav class="nav blur-fade-in">` (`1440x80px`) hosting `Microdose Studio - Design & Developm` navigation (`microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`), DOM attributes (`data-scroll-indicator="home"`, `data-consent="deny"`, `data-consent="accept"`, `data-chrome="nav"`), and stylesheet rule `after { margin: 0; padding: 0; box-sizing: border-box; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.nav> — `microdose-studio`)` (`microdose-studio`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 768px) and (max-width: 819px)`, `@media (max-width: 1640px)`, `@media (max-width: 1520px)` with `cubic-bezier(0.87,0.45,0.33,0.88)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.43,0.98,0.87,1)` transitions and links `microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`.
+   - DOM & Selectors: Landmark `<nav class="nav blur-fade-in">` (`1440x80px`) hosting `Microdose Studio - Design & Developm` navigation (`microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`), DOM attributes (`data-scroll-indicator="home"`, `data-chrome="nav"`, `data-gt-open="call"`, `data-btn-hover-ready="true"`), and stylesheet rule `html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.nav> — microdose-studio)** (`microdose-studio`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (min-width: 768px) and (max-width: 819px)`, `@media (max-width: 1640px)`, `@media (max-width: 1520px)` with `cubic-bezier(0.87,0.45,0.33,0.88)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.43,0.98,0.87,1)` transitions and links `microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`.
 2. **Hero Stage & Focal Lead (<section.hero> — `We build AI-first products for sta`)**:
-   - DOM & Selectors: Landmark `<section class="hero blur-fade-in">` presenting display lead `We build AI-first products for startups and enter...` and copy excerpt *"We use cookies to improve experience and performance of our websi"* over `#ffffff` canvas and `#0c152a` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#0c152a` headline `We build AI-first products for startups and enter...`.
+   - DOM & Selectors: Landmark `<section class="hero blur-fade-in">` presenting display lead `We build AI-first products for startups and enter...` and copy excerpt *"We use cookies to improve experience and performance of our websi"* over `#ffffff` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `We build AI-first products for startups and enter...`.
 3. **Primary Showcase & Content Grid (<section.portfolio-carousel> — `W e b u i l d A I - f i r s t p r `)**:
-   - DOM & Selectors: Landmark `<section class="portfolio-carousel">` rendering section `W e b u i l d A I - f i r s t p r o d u c t s f o...` with copy *"Accepting new projects"*, asset references (`favicon-96x96.png`, `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `selection { background-color: var(--color-blue-start); color: var(--color-white); te... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.portfolio-carousel> — `W e b u i l d A I - f i r s t p r `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1530px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `195px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="portfolio-carousel">` rendering section `W e b u i l d A I - f i r s t p r o d u c t s f o...` with copy *"Accepting new projects"*, asset references (`site.webmanifest`, `bg-gradient-band.webp`, `bg-gradient-band-phone.webp`, `geist-normal-latin.woff2`), and grid rule `.blur-fade-in { opacity: 0; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.portfolio-carousel> — W e b u i l d A I - f i r s t p r )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1530px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `195px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.about> — `O u r s e l e c t e d p r o j e c `)**:
-   - DOM & Selectors: Landmark `<section class="about">` framing `O u r s e l e c t e d p r o j e c t s .` and `M o b i l e A p p f o r H y p e r P e r s o n a l...` (*"Your Design & Dev Partner."*) with `#e8e8ec` surface cards, `#0000ff` accents, and `html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.about> — `O u r s e l e c t e d p r o j e c `)` uses `100px`, `var(--radius-pill)`, `6.25rem`, `1px` radii, `#0000ff` highlights, and assets (favicon-96x96.png, favicon.ico, apple-touch-icon.png).
+   - DOM & Selectors: Landmark `<section class="about">` framing `O u r s e l e c t e d p r o j e c t s .` and `M o b i l e A p p f o r H y p e r P e r s o n a l...` (*"Your Design & Dev Partner."*) with `#e8e8ec` surface cards, `#0c152a` accents, and `.preloader-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.about> — O u r s e l e c t e d p r o j e c )** uses `100px`, `6.25rem`, `1px`, `21px` radii, `#0c152a` highlights, and assets (site.webmanifest, bg-gradient-band.webp, bg-gradient-band-phone.webp).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://microdose.studio/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `Microdose Studio - Design & Deve` footer links (`microdose .studio · About us 01 · Case Studies 02 · Services 03 · Labs 04`), copy *"e n t e r p r i s e s ."*, and `#eae5e5` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://microdose.studio/`)` aligns to `1530px` (non-`@media` desktop container stylesheet rule) with `195px` lateral canvas padding with `4px` grid gap and attributes (data-scroll-indicator="home", data-consent="deny", data-consent="accept").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://microdose.studio/)** aligns to `1530px` (non-`@media` desktop container stylesheet rule) with `195px` lateral canvas padding with `4px` grid gap and attributes (data-scroll-indicator="home", data-chrome="nav", data-gt-open="call").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"We use cookies to improve experience and performance of our website"*
@@ -299,21 +299,23 @@ Scaffold `microdose-studio` (`Microdose Studio - Design & Development Agency for
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.87,0.45,0.33,0.88)`, `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.43,0.98,0.87,1)`
 - **Extracted Stylesheet Rules (`microdose-studio`)**:
-- `after { margin: 0; padding: 0; box-sizing: border-box; }`
-- `selection { background-color: var(--color-blue-start); color: var(--color-white); te... }`
 - `html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;... }`
-- `html::-webkit-scrollbar { display: none; }`
 - `.blur-fade-in { opacity: 0; }`
+- `.preloader-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-... }`
+- `.preloader-bg .page-bg-gradient { position: absolute; top: -46%; left: -49%; width: 207%; height: 192%; ma... }`
+- `.preloader-logo { font-family: var(--font-primary); font-size: 20px; letter-spacing: -0.4p... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.page-bg--fade`**: `transition: opacity 1.2s ease` extracted from `microdose-studio` stylesheet.
-- **Selector `media (prefers-reduced-motion: re...`**: `transition: none` extracted from `microdose-studio` stylesheet.
 - **Selector `.nav`**: `transition: background 0.3s` extracted from `microdose-studio` stylesheet.
+- **Selector `.nav-logo-bold`**: `transition: color 0.3s` extracted from `microdose-studio` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.87,0.45,0.33,0.88)`)**: Governs interactive state transitions across `<nav.nav>` and `<section.portfolio-carousel>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `15031px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: We build AI-first products... (0%) -> #about (6%) -> Unifying a Global GTM Analy... (30%) -> Designing modern experience... (42%) -> Ready for another dose? (60%) -> Capabilities that scale wit... (72%) -> Got a project in mind? (96%) -> Got a project in mind? (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/case-studies` (listing, MPA), `/about` (about, direct), `/services` (listing, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`microdose-studio`)**: Orchestrate `<section.hero>` (`We build AI-first products for st...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.87,0.45,0.33,0.88)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`microdose-studio`)**: Implement `native` progression up to `15031px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`microdose-studio`)**: We build AI-first products... (0%) -> #about (6%) -> Unifying a Global GTM Analy... (30%) -> Designing modern experience... (42%) -> Ready for another dose? (60%) -> Capabilities that scale wit... (72%) -> Got a project in mind? (96%) -> Got a project in mind? (100%).
+- **Hover & State Micro-Physics (`microdose-studio`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.portfolio-carousel>` with `cubic-bezier(0.87,0.45,0.33,0.88)` and `layoutId` active indicators.
+- **Multi-Page Routes (`microdose-studio`)**: Scaffold internal routes `/case-studies` (listing, MPA), `/about` (about, direct), `/services` (listing, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `microdose-studio`.

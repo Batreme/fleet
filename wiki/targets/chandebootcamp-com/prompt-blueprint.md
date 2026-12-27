@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: chandebootcamp-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "chandebootcamp-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#236c3c`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2c3a38`)"
 ---
 
 # UI Design System & Master Generation Blueprint: chandebootcamp-com
@@ -31,10 +31,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2
 
 - **Brand Essence & Persona**: **Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam** (`http://chandebootcamp.com/`). Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Ha...
 - **Final Redirected URL**: [https://www.chandebootcamp.com/](https://www.chandebootcamp.com/)
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#236c3c`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2c3a38`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#236c3c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2c3a38` accents.
   - **Grounded Typographic Hierarchy**: Uses `Phudu` across display (`CHANDE BOOTCAMP BY. MINGG`) and body copy, paired with `Geist Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `var(--g3-gutter)`) with `cubic-bezier(.65,0,.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -63,14 +63,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2
 | **Primary Canvas Substrate** | `#f4f3eb` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f5f0e3` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#236c3c` | `.hs-foot__cta1 { background: #236c3c }` |
-| **Secondary / Muted Copy** | `#838b89` | live computed `footer` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#2c3a38` | `.hs-foot__cta2 { background: #2c3a38 }` |
+| **Secondary / Muted Copy** | `#0e1813` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#cbcbc4` | `var(--line)` in `:root` (`rgba(15,21,19,.18)`) |
 | **Variable Token (`--panel`)** | `#1b2625` | `var(--panel)` in `:root` |
 | **Variable Token (`--green`)** | `#245535` | `var(--green)` in `:root` |
 | **Variable Token (`--lime`)** | `#68f12b` | `var(--lime)` in `:root` |
 | **Variable Token (`--ink`)** | `#0f1513` | `var(--ink)` in `:root` |
 | **Variable Token (`--g3-floor`)** | `#f7f3ed` | `var(--g3-floor)` in `:root` |
+| **Variable Token (`--g3-green`)** | `#236c3c` | `var(--g3-green)` in `:root` |
 | **Variable Token (`--g3-danger`)** | `#c4372b` | `var(--g3-danger)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -117,10 +118,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.g3-lb::before`**: `transition: opacity var(--lb-ms) ease` extracted from `chandebootcamp-com` stylesheet.
-- **Selector `.g3-lb__frame`**: `transition: width .75s cubic-bezier(.65,0,.25,1), height .75s cubic-bez...` extracted from `chandebootcamp-com` stylesheet.
 - **Selector `.g3-bar`**: `transition: opacity .3s ease, transform .3s ease` extracted from `chandebootcamp-com` stylesheet.
+- **Selector `.g3-bar__btn`**: `transition: background-color .2s ease` extracted from `chandebootcamp-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.25,1)`)**: Governs interactive state transitions across `<nav.abs>` and `<section.hs>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `15611px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -141,7 +142,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: CHANDE BOOTCAMP BY. MINGG                                      | │
-│ | Substrate: #f4f3eb | Ink: #000000 | Accent: #236c3c                | │
+│ | Substrate: #f4f3eb | Ink: #000000 | Accent: #2c3a38                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.hs>) max-w: 1440px                         | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -176,13 +177,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.abs> — `chandebootcamp-com`)**:
-   - Landmark `<nav class="abs pills">` (`320x56px`) hosting `Chande Bootcamp 2026 by Mingg Patreo` navigation (`Explore Gallery · About us`), DOM attributes (`data-chande-loading`, `data-chande-transition`, `data-barba="wrapper"`, `data-transition-wrap`), and stylesheet rule `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`.
+   - Landmark `<nav class="abs pills">` (`320x56px`) hosting `Chande Bootcamp 2026 by Mingg Patreo` navigation (`Explore Gallery · About us`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-hero`), and stylesheet rule `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `CHANDE BOOTCAMP BY. MINGG`)**:
    - Landmark `<section class="hero">` presenting display lead `CHANDE BOOTCAMP BY. MINGG` and copy excerpt *"Special event organized by Mingg Patreon - Design community"* over `#f4f3eb` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.hs> — `Chande Bootcamp By. Mingg`)**:
-   - Landmark `<section class="hs hs-intro">` rendering section `Chande Bootcamp By. Mingg` with copy *"2-4 October Ke Retreat - Hanoi, VN"*, asset references (`favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `html.g3-on body { overflow:hidden; overscroll-behavior:none }`.
+   - Landmark `<section class="hs hs-intro">` rendering section `Chande Bootcamp By. Mingg` with copy *"2-4 October Ke Retreat - Hanoi, VN"*, asset references (`lenis.css`, `Phudu-Bold-latin.woff2`, `Phudu-Medium-latin.woff2`, `Phudu-SemiBold-latin.woff2`), and grid rule `.g3-stage canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab }`.
 4. **Interactive Detail & Feature Matrix (<section.hs-story> — `An event for all designers to conn`)**:
-   - Landmark `<section class="hs hs-story">` framing `An event for all designers to connect. Listen & s...` and `(12) Events at bootcamp` (*"A community connecting event for Vietnamese designers. In the mos"*) with `#f5f0e3` surface cards, `#236c3c` accents, and `after { box-sizing:border-box }`.
+   - Landmark `<section class="hs hs-story">` framing `An event for all designers to connect. Listen & s...` and `(12) Events at bootcamp` (*"A community connecting event for Vietnamese designers. In the mos"*) with `#f5f0e3` surface cards, `#2c3a38` accents, and `.g3-card { position:absolute; inset:0; transform-style:preserve-3d }`.
 5. **Colophon & Global Directory Footer (<footer.hs> — `http://chandebootcamp.com/`)**:
    - Landmark `<footer class="hs hs-foot">` anchoring `Chande Bootcamp 2026 by Mingg Pa` footer links (`Explore Gallery · About us`), copy *"[ UIUX design community ]"*, and `#cbcbc4` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -210,11 +211,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `chandebootcamp-com` (**Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam** — `http://chandebootcamp.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4f3eb` / `#236c3c`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#f4f3eb` / `#2c3a38`).
 - **Identity & Domain Context**: Chande Bootcamp by Mingg is a retreat that connects Vietnamese designers: three days to listen, share and show the love at Ke Retreat, Ha...
-- **Primary Substrate**: `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#236c3c`.
+- **Primary Substrate**: `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2c3a38`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#236c3c` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4f3eb` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2c3a38` accents.
   - **Grounded Typographic Hierarchy**: Uses `Phudu` across display (`CHANDE BOOTCAMP BY. MINGG`) and body copy, paired with `Geist Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 2px`, padding `var(--g3-gutter)`) with `cubic-bezier(.65,0,.25,1)` easing and Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger.
 
@@ -246,14 +247,15 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4f3eb` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f5f0e3` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#236c3c` — grounded in `.hs-foot__cta1 { background: #236c3c }`
-- **Secondary / Muted Copy**: `#838b89` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#2c3a38` — grounded in `.hs-foot__cta2 { background: #2c3a38 }`
+- **Secondary / Muted Copy**: `#0e1813` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#cbcbc4` — grounded in `var(--line)` in `:root` (`rgba(15,21,19,.18)`)
 - **Variable Token (`--panel`)**: `#1b2625` — grounded in `var(--panel)` in `:root`
 - **Variable Token (`--green`)**: `#245535` — grounded in `var(--green)` in `:root`
 - **Variable Token (`--lime`)**: `#68f12b` — grounded in `var(--lime)` in `:root`
 - **Variable Token (`--ink`)**: `#0f1513` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--g3-floor`)**: `#f7f3ed` — grounded in `var(--g3-floor)` in `:root`
+- **Variable Token (`--g3-green`)**: `#236c3c` — grounded in `var(--g3-green)` in `:root`
 - **Variable Token (`--g3-danger`)**: `#c4372b` — grounded in `var(--g3-danger)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -278,20 +280,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `chandebootcamp-com` (`Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.abs> — `chandebootcamp-com`)**:
-   - DOM & Selectors: Landmark `<nav class="abs pills">` (`320x56px`) hosting `Chande Bootcamp 2026 by Mingg Patreo` navigation (`Explore Gallery · About us`), DOM attributes (`data-chande-loading`, `data-chande-transition`, `data-barba="wrapper"`, `data-transition-wrap`), and stylesheet rule `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.abs> — `chandebootcamp-com`)` (`chandebootcamp-com`) adapts across `@media (max-width:44em), (max-height:680px)`, `@media (max-width:44em)`, `@media (max-width:599px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.65,0,.25,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Explore Gallery · About us`.
+   - DOM & Selectors: Landmark `<nav class="abs pills">` (`320x56px`) hosting `Chande Bootcamp 2026 by Mingg Patreo` navigation (`Explore Gallery · About us`), DOM attributes (`data-barba="wrapper"`, `data-barba="container"`, `data-barba-namespace="home"`, `data-hero`), and stylesheet rule `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.abs> — chandebootcamp-com)** (`chandebootcamp-com`) adapts across `@media (max-width:44em), (max-height:680px)`, `@media (max-width:44em)`, `@media (max-width:599px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(.65,0,.25,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)` transitions and links `Explore Gallery · About us`.
 2. **Hero Stage & Focal Lead (<section.hero> — `CHANDE BOOTCAMP BY. MINGG`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `CHANDE BOOTCAMP BY. MINGG` and copy excerpt *"Special event organized by Mingg Patreon - Design community"* over `#f4f3eb` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4f3eb` background with `#000000` headline `CHANDE BOOTCAMP BY. MINGG`.
 3. **Primary Showcase & Content Grid (<section.hs> — `Chande Bootcamp By. Mingg`)**:
-   - DOM & Selectors: Landmark `<section class="hs hs-intro">` rendering section `Chande Bootcamp By. Mingg` with copy *"2-4 October Ke Retreat - Hanoi, VN"*, asset references (`favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `html.g3-on body { overflow:hidden; overscroll-behavior:none }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.hs> — `Chande Bootcamp By. Mingg`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--g3-gutter)` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hs hs-intro">` rendering section `Chande Bootcamp By. Mingg` with copy *"2-4 October Ke Retreat - Hanoi, VN"*, asset references (`lenis.css`, `Phudu-Bold-latin.woff2`, `Phudu-Medium-latin.woff2`, `Phudu-SemiBold-latin.woff2`), and grid rule `.g3-stage canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.hs> — Chande Bootcamp By. Mingg)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `var(--g3-gutter)` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.hs-story> — `An event for all designers to conn`)**:
-   - DOM & Selectors: Landmark `<section class="hs hs-story">` framing `An event for all designers to connect. Listen & s...` and `(12) Events at bootcamp` (*"A community connecting event for Vietnamese designers. In the mos"*) with `#f5f0e3` surface cards, `#236c3c` accents, and `after { box-sizing:border-box }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.hs-story> — `An event for all designers to conn`)` uses `999px`, `10px`, `4px`, `99px` radii, `#236c3c` highlights, and assets (favicon.ico, favicon.svg, favicon-32.png).
+   - DOM & Selectors: Landmark `<section class="hs hs-story">` framing `An event for all designers to connect. Listen & s...` and `(12) Events at bootcamp` (*"A community connecting event for Vietnamese designers. In the mos"*) with `#f5f0e3` surface cards, `#2c3a38` accents, and `.g3-card { position:absolute; inset:0; transform-style:preserve-3d }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.hs-story> — An event for all designers to conn)** uses `999px`, `10px`, `4px`, `99px` radii, `#2c3a38` highlights, and assets (lenis.css, Phudu-Bold-latin.woff2, Phudu-Medium-latin.woff2).
 5. **Colophon & Global Directory Footer (<footer.hs> — `http://chandebootcamp.com/`)**:
    - DOM & Selectors: Landmark `<footer class="hs hs-foot">` anchoring `Chande Bootcamp 2026 by Mingg Pa` footer links (`Explore Gallery · About us`), copy *"[ UIUX design community ]"*, and `#cbcbc4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.hs> — `http://chandebootcamp.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--g3-gutter)` lateral canvas padding with `2px` grid gap and attributes (data-chande-loading, data-chande-transition, data-barba="wrapper").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.hs> — http://chandebootcamp.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `var(--g3-gutter)` lateral canvas padding with `2px` grid gap and attributes (data-barba="wrapper", data-barba="container", data-barba-namespace="home").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Special event organized by Mingg Patreon - Design community"*
@@ -303,21 +305,23 @@ Scaffold `chandebootcamp-com` (`Chande Bootcamp 2026 by Mingg Patreon - Design C
 - **Primary Easing Functions**: `cubic-bezier(.65,0,.25,1)`, `cubic-bezier(.65,0,.35,1)`, `cubic-bezier(.16,1,.3,1)`
 - **Extracted Stylesheet Rules (`chandebootcamp-com`)**:
 - `.page--gallery { height:100vh; min-height:0; padding:0; overflow:hidden }`
-- `html.g3-on body { overflow:hidden; overscroll-behavior:none }`
-- `after { box-sizing:border-box }`
 - `.g3-stage canvas { display:block; width:100%; height:100%; touch-action:none; cursor:grab }`
 - `.g3-card { position:absolute; inset:0; transform-style:preserve-3d }`
+- `.g3-card__face { position:absolute; inset:0; -webkit-backface-visibility:hidden; backface... }`
+- `.g3-card__front canvas { display:block; width:100%; height:100% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.g3-lb::before`**: `transition: opacity var(--lb-ms) ease` extracted from `chandebootcamp-com` stylesheet.
-- **Selector `.g3-lb__frame`**: `transition: width .75s cubic-bezier(.65,0,.25,1), height .75s cubic-bez...` extracted from `chandebootcamp-com` stylesheet.
 - **Selector `.g3-bar`**: `transition: opacity .3s ease, transform .3s ease` extracted from `chandebootcamp-com` stylesheet.
+- **Selector `.g3-bar__btn`**: `transition: background-color .2s ease` extracted from `chandebootcamp-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.65,0,.25,1)`)**: Governs interactive state transitions across `<nav.abs>` and `<section.hs>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Barba.js Page Transition Router with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `15611px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: CHANDE BOOTCAMP BY. MINGG (0%) -> AN EVENT FOR ALL DESIGNERS... (6%) -> Section @ 23% (23%) -> Section @ 40% (40%) -> (12) EVENTS AT BOOTCAMP (58%) -> WAKE UP JOIN ME IN NATURE W... (75%) -> Section @ 92% (92%) -> Footer (98%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Menu`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/about` (about, direct), `/gallery` (other, direct), `/partner` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`chandebootcamp-com`)**: Orchestrate `<section.hero>` (`CHANDE BOOTCAMP BY. MINGG`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.65,0,.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`chandebootcamp-com`)**: Implement `native` progression up to `15611px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`chandebootcamp-com`)**: CHANDE BOOTCAMP BY. MINGG (0%) -> AN EVENT FOR ALL DESIGNERS... (6%) -> Section @ 23% (23%) -> Section @ 40% (40%) -> (12) EVENTS AT BOOTCAMP (58%) -> WAKE UP JOIN ME IN NATURE W... (75%) -> Section @ 92% (92%) -> Footer (98%).
+- **Navigation Drawer / Menu State (`chandebootcamp-com`)**: Replicate interactive menu toggle (`Menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`chandebootcamp-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.hs>` with `cubic-bezier(.65,0,.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`chandebootcamp-com`)**: Scaffold internal routes `/about` (about, direct), `/gallery` (other, direct), `/partner` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `chandebootcamp-com`.

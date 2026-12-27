@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: pankow-band"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `pankow-band` (**Die Pankow Zeitmaschine - Website der Berliner Rockband PANKOW**)
 - **Production URL**: [https://pankow.band](https://pankow.band)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4968px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#ffff00` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#e3bd8e` canvas, `#000000` ink, `#b52f0e` accent)
 - **Summary**: Die PANKOW Zeitmaschine ist die Band-Website der Rolling Stones des Ostens mit Diskografie, Videos, Chronik, Fangeschichten und Bildern a...
 - **Total Clean CSS Variables Extracted**: `31` (curated live-grounded set below)
 
@@ -36,12 +36,11 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#e3bd8e` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `nav` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | `.skip-link { background: #ffffff }` |
-| **Interactive Accent / Highlight** | `#ffff00` | `.button-consent { background: yellow }` (`#ffff00`) |
-| **Secondary / Muted Copy** | `#b95d47` | live computed `footer` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#ffffff` | `.bilder-card { background: #ffffff }` |
+| **Interactive Accent / Highlight** | `#b52f0e` | live computed `a` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#080808` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#dddddd` | `var(--zeitmaschine-card-border)` in `:root` |
 | **Variable Token (`--farbe-schrift-auf-dunkel`)** | `#fff7ee` | `var(--farbe-schrift-auf-dunkel)` in `:root` |
-| **Variable Token (`--farbe-schrift-auf-hell`)** | `#080808` | `var(--farbe-schrift-auf-hell)` in `:root` |
 | **Variable Token (`--farbe-fokus`)** | `#b82608` | `var(--farbe-fokus)` in `:root` |
 
 ---
@@ -70,12 +69,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.font-global> — `pankow-band`)**:
-   - Landmark `<header class="font-global">` (`96x80px`) hosting `Die Pankow Zeitmaschine - Website de` navigation (`Home · Info · Zeitmaschine · Kontakt`), DOM attributes (`data-nav-anchor="main"`, `data-nav-anchor="info"`, `data-nav-anchor="zeitmaschine"`, `data-nav-anchor="kontakt"`), and stylesheet rule `font-palette-values --palette0 { font-family: "pankow-icons"; base-palette: 0; }`.
+   - Landmark `<header class="font-global">` (`96x80px`) hosting `Die Pankow Zeitmaschine - Website de` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-zeitmaschine-compat`, `data-zeitmaschine-loader`, `data-zeitmaschine-loader-text`, `data-zeitmaschine-loader-percent`), and stylesheet rule `.palette0 { font-palette: --palette0; color: currentColor; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Die Pankow-Zeitmaschine`)**:
    - Landmark `<section class="hero">` presenting display lead `Die Pankow-Zeitmaschine` and copy excerpt *"Ich habe mir einen Ort gewünscht, an dem man sich an die Band PAN"* over `#e3bd8e` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.info> — `Willkommen auf der Website der Ban`)**:
-   - Landmark `<section class="info inhalts-section">` rendering section `Willkommen auf der Website der Band PANKOW (1981-...` with copy *"Mein Dank geht an Monika Herold von SoulSite Design für die Zusam"*, asset references (`favicon.ico`, `rubik-dirt-v2-latin-regular.woff2`, `pankow-hero-grunge-overlay-unten....`, `major.css`), and grid rule `.palette0 { font-palette: --palette0; color: currentColor; }`.
+   - Landmark `<section class="info inhalts-section">` rendering section `Willkommen auf der Website der Band PANKOW (1981-...` with copy *"Mein Dank geht an Monika Herold von SoulSite Design für die Zusam"*, asset references (`rubik-dirt-v2-latin-regular.woff2`, `pankow-hero-grunge-overlay-unten....`, `major.css`, `icons.css`), and grid rule `.icon-mouse-scroll--fill:before { content: "\101b0"; }`.
 4. **Interactive Detail & Feature Matrix (<section.zeitmaschine-compat-message> — `Deine Technik ist leider zu alt od`)**:
-   - Landmark `<section class="zeitmaschine-compat-message">` framing `Deine Technik ist leider zu alt oder Du lässt kei...` and `Hans im Glück` (*"Stöbere mit der Zeitmaschine durch die Band-Historie, alle Alben "*) with `#ffffff` surface cards, `#ffff00` accents, and `.icon-arrows-vertical:before { content: "\fb85"; }`.
+   - Landmark `<section class="zeitmaschine-compat-message">` framing `Deine Technik ist leider zu alt oder Du lässt kei...` and `Hans im Glück` (*"Stöbere mit der Zeitmaschine durch die Band-Historie, alle Alben "*) with `#ffffff` surface cards, `#b52f0e` accents, and `.icon-mouse-scroll:before { content: "\f73d"; }`.
 5. **Colophon & Global Directory Footer (<footer.main-menu> — `https://pankow.band`)**:
-   - Landmark `<footer class="main-menu">` anchoring `Die Pankow Zeitmaschine - Websit` footer links (`Home · Info · Zeitmaschine · Kontakt`), copy *"Deshalb kann die Zeitmaschine hier nicht richtig angezeigt u"*, and `#dddddd` structural dividers.
+   - Landmark `<footer class="main-menu">` anchoring `Die Pankow Zeitmaschine - Websit` footer links (`Overview · Index · Archive · About · Contact`), copy *"Deshalb kann die Zeitmaschine hier nicht richtig angezeigt u"*, and `#dddddd` structural dividers.

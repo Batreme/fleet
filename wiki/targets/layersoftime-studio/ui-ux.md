@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: layersoftime-studio"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `layersoftime-studio` (**LAYERS OF TIME — The show runs on our clock.**)
 - **Production URL**: [https://layersoftime.studio/](https://layersoftime.studio/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4140px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#08090b` / `#8a9099`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#08090b` / `#e9ecef`)
 - **Summary**: LAYERS OF TIME is a show studio in Singapore. We design light, video and sound for live rooms, and we build the engine that keeps all of...
 - **Total Clean CSS Variables Extracted**: `35` (curated live-grounded set below)
 
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: `Söhne Mono`
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 115.2px`, `line-height: 109.44px`, `font-weight: 500`, `letter-spacing: -4.032px`); CSS variables `--fs-h1: clamp(2.25rem, 5.5vw, 5.5rem)`
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 51.84px`, `line-height: 52.8768px`, `font-weight: 500`, `letter-spacing: -1.296px`); CSS variables `--fs-h2: clamp(1.75rem, 3.6vw, 3.5rem)`; rule `h2` (`font-size: var(--fs-h3)`, `letter-spacing: -.015em`, `font-weight: 500`)
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--fs-body: 1.0625rem`
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--fs-body: 1.0625rem`; rule `)body` (`font-size: var(--fs-body)`, `line-height: 1.5`, `font-weight: 400`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--fs-small: .9375rem`, `--fs-label: .75rem`
 
 ---
@@ -35,9 +35,9 @@ http_status: 200
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#08090b` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#e9ecef` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#ffffff` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0e1013` | `var(--panel)` in `:root` |
-| **Interactive Accent / Highlight** | `#8a9099` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#e9ecef` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#8a9099` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#232527` | `var(--line)` in `:root` (`e9ecef1f`) |
 | **Variable Token (`--panel-2`)** | `#14171b` | `var(--panel-2)` in `:root` |
@@ -74,12 +74,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.header> — `layersoftime-studio`)**:
-   - Landmark `<header class="header">` (`1440x64px`) hosting `LAYERS OF TIME — The show runs on ou` navigation (`Work · Studio · Software · Log · Contact`), DOM attributes (`data-theme="dark"`, `data-astro-exec`, `data-header`, `data-astro-cid-nen7h5rs`), and stylesheet rule `root { --gutter:32px;--col-gap:24px;--header-h:64px }`.
+   - Landmark `<header class="header">` (`1440x64px`) hosting `LAYERS OF TIME — The show runs on ou` navigation (`Work · Studio · Software · Log · Contact`), DOM attributes (`data-theme="dark"`, `data-header`, `data-astro-cid-nen7h5rs`, `data-clock-tc`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The show runs on our clock.`)**:
-   - Landmark `<section class="hero">` presenting display lead `The show runs on our clock.` and copy excerpt *"The mark is a rig. Ten fixtures, replaying a night recorded throu"* over `#08090b` canvas and `#e9ecef` ink.
+   - Landmark `<section class="hero">` presenting display lead `The show runs on our clock.` and copy excerpt *"The mark is a rig. Ten fixtures, replaying a night recorded throu"* over `#08090b` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.chapter> — `A show studio in Singapore that bu`)**:
-   - Landmark `<section class="chapter chapter--light">` rendering section `A show studio in Singapore that builds the softwa...` with copy *"Your clock 10:01:28:14 EST"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `soehne-kraftig.woff2`, `soehne-buch.woff2`), and grid rule `font-face { font-family:Söhne;src:url(/fonts/soehne-buch.woff2)format("woff2");font-... }`.
+   - Landmark `<section class="chapter chapter--light">` rendering section `A show studio in Singapore that builds the softwa...` with copy *"Your clock 10:01:28:14 EST"*, asset references (`soehne-kraftig.woff2`, `soehne-buch.woff2`, `soehne-mono-buch.woff2`, `Base.BvghCK-I.css`), and grid rule `button { font:inherit;color:inherit;cursor:pointer;background:0 0;border:0;padding:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.section-tight> — `Rooms we have run.`)**:
-   - Landmark `<section class="section-tight">` framing `Rooms we have run.` and `Built on tour, between soundcheck and doors.` (*"Next night Singapore · Pasir Panjang Power Station · 4d 11h 58m"*) with `#0e1013` surface cards, `#8a9099` accents, and `after { box-sizing:border-box }`.
+   - Landmark `<section class="section-tight">` framing `Rooms we have run.` and `Built on tour, between soundcheck and doors.` (*"Next night Singapore · Pasir Panjang Power Station · 4d 11h 58m"*) with `#0e1013` surface cards, `#e9ecef` accents, and `.t-hero { font-size:var(--fs-hero);letter-spacing:-.035em;text-wrap:balance;font-w... }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://layersoftime.studio/`)**:
    - Landmark `<footer class="footer">` anchoring `LAYERS OF TIME — The show runs o` footer links (`Work · Studio · Software · Log · Contact`), copy *"Singapore · Pasir Panjang Power Station · 4d 11h 58m"*, and `#232527` structural dividers.

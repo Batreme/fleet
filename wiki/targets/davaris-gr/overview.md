@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: davaris-gr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://davaris.gr/"
 final_url: "https://davaris.gr/"
 status: analyzed

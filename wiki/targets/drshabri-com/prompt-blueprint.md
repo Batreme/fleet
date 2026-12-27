@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: drshabri-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "drshabri-com"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Cosmetic Dentist & Facial Aesthetics, Marylebone** (`https://drshabri.com/`). Cosmetic dentist and facial aesthetics in Marylebone and Beaconsfield. Dr Shabri treats the smile, skin and facial proportions as one con...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#375efb` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cormorant Garamond` for display copy (`Dr Shabri creates transformations th`) with `Segoe UI`.
-  - **Calibrated Spatial Grid & Motion**: Combines `95vw` container bounds (`gap: 60px`, padding `.5rem`) with `cubic-bezier(.36,.07,.19,.97)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `95vw` container bounds (`gap: 60px`, padding `.5rem`) with `cubic-bezier(.36,.07,.19,.97)` easing and Swiper Touch Carousel Engine.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5456px` / doc `6727px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `95vw` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `.5rem` lateral canvas padding with `60px` grid gap.
-- **Border Radius Scale**: `3px`, `50%`, `4px`, `var(--e-a-border-radius)`.
+- **Border Radius Scale**: `3px`, `50%`, `4px`, `10px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 95vw`, `gap: 60px`).
@@ -61,7 +61,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#eeeeee` | `.screen-reader-text:focus { background-color: #eeeeee }` |
+| **Elevated Surface / Card Substrate** | `#f6bb06` | `.ti-widget.ti-goog.ti-custom-st... { background: #f6bb06 }` |
 | **Interactive Accent / Highlight** | `#375efb` | `.elementor .e-button-base { background-color: #375efb }` |
 | **Secondary / Muted Copy** | `#4a4a4a` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#cccccc` | `var(--iti-border-color)` in `:root` |
@@ -70,9 +70,6 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
 |---|---|---|
-| `--wp--style--global--content-size` | `800px` | Layout / Spatial Grid Token |
-| `--wp--style--global--wide-size` | `1200px` | Layout / Spatial Grid Token |
-| `--wp--style--block-gap` | `24px` | Layout / Spatial Grid Token |
 | `--direction-multiplier` | `1` | Design System Custom Token |
 | `--page-title-display` | `block` | Design System Custom Token |
 | `--iti-flag-width` | `20px` | Layout / Spatial Grid Token |
@@ -86,6 +83,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | `--iti-globe-icon-size` | `17px` | Layout / Spatial Grid Token |
 | `--iti-clear-icon-size` | `15px` | Layout / Spatial Grid Token |
 | `--iti-border-width` | `1px` | Layout / Spatial Grid Token |
+| `--iti-arrow-size` | `5px` | Layout / Spatial Grid Token |
+| `--iti-arrow-width` | `1.5px` | Layout / Spatial Grid Token |
+| `--iti-arrow-padding` | `7px` | Layout / Spatial Grid Token |
 
 ---
 
@@ -97,10 +97,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 63px`, `line-height: 63px`, `font-weight: 300`); CSS variables `--page-title-display: block`, `--display: flex`.
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 300`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 14px`, `line-height: 1.5em`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 63px`, `line-height: 63px`, `font-weight: 300`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 300`); rule `)h2` (`font-size: 2rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.36,.07,.19,.97)`, `cubic-bezier(0,.25,.07,1)`, `cubic-bezier(.58,.3,.005,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `textarea`**: `transition: all .3s` extracted from `drshabri-com` stylesheet.
-- **Selector `button`**: `transition: all .3s` extracted from `drshabri-com` stylesheet.
 - **Selector `.dialog-close-button`**: `transition: var(--e-a-transition-hover)` extracted from `drshabri-com` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `drshabri-com` stylesheet.
+- **Selector `.elementor-slideshow__header`**: `transition: .3s` extracted from `drshabri-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.36,.07,.19,.97)`)**: Governs interactive state transitions across `<header.elementor>` and `<main.post-13>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `6727px`, deepest scrollY reached `5456px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -169,13 +169,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.elementor> — `drshabri-com`)**:
-   - Landmark `<header class="elementor elementor-15">` (`1440x70px`) hosting `Cosmetic Dentist & Facial Aesthetics` navigation (`DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`), DOM attributes (`data-wpmeteor-mouseover="true"`, `data-wpmeteor-mouseout="true"`, `data-wpmeteor-nooptimize="true"`, `data-phast-no-defer`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+   - Landmark `<header class="elementor elementor-15">` (`1440x70px`) hosting `Cosmetic Dentist & Facial Aesthetics` navigation (`DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`), DOM attributes (`data-wpmeteor-mouseover="true"`, `data-wpmeteor-mouseout="true"`, `data-rsssl="1"`, `data-elementor-device-mode="desktop"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `Dr Shabri creates transformations `)**:
    - Landmark `<main class="site-main post-13">` presenting display lead `Dr Shabri creates transformations that look inevi...` and copy excerpt *"A space dedicated to restoring harmony between your smile, skin a"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<main.post-13> — `Cosmetic dentistry, facial aesthet`)**:
-   - Landmark `<main class="site-main post-13">` rendering section `Cosmetic dentistry, facial aesthetics, regenerati...` with copy *"Begin a Conversation"*, asset references (`www.googletagmanager.com`, `embed`, `theme.css`, `l0YWxpYyUyQzUwMCUyQzUwMGl0YWxpYyU...`), and grid rule `before { box-sizing:border-box }`.
+   - Landmark `<main class="site-main post-13">` rendering section `Cosmetic dentistry, facial aesthetics, regenerati...` with copy *"Begin a Conversation"*, asset references (`www.googletagmanager.com`, `embed`, `theme.css`, `l0YWxpYyUyQzUwMCUyQzUwMGl0YWxpYyU...`), and grid rule `pre { font-family:monospace,monospace;font-size:1em;white-space:pre-wrap }`.
 4. **Interactive Detail & Feature Matrix (<main.page> — `Three Disciplines. One way of look`)**:
-   - Landmark `<main class="site-main post-13">` framing `Three Disciplines. One way of looking.` and `“A transformation so considered, it looks like it...` (*"Dentistry centred on health, proportion and longevity."*) with `#eeeeee` surface cards, `#375efb` accents, and `pre { font-family:monospace,monospace;font-size:1em;white-space:pre-wrap }`.
+   - Landmark `<main class="site-main post-13">` framing `Three Disciplines. One way of looking.` and `“A transformation so considered, it looks like it...` (*"Dentistry centred on health, proportion and longevity."*) with `#f6bb06` surface cards, `#375efb` accents, and `small { font-size:80% }`.
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://drshabri.com/`)**:
    - Landmark `<footer class="elementor elementor-314">` anchoring `Cosmetic Dentist & Facial Aesthe` footer links (`DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`), copy *"From preventative and restorative care to comprehensive smil"*, and `#cccccc` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -209,16 +209,13 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#375efb` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cormorant Garamond` for display copy (`Dr Shabri creates transformations th`) with `Segoe UI`.
-  - **Calibrated Spatial Grid & Motion**: Combines `95vw` container bounds (`gap: 60px`, padding `.5rem`) with `cubic-bezier(.36,.07,.19,.97)` easing and Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine.
+  - **Calibrated Spatial Grid & Motion**: Combines `95vw` container bounds (`gap: 60px`, padding `.5rem`) with `cubic-bezier(.36,.07,.19,.97)` easing and Swiper Touch Carousel Engine.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `drshabri-com` in your global stylesheet:
 
 :root {
   /* Cosmetic Dentist & Facial Aesthetics, Marylebone (drshabri-com) — Live-Grounded CSS Variables */
-  --wp--style--global--content-size: 800px; /* Layout / Spatial Grid Token (drshabri-com) */
-  --wp--style--global--wide-size: 1200px; /* Layout / Spatial Grid Token (drshabri-com) */
-  --wp--style--block-gap: 24px; /* Layout / Spatial Grid Token (drshabri-com) */
   --direction-multiplier: 1; /* Design System Custom Token (drshabri-com) */
   --page-title-display: block; /* Design System Custom Token (drshabri-com) */
   --iti-flag-width: 20px; /* Layout / Spatial Grid Token (drshabri-com) */
@@ -232,13 +229,16 @@ Declare and consume these exact custom properties extracted from `drshabri-com` 
   --iti-globe-icon-size: 17px; /* Layout / Spatial Grid Token (drshabri-com) */
   --iti-clear-icon-size: 15px; /* Layout / Spatial Grid Token (drshabri-com) */
   --iti-border-width: 1px; /* Layout / Spatial Grid Token (drshabri-com) */
+  --iti-arrow-size: 5px; /* Layout / Spatial Grid Token (drshabri-com) */
+  --iti-arrow-width: 1.5px; /* Layout / Spatial Grid Token (drshabri-com) */
+  --iti-arrow-padding: 7px; /* Layout / Spatial Grid Token (drshabri-com) */
 }
 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#eeeeee` — grounded in `.screen-reader-text:focus { background-color: #eeeeee }`
+- **Elevated Surface / Card Substrate**: `#f6bb06` — grounded in `.ti-widget.ti-goog.ti-custom-st... { background: #f6bb06 }`
 - **Interactive Accent / Highlight**: `#375efb` — grounded in `.elementor .e-button-base { background-color: #375efb }`
 - **Secondary / Muted Copy**: `#4a4a4a` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#cccccc` — grounded in `var(--iti-border-color)` in `:root`
@@ -252,34 +252,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 95vw`, `gap: 60px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding
 - **Media Queries**: `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)`
-- **Corner Radii**: `3px`, `50%`, `4px`, `var(--e-a-border-radius)`
+- **Corner Radii**: `3px`, `50%`, `4px`, `10px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Cormorant Garamond`
 - **Body Font Stack**: `Segoe UI`
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 63px`, `line-height: 63px`, `font-weight: 300`); CSS variables `--page-title-display: block`, `--display: flex`
-- **H2 Section Rule**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 300`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: 14px`, `line-height: 1.5em`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 63px`, `line-height: 63px`, `font-weight: 300`); CSS variables `--page-title-display: block`, `--display: flex`; rule `)h1` (`font-size: 2.5rem`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 56px`, `line-height: 56px`, `font-weight: 300`); rule `)h2` (`font-size: 2rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.5`, `font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `drshabri-com` (`Cosmetic Dentist & Facial Aesthetics, Marylebone`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.elementor> — `drshabri-com`)**:
-   - DOM & Selectors: Landmark `<header class="elementor elementor-15">` (`1440x70px`) hosting `Cosmetic Dentist & Facial Aesthetics` navigation (`DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`), DOM attributes (`data-wpmeteor-mouseover="true"`, `data-wpmeteor-mouseout="true"`, `data-wpmeteor-nooptimize="true"`, `data-phast-no-defer`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.elementor> — `drshabri-com`)` (`drshabri-com`) adapts across `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)` with `cubic-bezier(.36,.07,.19,.97)`, `cubic-bezier(0,.25,.07,1)`, `cubic-bezier(.58,.3,.005,1)` transitions and links `DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`.
+   - DOM & Selectors: Landmark `<header class="elementor elementor-15">` (`1440x70px`) hosting `Cosmetic Dentist & Facial Aesthetics` navigation (`DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`), DOM attributes (`data-wpmeteor-mouseover="true"`, `data-wpmeteor-mouseout="true"`, `data-rsssl="1"`, `data-elementor-device-mode="desktop"`), and stylesheet rule `html { line-height:1.15;-webkit-text-size-adjust:100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.elementor> — drshabri-com)** (`drshabri-com`) adapts across `@media (max-width:767px)`, `@media (max-width:991px)`, `@media (max-width:575px)`, `@media (min-width:768px)` with `cubic-bezier(.36,.07,.19,.97)`, `cubic-bezier(0,.25,.07,1)`, `cubic-bezier(.58,.3,.005,1)` transitions and links `DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`.
 2. **Hero Stage & Focal Lead (<main.site-main> — `Dr Shabri creates transformations `)**:
    - DOM & Selectors: Landmark `<main class="site-main post-13">` presenting display lead `Dr Shabri creates transformations that look inevi...` and copy excerpt *"A space dedicated to restoring harmony between your smile, skin a"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Dr Shabri creates transformations that look inevi...`.
 3. **Primary Showcase & Content Grid (<main.post-13> — `Cosmetic dentistry, facial aesthet`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-13">` rendering section `Cosmetic dentistry, facial aesthetics, regenerati...` with copy *"Begin a Conversation"*, asset references (`www.googletagmanager.com`, `embed`, `theme.css`, `l0YWxpYyUyQzUwMCUyQzUwMGl0YWxpYyU...`), and grid rule `before { box-sizing:border-box }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.post-13> — `Cosmetic dentistry, facial aesthet`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 95vw`, `gap: 60px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="site-main post-13">` rendering section `Cosmetic dentistry, facial aesthetics, regenerati...` with copy *"Begin a Conversation"*, asset references (`www.googletagmanager.com`, `embed`, `theme.css`, `l0YWxpYyUyQzUwMCUyQzUwMGl0YWxpYyU...`), and grid rule `pre { font-family:monospace,monospace;font-size:1em;white-space:pre-wrap }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.post-13> — Cosmetic dentistry, facial aesthet)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 95vw`, `gap: 60px`) on desktop and Single-column vertical stack at `390px` viewport width with `.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.page> — `Three Disciplines. One way of look`)**:
-   - DOM & Selectors: Landmark `<main class="site-main post-13">` framing `Three Disciplines. One way of looking.` and `“A transformation so considered, it looks like it...` (*"Dentistry centred on health, proportion and longevity."*) with `#eeeeee` surface cards, `#375efb` accents, and `pre { font-family:monospace,monospace;font-size:1em;white-space:pre-wrap }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.page> — `Three Disciplines. One way of look`)` uses `3px`, `50%`, `4px`, `var(--e-a-border-radius)` radii, `#375efb` highlights, and assets (www.googletagmanager.com, embed, theme.css).
+   - DOM & Selectors: Landmark `<main class="site-main post-13">` framing `Three Disciplines. One way of looking.` and `“A transformation so considered, it looks like it...` (*"Dentistry centred on health, proportion and longevity."*) with `#f6bb06` surface cards, `#375efb` accents, and `small { font-size:80% }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.page> — Three Disciplines. One way of look)** uses `3px`, `50%`, `4px`, `10px` radii, `#375efb` highlights, and assets (www.googletagmanager.com, embed, theme.css).
 5. **Colophon & Global Directory Footer (<footer.elementor> — `https://drshabri.com/`)**:
    - DOM & Selectors: Landmark `<footer class="elementor elementor-314">` anchoring `Cosmetic Dentist & Facial Aesthe` footer links (`DENTISTRY · Dental Consultation · Gum Contouring · Internal Bleaching · Teeth Whitening`), copy *"From preventative and restorative care to comprehensive smil"*, and `#cccccc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.elementor> — `https://drshabri.com/`)` aligns to `95vw` (non-`@media` desktop container stylesheet rule) with `.5rem` lateral canvas padding with `60px` grid gap and attributes (data-wpmeteor-mouseover="true", data-wpmeteor-mouseout="true", data-wpmeteor-nooptimize="true").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.elementor> — https://drshabri.com/)** aligns to `95vw` (non-`@media` desktop container stylesheet rule) with `.5rem` lateral canvas padding with `60px` grid gap and attributes (data-wpmeteor-mouseover="true", data-wpmeteor-mouseout="true", data-rsssl="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"A space dedicated to restoring harmony between your smile, skin and self-confidenc..."*
@@ -291,21 +291,22 @@ Scaffold `drshabri-com` (`Cosmetic Dentist & Facial Aesthetics, Marylebone`) wit
 - **Primary Easing Functions**: `cubic-bezier(.36,.07,.19,.97)`, `cubic-bezier(0,.25,.07,1)`, `cubic-bezier(.58,.3,.005,1)`
 - **Extracted Stylesheet Rules (`drshabri-com`)**:
 - `html { line-height:1.15;-webkit-text-size-adjust:100% }`
-- `before { box-sizing:border-box }`
 - `pre { font-family:monospace,monospace;font-size:1em;white-space:pre-wrap }`
-- `a:hover { color:336 }`
-- `hover { color:inherit;text-decoration:none }`
+- `small { font-size:80% }`
+- `sub { bottom:-.25em }`
+- `img { border-style:none;height:auto;max-width:100% }`
 - **Per-Selector Transition Rules**:
-- **Selector `textarea`**: `transition: all .3s` extracted from `drshabri-com` stylesheet.
-- **Selector `button`**: `transition: all .3s` extracted from `drshabri-com` stylesheet.
 - **Selector `.dialog-close-button`**: `transition: var(--e-a-transition-hover)` extracted from `drshabri-com` stylesheet.
+- **Selector `.swiper-pagination`**: `transition: .3s opacity` extracted from `drshabri-com` stylesheet.
+- **Selector `.elementor-slideshow__header`**: `transition: .3s` extracted from `drshabri-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.36,.07,.19,.97)`)**: Governs interactive state transitions across `<header.elementor>` and `<main.post-13>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6727px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Dr Shabri creates transform... (0%) -> ABOUT (16%) -> PHILOSOPHY (31%) -> ABOUT (47%) -> ABOUT (58%) -> ABOUT (73%) -> ABOUT (88%) -> Marylebone (94%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.3s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/category/insights/` (detail, MPA), `/about/` (about, direct), `/treatments/dental-treatments/dental-consultation/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`drshabri-com`)**: Orchestrate `<main.site-main>` (`Dr Shabri creates transformations...`, `63.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.36,.07,.19,.97)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`drshabri-com`)**: Implement `native` progression up to `6727px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`drshabri-com`)**: Dr Shabri creates transform... (0%) -> ABOUT (16%) -> PHILOSOPHY (31%) -> ABOUT (47%) -> ABOUT (58%) -> ABOUT (73%) -> ABOUT (88%) -> Marylebone (94%).
+- **Hover Micro-Interaction (`drshabri-com` · `primary_cta`)**: Animate `color, backgroundColor` with `0.3s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`drshabri-com`)**: Scaffold internal routes `/category/insights/` (detail, MPA), `/about/` (about, direct), `/treatments/dental-treatments/dental-consultation/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `drshabri-com`.

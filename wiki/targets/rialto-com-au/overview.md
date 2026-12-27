@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: rialto-com-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://rialto.com.au/"
 final_url: "https://rialto.com.au/"
 status: analyzed

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-terrenohotel-com_en"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-terrenohotel-com_en"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `#570007` ink, `#cc3224` accent)"
+archetype: "High-Contrast Obsidian / Atmospheric Design System (`#ecffb3` canvas, `#570007` ink, `#2574a9` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-terrenohotel-com_en
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Terreno Barrio Hotel · Boutique hotel in Palma de Mallorca** (`https://www.terrenohotel.com/en/`). Boutique hotel in Palma de Mallorca with Mediterranean design, local character, rooftop moments and direct booking benefits on the offici...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `#570007` ink, `#cc3224` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#ecffb3` canvas, `#570007` ink, `#2574a9` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#570007` primary typography and `#cc3224` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#570007` primary typography and `#2574a9` accents.
   - **Grounded Typographic Hierarchy**: Pairs `WT Central Avenue` for display copy (`A HOTEL WITH A NEIGHBORHOOD SOUL`) with `Tiempos Text`.
   - **Calibrated Spatial Grid & Motion**: Combines `1026px` container bounds (`gap: 10px`, padding `var(--mirai-ui-tooltip-space)`) with `cubic-bezier(.68,-.55,.27,1.55)` easing and Swiper Touch Carousel Engine.
 
@@ -45,11 +45,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=9725px` / doc `10842px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1026px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `var(--mirai-ui-tooltip-space)` lateral canvas padding with `10px` grid gap.
-- **Border Radius Scale**: `var(--mirai-ui-checkbox-border-radius)`, `var(--mirai-ui-input-text-radius)`, `50%`, `var(--mirai-ui-switch-border-radius)`.
+- **Border Radius Scale**: `4px`, `50%`, `24px`, `40%`.
 
 ### Responsive Breakpoint Architecture
-- **Desktop Layout**: 2-column persistent left sidebar (`280px`, <aside.e-intro>) + `1440px` main content stage at `1440px` (`max-width: 1026px`, `gap: 10px`).
-- **Mobile Layout**: Single-column vertical stack at `390px` viewport width with collapsed `<aside.e-intro>` drawer navigation and `var(--mirai-ui-tooltip-space)` horizontal padding.
+- **Desktop Layout**: 2-column persistent left sidebar (`280px`, <nav.nav-social>) + `1440px` main content stage at `1440px` (`max-width: 1026px`, `gap: 10px`).
+- **Mobile Layout**: Single-column vertical stack at `390px` viewport width with collapsed `<nav.nav-social>` drawer navigation and `var(--mirai-ui-tooltip-space)` horizontal padding.
 - **Extracted CSS Media Queries**: `@media only screen and (max-width:480px)`, `@media only screen and (min-width:481px)`, `@media only screen and (min-width:481px) and (max-width:1179px)`, `@media only screen and (max-height:480px)`.
 
 ---
@@ -61,9 +61,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 |---|---|---|
 | **Primary Canvas Substrate** | `#ecffb3` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#570007` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f6f6f6` | `var(--mirai-ui-content-background)` in `:root` |
-| **Interactive Accent / Highlight** | `#cc3224` | `.cookiescript_vendor_name a:hover { color: #cc3224 }` |
-| **Secondary / Muted Copy** | `#7d7e81` | `#capacalendario .cabeceracal .n... { color: #7d7e81 }` |
+| **Elevated Surface / Card Substrate** | `#ffffff` | live computed `html` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#2574a9` | `var(--mirai-ui-accent)` in `:root` |
+| **Secondary / Muted Copy** | `#6b7280` | `.fancybox__container { color: #6b7280 }` |
 | **Structural Hairline Border** | `#dddddd` | `var(--mirai-ui-content-border)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -109,10 +109,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.68,-.55,.27,1.55)`, `cubic-bezier(.1,.1,.25,.9)`, `cubic-bezier(0.4,0,0.22,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `._3qK-PW_checkbox input`**: `transition: background-color var(--mirai-ui-motion-collapse)var(--mirai-ui...` extracted from `www-terrenohotel-com_en` stylesheet.
-- **Selector `t.I2Uiuq_input:focus:required:inv...`**: `transition: none` extracted from `www-terrenohotel-com_en` stylesheet.
-- **Selector `input.I2Uiuq_input:-webkit-autofill`**: `transition: none` extracted from `www-terrenohotel-com_en` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.68,-.55,.27,1.55)`)**: Governs interactive state transitions across `<header.mdl-header>` and `<article.e-slide>`.
+- **Selector `.HenTcW_switch .HenTcW_toggle`**: `transition: var(--mirai-ui-motion-collapse)var(--mirai-ui-motion-easing)` extracted from `www-terrenohotel-com_en` stylesheet.
+- **Selector `._2sja2q_eyes`**: `transition: transform 40ms` extracted from `www-terrenohotel-com_en` stylesheet.
+- **Selector `.sSDsNG_value`**: `transition: all var(--mirai-ui-motion-expand)var(--mirai-ui-motion-easing)` extracted from `www-terrenohotel-com_en` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.68,-.55,.27,1.55)`)**: Governs interactive state transitions across `<header.mdl-header>` and `<article.swiper-slide>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `10842px`, deepest scrollY reached `9725px` across `8` desktop keyframes).
@@ -131,15 +131,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 │ DESKTOP VIEWPORT (1440px) — Sidebar (280px) + Main (1440px)            │
 │ ====================================================================== │
 │ +--[ SIDEBAR (280px) ]--+--[ MAIN CONTENT STAGE (1440px) ]-----------+ │
-│ | <aside.e-intro>       | [ <header.mdl-heade | Overview · Index · ] | │
+│ | <nav.nav-social>      | [ <header.mdl-heade | Overview · Index · ] | │
 │ | - Overview            | ------------------------------------------ | │
-│ | - Index               | HERO STAGE: <section.m-experiencias>       | │
+│ | - Index               | HERO STAGE: <article.e-slide>              | │
 │ | - Archive             | H1: A HOTEL WITH A NEIGHBORHOOD SOUL       | │
-│ | - About               | Bg:#ecffb3 Ink:#570007 Acc:#cc3224         | │
+│ | - About               | Bg:#ecffb3 Ink:#570007 Acc:#2574a9         | │
 │ | x=32 h=752px rail     | ------------------------------------------ | │
-│ |                       | SHOWCASE: <article.e-slide> max:1026px     | │
+│ |                       | SHOWCASE: <article.swiper-slid max:1026px  | │
 │ |                       | [a hotel with a nei] [TERRENO IS PART OF]  | │
-│ |                       | DETAIL: <article.swiper-slide>             | │
+│ |                       | DETAIL: <article.item>                     | │
 │ +-----------------------+--------------------------------------------+ │
 │ [ FOOTER (<footer.module-foote) | https://www.terrenohotel.com/en/     │
 └────────────────────────────────────────────────────────────────────────┘
@@ -150,30 +150,30 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Collapsed Sidebar + 1-Col Stack       │
 │ ====================================================================== │
-│ [ DRAWER (<aside.e-intro>       ) | <header.mdl-header>                │
+│ [ DRAWER (<nav.nav-social>      ) | <header.mdl-header>                │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.m-experiencias>) — 390px Full-Width           | │
+│ | HERO STAGE (<article.e-slide>) — 390px Full-Width                  | │
 │ | H1: A HOTEL WITH A NEIGHBORHOOD SOUL                               | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<article.e-slide>) — 1-Col (gap: 10px)             | │
+│ | SHOWCASE STACK (<article.swiper-slide>) — 1-Col (gap: 10px)        | │
 │ | [ Card 1: a hotel with a neighborhood soul                       ] | │
 │ | [ Card 2: TERRENO IS PART OF THE NEIGHBOURHOOD. THE NEIGHBO...   ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<article.swiper-slide>) — 1-Col (THE PLACE TO STAY)  | │
+│ | DETAIL STACK (<article.item>) — 1-Col (THE PLACE TO STAY)          | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.module-footer>) | Stacked 390px Colophon             │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Persistent Left Sidebar Navigation (<aside.e-intro> — `280×752px` at `x=32`)**:
-   - Fixed/sticky left rail `<aside class="e-intro">` (`280px` wide) paired with top bar `<header class="mdl-header color-scheme-burgundy">` hosting `Terreno Barrio Hotel · Boutiqu` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-ueto="ueto_d4a75505ed"`, `data-mirai-id="100380929"`, `data-type="hotel"`, `data-title="Header"`), and rule `._3qK-PW_checkbox { position:relative }`.
-2. **Hero Stage & Focal Lead (<section.m-experiencias> — `A HOTEL WITH A NEIGHBORHOOD SOUL`)**:
-   - Landmark `<section class="m-experiencias color-scheme-burgundy">` inside `1440px` main stage presenting display lead `A HOTEL WITH A NEIGHBORHOOD SOUL` and copy excerpt *"Some neighbourhoods have something you can’t quite put your finge"* over `#ecffb3` canvas and `#570007` ink.
-3. **Primary Showcase & Content Grid (<article.e-slide> — `a hotel with a neighborhood soul`)**:
-   - Landmark `<article class="e-slide swiper-slide">` rendering section `a hotel with a neighborhood soul` with copy *"LIVE BARRIO AGENDA SPA"*, asset references (`favicon-ios-7f1277496f8279e6f805a...`, `favicon-ios-3a0235b9e158e0432cb3d...`, `clientParamBuilder.bundle.js`, `0.8.77`), and grid rule `._3qK-PW_checkbox input:disabled { border-color:var(--mirai-ui-checkbox-background-disabled) }`.
-4. **Interactive Detail & Feature Matrix (<article.swiper-slide> — `TERRENO IS PART OF THE NEIGHBOURHO`)**:
-   - Landmark `<article class="e-slide swiper-slide">` framing `TERRENO IS PART OF THE NEIGHBOURHOOD. THE NEIGHBO...` and `THE PLACE TO STAY` (*"DRINK EL TERRADO Club"*) with `#f6f6f6` surface cards, `#cc3224` accents, and `checkbox input:disabled._3qK-PW_c... { background-color:var(--mirai-ui-checkbox-background-disabled) }`.
+1. **Persistent Left Sidebar Navigation (<nav.nav-social> — `280×752px` at `x=32`)**:
+   - Fixed/sticky left rail `<nav class="nav-social">` (`280px` wide) paired with top bar `<header class="mdl-header color-scheme-burgundy">` hosting `Terreno Barrio Hotel · Boutiqu` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-mirai-id="100380929"`, `data-type="hotel"`, `data-title="Header"`, `data-mirai-component="session"`), and rule `._3qK-PW_checkbox { position:relative }`.
+2. **Hero Stage & Focal Lead (<article.e-slide> — `A HOTEL WITH A NEIGHBORHOOD SOUL`)**:
+   - Landmark `<article class="e-slide swiper-slide">` inside `1440px` main stage presenting display lead `A HOTEL WITH A NEIGHBORHOOD SOUL` and copy excerpt *"Some neighbourhoods have something you can’t quite put your finge"* over `#ecffb3` canvas and `#570007` ink.
+3. **Primary Showcase & Content Grid (<article.swiper-slide> — `a hotel with a neighborhood soul`)**:
+   - Landmark `<article class="e-slide swiper-slide">` rendering section `a hotel with a neighborhood soul` with copy *"LIVE BARRIO AGENDA SPA"*, asset references (`core-variables.css`, `index.css`, `es.svg`, `ca.svg`), and grid rule `._3qK-PW_checkbox input:disabled { border-color:var(--mirai-ui-checkbox-background-disabled) }`.
+4. **Interactive Detail & Feature Matrix (<article.item> — `TERRENO IS PART OF THE NEIGHBOURHO`)**:
+   - Landmark `<article class="e-slide swiper-slide">` framing `TERRENO IS PART OF THE NEIGHBOURHOOD. THE NEIGHBO...` and `THE PLACE TO STAY` (*"DRINK EL TERRADO Club"*) with `#ffffff` surface cards, `#2574a9` accents, and `._3qK-PW_checkbox input._3qK-PW_i... { margin-right:0;top:0 }`.
 5. **Colophon & Global Directory Footer (<footer.module-footer> — `https://www.terrenohotel.com/en/`)**:
    - Landmark `<footer class="module-footer">` anchoring `Terreno Barrio Hotel · Boutique ` footer links (`Overview · Index · Archive · About · Contact`), copy *"24 HOURS IN TERRENO"*, and `#dddddd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -201,11 +201,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-terrenohotel-com_en` (**Terreno Barrio Hotel · Boutique hotel in Palma de Mallorca** — `https://www.terrenohotel.com/en/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ecffb3` canvas, `#570007` ink, `#cc3224` accent).
+- **Archetype**: High-Contrast Obsidian / Atmospheric Design System (`#ecffb3` canvas, `#570007` ink, `#2574a9` accent).
 - **Identity & Domain Context**: Boutique hotel in Palma de Mallorca with Mediterranean design, local character, rooftop moments and direct booking benefits on the offici...
-- **Primary Substrate**: `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#570007`, **Accent / Highlight**: `#cc3224`.
+- **Primary Substrate**: `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#570007`, **Accent / Highlight**: `#2574a9`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#570007` primary typography and `#cc3224` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ecffb3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#570007` primary typography and `#2574a9` accents.
   - **Grounded Typographic Hierarchy**: Pairs `WT Central Avenue` for display copy (`A HOTEL WITH A NEIGHBORHOOD SOUL`) with `Tiempos Text`.
   - **Calibrated Spatial Grid & Motion**: Combines `1026px` container bounds (`gap: 10px`, padding `var(--mirai-ui-tooltip-space)`) with `cubic-bezier(.68,-.55,.27,1.55)` easing and Swiper Touch Carousel Engine.
 
@@ -236,9 +236,9 @@ Declare and consume these exact custom properties extracted from `www-terrenohot
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ecffb3` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#570007` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f6f6f6` — grounded in `var(--mirai-ui-content-background)` in `:root`
-- **Interactive Accent / Highlight**: `#cc3224` — grounded in `.cookiescript_vendor_name a:hover { color: #cc3224 }`
-- **Secondary / Muted Copy**: `#7d7e81` — grounded in `#capacalendario .cabeceracal .n... { color: #7d7e81 }`
+- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `html` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#2574a9` — grounded in `var(--mirai-ui-accent)` in `:root`
+- **Secondary / Muted Copy**: `#6b7280` — grounded in `.fancybox__container { color: #6b7280 }`
 - **Structural Hairline Border**: `#dddddd` — grounded in `var(--mirai-ui-content-border)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -246,10 +246,10 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Mobile Viewport Reference**: `390×2616px` (multi-frame vertical journey filmstrip (2616px), `390px` standard mobile width).
 - **Container Max-Width**: `1026px` (measured widest bounded `<section>` landmark width on `1440px` desktop)
 - **Padding & Gutters**: `var(--mirai-ui-tooltip-space)` lateral canvas padding with `10px` grid gap
-- **Desktop Grid**: 2-column persistent left sidebar (`280px`, <aside.e-intro>) + `1440px` main content stage at `1440px` (`max-width: 1026px`, `gap: 10px`)
-- **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with collapsed `<aside.e-intro>` drawer navigation and `var(--mirai-ui-tooltip-space)` horizontal padding
+- **Desktop Grid**: 2-column persistent left sidebar (`280px`, <nav.nav-social>) + `1440px` main content stage at `1440px` (`max-width: 1026px`, `gap: 10px`)
+- **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with collapsed `<nav.nav-social>` drawer navigation and `var(--mirai-ui-tooltip-space)` horizontal padding
 - **Media Queries**: `@media only screen and (max-width:480px)`, `@media only screen and (min-width:481px)`, `@media only screen and (min-width:481px) and (max-width:1179px)`, `@media only screen and (max-height:480px)`
-- **Corner Radii**: `var(--mirai-ui-checkbox-border-radius)`, `var(--mirai-ui-input-text-radius)`, `50%`, `var(--mirai-ui-switch-border-radius)`
+- **Corner Radii**: `4px`, `50%`, `24px`, `40%`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `WT Central Avenue`
@@ -262,21 +262,21 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-terrenohotel-com_en` (`Terreno Barrio Hotel · Boutique hotel in Palma de Mallorca`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Persistent Left Sidebar Navigation (<aside.e-intro> — `280×752px` at `x=32`)**:
-   - DOM & Selectors: Fixed/sticky left rail `<aside class="e-intro">` (`280px` wide) paired with top bar `<header class="mdl-header color-scheme-burgundy">` hosting `Terreno Barrio Hotel · Boutiqu` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-ueto="ueto_d4a75505ed"`, `data-mirai-id="100380929"`, `data-type="hotel"`, `data-title="Header"`), and rule `._3qK-PW_checkbox { position:relative }`.
-   - Responsive Contract: Header `Persistent Left Sidebar Navigation (<aside.e-intro> — `280×752px` at `x=32`)` (`www-terrenohotel-com_en`) adapts across `@media only screen and (max-width:480px)`, `@media only screen and (min-width:481px)`, `@media only screen and (min-width:481px) and (max-width:1179px)`, `@media only screen and (max-height:480px)` with `cubic-bezier(.68,-.55,.27,1.55)`, `cubic-bezier(.1,.1,.25,.9)`, `cubic-bezier(0.4,0,0.22,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<section.m-experiencias> — `A HOTEL WITH A NEIGHBORHOOD SOUL`)**:
-   - DOM & Selectors: Landmark `<section class="m-experiencias color-scheme-burgundy">` inside `1440px` main stage presenting display lead `A HOTEL WITH A NEIGHBORHOOD SOUL` and copy excerpt *"Some neighbourhoods have something you can’t quite put your finge"* over `#ecffb3` canvas and `#570007` ink.
+1. **Persistent Left Sidebar Navigation (<nav.nav-social> — `280×752px` at `x=32`)**:
+   - DOM & Selectors: Fixed/sticky left rail `<nav class="nav-social">` (`280px` wide) paired with top bar `<header class="mdl-header color-scheme-burgundy">` hosting `Terreno Barrio Hotel · Boutiqu` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-mirai-id="100380929"`, `data-type="hotel"`, `data-title="Header"`, `data-mirai-component="session"`), and rule `._3qK-PW_checkbox { position:relative }`.
+   - Responsive Contract: Header **Persistent Left Sidebar Navigation (<nav.nav-social> — 280×752px at x=32)** (`www-terrenohotel-com_en`) adapts across `@media only screen and (max-width:480px)`, `@media only screen and (min-width:481px)`, `@media only screen and (min-width:481px) and (max-width:1179px)`, `@media only screen and (max-height:480px)` with `cubic-bezier(.68,-.55,.27,1.55)`, `cubic-bezier(.1,.1,.25,.9)`, `cubic-bezier(0.4,0,0.22,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+2. **Hero Stage & Focal Lead (<article.e-slide> — `A HOTEL WITH A NEIGHBORHOOD SOUL`)**:
+   - DOM & Selectors: Landmark `<article class="e-slide swiper-slide">` inside `1440px` main stage presenting display lead `A HOTEL WITH A NEIGHBORHOOD SOUL` and copy excerpt *"Some neighbourhoods have something you can’t quite put your finge"* over `#ecffb3` canvas and `#570007` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ecffb3` background with `#570007` headline `A HOTEL WITH A NEIGHBORHOOD SOUL`.
-3. **Primary Showcase & Content Grid (<article.e-slide> — `a hotel with a neighborhood soul`)**:
-   - DOM & Selectors: Landmark `<article class="e-slide swiper-slide">` rendering section `a hotel with a neighborhood soul` with copy *"LIVE BARRIO AGENDA SPA"*, asset references (`favicon-ios-7f1277496f8279e6f805a...`, `favicon-ios-3a0235b9e158e0432cb3d...`, `clientParamBuilder.bundle.js`, `0.8.77`), and grid rule `._3qK-PW_checkbox input:disabled { border-color:var(--mirai-ui-checkbox-background-disabled) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.e-slide> — `a hotel with a neighborhood soul`)` applies 2-column persistent left sidebar (`280px`, <aside.e-intro>) + `1440px` main content stage at `1440px` (`max-width: 1026px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<aside.e-intro>` drawer navigation and `var(--mirai-ui-tooltip-space)` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<article.swiper-slide> — `TERRENO IS PART OF THE NEIGHBOURHO`)**:
-   - DOM & Selectors: Landmark `<article class="e-slide swiper-slide">` framing `TERRENO IS PART OF THE NEIGHBOURHOOD. THE NEIGHBO...` and `THE PLACE TO STAY` (*"DRINK EL TERRADO Club"*) with `#f6f6f6` surface cards, `#cc3224` accents, and `checkbox input:disabled._3qK-PW_c... { background-color:var(--mirai-ui-checkbox-background-disabled) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.swiper-slide> — `TERRENO IS PART OF THE NEIGHBOURHO`)` uses `var(--mirai-ui-checkbox-border-radius)`, `var(--mirai-ui-input-text-radius)`, `50%`, `var(--mirai-ui-switch-border-radius)` radii, `#cc3224` highlights, and assets (favicon-ios-7f1277496f8279e6f805a..., favicon-ios-3a0235b9e158e0432cb3d..., clientParamBuilder.bundle.js).
+3. **Primary Showcase & Content Grid (<article.swiper-slide> — `a hotel with a neighborhood soul`)**:
+   - DOM & Selectors: Landmark `<article class="e-slide swiper-slide">` rendering section `a hotel with a neighborhood soul` with copy *"LIVE BARRIO AGENDA SPA"*, asset references (`core-variables.css`, `index.css`, `es.svg`, `ca.svg`), and grid rule `._3qK-PW_checkbox input:disabled { border-color:var(--mirai-ui-checkbox-background-disabled) }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.swiper-slide> — a hotel with a neighborhood soul)** applies 2-column persistent left sidebar (`280px`, <nav.nav-social>) + `1440px` main content stage at `1440px` (`max-width: 1026px`, `gap: 10px`) on desktop and Single-column vertical stack at `390px` viewport width with collapsed `<nav.nav-social>` drawer navigation and `var(--mirai-ui-tooltip-space)` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.item> — `TERRENO IS PART OF THE NEIGHBOURHO`)**:
+   - DOM & Selectors: Landmark `<article class="e-slide swiper-slide">` framing `TERRENO IS PART OF THE NEIGHBOURHOOD. THE NEIGHBO...` and `THE PLACE TO STAY` (*"DRINK EL TERRADO Club"*) with `#ffffff` surface cards, `#2574a9` accents, and `._3qK-PW_checkbox input._3qK-PW_i... { margin-right:0;top:0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.item> — TERRENO IS PART OF THE NEIGHBOURHO)** uses `4px`, `50%`, `24px`, `40%` radii, `#2574a9` highlights, and assets (core-variables.css, index.css, es.svg).
 5. **Colophon & Global Directory Footer (<footer.module-footer> — `https://www.terrenohotel.com/en/`)**:
    - DOM & Selectors: Landmark `<footer class="module-footer">` anchoring `Terreno Barrio Hotel · Boutique ` footer links (`Overview · Index · Archive · About · Contact`), copy *"24 HOURS IN TERRENO"*, and `#dddddd` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.module-footer> — `https://www.terrenohotel.com/en/`)` aligns to `1026px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `var(--mirai-ui-tooltip-space)` lateral canvas padding with `10px` grid gap and attributes (data-ueto="ueto_d4a75505ed", data-mirai-id="100380929", data-type="hotel").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.module-footer> — https://www.terrenohotel.com/en/)** aligns to `1026px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `var(--mirai-ui-tooltip-space)` lateral canvas padding with `10px` grid gap and attributes (data-mirai-id="100380929", data-type="hotel", data-title="Header").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Some neighbourhoods have something you can’t quite put your finger on. You just fe..."*
@@ -289,20 +289,22 @@ Scaffold `www-terrenohotel-com_en` (`Terreno Barrio Hotel · Boutique hotel in P
 - **Extracted Stylesheet Rules (`www-terrenohotel-com_en`)**:
 - `._3qK-PW_checkbox { position:relative }`
 - `._3qK-PW_checkbox input:disabled { border-color:var(--mirai-ui-checkbox-background-disabled) }`
-- `checkbox input:disabled._3qK-PW_c... { background-color:var(--mirai-ui-checkbox-background-disabled) }`
-- `._3qK-PW_checked { background-color:var(--mirai-ui-checkbox-background-checked);border-colo... }`
-- `._3qK-PW_error { border-color:var(--mirai-ui-error);box-shadow:var(--mirai-ui-input-shado... }`
+- `._3qK-PW_checkbox input._3qK-PW_i... { margin-right:0;top:0 }`
+- `._3qK-PW_checkbox input { height:var(--mirai-ui-checkbox-size-mobile);width:var(--mirai-ui-checkbo... }`
+- `.l5vG4W_action { font-size:var(--mirai-ui-font-size-action);line-height:var(--mirai-ui-li... }`
 - **Per-Selector Transition Rules**:
-- **Selector `._3qK-PW_checkbox input`**: `transition: background-color var(--mirai-ui-motion-collapse)var(--mirai-ui...` extracted from `www-terrenohotel-com_en` stylesheet.
-- **Selector `t.I2Uiuq_input:focus:required:inv...`**: `transition: none` extracted from `www-terrenohotel-com_en` stylesheet.
-- **Selector `input.I2Uiuq_input:-webkit-autofill`**: `transition: none` extracted from `www-terrenohotel-com_en` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.68,-.55,.27,1.55)`)**: Governs interactive state transitions across `<header.mdl-header>` and `<article.e-slide>`.
+- **Selector `.HenTcW_switch .HenTcW_toggle`**: `transition: var(--mirai-ui-motion-collapse)var(--mirai-ui-motion-easing)` extracted from `www-terrenohotel-com_en` stylesheet.
+- **Selector `._2sja2q_eyes`**: `transition: transform 40ms` extracted from `www-terrenohotel-com_en` stylesheet.
+- **Selector `.sSDsNG_value`**: `transition: all var(--mirai-ui-motion-expand)var(--mirai-ui-motion-easing)` extracted from `www-terrenohotel-com_en` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.68,-.55,.27,1.55)`)**: Governs interactive state transitions across `<header.mdl-header>` and `<article.swiper-slide>`.
 - **Runtime Interaction Engine**: Integrates Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `10842px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: A HOTEL WITH A NEIGHBORHOOD... (0%) -> TERRENO IS PART OF THE NEIG... (9%) -> Section @ 26% (26%) -> A DAY IN OUR NEIGHBOURHOOD (44%) -> FOOD, UNFILTERED (61%) -> WHATEVER YOUR BODY FEELS LIKE (77%) -> A HOTEL IN A NEIGHBOURHOOD.... (94%) -> Footer / Bottom (98%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`header [role="button"]`) with Escape-to-close keyboard handling.
-- **Multi-Page Routes**: Scaffold internal routes `/en/neighbourhood/` (detail, direct), `/en/history/` (detail, direct), `/en/destape-restaurante-palma/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-terrenohotel-com_en`)**: Orchestrate `<article.e-slide>` (`A HOTEL WITH A NEIGHBORHOOD SOUL`, `68.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.68,-.55,.27,1.55)` and spring `{ stiffness: 310, damping: 34, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-terrenohotel-com_en`)**: Implement `native` progression up to `10842px` across `8` chapters via Framer Motion (`motion/react`) + CSS compositor transitions (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-terrenohotel-com_en`)**: A HOTEL WITH A NEIGHBORHOOD... (0%) -> TERRENO IS PART OF THE NEIG... (9%) -> Section @ 26% (26%) -> A DAY IN OUR NEIGHBOURHOOD (44%) -> FOOD, UNFILTERED (61%) -> WHATEVER YOUR BODY FEELS LIKE (77%) -> A HOTEL IN A NEIGHBOURHOOD.... (94%) -> Footer / Bottom (98%).
+- **Navigation Drawer / Menu State (`www-terrenohotel-com_en`)**: Replicate interactive menu toggle (`header [role="button"]`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover & State Micro-Physics (`www-terrenohotel-com_en`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.e-slide>` and `<article.swiper-slide>` with `cubic-bezier(.68,-.55,.27,1.55)` and `layoutId` active indicators.
+- **Multi-Page Routes (`www-terrenohotel-com_en`)**: Scaffold internal routes `/en/neighbourhood/` (detail, direct), `/en/history/` (detail, direct), `/en/destape-restaurante-palma/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-terrenohotel-com_en`.

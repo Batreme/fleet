@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-banham-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-banham-co-uk"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1069f9` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-banham-co-uk
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Banham · Experts in Security Services Since 1926** (`https://www.banham.co.uk/`). Welcome to Banham, market-leaders in the security industry since 1926, and the perfect people to help secure your property
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1069f9` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `IvarHeadline` for display copy (`Protect What You Cherish`) with `IvarText`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .375rem`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1069f9` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `IvarHeadline` for display copy (`Protect What You Cherish`) with `IvarText` and `SFMono-Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .375rem`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ---
 
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#eeeeee` | live computed `p` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ff0000` | `.dfd-btn-error { background-color: red }` (`#ff0000`) |
+| **Interactive Accent / Highlight** | `#1069f9` | `var(--df-accent-primary)` in `:root` |
 | **Secondary / Muted Copy** | `#737678` | `var(--df-accent-secondary)` in `:root` |
 | **Structural Hairline Border** | `#cbcccd` | `var(--df-neutral-outline)` in `:root` |
 | **Variable Token (`--btn-stroke`)** | `#0000` | `var(--btn-stroke)` in `:root` |
@@ -98,13 +98,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Font Family Stacks
 - **Display Typography**: `IvarHeadline`.
 - **Primary Body Stack**: `IvarText`.
-- **Technical / Metadata Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`).
+- **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 52.8px`, `font-weight: 400`, `letter-spacing: 1.2px`); CSS variables `--dfd-btn-display: inline-flex`, `--dfd-btn-group-display: flex`; rule `,h1` (`font-size: 2.25rem`, `line-height: 2.5rem`, `letter-spacing: .36px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 30px`, `font-weight: 400`, `letter-spacing: 0.24px`); rule `,h2` (`font-size: 28px`, `line-height: 1.25`, `letter-spacing: .28px`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: .875rem`, `line-height: 1.25rem`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `.label` (`font-size: 1rem`, `line-height: 1.5rem`, `font-weight: 600`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 52.8px`, `font-weight: 400`, `letter-spacing: 1.2px`); CSS variables `--dfd-btn-display: inline-flex`, `--dfd-btn-group-display: flex`; rule `h1` (`font-size: 2.25rem`, `line-height: 2.5rem`, `letter-spacing: .36px`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 24px`, `line-height: 30px`, `font-weight: 400`, `letter-spacing: 0.24px`); rule `h2` (`font-size: 28px`, `line-height: 1.25`, `letter-spacing: .28px`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -114,11 +114,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.8,0,1,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.catalog-product-view .product-ta...`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-banham-co-uk` stylesheet.
-- **Selector `.catalog-product-view .what-new a`**: `transition: .3s` extracted from `www-banham-co-uk` stylesheet.
-- **Selector `builder-banner-wrapper .pagebuild...`**: `transition: .5s` extracted from `www-banham-co-uk` stylesheet.
+- **Selector `.amblog-categories .block-content`**: `transition: all .3s ease-in-out linear .1s` extracted from `www-banham-co-uk` stylesheet.
+- **Selector `.js .m-statistics__side`**: `transition: all .5s ease,opacity .5s ease-in` extracted from `www-banham-co-uk` stylesheet.
+- **Selector `.js .m-statistics__stat`**: `transition: visibility .5s ease,opacity .5s ease-in` extracted from `www-banham-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.page-header>` and `<section.storyblok-home>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.message>` and `<section.storyblok-home>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `8349px`, deepest scrollY reached `7449px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -139,7 +139,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.message> (w=1425px)                           | │
 │ | H1: Protect What You Cherish                                       | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #ff0000                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #1069f9                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.storyblok-home>) max-w: 1440px             | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -174,13 +174,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.page-header> — `www-banham-co-uk`)**:
-   - Landmark `<header class="page-header">` (`1425x0px`) hosting `Banham · Experts in Security Service` navigation (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), DOM attributes (`data-mm-order="40"`, `data-mm-order="50"`, `data-ueto="ueto_0d180c2ea0"`, `data-hj-csq-tag`), and stylesheet rule `.warning-icon { width:20%;max-width:30px;font-size:21px;display:inline-block;vertical-al... }`.
+   - Landmark `<header class="page-header">` (`1425x0px`) hosting `Banham · Experts in Security Service` navigation (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), DOM attributes (`data-uid="inWyyE1778"`, `data-validate="("validate-one-requir..."`, `data-uid="inWyyE1778"`, `data-validate="("validate-one-requir..."`), and stylesheet rule `.warning-icon { width:20%;max-width:30px;font-size:21px;display:inline-block;vertical-al... }`.
 2. **Hero Stage & Focal Lead (<section.message> — `Protect What You Cherish`)**:
    - Landmark `<section class="message global">` presenting display lead `Protect What You Cherish` and copy excerpt *"Prefer to call? Reach us on 020 7819 3730"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.storyblok-home> — `Handcrafted in Britain Since 1926`)**:
-   - Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Banham_Logo_FA-04.png`), and grid rule `.trustbox-message-text { width:80%;display:inline-block;vertical-align:middle }`.
+   - Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Stronger_Together_-_Desktop_Compr...`), and grid rule `.chosen-container a { cursor:pointer }`.
 4. **Interactive Detail & Feature Matrix (<section.fixed> — `Cherished Burgundy`)**:
-   - Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#ff0000` accents, and `container.chosen-with-drop .chose... { clip:auto;-webkit-clip-path:none;clip-path:none }`.
+   - Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#1069f9` accents, and `.chosen-container-single .chosen-... { color:999 }`.
 5. **Colophon & Global Directory Footer (<footer.footer-container> — `https://www.banham.co.uk/`)**:
    - Landmark `<footer class="footer-container">` anchoring `Banham · Experts in Security Ser` footer links (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), copy *"Introducing Cherished Burgundy, a colour created to celebrat"*, and `#cbcccd` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -208,13 +208,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-banham-co-uk` (**Banham · Experts in Security Services Since 1926** — `https://www.banham.co.uk/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ff0000` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#1069f9` accent).
 - **Identity & Domain Context**: Welcome to Banham, market-leaders in the security industry since 1926, and the perfect people to help secure your property
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1069f9`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#ff0000` accents.
-  - **Grounded Typographic Hierarchy**: Pairs `IvarHeadline` for display copy (`Protect What You Cherish`) with `IvarText`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .375rem`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing and Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1069f9` accents.
+  - **Grounded Typographic Hierarchy**: Pairs `IvarHeadline` for display copy (`Protect What You Cherish`) with `IvarText` and `SFMono-Regular`.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: .375rem`, padding `15px`) with `cubic-bezier(.4,0,.2,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-banham-co-uk` in your global stylesheet:
@@ -244,7 +244,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#eeeeee` — grounded in live computed `p` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.dfd-btn-error { background-color: red }` (`#ff0000`)
+- **Interactive Accent / Highlight**: `#1069f9` — grounded in `var(--df-accent-primary)` in `:root`
 - **Secondary / Muted Copy**: `#737678` — grounded in `var(--df-accent-secondary)` in `:root`
 - **Structural Hairline Border**: `#cbcccd` — grounded in `var(--df-neutral-outline)` in `:root`
 - **Variable Token (`--btn-stroke`)**: `#0000` — grounded in `var(--btn-stroke)` in `:root`
@@ -266,29 +266,29 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `IvarHeadline`
 - **Body Font Stack**: `IvarText`
-- **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
-- **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 52.8px`, `font-weight: 400`, `letter-spacing: 1.2px`); CSS variables `--dfd-btn-display: inline-flex`, `--dfd-btn-group-display: flex`; rule `,h1` (`font-size: 2.25rem`, `line-height: 2.5rem`, `letter-spacing: .36px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: 30px`, `font-weight: 400`, `letter-spacing: 0.24px`); rule `,h2` (`font-size: 28px`, `line-height: 1.25`, `letter-spacing: .28px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `p` (`font-size: .875rem`, `line-height: 1.25rem`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `.label` (`font-size: 1rem`, `line-height: 1.5rem`, `font-weight: 600`)
+- **Monospace / Technical Font Stack**: `SFMono-Regular`
+- **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 52.8px`, `font-weight: 400`, `letter-spacing: 1.2px`); CSS variables `--dfd-btn-display: inline-flex`, `--dfd-btn-group-display: flex`; rule `h1` (`font-size: 2.25rem`, `line-height: 2.5rem`, `letter-spacing: .36px`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 24px`, `line-height: 30px`, `font-weight: 400`, `letter-spacing: 0.24px`); rule `h2` (`font-size: 28px`, `line-height: 1.25`, `letter-spacing: .28px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-banham-co-uk` (`Banham · Experts in Security Services Since 1926`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.page-header> — `www-banham-co-uk`)**:
-   - DOM & Selectors: Landmark `<header class="page-header">` (`1425x0px`) hosting `Banham · Experts in Security Service` navigation (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), DOM attributes (`data-mm-order="40"`, `data-mm-order="50"`, `data-ueto="ueto_0d180c2ea0"`, `data-hj-csq-tag`), and stylesheet rule `.warning-icon { width:20%;max-width:30px;font-size:21px;display:inline-block;vertical-al... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.page-header> — `www-banham-co-uk`)` (`www-banham-co-uk`) adapts across `@media only screen and (-webkit-min-device-pixel-ratio:1.5),only...`, `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.8,0,1,1)` transitions and links `Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`.
+   - DOM & Selectors: Landmark `<header class="page-header">` (`1425x0px`) hosting `Banham · Experts in Security Service` navigation (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), DOM attributes (`data-uid="inWyyE1778"`, `data-validate="("validate-one-requir..."`, `data-uid="inWyyE1778"`, `data-validate="("validate-one-requir..."`), and stylesheet rule `.warning-icon { width:20%;max-width:30px;font-size:21px;display:inline-block;vertical-al... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.page-header> — www-banham-co-uk)** (`www-banham-co-uk`) adapts across `@media only screen and (-webkit-min-device-pixel-ratio:1.5),only...`, `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.8,0,1,1)` transitions and links `Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`.
 2. **Hero Stage & Focal Lead (<section.message> — `Protect What You Cherish`)**:
    - DOM & Selectors: Landmark `<section class="message global">` presenting display lead `Protect What You Cherish` and copy excerpt *"Prefer to call? Reach us on 020 7819 3730"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Protect What You Cherish`.
 3. **Primary Showcase & Content Grid (<section.storyblok-home> — `Handcrafted in Britain Since 1926`)**:
-   - DOM & Selectors: Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Banham_Logo_FA-04.png`), and grid rule `.trustbox-message-text { width:80%;display:inline-block;vertical-align:middle }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.storyblok-home> — `Handcrafted in Britain Since 1926`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .375rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="storyblok-home">` rendering section `Handcrafted in Britain Since 1926` with copy *"To celebrate 100 years of Banham, we went behind closed doors to "*, asset references (`styles.min.css`, `chosen.min.css`, `trustpilot.min.css`, `Stronger_Together_-_Desktop_Compr...`), and grid rule `.chosen-container a { cursor:pointer }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.storyblok-home> — Handcrafted in Britain Since 1926)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: .375rem`) on desktop and Single-column vertical stack at `390px` viewport width with `15px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.fixed> — `Cherished Burgundy`)**:
-   - DOM & Selectors: Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#ff0000` accents, and `container.chosen-with-drop .chose... { clip:auto;-webkit-clip-path:none;clip-path:none }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.fixed> — `Cherished Burgundy`)` uses `4px`, `5px`, `3px`, `100%` radii, `#ff0000` highlights, and assets (styles.min.css, chosen.min.css, trustpilot.min.css).
+   - DOM & Selectors: Landmark `<section class="fixed w-full">` framing `Cherished Burgundy` and `Bespoke Doors` (*"Marrying innovation with time honoured techniques, every detail o"*) with `#eeeeee` surface cards, `#1069f9` accents, and `.chosen-container-single .chosen-... { color:999 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.fixed> — Cherished Burgundy)** uses `4px`, `5px`, `3px`, `100%` radii, `#1069f9` highlights, and assets (styles.min.css, chosen.min.css, trustpilot.min.css).
 5. **Colophon & Global Directory Footer (<footer.footer-container> — `https://www.banham.co.uk/`)**:
    - DOM & Selectors: Landmark `<footer class="footer-container">` anchoring `Banham · Experts in Security Ser` footer links (`Book a Survey · Locks · All Locks · Door Locks · Emergency Locksmiths`), copy *"Introducing Cherished Burgundy, a colour created to celebrat"*, and `#cbcccd` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer-container> — `https://www.banham.co.uk/`)` aligns to `1440px` (non-`@media` desktop container stylesheet rule) with `15px` lateral canvas padding with `.375rem` grid gap and attributes (data-mm-order="40", data-mm-order="50", data-ueto="ueto_0d180c2ea0").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer-container> — https://www.banham.co.uk/)** aligns to `1440px` (non-`@media` desktop container stylesheet rule) with `15px` lateral canvas padding with `.375rem` grid gap and attributes (data-uid="inWyyE1778", data-validate="("validate-one-requir...", data-uid="inWyyE1778").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Prefer to call? Reach us on 020 7819 3730"*
@@ -300,22 +300,23 @@ Scaffold `www-banham-co-uk` (`Banham · Experts in Security Services Since 1926`
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.8,0,1,1)`
 - **Extracted Stylesheet Rules (`www-banham-co-uk`)**:
 - `.warning-icon { width:20%;max-width:30px;font-size:21px;display:inline-block;vertical-al... }`
-- `.trustbox-message-text { width:80%;display:inline-block;vertical-align:middle }`
-- `container.chosen-with-drop .chose... { clip:auto;-webkit-clip-path:none;clip-path:none }`
 - `.chosen-container a { cursor:pointer }`
-- `en-container .search-choice .grou... { margin-right:4px;overflow:hidden;white-space:nowrap;text-overflow:ellips... }`
+- `.chosen-container-single .chosen-... { color:999 }`
+- `.chosen-container .chosen-results li { display:none;margin:0;padding:5px 6px;list-style:none;line-height:15px;w... }`
+- `.chosen-container .chosen-results... { font-style:normal;text-decoration:underline }`
 - **Per-Selector Transition Rules**:
-- **Selector `.catalog-product-view .product-ta...`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-banham-co-uk` stylesheet.
-- **Selector `.catalog-product-view .what-new a`**: `transition: .3s` extracted from `www-banham-co-uk` stylesheet.
-- **Selector `builder-banner-wrapper .pagebuild...`**: `transition: .5s` extracted from `www-banham-co-uk` stylesheet.
+- **Selector `.amblog-categories .block-content`**: `transition: all .3s ease-in-out linear .1s` extracted from `www-banham-co-uk` stylesheet.
+- **Selector `.js .m-statistics__side`**: `transition: all .5s ease,opacity .5s ease-in` extracted from `www-banham-co-uk` stylesheet.
+- **Selector `.js .m-statistics__stat`**: `transition: visibility .5s ease,opacity .5s ease-in` extracted from `www-banham-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.page-header>` and `<section.storyblok-home>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline, Barba.js Page Transition Router, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.message>` and `<section.storyblok-home>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `8349px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Protect What You Cherish (0%) -> Handcrafted in Britain Sinc... (11%) -> Which Banham products are y... (23%) -> Which Banham products are y... (46%) -> Which Banham products are y... (57%) -> Banham Journal (80%) -> Which Banham products are y... (91%) -> CUSTOMER SUPPORT (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Open menu`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/journal` (listing, direct), `/locks/door-locks/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-banham-co-uk`)**: Orchestrate `<section.message>` (`Protect What You Cherish`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-banham-co-uk`)**: Implement `native` progression up to `8349px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-banham-co-uk`)**: Protect What You Cherish (0%) -> Handcrafted in Britain Sinc... (11%) -> Which Banham products are y... (23%) -> Which Banham products are y... (46%) -> Which Banham products are y... (57%) -> Banham Journal (80%) -> Which Banham products are y... (91%) -> CUSTOMER SUPPORT (100%).
+- **Navigation Drawer / Menu State (`www-banham-co-uk`)**: Replicate interactive menu toggle (`Open menu`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`www-banham-co-uk` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-banham-co-uk`)**: Scaffold internal routes `/journal` (listing, direct), `/locks/door-locks/` (detail, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-banham-co-uk`.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: imdday-ch"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "imdday-ch"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#bbbcc4`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#000000`)"
 ---
 
 # UI Design System & Master Generation Blueprint: imdday-ch
@@ -30,10 +30,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#b
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **IMDDay 2026** (`https://imdday.ch/`). Dirk Koy, born in 1977, is a Basel-based artist active in various fields of moving image creation. He is a digital world-builder who samp...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#bbbcc4`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#000000`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#b2b2b2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#bbbcc4` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#b2b2b2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Neue Montreal` across display (`Getting there`) and body copy, paired with `Roboto Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1157px` container bounds (`gap: 0px 19.6922px`, padding `33.5386px`) with `cubic-bezier(0.37,0,0.63,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#b
 - **Captured Journey Filmstrips**: Desktop `1280×828px` (`assets/desktop-journey.webp`, `1` keyframes up to `y=0px` / doc `8873px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1157px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `33.5386px` lateral canvas padding with `0px 19.6922px` grid gap.
-- **Border Radius Scale**: `6px 6px 0px 0px`, `39.3843px`, `var(--bld-br)`, `2px`.
+- **Border Radius Scale**: `39.384px`, `2em`, `2px`, `4px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1157px`, `gap: 0px 19.6922px`).
@@ -60,11 +60,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#b
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#b2b2b2` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | live computed `footer` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#bbbcc4` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#bbbcc4` | live computed `button` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#8e8e8e` | `.Speakers_Item { border-bottom: #8e8e8e }` |
+| **Interactive Accent / Highlight** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#404040` | contrast-calibrated muted step derived from live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#ffffff` | `.tp-svpv:focus .tp-svpv_m { border-color: #ffffff }` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
 | Variable Name | Extracted Value | Semantic Role |
@@ -131,7 +131,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#b
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.Speakers_Item> (w=1440px)                     | │
 │ | H1: Getting there                                                  | │
-│ | Substrate: #b2b2b2 | Ink: #ffffff | Accent: #bbbcc4                | │
+│ | Substrate: #b2b2b2 | Ink: #000000 | Accent: #000000                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.Stage_Node>) max-w: 1157px                 | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -166,15 +166,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#b
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.Navigation_Main> — `imdday-ch`)**:
-   - Landmark `<header class="Navigation_Main">` (`116x400px`) hosting `IMDDay 2026` navigation (`T ickets · L ineup · T imetable · G etting there · A bout`), DOM attributes (`data-tp-style="plugin-default"`, `data-engine="three.js r181"`, `data-config="%7B%22speed%22:0.2,%2..."`, `data-id="lineup"`), and stylesheet rule `selection { background: a1a1a1; color: white; }`.
+   - Landmark `<header class="Navigation_Main">` (`116x400px`) hosting `IMDDay 2026` navigation (`T ickets · L ineup · T imetable · G etting there · A bout`), DOM attributes (`data-engine="three.js r181"`, `data-config="%7B%22speed%22:0.2,%2..."`, `data-id="lineup"`, `data-config="%7B%22speed%22:0.4040..."`), and stylesheet rule `.Html_Visible { opacity: 1; }`.
 2. **Hero Stage & Focal Lead (<article.Speakers_Item> — `Getting there`)**:
-   - Landmark `<article class="Speakers_Item Stage_Node">` presenting display lead `Getting there` and copy excerpt *"Dirk Koy, born in 1977, is a Basel-based artist active in various"* over `#b2b2b2` canvas and `#ffffff` ink.
+   - Landmark `<article class="Speakers_Item Stage_Node">` presenting display lead `Getting there` and copy excerpt *"Dirk Koy, born in 1977, is a Basel-based artist active in various"* over `#b2b2b2` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.Stage_Node> — `Elodie Anglade`)**:
-   - Landmark `<article class="Speakers_Item Stage_Node">` rendering section `Elodie Anglade` with copy *"In his visual logic, traces are not static. They continue to evol"*, asset references (`favicon.image-6ZC672GS.svg`, `favicon-TJBRTTS6.png`, `index.html`, `index.js`), and grid rule `.Html_Visible { opacity: 1; }`.
+   - Landmark `<article class="Speakers_Item Stage_Node">` rendering section `Elodie Anglade` with copy *"In his visual logic, traces are not static. They continue to evol"*, asset references (`index.html`, `index.css`), and grid rule `canvas { position: absolute; width: 100%; height: 100%; }`.
 4. **Interactive Detail & Feature Matrix (<article.Speakers_Item:nth(2)> — `Immo Schneider`)**:
-   - Landmark `<article class="Speakers_Item Stage_Node">` framing `Immo Schneider` and `Joëlle Bitton` (*"Elodie Anglade is a media and interaction designer based in Switz"*) with `#ffffff` surface cards, `#bbbcc4` accents, and `canvas { position: absolute; width: 100%; height: 100%; }`.
+   - Landmark `<article class="Speakers_Item Stage_Node">` framing `Immo Schneider` and `Joëlle Bitton` (*"Elodie Anglade is a media and interaction designer based in Switz"*) with `#ffffff` surface cards, `#000000` accents, and `.Speakers_Main { padding: var(--padding); }`.
 5. **Colophon & Global Directory Footer (<footer.Footer_Main> — `https://imdday.ch/`)**:
-   - Landmark `<footer class="Footer_Main">` anchoring `IMDDay 2026` footer links (`T ickets · L ineup · T imetable · G etting there · A bout`), copy *"Her work often sits at the intersection of image-making, ani"*, and `#8e8e8e` structural dividers.
+   - Landmark `<footer class="Footer_Main">` anchoring `IMDDay 2026` footer links (`T ickets · L ineup · T imetable · G etting there · A bout`), copy *"Her work often sits at the intersection of image-making, ani"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `2`
 
@@ -188,11 +188,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#b
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `imdday-ch` (**IMDDay 2026** — `https://imdday.ch/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#bbbcc4`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#b2b2b2` / `#000000`).
 - **Identity & Domain Context**: Dirk Koy, born in 1977, is a Basel-based artist active in various fields of moving image creation. He is a digital world-builder who samp...
-- **Primary Substrate**: `#b2b2b2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#bbbcc4`.
+- **Primary Substrate**: `#b2b2b2` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#000000`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#b2b2b2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#bbbcc4` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#b2b2b2` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#000000` accents.
   - **Grounded Typographic Hierarchy**: Uses `Neue Montreal` across display (`Getting there`) and body copy, paired with `Roboto Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1157px` container bounds (`gap: 0px 19.6922px`, padding `33.5386px`) with `cubic-bezier(0.37,0,0.63,1)` easing and Three.js / WebGL Canvas Pipeline.
 
@@ -222,11 +222,11 @@ Declare and consume these exact custom properties extracted from `imdday-ch` in 
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#b2b2b2` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#bbbcc4` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#bbbcc4` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#8e8e8e` — grounded in `.Speakers_Item { border-bottom: #8e8e8e }`
+- **Interactive Accent / Highlight**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#404040` — grounded in contrast-calibrated muted step derived from live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#ffffff` — grounded in `.tp-svpv:focus .tp-svpv_m { border-color: #ffffff }`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
 - **Desktop Viewport Reference**: `1280×828px` (single-viewport 100vh live capture (900px), `1440px` standard desktop width).
@@ -236,7 +236,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1157px`, `gap: 0px 19.6922px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `33.5386px` horizontal padding
 - **Media Queries**: `@media (min-width: 768px)`, `@media (min-width: 769px)`
-- **Corner Radii**: `6px 6px 0px 0px`, `39.3843px`, `var(--bld-br)`, `2px`
+- **Corner Radii**: `39.384px`, `2em`, `2px`, `4px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Neue Montreal`
@@ -250,20 +250,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `imdday-ch` (`IMDDay 2026`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.Navigation_Main> — `imdday-ch`)**:
-   - DOM & Selectors: Landmark `<header class="Navigation_Main">` (`116x400px`) hosting `IMDDay 2026` navigation (`T ickets · L ineup · T imetable · G etting there · A bout`), DOM attributes (`data-tp-style="plugin-default"`, `data-engine="three.js r181"`, `data-config="%7B%22speed%22:0.2,%2..."`, `data-id="lineup"`), and stylesheet rule `selection { background: a1a1a1; color: white; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.Navigation_Main> — `imdday-ch`)` (`imdday-ch`) adapts across `@media (min-width: 768px)`, `@media (min-width: 769px)` with `cubic-bezier(0.37,0,0.63,1)`, `cubic-bezier(0.32,0,0.67,0)`, `cubic-bezier(0.33,1,0.68,1)` transitions and links `T ickets · L ineup · T imetable · G etting there · A bout`.
+   - DOM & Selectors: Landmark `<header class="Navigation_Main">` (`116x400px`) hosting `IMDDay 2026` navigation (`T ickets · L ineup · T imetable · G etting there · A bout`), DOM attributes (`data-engine="three.js r181"`, `data-config="%7B%22speed%22:0.2,%2..."`, `data-id="lineup"`, `data-config="%7B%22speed%22:0.4040..."`), and stylesheet rule `.Html_Visible { opacity: 1; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.Navigation_Main> — imdday-ch)** (`imdday-ch`) adapts across `@media (min-width: 768px)`, `@media (min-width: 769px)` with `cubic-bezier(0.37,0,0.63,1)`, `cubic-bezier(0.32,0,0.67,0)`, `cubic-bezier(0.33,1,0.68,1)` transitions and links `T ickets · L ineup · T imetable · G etting there · A bout`.
 2. **Hero Stage & Focal Lead (<article.Speakers_Item> — `Getting there`)**:
-   - DOM & Selectors: Landmark `<article class="Speakers_Item Stage_Node">` presenting display lead `Getting there` and copy excerpt *"Dirk Koy, born in 1977, is a Basel-based artist active in various"* over `#b2b2b2` canvas and `#ffffff` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#b2b2b2` background with `#ffffff` headline `Getting there`.
+   - DOM & Selectors: Landmark `<article class="Speakers_Item Stage_Node">` presenting display lead `Getting there` and copy excerpt *"Dirk Koy, born in 1977, is a Basel-based artist active in various"* over `#b2b2b2` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×2616px` mobile) sets `#b2b2b2` background with `#000000` headline `Getting there`.
 3. **Primary Showcase & Content Grid (<article.Stage_Node> — `Elodie Anglade`)**:
-   - DOM & Selectors: Landmark `<article class="Speakers_Item Stage_Node">` rendering section `Elodie Anglade` with copy *"In his visual logic, traces are not static. They continue to evol"*, asset references (`favicon.image-6ZC672GS.svg`, `favicon-TJBRTTS6.png`, `index.html`, `index.js`), and grid rule `.Html_Visible { opacity: 1; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.Stage_Node> — `Elodie Anglade`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1157px`, `gap: 0px 19.6922px`) on desktop and Single-column vertical stack at `390px` viewport width with `33.5386px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="Speakers_Item Stage_Node">` rendering section `Elodie Anglade` with copy *"In his visual logic, traces are not static. They continue to evol"*, asset references (`index.html`, `index.css`), and grid rule `canvas { position: absolute; width: 100%; height: 100%; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.Stage_Node> — Elodie Anglade)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1157px`, `gap: 0px 19.6922px`) on desktop and Single-column vertical stack at `390px` viewport width with `33.5386px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.Speakers_Item:nth(2)> — `Immo Schneider`)**:
-   - DOM & Selectors: Landmark `<article class="Speakers_Item Stage_Node">` framing `Immo Schneider` and `Joëlle Bitton` (*"Elodie Anglade is a media and interaction designer based in Switz"*) with `#ffffff` surface cards, `#bbbcc4` accents, and `canvas { position: absolute; width: 100%; height: 100%; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.Speakers_Item:nth(2)> — `Immo Schneider`)` uses `6px 6px 0px 0px`, `39.3843px`, `var(--bld-br)`, `2px` radii, `#bbbcc4` highlights, and assets (favicon.image-6ZC672GS.svg, favicon-TJBRTTS6.png, index.html).
+   - DOM & Selectors: Landmark `<article class="Speakers_Item Stage_Node">` framing `Immo Schneider` and `Joëlle Bitton` (*"Elodie Anglade is a media and interaction designer based in Switz"*) with `#ffffff` surface cards, `#000000` accents, and `.Speakers_Main { padding: var(--padding); }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.Speakers_Item:nth(2)> — Immo Schneider)** uses `39.384px`, `2em`, `2px`, `4px` radii, `#000000` highlights, and assets (index.html, index.css).
 5. **Colophon & Global Directory Footer (<footer.Footer_Main> — `https://imdday.ch/`)**:
-   - DOM & Selectors: Landmark `<footer class="Footer_Main">` anchoring `IMDDay 2026` footer links (`T ickets · L ineup · T imetable · G etting there · A bout`), copy *"Her work often sits at the intersection of image-making, ani"*, and `#8e8e8e` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.Footer_Main> — `https://imdday.ch/`)` aligns to `1157px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `33.5386px` lateral canvas padding with `0px 19.6922px` grid gap and attributes (data-tp-style="plugin-default", data-engine="three.js r181", data-config="%7B%22speed%22:0.2,%2...").
+   - DOM & Selectors: Landmark `<footer class="Footer_Main">` anchoring `IMDDay 2026` footer links (`T ickets · L ineup · T imetable · G etting there · A bout`), copy *"Her work often sits at the intersection of image-making, ani"*, and `#ffffff` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.Footer_Main> — https://imdday.ch/)** aligns to `1157px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `33.5386px` lateral canvas padding with `0px 19.6922px` grid gap and attributes (data-engine="three.js r181", data-config="%7B%22speed%22:0.2,%2...", data-id="lineup").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Dirk Koy, born in 1977, is a Basel-based artist active in various fields of moving..."*
@@ -274,11 +274,11 @@ Scaffold `imdday-ch` (`IMDDay 2026`) with these exact structural regions, extrac
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.37,0,0.63,1)`, `cubic-bezier(0.32,0,0.67,0)`, `cubic-bezier(0.33,1,0.68,1)`
 - **Extracted Stylesheet Rules (`imdday-ch`)**:
-- `selection { background: a1a1a1; color: white; }`
 - `.Html_Visible { opacity: 1; }`
 - `canvas { position: absolute; width: 100%; height: 100%; }`
 - `.Speakers_Main { padding: var(--padding); }`
-- `.Speakers_Item { border-bottom: 1px solid 00000033; }`
+- `a:hover { opacity: 0.8; }`
+- `.Speakers_Open .Speakers_Bottom { display: grid; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.tp-fldv_b`**: `transition: border-radius .2s ease-in-out .2s` extracted from `imdday-ch` stylesheet.
 - **Selector `.tp-fldv_m`**: `transition: transform .2s ease-in-out` extracted from `imdday-ch` stylesheet.
@@ -286,8 +286,10 @@ Scaffold `imdday-ch` (`IMDDay 2026`) with these exact structural regions, extrac
 - **Extracted Easing Curve (`cubic-bezier(0.37,0,0.63,1)`)**: Governs interactive state transitions across `<header.Navigation_Main>` and `<article.Stage_Node>`.
 - **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `8873px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
+- **Dynamic Hero Entry Choreography (`imdday-ch`)**: Orchestrate `<article.Speakers_Item>` (`Getting there`, `114.3px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.37,0,0.63,1)` and spring `{ stiffness: 300, damping: 32, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`imdday-ch`)**: Implement `wheel` progression up to `8873px` across `1` chapters via Three.js / WebGL stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`imdday-ch`)**: Hero (0%).
+- **Hover & State Micro-Physics (`imdday-ch`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.Speakers_Item>` and `<article.Stage_Node>` with `cubic-bezier(0.37,0,0.63,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `imdday-ch`.

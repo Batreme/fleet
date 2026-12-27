@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: michellekayewashington-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "michellekayewashington-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 1
 subpages_crawled: 2
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#120a09` ink, `#7a6560` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#000000` ink, `#7a6560` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: michellekayewashington-com
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Michelle Kaye — Fine Arts · Contemporary Artist, Charleston SC** (`https://michellekayewashington.com/`). Michelle Kaye is a contemporary artist in Charleston, SC, exploring humanity’s relationship with the natural world. See Against the Grain...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#120a09` ink, `#7a6560` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#000000` ink, `#7a6560` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#120a09` primary typography and `#7a6560` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#7a6560` accents.
   - **Grounded Typographic Hierarchy**: Uses `Cormorant` across display (`Michelle Kaye`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1224px` container bounds (`gap: 40px`, padding `46.08px`) with `cubic-bezier(0.22,1,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
@@ -60,12 +60,14 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fffdf8` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#120a09` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f6f0e8` | `var(--paper-2)` in `:root` |
 | **Interactive Accent / Highlight** | `#7a6560` | live computed `button` `color` (`computed_styles.json`) |
-| **Secondary / Muted Copy** | `#9a675c` | live computed `p` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#7a6560` | `var(--muted)` in `:root` |
 | **Structural Hairline Border** | `#dedbd7` | `var(--rule)` in `:root` (`rgb(18 10 9 / 14%)`) |
+| **Variable Token (`--ink`)** | `#120a09` | `var(--ink)` in `:root` |
 | **Variable Token (`--ink-2`)** | `#2b201d` | `var(--ink-2)` in `:root` |
+| **Variable Token (`--rose`)** | `#9a675c` | `var(--rose)` in `:root` |
 | **Variable Token (`--rose-2`)** | `#c68f81` | `var(--rose-2)` in `:root` |
 | **Variable Token (`--tan`)** | `#b7a397` | `var(--tan)` in `:root` |
 
@@ -136,16 +138,16 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.home> (w=1224px)                              | │
 │ | H1: Michelle Kaye                                                  | │
-│ | Substrate: #fffdf8 | Ink: #120a09 | Accent: #7a6560                | │
+│ | Substrate: #fffdf8 | Ink: #000000 | Accent: #7a6560                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.home:nth(2)>) max-w: 1224px                | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | About the Artist             |  | Ways to get in touch         | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.home:nth(3)>) — Keep scrolling to the      | │
+│ | DETAIL MODULE (<section.home:nth(3)>) — michellekayewashingto      | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.wordmark-nam) | https://michellekayewashington.com/  │
+│ [ FOOTER (<footer.wordmark-fin) | https://michellekayewashington.com/  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -163,9 +165,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 │ | [ Item 1: About the Artist                                       ] | │
 │ | [ Item 2: Ways to get in touch                                   ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.home:nth(3)>) — 1-Col (Keep scrolling to )  | │
+│ | DETAIL STACK (<section.home:nth(3)>) — 1-Col (michellekayewashin)  | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.wordmark-nam) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.wordmark-fin) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -173,13 +175,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 1. **Brand Header & Navigation Bar (<header.shell> — `michellekayewashington-com`)**:
    - Landmark `<header class="shell">` (`216x900px`) hosting `Michelle Kaye — Fine Arts · Contempo` navigation (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), DOM attributes (`data-page="index"`, `data-ready="index"`, `data-shell`, `data-nav="index"`), and stylesheet rule `html { --room-title: var(--fg); }`.
 2. **Hero Stage & Focal Lead (<section.home> — `Michelle Kaye`)**:
-   - Landmark `<section class="home">` presenting display lead `Michelle Kaye` and copy excerpt *"Michelle Kaye explores the human condition through humanity’s rel"* over `#fffdf8` canvas and `#120a09` ink.
+   - Landmark `<section class="home">` presenting display lead `Michelle Kaye` and copy excerpt *"Michelle Kaye explores the human condition through humanity’s rel"* over `#fffdf8` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.home:nth(2)> — `About the Artist`)**:
-   - Landmark `<section class="home">` rendering section `About the Artist` with copy *"Ways to get in touch"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `after { box-sizing: border-box; }`.
+   - Landmark `<section class="home">` rendering section `About the Artist` with copy *"Ways to get in touch"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `img { display: block; max-width: 100%; height: auto; }`.
 4. **Interactive Detail & Feature Matrix (<section.home:nth(3)> — `Ways to get in touch`)**:
-   - Landmark `<section class="home">` framing `Ways to get in touch` and `Keep scrolling to the Gallery` (*"Keep scrolling to the Gallery"*) with `#f6f0e8` surface cards, `#7a6560` accents, and `body { margin: 0; height: 100%; }`.
-5. **Colophon & Global Directory Footer (<footer.wordmark-name> — `https://michellekayewashington.com/`)**:
-   - Landmark `<footer class="wordmark-name">` anchoring `Michelle Kaye — Fine Arts · Cont` footer links (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), copy *"Ways to get in touch"*, and `#dedbd7` structural dividers.
+   - Landmark `<section class="home">` framing `Ways to get in touch` and `michellekayewashington-com Archive & Directory` (*"About the Artist"*) with `#f6f0e8` surface cards, `#7a6560` accents, and `button { font: inherit; color: inherit; }`.
+5. **Colophon & Global Directory Footer (<footer.wordmark-fine> — `https://michellekayewashington.com/`)**:
+   - Landmark `<footer class="wordmark-fine">` anchoring `Michelle Kaye — Fine Arts · Cont` footer links (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), copy *"Ways to get in touch"*, and `#dedbd7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Michelle Kaye` · sticky/fixed elements: `2`
 
@@ -197,11 +199,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `michellekayewashington-com` (**Michelle Kaye — Fine Arts · Contemporary Artist, Charleston SC** — `https://michellekayewashington.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#120a09` ink, `#7a6560` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fffdf8` canvas, `#000000` ink, `#7a6560` accent).
 - **Identity & Domain Context**: Michelle Kaye is a contemporary artist in Charleston, SC, exploring humanity’s relationship with the natural world. See Against the Grain...
-- **Primary Substrate**: `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#120a09`, **Accent / Highlight**: `#7a6560`.
+- **Primary Substrate**: `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#7a6560`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#120a09` primary typography and `#7a6560` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fffdf8` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#7a6560` accents.
   - **Grounded Typographic Hierarchy**: Uses `Cormorant` across display (`Michelle Kaye`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1224px` container bounds (`gap: 40px`, padding `46.08px`) with `cubic-bezier(0.22,1,0.36,1)` easing and Lenis Smooth Scroll (`data-lenis`).
 
@@ -231,12 +233,14 @@ Declare and consume these exact custom properties extracted from `michellekayewa
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fffdf8` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#120a09` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f6f0e8` — grounded in `var(--paper-2)` in `:root`
 - **Interactive Accent / Highlight**: `#7a6560` — grounded in live computed `button` `color` (`computed_styles.json`)
-- **Secondary / Muted Copy**: `#9a675c` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#7a6560` — grounded in `var(--muted)` in `:root`
 - **Structural Hairline Border**: `#dedbd7` — grounded in `var(--rule)` in `:root` (`rgb(18 10 9 / 14%)`)
+- **Variable Token (`--ink`)**: `#120a09` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--ink-2`)**: `#2b201d` — grounded in `var(--ink-2)` in `:root`
+- **Variable Token (`--rose`)**: `#9a675c` — grounded in `var(--rose)` in `:root`
 - **Variable Token (`--rose-2`)**: `#c68f81` — grounded in `var(--rose-2)` in `:root`
 - **Variable Token (`--tan`)**: `#b7a397` — grounded in `var(--tan)` in `:root`
 
@@ -263,33 +267,32 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `michellekayewashington-com` (`Michelle Kaye — Fine Arts · Contemporary Artist, Charleston SC`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.shell> — `michellekayewashington-com`)**:
    - DOM & Selectors: Landmark `<header class="shell">` (`216x900px`) hosting `Michelle Kaye — Fine Arts · Contempo` navigation (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), DOM attributes (`data-page="index"`, `data-ready="index"`, `data-shell`, `data-nav="index"`), and stylesheet rule `html { --room-title: var(--fg); }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.shell> — `michellekayewashington-com`)` (`michellekayewashington-com`) adapts across `@media (max-width: 599px)`, `@media (max-height: 480px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 899px), (max-width: 999px) and (max-height: 5...` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.65,0,0.35,1)` transitions and links `01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.shell> — michellekayewashington-com)** (`michellekayewashington-com`) adapts across `@media (max-width: 599px)`, `@media (max-height: 480px)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 899px), (max-width: 999px) and (max-height: 5...` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.65,0,0.35,1)` transitions and links `01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`.
 2. **Hero Stage & Focal Lead (<section.home> — `Michelle Kaye`)**:
-   - DOM & Selectors: Landmark `<section class="home">` presenting display lead `Michelle Kaye` and copy excerpt *"Michelle Kaye explores the human condition through humanity’s rel"* over `#fffdf8` canvas and `#120a09` ink.
-   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#fffdf8` background with `#120a09` headline `Michelle Kaye`.
+   - DOM & Selectors: Landmark `<section class="home">` presenting display lead `Michelle Kaye` and copy excerpt *"Michelle Kaye explores the human condition through humanity’s rel"* over `#fffdf8` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#fffdf8` background with `#000000` headline `Michelle Kaye`.
 3. **Primary Showcase & Content Grid (<section.home:nth(2)> — `About the Artist`)**:
-   - DOM & Selectors: Landmark `<section class="home">` rendering section `About the Artist` with copy *"Ways to get in touch"*, asset references (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `after { box-sizing: border-box; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home:nth(2)> — `About the Artist`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1224px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `46.08px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home">` rendering section `About the Artist` with copy *"Ways to get in touch"*, asset references (`site.webmanifest`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `img { display: block; max-width: 100%; height: auto; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home:nth(2)> — About the Artist)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1224px`, `gap: 40px`) on desktop and Single-column vertical stack at `390px` viewport width with `46.08px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home:nth(3)> — `Ways to get in touch`)**:
-   - DOM & Selectors: Landmark `<section class="home">` framing `Ways to get in touch` and `Keep scrolling to the Gallery` (*"Keep scrolling to the Gallery"*) with `#f6f0e8` surface cards, `#7a6560` accents, and `body { margin: 0; height: 100%; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home:nth(3)> — `Ways to get in touch`)` uses `50%`, `999px`, `1px`, `4px` radii, `#7a6560` highlights, and assets (favicon.ico, favicon.svg, apple-touch-icon.png).
-5. **Colophon & Global Directory Footer (<footer.wordmark-name> — `https://michellekayewashington.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="wordmark-name">` anchoring `Michelle Kaye — Fine Arts · Cont` footer links (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), copy *"Ways to get in touch"*, and `#dedbd7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.wordmark-name> — `https://michellekayewashington.com/`)` aligns to `1224px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `46.08px` lateral canvas padding with `40px` grid gap and attributes (data-page="index", data-ready="index", data-shell).
+   - DOM & Selectors: Landmark `<section class="home">` framing `Ways to get in touch` and `michellekayewashington-com Archive & Directory` (*"About the Artist"*) with `#f6f0e8` surface cards, `#7a6560` accents, and `button { font: inherit; color: inherit; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home:nth(3)> — Ways to get in touch)** uses `50%`, `999px`, `1px`, `4px` radii, `#7a6560` highlights, and assets (site.webmanifest, fonts.googleapis.com, fonts.gstatic.com).
+5. **Colophon & Global Directory Footer (<footer.wordmark-fine> — `https://michellekayewashington.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="wordmark-fine">` anchoring `Michelle Kaye — Fine Arts · Cont` footer links (`01 Michelle · 02 Gallery · 03 Socials · Charleston Magazine`), copy *"Ways to get in touch"*, and `#dedbd7` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.wordmark-fine> — https://michellekayewashington.com/)** aligns to `1224px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `46.08px` lateral canvas padding with `40px` grid gap and attributes (data-page="index", data-ready="index", data-shell).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Michelle Kaye explores the human condition through humanity’s relationship with th..."*
 - Copy Excerpt 2: *"Ways to get in touch"*
-- Copy Excerpt 3: *"Keep scrolling to the Gallery"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(0.65,0,0.35,1)`
 - **Extracted Stylesheet Rules (`michellekayewashington-com`)**:
 - `html { --room-title: var(--fg); }`
-- `after { box-sizing: border-box; }`
-- `body { margin: 0; height: 100%; }`
 - `img { display: block; max-width: 100%; height: auto; }`
 - `button { font: inherit; color: inherit; }`
+- `.mk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rec... }`
+- `.skip:focus { top: 1rem; }`
 - **Per-Selector Transition Rules**:
 - **Selector `body`**: `transition: background-color 0.9s var(--ease), color 0.9s var(--ease)` extracted from `michellekayewashington-com` stylesheet.
 - **Selector `.nav-index a`**: `transition: color 0.3s var(--ease)` extracted from `michellekayewashington-com` stylesheet.
@@ -297,9 +300,11 @@ Scaffold `michellekayewashington-com` (`Michelle Kaye — Fine Arts · Contempor
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<header.shell>` and `<section.home:nth(2)>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`) with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using Lenis.
-- **Vertical Chapter Sequence**: Michelle Kaye (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/gallery` (other, SPA), `/connect` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`michellekayewashington-com`)**: Orchestrate `<section.home>` (`Michelle Kaye`, `115.2px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 210, damping: 28, mass: 0.95 }`.
+- **Scroll & Motion Runtime (`michellekayewashington-com`)**: Implement `wheel` progression up to `900px` across `1` chapters via Framer Motion (`motion/react`) + Lenis smooth inertia (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`michellekayewashington-com`)**: Michelle Kaye (0%).
+- **Hover & State Micro-Physics (`michellekayewashington-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home>` and `<section.home:nth(2)>` with `cubic-bezier(0.22,1,0.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`michellekayewashington-com`)**: Scaffold internal routes `/gallery` (other, SPA), `/connect` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `michellekayewashington-com`.

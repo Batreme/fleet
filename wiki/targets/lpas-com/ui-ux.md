@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: lpas-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 75px`, `line-height: 75px`, `font-weight: 400`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 38px`, `line-height: 41.8px`, `font-weight: 400`); rule `h2` (`line-height: 110%`, `font-weight: 400`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 21.6px`, `font-weight: 400`); rule `,body` (`line-height: 135%`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 21.6px`, `font-weight: 400`); rule `)body` (`line-height: 1`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 21.6px`, `font-weight: 400`)
 
 ---
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#eeeeee` | `.template code { background-color: #eeeeee }` |
+| **Elevated Surface / Card Substrate** | `#a3a3a3` | `.blockContact__line { background-color: #a3a3a3 }` |
 | **Interactive Accent / Highlight** | `#0e0e0e` | live computed `button` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#747474` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#e5e5e5` | `.template__title { border-bottom: #e5e5e5 }` |
@@ -58,21 +58,21 @@ http_status: 200
 | `--viewportWidth` | `calc(100vw - var(--scrollbarWidth))` | Layout / Spatial Grid Token |
 | `--cut` | `2rem` | Dimension / Scale Token |
 | `--sticky-offset` | `505px` | Dimension / Scale Token |
-| `--wp--preset--aspect-ratio--square` | `1` | Design System Custom Token |
-| `--wp--preset--aspect-ratio--4-3` | `4/3` | Design System Custom Token |
 | `--lpas-com-bg` | `#ffffff` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--lpas-com-ink` | `#000000` | Primary Typography Ink (computed-derived) |
+| `--lpas-com-surface` | `#a3a3a3` | Surface Substrate (computed-derived) |
+| `--lpas-com-accent` | `#0e0e0e` | Interactive Accent (computed-derived) |
 
 ---
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.mainHeader> — `lpas-com`)**:
-   - Landmark `<header class="mainHeader">` (`1340x107px`) hosting `LPAS - Architecture and Interiors` navigation (`Housing · Interiors · Higher Education · Civic · Commercial`), DOM attributes (`data-browser="Chrome"`, `data-istoch="false"`, `data-logocolor="light"`, `data-first-visit="true"`), and stylesheet rule `video { margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:b... }`.
+   - Landmark `<header class="mainHeader">` (`1340x107px`) hosting `LPAS - Architecture and Interiors` navigation (`Housing · Interiors · Higher Education · Civic · Commercial`), DOM attributes (`data-browser="Chrome"`, `data-istoch="false"`, `data-logocolor="light"`, `data-first-visit="true"`), and stylesheet rule `body { line-height:1 }`.
 2. **Hero Stage & Focal Lead (<section.homeHero> — `We’re a process driven architectur`)**:
    - Landmark `<section class="homeHero">` presenting display lead `We’re a process driven architecture and interior...` and copy excerpt *"Happy Halloween from LPAS! Teamwork makes the scream work."* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.blockIntroGeneral> — `Higher Education`)**:
-   - Landmark `<section class="blockIntroGeneral">` rendering section `Higher Education` with copy *"Architecture + Interiors"*, asset references (`main-DN-9Dm9S.css`, `swup-config-DoT-9FzL.js`, `preloader-CQAQSTAa.js`, `lenisSmooth-BjXMsNId.js`), and grid rule `section { display:block }`.
+   - Landmark `<section class="blockIntroGeneral">` rendering section `Higher Education` with copy *"Architecture + Interiors"*, asset references (`main-DN-9Dm9S.css`, `cropped-icon-32x32.png`, `cropped-icon-192x192.png`, `cropped-icon-180x180.png`), and grid rule `table { border-collapse:collapse;border-spacing:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.blockProjectsHighlight> — `Clear Process. Creative Results. H`)**:
-   - Landmark `<section class="blockProjectsHighlight">` framing `Clear Process. Creative Results. Human Centered....` and `Listen. Plan. Analyze. Shape.` (*"A Market-Focused Approach"*) with `#eeeeee` surface cards, `#0e0e0e` accents, and `body { line-height:1 }`.
+   - Landmark `<section class="blockProjectsHighlight">` framing `Clear Process. Creative Results. Human Centered....` and `Listen. Plan. Analyze. Shape.` (*"A Market-Focused Approach"*) with `#a3a3a3` surface cards, `#0e0e0e` accents, and `textarea { outline:none }`.
 5. **Colophon & Global Directory Footer (<footer.navigationFooter> — `https://lpas.com/`)**:
    - Landmark `<footer class="navigationFooter">` anchoring `LPAS - Architecture and Interior` footer links (`Housing · Interiors · Higher Education · Civic · Commercial`), copy *"Swipe up to explore"*, and `#e5e5e5` structural dividers.

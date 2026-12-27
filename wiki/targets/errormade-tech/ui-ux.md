@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: errormade-tech"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `errormade-tech` (**Entrance — Errormade**)
 - **Production URL**: [https://errormade.tech/](https://errormade.tech/)
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#777777`)
+- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#777777`)
 - **Summary**: Selected graphic design and art direction by Errormade.
 - **Total Clean CSS Variables Extracted**: `82` (curated live-grounded set below)
 
@@ -36,7 +36,7 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `nav` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#262626` | `.footer-divider { background: #262626 }` |
+| **Elevated Surface / Card Substrate** | `#262627` | `.about-tools-block { background: #262627 }` |
 | **Interactive Accent / Highlight** | `#777777` | `.tools-header > button { color: #777777 }` |
 | **Secondary / Muted Copy** | `#747474` | `var(--tools-muted)` in `:root` |
 | **Structural Hairline Border** | `#262626` | `var(--case-divider-color)` in `:root` (`rgb(255 255 255 / 15%)`) |
@@ -68,12 +68,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.site-header> — `errormade-tech`)**:
-   - Landmark `<header class="site-header header-motion-ready">` (`1408x36px`) hosting `Entrance — Errormade` navigation (`Entrance · Work · Errormade · About · .obj`), DOM attributes (`data-read-only-preview`, `data-static-export="959f9f266ae66e5a"`, `data-theme="light"`, `data-mobile-glass="webgl"`), and stylesheet rule `html.lenis body { height: auto; }`.
+   - Landmark `<header class="site-header header-motion-ready">` (`1408x36px`) hosting `Entrance — Errormade` navigation (`Entrance · Work · Errormade`), DOM attributes (`data-read-only-preview`, `data-static-export="959f9f266ae66e5a"`, `data-theme="light"`, `data-mobile-glass="webgl"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events: none; }`.
 2. **Hero Stage & Focal Lead (<article.project> — `Entrance — Errormade`)**:
    - Landmark `<article class="project has-custom-layout">` presenting display lead `Entrance — Errormade` and copy excerpt *"Visual, Art direction, Motion Design"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.has-custom-layout> — `Bushido Zho S&T`)**:
-   - Landmark `<article class="project has-custom-layout">` rendering section `Bushido Zho S&T` with copy *"Digital, Art direction"*, asset references (`favicon.svg`, `5by7-bold.ttf`, `lenis.css`, `styles.css`), and grid rule `.lenis-stopped { overflow: clip; }`.
+   - Landmark `<article class="project has-custom-layout">` rendering section `Bushido Zho S&T` with copy *"Digital, Art direction"*, asset references (`5by7-bold.ttf`, `lenis.css`, `styles.css`, `work-title-band.css`), and grid rule `html { scrollbar-width: none; background: var(--page-background); }`.
 4. **Interactive Detail & Feature Matrix (<article.project:nth(2)> — `Forgotten Garden`)**:
-   - Landmark `<article class="project has-custom-layout">` framing `Forgotten Garden` and `3 дня дождя "Алекситимия"` (*"Visual, Art direction, Merchandise Design, Graphic Design, AI Cam"*) with `#262626` surface cards, `#777777` accents, and `.lenis.lenis-smooth iframe { pointer-events: none; }`.
+   - Landmark `<article class="project has-custom-layout">` framing `Forgotten Garden` and `3 дня дождя "Алекситимия"` (*"Visual, Art direction, Merchandise Design, Graphic Design, AI Cam"*) with `#262627` surface cards, `#777777` accents, and `html.lenis-smooth { overflow-anchor: none; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://errormade.tech/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `Entrance — Errormade` footer links (`Entrance · Work · Errormade · About · .obj`), copy *"Visual, Art direction"*, and `#262626` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `Entrance — Errormade` footer links (`Entrance · Work · Errormade`), copy *"Visual, Art direction"*, and `#262626` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: www-3moons-it"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -24,10 +24,10 @@ http_status: 200
 - **Display Font Stack**: `DM Sans`
 - **Body Font Stack**: `DM Sans`
 - **Monospace / Technical Font Stack**: `JetBrains Mono`
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `h1` (`line-height: 0`)
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 32px`, `line-height: 0px`, `font-weight: 700`); CSS variables `--font-display: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `h1` (`line-height: 0`)
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 34px`, `line-height: 39.1px`, `font-weight: 700`, `letter-spacing: -0.68px`); rule `h2` (`font-size: clamp(24px,3.2vw,36px)`, `line-height: 1.2`, `letter-spacing: -.01em`, `font-weight: 700`)
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans","Segoe UI",system-ui,-apple-system,sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
-- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif`; rule `body` (`font-size: 16px`, `line-height: 1.65`)
+- **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace`; rule `small` (`font-size: 13px`, `letter-spacing: 0`, `font-weight: 500`)
 
 ---
 
@@ -64,9 +64,9 @@ http_status: 200
 | `--mustard` | `#FFCC00` | Color / Atmospheric Token |
 | `--chip` | `rgba(255,255,255,.05)` | Color / Atmospheric Token |
 | `--line` | `rgba(255,255,255,.10)` | Color / Atmospheric Token |
-| `--font-display` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
-| `--font-body` | `"DM Sans","Segoe UI",system-ui,-apple-system,sans-serif` | Typography / Scale Token |
-| `--font-mono` | `"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace` | Typography / Scale Token |
+| `--font-display` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
+| `--font-body` | `"DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif` | Typography / Scale Token |
+| `--font-mono` | `"JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace` | Typography / Scale Token |
 | `--gutter` | `clamp(16px,4vw,40px)` | Layout / Spatial Grid Token |
 
 ---
@@ -77,8 +77,8 @@ http_status: 200
 2. **Hero Stage & Focal Lead (<section.hero> — `Dal desiderio alla realizzazione`)**:
    - Landmark `<section class="hero">` presenting display lead `Dal desiderio alla realizzazione` and copy excerpt *"Creiamo soluzioni software su misura per aziende e startup tecnol"* over `#060a14` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.panel> — `Qualità senza compromessi`)**:
-   - Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`), and grid rule `body::before { animation:none!important;transition:none!important }`.
+   - Landmark `<section class="panel">` rendering section `Qualità senza compromessi` with copy *"Startup Engineering"*, asset references (`index_en.html`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.wrap { max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter) }`.
 4. **Interactive Detail & Feature Matrix (<section.flip> — `Tecnologia allo stato dell’arte`)**:
-   - Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.mascot img { animation:float 6s ease-in-out infinite!important }`.
+   - Landmark `<section class="panel flip">` framing `Tecnologia allo stato dell’arte` and `La nuova frontiera dell’IT` (*"Fast Time-to-Value"*) with `#2563eb` surface cards, `#2563eb` accents, and `.topbar .wrap { display:flex;align-items:center;gap:20px;min-height:60px }`.
 5. **Colophon & Global Directory Footer (<footer.topbar> — `https://www.3moons.it`)**:
    - Landmark `<footer class="topbar">` anchoring `3Moons Studio · App mobile, soft` footer links (`Moonshot · Cross-platform · Enterprise · Pervasive AI · Team`), copy *"Social Communities"*, and `#1f222c` structural dividers.

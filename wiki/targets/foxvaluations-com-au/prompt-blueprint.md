@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: foxvaluations-com-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "foxvaluations-com-au"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#131a24` ink, `#d96b3f` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#000000` ink, `#d96b3f` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: foxvaluations-com-au
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Property valuations Brisbane · Fox Valuations** (`https://foxvaluations.com.au`). Independent property valuations across Brisbane and South East Queensland by registered valuer Sebastian Fox. Fixed fee, quoted free.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#131a24` ink, `#d96b3f` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#000000` ink, `#d96b3f` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#131a24` primary typography and `#d96b3f` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#d96b3f` accents.
   - **Grounded Typographic Hierarchy**: Uses `Mona Sans` across display (`What is your property worth?`) and body copy, paired with `Spline Sans Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.6px`, padding `0.55rem`) with `cubic-bezier(0.22,1,0.36,1)` easing.
 
@@ -60,7 +60,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#fbfaf7` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#131a24` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fafaf8` | `var(--paper)` in `:root` |
 | **Interactive Accent / Highlight** | `#d96b3f` | live computed `a` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#414b58` | live computed `p` `color` (`computed_styles.json`) |
@@ -106,9 +106,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 - **Technical / Metadata Stack**: `Spline Sans Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 66.56px`, `font-weight: 500`, `letter-spacing: -0.896px`); CSS variables `--display-ls: -0.032em`; rule `h1` (`font-size: clamp(2.6rem, 6vw, 4.5rem)`, `line-height: 1.04`, `letter-spacing: -0.015em`, `font-weight: 500`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 64px`, `line-height: 66.56px`, `font-weight: 500`, `letter-spacing: -0.896px`); CSS variables `--display-ls: -0.032em`; rule `).hero-title` (`font-size: clamp(2.7rem, 7.2vw, 5.9rem)`, `line-height: 1.02`, `letter-spacing: -0.02em`, `font-weight: 500`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 44.8px`, `line-height: 47.488px`, `font-weight: 500`, `letter-spacing: -0.6272px`); rule `h2` (`font-size: clamp(1.5rem, 2.6vw, 2.05rem)`, `line-height: 1.12`, `letter-spacing: -0.01em`, `font-weight: 500`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); rule `p` (`font-size: 1rem`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.65`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--mono: "Spline Sans Mono", "SF Mono", Consolas, monospace`, `--label: 0.8rem`.
 
 ---
@@ -143,7 +143,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.landing> (w=1440px)                           | │
 │ | H1: What is your property worth?                                   | │
-│ | Substrate: #fbfaf7 | Ink: #131a24 | Accent: #d96b3f                | │
+│ | Substrate: #fbfaf7 | Ink: #000000 | Accent: #d96b3f                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.cred-strip>) max-w: 1440px                 | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -178,13 +178,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-head> — `foxvaluations-com-au`)**:
-   - Landmark `<header class="site-head site-head-cine">` (`1440x72px`) hosting `Property valuations Brisbane · Fox V` navigation (`Valuations · The standard · From the den · Tools · About`), DOM attributes (`data-website-id="dc310766-8aa8-41ef-af..."`, `data-portrait="1"`, `data-slot="svc-residential"`, `data-slot="svc-commercial"`), and stylesheet rule `html { scroll-behavior: smooth }`.
+   - Landmark `<header class="site-head site-head-cine">` (`1440x72px`) hosting `Property valuations Brisbane · Fox V` navigation (`Valuations · The standard · From the den · Tools · About`), DOM attributes (`data-portrait="1"`), and stylesheet rule `html { scroll-behavior: smooth }`.
 2. **Hero Stage & Focal Lead (<section.landing> — `What is your property worth?`)**:
-   - Landmark `<section class="landing">` presenting display lead `What is your property worth?` and copy excerpt *"Independent property valuations by a registered valuer. Brisbane "* over `#fbfaf7` canvas and `#131a24` ink.
+   - Landmark `<section class="landing">` presenting display lead `What is your property worth?` and copy excerpt *"Independent property valuations by a registered valuer. Brisbane "* over `#fbfaf7` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.cred-strip> — `A figure you can act on.`)**:
-   - Landmark `<section class="cred-strip">` rendering section `A figure you can act on.` with copy *"Registered valuer · Valuers Registration Board of Queensland · Me"*, asset references (`favicon-rust.png`, `analytics.blackshard.com.au`, `fox-mark-rust.png`, `fox-run-first-v2.webp`), and grid rule `img { display: block;max-width: 100%;height: auto }`.
+   - Landmark `<section class="cred-strip">` rendering section `A figure you can act on.` with copy *"Registered valuer · Valuers Registration Board of Queensland · Me"*, asset references (`analytics.blackshard.com.au`, `fox-mark-rust.png`, `fox-run-first-v2.webp`, `fox-run-p-first-v2.webp`), and grid rule `img { display: block;max-width: 100%;height: auto }`.
 4. **Interactive Detail & Feature Matrix (<section.standard> — `What do you need valued?`)**:
-   - Landmark `<section class="standard standard-band">` framing `What do you need valued?` and `Meet the director` (*"Every property is inspected in person. Every figure is built from"*) with `#fafaf8` surface cards, `#d96b3f` accents, and `focus-visible { outline: 2px solid var(--rust);outline-offset: 3px }`.
+   - Landmark `<section class="standard standard-band">` framing `What do you need valued?` and `Meet the director` (*"Every property is inspected in person. Every figure is built from"*) with `#fafaf8` surface cards, `#d96b3f` accents, and `.nowrap { white-space: nowrap }`.
 5. **Colophon & Global Directory Footer (<footer.site-foot> — `https://foxvaluations.com.au`)**:
    - Landmark `<footer class="site-foot">` anchoring `Property valuations Brisbane · F` footer links (`Valuations · The standard · From the den · Tools · About`), copy *"Houses, units and townhouses, for a purchase, a sale or peac"*, and `#dad8d0` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -210,11 +210,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `foxvaluations-com-au` (**Property valuations Brisbane · Fox Valuations** — `https://foxvaluations.com.au`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#131a24` ink, `#d96b3f` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#fbfaf7` canvas, `#000000` ink, `#d96b3f` accent).
 - **Identity & Domain Context**: Independent property valuations across Brisbane and South East Queensland by registered valuer Sebastian Fox. Fixed fee, quoted free.
-- **Primary Substrate**: `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#131a24`, **Accent / Highlight**: `#d96b3f`.
+- **Primary Substrate**: `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#d96b3f`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#131a24` primary typography and `#d96b3f` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#fbfaf7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#d96b3f` accents.
   - **Grounded Typographic Hierarchy**: Uses `Mona Sans` across display (`What is your property worth?`) and body copy, paired with `Spline Sans Mono` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 25.6px`, padding `0.55rem`) with `cubic-bezier(0.22,1,0.36,1)` easing.
 
@@ -244,7 +244,7 @@ Declare and consume these exact custom properties extracted from `foxvaluations-
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#fbfaf7` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#131a24` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fafaf8` — grounded in `var(--paper)` in `:root`
 - **Interactive Accent / Highlight**: `#d96b3f` — grounded in live computed `a` `background-color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#414b58` — grounded in live computed `p` `color` (`computed_styles.json`)
@@ -274,28 +274,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Mona Sans`
 - **Body Font Stack**: `Mona Sans`
 - **Monospace / Technical Font Stack**: `Spline Sans Mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 66.56px`, `font-weight: 500`, `letter-spacing: -0.896px`); CSS variables `--display-ls: -0.032em`; rule `h1` (`font-size: clamp(2.6rem, 6vw, 4.5rem)`, `line-height: 1.04`, `letter-spacing: -0.015em`, `font-weight: 500`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 64px`, `line-height: 66.56px`, `font-weight: 500`, `letter-spacing: -0.896px`); CSS variables `--display-ls: -0.032em`; rule `).hero-title` (`font-size: clamp(2.7rem, 7.2vw, 5.9rem)`, `line-height: 1.02`, `letter-spacing: -0.02em`, `font-weight: 500`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 44.8px`, `line-height: 47.488px`, `font-weight: 500`, `letter-spacing: -0.6272px`); rule `h2` (`font-size: clamp(1.5rem, 2.6vw, 2.05rem)`, `line-height: 1.12`, `letter-spacing: -0.01em`, `font-weight: 500`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); rule `p` (`font-size: 1rem`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); rule `)body` (`font-size: 1rem`, `line-height: 1.65`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 26.4px`, `font-weight: 400`); CSS variables `--mono: "Spline Sans Mono", "SF Mono", Consolas, monospace`, `--label: 0.8rem`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `foxvaluations-com-au` (`Property valuations Brisbane · Fox Valuations`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-head> — `foxvaluations-com-au`)**:
-   - DOM & Selectors: Landmark `<header class="site-head site-head-cine">` (`1440x72px`) hosting `Property valuations Brisbane · Fox V` navigation (`Valuations · The standard · From the den · Tools · About`), DOM attributes (`data-website-id="dc310766-8aa8-41ef-af..."`, `data-portrait="1"`, `data-slot="svc-residential"`, `data-slot="svc-commercial"`), and stylesheet rule `html { scroll-behavior: smooth }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-head> — `foxvaluations-com-au`)` (`foxvaluations-com-au`) adapts across `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 900px)`, `@media (max-width: 520px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.3,1.35,.45,1)` transitions and links `Valuations · The standard · From the den · Tools · About`.
+   - DOM & Selectors: Landmark `<header class="site-head site-head-cine">` (`1440x72px`) hosting `Property valuations Brisbane · Fox V` navigation (`Valuations · The standard · From the den · Tools · About`), DOM attributes (`data-portrait="1"`), and stylesheet rule `html { scroll-behavior: smooth }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-head> — foxvaluations-com-au)** (`foxvaluations-com-au`) adapts across `@media (prefers-reduced-motion: no-preference)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 900px)`, `@media (max-width: 520px)` with `cubic-bezier(0.22,1,0.36,1)`, `cubic-bezier(.3,1.35,.45,1)` transitions and links `Valuations · The standard · From the den · Tools · About`.
 2. **Hero Stage & Focal Lead (<section.landing> — `What is your property worth?`)**:
-   - DOM & Selectors: Landmark `<section class="landing">` presenting display lead `What is your property worth?` and copy excerpt *"Independent property valuations by a registered valuer. Brisbane "* over `#fbfaf7` canvas and `#131a24` ink.
-   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#fbfaf7` background with `#131a24` headline `What is your property worth?`.
+   - DOM & Selectors: Landmark `<section class="landing">` presenting display lead `What is your property worth?` and copy excerpt *"Independent property valuations by a registered valuer. Brisbane "* over `#fbfaf7` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×2616px` mobile) sets `#fbfaf7` background with `#000000` headline `What is your property worth?`.
 3. **Primary Showcase & Content Grid (<section.cred-strip> — `A figure you can act on.`)**:
-   - DOM & Selectors: Landmark `<section class="cred-strip">` rendering section `A figure you can act on.` with copy *"Registered valuer · Valuers Registration Board of Queensland · Me"*, asset references (`favicon-rust.png`, `analytics.blackshard.com.au`, `fox-mark-rust.png`, `fox-run-first-v2.webp`), and grid rule `img { display: block;max-width: 100%;height: auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.cred-strip> — `A figure you can act on.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.55rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="cred-strip">` rendering section `A figure you can act on.` with copy *"Registered valuer · Valuers Registration Board of Queensland · Me"*, asset references (`analytics.blackshard.com.au`, `fox-mark-rust.png`, `fox-run-first-v2.webp`, `fox-run-p-first-v2.webp`), and grid rule `img { display: block;max-width: 100%;height: auto }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.cred-strip> — A figure you can act on.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 25.6px`) on desktop and Single-column vertical stack at `390px` viewport width with `0.55rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.standard> — `What do you need valued?`)**:
-   - DOM & Selectors: Landmark `<section class="standard standard-band">` framing `What do you need valued?` and `Meet the director` (*"Every property is inspected in person. Every figure is built from"*) with `#fafaf8` surface cards, `#d96b3f` accents, and `focus-visible { outline: 2px solid var(--rust);outline-offset: 3px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.standard> — `What do you need valued?`)` uses `3px`, `2px`, `50%`, `6px` radii, `#d96b3f` highlights, and assets (favicon-rust.png, analytics.blackshard.com.au, fox-mark-rust.png).
+   - DOM & Selectors: Landmark `<section class="standard standard-band">` framing `What do you need valued?` and `Meet the director` (*"Every property is inspected in person. Every figure is built from"*) with `#fafaf8` surface cards, `#d96b3f` accents, and `.nowrap { white-space: nowrap }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.standard> — What do you need valued?)** uses `3px`, `2px`, `50%`, `6px` radii, `#d96b3f` highlights, and assets (analytics.blackshard.com.au, fox-mark-rust.png, fox-run-first-v2.webp).
 5. **Colophon & Global Directory Footer (<footer.site-foot> — `https://foxvaluations.com.au`)**:
    - DOM & Selectors: Landmark `<footer class="site-foot">` anchoring `Property valuations Brisbane · F` footer links (`Valuations · The standard · From the den · Tools · About`), copy *"Houses, units and townhouses, for a purchase, a sale or peac"*, and `#dad8d0` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-foot> — `https://foxvaluations.com.au`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.55rem` lateral canvas padding with `25.6px` grid gap and attributes (data-website-id="dc310766-8aa8-41ef-af...", data-portrait="1", data-slot="svc-residential").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-foot> — https://foxvaluations.com.au)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `0.55rem` lateral canvas padding with `25.6px` grid gap and attributes (data-portrait="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Independent property valuations by a registered valuer. Brisbane based, Australia-..."*
@@ -308,9 +308,9 @@ Scaffold `foxvaluations-com-au` (`Property valuations Brisbane · Fox Valuations
 - **Extracted Stylesheet Rules (`foxvaluations-com-au`)**:
 - `html { scroll-behavior: smooth }`
 - `img { display: block;max-width: 100%;height: auto }`
-- `focus-visible { outline: 2px solid var(--rust);outline-offset: 3px }`
 - `.nowrap { white-space: nowrap }`
-- `.shell { max-width: var(--shell);margin: 0 auto;padding-inline: clamp(1.25rem, 4v... }`
+- `.site-head.is-stuck { border-bottom-color: var(--line) }`
+- `.wordmark { text-decoration: none;display: flex;align-items: baseline;gap: 0.45rem }`
 - **Per-Selector Transition Rules**:
 - **Selector `.site-head`**: `transition: border-color 0.3s var(--ease)` extracted from `foxvaluations-com-au` stylesheet.
 - **Selector `.site-nav a`**: `transition: border-color 0.2s, color 0.2s` extracted from `foxvaluations-com-au` stylesheet.
@@ -318,10 +318,11 @@ Scaffold `foxvaluations-com-au` (`Property valuations Brisbane · Fox Valuations
 - **Extracted Easing Curve (`cubic-bezier(0.22,1,0.36,1)`)**: Governs interactive state transitions across `<header.site-head>` and `<section.cred-strip>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.landing>` and `<section.cred-strip>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `4367px` across 6 distinct viewport chapters.
-- **Vertical Chapter Sequence**: What is your property worth? (0%) -> A figure you can act on. (25%) -> Meet the director (49%) -> Talk to a valuer (74%) -> Footer (98%) -> Footer (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor, borderColor` with `0.25s, 0.25s, 0.25s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/valuations/residential/` (detail, direct), `/about/` (about, direct), `/valuations/commercial/` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`foxvaluations-com-au`)**: Orchestrate `<section.landing>` (`What is your property worth?`, `64.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.22,1,0.36,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`foxvaluations-com-au`)**: Implement `native` progression up to `4367px` across `6` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`foxvaluations-com-au`)**: What is your property worth? (0%) -> A figure you can act on. (25%) -> Meet the director (49%) -> Talk to a valuer (74%) -> Footer (98%) -> Footer (100%).
+- **Hover Micro-Interaction (`foxvaluations-com-au` · `primary_cta`)**: Animate `backgroundColor, borderColor` with `0.25s, 0.25s, 0.25s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`foxvaluations-com-au`)**: Scaffold internal routes `/valuations/residential/` (detail, direct), `/about/` (about, direct), `/valuations/commercial/` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `foxvaluations-com-au`.

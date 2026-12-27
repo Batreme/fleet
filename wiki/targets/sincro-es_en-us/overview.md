@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: sincro-es_en-us"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://sincro.es/en/us/"
 final_url: "https://sincro.es/en/us/"
 status: analyzed

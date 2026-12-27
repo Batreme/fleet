@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-zrk-technology"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-zrk-technology"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Shahed interceptor with auto-guidance · Zirka** (`https://www.zrk.technology/`). Ukrainian interceptor drone Zirka for defeating UAV threats. Automatic target tracking, combat-proven technology, and an airspeed twice t...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#ffa500`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#050505` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#dddddd` primary typography and `#ffa500` accents.
@@ -61,9 +61,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#050505` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#dddddd` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#222222` | `.w-slider-nav-invert>div.w-active { background-color: #222222 }` |
+| **Elevated Surface / Card Substrate** | `#000000` | `.preloader._404 { background-color: #000000 }` |
 | **Interactive Accent / Highlight** | `#ffa500` | `.nav-link:hover { color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#333333` | live computed `footer` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#999999` | `.w-select::placeholder { color: #999999 }` |
 | **Structural Hairline Border** | `#3898ec` | `.w-select:focus { border-color: #3898ec }` |
 | **Variable Token (`--orange`)** | `#fc4f00` | `var(--orange)` in `:root` |
 
@@ -79,9 +79,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#
 | `--char` | `1` | Design System Custom Token |
 | `--www-zrk-technolo-bg` | `#050505` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--www-zrk-technolo-ink` | `#dddddd` | Primary Typography Ink (computed-derived) |
-| `--www-zrk-technolo-surface` | `#222222` | Surface Substrate (computed-derived) |
+| `--www-zrk-technolo-surface` | `#000000` | Surface Substrate (computed-derived) |
 | `--www-zrk-technolo-accent` | `#ffa500` | Interactive Accent (computed-derived) |
-| `--www-zrk-technolo-muted` | `#333333` | Secondary Ink (computed-derived) |
+| `--www-zrk-technolo-muted` | `#999999` | Secondary Ink (computed-derived) |
 | `--www-zrk-technolo-border` | `#3898ec` | Structural Border (computed-derived) |
 | `--www-zrk-technolo-container` | `97.7778rem` | Container Bound (computed-derived) |
 | `--www-zrk-technolo-gap` | `16px` | Grid Gutter (computed-derived) |
@@ -97,10 +97,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#
 - **Technical / Metadata Stack**: `Geist mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`).
-- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`).
-- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h1` (`font-size: 2em`).
+- **Section Heading (`H2`)**: live computed `h2` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`).
+- **Body Copy**: live computed `body` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,11 +110,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#
 - **Extracted Timing Functions**: `cubic-bezier(0.25,1,0.5,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-zrk-technology` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-zrk-technology` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-zrk-technology` stylesheet.
+- **Selector `.nav-link`**: `transition: color .35s` extracted from `www-zrk-technology` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.25,1,0.5,1)`)**: Governs interactive state transitions across `<header.header>` and `<main.main:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `35640px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `WebGL/Canvas`.
@@ -172,9 +172,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#050505` / `#
 2. **Hero Stage & Focal Lead (<main.main> — `Zirka is a Shahed interceptor with`)**:
    - Landmark `<main class="main">` presenting display lead `Zirka is a Shahed interceptor with auto-guidance` and copy excerpt *"i n t e r c e p t o r"* over `#050505` canvas and `#dddddd` ink.
 3. **Primary Showcase & Content Grid (<main.main:nth(2)> — `Z i r k a i s a S h a h e d i n t `)**:
-   - Landmark `<main class="main">` rendering section `Z i r k a i s a S h a h e d i n t e r c e p t o r...` with copy *"a u t o - g u i d a n c e"*, asset references (`cdn.prod.website-files.com`, `zirka-awwwards.webflow.shared.2f0...`, `6a4281712b40a844defb5fdd_180x180.png`, `6a1573e5debd7fd87a125ab4_180x180.png`), and grid rule `summary { display:block }`.
+   - Landmark `<main class="main">` rendering section `Z i r k a i s a S h a h e d i n t e r c e p t o r...` with copy *"a u t o - g u i d a n c e"*, asset references (`cdn.prod.website-files.com`, `zirka-awwwards.webflow.shared.2f0...`, `6a4281712b40a844defb5fdd_180x180.png`, `6a1573e5debd7fd87a125ab4_180x180.png`), and grid rule `dfn { font-style:italic }`.
 4. **Interactive Detail & Feature Matrix (<main.main:nth(3)> — `A l l U k r a i n i a n i n t e r `)**:
-   - Landmark `<main class="main">` framing `A l l U k r a i n i a n i n t e r c e p t i o n e...` and `F i r s t s t r i k e s o n U k r a i n e` (*"i n t e r c e p t i o n"*) with `#222222` surface cards, `#ffa500` accents, and `video { vertical-align:baseline;display:inline-block }`.
+   - Landmark `<main class="main">` framing `A l l U k r a i n i a n i n t e r c e p t i o n e...` and `F i r s t s t r i k e s o n U k r a i n e` (*"i n t e r c e p t i o n"*) with `#000000` surface cards, `#ffa500` accents, and `mark { color:000;background:ff0 }`.
 5. **Colophon & Global Directory Footer (<footer.footer-2> — `https://www.zrk.technology/`)**:
    - Landmark `<footer class="footer-2">` anchoring `Shahed interceptor with auto-gui` footer links (`EN · ua · Threat · Features · Effectiveness`), copy *"e x p e r i e n c e"*, and `#3898ec` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -219,9 +219,9 @@ Declare and consume these exact custom properties extracted from `www-zrk-techno
   --char: 1; /* Design System Custom Token (www-zrk-technology) */
   --www-zrk-technolo-bg: #050505; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (www-zrk-technology) */
   --www-zrk-technolo-ink: #dddddd; /* Primary Typography Ink (computed-derived) (www-zrk-technology) */
-  --www-zrk-technolo-surface: #222222; /* Surface Substrate (computed-derived) (www-zrk-technology) */
+  --www-zrk-technolo-surface: #000000; /* Surface Substrate (computed-derived) (www-zrk-technology) */
   --www-zrk-technolo-accent: #ffa500; /* Interactive Accent (computed-derived) (www-zrk-technology) */
-  --www-zrk-technolo-muted: #333333; /* Secondary Ink (computed-derived) (www-zrk-technology) */
+  --www-zrk-technolo-muted: #999999; /* Secondary Ink (computed-derived) (www-zrk-technology) */
   --www-zrk-technolo-border: #3898ec; /* Structural Border (computed-derived) (www-zrk-technology) */
   --www-zrk-technolo-container: 97.7778rem; /* Container Bound (computed-derived) (www-zrk-technology) */
   --www-zrk-technolo-gap: 16px; /* Grid Gutter (computed-derived) (www-zrk-technology) */
@@ -232,9 +232,9 @@ Declare and consume these exact custom properties extracted from `www-zrk-techno
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#050505` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#dddddd` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#222222` — grounded in `.w-slider-nav-invert>div.w-active { background-color: #222222 }`
+- **Elevated Surface / Card Substrate**: `#000000` — grounded in `.preloader._404 { background-color: #000000 }`
 - **Interactive Accent / Highlight**: `#ffa500` — grounded in `.nav-link:hover { color: orange }` (`#ffa500`)
-- **Secondary / Muted Copy**: `#333333` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#999999` — grounded in `.w-select::placeholder { color: #999999 }`
 - **Structural Hairline Border**: `#3898ec` — grounded in `.w-select:focus { border-color: #3898ec }`
 - **Variable Token (`--orange`)**: `#fc4f00` — grounded in `var(--orange)` in `:root`
 
@@ -252,28 +252,28 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Inter display`
 - **Body Font Stack**: `Inter display`
 - **Monospace / Technical Font Stack**: `Geist mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`)
-- **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`)
-- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h1` (`font-size: 2em`)
+- **H2 Section Rule**: live computed `h2` (`font-size: 72px`, `line-height: 63.36px`, `font-weight: 500`, `letter-spacing: -3.6px`); rule `)h2` (`font-size: 32px`, `line-height: 36px`)
+- **Body Copy Rule**: live computed `body` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); rule `)body` (`font-size: 14px`, `line-height: 20px`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 14px`, `line-height: 20px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-zrk-technology` (`Shahed interceptor with auto-guidance · Zirka`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `www-zrk-technology`)**:
    - DOM & Selectors: Landmark `<header class="header">` (`1440x96px`) hosting `Shahed interceptor with auto-guidanc` navigation (`EN · ua · Threat · Features · Effectiveness`), DOM attributes (`data-wf-domain="www.zrk.technology"`, `data-wf-page="6a6b45050da8002d7ece655a"`, `data-wf-site="6a6b45050da8002d7ece655c"`, `data-w-id="ede80d56-8c0e-ad0b-36..."`), and stylesheet rule `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `www-zrk-technology`)` (`www-zrk-technology`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(0.25,1,0.5,1)` transitions and links `EN · ua · Threat · Features · Effectiveness`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — www-zrk-technology)** (`www-zrk-technology`) adapts across `@media screen and (max-width:991px)`, `@media screen and (max-width:767px)`, `@media screen and (max-width:479px)`, `@media (min-width:768px)` with `cubic-bezier(0.25,1,0.5,1)` transitions and links `EN · ua · Threat · Features · Effectiveness`.
 2. **Hero Stage & Focal Lead (<main.main> — `Zirka is a Shahed interceptor with`)**:
    - DOM & Selectors: Landmark `<main class="main">` presenting display lead `Zirka is a Shahed interceptor with auto-guidance` and copy excerpt *"i n t e r c e p t o r"* over `#050505` canvas and `#dddddd` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#050505` background with `#dddddd` headline `Zirka is a Shahed interceptor with auto-guidance`.
 3. **Primary Showcase & Content Grid (<main.main:nth(2)> — `Z i r k a i s a S h a h e d i n t `)**:
-   - DOM & Selectors: Landmark `<main class="main">` rendering section `Z i r k a i s a S h a h e d i n t e r c e p t o r...` with copy *"a u t o - g u i d a n c e"*, asset references (`cdn.prod.website-files.com`, `zirka-awwwards.webflow.shared.2f0...`, `6a4281712b40a844defb5fdd_180x180.png`, `6a1573e5debd7fd87a125ab4_180x180.png`), and grid rule `summary { display:block }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<main.main:nth(2)> — `Z i r k a i s a S h a h e d i n t `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 97.7778rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `15.984px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<main class="main">` rendering section `Z i r k a i s a S h a h e d i n t e r c e p t o r...` with copy *"a u t o - g u i d a n c e"*, asset references (`cdn.prod.website-files.com`, `zirka-awwwards.webflow.shared.2f0...`, `6a4281712b40a844defb5fdd_180x180.png`, `6a1573e5debd7fd87a125ab4_180x180.png`), and grid rule `dfn { font-style:italic }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.main:nth(2)> — Z i r k a i s a S h a h e d i n t )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 97.7778rem`, `gap: 16px`) on desktop and Single-column vertical stack at `390px` viewport width with `15.984px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<main.main:nth(3)> — `A l l U k r a i n i a n i n t e r `)**:
-   - DOM & Selectors: Landmark `<main class="main">` framing `A l l U k r a i n i a n i n t e r c e p t i o n e...` and `F i r s t s t r i k e s o n U k r a i n e` (*"i n t e r c e p t i o n"*) with `#222222` surface cards, `#ffa500` accents, and `video { vertical-align:baseline;display:inline-block }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<main.main:nth(3)> — `A l l U k r a i n i a n i n t e r `)` uses `3px`, `100%`, `50%` radii, `#ffa500` highlights, and assets (cdn.prod.website-files.com, zirka-awwwards.webflow.shared.2f0..., 6a4281712b40a844defb5fdd_180x180.png).
+   - DOM & Selectors: Landmark `<main class="main">` framing `A l l U k r a i n i a n i n t e r c e p t i o n e...` and `F i r s t s t r i k e s o n U k r a i n e` (*"i n t e r c e p t i o n"*) with `#000000` surface cards, `#ffa500` accents, and `mark { color:000;background:ff0 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.main:nth(3)> — A l l U k r a i n i a n i n t e r )** uses `3px`, `100%`, `50%` radii, `#ffa500` highlights, and assets (cdn.prod.website-files.com, zirka-awwwards.webflow.shared.2f0..., 6a4281712b40a844defb5fdd_180x180.png).
 5. **Colophon & Global Directory Footer (<footer.footer-2> — `https://www.zrk.technology/`)**:
    - DOM & Selectors: Landmark `<footer class="footer-2">` anchoring `Shahed interceptor with auto-gui` footer links (`EN · ua · Threat · Features · Effectiveness`), copy *"e x p e r i e n c e"*, and `#3898ec` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer-2> — `https://www.zrk.technology/`)` aligns to `97.7778rem` (non-`@media` desktop container stylesheet rule) with `15.984px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.zrk.technology", data-wf-page="6a6b45050da8002d7ece655a", data-wf-site="6a6b45050da8002d7ece655c").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer-2> — https://www.zrk.technology/)** aligns to `97.7778rem` (non-`@media` desktop container stylesheet rule) with `15.984px` lateral canvas padding with `16px` grid gap and attributes (data-wf-domain="www.zrk.technology", data-wf-page="6a6b45050da8002d7ece655a", data-wf-site="6a6b45050da8002d7ece655c").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"i n t e r c e p t o r"*
@@ -285,19 +285,21 @@ Scaffold `www-zrk-technology` (`Shahed interceptor with auto-guidance · Zirka`)
 - **Primary Easing Functions**: `cubic-bezier(0.25,1,0.5,1)`
 - **Extracted Stylesheet Rules (`www-zrk-technology`)**:
 - `html { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans... }`
-- `summary { display:block }`
-- `video { vertical-align:baseline;display:inline-block }`
-- `template { display:none }`
-- `strong { font-weight:700 }`
+- `dfn { font-style:italic }`
+- `mark { color:000;background:ff0 }`
+- `sub { bottom:-.25em }`
+- `pre { overflow:auto }`
 - **Per-Selector Transition Rules**:
-- **Selector `.w-webflow-badge>img`**: `transition: unset` extracted from `www-zrk-technology` stylesheet.
 - **Selector `.w-slider-dot`**: `transition: background-color .1s,color .1s` extracted from `www-zrk-technology` stylesheet.
 - **Selector `.w-lightbox-control`**: `transition: all .3s` extracted from `www-zrk-technology` stylesheet.
+- **Selector `.nav-link`**: `transition: color .35s` extracted from `www-zrk-technology` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(0.25,1,0.5,1)`)**: Governs interactive state transitions across `<header.header>` and `<main.main:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Three.js / WebGL Canvas Pipeline, Lottie Vector Animation Player, Framer Motion Layout Physics with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, HTML5 `<canvas>` Interactive Viewport Surface, Lottie Vector Animation Player with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `35640px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Zirka is a Shahed intercept... (0%) -> Zirka is a Shahed intercept... (2%) -> Zirka is a Shahed intercept... (10%) -> Zirka is a Shahed intercept... (17%) -> Zirka is a Shahed intercept... (22%) -> Section @ 29% (29%) -> All Ukrainian interception... (39%) -> All Ukrainian interception... (41%).
+- **Dynamic Hero Entry Choreography (`www-zrk-technology`)**: Orchestrate `<main.main>` (`Zirka is a Shahed interceptor wit...`, `72.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,1,0.5,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-zrk-technology`)**: Implement `native` progression up to `35640px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-zrk-technology`)**: Zirka is a Shahed intercept... (0%) -> Zirka is a Shahed intercept... (2%) -> Zirka is a Shahed intercept... (10%) -> Zirka is a Shahed intercept... (17%) -> Zirka is a Shahed intercept... (22%) -> Section @ 29% (29%) -> All Ukrainian interception... (39%) -> All Ukrainian interception... (41%).
+- **Hover & State Micro-Physics (`www-zrk-technology`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.main>` and `<main.main:nth(2)>` with `cubic-bezier(0.25,1,0.5,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-zrk-technology`.

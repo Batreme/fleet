@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: awmedia-marketing"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "awmedia-marketing"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **AW Media & Marketing · UK Web Design Studio** (`https://awmedia.marketing/`). Award-winning web design for ambitious UK businesses. Sheffield-based, UK-wide. Bespoke when the project demands it, AI-accelerated when...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#f5f5f7` ink, `#ffffff` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#f5f5f7` primary typography and `#ffffff` accents.
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=14400px` / doc `16653px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `14px` lateral canvas padding with `2px` grid gap.
-- **Border Radius Scale**: `999px`, `.25rem`, `var(--radius-2xl)`, `var(--radius-xl)`.
+- **Border Radius Scale**: `999px`, `0.25rem`, `1rem`, `9999px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: 2px`).
@@ -98,10 +98,10 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Technical / Metadata Stack**: `SFMono-Regular`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 152.64px`, `line-height: 137.376px`, `font-weight: 700`, `letter-spacing: -8.3952px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`.
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 152.64px`, `line-height: 137.376px`, `font-weight: 700`, `letter-spacing: -8.3952px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `).hero-title` (`font-size: clamp(54px,10.6vw,176px)`, `line-height: .9`, `letter-spacing: -.055em`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 89.28px`, `line-height: 87.4944px`, `font-weight: 600`, `letter-spacing: -4.0176px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: clamp(38px,4.6vw,72px)`).
-- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: 16.5px`, `line-height: 1.62`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`.
+- **Body Copy**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 17px`, `line-height: 1.5`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -112,8 +112,8 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.nf-links .chip`**: `transition: color .25s` extracted from `awmedia-marketing` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `awmedia-marketing` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `awmedia-marketing` stylesheet.
+- **Selector `.aw-glow-border:before`**: `transition: opacity .4s` extracted from `awmedia-marketing` stylesheet.
+- **Selector `.aw-underline:after`**: `transition: transform .38s cubic-bezier(.4,0,.2,1)` extracted from `awmedia-marketing` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.built>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -172,13 +172,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `awmedia-marketing`)**:
-   - Landmark `<header class="nav">` (`1440x60px`) hosting `AW Media & Marketing · UK Web Design` navigation (`How We Work · Industries · About · Blog`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-liquid="cursor"`, `data-liquid="pill"`), and stylesheet rule `.cta.nf { min-height:100svh;padding:calc(var(--nav-h) + 9vh) 0 12vh;place-items:ce... }`.
+   - Landmark `<header class="nav">` (`1440x60px`) hosting `AW Media & Marketing · UK Web Design` navigation (`How We Work · Industries · About · Blog`), DOM attributes (`data-liquid="pill"`, `data-hero-media`, `data-src-webm="/glass/video/hero-cin..."`, `data-src-mp4="/glass/video/hero-cin..."`), and stylesheet rule `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Designed properly. Built faster.`)**:
    - Landmark `<section class="hero">` presenting display lead `Designed properly. Built faster.` and copy excerpt *"An award-⁠winning UK studio shipping bespoke websites at AI-⁠acce"* over `#000000` canvas and `#f5f5f7` ink.
 3. **Primary Showcase & Content Grid (<section.built> — `Built like this.`)**:
-   - Landmark `<section class="built">` rendering section `Built like this.` with copy *"UK Web Design Studio · Since 2016"*, asset references (`0dc02305a3505331-s.p.045lmq4bb63o...`, `aw-logo.png`, `04rv9lq_~p.97.css`, `0yrizplp3s9dt.css`), and grid rule `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`.
+   - Landmark `<section class="built">` rendering section `Built like this.` with copy *"UK Web Design Studio · Since 2016"*, asset references (`0dc02305a3505331-s.p.045lmq4bb63o...`, `aw-logo.png`, `04rv9lq_~p.97.css`, `0yrizplp3s9dt.css`), and grid rule `.nf-popular { margin-top:8vh }`.
 4. **Interactive Detail & Feature Matrix (<section.trusted> — `Award-winning design, AI-accelerat`)**:
-   - Landmark `<section class="trusted">` framing `Award-winning design, AI-accelerated where it cou...` and `From idea to live. Sites that ship.` (*"Designed properly."*) with `#111111` surface cards, `#ffffff` accents, and `.hero-sub.nf-sub { max-width:520px;margin-top:28px }`.
+   - Landmark `<section class="trusted">` framing `Award-winning design, AI-accelerated where it cou...` and `From idea to live. Sites that ship.` (*"Designed properly."*) with `#111111` surface cards, `#ffffff` accents, and `.nf-links { flex-wrap:wrap;justify-content:center;gap:10px;display:flex }`.
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://awmedia.marketing/`)**:
    - Landmark `<footer class="footer">` anchoring `AW Media & Marketing · UK Web De` footer links (`How We Work · Industries · About · Blog`), copy *"An award-winning UK studio shipping bespoke websites at AI-a"*, and `#1a1a1a` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -256,34 +256,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: 2px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `14px` horizontal padding
 - **Media Queries**: `@media (max-width:760px)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`
-- **Corner Radii**: `999px`, `.25rem`, `var(--radius-2xl)`, `var(--radius-xl)`
+- **Corner Radii**: `999px`, `0.25rem`, `1rem`, `9999px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Rethink Sans`
 - **Body Font Stack**: `Rethink Sans`
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
-- **H1 Display Rule**: live computed `h1` (`font-size: 152.64px`, `line-height: 137.376px`, `font-weight: 700`, `letter-spacing: -8.3952px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`
+- **H1 Display Rule**: live computed `h1` (`font-size: 152.64px`, `line-height: 137.376px`, `font-weight: 700`, `letter-spacing: -8.3952px`); CSS variables `--text-4xl: 2.25rem`, `--text-4xl--line-height: calc(2.5 / 2.25)`, `--text-5xl: 3rem`; rule `).hero-title` (`font-size: clamp(54px,10.6vw,176px)`, `line-height: .9`, `letter-spacing: -.055em`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 89.28px`, `line-height: 87.4944px`, `font-weight: 600`, `letter-spacing: -4.0176px`); CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`, `--text-3xl: 1.875rem`; rule `h2` (`font-size: clamp(38px,4.6vw,72px)`)
-- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `p` (`font-size: 16.5px`, `line-height: 1.62`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`
+- **Body Copy Rule**: live computed `body` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: 17px`, `line-height: 1.5`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 17px`, `line-height: 25.5px`, `font-weight: 400`); CSS variables `--text-xs: .75rem`, `--text-xs--line-height: calc(1 / .75)`, `--text-sm: .875rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `awmedia-marketing` (`AW Media & Marketing · UK Web Design Studio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `awmedia-marketing`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`1440x60px`) hosting `AW Media & Marketing · UK Web Design` navigation (`How We Work · Industries · About · Blog`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-liquid="cursor"`, `data-liquid="pill"`), and stylesheet rule `.cta.nf { min-height:100svh;padding:calc(var(--nav-h) + 9vh) 0 12vh;place-items:ce... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `awmedia-marketing`)` (`awmedia-marketing`) adapts across `@media (max-width:760px)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `How We Work · Industries · About · Blog`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`1440x60px`) hosting `AW Media & Marketing · UK Web Design` navigation (`How We Work · Industries · About · Blog`), DOM attributes (`data-liquid="pill"`, `data-hero-media`, `data-src-webm="/glass/video/hero-cin..."`, `data-src-mp4="/glass/video/hero-cin..."`), and stylesheet rule `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — awmedia-marketing)** (`awmedia-marketing`) adapts across `@media (max-width:760px)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.22,1,.36,1)` transitions and links `How We Work · Industries · About · Blog`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Designed properly. Built faster.`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Designed properly. Built faster.` and copy excerpt *"An award-⁠winning UK studio shipping bespoke websites at AI-⁠acce"* over `#000000` canvas and `#f5f5f7` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#f5f5f7` headline `Designed properly. Built faster.`.
 3. **Primary Showcase & Content Grid (<section.built> — `Built like this.`)**:
-   - DOM & Selectors: Landmark `<section class="built">` rendering section `Built like this.` with copy *"UK Web Design Studio · Since 2016"*, asset references (`0dc02305a3505331-s.p.045lmq4bb63o...`, `aw-logo.png`, `04rv9lq_~p.97.css`, `0yrizplp3s9dt.css`), and grid rule `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.built> — `Built like this.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="built">` rendering section `Built like this.` with copy *"UK Web Design Studio · Since 2016"*, asset references (`0dc02305a3505331-s.p.045lmq4bb63o...`, `aw-logo.png`, `04rv9lq_~p.97.css`, `0yrizplp3s9dt.css`), and grid rule `.nf-popular { margin-top:8vh }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.built> — Built like this.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: 2px`) on desktop and Single-column vertical stack at `390px` viewport width with `14px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.trusted> — `Award-winning design, AI-accelerat`)**:
-   - DOM & Selectors: Landmark `<section class="trusted">` framing `Award-winning design, AI-accelerated where it cou...` and `From idea to live. Sites that ship.` (*"Designed properly."*) with `#111111` surface cards, `#ffffff` accents, and `.hero-sub.nf-sub { max-width:520px;margin-top:28px }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.trusted> — `Award-winning design, AI-accelerat`)` uses `999px`, `.25rem`, `var(--radius-2xl)`, `var(--radius-xl)` radii, `#ffffff` highlights, and assets (0dc02305a3505331-s.p.045lmq4bb63o..., aw-logo.png, 04rv9lq_~p.97.css).
+   - DOM & Selectors: Landmark `<section class="trusted">` framing `Award-winning design, AI-accelerated where it cou...` and `From idea to live. Sites that ship.` (*"Designed properly."*) with `#111111` surface cards, `#ffffff` accents, and `.nf-links { flex-wrap:wrap;justify-content:center;gap:10px;display:flex }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.trusted> — Award-winning design, AI-accelerat)** uses `999px`, `0.25rem`, `1rem`, `9999px` radii, `#ffffff` highlights, and assets (0dc02305a3505331-s.p.045lmq4bb63o..., aw-logo.png, 04rv9lq_~p.97.css).
 5. **Colophon & Global Directory Footer (<footer.footer> — `https://awmedia.marketing/`)**:
    - DOM & Selectors: Landmark `<footer class="footer">` anchoring `AW Media & Marketing · UK Web De` footer links (`How We Work · Industries · About · Blog`), copy *"An award-winning UK studio shipping bespoke websites at AI-a"*, and `#1a1a1a` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.footer> — `https://awmedia.marketing/`)` aligns to `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `14px` lateral canvas padding with `2px` grid gap and attributes (data-precedence="next", data-precedence="next", data-liquid="cursor").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.footer> — https://awmedia.marketing/)** aligns to `1408px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `14px` lateral canvas padding with `2px` grid gap and attributes (data-liquid="pill", data-hero-media, data-src-webm="/glass/video/hero-cin...").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"An award-⁠winning UK studio shipping bespoke websites at AI-⁠accelerated speed. Tw..."*
@@ -294,23 +294,24 @@ Scaffold `awmedia-marketing` (`AW Media & Marketing · UK Web Design Studio`) wi
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.16,1,.3,1)`, `cubic-bezier(.22,1,.36,1)`
 - **Extracted Stylesheet Rules (`awmedia-marketing`)**:
-- `.cta.nf { min-height:100svh;padding:calc(var(--nav-h) + 9vh) 0 12vh;place-items:ce... }`
 - `.hero-title.nf-title { letter-spacing:-.05em;margin-top:3vh;font-size:clamp(38px,4.6vw,76px);li... }`
-- `.hero-sub.nf-sub { max-width:520px;margin-top:28px }`
 - `.nf-popular { margin-top:8vh }`
-- `.nf-popular .eyebrow { margin-bottom:18px }`
+- `.nf-links { flex-wrap:wrap;justify-content:center;gap:10px;display:flex }`
+- `.nf-links .chip:hover { color:fff }`
+- `small { font-size:80% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.nf-links .chip`**: `transition: color .25s` extracted from `awmedia-marketing` stylesheet.
-- **Selector `layer theme`**: `transition: .15s` extracted from `awmedia-marketing` stylesheet.
-- **Selector `.transition`**: `transition: var(--tw-ease,var(--default-transition-timing-function))` extracted from `awmedia-marketing` stylesheet.
+- **Selector `.aw-glow-border:before`**: `transition: opacity .4s` extracted from `awmedia-marketing` stylesheet.
+- **Selector `.aw-underline:after`**: `transition: transform .38s cubic-bezier(.4,0,.2,1)` extracted from `awmedia-marketing` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.built>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `16653px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger.
-- **Vertical Chapter Sequence**: Designed properly. Built fa... (0%) -> Built like this. (5%) -> #pain (22%) -> Renewafuel (38%) -> Stop paying multiple agenci... (54%) -> From brief to live site, in... (70%) -> From our blog, tips & tricks (86%) -> Everything you need to know (91%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`Work`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.6s, 0.6s, 0.3s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/blog` (listing, direct), `/work/apex-gym-glasgow` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`awmedia-marketing`)**: Orchestrate `<section.hero>` (`Designed properly. Built faster.`, `152.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`awmedia-marketing`)**: Implement `native` progression up to `16653px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`awmedia-marketing`)**: Designed properly. Built fa... (0%) -> Built like this. (5%) -> #pain (22%) -> Renewafuel (38%) -> Stop paying multiple agenci... (54%) -> From brief to live site, in... (70%) -> From our blog, tips & tricks (86%) -> Everything you need to know (91%).
+- **Navigation Drawer / Menu State (`awmedia-marketing`)**: Replicate interactive menu toggle (`Work`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`awmedia-marketing` · `primary_cta`)**: Animate `transform` with `0.6s, 0.6s, 0.3s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`awmedia-marketing`)**: Scaffold internal routes `/blog` (listing, direct), `/work/apex-gym-glasgow` (detail, direct), `/about` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `awmedia-marketing`.

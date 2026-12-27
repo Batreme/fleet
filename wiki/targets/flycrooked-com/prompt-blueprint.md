@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: flycrooked-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "flycrooked-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 1
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#ff3d81`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#c9cdd4`)"
 ---
 
 # UI Design System & Master Generation Blueprint: flycrooked-com
@@ -30,12 +30,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Crow · Trip planner and flight finder for iPhone** (`https://flycrooked.com/`). Your iPhone travel companion. Plan a trip, compare flight routes, track delays and gate changes, and carry a blunt local guide when you l...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#ff3d81`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#c9cdd4`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff5f8` primary typography and `#ff3d81` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff5f8` primary typography and `#c9cdd4` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Barlow Condensed` for display copy (`FLY CROOKED.`) with `Barlow` and `mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 28px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 28px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -62,11 +62,12 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 | **Primary Canvas Substrate** | `#ad2450` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#fff5f8` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#1c1e24` | `var(--panel-black)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff3d81` | `var(--accent)` in `:root` |
-| **Secondary / Muted Copy** | `#9197a1` | `var(--eg-muted)` in `:root` |
+| **Interactive Accent / Highlight** | `#c9cdd4` | `.hn-link { color: #c9cdd4 }` |
+| **Secondary / Muted Copy** | `#bec2ca` | `var(--cp-muted)` in `:root` |
 | **Structural Hairline Border** | `#33373f` | `var(--surface-line)` in `:root` |
 | **Variable Token (`--concourse`)** | `#eceff3` | `var(--concourse)` in `:root` |
 | **Variable Token (`--sign-black`)** | `#17181c` | `var(--sign-black)` in `:root` |
+| **Variable Token (`--accent`)** | `#ff3d81` | `var(--accent)` in `:root` |
 | **Variable Token (`--night`)** | `#0e0f13` | `var(--night)` in `:root` |
 | **Variable Token (`--surface`)** | `#1e2128` | `var(--surface)` in `:root` |
 | **Variable Token (`--ink`)** | `#1b1c21` | `var(--ink)` in `:root` |
@@ -108,9 +109,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 - **Technical / Metadata Stack**: `mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display","display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`).
+- **Hero Display (`H1`)**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display", "display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); rule `h2` (`letter-spacing: -.005em`).
-- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body","body Fallback"`; rule `p` (`font-size: 16px`, `line-height: 1.75`).
+- **Body Copy**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body", "body Fallback"`; rule `)body` (`font-size: 15px`, `line-height: 1.5`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 500`); CSS variables `--mono: var(--font-mono),ui-monospace,"SF Mono",Menlo,monospace`, `--font-mono: "mono"`, `--default-mono-font-family: var(--font-mono)`; rule `nav` (`font-size: 15px`, `font-weight: 500`).
 
 ---
@@ -123,9 +124,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 ### Per-Element Transition & Choreography Rules
 - **Selector `#crow-story .crow`**: `transition: transform .9s cubic-bezier(.22,1,.36,1)` extracted from `flycrooked-com` stylesheet.
 - **Selector `#crow-story .how`**: `transition: background-color .3s,color .3s` extracted from `flycrooked-com` stylesheet.
-- **Selector `#crow-story .how .dot`**: `transition: transform .45s cubic-bezier(.22,1,.36,1)` extracted from `flycrooked-com` stylesheet.
+- **Selector `#crow-story .say small`**: `transition: opacity .25s` extracted from `flycrooked-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.js>` and `<section.one>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `48600px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -144,14 +145,14 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: FLY CROOKED.                                                   | │
-│ | Substrate: #ad2450 | Ink: #fff5f8 | Accent: #ff3d81                | │
+│ | Substrate: #ad2450 | Ink: #fff5f8 | Accent: #c9cdd4                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.one>) max-w: 1680px                        | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | F l y c r o o k e d .        |  | I’m the travel AI with opini | | │
+│ | | F l y c r o o k e d .        |  | Most apps leave when you lan | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.side>) — Most apps leave when              | │
+│ | DETAIL MODULE (<section.side>) — Day three. The temple             | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.foot>       ) | https://flycrooked.com/              │
 └────────────────────────────────────────────────────────────────────────┘
@@ -169,9 +170,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE STACK (<section.one>) — 1-Col Stack                       | │
 │ | [ Item 1: F l y c r o o k e d .                                  ] | │
-│ | [ Item 2: I’m the travel AI with opinions. I plan your tri       ] | │
+│ | [ Item 2: Most apps leave when you land.                         ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.side>) — 1-Col (Most apps leave wh)         | │
+│ | DETAIL STACK (<section.side>) — 1-Col (Day three. The tem)         | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.foot>       ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -179,15 +180,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.js> — `flycrooked-com`)**:
-   - Landmark `<nav class="js">` (`1440x105px`) hosting `Crow · Trip planner and flight finde` navigation (`Crow · Guides · Get Crow`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="story"`, `data-booted="1"`), and stylesheet rule `.__className_2063d3 { font-family:display,display Fallback }`.
+   - Landmark `<nav class="js">` (`1440x105px`) hosting `Crow · Trip planner and flight finde` navigation (`Crow · Guides · Get Crow`), DOM attributes (`data-booted="1"`, `data-mode="false"`, `data-year`), and stylesheet rule `.__className_2063d3 { font-family:display,display Fallback }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `FLY CROOKED.`)**:
-   - Landmark `<section class="hero one">` presenting display lead `FLY CROOKED.` and copy excerpt *"F l y c r o o k e d ."* over `#ad2450` canvas and `#fff5f8` ink.
+   - Landmark `<section class="hero one">` presenting display lead `FLY CROOKED.` and copy excerpt *"I’m the travel AI with opinions. I plan your trip, come along for"* over `#ad2450` canvas and `#fff5f8` ink.
 3. **Primary Showcase & Content Grid (<section.one> — `F l y c r o o k e d .`)**:
-   - Landmark `<section class="hero one">` rendering section `F l y c r o o k e d .` with copy *"I’m the travel AI with opinions. I plan your trip, come along for"*, asset references (`06ac09dcb8ec7d56.p.woff2`, `4224042929936d69-s.p.woff2`, `422bb7078d9b61dc.p.woff2`, `532b6dda9c49d302-s.p.woff2`), and grid rule `.__variable_2063d3 { --font-display:"display","display Fallback" }`.
-4. **Interactive Detail & Feature Matrix (<section.side> — `I’m the travel AI with opinions. I`)**:
-   - Landmark `<section class="hero one">` framing `I’m the travel AI with opinions. I plan your tri` and `Most apps leave when you land.` (*"Most apps leave when you land."*) with `#1c1e24` surface cards, `#ff3d81` accents, and `.__className_c3828f { font-family:mono }`.
+   - Landmark `<section class="hero one">` rendering section `F l y c r o o k e d .` with copy *"Most apps leave when you land."*, asset references (`06ac09dcb8ec7d56.p.woff2`, `4224042929936d69-s.p.woff2`, `422bb7078d9b61dc.p.woff2`, `532b6dda9c49d302-s.p.woff2`), and grid rule `.__className_c3828f { font-family:mono }`.
+4. **Interactive Detail & Feature Matrix (<section.side> — `Most apps leave when you land.`)**:
+   - Landmark `<section class="hero one">` framing `Most apps leave when you land.` and `Day three. The temple, early.` (*"Day three. The temple, early."*) with `#1c1e24` surface cards, `#c9cdd4` accents, and `.__className_b7c917 { font-family:body,body Fallback }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://flycrooked.com/`)**:
-   - Landmark `<footer class="foot">` anchoring `Crow · Trip planner and flight f` footer links (`Crow · Guides · Get Crow`), copy *"Day three. The temple, early."*, and `#33373f` structural dividers.
+   - Landmark `<footer class="foot">` anchoring `Crow · Trip planner and flight f` footer links (`Crow · Guides · Get Crow`), copy *"So I moved you under cover."*, and `#33373f` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `FLY CROOKED.` · sticky/fixed elements: `4`
 - **Step 02** (`y=850px`, `2%`): Active landmark `FLY CROOKED.` · sticky/fixed elements: `4`
@@ -211,13 +212,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `flycrooked-com` (**Crow · Trip planner and flight finder for iPhone** — `https://flycrooked.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#ff3d81`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#ad2450` / `#c9cdd4`).
 - **Identity & Domain Context**: Your iPhone travel companion. Plan a trip, compare flight routes, track delays and gate changes, and carry a blunt local guide when you l...
-- **Primary Substrate**: `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fff5f8`, **Accent / Highlight**: `#ff3d81`.
+- **Primary Substrate**: `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#fff5f8`, **Accent / Highlight**: `#c9cdd4`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff5f8` primary typography and `#ff3d81` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ad2450` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#fff5f8` primary typography and `#c9cdd4` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Barlow Condensed` for display copy (`FLY CROOKED.`) with `Barlow` and `mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 28px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1680px` container bounds (`gap: 28px`, padding `43.2px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `flycrooked-com` in your global stylesheet:
@@ -247,11 +248,12 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ad2450` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#fff5f8` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#1c1e24` — grounded in `var(--panel-black)` in `:root`
-- **Interactive Accent / Highlight**: `#ff3d81` — grounded in `var(--accent)` in `:root`
-- **Secondary / Muted Copy**: `#9197a1` — grounded in `var(--eg-muted)` in `:root`
+- **Interactive Accent / Highlight**: `#c9cdd4` — grounded in `.hn-link { color: #c9cdd4 }`
+- **Secondary / Muted Copy**: `#bec2ca` — grounded in `var(--cp-muted)` in `:root`
 - **Structural Hairline Border**: `#33373f` — grounded in `var(--surface-line)` in `:root`
 - **Variable Token (`--concourse`)**: `#eceff3` — grounded in `var(--concourse)` in `:root`
 - **Variable Token (`--sign-black`)**: `#17181c` — grounded in `var(--sign-black)` in `:root`
+- **Variable Token (`--accent`)**: `#ff3d81` — grounded in `var(--accent)` in `:root`
 - **Variable Token (`--night`)**: `#0e0f13` — grounded in `var(--night)` in `:root`
 - **Variable Token (`--surface`)**: `#1e2128` — grounded in `var(--surface)` in `:root`
 - **Variable Token (`--ink`)**: `#1b1c21` — grounded in `var(--ink)` in `:root`
@@ -277,53 +279,55 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Display Font Stack**: `Barlow Condensed`
 - **Body Font Stack**: `Barlow`
 - **Monospace / Technical Font Stack**: `mono`
-- **H1 Display Rule**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display","display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`)
+- **H1 Display Rule**: live computed `h1` (`font-size: 262.74px`, `line-height: 215.447px`, `font-weight: 900`, `letter-spacing: -1.3137px`); CSS variables `--display: var(--font-display),"Arial Narrow",Arial,sans-serif`, `--font-display: "display", "display Fallback"`, `--font-display-italic: "Crow Barlow Italic"`; rule `h1` (`letter-spacing: -.005em`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); rule `h2` (`letter-spacing: -.005em`)
-- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body","body Fallback"`; rule `p` (`font-size: 16px`, `line-height: 1.75`)
+- **Body Copy Rule**: live computed `body` (`font-size: 18px`, `line-height: 27px`, `font-weight: 400`); CSS variables `--body: var(--font-body),-apple-system,"Segoe UI",sans-serif`, `--font-body: "body", "body Fallback"`; rule `)body` (`font-size: 15px`, `line-height: 1.5`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 15px`, `line-height: 22.5px`, `font-weight: 500`); CSS variables `--mono: var(--font-mono),ui-monospace,"SF Mono",Menlo,monospace`, `--font-mono: "mono"`, `--default-mono-font-family: var(--font-mono)`; rule `nav` (`font-size: 15px`, `font-weight: 500`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `flycrooked-com` (`Crow · Trip planner and flight finder for iPhone`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.js> — `flycrooked-com`)**:
-   - DOM & Selectors: Landmark `<nav class="js">` (`1440x105px`) hosting `Crow · Trip planner and flight finde` navigation (`Crow · Guides · Get Crow`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="story"`, `data-booted="1"`), and stylesheet rule `.__className_2063d3 { font-family:display,display Fallback }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.js> — `flycrooked-com`)` (`flycrooked-com`) adapts across `@media (max-width:374px)`, `@media (max-width:699px)`, `@media (max-width:820px)`, `@media (min-width:40rem)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Crow · Guides · Get Crow`.
+   - DOM & Selectors: Landmark `<nav class="js">` (`1440x105px`) hosting `Crow · Trip planner and flight finde` navigation (`Crow · Guides · Get Crow`), DOM attributes (`data-booted="1"`, `data-mode="false"`, `data-year`), and stylesheet rule `.__className_2063d3 { font-family:display,display Fallback }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.js> — flycrooked-com)** (`flycrooked-com`) adapts across `@media (max-width:374px)`, `@media (max-width:699px)`, `@media (max-width:820px)`, `@media (min-width:40rem)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Crow · Guides · Get Crow`.
 2. **Hero Stage & Focal Lead (<section.hero> — `FLY CROOKED.`)**:
-   - DOM & Selectors: Landmark `<section class="hero one">` presenting display lead `FLY CROOKED.` and copy excerpt *"F l y c r o o k e d ."* over `#ad2450` canvas and `#fff5f8` ink.
+   - DOM & Selectors: Landmark `<section class="hero one">` presenting display lead `FLY CROOKED.` and copy excerpt *"I’m the travel AI with opinions. I plan your trip, come along for"* over `#ad2450` canvas and `#fff5f8` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ad2450` background with `#fff5f8` headline `FLY CROOKED.`.
 3. **Primary Showcase & Content Grid (<section.one> — `F l y c r o o k e d .`)**:
-   - DOM & Selectors: Landmark `<section class="hero one">` rendering section `F l y c r o o k e d .` with copy *"I’m the travel AI with opinions. I plan your trip, come along for"*, asset references (`06ac09dcb8ec7d56.p.woff2`, `4224042929936d69-s.p.woff2`, `422bb7078d9b61dc.p.woff2`, `532b6dda9c49d302-s.p.woff2`), and grid rule `.__variable_2063d3 { --font-display:"display","display Fallback" }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.one> — `F l y c r o o k e d .`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.side> — `I’m the travel AI with opinions. I`)**:
-   - DOM & Selectors: Landmark `<section class="hero one">` framing `I’m the travel AI with opinions. I plan your tri` and `Most apps leave when you land.` (*"Most apps leave when you land."*) with `#1c1e24` surface cards, `#ff3d81` accents, and `.__className_c3828f { font-family:mono }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.side> — `I’m the travel AI with opinions. I`)` uses `99px`, `999px`, `50%`, `14px` radii, `#ff3d81` highlights, and assets (06ac09dcb8ec7d56.p.woff2, 4224042929936d69-s.p.woff2, 422bb7078d9b61dc.p.woff2).
+   - DOM & Selectors: Landmark `<section class="hero one">` rendering section `F l y c r o o k e d .` with copy *"Most apps leave when you land."*, asset references (`06ac09dcb8ec7d56.p.woff2`, `4224042929936d69-s.p.woff2`, `422bb7078d9b61dc.p.woff2`, `532b6dda9c49d302-s.p.woff2`), and grid rule `.__className_c3828f { font-family:mono }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.one> — F l y c r o o k e d .)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1680px`, `gap: 28px`) on desktop and Single-column vertical stack at `390px` viewport width with `43.2px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<section.side> — `Most apps leave when you land.`)**:
+   - DOM & Selectors: Landmark `<section class="hero one">` framing `Most apps leave when you land.` and `Day three. The temple, early.` (*"Day three. The temple, early."*) with `#1c1e24` surface cards, `#c9cdd4` accents, and `.__className_b7c917 { font-family:body,body Fallback }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.side> — Most apps leave when you land.)** uses `99px`, `999px`, `50%`, `14px` radii, `#c9cdd4` highlights, and assets (06ac09dcb8ec7d56.p.woff2, 4224042929936d69-s.p.woff2, 422bb7078d9b61dc.p.woff2).
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://flycrooked.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="foot">` anchoring `Crow · Trip planner and flight f` footer links (`Crow · Guides · Get Crow`), copy *"Day three. The temple, early."*, and `#33373f` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.foot> — `https://flycrooked.com/`)` aligns to `1680px` (non-`@media` desktop container stylesheet rule) with `43.2px` lateral canvas padding with `28px` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="story").
+   - DOM & Selectors: Landmark `<footer class="foot">` anchoring `Crow · Trip planner and flight f` footer links (`Crow · Guides · Get Crow`), copy *"So I moved you under cover."*, and `#33373f` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.foot> — https://flycrooked.com/)** aligns to `1680px` (non-`@media` desktop container stylesheet rule) with `43.2px` lateral canvas padding with `28px` grid gap and attributes (data-booted="1", data-mode="false", data-year).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
-- Copy Excerpt 1: *"F l y c r o o k e d ."*
-- Copy Excerpt 2: *"I’m the travel AI with opinions. I plan your trip, come along for it, and remember..."*
-- Copy Excerpt 3: *"Most apps leave when you land."*
-- Copy Excerpt 4: *"Day three. The temple, early."*
+- Copy Excerpt 1: *"I’m the travel AI with opinions. I plan your trip, come along for it, and remember..."*
+- Copy Excerpt 2: *"Most apps leave when you land."*
+- Copy Excerpt 3: *"Day three. The temple, early."*
+- Copy Excerpt 4: *"So I moved you under cover."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.2,.8,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`flycrooked-com`)**:
 - `.__className_2063d3 { font-family:display,display Fallback }`
-- `.__variable_2063d3 { --font-display:"display","display Fallback" }`
 - `.__className_c3828f { font-family:mono }`
-- `.__variable_c3828f { --font-mono:"mono" }`
 - `.__className_b7c917 { font-family:body,body Fallback }`
+- `crow-story button { font:inherit;color:inherit;background:none;border:0;cursor:pointer }`
+- `crow-story .hero { position:relative;height:100svh;min-height:700px;overflow:hidden;transfo... }`
 - **Per-Selector Transition Rules**:
 - **Selector `#crow-story .crow`**: `transition: transform .9s cubic-bezier(.22,1,.36,1)` extracted from `flycrooked-com` stylesheet.
 - **Selector `#crow-story .how`**: `transition: background-color .3s,color .3s` extracted from `flycrooked-com` stylesheet.
-- **Selector `#crow-story .how .dot`**: `transition: transform .45s cubic-bezier(.22,1,.36,1)` extracted from `flycrooked-com` stylesheet.
+- **Selector `#crow-story .say small`**: `transition: opacity .25s` extracted from `flycrooked-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.js>` and `<section.one>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `48600px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: FLY CROOKED. (0%) -> FLY CROOKED. (2%) -> Section @ 7% (7%) -> Section @ 12% (12%) -> Section @ 18% (18%) -> Section @ 23% (23%) -> Section @ 29% (29%) -> Section @ 30% (30%).
-- **Multi-Page Routes**: Scaffold internal routes `/guides` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`flycrooked-com`)**: Orchestrate `<section.hero>` (`FLY CROOKED.`, `262.7px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`flycrooked-com`)**: Implement `native` progression up to `48600px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`flycrooked-com`)**: FLY CROOKED. (0%) -> FLY CROOKED. (2%) -> Section @ 7% (7%) -> Section @ 12% (12%) -> Section @ 18% (18%) -> Section @ 23% (23%) -> Section @ 29% (29%) -> Section @ 30% (30%).
+- **Hover & State Micro-Physics (`flycrooked-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero>` and `<section.one>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`flycrooked-com`)**: Scaffold internal routes `/guides` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `flycrooked-com`.

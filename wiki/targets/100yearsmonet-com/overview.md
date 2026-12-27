@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: 100yearsmonet-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://100yearsmonet.com"
 final_url: "https://100yearsmonet.com/"
 status: analyzed

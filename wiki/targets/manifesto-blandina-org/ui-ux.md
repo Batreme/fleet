@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: manifesto-blandina-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `manifesto-blandina-org` (**Connect, Create, Change: Manifesto of Blandina**)
 - **Production URL**: [https://manifesto.blandina.org/](https://manifesto.blandina.org/)
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×828px`, Mobile `390×872px`)
-- **Visual Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#edece8` / `#ffa500`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#edece8` / `#962a08`)
 - **Summary**: Manifesto of Blandina: connect with yourself, create the life you want, change the world. Yoga, mindfulness and meditation in Padua, the...
 - **Total Clean CSS Variables Extracted**: `97` (curated live-grounded set below)
 
@@ -36,16 +36,16 @@ http_status: 200
 |---|---|---|
 | **Primary Canvas Substrate** | `#edece8` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#1d150c` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffa500` | `.-bg-purple { background-color: orange }` (`#ffa500`) |
-| **Interactive Accent / Highlight** | `#ffa500` | `.-bg-purple { background-color: orange }` (`#ffa500`) |
-| **Secondary / Muted Copy** | `#fa712a` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#fa712a` | hairline divider derived from live computed `p` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#e3e1dd` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#962a08` | `html.-at-foot { background-color: #962a08 }` |
+| **Secondary / Muted Copy** | `#a54d25` | live computed `h2` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#bfbdb8` | calibrated hairline divider step between `#edece8` and `#1d150c` |
 | **Variable Token (`--color-white`)** | `#ffffff` | `var(--color-white)` in `:root` |
 | **Variable Token (`--color-bark-green`)** | `#4a4f32` | `var(--color-bark-green)` in `:root` |
 | **Variable Token (`--color-field-green`)** | `#9c9873` | `var(--color-field-green)` in `:root` |
 | **Variable Token (`--color-sand`)** | `#b59972` | `var(--color-sand)` in `:root` |
-| **Variable Token (`--color-terracotta`)** | `#a54d25` | `var(--color-terracotta)` in `:root` |
 | **Variable Token (`--color-black`)** | `#0f0f0f` | `var(--color-black)` in `:root` |
+| **Variable Token (`--color-orange`)** | `#fa712a` | `var(--color-orange)` in `:root` |
 
 ---
 
@@ -73,12 +73,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.inspirational-gallery__head> — `manifesto-blandina-org`)**:
-   - Landmark `<header class="inspirational-gallery__head">` (`1400x34px`) hosting `Connect, Create, Change: Manifesto o` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-cb3bbcd5`, `data-v-59ccf550`, `data-cursor="hide"`, `data-v-ba6e3b8d`), and stylesheet rule `property --line-bottom { syntax:"<length>";inherits:true;initial-value:360px }`.
+   - Landmark `<header class="inspirational-gallery__head">` (`1400x34px`) hosting `Connect, Create, Change: Manifesto o` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-v-cb3bbcd5`, `data-v-59ccf550`, `data-cursor="hide"`, `data-v-ba6e3b8d`), and stylesheet rule `.-is-hidden { display:none!important }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Blandina`)**:
    - Landmark `<section class="hero hero--fx">` presenting display lead `Blandina` and copy excerpt *"CLICK ANYWHERE TO ENTER WITH SOUND"* over `#edece8` canvas and `#1d150c` ink.
 3. **Primary Showcase & Content Grid (<section.the-intro> — `Everything begins within.`)**:
-   - Landmark `<section class="the-intro home-h__panel">` rendering section `Everything begins within.` with copy *"Connect with yourself,Create the life you want,Change the world. "*, asset references (`embeds.iubenda.com`, `cdn.iubenda.com`, `entry.D6Uwv4sb.css`, `useSmokeLayer.C7tBsLdG.css`), and grid rule `.-is-hidden { display:none!important }`.
+   - Landmark `<section class="the-intro home-h__panel">` rendering section `Everything begins within.` with copy *"Connect with yourself,Create the life you want,Change the world. "*, asset references (`embeds.iubenda.com`, `cdn.iubenda.com`, `entry.D6Uwv4sb.css`, `useSmokeLayer.C7tBsLdG.css`), and grid rule `.-bg-white { background-color:var(--color-ivory);color:var(--color-soft-black) }`.
 4. **Interactive Detail & Feature Matrix (<section.immersive-video> — `Connect with yourself`)**:
-   - Landmark `<section class="immersive-video home-h__panel">` framing `Connect with yourself` and `Create the life you want` (*"Connect with yourself,Create the life you want,Change the world."*) with `#ffa500` surface cards, `#ffa500` accents, and `.-is-mobile { display:none!important }`.
+   - Landmark `<section class="immersive-video home-h__panel">` framing `Connect with yourself` and `Create the life you want` (*"Connect with yourself,Create the life you want,Change the world."*) with `#e3e1dd` surface cards, `#962a08` accents, and `.-bg-beige { background-color:var(--color-ivory);color:var(--color-soft-black) }`.
 5. **Colophon & Global Directory Footer (<footer.the-footer> — `https://manifesto.blandina.org/`)**:
-   - Landmark `<footer class="the-footer">` anchoring `Connect, Create, Change: Manifes` footer links (`Overview · Index · Archive · About · Contact`), copy *"Connect with yourself,"*, and `#fa712a` structural dividers.
+   - Landmark `<footer class="the-footer">` anchoring `Connect, Create, Change: Manifes` footer links (`Overview · Index · Archive · About · Contact`), copy *"A different way of being"*, and `#bfbdb8` structural dividers.

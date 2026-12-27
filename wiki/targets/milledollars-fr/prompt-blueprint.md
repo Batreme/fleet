@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: milledollars-fr"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "milledollars-fr"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 6
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#00adef`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#e0dee1` / `#875be5`)"
 ---
 
 # UI Design System & Master Generation Blueprint: milledollars-fr
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **MilleDollars** (`https://milledollars.fr/`). Creative bureau focused on high-end video production. Working worldwide.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#00adef`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#e0dee1` / `#875be5`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#00adef` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#875be5` accents.
   - **Grounded Typographic Hierarchy**: Uses `ABCDiatype` across display (`MilleDollars`) and body copy, paired with `Inconsolata` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 4px`, padding `1.25rem`) with `cubic-bezier(.55,.085,.68,.53)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 4px`, padding `1.25rem`) with `cubic-bezier(.55,.085,.68,.53)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 - **Captured Journey Filmstrips**: Desktop `1280×4968px` (`assets/desktop-journey.webp`, `6` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1200px` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `1.25rem` lateral canvas padding with `4px` grid gap.
-- **Border Radius Scale**: `50%`, `.625rem`, `.5rem`, `.4rem`.
+- **Border Radius Scale**: `50%`, `0.625rem`, `0.5rem`, `0.4rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 4px`).
@@ -62,7 +62,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 | **Primary Canvas Substrate** | `#e0dee1` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `header` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffffff` | `var(--cc-bg)` in `:root` |
-| **Interactive Accent / Highlight** | `#00adef` | `areLink_module_shareButton__cb9... { color: #00adef }` |
+| **Interactive Accent / Highlight** | `#875be5` | `.ControlBarButton_module_paywal... { background: #875be5 }` |
 | **Secondary / Muted Copy** | `#5e6266` | `var(--cc-secondary-color)` in `:root` |
 | **Structural Hairline Border** | `#ffffff` | `var(--accent-border-color)` in `:root` |
 
@@ -96,10 +96,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 - **Technical / Metadata Stack**: `Inconsolata`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 400`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 18px`, `line-height: 18px`, `font-weight: 400`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-weight: 400`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -110,10 +110,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.a-lines_inner`**: `transition: transform .26s cubic-bezier(.55,.085,.68,.53) var(--delay-out,0s)` extracted from `milledollars-fr` stylesheet.
-- **Selector `.a-lines.-instant .a-lines_inner`**: `transition: 0s` extracted from `milledollars-fr` stylesheet.
-- **Selector `-inview .a-lines.-controlled .a-l...`**: `transition: 1.5s` extracted from `milledollars-fr` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.55,.085,.68,.53)`)**: Governs interactive state transitions across `<header.c-header>` and `<section.sr-only:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.o-header-top-item`**: `transition: color .2s linear` extracted from `milledollars-fr` stylesheet.
+- **Selector `.c-works-item_line`**: `transition: opacity .2s linear` extracted from `milledollars-fr` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.55,.085,.68,.53)`)**: Governs interactive state transitions across `<header.c-header>` and `<main.c-preloader>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `6` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -130,16 +130,16 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 │ ====================================================================== │
 │ [ <header.c-header> (1440x64px)       | Home · Works · Info · Contac ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.sr-only> (w=1440px)                           | │
+│ | HERO STAGE: <main.lenis-stopped> (w=1440px)                        | │
 │ | H1: MilleDollars                                                   | │
-│ | Substrate: #e0dee1 | Ink: #000000 | Accent: #00adef                | │
+│ | Substrate: #e0dee1 | Ink: #000000 | Accent: #875be5                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.sr-only:nth(2)>) max-w: 1200px             | │
+│ | SHOWCASE GRID (<main.c-preloader>) max-w: 1200px                   | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | The Dazzling Division        |  | Ultimate Shield              | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.sr-only:nth(3)>) — Eternal Snow            | │
+│ | DETAIL MODULE (<main.c-preloader_logo>) — Eternal Snow             | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.c-preloader-) | https://milledollars.fr/             │
 └────────────────────────────────────────────────────────────────────────┘
@@ -152,14 +152,14 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 │ ====================================================================== │
 │ [ HEADER BAR (<header.c-header>       ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.sr-only>) — 390px Vertical Lead               | │
+│ | HERO STAGE (<main.lenis-stopped>) — 390px Vertical Lead            | │
 │ | H1: MilleDollars                                                   | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.sr-only:nth(2) — 1-Col Stack              | │
+│ | SHOWCASE STACK (<main.c-preloader>) — 1-Col Stack                  | │
 │ | [ Item 1: The Dazzling Division                                  ] | │
 │ | [ Item 2: Ultimate Shield                                        ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.sr-only:nth(3)>) — 1-Col (Eternal Snow)     | │
+│ | DETAIL STACK (<main.c-preloader_logo>) — 1-Col (Eternal Snow)      | │
 │ ---------------------------------------------------------------------- │
 │ [ FOOTER (<footer.c-preloader-) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
@@ -167,15 +167,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.c-header> — `milledollars-fr`)**:
-   - Landmark `<header class="c-header">` (`1440x64px`) hosting `MilleDollars` navigation (`Home · Works · Info · Contact`), DOM attributes (`data-hid="prismic-preview"`, `data-hid="jsonld-seo"`, `data-symbol="logo"`, `data-symbol="logo-mille"`), and stylesheet rule `.a-mask-lines_inner-mask { margin-bottom:-.2lh }`.
-2. **Hero Stage & Focal Lead (<section.sr-only> — `MilleDollars`)**:
-   - Landmark `<section class="sr-only">` presenting display lead `MilleDollars` and copy excerpt *"Creative bureau focused on high-end video production. Working wor"* over `#e0dee1` canvas and `#000000` ink.
-3. **Primary Showcase & Content Grid (<section.sr-only:nth(2)> — `The Dazzling Division`)**:
-   - Landmark `<section class="sr-only">` rendering section `The Dazzling Division` with copy *"The Dazzling Division — Richard Mille (2026)"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `prismic.min.js`, `css2`), and grid rule `.a-lines { --appear-y:var(--y,120%) }`.
-4. **Interactive Detail & Feature Matrix (<section.sr-only:nth(3)> — `Ultimate Shield`)**:
-   - Landmark `<section class="sr-only">` framing `Ultimate Shield` and `Eternal Snow` (*"Ultimate Shield — EviDenS de Beauté (2026)"*) with `#ffffff` surface cards, `#00adef` accents, and `.u-anim.is-inview .a-lines.-contr... { --appear-y:0 }`.
+   - Landmark `<header class="c-header">` (`1440x64px`) hosting `MilleDollars` navigation (`Home · Works · Info · Contact`), DOM attributes (`data-symbol="logo"`, `data-symbol="logo-mille"`, `data-symbol="logo-dollars"`, `data-order="0"`), and stylesheet rule `.a-mask-lines_inner-mask { margin-bottom:-.2lh }`.
+2. **Hero Stage & Focal Lead (<main.lenis-stopped> — `MilleDollars`)**:
+   - Landmark `<main class="lenis-stopped">` presenting display lead `MilleDollars` and copy excerpt *"Creative bureau focused on high-end video production. Working wor"* over `#e0dee1` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<main.c-preloader> — `The Dazzling Division`)**:
+   - Landmark `<main class="c-preloader">` rendering section `The Dazzling Division` with copy *"The Dazzling Division"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `HeaderTopItem.wwjl9wjP.css`), and grid rule `.a-lines.-instant .a-lines_inner { transition-duration:0s }`.
+4. **Interactive Detail & Feature Matrix (<main.c-preloader_logo> — `Ultimate Shield`)**:
+   - Landmark `<main class="c-preloader_logo">` framing `Ultimate Shield` and `Eternal Snow` (*"Richard Mille x Ilia Topuria"*) with `#ffffff` surface cards, `#875be5` accents, and `.a-lines.-centered div { text-align:center!important }`.
 5. **Colophon & Global Directory Footer (<footer.c-preloader-logo-loop> — `https://milledollars.fr/`)**:
-   - Landmark `<footer class="c-preloader-logo-loop">` anchoring `MilleDollars` footer links (`Home · Works · Info · Contact`), copy *"Eternal Snow — Richard Mille (2026)"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="c-preloader-logo-loop">` anchoring `MilleDollars` footer links (`Home · Works · Info · Contact`), copy *"The Murcian Has Landed"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `11`
 - **Step 02** (`y=0px`, `8%`): Active landmark `NEURAL OVERDRIVE` · sticky/fixed elements: `11`
@@ -199,13 +199,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#0
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `milledollars-fr` (**MilleDollars** — `https://milledollars.fr/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#e0dee1` / `#00adef`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#e0dee1` / `#875be5`).
 - **Identity & Domain Context**: Creative bureau focused on high-end video production. Working worldwide.
-- **Primary Substrate**: `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#00adef`.
+- **Primary Substrate**: `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#875be5`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#00adef` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e0dee1` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#875be5` accents.
   - **Grounded Typographic Hierarchy**: Uses `ABCDiatype` across display (`MilleDollars`) and body copy, paired with `Inconsolata` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 4px`, padding `1.25rem`) with `cubic-bezier(.55,.085,.68,.53)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 4px`, padding `1.25rem`) with `cubic-bezier(.55,.085,.68,.53)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `milledollars-fr` in your global stylesheet:
@@ -235,7 +235,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e0dee1` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `header` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#ffffff` — grounded in `var(--cc-bg)` in `:root`
-- **Interactive Accent / Highlight**: `#00adef` — grounded in `areLink_module_shareButton__cb9... { color: #00adef }`
+- **Interactive Accent / Highlight**: `#875be5` — grounded in `.ControlBarButton_module_paywal... { background: #875be5 }`
 - **Secondary / Muted Copy**: `#5e6266` — grounded in `var(--cc-secondary-color)` in `:root`
 - **Structural Hairline Border**: `#ffffff` — grounded in `var(--accent-border-color)` in `:root`
 
@@ -247,59 +247,61 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 4px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1.25rem` horizontal padding
 - **Media Queries**: `@media (max-width:768px)`, `@media (min-width:768px)`, `@media (max-width:768px)and (max-width:768px)`, `@media (max-width:639px)`
-- **Corner Radii**: `50%`, `.625rem`, `.5rem`, `.4rem`
+- **Corner Radii**: `50%`, `0.625rem`, `0.5rem`, `0.4rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `ABCDiatype`
 - **Body Font Stack**: `ABCDiatype`
 - **Monospace / Technical Font Stack**: `Inconsolata`
-- **H1 Display Rule**: live computed `h1` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 32px`, `line-height: 1.08`, `font-weight: 400`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 18px`, `line-height: 18px`, `font-weight: 400`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)body` (`font-weight: 400`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 400`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `milledollars-fr` (`MilleDollars`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.c-header> — `milledollars-fr`)**:
-   - DOM & Selectors: Landmark `<header class="c-header">` (`1440x64px`) hosting `MilleDollars` navigation (`Home · Works · Info · Contact`), DOM attributes (`data-hid="prismic-preview"`, `data-hid="jsonld-seo"`, `data-symbol="logo"`, `data-symbol="logo-mille"`), and stylesheet rule `.a-mask-lines_inner-mask { margin-bottom:-.2lh }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.c-header> — `milledollars-fr`)` (`milledollars-fr`) adapts across `@media (max-width:768px)`, `@media (min-width:768px)`, `@media (max-width:768px)and (max-width:768px)`, `@media (max-width:639px)` with `cubic-bezier(.55,.085,.68,.53)`, `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.38,.005,.215,1)` transitions and links `Home · Works · Info · Contact`.
-2. **Hero Stage & Focal Lead (<section.sr-only> — `MilleDollars`)**:
-   - DOM & Selectors: Landmark `<section class="sr-only">` presenting display lead `MilleDollars` and copy excerpt *"Creative bureau focused on high-end video production. Working wor"* over `#e0dee1` canvas and `#000000` ink.
+   - DOM & Selectors: Landmark `<header class="c-header">` (`1440x64px`) hosting `MilleDollars` navigation (`Home · Works · Info · Contact`), DOM attributes (`data-symbol="logo"`, `data-symbol="logo-mille"`, `data-symbol="logo-dollars"`, `data-order="0"`), and stylesheet rule `.a-mask-lines_inner-mask { margin-bottom:-.2lh }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.c-header> — milledollars-fr)** (`milledollars-fr`) adapts across `@media (max-width:768px)`, `@media (min-width:768px)`, `@media (max-width:768px)and (max-width:768px)`, `@media (max-width:639px)` with `cubic-bezier(.55,.085,.68,.53)`, `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.38,.005,.215,1)` transitions and links `Home · Works · Info · Contact`.
+2. **Hero Stage & Focal Lead (<main.lenis-stopped> — `MilleDollars`)**:
+   - DOM & Selectors: Landmark `<main class="lenis-stopped">` presenting display lead `MilleDollars` and copy excerpt *"Creative bureau focused on high-end video production. Working wor"* over `#e0dee1` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×4968px` desktop / `390×872px` mobile) sets `#e0dee1` background with `#000000` headline `MilleDollars`.
-3. **Primary Showcase & Content Grid (<section.sr-only:nth(2)> — `The Dazzling Division`)**:
-   - DOM & Selectors: Landmark `<section class="sr-only">` rendering section `The Dazzling Division` with copy *"The Dazzling Division — Richard Mille (2026)"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `prismic.min.js`, `css2`), and grid rule `.a-lines { --appear-y:var(--y,120%) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.sr-only:nth(2)> — `The Dazzling Division`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.25rem` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.sr-only:nth(3)> — `Ultimate Shield`)**:
-   - DOM & Selectors: Landmark `<section class="sr-only">` framing `Ultimate Shield` and `Eternal Snow` (*"Ultimate Shield — EviDenS de Beauté (2026)"*) with `#ffffff` surface cards, `#00adef` accents, and `.u-anim.is-inview .a-lines.-contr... { --appear-y:0 }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.sr-only:nth(3)> — `Ultimate Shield`)` uses `50%`, `.625rem`, `.5rem`, `.4rem` radii, `#00adef` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, prismic.min.js).
+3. **Primary Showcase & Content Grid (<main.c-preloader> — `The Dazzling Division`)**:
+   - DOM & Selectors: Landmark `<main class="c-preloader">` rendering section `The Dazzling Division` with copy *"The Dazzling Division"*, asset references (`fonts.googleapis.com`, `fonts.gstatic.com`, `css2`, `HeaderTopItem.wwjl9wjP.css`), and grid rule `.a-lines.-instant .a-lines_inner { transition-duration:0s }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<main.c-preloader> — The Dazzling Division)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 4px`) on desktop and Single-column vertical stack at `390px` viewport width with `1.25rem` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<main.c-preloader_logo> — `Ultimate Shield`)**:
+   - DOM & Selectors: Landmark `<main class="c-preloader_logo">` framing `Ultimate Shield` and `Eternal Snow` (*"Richard Mille x Ilia Topuria"*) with `#ffffff` surface cards, `#875be5` accents, and `.a-lines.-centered div { text-align:center!important }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<main.c-preloader_logo> — Ultimate Shield)** uses `50%`, `0.625rem`, `0.5rem`, `0.4rem` radii, `#875be5` highlights, and assets (fonts.googleapis.com, fonts.gstatic.com, css2).
 5. **Colophon & Global Directory Footer (<footer.c-preloader-logo-loop> — `https://milledollars.fr/`)**:
-   - DOM & Selectors: Landmark `<footer class="c-preloader-logo-loop">` anchoring `MilleDollars` footer links (`Home · Works · Info · Contact`), copy *"Eternal Snow — Richard Mille (2026)"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.c-preloader-logo-loop> — `https://milledollars.fr/`)` aligns to `1200px` (non-`@media` desktop container stylesheet rule) with `1.25rem` lateral canvas padding with `4px` grid gap and attributes (data-hid="prismic-preview", data-hid="jsonld-seo", data-symbol="logo").
+   - DOM & Selectors: Landmark `<footer class="c-preloader-logo-loop">` anchoring `MilleDollars` footer links (`Home · Works · Info · Contact`), copy *"The Murcian Has Landed"*, and `#ffffff` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.c-preloader-logo-loop> — https://milledollars.fr/)** aligns to `1200px` (non-`@media` desktop container stylesheet rule) with `1.25rem` lateral canvas padding with `4px` grid gap and attributes (data-symbol="logo", data-symbol="logo-mille", data-symbol="logo-dollars").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Creative bureau focused on high-end video production. Working worldwide."*
-- Copy Excerpt 2: *"The Dazzling Division — Richard Mille (2026)"*
-- Copy Excerpt 3: *"Ultimate Shield — EviDenS de Beauté (2026)"*
-- Copy Excerpt 4: *"Eternal Snow — Richard Mille (2026)"*
+- Copy Excerpt 2: *"The Dazzling Division"*
+- Copy Excerpt 3: *"Richard Mille x Ilia Topuria"*
+- Copy Excerpt 4: *"The Murcian Has Landed"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.55,.085,.68,.53)`, `cubic-bezier(.19,1,.22,1)`, `cubic-bezier(.38,.005,.215,1)`
 - **Extracted Stylesheet Rules (`milledollars-fr`)**:
 - `.a-mask-lines_inner-mask { margin-bottom:-.2lh }`
-- `.a-lines { --appear-y:var(--y,120%) }`
-- `.u-anim.is-inview .a-lines.-contr... { --appear-y:0 }`
 - `.a-lines.-instant .a-lines_inner { transition-duration:0s }`
 - `.a-lines.-centered div { text-align:center!important }`
+- `.o-section.-padding { --section-padding-y:6rem }`
+- `.c-home-project_infos { color:fff;font-size:1.125rem;gap:0 var(--layout-columns-gap);line-height... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.a-lines_inner`**: `transition: transform .26s cubic-bezier(.55,.085,.68,.53) var(--delay-out,0s)` extracted from `milledollars-fr` stylesheet.
-- **Selector `.a-lines.-instant .a-lines_inner`**: `transition: 0s` extracted from `milledollars-fr` stylesheet.
-- **Selector `-inview .a-lines.-controlled .a-l...`**: `transition: 1.5s` extracted from `milledollars-fr` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.55,.085,.68,.53)`)**: Governs interactive state transitions across `<header.c-header>` and `<section.sr-only:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.o-header-top-item`**: `transition: color .2s linear` extracted from `milledollars-fr` stylesheet.
+- **Selector `.c-works-item_line`**: `transition: opacity .2s linear` extracted from `milledollars-fr` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.55,.085,.68,.53)`)**: Governs interactive state transitions across `<header.c-header>` and `<main.c-preloader>`.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 6 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> NEURAL OVERDRIVE (8%) -> Viewport (17%) -> NEURAL OVERDRIVE (25%) -> NEURAL OVERDRIVE (33%) -> NEURAL OVERDRIVE (42%).
-- **Multi-Page Routes**: Scaffold internal routes `/works` (listing, SPA), `/works/the-dazzling-division` (detail, direct), `/info` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`milledollars-fr`)**: Orchestrate `<main.lenis-stopped>` (`MilleDollars`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.55,.085,.68,.53)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`milledollars-fr`)**: Implement `wheel` progression up to `900px` across `6` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`milledollars-fr`)**: Hero (0%) -> NEURAL OVERDRIVE (8%) -> Viewport (17%) -> NEURAL OVERDRIVE (25%) -> NEURAL OVERDRIVE (33%) -> NEURAL OVERDRIVE (42%).
+- **Hover & State Micro-Physics (`milledollars-fr`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<main.lenis-stopped>` and `<main.c-preloader>` with `cubic-bezier(.55,.085,.68,.53)` and `layoutId` active indicators.
+- **Multi-Page Routes (`milledollars-fr`)**: Scaffold internal routes `/works` (listing, SPA), `/works/the-dazzling-division` (detail, direct), `/info` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `milledollars-fr`.

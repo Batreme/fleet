@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-gianpaolotucci-com_work-html"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-gianpaolotucci-com_work-html"
 status: analyzed
 capture: live
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Gianpaolo Tucci — Creative Director, Berlin · AI-native experiences** (`https://www.gianpaolotucci.com/work.html`). Gianpaolo Tucci is a Berlin-based creative director and experience design director shaping AI-native products, luxury digital experiences...
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1f2bd6`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0d0d0c` primary typography and `#1f2bd6` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f2bd6` accents.
   - **Grounded Typographic Hierarchy**: Uses `Instrument Sans` across display (`Gianpaolo Tucci — Creative Director,`) and body copy, paired with `DM Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `16px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `16px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -60,11 +60,11 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f5f1e7` | live computed `body` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#0d0d0c` | live computed `h1` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fbf9f4` | `.tcard { background: #fbf9f4 }` |
 | **Interactive Accent / Highlight** | `#1f2bd6` | `var(--accent)` in `:root` |
-| **Secondary / Muted Copy** | `#ffffff` | `.cbar button { color: #ffffff }` |
-| **Structural Hairline Border** | `#d5d1c8` | `.pst::before { border: #d5d1c8 }` |
+| **Secondary / Muted Copy** | `#0d0d0c` | live computed `p` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#d5d1c8` | `.tcard { border: #d5d1c8 }` |
 | **Variable Token (`--mute`)** | `#6f6b62` | `var(--mute)` in `:root` |
 | **Variable Token (`--faint`)** | `#beb9ac` | `var(--faint)` in `:root` |
 | **Variable Token (`--sheet`)** | `#f8f5ee` | `var(--sheet)` in `:root` |
@@ -115,9 +115,9 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1
 ### Per-Element Transition & Choreography Rules
 - **Selector `.idx`**: `transition: opacity .5s var(--ease)` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
 - **Selector `.idx-list button`**: `transition: color .3s,padding .45s var(--ease)` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
-- **Selector `.idx.on .idx-list button`**: `transition: color .3s,padding .45s var(--ease),opacity .7s var(--ease) var...` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.idx-head>` and `<section.boot>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.idx-sheet figure`**: `transition: opacity .4s,filter .4s` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.ui>` and `<article.case:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `900px`, deepest scrollY reached `0px` across `3` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `WebGL/Canvas`.
@@ -131,20 +131,20 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1
 ┌────────────────────────────────────────────────────────────────────────┐
 │ DESKTOP VIEWPORT (1440px) — Gianpaolo Tucci — Creative Director, Berli │
 │ ====================================================================== │
-│ [ <header.idx-head> (1376x150px)      | Overview · Index · Archive · ] │
+│ [ <nav.ui> (1376x150px)               | Overview · Index · Archive · ] │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE: <section.sr-only> (w=1440px)                           | │
+│ | HERO STAGE: <article.case> (w=1440px)                              | │
 │ | H1: Gianpaolo Tucci — Creative Director, Berlin                    | │
-│ | Substrate: #f5f1e7 | Ink: #0d0d0c | Accent: #1f2bd6                | │
+│ | Substrate: #f5f1e7 | Ink: #000000 | Accent: #1f2bd6                | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE GRID (<section.boot>) max-w: 1440px                       | │
+│ | SHOWCASE GRID (<article.case:nth(2)>) max-w: 1440px                | │
 │ | +------------------------------+  +------------------------------+ | │
-│ | | Selected work                |  | Versace Biggies              | | │
+│ | | Gianpaolo Tucci is a Berlin- |  | This site needs JavaScript f | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.col>) — Moncler City of Geniu              | │
+│ | DETAIL MODULE (<article.case:nth(3)>) — I’m Gianpaolo Tucci,       | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.lcol>       ) | https://www.gianpaolotucci.com/work  │
+│ [ FOOTER (<footer.mono>       ) | https://www.gianpaolotucci.com/work  │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -153,32 +153,32 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1
 ┌────────────────────────────────────────────────────────────────────────┐
 │ MOBILE VIEWPORT REFLOW (390px) — Single-Column Stack (gap: 22px)       │
 │ ====================================================================== │
-│ [ HEADER BAR (<header.idx-head>       ) | Compact Menu (390px)         │
+│ [ HEADER BAR (<nav.ui>                ) | Compact Menu (390px)         │
 │ ---------------------------------------------------------------------- │
-│ | HERO STAGE (<section.sr-only>) — 390px Vertical Lead               | │
+│ | HERO STAGE (<article.case>) — 390px Vertical Lead                  | │
 │ | H1: Gianpaolo Tucci — Creative Director, Berlin                    | │
 │ ---------------------------------------------------------------------- │
-│ | SHOWCASE STACK (<section.boot>) — 1-Col Stack                      | │
-│ | [ Item 1: Selected work                                          ] | │
-│ | [ Item 2: Versace Biggies                                        ] | │
+│ | SHOWCASE STACK (<article.case:nth(2)>) — 1-Col Stack               | │
+│ | [ Item 1: Gianpaolo Tucci is a Berlin-based creative direc       ] | │
+│ | [ Item 2: This site needs JavaScript for its interactive t       ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.col>) — 1-Col (Moncler City of Ge)          | │
+│ | DETAIL STACK (<article.case:nth(3)>) — 1-Col (I’m Gianpaolo Tucc)  | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.lcol>       ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.mono>       ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
-1. **Brand Header & Navigation Bar (<header.idx-head> — `www-gianpaolotucci-com_work-html`)**:
-   - Landmark `<header class="idx-head">` (`1376x150px`) hosting `Gianpaolo Tucci — Creative Director,` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="work"`, `data-go="index"`, `data-go="about"`, `data-go="contact"`), and stylesheet rule `body { height:100% }`.
-2. **Hero Stage & Focal Lead (<section.sr-only> — `Gianpaolo Tucci — Creative Directo`)**:
-   - Landmark `<section class="sr-only">` presenting display lead `Gianpaolo Tucci — Creative Director, Berlin` and copy excerpt *"Gianpaolo Tucci is a Berlin-based creative director and experienc"* over `#f5f1e7` canvas and `#0d0d0c` ink.
-3. **Primary Showcase & Content Grid (<section.boot> — `Selected work`)**:
-   - Landmark `<section class="boot">` rendering section `Selected work` with copy *"This is not a portfolio. This is a timeline of a shift."*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`.
-4. **Interactive Detail & Feature Matrix (<section.col> — `Versace Biggies`)**:
-   - Landmark `<section class="col">` framing `Versace Biggies` and `Moncler City of Genius` (*"Versace Biggies 2024 · Creative direction · Global campaign. One "*) with `#fbf9f4` surface cards, `#1f2bd6` accents, and `img { max-width:100% }`.
-5. **Colophon & Global Directory Footer (<footer.lcol> — `https://www.gianpaolotucci.com/work.html`)**:
-   - Landmark `<footer class="lcol">` anchoring `Gianpaolo Tucci — Creative Direc` footer links (`Overview · Index · Archive · About · Contact`), copy *"2024 · Creative direction · Global campaign. One campaign ac"*, and `#d5d1c8` structural dividers.
+1. **Brand Header & Navigation Bar (<nav.ui> — `www-gianpaolotucci-com_work-html`)**:
+   - Landmark `<nav class="ui tr-ui">` (`1376x150px`) hosting `Gianpaolo Tucci — Creative Director,` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="work"`, `data-go="index"`, `data-go="about"`, `data-go="contact"`), and stylesheet rule `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`.
+2. **Hero Stage & Focal Lead (<article.case> — `Gianpaolo Tucci — Creative Directo`)**:
+   - Landmark `<article class="case">` presenting display lead `Gianpaolo Tucci — Creative Director, Berlin` and copy excerpt *"Gianpaolo Tucci is a Berlin-based creative director and experienc"* over `#f5f1e7` canvas and `#000000` ink.
+3. **Primary Showcase & Content Grid (<article.case:nth(2)> — `Gianpaolo Tucci is a Berlin-based `)**:
+   - Landmark `<article class="case">` rendering section `Gianpaolo Tucci is a Berlin-based creative direc` with copy *"This site needs JavaScript for its interactive timeline. Contact:"*, asset references (`site.webmanifest`, `portrait.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `img { max-width:100% }`.
+4. **Interactive Detail & Feature Matrix (<article.case:nth(3)> — `This site needs JavaScript for its`)**:
+   - Landmark `<article class="case">` framing `This site needs JavaScript for its interactive t` and `I’m Gianpaolo Tucci, a creative director and exp` (*"I’m Gianpaolo Tucci, a creative director and experience design di"*) with `#fbf9f4` surface cards, `#1f2bd6` accents, and `.mono { font-family:var(--f-mono);font-size:11px;letter-spacing:.02em;text-trans... }`.
+5. **Colophon & Global Directory Footer (<footer.mono> — `https://www.gianpaolotucci.com/work.html`)**:
+   - Landmark `<footer class="mono">` anchoring `Gianpaolo Tucci — Creative Direc` footer links (`Overview · Index · Archive · About · Contact`), copy *"I was a principal designer at Nokia and HERE, shaping locati"*, and `#d5d1c8` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Index` · sticky/fixed elements: `5`
 - **Step 02** (`y=0px`, `20%`): Active landmark `Index` · sticky/fixed elements: `5`
@@ -196,11 +196,11 @@ You are a principal frontend architect and design systems engineer. Build a comp
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
 - **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f5f1e7` / `#1f2bd6`).
 - **Identity & Domain Context**: Gianpaolo Tucci is a Berlin-based creative director and experience design director shaping AI-native products, luxury digital experiences...
-- **Primary Substrate**: `#f5f1e7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#0d0d0c`, **Accent / Highlight**: `#1f2bd6`.
+- **Primary Substrate**: `#f5f1e7` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#1f2bd6`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#0d0d0c` primary typography and `#1f2bd6` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f5f1e7` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#1f2bd6` accents.
   - **Grounded Typographic Hierarchy**: Uses `Instrument Sans` across display (`Gianpaolo Tucci — Creative Director,`) and body copy, paired with `DM Mono` for monospace/code.
-  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `16px`) with `cubic-bezier(.22,1,.36,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `16px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `www-gianpaolotucci-com_work-html` in your global stylesheet:
@@ -228,11 +228,11 @@ Declare and consume these exact custom properties extracted from `www-gianpaolot
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f5f1e7` — grounded in live computed `body` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#0d0d0c` — grounded in live computed `h1` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fbf9f4` — grounded in `.tcard { background: #fbf9f4 }`
 - **Interactive Accent / Highlight**: `#1f2bd6` — grounded in `var(--accent)` in `:root`
-- **Secondary / Muted Copy**: `#ffffff` — grounded in `.cbar button { color: #ffffff }`
-- **Structural Hairline Border**: `#d5d1c8` — grounded in `.pst::before { border: #d5d1c8 }`
+- **Secondary / Muted Copy**: `#0d0d0c` — grounded in live computed `p` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#d5d1c8` — grounded in `.tcard { border: #d5d1c8 }`
 - **Variable Token (`--mute`)**: `#6f6b62` — grounded in `var(--mute)` in `:root`
 - **Variable Token (`--faint`)**: `#beb9ac` — grounded in `var(--faint)` in `:root`
 - **Variable Token (`--sheet`)**: `#f8f5ee` — grounded in `var(--sheet)` in `:root`
@@ -259,45 +259,47 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-gianpaolotucci-com_work-html` (`Gianpaolo Tucci — Creative Director, Berlin · AI-native experiences`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
-1. **Brand Header & Navigation Bar (<header.idx-head> — `www-gianpaolotucci-com_work-html`)**:
-   - DOM & Selectors: Landmark `<header class="idx-head">` (`1376x150px`) hosting `Gianpaolo Tucci — Creative Director,` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="work"`, `data-go="index"`, `data-go="about"`, `data-go="contact"`), and stylesheet rule `body { height:100% }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.idx-head> — `www-gianpaolotucci-com_work-html`)` (`www-gianpaolotucci-com_work-html`) adapts across `@media (max-width:819px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:820px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.77,0,.18,1)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Overview · Index · Archive · About · Contact`.
-2. **Hero Stage & Focal Lead (<section.sr-only> — `Gianpaolo Tucci — Creative Directo`)**:
-   - DOM & Selectors: Landmark `<section class="sr-only">` presenting display lead `Gianpaolo Tucci — Creative Director, Berlin` and copy excerpt *"Gianpaolo Tucci is a Berlin-based creative director and experienc"* over `#f5f1e7` canvas and `#0d0d0c` ink.
-   - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×872px` mobile) sets `#f5f1e7` background with `#0d0d0c` headline `Gianpaolo Tucci — Creative Director, Berlin`.
-3. **Primary Showcase & Content Grid (<section.boot> — `Selected work`)**:
-   - DOM & Selectors: Landmark `<section class="boot">` rendering section `Selected work` with copy *"This is not a portfolio. This is a timeline of a shift."*, asset references (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `site.webmanifest`), and grid rule `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.boot> — `Selected work`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
-4. **Interactive Detail & Feature Matrix (<section.col> — `Versace Biggies`)**:
-   - DOM & Selectors: Landmark `<section class="col">` framing `Versace Biggies` and `Moncler City of Genius` (*"Versace Biggies 2024 · Creative direction · Global campaign. One "*) with `#fbf9f4` surface cards, `#1f2bd6` accents, and `img { max-width:100% }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.col> — `Versace Biggies`)` uses `999px`, `50%` radii, `#1f2bd6` highlights, and assets (favicon.svg, favicon-32.png, apple-touch-icon.png).
-5. **Colophon & Global Directory Footer (<footer.lcol> — `https://www.gianpaolotucci.com/work.html`)**:
-   - DOM & Selectors: Landmark `<footer class="lcol">` anchoring `Gianpaolo Tucci — Creative Direc` footer links (`Overview · Index · Archive · About · Contact`), copy *"2024 · Creative direction · Global campaign. One campaign ac"*, and `#d5d1c8` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.lcol> — `https://www.gianpaolotucci.com/work.html`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `16px` lateral canvas padding with `22px` grid gap and attributes (data-go="work", data-go="index", data-go="about").
+1. **Brand Header & Navigation Bar (<nav.ui> — `www-gianpaolotucci-com_work-html`)**:
+   - DOM & Selectors: Landmark `<nav class="ui tr-ui">` (`1376x150px`) hosting `Gianpaolo Tucci — Creative Director,` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-go="work"`, `data-go="index"`, `data-go="about"`, `data-go="contact"`), and stylesheet rule `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.ui> — www-gianpaolotucci-com_work-html)** (`www-gianpaolotucci-com_work-html`) adapts across `@media (max-width:819px)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:820px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.77,0,.18,1)`, `cubic-bezier(.34,1.56,.64,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+2. **Hero Stage & Focal Lead (<article.case> — `Gianpaolo Tucci — Creative Directo`)**:
+   - DOM & Selectors: Landmark `<article class="case">` presenting display lead `Gianpaolo Tucci — Creative Director, Berlin` and copy excerpt *"Gianpaolo Tucci is a Berlin-based creative director and experienc"* over `#f5f1e7` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×2484px` desktop / `390×872px` mobile) sets `#f5f1e7` background with `#000000` headline `Gianpaolo Tucci — Creative Director, Berlin`.
+3. **Primary Showcase & Content Grid (<article.case:nth(2)> — `Gianpaolo Tucci is a Berlin-based `)**:
+   - DOM & Selectors: Landmark `<article class="case">` rendering section `Gianpaolo Tucci is a Berlin-based creative direc` with copy *"This site needs JavaScript for its interactive timeline. Contact:"*, asset references (`site.webmanifest`, `portrait.jpg`, `fonts.googleapis.com`, `fonts.gstatic.com`), and grid rule `img { max-width:100% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.case:nth(2)> — Gianpaolo Tucci is a Berlin-based )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `16px` horizontal padding on mobile.
+4. **Interactive Detail & Feature Matrix (<article.case:nth(3)> — `This site needs JavaScript for its`)**:
+   - DOM & Selectors: Landmark `<article class="case">` framing `This site needs JavaScript for its interactive t` and `I’m Gianpaolo Tucci, a creative director and exp` (*"I’m Gianpaolo Tucci, a creative director and experience design di"*) with `#fbf9f4` surface cards, `#1f2bd6` accents, and `.mono { font-family:var(--f-mono);font-size:11px;letter-spacing:.02em;text-trans... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.case:nth(3)> — This site needs JavaScript for its)** uses `999px`, `50%` radii, `#1f2bd6` highlights, and assets (site.webmanifest, portrait.jpg, fonts.googleapis.com).
+5. **Colophon & Global Directory Footer (<footer.mono> — `https://www.gianpaolotucci.com/work.html`)**:
+   - DOM & Selectors: Landmark `<footer class="mono">` anchoring `Gianpaolo Tucci — Creative Direc` footer links (`Overview · Index · Archive · About · Contact`), copy *"I was a principal designer at Nokia and HERE, shaping locati"*, and `#d5d1c8` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.mono> — https://www.gianpaolotucci.com/work.html)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `16px` lateral canvas padding with `22px` grid gap and attributes (data-go="work", data-go="index", data-go="about").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Gianpaolo Tucci is a Berlin-based creative director and experience design director..."*
-- Copy Excerpt 2: *"This is not a portfolio. This is a timeline of a shift."*
-- Copy Excerpt 3: *"Versace Biggies 2024 · Creative direction · Global campaign. One campaign across r..."*
-- Copy Excerpt 4: *"2024 · Creative direction · Global campaign. One campaign across retail, social, A..."*
+- Copy Excerpt 2: *"This site needs JavaScript for its interactive timeline. Contact: gianpaolo.tucci@..."*
+- Copy Excerpt 3: *"I’m Gianpaolo Tucci, a creative director and experience design director based in B..."*
+- Copy Excerpt 4: *"I was a principal designer at Nokia and HERE, shaping location-based applications..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.77,0,.18,1)`, `cubic-bezier(.34,1.56,.64,1)`
 - **Extracted Stylesheet Rules (`www-gianpaolotucci-com_work-html`)**:
-- `body { height:100% }`
 - `button { font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poi... }`
 - `img { max-width:100% }`
-- `focus-visible { outline:1px solid var(--accent);outline-offset:4px }`
 - `.mono { font-family:var(--f-mono);font-size:11px;letter-spacing:.02em;text-trans... }`
+- `.idx.on { opacity:1;pointer-events:auto }`
+- `body.idx-open .story { opacity:0;pointer-events:none }`
 - **Per-Selector Transition Rules**:
 - **Selector `.idx`**: `transition: opacity .5s var(--ease)` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
 - **Selector `.idx-list button`**: `transition: color .3s,padding .45s var(--ease)` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
-- **Selector `.idx.on .idx-list button`**: `transition: color .3s,padding .45s var(--ease),opacity .7s var(--ease) var...` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
-- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.idx-head>` and `<section.boot>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **Selector `.idx-sheet figure`**: `transition: opacity .4s,filter .4s` extracted from `www-gianpaolotucci-com_work-html` stylesheet.
+- **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<nav.ui>` and `<article.case:nth(2)>`.
+- **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 3 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Index (0%) -> Index (20%) -> Index (40%).
+- **Dynamic Hero Entry Choreography (`www-gianpaolotucci-com_work-html`)**: Orchestrate `<article.case>` (`Gianpaolo Tucci — Creative Direct...`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-gianpaolotucci-com_work-html`)**: Implement `wheel` progression up to `900px` across `3` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-gianpaolotucci-com_work-html`)**: Index (0%) -> Index (20%) -> Index (40%).
+- **Hover & State Micro-Physics (`www-gianpaolotucci-com_work-html`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.case>` and `<article.case:nth(2)>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-gianpaolotucci-com_work-html`.

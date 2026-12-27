@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: peaches-world"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "peaches-world"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0b0e` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Peaches – Webdesign Pratteln, Basel · Websites worth pressing Enter for** (`https://peaches.world/`). Peaches is a web design studio in Pratteln near Basel, Switzerland. Custom-designed, animated websites that feel like a game and stay in...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0b0e` / `#ff5a00`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0b0e` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff5a00` accents.
@@ -61,8 +61,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0b0e` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a0b0e` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#f2f2ee` | `.sr:focus-within { background: #f2f2ee }` |
-| **Interactive Accent / Highlight** | `#ff5a00` | `html legend em { color: #ff5a00 }` |
+| **Elevated Surface / Card Substrate** | `#1e1f21` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ff5a00` | `.schild.r i { color: #ff5a00 }` |
 | **Secondary / Muted Copy** | `#f2f2ee` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#7e7e7e` | `body.voll #satz { border-color: #7e7e7e }` |
 
@@ -71,7 +71,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0b0e` / `#
 |---|---|---|
 | `--peaches-world-bg` | `#0a0b0e` | Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) |
 | `--peaches-world-ink` | `#ffffff` | Primary Typography Ink (computed-derived) |
-| `--peaches-world-surface` | `#f2f2ee` | Surface Substrate (computed-derived) |
+| `--peaches-world-surface` | `#1e1f21` | Surface Substrate (computed-derived) |
 | `--peaches-world-accent` | `#ff5a00` | Interactive Accent (computed-derived) |
 | `--peaches-world-muted` | `#f2f2ee` | Secondary Ink (computed-derived) |
 | `--peaches-world-border` | `#7e7e7e` | Structural Border (computed-derived) |
@@ -105,9 +105,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0b0e` / `#
 - **Extracted Timing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `html #weiter`**: `transition: background-color .15s,color .15s,border-color .15s,box-shadow...` extracted from `peaches-world` stylesheet.
-- **Selector `html #weiter`**: `transition: background-color .15s,color .15s,border-color .15s,box-shadow...` extracted from `peaches-world` stylesheet.
-- **Selector `html #weiter`**: `transition: background-color .15s,color .15s,border-color .15s,box-shadow...` extracted from `peaches-world` stylesheet.
+- **Selector `#zurueck`**: `transition: transform .14s,box-shadow .14s,opacity .4s` extracted from `peaches-world` stylesheet.
+- **Selector `#wahl`**: `transition: opacity .4s` extracted from `peaches-world` stylesheet.
+- **Selector `#tor`**: `transition: opacity .5s` extracted from `peaches-world` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -167,9 +167,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0b0e` / `#
 2. **Hero Stage & Focal Lead (<div.sr> — `Peaches – Webdesign Pratteln, Base`)**:
    - Landmark `<div class="sr">` presenting display lead `Peaches – Webdesign Pratteln, Basel · Websites w` and copy excerpt *"WEB DESIGN · PRATTELN NEAR BASEL · SWITZERLAND"* over `#0a0b0e` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<div.schild> — `Featured Work & Interactive Showca`)**:
-   - Landmark `<div class="schild">` rendering section `Featured Work & Interactive Showcase` with copy *"Web design · Pratteln near Basel · Switzerland"*, asset references (`logo.svg`, `favicon-192.png`, `favicon-48.png`, `apple-touch-icon.png`), and grid rule `oede a { font-family:var(--f-titel) }`.
+   - Landmark `<div class="schild">` rendering section `Featured Work & Interactive Showcase` with copy *"Web design · Pratteln near Basel · Switzerland"*, asset references (`logo.svg`, `space-mono-700.woff2`, `space-mono-400.woff2`, `jetbrains-mono-400.woff2`), and grid rule `html legend em { font-style:normal;color:ff5a00 }`.
 4. **Interactive Detail & Feature Matrix (<div#kopf> — `Technical Architecture & Narrative`)**:
-   - Landmark `<div id="kopf">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f2f2ee` surface cards, `#ff5a00` accents, and `runter { font-family:var(--f-titel) }`.
+   - Landmark `<div id="kopf">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#1e1f21` surface cards, `#ff5a00` accents, and `canvas { position:fixed;inset:0;width:100%;height:100%;display:block;touch-action... }`.
 5. **Colophon & Global Directory Footer (<footer> — `https://peaches.world/`)**:
    - Landmark `<footer>` landmark anchoring `Peaches – Webdesign Pratteln, Ba` footer links (`Home · Who is talking · Work · References`), copy *"Technical Architecture & Narrative"*, and `#7e7e7e` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -205,7 +205,7 @@ Declare and consume these exact custom properties extracted from `peaches-world`
   /* Peaches – Webdesign Pratteln, Basel · Websites worth pressing Enter for (peaches-world) — Live-Grounded CSS Variables */
   --peaches-world-bg: #0a0b0e; /* Canvas Substrate (from live computed `body` `background-color` (`computed_styles.json`)) (peaches-world) */
   --peaches-world-ink: #ffffff; /* Primary Typography Ink (computed-derived) (peaches-world) */
-  --peaches-world-surface: #f2f2ee; /* Surface Substrate (computed-derived) (peaches-world) */
+  --peaches-world-surface: #1e1f21; /* Surface Substrate (computed-derived) (peaches-world) */
   --peaches-world-accent: #ff5a00; /* Interactive Accent (computed-derived) (peaches-world) */
   --peaches-world-muted: #f2f2ee; /* Secondary Ink (computed-derived) (peaches-world) */
   --peaches-world-border: #7e7e7e; /* Structural Border (computed-derived) (peaches-world) */
@@ -221,8 +221,8 @@ Declare and consume these exact custom properties extracted from `peaches-world`
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0a0b0e` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#f2f2ee` — grounded in `.sr:focus-within { background: #f2f2ee }`
-- **Interactive Accent / Highlight**: `#ff5a00` — grounded in `html legend em { color: #ff5a00 }`
+- **Elevated Surface / Card Substrate**: `#1e1f21` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#ff5a00` — grounded in `.schild.r i { color: #ff5a00 }`
 - **Secondary / Muted Copy**: `#f2f2ee` — grounded in live computed `p` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#7e7e7e` — grounded in `body.voll #satz { border-color: #7e7e7e }`
 
@@ -249,19 +249,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `peaches-world` (`Peaches – Webdesign Pratteln, Basel · Websites worth pressing Enter for`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.sr> — `peaches-world`)**:
    - DOM & Selectors: Landmark `<nav class="sr">` (`1x1px`) hosting `Peaches – Webdesign Pratteln, Basel ` navigation (`Home · Who is talking · Work · References`), DOM attributes (`data-s="Chapter 01 / Home"`, `data-s="Pratteln 47.52 N 7.69 E"`, `data-s="Peaches"`, `data-s="Websites worth pressi..."`), and stylesheet rule `html body { font-family:var(--f-text) }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.sr> — `peaches-world`)` (`peaches-world`) adapts across `@media (max-height:460px)`, `@media (max-width:600px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Home · Who is talking · Work · References`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.sr> — peaches-world)** (`peaches-world`) adapts across `@media (max-height:460px)`, `@media (max-width:600px)`, `@media (prefers-reduced-motion:reduce)` with `cubic-bezier(0.25,0.1,0.25,1)` transitions and links `Home · Who is talking · Work · References`.
 2. **Hero Stage & Focal Lead (<div.sr> — `Peaches – Webdesign Pratteln, Base`)**:
    - DOM & Selectors: Landmark `<div class="sr">` presenting display lead `Peaches – Webdesign Pratteln, Basel · Websites w` and copy excerpt *"WEB DESIGN · PRATTELN NEAR BASEL · SWITZERLAND"* over `#0a0b0e` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×828px` desktop / `390×872px` mobile) sets `#0a0b0e` background with `#ffffff` headline `Peaches – Webdesign Pratteln, Basel · Websites w`.
 3. **Primary Showcase & Content Grid (<div.schild> — `Featured Work & Interactive Showca`)**:
-   - DOM & Selectors: Landmark `<div class="schild">` rendering section `Featured Work & Interactive Showcase` with copy *"Web design · Pratteln near Basel · Switzerland"*, asset references (`logo.svg`, `favicon-192.png`, `favicon-48.png`, `apple-touch-icon.png`), and grid rule `oede a { font-family:var(--f-titel) }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<div.schild> — `Featured Work & Interactive Showca`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 14px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<div class="schild">` rendering section `Featured Work & Interactive Showcase` with copy *"Web design · Pratteln near Basel · Switzerland"*, asset references (`logo.svg`, `space-mono-700.woff2`, `space-mono-400.woff2`, `jetbrains-mono-400.woff2`), and grid rule `html legend em { font-style:normal;color:ff5a00 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<div.schild> — Featured Work & Interactive Showca)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 14px`) on desktop and Single-column vertical stack at `390px` viewport width with `9px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<div#kopf> — `Technical Architecture & Narrative`)**:
-   - DOM & Selectors: Landmark `<div id="kopf">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#f2f2ee` surface cards, `#ff5a00` accents, and `runter { font-family:var(--f-titel) }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<div#kopf> — `Technical Architecture & Narrative`)` uses `8px`, `6px`, `4px`, `9px` radii, `#ff5a00` highlights, and assets (logo.svg, favicon-192.png, favicon-48.png).
+   - DOM & Selectors: Landmark `<div id="kopf">` framing `Technical Architecture & Narrative` and `Global Directory & Contact` (*"Featured Work & Interactive Showcase"*) with `#1e1f21` surface cards, `#ff5a00` accents, and `canvas { position:fixed;inset:0;width:100%;height:100%;display:block;touch-action... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<div#kopf> — Technical Architecture & Narrative)** uses `8px`, `6px`, `4px`, `9px` radii, `#ff5a00` highlights, and assets (logo.svg, space-mono-700.woff2, space-mono-400.woff2).
 5. **Colophon & Global Directory Footer (<footer> — `https://peaches.world/`)**:
    - DOM & Selectors: Landmark `<footer>` landmark anchoring `Peaches – Webdesign Pratteln, Ba` footer links (`Home · Who is talking · Work · References`), copy *"Technical Architecture & Narrative"*, and `#7e7e7e` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer> — `https://peaches.world/`)` aligns to `1440px` (full-bleed `100%` viewport stage) with `9px` lateral canvas padding with `14px` grid gap and attributes (data-s="Chapter 01 / Home", data-s="Pratteln 47.52 N 7.69 E", data-s="Peaches").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer> — https://peaches.world/)** aligns to `1440px` (full-bleed `100%` viewport stage) with `9px` lateral canvas padding with `14px` grid gap and attributes (data-s="Chapter 01 / Home", data-s="Pratteln 47.52 N 7.69 E", data-s="Peaches").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"WEB DESIGN · PRATTELN NEAR BASEL · SWITZERLAND"*
@@ -271,20 +271,22 @@ Scaffold `peaches-world` (`Peaches – Webdesign Pratteln, Basel · Websites wor
 - **Primary Easing Functions**: `cubic-bezier(0.25,0.1,0.25,1)`
 - **Extracted Stylesheet Rules (`peaches-world`)**:
 - `html body { font-family:var(--f-text) }`
-- `oede a { font-family:var(--f-titel) }`
-- `runter { font-family:var(--f-titel) }`
-- `sozial p { font-family:var(--f-text) }`
-- `html .strahl span { font-size:clamp(16px,1.25vw,18px);line-height:1.6 }`
+- `html legend em { font-style:normal;color:ff5a00 }`
+- `canvas { position:fixed;inset:0;width:100%;height:100%;display:block;touch-action... }`
+- `kopf { left:4vw;top:4vh;font-size:12px }`
+- `titel { left:4vw;bottom:19vh;font-size:min(9vw,15vh);line-height:.95;letter-spac... }`
 - **Per-Selector Transition Rules**:
-- **Selector `html #weiter`**: `transition: background-color .15s,color .15s,border-color .15s,box-shadow...` extracted from `peaches-world` stylesheet.
-- **Selector `html #weiter`**: `transition: background-color .15s,color .15s,border-color .15s,box-shadow...` extracted from `peaches-world` stylesheet.
-- **Selector `html #weiter`**: `transition: background-color .15s,color .15s,border-color .15s,box-shadow...` extracted from `peaches-world` stylesheet.
+- **Selector `#zurueck`**: `transition: transform .14s,box-shadow .14s,opacity .4s` extracted from `peaches-world` stylesheet.
+- **Selector `#wahl`**: `transition: opacity .4s` extracted from `peaches-world` stylesheet.
+- **Selector `#tor`**: `transition: opacity .5s` extracted from `peaches-world` stylesheet.
 - **Standard CSS Easing (`cubic-bezier(0.25,0.1,0.25,1)`)**: Default timing curve (no custom `cubic-bezier()` declared in captured CSS).
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 1 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%).
-- **Multi-Page Routes**: Scaffold internal routes `/work/` (listing, direct), `/who/` (other, direct), `/references/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`peaches-world`)**: Orchestrate `<div.sr>` (`Peaches – Webdesign Pratteln, Bas...`, `129.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(0.25,0.1,0.25,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`peaches-world`)**: Implement `wheel` progression up to `900px` across `1` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`peaches-world`)**: Hero (0%).
+- **Hover & State Micro-Physics (`peaches-world`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<div.sr>` and `<div.schild>` with `cubic-bezier(0.25,0.1,0.25,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`peaches-world`)**: Scaffold internal routes `/work/` (listing, direct), `/who/` (other, direct), `/references/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `peaches-world`.

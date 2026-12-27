@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-qissa-co-uk"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-qissa-co-uk"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#0c1533`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#e9a85c`)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-qissa-co-uk
@@ -30,10 +30,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Indian Restaurant in Sevenoaks, Kent · Qissa** (`https://www.qissa.co.uk/`). Qissa — A Tale of Food. Modern Indian dining beneath the blossoms in the heart of Sevenoaks, Kent. Reserve a table or order takeaway. Rat...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#0c1533`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#e9a85c`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a1230` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f1e7` primary typography and `#0c1533` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a1230` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f1e7` primary typography and `#e9a85c` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cormorant Garamond` for display copy (`Qissa`) with `Manrope`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `72px`) with `cubic-bezier(.22,.61,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10842px` / doc `11788px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `72px` lateral canvas padding with `22px` grid gap.
-- **Border Radius Scale**: `100%`, `100px`, `50%`, `var(--radius)`.
+- **Border Radius Scale**: `100%`, `100px`, `50%`, `14px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`).
@@ -61,16 +61,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#0a1230` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f6f1e7` | live computed `h1` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#23282d` | `.wpcf7-spinner { background-color: #23282d }` |
-| **Interactive Accent / Highlight** | `#0c1533` | `.cta-band { background: #0c1533 }` |
-| **Secondary / Muted Copy** | `#05091a` | `var(--ink)` in `:root` |
+| **Elevated Surface / Card Substrate** | `#000080` | `body { background: navy }` (`#000080`) |
+| **Interactive Accent / Highlight** | `#e9a85c` | `var(--amber)` in `:root` |
+| **Secondary / Muted Copy** | `#ffffff` | `::selection { color: #ffffff }` |
 | **Structural Hairline Border** | `#1e2c57` | `var(--navy-line)` in `:root` |
+| **Variable Token (`--ink`)** | `#05091a` | `var(--ink)` in `:root` |
 | **Variable Token (`--navy-2`)** | `#0e1838` | `var(--navy-2)` in `:root` |
 | **Variable Token (`--navy-3`)** | `#16224a` | `var(--navy-3)` in `:root` |
 | **Variable Token (`--gold`)** | `#c9a24b` | `var(--gold)` in `:root` |
 | **Variable Token (`--gold-hi`)** | `#efd79a` | `var(--gold-hi)` in `:root` |
 | **Variable Token (`--gold-deep`)** | `#9a7a34` | `var(--gold-deep)` in `:root` |
-| **Variable Token (`--amber`)** | `#e9a85c` | `var(--amber)` in `:root` |
 | **Variable Token (`--blossom`)** | `#e7a6c4` | `var(--blossom)` in `:root` |
 | **Variable Token (`--blossom-2`)** | `#f2c6d9` | `var(--blossom-2)` in `:root` |
 
@@ -117,9 +117,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)`, `cubic-bezier(0.22,1,0.36,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.btn`**: `transition: transform .5s var(--ease),box-shadow .5s var(--ease),backgroun...` extracted from `www-qissa-co-uk` stylesheet.
-- **Selector `.btn svg`**: `transition: transform .5s var(--ease)` extracted from `www-qissa-co-uk` stylesheet.
-- **Selector `.site-header`**: `transition: padding .5s var(--ease),background .5s var(--ease),backdrop-fi...` extracted from `www-qissa-co-uk` stylesheet.
+- **Selector `.site-header::before`**: `transition: opacity .5s` extracted from `www-qissa-co-uk` stylesheet.
+- **Selector `.brand__mark`**: `transition: transform .8s var(--ease)` extracted from `www-qissa-co-uk` stylesheet.
+- **Selector `.brand__logo`**: `transition: transform .6s var(--ease),height .5s var(--ease)` extracted from `www-qissa-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.61,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.section>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -142,7 +142,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: Qissa                                                          | │
-│ | Substrate: #0a1230 | Ink: #f6f1e7 | Accent: #0c1533                | │
+│ | Substrate: #0a1230 | Ink: #f6f1e7 | Accent: #e9a85c                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.section>) max-w: 1440px                    | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -181,9 +181,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 2. **Hero Stage & Focal Lead (<section.hero> — `Qissa`)**:
    - Landmark `<section class="hero">` presenting display lead `Qissa` and copy excerpt *"Celebrating the flavors of India with dishes inspired by differen"* over `#0a1230` canvas and `#f6f1e7` ink.
 3. **Primary Showcase & Content Grid (<section.section> — `A word that means a tale.`)**:
-   - Landmark `<section class="section">` rendering section `A word that means a tale.` with copy *"Food is all about its story — the origin, the spices, the texture"*, asset references (`gtm.js`, `hero-poster.webp`, `favicon-96.png`, `favicon-32.png`), and grid rule `.wpcf7 form .wpcf7-response-output { margin: 2em 0.5em 1em; padding: 0.2em 1em; border: 2px solid 00a0d2; }`.
+   - Landmark `<section class="section">` rendering section `A word that means a tale.` with copy *"Food is all about its story — the origin, the spices, the texture"*, asset references (`hero-poster.webp`, `cormorant-garamond-vf.woff2`, `cormorant-garamond-italic-vf.woff2`, `manrope-vf.woff2`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
 4. **Interactive Detail & Feature Matrix (<section.masterpieces> — `Crafted icons & signature plates.`)**:
-   - Landmark `<section class="section masterpieces">` framing `Crafted icons & signature plates.` and `Explore the menu, course by course.` (*"‘Qissa’ tells the extraordinary stories behind the foods we eat: "*) with `#23282d` surface cards, `#0c1533` accents, and `form.submitting .wpcf7-response-o... { display: none; }`.
+   - Landmark `<section class="section masterpieces">` framing `Crafted icons & signature plates.` and `Explore the menu, course by course.` (*"‘Qissa’ tells the extraordinary stories behind the foods we eat: "*) with `#000080` surface cards, `#e9a85c` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.qissa.co.uk/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Indian Restaurant in Sevenoaks, ` footer links (`00 Home · 01 Our Story · 02 The Menu · Food Menu · Drinks Menu`), copy *"Qissa is a place of gathering, of celebrations, of business,"*, and `#1e2c57` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -211,11 +211,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-qissa-co-uk` (**Indian Restaurant in Sevenoaks, Kent · Qissa** — `https://www.qissa.co.uk/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#0c1533`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#0a1230` / `#e9a85c`).
 - **Identity & Domain Context**: Qissa — A Tale of Food. Modern Indian dining beneath the blossoms in the heart of Sevenoaks, Kent. Reserve a table or order takeaway. Rat...
-- **Primary Substrate**: `#0a1230` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f6f1e7`, **Accent / Highlight**: `#0c1533`.
+- **Primary Substrate**: `#0a1230` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f6f1e7`, **Accent / Highlight**: `#e9a85c`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a1230` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f1e7` primary typography and `#0c1533` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a1230` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f6f1e7` primary typography and `#e9a85c` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Cormorant Garamond` for display copy (`Qissa`) with `Manrope`.
   - **Calibrated Spatial Grid & Motion**: Combines `1440px` container bounds (`gap: 22px`, padding `72px`) with `cubic-bezier(.22,.61,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -246,16 +246,16 @@ Declare and consume these exact custom properties extracted from `www-qissa-co-u
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#0a1230` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f6f1e7` — grounded in live computed `h1` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#23282d` — grounded in `.wpcf7-spinner { background-color: #23282d }`
-- **Interactive Accent / Highlight**: `#0c1533` — grounded in `.cta-band { background: #0c1533 }`
-- **Secondary / Muted Copy**: `#05091a` — grounded in `var(--ink)` in `:root`
+- **Elevated Surface / Card Substrate**: `#000080` — grounded in `body { background: navy }` (`#000080`)
+- **Interactive Accent / Highlight**: `#e9a85c` — grounded in `var(--amber)` in `:root`
+- **Secondary / Muted Copy**: `#ffffff` — grounded in `::selection { color: #ffffff }`
 - **Structural Hairline Border**: `#1e2c57` — grounded in `var(--navy-line)` in `:root`
+- **Variable Token (`--ink`)**: `#05091a` — grounded in `var(--ink)` in `:root`
 - **Variable Token (`--navy-2`)**: `#0e1838` — grounded in `var(--navy-2)` in `:root`
 - **Variable Token (`--navy-3`)**: `#16224a` — grounded in `var(--navy-3)` in `:root`
 - **Variable Token (`--gold`)**: `#c9a24b` — grounded in `var(--gold)` in `:root`
 - **Variable Token (`--gold-hi`)**: `#efd79a` — grounded in `var(--gold-hi)` in `:root`
 - **Variable Token (`--gold-deep`)**: `#9a7a34` — grounded in `var(--gold-deep)` in `:root`
-- **Variable Token (`--amber`)**: `#e9a85c` — grounded in `var(--amber)` in `:root`
 - **Variable Token (`--blossom`)**: `#e7a6c4` — grounded in `var(--blossom)` in `:root`
 - **Variable Token (`--blossom-2`)**: `#f2c6d9` — grounded in `var(--blossom-2)` in `:root`
 
@@ -267,7 +267,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `72px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:560px)`, `@media (max-width:820px)`
-- **Corner Radii**: `100%`, `100px`, `50%`, `var(--radius)`
+- **Corner Radii**: `100%`, `100px`, `50%`, `14px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Cormorant Garamond`
@@ -282,19 +282,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `www-qissa-co-uk` (`Indian Restaurant in Sevenoaks, Kent · Qissa`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `www-qissa-co-uk`)**:
    - DOM & Selectors: Landmark `<header class="site-header">` (`1440x136px`) hosting `Indian Restaurant in Sevenoaks, Kent` navigation (`00 Home · 01 Our Story · 02 The Menu · Food Menu · Drinks Menu`), DOM attributes (`data-u="contact"`, `data-d="qissa.co.uk"`, `data-tilt`, `data-count="4.8"`), and stylesheet rule `.wpcf7 .hidden-fields-container { display: none; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `www-qissa-co-uk`)` (`www-qissa-co-uk`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:560px)`, `@media (max-width:820px)` with `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `00 Home · 01 Our Story · 02 The Menu · Food Menu · Drinks Menu`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — www-qissa-co-uk)** (`www-qissa-co-uk`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (prefers-reduced-motion:reduce)`, `@media (max-width:560px)`, `@media (max-width:820px)` with `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)`, `cubic-bezier(0.22,1,0.36,1)` transitions and links `00 Home · 01 Our Story · 02 The Menu · Food Menu · Drinks Menu`.
 2. **Hero Stage & Focal Lead (<section.hero> — `Qissa`)**:
    - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `Qissa` and copy excerpt *"Celebrating the flavors of India with dishes inspired by differen"* over `#0a1230` canvas and `#f6f1e7` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#0a1230` background with `#f6f1e7` headline `Qissa`.
 3. **Primary Showcase & Content Grid (<section.section> — `A word that means a tale.`)**:
-   - DOM & Selectors: Landmark `<section class="section">` rendering section `A word that means a tale.` with copy *"Food is all about its story — the origin, the spices, the texture"*, asset references (`gtm.js`, `hero-poster.webp`, `favicon-96.png`, `favicon-32.png`), and grid rule `.wpcf7 form .wpcf7-response-output { margin: 2em 0.5em 1em; padding: 0.2em 1em; border: 2px solid 00a0d2; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.section> — `A word that means a tale.`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="section">` rendering section `A word that means a tale.` with copy *"Food is all about its story — the origin, the spices, the texture"*, asset references (`hero-poster.webp`, `cormorant-garamond-vf.woff2`, `cormorant-garamond-italic-vf.woff2`, `manrope-vf.woff2`), and grid rule `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.section> — A word that means a tale.)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: 22px`) on desktop and Single-column vertical stack at `390px` viewport width with `72px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.masterpieces> — `Crafted icons & signature plates.`)**:
-   - DOM & Selectors: Landmark `<section class="section masterpieces">` framing `Crafted icons & signature plates.` and `Explore the menu, course by course.` (*"‘Qissa’ tells the extraordinary stories behind the foods we eat: "*) with `#23282d` surface cards, `#0c1533` accents, and `form.submitting .wpcf7-response-o... { display: none; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.masterpieces> — `Crafted icons & signature plates.`)` uses `100%`, `100px`, `50%`, `var(--radius)` radii, `#0c1533` highlights, and assets (gtm.js, hero-poster.webp, favicon-96.png).
+   - DOM & Selectors: Landmark `<section class="section masterpieces">` framing `Crafted icons & signature plates.` and `Explore the menu, course by course.` (*"‘Qissa’ tells the extraordinary stories behind the foods we eat: "*) with `#000080` surface cards, `#e9a85c` accents, and `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.masterpieces> — Crafted icons & signature plates.)** uses `100%`, `100px`, `50%`, `14px` radii, `#e9a85c` highlights, and assets (hero-poster.webp, cormorant-garamond-vf.woff2, cormorant-garamond-italic-vf.woff2).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://www.qissa.co.uk/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Indian Restaurant in Sevenoaks, ` footer links (`00 Home · 01 Our Story · 02 The Menu · Food Menu · Drinks Menu`), copy *"Qissa is a place of gathering, of celebrations, of business,"*, and `#1e2c57` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://www.qissa.co.uk/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `72px` lateral canvas padding with `22px` grid gap and attributes (data-u="contact", data-d="qissa.co.uk", data-tilt).
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://www.qissa.co.uk/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `72px` lateral canvas padding with `22px` grid gap and attributes (data-u="contact", data-d="qissa.co.uk", data-tilt).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Celebrating the flavors of India with dishes inspired by different regions and cre..."*
@@ -306,22 +306,23 @@ Scaffold `www-qissa-co-uk` (`Indian Restaurant in Sevenoaks, Kent · Qissa`) wit
 - **Primary Easing Functions**: `cubic-bezier(.22,.61,.36,1)`, `cubic-bezier(.65,.05,.36,1)`, `cubic-bezier(0.22,1,0.36,1)`
 - **Extracted Stylesheet Rules (`www-qissa-co-uk`)**:
 - `.wpcf7 .hidden-fields-container { display: none; }`
-- `.wpcf7 form .wpcf7-response-output { margin: 2em 0.5em 1em; padding: 0.2em 1em; border: 2px solid 00a0d2; }`
-- `form.submitting .wpcf7-response-o... { display: none; }`
 - `.wpcf7 form.sent .wpcf7-response-... { border-color: 46b450; }`
-- `cf7 form.aborted .wpcf7-response-... { border-color: dc3232; }`
+- `.wpcf7 form.spam .wpcf7-response-... { border-color: f56e28; }`
+- `.wpcf7-list-item { display: inline-block; margin: 0 0 0 1em; }`
+- `form.submitting .wpcf7-spinner { visibility: visible; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.btn`**: `transition: transform .5s var(--ease),box-shadow .5s var(--ease),backgroun...` extracted from `www-qissa-co-uk` stylesheet.
-- **Selector `.btn svg`**: `transition: transform .5s var(--ease)` extracted from `www-qissa-co-uk` stylesheet.
-- **Selector `.site-header`**: `transition: padding .5s var(--ease),background .5s var(--ease),backdrop-fi...` extracted from `www-qissa-co-uk` stylesheet.
+- **Selector `.site-header::before`**: `transition: opacity .5s` extracted from `www-qissa-co-uk` stylesheet.
+- **Selector `.brand__mark`**: `transition: transform .8s var(--ease)` extracted from `www-qissa-co-uk` stylesheet.
+- **Selector `.brand__logo`**: `transition: transform .6s var(--ease),height .5s var(--ease)` extracted from `www-qissa-co-uk` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.61,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<section.section>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11788px` across 8 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: Qissa (0%) -> A word that means a tale. (8%) -> Section @ 24% (24%) -> A feast worth gathering for. (39%) -> Beneath the blossoms. (62%) -> Section @ 78% (78%) -> Reserve a Table (94%) -> EXPLORE (100%).
-- **Navigation Drawer / Menu State**: Replicate interactive menu toggle (`MENU`) with Escape-to-close keyboard handling.
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, color, borderColor` with `0.5s, 0.5s, 0.4s, 0.4s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/journal/` (listing, direct), `/story/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-qissa-co-uk`)**: Orchestrate `<section.hero>` (`Qissa`, `121.6px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.61,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`www-qissa-co-uk`)**: Implement `native` progression up to `11788px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-qissa-co-uk`)**: Qissa (0%) -> A word that means a tale. (8%) -> Section @ 24% (24%) -> A feast worth gathering for. (39%) -> Beneath the blossoms. (62%) -> Section @ 78% (78%) -> Reserve a Table (94%) -> EXPLORE (100%).
+- **Navigation Drawer / Menu State (`www-qissa-co-uk`)**: Replicate interactive menu toggle (`MENU`) with `<AnimatePresence>` and Escape-to-close keyboard handling.
+- **Hover Micro-Interaction (`www-qissa-co-uk` · `primary_cta`)**: Animate `transform, color, borderColor` with `0.5s, 0.5s, 0.4s, 0.4s cubic-bezier(0.22, 0.61, 0.36, 1), cubic-bezier(0.22, 0.61, 0.36, 1), ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-qissa-co-uk`)**: Scaffold internal routes `/journal/` (listing, direct), `/story/` (about, direct), `/contact/` (about, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-qissa-co-uk`.

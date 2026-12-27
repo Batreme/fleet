@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: yumlog-dev"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `yumlog-dev` (**YumLog — the calorie tracker you can talk to, for Apple Watch and iPhone**)
 - **Production URL**: [https://yumlog.dev/](https://yumlog.dev/)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×6624px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffc93c` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#f2533a` accent)
 - **Summary**: Say what you ate and YumLog logs the calories, protein, carbs and fat. Voice logging on Apple Watch, chat and photos on iPhone, restauran...
 - **Total Clean CSS Variables Extracted**: `31` (curated live-grounded set below)
 
@@ -37,12 +37,12 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `button` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e7e8fb` | `var(--panel)` in `:root` |
-| **Interactive Accent / Highlight** | `#ffc93c` | `var(--pineapple)` in `:root` |
+| **Interactive Accent / Highlight** | `#f2533a` | live computed `header` `background-color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#6f6d85` | `var(--ink-3)` in `:root` |
 | **Structural Hairline Border** | `#e8e8ea` | `var(--line)` in `:root` (`rgb(29 27 44 / 0.1)`) |
-| **Variable Token (`--coral`)** | `#f2533a` | `var(--coral)` in `:root` |
 | **Variable Token (`--coral-deep`)** | `#e53e30` | `var(--coral-deep)` in `:root` |
 | **Variable Token (`--coral-light`)** | `#ff8d6b` | `var(--coral-light)` in `:root` |
+| **Variable Token (`--pineapple`)** | `#ffc93c` | `var(--pineapple)` in `:root` |
 | **Variable Token (`--nori`)** | `#10231b` | `var(--nori)` in `:root` |
 | **Variable Token (`--nori-2`)** | `#1b3a2d` | `var(--nori-2)` in `:root` |
 | **Variable Token (`--salmon`)** | `#ff8a5c` | `var(--salmon)` in `:root` |
@@ -77,12 +77,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.top> — `yumlog-dev`)**:
-   - Landmark `<header class="top">` (`1440x72px`) hosting `YumLog — the calorie tracker you can` navigation (`How it works · Features · Rings · Questions`), DOM attributes (`data-reveal`, `data-sequence="0.5 2.6"`, `data-cycle="8"`, `data-step="1"`), and stylesheet rule `.closing { --ink: 1d1b2c; --ink-2: 4c4a60; --ink-3: 6f6d85; --line: rgb(29 27 44 /... }`.
+   - Landmark `<header class="top">` (`1440x72px`) hosting `YumLog — the calorie tracker you can` navigation (`How it works · Features · Rings · Questions`), DOM attributes (`data-reveal`, `data-sequence="0.5 2.6"`, `data-cycle="8"`, `data-style="sushi"`), and stylesheet rule `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The calorie tracker you can talk t`)**:
    - Landmark `<section class="hero">` presenting display lead `The calorie tracker you can talk to` and copy excerpt *"Say “two eggs and toast with butter” to your Apple Watch. Breakfa"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.facts> — `Like texting someone what you ate.`)**:
-   - Landmark `<section class="facts wrap">` rendering section `Like texting someone what you ate.` with copy *"“Two eggs and toast”"*, asset references (`favicon.png`, `apple-touch-icon.png`, `home.css`, `site.js`), and grid rule `after { box-sizing: border-box; }`.
+   - Landmark `<section class="facts wrap">` rendering section `Like texting someone what you ate.` with copy *"Log from your wrist"*, asset references (`home.css`, `watch-today.webp (YumLog on Apple Watch: today’s Rainbo...)`, `iphone-today.webp (YumLog’s Today screen on iPhone: 1,28...)`, `yumlog-launch-v8.mp4 (YumLog on iPhone and Apple Watch, a tour)`), and grid rule `main { overflow-x: clip; }`.
 4. **Interactive Detail & Feature Matrix (<section.how> — `Two eggs and toast with butter for`)**:
-   - Landmark `<section class="how wrap">` framing `Two eggs and toast with butter for breakfast.` and `Can I fit a burger and fries in for lunch?` (*"“Actually, three eggs”"*) with `#e7e8fb` surface cards, `#ffc93c` accents, and `html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }`.
+   - Landmark `<section class="how wrap">` framing `Two eggs and toast with butter for breakfast.` and `Can I fit a burger and fries in for lunch?` (*"Weigh-ins in, meals out"*) with `#e7e8fb` surface cards, `#f2533a` accents, and `ul { margin: 0; padding: 0; list-style: none; }`.
 5. **Colophon & Global Directory Footer (<footer.foot> — `https://yumlog.dev/`)**:
-   - Landmark `<footer class="foot">` anchoring `YumLog — the calorie tracker you` footer links (`How it works · Features · Rings · Questions`), copy *"“How’s my week going?”"*, and `#e8e8ea` structural dividers.
+   - Landmark `<footer class="foot">` anchoring `YumLog — the calorie tracker you` footer links (`How it works · Features · Rings · Questions`), copy *"Logging by hand is free"*, and `#e8e8ea` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: dwell-au"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "dwell-au"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 4
 subpages_crawled: 3
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#373710`)"
+archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#c32e2e`)"
 ---
 
 # UI Design System & Master Generation Blueprint: dwell-au
@@ -30,10 +30,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Dwell · A new way home** (`https://dwell.au/`). Dwell is a third housing option that lets you have a home and build wealth without a deposit or mortgage. Discover a new way home.
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#373710`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#c32e2e`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161605` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f4ed` primary typography and `#373710` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161605` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f4ed` primary typography and `#c32e2e` accents.
   - **Grounded Typographic Hierarchy**: Uses `bo` across display (`a new a n e w way w a y home h o m e`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1416px` container bounds (`gap: 20px`, padding `32px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -45,7 +45,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×3312px` (`assets/desktop-journey.webp`, `4` keyframes up to `y=0px` / doc `900px`), Mobile `390×872px` (`assets/mobile-journey.webp`, `1` keyframes).
 - **Master Container Bounds**: `1416px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `32px` lateral canvas padding with `20px` grid gap.
-- **Border Radius Scale**: `50%`, `var(--radius-lg)`, `var(--radius-md)`, `999px`.
+- **Border Radius Scale**: `50%`, `999px`, `24px`, `2em`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1416px`, `gap: 20px`).
@@ -61,8 +61,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#161605` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#f5f4ed` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#3e3e38` | `.glass:before { background: #3e3e38 }` |
-| **Interactive Accent / Highlight** | `#373710` | live computed `button` `color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#000000` | `.faq-player-surface { background: #000000 }` |
+| **Interactive Accent / Highlight** | `#c32e2e` | `var(--color-ember)` in `:root` |
 | **Secondary / Muted Copy** | `#aad1ee` | live computed `h1` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#3a3a27` | `var(--field-hover-border)` in `:root` (`5d5d4980`) |
 
@@ -80,7 +80,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 | `--n-cut-w` | `min(calc(360*max(1px,min(.0661376vw,.124069svh))),var(--n-cut))` | Dimension / Scale Token |
 | `--n-cut-x` | `calc(-58*max(1px,min(.0661376vw,.124069svh)))` | Dimension / Scale Token |
 | `--n-cut-y` | `calc(143*max(1px,min(.0661376vw,.124069svh)))` | Dimension / Scale Token |
-| `--n-font` | `calc(40.06*max(1px,min(.0661376vw,.124069svh)))` | Typography / Scale Token |
+| `--n-font` | `calc(40.06*max(1px, min(.0661376vw, .124069svh)))` | Typography / Scale Token |
 | `--n-photo` | `min(calc(400*max(1px,min(.0661376vw,.124069svh))),var(--n-img))` | Dimension / Scale Token |
 | `--n-font-s` | `9.25vw` | Typography / Scale Token |
 | `--n-art-y` | `126.5vw` | Dimension / Scale Token |
@@ -99,7 +99,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 160px`, `line-height: 147.2px`, `font-weight: 360`, `letter-spacing: -4.80001px`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 140.849px`, `line-height: 108.454px`, `font-weight: 359`, `letter-spacing: -8.45094px`); rule `h2` (`font-size: calc(34*max(1px,min(.0661376v...`, `line-height: 1.02`).
 - **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 360`); CSS variables `--font-weight-body: 359`, `--font-width-body: 95%`; rule `p` (`line-height: 1.05`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr",monospace`.
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr", monospace`.
 
 ---
 
@@ -110,8 +110,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.video-preview`**: `transition: var(--v-fade)` extracted from `dwell-au` stylesheet.
-- **Selector `media (forced-colors:active)`**: `transition: none` extracted from `dwell-au` stylesheet.
 - **Selector `#h-links`**: `transition: opacity .3s var(--io2),visibility 0s` extracted from `dwell-au` stylesheet.
+- **Selector `.menu-icon:after`**: `transition: transform .42s var(--io2)` extracted from `dwell-au` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.skip-link>` and `<section.scroll>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -133,16 +133,16 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-scroll> (w=1440px)                       | │
 │ | H1: a new a n e w way w a y home h o m e                           | │
-│ | Substrate: #161605 | Ink: #f5f4ed | Accent: #373710                | │
+│ | Substrate: #161605 | Ink: #f5f4ed | Accent: #c32e2e                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.scroll>) max-w: 1416px                     | │
 │ | +------------------------------+  +------------------------------+ | │
 │ | | A new A n e w way w a y home |  | meet m e e t Dwell D w e l l | | │
 │ | +------------------------------+  +------------------------------+ | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL MODULE (<section.scroll:nth(2)>) — Build B u i l d for t    | │
+│ | DETAIL MODULE (<section.scroll:nth(2)>) — compared c o m p a r     | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.button-text>) | https://dwell.au/                    │
+│ [ FOOTER (<footer.menu-card>  ) | https://dwell.au/                    │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -160,23 +160,23 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 │ | [ Item 1: A new A n e w way w a y home h o m e                   ] | │
 │ | [ Item 2: meet m e e t Dwell D w e l l                           ] | │
 │ ---------------------------------------------------------------------- │
-│ | DETAIL STACK (<section.scroll:nth(2)>) — 1-Col (Build B u i l d fo)  │
+│ | DETAIL STACK (<section.scroll:nth(2)>) — 1-Col (compared c o m p a)  │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.button-text>) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.menu-card>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.skip-link> — `dwell-au`)**:
-   - Landmark `<header class="skip-link">` (`1440x108px`) hosting `Dwell · A new way home` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-fab-register`, `data-header="sky"`, `data-hero="true"`, `data-hero-title="true"`), and stylesheet rule `body { background-image:none }`.
+   - Landmark `<header class="skip-link">` (`1440x108px`) hosting `Dwell · A new way home` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-fab-register`, `data-header="sky"`, `data-hero="true"`, `data-hero-title="true"`), and stylesheet rule `main { flex:1;min-block-size:0 }`.
 2. **Hero Stage & Focal Lead (<section.hero-scroll> — `a new a n e w way w a y home h o m`)**:
    - Landmark `<section class="hero-scroll hero-rest">` presenting display lead `a new a n e w way w a y home h o m e` and copy excerpt *"An accessible, debt-free path to having a home and growing your w"* over `#161605` canvas and `#f5f4ed` ink.
 3. **Primary Showcase & Content Grid (<section.scroll> — `A new A n e w way w a y home h o m`)**:
-   - Landmark `<section class="scroll">` rendering section `A new A n e w way w a y home h o m e` with copy *"An accessible, debt-free path to"*, asset references (`loader-house.webp`, `favicon-96x96.png`, `favicon.svg`, `favicon.ico`), and grid rule `main { flex:1;min-block-size:0 }`.
+   - Landmark `<section class="scroll">` rendering section `A new A n e w way w a y home h o m e` with copy *"When it comes to how we live, we've only ever had two choices. W "*, asset references (`loader-house.webp`, `bogart-alt-latin-08548c5b52877c5a...`, `c9f5e8f04cd3a9adb.bin`, `_-6ynff586.css`), and grid rule `.page { display:flow-root;overflow:clip;min-block-size:100%;padding-block-start:... }`.
 4. **Interactive Detail & Feature Matrix (<section.scroll:nth(2)> — `meet m e e t Dwell D w e l l`)**:
-   - Landmark `<section class="scroll">` framing `meet m e e t Dwell D w e l l` and `Build B u i l d for the f o r t h e future f u t...` (*"having a home and growing your"*) with `#3e3e38` surface cards, `#373710` accents, and `.page_ { display:block;overflow:visible;block-size:auto }`.
-5. **Colophon & Global Directory Footer (<footer.button-text> — `https://dwell.au/`)**:
-   - Landmark `<footer class="button-text">` anchoring `Dwell · A new way home` footer links (`Overview · Index · Archive · About · Contact`), copy *"wealth - no deposit, no mortgage."*, and `#3a3a27` structural dividers.
+   - Landmark `<section class="scroll">` framing `meet m e e t Dwell D w e l l` and `compared c o m p a r e d with traditional w i t h...` (*"When it comes to how we live, we've only ever had two choices."*) with `#000000` surface cards, `#c32e2e` accents, and `gl { position:fixed;z-index:var(--z-gl);pointer-events:none;visibility:hidden... }`.
+5. **Colophon & Global Directory Footer (<footer.menu-card> — `https://dwell.au/`)**:
+   - Landmark `<footer class="menu-card">` anchoring `Dwell · A new way home` footer links (`Overview · Index · Archive · About · Contact`), copy *"rent r e n t or o r buy b u y"*, and `#3a3a27` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `a new a n e w way w a y home h o m e` · sticky/fixed elements: `2`
 - **Step 02** (`y=0px`, `8%`): Active landmark `a new a n e w way w a y home h o m e` · sticky/fixed elements: `3`
@@ -198,11 +198,11 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `dwell-au` (**Dwell · A new way home** — `https://dwell.au/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#373710`).
+- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#161605` / `#c32e2e`).
 - **Identity & Domain Context**: Dwell is a third housing option that lets you have a home and build wealth without a deposit or mortgage. Discover a new way home.
-- **Primary Substrate**: `#161605` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f5f4ed`, **Accent / Highlight**: `#373710`.
+- **Primary Substrate**: `#161605` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#f5f4ed`, **Accent / Highlight**: `#c32e2e`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161605` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f4ed` primary typography and `#373710` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#161605` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#f5f4ed` primary typography and `#c32e2e` accents.
   - **Grounded Typographic Hierarchy**: Uses `bo` across display (`a new a n e w way w a y home h o m e`) and body copy.
   - **Calibrated Spatial Grid & Motion**: Combines `1416px` container bounds (`gap: 20px`, padding `32px`) with `cubic-bezier(.22,1,.36,1)` easing and HTML5 `<canvas>` Interactive Viewport Surface.
 
@@ -222,7 +222,7 @@ Declare and consume these exact custom properties extracted from `dwell-au` in y
   --n-cut-w: min(calc(360*max(1px,min(.0661376vw,.124069svh))),var(--n-cut)); /* Dimension / Scale Token (dwell-au) */
   --n-cut-x: calc(-58*max(1px,min(.0661376vw,.124069svh))); /* Dimension / Scale Token (dwell-au) */
   --n-cut-y: calc(143*max(1px,min(.0661376vw,.124069svh))); /* Dimension / Scale Token (dwell-au) */
-  --n-font: calc(40.06*max(1px,min(.0661376vw,.124069svh))); /* Typography / Scale Token (dwell-au) */
+  --n-font: calc(40.06*max(1px, min(.0661376vw, .124069svh))); /* Typography / Scale Token (dwell-au) */
   --n-photo: min(calc(400*max(1px,min(.0661376vw,.124069svh))),var(--n-img)); /* Dimension / Scale Token (dwell-au) */
   --n-font-s: 9.25vw; /* Typography / Scale Token (dwell-au) */
   --n-art-y: 126.5vw; /* Dimension / Scale Token (dwell-au) */
@@ -233,8 +233,8 @@ Declare and consume these exact custom properties extracted from `dwell-au` in y
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#161605` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#f5f4ed` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#3e3e38` — grounded in `.glass:before { background: #3e3e38 }`
-- **Interactive Accent / Highlight**: `#373710` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#000000` — grounded in `.faq-player-surface { background: #000000 }`
+- **Interactive Accent / Highlight**: `#c32e2e` — grounded in `var(--color-ember)` in `:root`
 - **Secondary / Muted Copy**: `#aad1ee` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#3a3a27` — grounded in `var(--field-hover-border)` in `:root` (`5d5d4980`)
 
@@ -246,7 +246,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1416px`, `gap: 20px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `32px` horizontal padding
 - **Media Queries**: `@media (min-aspect-ratio:1440/865)`, `@media (max-width:1200px)`, `@media (max-width:1200px) and (min-aspect-ratio:400/800)`, `@media (max-width:700px) and (orientation:portrait)`
-- **Corner Radii**: `50%`, `var(--radius-lg)`, `var(--radius-md)`, `999px`
+- **Corner Radii**: `50%`, `999px`, `24px`, `2em`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `bo`
@@ -255,50 +255,52 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **H1 Display Rule**: live computed `h1` (`font-size: 160px`, `line-height: 147.2px`, `font-weight: 360`, `letter-spacing: -4.80001px`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 140.849px`, `line-height: 108.454px`, `font-weight: 359`, `letter-spacing: -8.45094px`); rule `h2` (`font-size: calc(34*max(1px,min(.0661376v...`, `line-height: 1.02`)
 - **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 360`); CSS variables `--font-weight-body: 359`, `--font-width-body: 95%`; rule `p` (`line-height: 1.05`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr",monospace`
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 16px`, `font-weight: 360`); CSS variables `--field-label: var(--color-moss)`, `--step-label-top: 12%`, `--font-mono: "fr", monospace`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `dwell-au` (`Dwell · A new way home`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.skip-link> — `dwell-au`)**:
-   - DOM & Selectors: Landmark `<header class="skip-link">` (`1440x108px`) hosting `Dwell · A new way home` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-fab-register`, `data-header="sky"`, `data-hero="true"`, `data-hero-title="true"`), and stylesheet rule `body { background-image:none }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.skip-link> — `dwell-au`)` (`dwell-au`) adapts across `@media (min-aspect-ratio:1440/865)`, `@media (max-width:1200px)`, `@media (max-width:1200px) and (min-aspect-ratio:400/800)`, `@media (max-width:700px) and (orientation:portrait)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="skip-link">` (`1440x108px`) hosting `Dwell · A new way home` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-fab-register`, `data-header="sky"`, `data-hero="true"`, `data-hero-title="true"`), and stylesheet rule `main { flex:1;min-block-size:0 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.skip-link> — dwell-au)** (`dwell-au`) adapts across `@media (min-aspect-ratio:1440/865)`, `@media (max-width:1200px)`, `@media (max-width:1200px) and (min-aspect-ratio:400/800)`, `@media (max-width:700px) and (orientation:portrait)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.33,1,.68,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero-scroll> — `a new a n e w way w a y home h o m`)**:
    - DOM & Selectors: Landmark `<section class="hero-scroll hero-rest">` presenting display lead `a new a n e w way w a y home h o m e` and copy excerpt *"An accessible, debt-free path to having a home and growing your w"* over `#161605` canvas and `#f5f4ed` ink.
    - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×872px` mobile) sets `#161605` background with `#f5f4ed` headline `a new a n e w way w a y home h o m e`.
 3. **Primary Showcase & Content Grid (<section.scroll> — `A new A n e w way w a y home h o m`)**:
-   - DOM & Selectors: Landmark `<section class="scroll">` rendering section `A new A n e w way w a y home h o m e` with copy *"An accessible, debt-free path to"*, asset references (`loader-house.webp`, `favicon-96x96.png`, `favicon.svg`, `favicon.ico`), and grid rule `main { flex:1;min-block-size:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.scroll> — `A new A n e w way w a y home h o m`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1416px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="scroll">` rendering section `A new A n e w way w a y home h o m e` with copy *"When it comes to how we live, we've only ever had two choices. W "*, asset references (`loader-house.webp`, `bogart-alt-latin-08548c5b52877c5a...`, `c9f5e8f04cd3a9adb.bin`, `_-6ynff586.css`), and grid rule `.page { display:flow-root;overflow:clip;min-block-size:100%;padding-block-start:... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.scroll> — A new A n e w way w a y home h o m)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1416px`, `gap: 20px`) on desktop and Single-column vertical stack at `390px` viewport width with `32px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.scroll:nth(2)> — `meet m e e t Dwell D w e l l`)**:
-   - DOM & Selectors: Landmark `<section class="scroll">` framing `meet m e e t Dwell D w e l l` and `Build B u i l d for the f o r t h e future f u t...` (*"having a home and growing your"*) with `#3e3e38` surface cards, `#373710` accents, and `.page_ { display:block;overflow:visible;block-size:auto }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.scroll:nth(2)> — `meet m e e t Dwell D w e l l`)` uses `50%`, `var(--radius-lg)`, `var(--radius-md)`, `999px` radii, `#373710` highlights, and assets (loader-house.webp, favicon-96x96.png, favicon.svg).
-5. **Colophon & Global Directory Footer (<footer.button-text> — `https://dwell.au/`)**:
-   - DOM & Selectors: Landmark `<footer class="button-text">` anchoring `Dwell · A new way home` footer links (`Overview · Index · Archive · About · Contact`), copy *"wealth - no deposit, no mortgage."*, and `#3a3a27` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.button-text> — `https://dwell.au/`)` aligns to `1416px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `20px` grid gap and attributes (data-fab-register, data-header="sky", data-hero="true").
+   - DOM & Selectors: Landmark `<section class="scroll">` framing `meet m e e t Dwell D w e l l` and `compared c o m p a r e d with traditional w i t h...` (*"When it comes to how we live, we've only ever had two choices."*) with `#000000` surface cards, `#c32e2e` accents, and `gl { position:fixed;z-index:var(--z-gl);pointer-events:none;visibility:hidden... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.scroll:nth(2)> — meet m e e t Dwell D w e l l)** uses `50%`, `999px`, `24px`, `2em` radii, `#c32e2e` highlights, and assets (loader-house.webp, bogart-alt-latin-08548c5b52877c5a..., c9f5e8f04cd3a9adb.bin).
+5. **Colophon & Global Directory Footer (<footer.menu-card> — `https://dwell.au/`)**:
+   - DOM & Selectors: Landmark `<footer class="menu-card">` anchoring `Dwell · A new way home` footer links (`Overview · Index · Archive · About · Contact`), copy *"rent r e n t or o r buy b u y"*, and `#3a3a27` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.menu-card> — https://dwell.au/)** aligns to `1416px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `32px` lateral canvas padding with `20px` grid gap and attributes (data-fab-register, data-header="sky", data-hero="true").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"An accessible, debt-free path to having a home and growing your wealth - no deposi..."*
-- Copy Excerpt 2: *"An accessible, debt-free path to"*
-- Copy Excerpt 3: *"having a home and growing your"*
-- Copy Excerpt 4: *"wealth - no deposit, no mortgage."*
+- Copy Excerpt 2: *"When it comes to how we live, we've only ever had two choices. W h e n i t c o m e..."*
+- Copy Excerpt 3: *"When it comes to how we live, we've only ever had two choices."*
+- Copy Excerpt 4: *"rent r e n t or o r buy b u y"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.33,1,.68,1)`
 - **Extracted Stylesheet Rules (`dwell-au`)**:
-- `body { background-image:none }`
 - `main { flex:1;min-block-size:0 }`
-- `.page_ { display:block;overflow:visible;block-size:auto }`
 - `.page { display:flow-root;overflow:clip;min-block-size:100%;padding-block-start:... }`
 - `gl { position:fixed;z-index:var(--z-gl);pointer-events:none;visibility:hidden... }`
+- `.cutout-overview { color:var(--color-slate);opacity:.2 }`
+- `.wordmark { display:block;block-size:auto;inline-size:100% }`
 - **Per-Selector Transition Rules**:
 - **Selector `.video-preview`**: `transition: var(--v-fade)` extracted from `dwell-au` stylesheet.
-- **Selector `media (forced-colors:active)`**: `transition: none` extracted from `dwell-au` stylesheet.
 - **Selector `#h-links`**: `transition: opacity .3s var(--io2),visibility 0s` extracted from `dwell-au` stylesheet.
+- **Selector `.menu-icon:after`**: `transition: transform .42s var(--io2)` extracted from `dwell-au` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.skip-link>` and `<section.scroll>`.
 - **Runtime Interaction Engine**: Integrates HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `900px` across 4 distinct viewport chapters using WebGL/Canvas.
-- **Vertical Chapter Sequence**: a new a n e w way w a y hom... (0%) -> a new a n e w way w a y hom... (8%) -> #home-overview (17%) -> meet m e e t Dwell D w e l l (25%).
-- **Multi-Page Routes**: Scaffold internal routes `/how-it-works/video` (detail, direct), `/about` (about, direct), `/about/video` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`dwell-au`)**: Orchestrate `<section.hero-scroll>` (`a new a n e w way w a y home h o m e`, `160.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`dwell-au`)**: Implement `wheel` progression up to `900px` across `4` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`dwell-au`)**: a new a n e w way w a y hom... (0%) -> a new a n e w way w a y hom... (8%) -> #home-overview (17%) -> meet m e e t Dwell D w e l l (25%).
+- **Hover & State Micro-Physics (`dwell-au`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.hero-scroll>` and `<section.scroll>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`dwell-au`)**: Scaffold internal routes `/how-it-works/video` (detail, direct), `/about` (about, direct), `/about/video` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `dwell-au`.

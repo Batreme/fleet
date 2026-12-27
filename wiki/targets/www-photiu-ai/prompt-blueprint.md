@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: www-photiu-ai"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "www-photiu-ai"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#9ca3af` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#111827` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: www-photiu-ai
@@ -30,10 +30,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Remove Background, Upscale & Erase Objects – Photiu.ai** (`https://www.photiu.ai`). Discover Photiu.ai's AI tools: remove backgrounds, upscale images, and erase unwanted objects. Achieve stunning photo edits online quickl...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#9ca3af` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#111827` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9ca3af` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111827` accents.
   - **Grounded Typographic Hierarchy**: Uses `Segoe UI` across display (`Remove background`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 1rem`, padding `.25rem`) with `cubic-bezier(.4,0,.2,1)` easing.
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=5311px` / doc `6211px`), Mobile `390×1744px` (`assets/mobile-journey.webp`, `2` keyframes).
 - **Master Container Bounds**: `1200px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `.25rem` lateral canvas padding with `1rem` grid gap.
-- **Border Radius Scale**: `.5rem`, `8px`, `.25rem`, `1rem`.
+- **Border Radius Scale**: `0.5rem`, `8px`, `0.25rem`, `1rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 1rem`).
@@ -62,9 +62,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#eeeeff` | `.homebg { background: #eeeeff }` |
-| **Interactive Accent / Highlight** | `#9ca3af` | `textarea::-moz-placeholder { color: #9ca3af }` |
+| **Interactive Accent / Highlight** | `#111827` | `.admin-theme-dark .main-button { background-color: #111827 }` |
 | **Secondary / Muted Copy** | `#626262` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#c9c9fc` | `30 { border-color: #c9c9fc }` |
+| **Structural Hairline Border** | `#e1e3e6` | `.termly-styles-module-checkbox-... { border: #e1e3e6 }` |
 | **Variable Token (`--board-black-color`)** | `#f8f9f9` | `var(--board-black-color)` in `:root` |
 | **Variable Token (`--termly-theme-button-background-color`)** | `#003afa` | `var(--termly-theme-button-background-color)` in `:root` |
 
@@ -100,8 +100,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 700`); rule `h1` (`font-size: 2.25rem`, `line-height: 2.5rem`, `font-weight: 700`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 36px`, `line-height: 42px`, `font-weight: 700`); rule `h2` (`font-size: 1.875rem`, `line-height: 2.25rem`, `font-weight: 700`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`); rule `p` (`line-height: 1.625`).
-- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`); rule `)body` (`line-height: inherit`).
+- **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`); rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -111,9 +111,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.main-button`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-photiu-ai` stylesheet.
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-photiu-ai` stylesheet.
-- **Selector `.transition-\[color\2c background...`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-photiu-ai` stylesheet.
+- **Selector `.termly-styles-closeButton-b843e0`**: `transition: opacity .2s` extracted from `www-photiu-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<nav.flex-1>` and `<section.w-full:nth(2)>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.w-full>` and `<section.w-full:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -137,7 +135,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.w-full> (w=1440px)                            | │
 │ | H1: Remove background                                              | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #9ca3af                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #111827                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.w-full:nth(2)>) max-w: 1200px              | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,15 +170,15 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.flex-1> — `www-photiu-ai`)**:
-   - Landmark `<nav class="flex-1 hidden">` (`1024x36px`) hosting `Remove Background, Upscale & Erase O` navigation (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), DOM attributes (`data-categories="essential"`, `data-has-derived-categories="1"`, `data-precedence="next"`, `data-termly-part="consent-banner"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid e5e7eb }`.
+   - Landmark `<nav class="flex-1 hidden">` (`1024x36px`) hosting `Remove Background, Upscale & Erase O` navigation (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), DOM attributes (`data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
 2. **Hero Stage & Focal Lead (<section.w-full> — `Remove background`)**:
    - Landmark `<section class="w-full">` presenting display lead `Remove background` and copy excerpt *"Photiu.ai's advanced AI technology ensures precise background rem"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.w-full:nth(2)> — `Remove backgrounds instantly with `)**:
-   - Landmark `<section class="w-full">` rendering section `Remove backgrounds instantly with just one click!` with copy *"AI Photo Editor Image Generator Image Upscale Remove Background M"*, asset references (`gtm.js`, `eTI4g9fAtUixpHto8YooHCfeUPdUHEz0P...`, `3b524ee0-b2d0-46e4-acf0-3df4c2d8edb5`, `www.googletagmanager.com`), and grid rule `body { margin:0;line-height:inherit }`.
+   - Landmark `<section class="w-full">` rendering section `Remove backgrounds instantly with just one click!` with copy *"AI Photo Editor Image Generator Image Upscale Remove Background M"*, asset references (`www.googletagmanager.com`, `www.google-analytics.com`, `app.termly.io`, `logo.png`), and grid rule `small { font-size:80% }`.
 4. **Interactive Detail & Feature Matrix (<section.w-full:nth(3)> — `HD Background Removal`)**:
-   - Landmark `<section class="w-full">` framing `HD Background Removal` and `Erase Freely, Cut Perfectly` (*"Resize images to ideal dimensions"*) with `#eeeeff` surface cards, `#9ca3af` accents, and `strong { font-weight:bolder }`.
+   - Landmark `<section class="w-full">` framing `HD Background Removal` and `Erase Freely, Cut Perfectly` (*"Quick Tools Image Resizer Compress Image HEIC to JPG Font Generat"*) with `#eeeeff` surface cards, `#111827` accents, and `sub { bottom:-.25em }`.
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://www.photiu.ai`)**:
-   - Landmark `<footer class="flex w-full">` anchoring `Remove Background, Upscale & Era` footer links (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), copy *"Make your images smaller"*, and `#c9c9fc` structural dividers.
+   - Landmark `<footer class="flex w-full">` anchoring `Remove Background, Upscale & Era` footer links (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), copy *"Upload multiple files or folder [max 50 images]"*, and `#e1e3e6` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Remove background` · sticky/fixed elements: `1`
 - **Step 02** (`y=850px`, `16%`): Active landmark `Remove backgrounds instantly with just one click!` · sticky/fixed elements: `1`
@@ -206,11 +204,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `www-photiu-ai` (**Remove Background, Upscale & Erase Objects – Photiu.ai** — `https://www.photiu.ai`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#9ca3af` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#111827` accent).
 - **Identity & Domain Context**: Discover Photiu.ai's AI tools: remove backgrounds, upscale images, and erase unwanted objects. Achieve stunning photo edits online quickl...
-- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#9ca3af`.
+- **Primary Substrate**: `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#111827`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#9ca3af` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `browser-default` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#111827` accents.
   - **Grounded Typographic Hierarchy**: Uses `Segoe UI` across display (`Remove background`) and body copy, paired with `SFMono-Regular` for monospace/code.
   - **Calibrated Spatial Grid & Motion**: Combines `1200px` container bounds (`gap: 1rem`, padding `.25rem`) with `cubic-bezier(.4,0,.2,1)` easing.
 
@@ -242,9 +240,9 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `browser-default` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `h1` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#eeeeff` — grounded in `.homebg { background: #eeeeff }`
-- **Interactive Accent / Highlight**: `#9ca3af` — grounded in `textarea::-moz-placeholder { color: #9ca3af }`
+- **Interactive Accent / Highlight**: `#111827` — grounded in `.admin-theme-dark .main-button { background-color: #111827 }`
 - **Secondary / Muted Copy**: `#626262` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#c9c9fc` — grounded in `30 { border-color: #c9c9fc }`
+- **Structural Hairline Border**: `#e1e3e6` — grounded in `.termly-styles-module-checkbox-... { border: #e1e3e6 }`
 - **Variable Token (`--board-black-color`)**: `#f8f9f9` — grounded in `var(--board-black-color)` in `:root`
 - **Variable Token (`--termly-theme-button-background-color`)**: `#003afa` — grounded in `var(--termly-theme-button-background-color)` in `:root`
 
@@ -256,7 +254,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 1rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding
 - **Media Queries**: `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)`
-- **Corner Radii**: `.5rem`, `8px`, `.25rem`, `1rem`
+- **Corner Radii**: `0.5rem`, `8px`, `0.25rem`, `1rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Segoe UI`
@@ -264,52 +262,51 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Monospace / Technical Font Stack**: `SFMono-Regular`
 - **H1 Display Rule**: live computed `h1` (`font-size: 48px`, `line-height: 48px`, `font-weight: 700`); rule `h1` (`font-size: 2.25rem`, `line-height: 2.5rem`, `font-weight: 700`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 36px`, `line-height: 42px`, `font-weight: 700`); rule `h2` (`font-size: 1.875rem`, `line-height: 2.25rem`, `font-weight: 700`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`); rule `p` (`line-height: 1.625`)
-- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`); rule `)body` (`line-height: inherit`)
+- **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 24px`, `font-weight: 600`); rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `www-photiu-ai` (`Remove Background, Upscale & Erase Objects – Photiu.ai`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.flex-1> — `www-photiu-ai`)**:
-   - DOM & Selectors: Landmark `<nav class="flex-1 hidden">` (`1024x36px`) hosting `Remove Background, Upscale & Erase O` navigation (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), DOM attributes (`data-categories="essential"`, `data-has-derived-categories="1"`, `data-precedence="next"`, `data-termly-part="consent-banner"`), and stylesheet rule `before { box-sizing:border-box;border:0 solid e5e7eb }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.flex-1> — `www-photiu-ai`)` (`www-photiu-ai`) adapts across `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`.
+   - DOM & Selectors: Landmark `<nav class="flex-1 hidden">` (`1024x36px`) hosting `Remove Background, Upscale & Erase O` navigation (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), DOM attributes (`data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`, `data-nimg="1"`), and stylesheet rule `body { margin:0;line-height:inherit }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.flex-1> — www-photiu-ai)** (`www-photiu-ai`) adapts across `@media (min-width:640px)`, `@media (min-width:768px)`, `@media (min-width:1024px)`, `@media (min-width:1280px)` with `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)` transitions and links `AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`.
 2. **Hero Stage & Focal Lead (<section.w-full> — `Remove background`)**:
    - DOM & Selectors: Landmark `<section class="w-full">` presenting display lead `Remove background` and copy excerpt *"Photiu.ai's advanced AI technology ensures precise background rem"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×1744px` mobile) sets `#ffffff` background with `#000000` headline `Remove background`.
 3. **Primary Showcase & Content Grid (<section.w-full:nth(2)> — `Remove backgrounds instantly with `)**:
-   - DOM & Selectors: Landmark `<section class="w-full">` rendering section `Remove backgrounds instantly with just one click!` with copy *"AI Photo Editor Image Generator Image Upscale Remove Background M"*, asset references (`gtm.js`, `eTI4g9fAtUixpHto8YooHCfeUPdUHEz0P...`, `3b524ee0-b2d0-46e4-acf0-3df4c2d8edb5`, `www.googletagmanager.com`), and grid rule `body { margin:0;line-height:inherit }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.w-full:nth(2)> — `Remove backgrounds instantly with `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="w-full">` rendering section `Remove backgrounds instantly with just one click!` with copy *"AI Photo Editor Image Generator Image Upscale Remove Background M"*, asset references (`www.googletagmanager.com`, `www.google-analytics.com`, `app.termly.io`, `logo.png`), and grid rule `small { font-size:80% }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.w-full:nth(2)> — Remove backgrounds instantly with )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1200px`, `gap: 1rem`) on desktop and Single-column vertical stack at `390px` viewport width with `.25rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.w-full:nth(3)> — `HD Background Removal`)**:
-   - DOM & Selectors: Landmark `<section class="w-full">` framing `HD Background Removal` and `Erase Freely, Cut Perfectly` (*"Resize images to ideal dimensions"*) with `#eeeeff` surface cards, `#9ca3af` accents, and `strong { font-weight:bolder }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.w-full:nth(3)> — `HD Background Removal`)` uses `.5rem`, `8px`, `.25rem`, `1rem` radii, `#9ca3af` highlights, and assets (gtm.js, eTI4g9fAtUixpHto8YooHCfeUPdUHEz0P..., 3b524ee0-b2d0-46e4-acf0-3df4c2d8edb5).
+   - DOM & Selectors: Landmark `<section class="w-full">` framing `HD Background Removal` and `Erase Freely, Cut Perfectly` (*"Quick Tools Image Resizer Compress Image HEIC to JPG Font Generat"*) with `#eeeeff` surface cards, `#111827` accents, and `sub { bottom:-.25em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.w-full:nth(3)> — HD Background Removal)** uses `0.5rem`, `8px`, `0.25rem`, `1rem` radii, `#111827` highlights, and assets (www.googletagmanager.com, www.google-analytics.com, app.termly.io).
 5. **Colophon & Global Directory Footer (<footer.flex> — `https://www.photiu.ai`)**:
-   - DOM & Selectors: Landmark `<footer class="flex w-full">` anchoring `Remove Background, Upscale & Era` footer links (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), copy *"Make your images smaller"*, and `#c9c9fc` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.flex> — `https://www.photiu.ai`)` aligns to `1200px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.25rem` lateral canvas padding with `1rem` grid gap and attributes (data-categories="essential", data-has-derived-categories="1", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="flex w-full">` anchoring `Remove Background, Upscale & Era` footer links (`AI Photo Editor · Image Generator · Image Upscale · Remove Background · Magic Eraser`), copy *"Upload multiple files or folder [max 50 images]"*, and `#e1e3e6` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.flex> — https://www.photiu.ai)** aligns to `1200px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `.25rem` lateral canvas padding with `1rem` grid gap and attributes (data-nimg="1", data-nimg="1", data-nimg="1").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Photiu.ai's advanced AI technology ensures precise background removal in seconds,..."*
 - Copy Excerpt 2: *"AI Photo Editor Image Generator Image Upscale Remove Background Magic Eraser Quick..."*
-- Copy Excerpt 3: *"Resize images to ideal dimensions"*
-- Copy Excerpt 4: *"Make your images smaller"*
+- Copy Excerpt 3: *"Quick Tools Image Resizer Compress Image HEIC to JPG Font Generator"*
+- Copy Excerpt 4: *"Upload multiple files or folder [max 50 images]"*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.2,1)`, `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(0,0,.2,1)`
 - **Extracted Stylesheet Rules (`www-photiu-ai`)**:
-- `before { box-sizing:border-box;border:0 solid e5e7eb }`
 - `body { margin:0;line-height:inherit }`
-- `strong { font-weight:bolder }`
 - `small { font-size:80% }`
-- `sup { font-size:75%;line-height:0;position:relative;vertical-align:baseline }`
+- `sub { bottom:-.25em }`
+- `table { text-indent:0;border-color:inherit;border-collapse:collapse }`
+- `progress { vertical-align:baseline }`
 - **Per-Selector Transition Rules**:
-- **Selector `.main-button`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-photiu-ai` stylesheet.
-- **Selector `.transition`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-photiu-ai` stylesheet.
-- **Selector `.transition-\[color\2c background...`**: `transition: cubic-bezier(.4,0,.2,1)` extracted from `www-photiu-ai` stylesheet.
+- **Selector `.termly-styles-closeButton-b843e0`**: `transition: opacity .2s` extracted from `www-photiu-ai` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.2,1)`)**: Governs interactive state transitions across `<nav.flex-1>` and `<section.w-full:nth(2)>`.
 - **State & Hover Choreography**: Opacity and transform transitions on `<section.w-full>` and `<section.w-full:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `6211px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Remove background (0%) -> Remove backgrounds instantl... (16%) -> All-in-One AI Photo Editing... (32%) -> Everything You Need to Upgr... (48%) -> AI Tools for Creators, Sell... (64%) -> Frequently Asked Questions: (80%) -> Do I need any technical ski... (96%) -> Why should I use this onlin... (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `color, backgroundColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)`.
-- **Multi-Page Routes**: Scaffold internal routes `/pricing` (listing, MPA), `/tools/image-resizer` (detail, direct), `/tools/compress-image` (detail, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`www-photiu-ai`)**: Orchestrate `<section.w-full>` (`Remove background`, `48.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.2,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`www-photiu-ai`)**: Implement `native` progression up to `6211px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`www-photiu-ai`)**: Remove background (0%) -> Remove backgrounds instantl... (16%) -> All-in-One AI Photo Editing... (32%) -> Everything You Need to Upgr... (48%) -> AI Tools for Creators, Sell... (64%) -> Frequently Asked Questions: (80%) -> Do I need any technical ski... (96%) -> Why should I use this onlin... (100%).
+- **Hover Micro-Interaction (`www-photiu-ai` · `primary_cta`)**: Animate `color, backgroundColor` with `0.15s cubic-bezier(0.4, 0, 0.2, 1)` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`www-photiu-ai`)**: Scaffold internal routes `/pricing` (listing, MPA), `/tools/image-resizer` (detail, direct), `/tools/compress-image` (detail, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `www-photiu-ai`.

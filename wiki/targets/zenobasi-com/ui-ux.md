@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: zenobasi-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier2_webgl
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `zenobasi-com` (**Zen Obasi — Art Director**)
 - **Production URL**: [https://zenobasi.com](https://zenobasi.com)
 - **Capture Provenance**: `capture: live` (`tier2_webgl`, HTTP `200`, Desktop `1280×1656px`, Mobile `390×872px`)
-- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#0c0c0c`)
+- **Visual Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#ffffff`)
 - **Summary**: Art director and visual strategist working across identity, campaign and editorial for brands worldwide.
 - **Total Clean CSS Variables Extracted**: `13` (curated live-grounded set below)
 
@@ -26,7 +26,7 @@ http_status: 200
 - **Monospace / Technical Font Stack**: not declared in live computed styles (uses primary stack / `ui-monospace`)
 - **Hero Display (`H1`)**: live computed `h1` (`font-size: 24px`, `line-height: 30px`, `font-weight: 350`)
 - **Section Heading (`H2`)**: observed font-size ladder: `24px`, `16px`, `11.2px`, `var(--text-large)`, `var(--text-small)`
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `,p` (`font-size: var(--text-small)`, `line-height: 1.35`, `font-weight: 400`)
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); rule `p` (`font-size: var(--text-small)`, `line-height: 1.35`, `font-weight: 400`)
 - **Metadata & Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: normal`, `font-weight: 400`); CSS variables `--text-small: 0.7rem`
 
 ---
@@ -37,9 +37,9 @@ http_status: 200
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#0c0c0c` | `.background { background-color: #0c0c0c }` |
-| **Interactive Accent / Highlight** | `#0c0c0c` | `<meta name="theme-color" content="#0c0c0c">` in `dom.html` |
-| **Secondary / Muted Copy** | `#ffffff` | secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#ffffff` | hairline divider derived from secondary opacity step of live computed `h1` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#ffffff` | live computed `h1` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#a6a6a6` | contrast-calibrated secondary step of live computed `h1` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#383838` | calibrated hairline divider step between `#000000` and `#ffffff` |
 
 ---
 
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<nav.lenis> — `zenobasi-com`)**:
-   - Landmark `<nav class="lenis">` (`1440x111px`) hosting `Zen Obasi — Art Director` navigation (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), DOM attributes (`data-precedence="next"`, `data-href="/_next/static/css/5f4..."`, `data-copy="lines"`, `data-copy="lines"`), and stylesheet rule `html { overflow-x:clip }`.
-2. **Hero Stage & Focal Lead (<main.background> — `Zen Obasi, Art Director`)**:
-   - Landmark `<main class="background">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
-3. **Primary Showcase & Content Grid (<main.container> — `ART DIRECTION / VISUAL IDENTITY`)**:
-   - Landmark `<main class="container">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `webpack-b827b2449ca92f38.js`, `4bd1b696-228d6cc6681fc189.js`, `826-cff36fe3db5d20f7.js`), and grid rule `body { font-family:var(--font-sans),sans-serif;background-color:var(--base-300)... }`.
-4. **Interactive Detail & Feature Matrix (<main.menu-toggle> — `Art Direction / Visual Identity`)**:
-   - Landmark `<main class="menu-toggle">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#0c0c0c` accents, and `selection { background-color:var(--base-100);color:var(--base-300) }`.
+   - Landmark `<nav class="lenis">` (`1440x111px`) hosting `Zen Obasi — Art Director` navigation (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), DOM attributes (`data-copy="lines"`, `data-copy="lines"`, `data-copy="lines"`), and stylesheet rule `body { font-family:var(--font-sans),sans-serif;background-color:var(--base-300)... }`.
+2. **Hero Stage & Focal Lead (<main.container> — `Zen Obasi, Art Director`)**:
+   - Landmark `<main class="container">` presenting display lead `Zen Obasi, Art Director` and copy excerpt *"ART DIRECTION / VISUAL IDENTITY"* over `#000000` canvas and `#ffffff` ink.
+3. **Primary Showcase & Content Grid (<main.menu-toggle> — `ART DIRECTION / VISUAL IDENTITY`)**:
+   - Landmark `<main class="menu-toggle">` rendering section `ART DIRECTION / VISUAL IDENTITY` with copy *"Art Direction / Visual Identity"*, asset references (`2adbc45882a5a7c5.p.woff2`, `zenobasi.com`, `manifest.json`, `icon0.svg`), and grid rule `.lenis.lenis-stopped { overflow:hidden }`.
+4. **Interactive Detail & Feature Matrix (<main.nav-mask> — `Art Direction / Visual Identity`)**:
+   - Landmark `<main class="nav-mask">` framing `Art Direction / Visual Identity` and `Accepting Briefs for S/S 2027` (*"Accepting Briefs for S/S 2027"*) with `#0c0c0c` surface cards, `#ffffff` accents, and `.text-large { font-size:var(--text-large);font-weight:350;line-height:1.25;text-transf... }`.
 5. **Colophon & Global Directory Footer (<footer.footer-pinned> — `https://zenobasi.com`)**:
-   - Landmark `<footer class="footer-pinned footer-simple">` anchoring `Zen Obasi — Art Director` footer links (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), copy *"Zen Obasi Zen Obasi"*, and `#ffffff` structural dividers.
+   - Landmark `<footer class="footer-pinned footer-simple">` anchoring `Zen Obasi — Art Director` footer links (`Index Index · Work Work · About About · Inquire Inquire · Zen Obasi Zen Obasi`), copy *"Zen Obasi Zen Obasi"*, and `#383838` structural dividers.

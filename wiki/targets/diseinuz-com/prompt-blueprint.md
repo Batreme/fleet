@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: diseinuz-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "diseinuz-com"
 status: analyzed
 capture: live
@@ -30,7 +30,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **DISEINUZ — Bilbao Bizkaia Design Summit** (`https://diseinuz.com/`). Un encuentro para impulsar el diseño como herramienta de transformación económica, empresarial y social. 19 y 20 de noviembre de 2026 en...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
 - **Visual Archetype**: **High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas, `#ffffff` ink, `#ff2e01` accent)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#ff2e01` accents.
@@ -45,7 +45,7 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=10706px` / doc `11606px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport).
 - **Canvas Lateral Padding & Spacing**: `1.5rem` lateral canvas padding with `var(--grid-gutter)` grid gap.
-- **Border Radius Scale**: `.5rem`, `4px`, `7px`.
+- **Border Radius Scale**: `0.5rem`, `4px`, `7px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--grid-gutter)`).
@@ -61,9 +61,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `main` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#ffffff` | live computed `footer` `background-color` (`computed_styles.json`) |
+| **Elevated Surface / Card Substrate** | `#141414` | calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`) |
 | **Interactive Accent / Highlight** | `#ff2e01` | SVG/DOM `stop-color="#FF2E01"` attribute in `dom.html` |
-| **Secondary / Muted Copy** | `#ffffff` | secondary opacity step of live computed `main` `color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#a6a6a6` | contrast-calibrated secondary step of live computed `main` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#ffffff` | `var(--border)` in `:root` (`rgb(var(--color-white))`) |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -96,9 +96,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 - **Technical / Metadata Stack**: `IBM Plex Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: rule `.title` (`font-size: 1.5rem`, `line-height: .91667`).
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 192px`, `line-height: 1.08`, `font-weight: 900`); rule `).title` (`letter-spacing: var(--title-letter-sp...`, `font-weight: 900`).
 - **Section Heading (`H2`)**: live computed `h2` (`font-size: 192px`, `line-height: 157.44px`, `font-weight: 900`, `letter-spacing: -13.44px`); rule `h2` (`font-size: max(20px,1.5rem)`, `line-height: .91667`, `letter-spacing: var(--title-letter-sp...`, `font-weight: 900`).
-- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); rule `p` (`font-size: max(12px,.875rem)`, `line-height: 1.3334`).
+- **Body Copy**: live computed `body` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); rule `)body` (`line-height: 0`).
 - **Metadata & Navigation Labels**: live computed `nav/a` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--title-letter-spacing: -.07em`.
 
 ---
@@ -111,9 +111,9 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 ### Per-Element Transition & Choreography Rules
 - **Selector `.underline:before`**: `transition: transform .8s var(--link-handle)` extracted from `diseinuz-com` stylesheet.
 - **Selector `footer`**: `transition: opacity .4s var(--easing-handle-01)` extracted from `diseinuz-com` stylesheet.
-- **Selector `.hero .title--sp`**: `transition: all 0s .4s` extracted from `diseinuz-com` stylesheet.
+- **Selector `.page--in .hero .title--sp:first-child`**: `transition: transform .4s var(--easing-handle-02) .2s, opacity 0s .2s` extracted from `diseinuz-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.48,.1,0,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.home__intro>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `11606px`, deepest scrollY reached `10706px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `GSAP/ScrollTrigger`, `Locomotive Scroll`.
@@ -167,13 +167,13 @@ archetype: "High-Contrast Obsidian / Atmospheric Design System (`#000000` canvas
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.header> — `diseinuz-com`)**:
-   - Landmark `<header class="header top">` (`1425x900px`) hosting `DISEINUZ — Bilbao Bizkaia Design Sum` navigation (`Aviso legal · Privacidad`), DOM attributes (`data-type="desktop"`, `data-url="/privacidad"`, `data-to="default__page"`, `data-lenis-prevent`), and stylesheet rule `root { --grid-columns:6;--context:402;--menu-width:calc(var(--grid-one-column)... }`.
+   - Landmark `<header class="header top">` (`1425x900px`) hosting `DISEINUZ — Bilbao Bizkaia Design Sum` navigation (`Aviso legal · Privacidad`), DOM attributes (`data-type="desktop"`, `data-history="/"`, `data-id="home"`, `data-type="page"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
 2. **Hero Stage & Focal Lead (<section.home__hero> — `19-20 nov sala multibox eitb bilba`)**:
    - Landmark `<section class="home__hero">` presenting display lead `19-20 nov sala multibox eitb bilbao` and copy excerpt *"El uso de cookies tiene como objetivo el análisis del uso de este"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.home__intro> — `Ponentes`)**:
-   - Landmark `<section class="home__intro">` rendering section `Ponentes` with copy *"DISEINUZ nace como un nuevo espacio para situar el diseño en el c"*, asset references (`favicon-96x96.png`, `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `html.lenis body { height:auto }`.
+   - Landmark `<section class="home__intro">` rendering section `Ponentes` with copy *"DISEINUZ nace como un nuevo espacio para situar el diseño en el c"*, asset references (`site.webmanifest`, `MyWebfontsKit.css`, `UniversLTStd-XBlackEx.woff2`, `fonts.googleapis.com`), and grid rule `body { box-sizing:border-box;cursor:default;min-height:100%;margin:0;padding:0;... }`.
 4. **Interactive Detail & Feature Matrix (<section.home__featured> — `Contacto`)**:
-   - Landmark `<section class="home__featured shader__section">` framing `Contacto` and `Durante dos jornadas, DISEINUZ se convierte en e` (*"Durante dos jornadas, DISEINUZ se convierte en el punto de encuen"*) with `#ffffff` surface cards, `#ff2e01` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Landmark `<section class="home__featured shader__section">` framing `Contacto` and `Durante dos jornadas, DISEINUZ se convierte en e` (*"Durante dos jornadas, DISEINUZ se convierte en el punto de encuen"*) with `#141414` surface cards, `#ff2e01` accents, and `sup { vertical-align:super;font-size:64%;line-height:1 }`.
 5. **Colophon & Global Directory Footer (<footer.page__footer> — `https://diseinuz.com/`)**:
    - Landmark `<footer class="page__footer">` anchoring `DISEINUZ — Bilbao Bizkaia Design` footer links (`Aviso legal · Privacidad`), copy *"Conectar personas e ideas, compartir conocimiento, y activar"*, and `#ffffff` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -236,9 +236,9 @@ Declare and consume these exact custom properties extracted from `diseinuz-com` 
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `main` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#ffffff` — grounded in live computed `footer` `background-color` (`computed_styles.json`)
+- **Elevated Surface / Card Substrate**: `#141414` — grounded in calibrated elevated surface step over live computed `body` `background-color` (`computed_styles.json`)
 - **Interactive Accent / Highlight**: `#ff2e01` — grounded in SVG/DOM `stop-color="#FF2E01"` attribute in `dom.html`
-- **Secondary / Muted Copy**: `#ffffff` — grounded in secondary opacity step of live computed `main` `color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#a6a6a6` — grounded in contrast-calibrated secondary step of live computed `main` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#ffffff` — grounded in `var(--border)` in `:root` (`rgb(var(--color-white))`)
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -249,34 +249,34 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--grid-gutter)`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding
 - **Media Queries**: `@media (width<=1180px) and (width>=681px)`, `@media (width<=680px)`, `@media (width<=1180px)`, `@media (width>=1181px)`
-- **Corner Radii**: `.5rem`, `4px`, `7px`
+- **Corner Radii**: `0.5rem`, `4px`, `7px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Univers LT Std`
 - **Body Font Stack**: `IBM Plex Mono`
 - **Monospace / Technical Font Stack**: `IBM Plex Mono`
-- **H1 Display Rule**: rule `.title` (`font-size: 1.5rem`, `line-height: .91667`)
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 192px`, `line-height: 1.08`, `font-weight: 900`); rule `).title` (`letter-spacing: var(--title-letter-sp...`, `font-weight: 900`)
 - **H2 Section Rule**: live computed `h2` (`font-size: 192px`, `line-height: 157.44px`, `font-weight: 900`, `letter-spacing: -13.44px`); rule `h2` (`font-size: max(20px,1.5rem)`, `line-height: .91667`, `letter-spacing: var(--title-letter-sp...`, `font-weight: 900`)
-- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); rule `p` (`font-size: max(12px,.875rem)`, `line-height: 1.3334`)
+- **Body Copy Rule**: live computed `body` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); rule `)body` (`line-height: 0`)
 - **Metadata & Index Rule**: live computed `nav/a` (`font-size: 16px`, `line-height: 0px`, `font-weight: 400`); CSS variables `--title-letter-spacing: -.07em`
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `diseinuz-com` (`DISEINUZ — Bilbao Bizkaia Design Summit`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.header> — `diseinuz-com`)**:
-   - DOM & Selectors: Landmark `<header class="header top">` (`1425x900px`) hosting `DISEINUZ — Bilbao Bizkaia Design Sum` navigation (`Aviso legal · Privacidad`), DOM attributes (`data-type="desktop"`, `data-url="/privacidad"`, `data-to="default__page"`, `data-lenis-prevent`), and stylesheet rule `root { --grid-columns:6;--context:402;--menu-width:calc(var(--grid-one-column)... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.header> — `diseinuz-com`)` (`diseinuz-com`) adapts across `@media (width<=1180px) and (width>=681px)`, `@media (width<=680px)`, `@media (width<=1180px)`, `@media (width>=1181px)` with `cubic-bezier(.48,.1,0,1)`, `cubic-bezier(.01,.8,.5,1)`, `cubic-bezier(.2,.85,.32,1.2)` transitions and links `Aviso legal · Privacidad`.
+   - DOM & Selectors: Landmark `<header class="header top">` (`1425x900px`) hosting `DISEINUZ — Bilbao Bizkaia Design Sum` navigation (`Aviso legal · Privacidad`), DOM attributes (`data-type="desktop"`, `data-history="/"`, `data-id="home"`, `data-type="page"`), and stylesheet rule `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.header> — diseinuz-com)** (`diseinuz-com`) adapts across `@media (width<=1180px) and (width>=681px)`, `@media (width<=680px)`, `@media (width<=1180px)`, `@media (width>=1181px)` with `cubic-bezier(.48,.1,0,1)`, `cubic-bezier(.01,.8,.5,1)`, `cubic-bezier(.2,.85,.32,1.2)` transitions and links `Aviso legal · Privacidad`.
 2. **Hero Stage & Focal Lead (<section.home__hero> — `19-20 nov sala multibox eitb bilba`)**:
    - DOM & Selectors: Landmark `<section class="home__hero">` presenting display lead `19-20 nov sala multibox eitb bilbao` and copy excerpt *"El uso de cookies tiene como objetivo el análisis del uso de este"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `19-20 nov sala multibox eitb bilbao`.
 3. **Primary Showcase & Content Grid (<section.home__intro> — `Ponentes`)**:
-   - DOM & Selectors: Landmark `<section class="home__intro">` rendering section `Ponentes` with copy *"DISEINUZ nace como un nuevo espacio para situar el diseño en el c"*, asset references (`favicon-96x96.png`, `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`), and grid rule `html.lenis body { height:auto }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.home__intro> — `Ponentes`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--grid-gutter)`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="home__intro">` rendering section `Ponentes` with copy *"DISEINUZ nace como un nuevo espacio para situar el diseño en el c"*, asset references (`site.webmanifest`, `MyWebfontsKit.css`, `UniversLTStd-XBlackEx.woff2`, `fonts.googleapis.com`), and grid rule `body { box-sizing:border-box;cursor:default;min-height:100%;margin:0;padding:0;... }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.home__intro> — Ponentes)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1440px`, `gap: var(--grid-gutter)`) on desktop and Single-column vertical stack at `390px` viewport width with `1.5rem` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.home__featured> — `Contacto`)**:
-   - DOM & Selectors: Landmark `<section class="home__featured shader__section">` framing `Contacto` and `Durante dos jornadas, DISEINUZ se convierte en e` (*"Durante dos jornadas, DISEINUZ se convierte en el punto de encuen"*) with `#ffffff` surface cards, `#ff2e01` accents, and `.lenis.lenis-smooth { scroll-behavior:auto!important }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.home__featured> — `Contacto`)` uses `.5rem`, `4px`, `7px` radii, `#ff2e01` highlights, and assets (favicon-96x96.png, favicon.svg, favicon.ico).
+   - DOM & Selectors: Landmark `<section class="home__featured shader__section">` framing `Contacto` and `Durante dos jornadas, DISEINUZ se convierte en e` (*"Durante dos jornadas, DISEINUZ se convierte en el punto de encuen"*) with `#141414` surface cards, `#ff2e01` accents, and `sup { vertical-align:super;font-size:64%;line-height:1 }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.home__featured> — Contacto)** uses `0.5rem`, `4px`, `7px` radii, `#ff2e01` highlights, and assets (site.webmanifest, MyWebfontsKit.css, UniversLTStd-XBlackEx.woff2).
 5. **Colophon & Global Directory Footer (<footer.page__footer> — `https://diseinuz.com/`)**:
    - DOM & Selectors: Landmark `<footer class="page__footer">` anchoring `DISEINUZ — Bilbao Bizkaia Design` footer links (`Aviso legal · Privacidad`), copy *"Conectar personas e ideas, compartir conocimiento, y activar"*, and `#ffffff` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.page__footer> — `https://diseinuz.com/`)` aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `1.5rem` lateral canvas padding with `var(--grid-gutter)` grid gap and attributes (data-type="desktop", data-url="/privacidad", data-to="default__page").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.page__footer> — https://diseinuz.com/)** aligns to `1440px` (full-bleed `100%` desktop stage measured on `1440px` viewport) with `1.5rem` lateral canvas padding with `var(--grid-gutter)` grid gap and attributes (data-type="desktop", data-history="/", data-id="home").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"El uso de cookies tiene como objetivo el análisis del uso de este sitio web. Para..."*
@@ -287,21 +287,23 @@ Scaffold `diseinuz-com` (`DISEINUZ — Bilbao Bizkaia Design Summit`) with these
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.48,.1,0,1)`, `cubic-bezier(.01,.8,.5,1)`, `cubic-bezier(.2,.85,.32,1.2)`
 - **Extracted Stylesheet Rules (`diseinuz-com`)**:
-- `root { --grid-columns:6;--context:402;--menu-width:calc(var(--grid-one-column)... }`
-- `html.lenis body { height:auto }`
 - `.lenis.lenis-smooth { scroll-behavior:auto!important }`
-- `.no--scroll { overflow:hidden }`
 - `body { box-sizing:border-box;cursor:default;min-height:100%;margin:0;padding:0;... }`
+- `sup { vertical-align:super;font-size:64%;line-height:1 }`
+- `.wrp { box-sizing:border-box;padding:0 var(--grid-margin);width:100% }`
+- `.mask { position:relative;overflow:hidden }`
 - **Per-Selector Transition Rules**:
 - **Selector `.underline:before`**: `transition: transform .8s var(--link-handle)` extracted from `diseinuz-com` stylesheet.
 - **Selector `footer`**: `transition: opacity .4s var(--easing-handle-01)` extracted from `diseinuz-com` stylesheet.
-- **Selector `.hero .title--sp`**: `transition: all 0s .4s` extracted from `diseinuz-com` stylesheet.
+- **Selector `.page--in .hero .title--sp:first-child`**: `transition: transform .4s var(--easing-handle-02) .2s, opacity 0s .2s` extracted from `diseinuz-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.48,.1,0,1)`)**: Governs interactive state transitions across `<header.header>` and `<section.home__intro>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), GSAP Timeline & ScrollTrigger, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11606px` across 8 distinct viewport chapters using Lenis, GSAP/ScrollTrigger, Locomotive Scroll.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 8% (8%) -> Section @ 24% (24%) -> Section @ 40% (40%) -> 19-20 NOV SALA MULTIBOX EIT... (64%) -> CONTACTO (79%) -> Footer (95%) -> Footer (100%).
-- **Multi-Page Routes**: Scaffold internal routes `/summit/` (other, direct), `/ponentes/` (other, direct), `/programa/` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`diseinuz-com`)**: Orchestrate `<section.home__hero>` (`19-20 nov sala multibox eitb bilbao`, `192.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.48,.1,0,1)` and spring `{ stiffness: 260, damping: 26, mass: 0.85 }`.
+- **Scroll & Motion Runtime (`diseinuz-com`)**: Implement `native` progression up to `11606px` across `8` chapters via GSAP + ScrollTrigger + Lenis paired with Framer Motion (`motion/react`) UI states (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`diseinuz-com`)**: Hero (0%) -> Section @ 8% (8%) -> Section @ 24% (24%) -> Section @ 40% (40%) -> 19-20 NOV SALA MULTIBOX EIT... (64%) -> CONTACTO (79%) -> Footer (95%) -> Footer (100%).
+- **Hover & State Micro-Physics (`diseinuz-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.home__hero>` and `<section.home__intro>` with `cubic-bezier(.48,.1,0,1)` and `layoutId` active indicators.
+- **Multi-Page Routes (`diseinuz-com`)**: Scaffold internal routes `/summit/` (other, direct), `/ponentes/` (other, direct), `/programa/` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `diseinuz-com`.

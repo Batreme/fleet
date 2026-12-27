@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ads-apple-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ads-apple-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#2997ff` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0066cc` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: ads-apple-com
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Apple Ads** (`http://ads.apple.com`). Reach customers where only Apple Ads can take you. Learn how to grow your business with ads on the App Store, Apple Maps, Apple News, MLS...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#2997ff` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0066cc` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2997ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0066cc` accents.
   - **Grounded Typographic Hierarchy**: Pairs `SF Pro Display` for display copy (`Advertising that works for everyone.`) with `SF Pro Text`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1260px` container bounds (`gap: 56px`, padding `22px`) with `cubic-bezier(.4,0,.6,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1260px` container bounds (`gap: 56px`, padding `22px`) with `cubic-bezier(.4,0,.6,1)` easing.
 
 ---
 
@@ -45,7 +45,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Captured Journey Filmstrips**: Desktop `1280×6624px` (`assets/desktop-journey.webp`, `8` keyframes up to `y=6127px` / doc `7027px`), Mobile `390×2616px` (`assets/mobile-journey.webp`, `3` keyframes).
 - **Master Container Bounds**: `1260px` (measured widest bounded `<section>` landmark width on `1440px` desktop).
 - **Canvas Lateral Padding & Spacing**: `22px` lateral canvas padding with `56px` grid gap.
-- **Border Radius Scale**: `5px`, `6px`, `980px`, `var(--sk-button-border-radius)`.
+- **Border Radius Scale**: `5px`, `6px`, `1.3em`, `980px`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1260px`, `gap: 56px`).
@@ -62,8 +62,8 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 | **Primary Canvas Substrate** | `#ffffff` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `a` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#e8e8ed` | live computed `nav` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#2997ff` | `ooter-dark a.ac-gf-block .ac-gf... { color: #2997ff }` |
-| **Secondary / Muted Copy** | `#888888` | live computed `button` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#0066cc` | `var(--buystrip-link-color)` in `:root` |
+| **Secondary / Muted Copy** | `#6e6e73` | live computed `footer` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#d2d2d7` | `var(--buystrip-border-color)` in `:root` |
 
 ### Sanitized Root CSS Variables (`ui-ux.md` Ground Truth)
@@ -109,11 +109,11 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.25,.1,.3,1)`, `cubic-bezier(1,.1,0,.3)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `media only screen and (max-width:...`**: `transition: transform .3s ease` extracted from `ads-apple-com` stylesheet.
-- **Selector `panded .ac-gf-directory-column-se...`**: `transition: transform 300ms ease` extracted from `ads-apple-com` stylesheet.
-- **Selector `obalnav.globalnav-block-transitio...`**: `transition: none!important` extracted from `ads-apple-com` stylesheet.
+- **Selector `#globalnav .globalnav-menuback-button`**: `transition: color .32s cubic-bezier(.4,0,.6,1)` extracted from `ads-apple-com` stylesheet.
+- **Selector `#globalnav .globalnav-link`**: `transition: color .32s cubic-bezier(.4,0,.6,1)` extracted from `ads-apple-com` stylesheet.
+- **Selector `#globalnav .globalnav-link-chevron`**: `transition: visibility .24s step-end` extracted from `ads-apple-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<nav.localnav>` and `<section.heroPanel-video-v1>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-panel-cb>` and `<section.heroPanel-video-v1>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `7027px`, deepest scrollY reached `6127px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -133,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero-panel-cb> (w=1440px)                     | │
 │ | H1: Advertising that works for everyone.                           | │
-│ | Substrate: #ffffff | Ink: #000000 | Accent: #2997ff                | │
+│ | Substrate: #ffffff | Ink: #000000 | Accent: #0066cc                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.heroPanel-video-v) max-w: 1260px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -168,13 +168,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<nav.localnav> — `ads-apple-com`)**:
-   - Landmark `<nav class="localnav localnav--custom-background">` (`1440x44px`) hosting `Apple Ads` navigation (` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`), DOM attributes (`data-anim-scroll-group="body"`, `data-sticky="sticky"`, `data-tracking-title="App Store"`, `data-tracking-title="Apple Maps"`), and stylesheet rule `font-face { font-family: "Apple Icons 100"; src: url("../assets/ac-footer/legacy/app... }`.
+   - Landmark `<nav class="localnav localnav--custom-background">` (`1440x44px`) hosting `Apple Ads` navigation (` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`), DOM attributes (`data-anim-scroll-group="body"`, `data-sticky="sticky"`, `data-tracking-title="App Store"`, `data-tracking-title="Apple Maps"`), and stylesheet rule `ac-globalfooter { font-weight: normal; -webkit-text-size-adjust: 100%; text-size-adjust: 100% }`.
 2. **Hero Stage & Focal Lead (<section.hero-panel-cb> — `Advertising that works for everyon`)**:
    - Landmark `<section class="hero-panel-cb heroPanel-video-v1">` presenting display lead `Advertising that works for everyone.` and copy excerpt *"Promote your brand in the places people love and trust. Apple Ads"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.heroPanel-video-v1> — `Run ads on Apple Maps. The most di`)**:
-   - Landmark `<section class="hero-panel-cb heroPanel-video-v1">` rendering section `Run ads on Apple Maps. The most direct route to r...` with copy *"Promote your brand in the places people love and trust."*, asset references (`favicon.ico`, `180_touch.png`, `ads.apple.com`, `globalheader.css`), and grid rule `ac-globalfooter { font-weight: normal; -webkit-text-size-adjust: 100%; text-size-adjust: 100% }`.
+   - Landmark `<section class="hero-panel-cb heroPanel-video-v1">` rendering section `Run ads on Apple Maps. The most direct route to r...` with copy *"Promote your brand in the places people love and trust."*, asset references (`180_touch.png`, `ads.apple.com`, `globalheader.css`, `ac-globalfooter.built.css`), and grid rule `ac-globalfooter img { border: 0; vertical-align: middle }`.
 4. **Interactive Detail & Feature Matrix (<section.callout-text-with-gradient> — `Experiences only Apple can deliver`)**:
-   - Landmark `<section class="callout-text-with-gradient section-content--fixed">` framing `Experiences only Apple can deliver.` and `Spark discovery where downloads happen.` (*"Apple Ads purposefully integrates your advertising where millions"*) with `#e8e8ed` surface cards, `#2997ff` accents, and `after { box-sizing: content-box; margin: 0; padding: 0; pointer-events: auto; le... }`.
+   - Landmark `<section class="callout-text-with-gradient section-content--fixed">` framing `Experiences only Apple can deliver.` and `Spark discovery where downloads happen.` (*"Apple Ads purposefully integrates your advertising where millions"*) with `#e8e8ed` surface cards, `#0066cc` accents, and `ac-globalfooter sup { font-size: 0.6em; vertical-align: top; position: relative; bottom: -0.2em }`.
 5. **Colophon & Global Directory Footer (<footer.js> — `http://ads.apple.com`)**:
    - Landmark `<footer class="js sa-footer">` anchoring `Apple Ads` footer links (` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`), copy *"Creating opportunity — and helping you grow your business — "*, and `#d2d2d7` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -202,13 +202,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `ads-apple-com` (**Apple Ads** — `http://ads.apple.com`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#2997ff` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#0066cc` accent).
 - **Identity & Domain Context**: Reach customers where only Apple Ads can take you. Learn how to grow your business with ads on the App Store, Apple Maps, Apple News, MLS...
-- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#2997ff`.
+- **Primary Substrate**: `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0066cc`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#2997ff` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#ffffff` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0066cc` accents.
   - **Grounded Typographic Hierarchy**: Pairs `SF Pro Display` for display copy (`Advertising that works for everyone.`) with `SF Pro Text`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1260px` container bounds (`gap: 56px`, padding `22px`) with `cubic-bezier(.4,0,.6,1)` easing and Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1260px` container bounds (`gap: 56px`, padding `22px`) with `cubic-bezier(.4,0,.6,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `ads-apple-com` in your global stylesheet:
@@ -238,8 +238,8 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#ffffff` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `a` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#e8e8ed` — grounded in live computed `nav` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#2997ff` — grounded in `ooter-dark a.ac-gf-block .ac-gf... { color: #2997ff }`
-- **Secondary / Muted Copy**: `#888888` — grounded in live computed `button` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#0066cc` — grounded in `var(--buystrip-link-color)` in `:root`
+- **Secondary / Muted Copy**: `#6e6e73` — grounded in live computed `footer` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#d2d2d7` — grounded in `var(--buystrip-border-color)` in `:root`
 
 ### 4. Spatial Grid, Container Bounds & Responsive Breakpoints
@@ -250,7 +250,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1260px`, `gap: 56px`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `22px` horizontal padding
 - **Media Queries**: `@media only screen and (max-width: 833px)`, `@media only screen and (max-width: 480px)`, `@media only screen and (max-width: 1023px)`, `@media only screen and (max-width: 734px)`
-- **Corner Radii**: `5px`, `6px`, `980px`, `var(--sk-button-border-radius)`
+- **Corner Radii**: `5px`, `6px`, `1.3em`, `980px`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `SF Pro Display`
@@ -264,20 +264,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ads-apple-com` (`Apple Ads`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<nav.localnav> — `ads-apple-com`)**:
-   - DOM & Selectors: Landmark `<nav class="localnav localnav--custom-background">` (`1440x44px`) hosting `Apple Ads` navigation (` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`), DOM attributes (`data-anim-scroll-group="body"`, `data-sticky="sticky"`, `data-tracking-title="App Store"`, `data-tracking-title="Apple Maps"`), and stylesheet rule `font-face { font-family: "Apple Icons 100"; src: url("../assets/ac-footer/legacy/app... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<nav.localnav> — `ads-apple-com`)` (`ads-apple-com`) adapts across `@media only screen and (max-width: 833px)`, `@media only screen and (max-width: 480px)`, `@media only screen and (max-width: 1023px)`, `@media only screen and (max-width: 734px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.25,.1,.3,1)`, `cubic-bezier(1,.1,0,.3)` transitions and links ` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`.
+   - DOM & Selectors: Landmark `<nav class="localnav localnav--custom-background">` (`1440x44px`) hosting `Apple Ads` navigation (` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`), DOM attributes (`data-anim-scroll-group="body"`, `data-sticky="sticky"`, `data-tracking-title="App Store"`, `data-tracking-title="Apple Maps"`), and stylesheet rule `ac-globalfooter { font-weight: normal; -webkit-text-size-adjust: 100%; text-size-adjust: 100% }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<nav.localnav> — ads-apple-com)** (`ads-apple-com`) adapts across `@media only screen and (max-width: 833px)`, `@media only screen and (max-width: 480px)`, `@media only screen and (max-width: 1023px)`, `@media only screen and (max-width: 734px)` with `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.25,.1,.3,1)`, `cubic-bezier(1,.1,0,.3)` transitions and links ` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`.
 2. **Hero Stage & Focal Lead (<section.hero-panel-cb> — `Advertising that works for everyon`)**:
    - DOM & Selectors: Landmark `<section class="hero-panel-cb heroPanel-video-v1">` presenting display lead `Advertising that works for everyone.` and copy excerpt *"Promote your brand in the places people love and trust. Apple Ads"* over `#ffffff` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#ffffff` background with `#000000` headline `Advertising that works for everyone.`.
 3. **Primary Showcase & Content Grid (<section.heroPanel-video-v1> — `Run ads on Apple Maps. The most di`)**:
-   - DOM & Selectors: Landmark `<section class="hero-panel-cb heroPanel-video-v1">` rendering section `Run ads on Apple Maps. The most direct route to r...` with copy *"Promote your brand in the places people love and trust."*, asset references (`favicon.ico`, `180_touch.png`, `ads.apple.com`, `globalheader.css`), and grid rule `ac-globalfooter { font-weight: normal; -webkit-text-size-adjust: 100%; text-size-adjust: 100% }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.heroPanel-video-v1> — `Run ads on Apple Maps. The most di`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1260px`, `gap: 56px`) on desktop and Single-column vertical stack at `390px` viewport width with `22px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="hero-panel-cb heroPanel-video-v1">` rendering section `Run ads on Apple Maps. The most direct route to r...` with copy *"Promote your brand in the places people love and trust."*, asset references (`180_touch.png`, `ads.apple.com`, `globalheader.css`, `ac-globalfooter.built.css`), and grid rule `ac-globalfooter img { border: 0; vertical-align: middle }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.heroPanel-video-v1> — Run ads on Apple Maps. The most di)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1260px`, `gap: 56px`) on desktop and Single-column vertical stack at `390px` viewport width with `22px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.callout-text-with-gradient> — `Experiences only Apple can deliver`)**:
-   - DOM & Selectors: Landmark `<section class="callout-text-with-gradient section-content--fixed">` framing `Experiences only Apple can deliver.` and `Spark discovery where downloads happen.` (*"Apple Ads purposefully integrates your advertising where millions"*) with `#e8e8ed` surface cards, `#2997ff` accents, and `after { box-sizing: content-box; margin: 0; padding: 0; pointer-events: auto; le... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.callout-text-with-gradient> — `Experiences only Apple can deliver`)` uses `5px`, `6px`, `980px`, `var(--sk-button-border-radius)` radii, `#2997ff` highlights, and assets (favicon.ico, 180_touch.png, ads.apple.com).
+   - DOM & Selectors: Landmark `<section class="callout-text-with-gradient section-content--fixed">` framing `Experiences only Apple can deliver.` and `Spark discovery where downloads happen.` (*"Apple Ads purposefully integrates your advertising where millions"*) with `#e8e8ed` surface cards, `#0066cc` accents, and `ac-globalfooter sup { font-size: 0.6em; vertical-align: top; position: relative; bottom: -0.2em }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.callout-text-with-gradient> — Experiences only Apple can deliver)** uses `5px`, `6px`, `1.3em`, `980px` radii, `#0066cc` highlights, and assets (180_touch.png, ads.apple.com, globalheader.css).
 5. **Colophon & Global Directory Footer (<footer.js> — `http://ads.apple.com`)**:
    - DOM & Selectors: Landmark `<footer class="js sa-footer">` anchoring `Apple Ads` footer links (` Ads · Local Nav Open Menu · Local Nav Close Menu · App Store · Apple Maps`), copy *"Creating opportunity — and helping you grow your business — "*, and `#d2d2d7` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.js> — `http://ads.apple.com`)` aligns to `1260px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `22px` lateral canvas padding with `56px` grid gap and attributes (data-anim-scroll-group="body", data-sticky="sticky", data-tracking-title="App Store").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.js> — http://ads.apple.com)** aligns to `1260px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `22px` lateral canvas padding with `56px` grid gap and attributes (data-anim-scroll-group="body", data-sticky="sticky", data-tracking-title="App Store").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Promote your brand in the places people love and trust. Apple Ads purposefully int..."*
@@ -288,22 +288,23 @@ Scaffold `ads-apple-com` (`Apple Ads`) with these exact structural regions, extr
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,.6,1)`, `cubic-bezier(.25,.1,.3,1)`, `cubic-bezier(1,.1,0,.3)`
 - **Extracted Stylesheet Rules (`ads-apple-com`)**:
-- `font-face { font-family: "Apple Icons 100"; src: url("../assets/ac-footer/legacy/app... }`
 - `ac-globalfooter { font-weight: normal; -webkit-text-size-adjust: 100%; text-size-adjust: 100% }`
-- `after { box-sizing: content-box; margin: 0; padding: 0; pointer-events: auto; le... }`
-- `ac-globalfooter section { display: block }`
 - `ac-globalfooter img { border: 0; vertical-align: middle }`
+- `ac-globalfooter sup { font-size: 0.6em; vertical-align: top; position: relative; bottom: -0.2em }`
+- `ac-globalfooter sup a { vertical-align: inherit; color: inherit }`
+- `ac-globalfooter sub { font-size: smaller; vertical-align: sub; line-height: 1 }`
 - **Per-Selector Transition Rules**:
-- **Selector `media only screen and (max-width:...`**: `transition: transform .3s ease` extracted from `ads-apple-com` stylesheet.
-- **Selector `panded .ac-gf-directory-column-se...`**: `transition: transform 300ms ease` extracted from `ads-apple-com` stylesheet.
-- **Selector `obalnav.globalnav-block-transitio...`**: `transition: none!important` extracted from `ads-apple-com` stylesheet.
+- **Selector `#globalnav .globalnav-menuback-button`**: `transition: color .32s cubic-bezier(.4,0,.6,1)` extracted from `ads-apple-com` stylesheet.
+- **Selector `#globalnav .globalnav-link`**: `transition: color .32s cubic-bezier(.4,0,.6,1)` extracted from `ads-apple-com` stylesheet.
+- **Selector `#globalnav .globalnav-link-chevron`**: `transition: visibility .24s step-end` extracted from `ads-apple-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,.6,1)`)**: Governs interactive state transitions across `<nav.localnav>` and `<section.heroPanel-video-v1>`.
-- **Runtime Interaction Engine**: Integrates Three.js / WebGL Canvas Pipeline with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<section.hero-panel-cb>` and `<section.heroPanel-video-v1>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `7027px` across 8 distinct viewport chapters.
-- **Vertical Chapter Sequence**: Run ads on Apple Maps. The... (0%) -> Advertising that works for... (14%) -> Experiences only Apple can... (28%) -> Over 850 million people vis... (42%) -> Brands count on Apple Ads. (69%) -> Find your next advertising... (83%) -> Footer (97%) -> Advertising with Apple (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `backgroundColor` with `0s ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/app-store` (other, MPA), `/maps` (other, direct), `/apple-news` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`ads-apple-com`)**: Orchestrate `<section.hero-panel-cb>` (`Advertising that works for everyone.`, `80.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,.6,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`ads-apple-com`)**: Implement `native` progression up to `7027px` across `8` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ads-apple-com`)**: Run ads on Apple Maps. The... (0%) -> Advertising that works for... (14%) -> Experiences only Apple can... (28%) -> Over 850 million people vis... (42%) -> Brands count on Apple Ads. (69%) -> Find your next advertising... (83%) -> Footer (97%) -> Advertising with Apple (100%).
+- **Hover Micro-Interaction (`ads-apple-com` · `primary_cta`)**: Animate `backgroundColor` with `0s ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`ads-apple-com`)**: Scaffold internal routes `/app-store` (other, MPA), `/maps` (other, direct), `/apple-news` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ads-apple-com`.

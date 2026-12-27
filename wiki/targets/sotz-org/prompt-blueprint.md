@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: sotz-org"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "sotz-org"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 4
 subpages_crawled: 3
 http_status: 200
-archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#0000ee` accent)"
+archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#3e3a31` accent)"
 ---
 
 # UI Design System & Master Generation Blueprint: sotz-org
@@ -30,12 +30,12 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Shout out to Zanzibar** (`https://sotz.org/`). S h o u t o u t t o Z a n z i b a r :
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#0000ee` accent)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#3e3a31` accent)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#3e3a31` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`SHOUT OUT TO ZANZIBAR:`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 30px`, padding `24px`) with `cubic-bezier(.22,.9,.35,1)` easing and GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 30px`, padding `24px`) with `cubic-bezier(.22,.9,.35,1)` easing.
 
 ---
 
@@ -62,7 +62,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 | **Primary Canvas Substrate** | `#e9e2d3` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `main` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#f3eddd` | live computed `button` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#0000ee` | live computed `a` `color` (`computed_styles.json`) |
+| **Interactive Accent / Highlight** | `#3e3a31` | live computed `button` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#4a4233` | live computed `nav` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#b9ae95` | `.site-footer { border-top: #b9ae95 }` |
 
@@ -110,10 +110,10 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.site-footer .flinks a`**: `transition: color .25s ease, border-color .25s ease` extracted from `sotz-org` stylesheet.
-- **Selector `.site-footer .flinks a`**: `transition: color .25s ease, border-color .25s ease` extracted from `sotz-org` stylesheet.
-- **Selector `.site-footer .flinks a`**: `transition: color .25s ease, border-color .25s ease` extracted from `sotz-org` stylesheet.
+- **Selector `.cta`**: `transition: transform .25s ease, box-shadow .25s ease` extracted from `sotz-org` stylesheet.
+- **Selector `.cta .arr`**: `transition: transform .25s ease` extracted from `sotz-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.9,.35,1)`)**: Governs interactive state transitions across `<header.headline>` and `<article.story-panel:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.story-panel>` and `<article.story-panel:nth(2)>` interactive targets.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `1064px`, deepest scrollY reached `164px` across `4` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: Native browser scroll / standard CSS transitions.
@@ -133,7 +133,7 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <article.story-panel> (w=1240px)                       | │
 │ | H1: SHOUT OUT TO ZANZIBAR:                                         | │
-│ | Substrate: #e9e2d3 | Ink: #000000 | Accent: #0000ee                | │
+│ | Substrate: #e9e2d3 | Ink: #000000 | Accent: #3e3a31                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<article.story-panel:nth(2) max-w: 1240px           | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -172,9 +172,9 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 2. **Hero Stage & Focal Lead (<article.story-panel> — `SHOUT OUT TO ZANZIBAR:`)**:
    - Landmark `<article class="story-panel">` presenting display lead `SHOUT OUT TO ZANZIBAR:` and copy excerpt *"Where every small hand holds a big dream — beneath Kilimanjaro’s "* over `#e9e2d3` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<article.story-panel:nth(2)> — `S h o u t o u t t o Z a n z i b a `)**:
-   - Landmark `<article class="story-panel">` rendering section `S h o u t o u t t o Z a n z i b a r :` with copy *"Shout out to Zanzibar"*, asset references (`sotz_logo.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.site-footer .flinks a:focus-visible { border-color: 8a6b47; color: 4a4233; }`.
+   - Landmark `<article class="story-panel">` rendering section `S h o u t o u t t o Z a n z i b a r :` with copy *"Shout out to Zanzibar"*, asset references (`sotz_logo.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.stage-art { position: absolute; inset: 0; }`.
 4. **Interactive Detail & Feature Matrix (<article.story-panel:nth(3)> — `No Pity but for the Future of Chil`)**:
-   - Landmark `<article class="story-panel">` framing `No Pity but for the Future of Children` and `SOTZ, Shout out to Zanzibar is the non-profit or` (*"SOTZ, Shout out to Zanzibar is the non-profit organization dedica"*) with `#f3eddd` surface cards, `#0000ee` accents, and `.stage-art { position: absolute; inset: 0; }`.
+   - Landmark `<article class="story-panel">` framing `No Pity but for the Future of Children` and `SOTZ, Shout out to Zanzibar is the non-profit or` (*"SOTZ, Shout out to Zanzibar is the non-profit organization dedica"*) with `#f3eddd` surface cards, `#3e3a31` accents, and `.layer { position: absolute; inset: 0; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://sotz.org/`)**:
    - Landmark `<footer class="site-footer">` anchoring `Shout out to Zanzibar` footer links (`Home · About Us · Pictures · Writings · Projects`), copy *"We believe that charity should not originate from a sense of"*, and `#b9ae95` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
@@ -198,13 +198,13 @@ archetype: "Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `sotz-org` (**Shout out to Zanzibar** — `https://sotz.org/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#0000ee` accent).
+- **Archetype**: Light-Substrate Editorial & Modular Grid System (`#e9e2d3` canvas, `#000000` ink, `#3e3a31` accent).
 - **Identity & Domain Context**: S h o u t o u t t o Z a n z i b a r :
-- **Primary Substrate**: `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#0000ee`.
+- **Primary Substrate**: `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#3e3a31`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#0000ee` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#e9e2d3` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#3e3a31` accents.
   - **Grounded Typographic Hierarchy**: Uses `Poppins` across display (`SHOUT OUT TO ZANZIBAR:`) and body copy.
-  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 30px`, padding `24px`) with `cubic-bezier(.22,.9,.35,1)` easing and GSAP Timeline & ScrollTrigger.
+  - **Calibrated Spatial Grid & Motion**: Combines `1240px` container bounds (`gap: 30px`, padding `24px`) with `cubic-bezier(.22,.9,.35,1)` easing.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `sotz-org` in your global stylesheet:
@@ -234,7 +234,7 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#e9e2d3` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#000000` — grounded in live computed `main` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#f3eddd` — grounded in live computed `button` `background-color` (`computed_styles.json`)
-- **Interactive Accent / Highlight**: `#0000ee` — grounded in live computed `a` `color` (`computed_styles.json`)
+- **Interactive Accent / Highlight**: `#3e3a31` — grounded in live computed `button` `color` (`computed_styles.json`)
 - **Secondary / Muted Copy**: `#4a4233` — grounded in live computed `nav` `color` (`computed_styles.json`)
 - **Structural Hairline Border**: `#b9ae95` — grounded in `.site-footer { border-top: #b9ae95 }`
 
@@ -261,19 +261,19 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 Scaffold `sotz-org` (`Shout out to Zanzibar`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.headline> — `sotz-org`)**:
    - DOM & Selectors: Landmark `<header class="headline">` (`769x237px`) hosting `Shout out to Zanzibar` navigation (`Home · About Us · Pictures · Writings · Projects`), DOM attributes (`data-story="mission"`, `data-story="tanzania"`, `data-story="work"`, `data-story="school"`), and stylesheet rule `.site-footer .flinks { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(14px... }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.headline> — `sotz-org`)` (`sotz-org`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 640px)` with `cubic-bezier(.22,.9,.35,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.3,1)` transitions and links `Home · About Us · Pictures · Writings · Projects`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.headline> — sotz-org)** (`sotz-org`) adapts across `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 640px)` with `cubic-bezier(.22,.9,.35,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.3,1)` transitions and links `Home · About Us · Pictures · Writings · Projects`.
 2. **Hero Stage & Focal Lead (<article.story-panel> — `SHOUT OUT TO ZANZIBAR:`)**:
    - DOM & Selectors: Landmark `<article class="story-panel">` presenting display lead `SHOUT OUT TO ZANZIBAR:` and copy excerpt *"Where every small hand holds a big dream — beneath Kilimanjaro’s "* over `#e9e2d3` canvas and `#000000` ink.
    - Responsive Contract: Hero stage (`1280×3312px` desktop / `390×872px` mobile) sets `#e9e2d3` background with `#000000` headline `SHOUT OUT TO ZANZIBAR:`.
 3. **Primary Showcase & Content Grid (<article.story-panel:nth(2)> — `S h o u t o u t t o Z a n z i b a `)**:
-   - DOM & Selectors: Landmark `<article class="story-panel">` rendering section `S h o u t o u t t o Z a n z i b a r :` with copy *"Shout out to Zanzibar"*, asset references (`sotz_logo.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.site-footer .flinks a:focus-visible { border-color: 8a6b47; color: 4a4233; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.story-panel:nth(2)> — `S h o u t o u t t o Z a n z i b a `)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: 30px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="story-panel">` rendering section `S h o u t o u t t o Z a n z i b a r :` with copy *"Shout out to Zanzibar"*, asset references (`sotz_logo.png`, `fonts.googleapis.com`, `fonts.gstatic.com`, `css2`), and grid rule `.stage-art { position: absolute; inset: 0; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.story-panel:nth(2)> — S h o u t o u t t o Z a n z i b a )** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1240px`, `gap: 30px`) on desktop and Single-column vertical stack at `390px` viewport width with `24px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.story-panel:nth(3)> — `No Pity but for the Future of Chil`)**:
-   - DOM & Selectors: Landmark `<article class="story-panel">` framing `No Pity but for the Future of Children` and `SOTZ, Shout out to Zanzibar is the non-profit or` (*"SOTZ, Shout out to Zanzibar is the non-profit organization dedica"*) with `#f3eddd` surface cards, `#0000ee` accents, and `.stage-art { position: absolute; inset: 0; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.story-panel:nth(3)> — `No Pity but for the Future of Chil`)` uses `999px`, `50%` radii, `#0000ee` highlights, and assets (sotz_logo.png, fonts.googleapis.com, fonts.gstatic.com).
+   - DOM & Selectors: Landmark `<article class="story-panel">` framing `No Pity but for the Future of Children` and `SOTZ, Shout out to Zanzibar is the non-profit or` (*"SOTZ, Shout out to Zanzibar is the non-profit organization dedica"*) with `#f3eddd` surface cards, `#3e3a31` accents, and `.layer { position: absolute; inset: 0; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.story-panel:nth(3)> — No Pity but for the Future of Chil)** uses `999px`, `50%` radii, `#3e3a31` highlights, and assets (sotz_logo.png, fonts.googleapis.com, fonts.gstatic.com).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://sotz.org/`)**:
    - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Shout out to Zanzibar` footer links (`Home · About Us · Pictures · Writings · Projects`), copy *"We believe that charity should not originate from a sense of"*, and `#b9ae95` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://sotz.org/`)` aligns to `1240px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `24px` lateral canvas padding with `30px` grid gap and attributes (data-story="mission", data-story="tanzania", data-story="work").
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://sotz.org/)** aligns to `1240px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `24px` lateral canvas padding with `30px` grid gap and attributes (data-story="mission", data-story="tanzania", data-story="work").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Where every small hand holds a big dream — beneath Kilimanjaro’s light."*
@@ -285,21 +285,22 @@ Scaffold `sotz-org` (`Shout out to Zanzibar`) with these exact structural region
 - **Primary Easing Functions**: `cubic-bezier(.22,.9,.35,1)`, `cubic-bezier(.34,1.56,.64,1)`, `cubic-bezier(.7,0,.3,1)`
 - **Extracted Stylesheet Rules (`sotz-org`)**:
 - `.site-footer .flinks { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(14px... }`
-- `.site-footer .flinks a:focus-visible { border-color: 8a6b47; color: 4a4233; }`
 - `.stage-art { position: absolute; inset: 0; }`
-- `.stage.shaking { animation: shake .22s ease; }`
 - `.layer { position: absolute; inset: 0; }`
+- `.cloud.c1 { top: 4%; left: -10%; background: rgba(244,196,190,.28); --d: 70s; --dd: 0s; }`
+- `.cloud.c3 { top: 9%; left: 15%; background: rgba(248,214,196,.16); --d: 120s; --dd:... }`
 - **Per-Selector Transition Rules**:
 - **Selector `.site-footer .flinks a`**: `transition: color .25s ease, border-color .25s ease` extracted from `sotz-org` stylesheet.
-- **Selector `.site-footer .flinks a`**: `transition: color .25s ease, border-color .25s ease` extracted from `sotz-org` stylesheet.
-- **Selector `.site-footer .flinks a`**: `transition: color .25s ease, border-color .25s ease` extracted from `sotz-org` stylesheet.
+- **Selector `.cta`**: `transition: transform .25s ease, box-shadow .25s ease` extracted from `sotz-org` stylesheet.
+- **Selector `.cta .arr`**: `transition: transform .25s ease` extracted from `sotz-org` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,.9,.35,1)`)**: Governs interactive state transitions across `<header.headline>` and `<article.story-panel:nth(2)>`.
-- **Runtime Interaction Engine**: Integrates GSAP Timeline & ScrollTrigger with `prefers-reduced-motion: reduce` fallback guards.
+- **State & Hover Choreography**: Opacity and transform transitions on `<article.story-panel>` and `<article.story-panel:nth(2)>` interactive targets.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `1064px` across 4 distinct viewport chapters.
-- **Vertical Chapter Sequence**: SHOUT OUT TO ZANZIBAR: (0%) -> SHOUT OUT TO ZANZIBAR: (100%) -> SHOUT OUT TO ZANZIBAR: (100%) -> SHOUT OUT TO ZANZIBAR: (100%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform, boxShadow` with `0.25s, 0.25s ease, ease`.
-- **Multi-Page Routes**: Scaffold internal routes `/index.html` (other, direct), `/about_us.html` (other, direct), `/picture.html` (other, direct) sharing the global header/footer shell and design tokens.
+- **Dynamic Hero Entry Choreography (`sotz-org`)**: Orchestrate `<article.story-panel>` (`SHOUT OUT TO ZANZIBAR:`, `54.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,.9,.35,1)` and spring `{ stiffness: 190, damping: 28, mass: 1.0 }`.
+- **Scroll & Motion Runtime (`sotz-org`)**: Implement `wheel` progression up to `1064px` across `4` chapters via Framer Motion (`motion/react`) damped editorial physics (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`sotz-org`)**: SHOUT OUT TO ZANZIBAR: (0%) -> SHOUT OUT TO ZANZIBAR: (100%) -> SHOUT OUT TO ZANZIBAR: (100%) -> SHOUT OUT TO ZANZIBAR: (100%).
+- **Hover Micro-Interaction (`sotz-org` · `primary_cta`)**: Animate `transform, boxShadow` with `0.25s, 0.25s ease, ease` (`whileHover` / `whileTap`).
+- **Multi-Page Routes (`sotz-org`)**: Scaffold internal routes `/index.html` (other, direct), `/about_us.html` (other, direct), `/picture.html` (other, direct) sharing the global header/footer shell and design tokens.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `sotz-org`.

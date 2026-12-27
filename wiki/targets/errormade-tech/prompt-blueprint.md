@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: errormade-tech"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "errormade-tech"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#777777`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#777777`)"
 ---
 
 # UI Design System & Master Generation Blueprint: errormade-tech
@@ -30,8 +30,8 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **Entrance — Errormade** (`https://errormade.tech/`). Selected graphic design and art direction by Errormade.
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#777777`)**.
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#777777`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#000000` (live computed `body` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#777777` accents.
   - **Grounded Typographic Hierarchy**: Uses `end` across display (`Entrance — Errormade`) and body copy.
@@ -61,7 +61,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 |---|---|---|
 | **Primary Canvas Substrate** | `#000000` | live computed `body` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#ffffff` | live computed `nav` `color` (`computed_styles.json`) |
-| **Elevated Surface / Card Substrate** | `#262626` | `.footer-divider { background: #262626 }` |
+| **Elevated Surface / Card Substrate** | `#262627` | `.about-tools-block { background: #262627 }` |
 | **Interactive Accent / Highlight** | `#777777` | `.tools-header > button { color: #777777 }` |
 | **Secondary / Muted Copy** | `#747474` | `var(--tools-muted)` in `:root` |
 | **Structural Hairline Border** | `#262626` | `var(--case-divider-color)` in `:root` (`rgb(255 255 255 / 15%)`) |
@@ -110,9 +110,9 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.42,0,0.5800000000000001,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `errormade-tech` stylesheet.
-- **Selector `.index-project-media)::before`**: `transition: transform var(--index-divider-duration) ease, background-color...` extracted from `errormade-tech` stylesheet.
-- **Selector `dia (prefers-reduced-motion: no-p...`**: `transition: color 150ms ease, opacity 150ms ease` extracted from `errormade-tech` stylesheet.
+- **Selector `html.media-hover-enabled .project-service`**: `transition: border-color var(--media-hover-transition)` extracted from `errormade-tech` stylesheet.
+- **Selector `.work-title-band-ticks > i`**: `transition: transform 240ms cubic-bezier(.22,1,.36,1)` extracted from `errormade-tech` stylesheet.
+- **Selector `.case-ruler-tick::after`**: `transition: scale 240ms cubic-bezier(.22,1,.36,1)` extracted from `errormade-tech` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<article.has-custom-layout>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
@@ -169,15 +169,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.site-header> — `errormade-tech`)**:
-   - Landmark `<header class="site-header header-motion-ready">` (`1408x36px`) hosting `Entrance — Errormade` navigation (`Entrance · Work · Errormade · About · .obj`), DOM attributes (`data-read-only-preview`, `data-static-export="959f9f266ae66e5a"`, `data-theme="light"`, `data-mobile-glass="webgl"`), and stylesheet rule `html.lenis body { height: auto; }`.
+   - Landmark `<header class="site-header header-motion-ready">` (`1408x36px`) hosting `Entrance — Errormade` navigation (`Entrance · Work · Errormade`), DOM attributes (`data-read-only-preview`, `data-static-export="959f9f266ae66e5a"`, `data-theme="light"`, `data-mobile-glass="webgl"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events: none; }`.
 2. **Hero Stage & Focal Lead (<article.project> — `Entrance — Errormade`)**:
    - Landmark `<article class="project has-custom-layout">` presenting display lead `Entrance — Errormade` and copy excerpt *"Visual, Art direction, Motion Design"* over `#000000` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<article.has-custom-layout> — `Bushido Zho S&T`)**:
-   - Landmark `<article class="project has-custom-layout">` rendering section `Bushido Zho S&T` with copy *"Digital, Art direction"*, asset references (`favicon.svg`, `5by7-bold.ttf`, `lenis.css`, `styles.css`), and grid rule `.lenis-stopped { overflow: clip; }`.
+   - Landmark `<article class="project has-custom-layout">` rendering section `Bushido Zho S&T` with copy *"Digital, Art direction"*, asset references (`5by7-bold.ttf`, `lenis.css`, `styles.css`, `work-title-band.css`), and grid rule `html { scrollbar-width: none; background: var(--page-background); }`.
 4. **Interactive Detail & Feature Matrix (<article.project:nth(2)> — `Forgotten Garden`)**:
-   - Landmark `<article class="project has-custom-layout">` framing `Forgotten Garden` and `3 дня дождя "Алекситимия"` (*"Visual, Art direction, Merchandise Design, Graphic Design, AI Cam"*) with `#262626` surface cards, `#777777` accents, and `.lenis.lenis-smooth iframe { pointer-events: none; }`.
+   - Landmark `<article class="project has-custom-layout">` framing `Forgotten Garden` and `3 дня дождя "Алекситимия"` (*"Visual, Art direction, Merchandise Design, Graphic Design, AI Cam"*) with `#262627` surface cards, `#777777` accents, and `html.lenis-smooth { overflow-anchor: none; }`.
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://errormade.tech/`)**:
-   - Landmark `<footer class="site-footer">` anchoring `Entrance — Errormade` footer links (`Entrance · Work · Errormade · About · .obj`), copy *"Visual, Art direction"*, and `#262626` structural dividers.
+   - Landmark `<footer class="site-footer">` anchoring `Entrance — Errormade` footer links (`Entrance · Work · Errormade`), copy *"Visual, Art direction"*, and `#262626` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Hero` · sticky/fixed elements: `6`
 - **Step 02** (`y=850px`, `8%`): Active landmark `Section @ 8%` · sticky/fixed elements: `6`
@@ -198,7 +198,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `errormade-tech` (**Entrance — Errormade** — `https://errormade.tech/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Dark-Substrate WebGL / Canvas Interactive Experience (`#000000` / `#777777`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#000000` / `#777777`).
 - **Identity & Domain Context**: Selected graphic design and art direction by Errormade.
 - **Primary Substrate**: `#000000` (live computed `body` `background-color` (`computed_styles.json`)), **Primary Ink**: `#ffffff`, **Accent / Highlight**: `#777777`.
 - **Site-Specific Differentiators**:
@@ -233,7 +233,7 @@ Declare and consume these exact custom properties extracted from `errormade-tech
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#000000` — grounded in live computed `body` `background-color` (`computed_styles.json`)
 - **Primary Typography Ink**: `#ffffff` — grounded in live computed `nav` `color` (`computed_styles.json`)
-- **Elevated Surface / Card Substrate**: `#262626` — grounded in `.footer-divider { background: #262626 }`
+- **Elevated Surface / Card Substrate**: `#262627` — grounded in `.about-tools-block { background: #262627 }`
 - **Interactive Accent / Highlight**: `#777777` — grounded in `.tools-header > button { color: #777777 }`
 - **Secondary / Muted Copy**: `#747474` — grounded in `var(--tools-muted)` in `:root`
 - **Structural Hairline Border**: `#262626` — grounded in `var(--case-divider-color)` in `:root` (`rgb(255 255 255 / 15%)`)
@@ -261,20 +261,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `errormade-tech` (`Entrance — Errormade`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.site-header> — `errormade-tech`)**:
-   - DOM & Selectors: Landmark `<header class="site-header header-motion-ready">` (`1408x36px`) hosting `Entrance — Errormade` navigation (`Entrance · Work · Errormade · About · .obj`), DOM attributes (`data-read-only-preview`, `data-static-export="959f9f266ae66e5a"`, `data-theme="light"`, `data-mobile-glass="webgl"`), and stylesheet rule `html.lenis body { height: auto; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.site-header> — `errormade-tech`)` (`errormade-tech`) adapts across `@media (min-width: 1101px)`, `@media (max-width: 1599px)`, `@media (max-width: 1100px)`, `@media (max-width: 760px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.42,0,0.5800000000000001,1)` transitions and links `Entrance · Work · Errormade · About · .obj`.
+   - DOM & Selectors: Landmark `<header class="site-header header-motion-ready">` (`1408x36px`) hosting `Entrance — Errormade` navigation (`Entrance · Work · Errormade`), DOM attributes (`data-read-only-preview`, `data-static-export="959f9f266ae66e5a"`, `data-theme="light"`, `data-mobile-glass="webgl"`), and stylesheet rule `.lenis.lenis-smooth iframe { pointer-events: none; }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.site-header> — errormade-tech)** (`errormade-tech`) adapts across `@media (min-width: 1101px)`, `@media (max-width: 1599px)`, `@media (max-width: 1100px)`, `@media (max-width: 760px)` with `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.42,0,0.5800000000000001,1)` transitions and links `Entrance · Work · Errormade`.
 2. **Hero Stage & Focal Lead (<article.project> — `Entrance — Errormade`)**:
    - DOM & Selectors: Landmark `<article class="project has-custom-layout">` presenting display lead `Entrance — Errormade` and copy excerpt *"Visual, Art direction, Motion Design"* over `#000000` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#000000` background with `#ffffff` headline `Entrance — Errormade`.
 3. **Primary Showcase & Content Grid (<article.has-custom-layout> — `Bushido Zho S&T`)**:
-   - DOM & Selectors: Landmark `<article class="project has-custom-layout">` rendering section `Bushido Zho S&T` with copy *"Digital, Art direction"*, asset references (`favicon.svg`, `5by7-bold.ttf`, `lenis.css`, `styles.css`), and grid rule `.lenis-stopped { overflow: clip; }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<article.has-custom-layout> — `Bushido Zho S&T`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: 24px 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<article class="project has-custom-layout">` rendering section `Bushido Zho S&T` with copy *"Digital, Art direction"*, asset references (`5by7-bold.ttf`, `lenis.css`, `styles.css`, `work-title-band.css`), and grid rule `html { scrollbar-width: none; background: var(--page-background); }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<article.has-custom-layout> — Bushido Zho S&T)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1408px`, `gap: 24px 8px`) on desktop and Single-column vertical stack at `390px` viewport width with `12px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<article.project:nth(2)> — `Forgotten Garden`)**:
-   - DOM & Selectors: Landmark `<article class="project has-custom-layout">` framing `Forgotten Garden` and `3 дня дождя "Алекситимия"` (*"Visual, Art direction, Merchandise Design, Graphic Design, AI Cam"*) with `#262626` surface cards, `#777777` accents, and `.lenis.lenis-smooth iframe { pointer-events: none; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<article.project:nth(2)> — `Forgotten Garden`)` uses `50%`, `14px`, `6px`, `8px` radii, `#777777` highlights, and assets (favicon.svg, 5by7-bold.ttf, lenis.css).
+   - DOM & Selectors: Landmark `<article class="project has-custom-layout">` framing `Forgotten Garden` and `3 дня дождя "Алекситимия"` (*"Visual, Art direction, Merchandise Design, Graphic Design, AI Cam"*) with `#262627` surface cards, `#777777` accents, and `html.lenis-smooth { overflow-anchor: none; }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<article.project:nth(2)> — Forgotten Garden)** uses `50%`, `14px`, `6px`, `8px` radii, `#777777` highlights, and assets (5by7-bold.ttf, lenis.css, styles.css).
 5. **Colophon & Global Directory Footer (<footer.site-footer> — `https://errormade.tech/`)**:
-   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Entrance — Errormade` footer links (`Entrance · Work · Errormade · About · .obj`), copy *"Visual, Art direction"*, and `#262626` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.site-footer> — `https://errormade.tech/`)` aligns to `1408px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `12px` lateral canvas padding with `24px 8px` grid gap and attributes (data-read-only-preview, data-static-export="959f9f266ae66e5a", data-theme="light").
+   - DOM & Selectors: Landmark `<footer class="site-footer">` anchoring `Entrance — Errormade` footer links (`Entrance · Work · Errormade`), copy *"Visual, Art direction"*, and `#262626` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.site-footer> — https://errormade.tech/)** aligns to `1408px` (measured `<main>` bounding box width within `1440px` desktop viewport) with `12px` lateral canvas padding with `24px 8px` grid gap and attributes (data-read-only-preview, data-static-export="959f9f266ae66e5a", data-theme="light").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"Visual, Art direction, Motion Design"*
@@ -285,20 +285,22 @@ Scaffold `errormade-tech` (`Entrance — Errormade`) with these exact structural
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.22,1,.36,1)`, `cubic-bezier(0.42,0,0.5800000000000001,1)`
 - **Extracted Stylesheet Rules (`errormade-tech`)**:
-- `html.lenis body { height: auto; }`
-- `.lenis-stopped { overflow: clip; }`
 - `.lenis.lenis-smooth iframe { pointer-events: none; }`
-- `.lenis.lenis-autoToggle { transition-property: overflow; transition-duration: 1ms; transition-beha... }`
 - `html { scrollbar-width: none; background: var(--page-background); }`
+- `html.lenis-smooth { overflow-anchor: none; }`
+- `button { padding: 0; border: 0; background: none; font: inherit; letter-spacing:... }`
+- `h2 { font: inherit; letter-spacing: inherit; }`
 - **Per-Selector Transition Rules**:
-- **Selector `.lenis.lenis-autoToggle`**: `transition: 1ms` extracted from `errormade-tech` stylesheet.
-- **Selector `.index-project-media)::before`**: `transition: transform var(--index-divider-duration) ease, background-color...` extracted from `errormade-tech` stylesheet.
-- **Selector `dia (prefers-reduced-motion: no-p...`**: `transition: color 150ms ease, opacity 150ms ease` extracted from `errormade-tech` stylesheet.
+- **Selector `html.media-hover-enabled .project-service`**: `transition: border-color var(--media-hover-transition)` extracted from `errormade-tech` stylesheet.
+- **Selector `.work-title-band-ticks > i`**: `transition: transform 240ms cubic-bezier(.22,1,.36,1)` extracted from `errormade-tech` stylesheet.
+- **Selector `.case-ruler-tick::after`**: `transition: scale 240ms cubic-bezier(.22,1,.36,1)` extracted from `errormade-tech` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.22,1,.36,1)`)**: Governs interactive state transitions across `<header.site-header>` and `<article.has-custom-layout>`.
 - **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `11365px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Hero (0%) -> Section @ 8% (8%) -> Section @ 16% (16%) -> Section @ 32% (32%) -> Section @ 41% (41%) -> Section @ 57% (57%) -> Section @ 65% (65%) -> Section @ 73% (73%).
+- **Dynamic Hero Entry Choreography (`errormade-tech`)**: Orchestrate `<article.project>` (`Entrance — Errormade`, `32.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.22,1,.36,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`errormade-tech`)**: Implement `native` progression up to `11365px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`errormade-tech`)**: Hero (0%) -> Section @ 8% (8%) -> Section @ 16% (16%) -> Section @ 32% (32%) -> Section @ 41% (41%) -> Section @ 57% (57%) -> Section @ 65% (65%) -> Section @ 73% (73%).
+- **Hover & State Micro-Physics (`errormade-tech`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<article.project>` and `<article.has-custom-layout>` with `cubic-bezier(.22,1,.36,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `errormade-tech`.

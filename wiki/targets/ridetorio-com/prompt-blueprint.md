@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: ridetorio-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "ridetorio-com"
 status: analyzed
 capture: live
@@ -14,7 +14,7 @@ scroll_driver: native
 desktop_keyframes: 8
 subpages_crawled: 0
 http_status: 200
-archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#ff0000`)"
+archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#c8452c`)"
 ---
 
 # UI Design System & Master Generation Blueprint: ridetorio-com
@@ -30,12 +30,12 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 ## 1. Executive Visual Persona & Design Archetype
 
 - **Brand Essence & Persona**: **The Ride to Rio · Bicycle documentary, Los Angeles to Rio** (`https://ridetorio.com/`). A documentary about five friends who cycled 10,000 miles from Los Angeles to Rio de Janeiro. Watch the trailers and full film, and follow...
-- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-11-24`).
-- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#ff0000`)**.
+- **Capture Provenance**: Live browser capture (`tier1_fast`, HTTP `200`, captured `2026-12-27`).
+- **Visual Archetype**: **Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#c8452c`)**.
 - **Anti-AI-Slop Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4ead0` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#1e1b16` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4ead0` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c8452c` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Alfa Slab One` for display copy (`The RIDE to RIO`) with `Fraunces`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 4.8px`, padding `6.4px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 4.8px`, padding `6.4px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -60,16 +60,15 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 | Semantic Role | Ground-Truth Value | Extracted Live / CSS Source |
 |---|---|---|
 | **Primary Canvas Substrate** | `#f4ead0` | live computed `html` `background-color` (`computed_styles.json`) |
-| **Primary Typography Ink** | `#1e1b16` | live computed `main` `color` (`computed_styles.json`) |
+| **Primary Typography Ink** | `#000000` | live computed `html` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#fbf4df` | `var(--paper-2)` in `:root` |
-| **Interactive Accent / Highlight** | `#ff0000` | `.btn--primary { background: red }` (`#ff0000`) |
-| **Secondary / Muted Copy** | `#d9a93b` | live computed `p` `color` (`computed_styles.json`) |
-| **Structural Hairline Border** | `#fff6e4` | `.btn--ghost { border-color: #fff6e4 }` |
-| **Variable Token (`--ink-soft`)** | `#4a4337` | `var(--ink-soft)` in `:root` |
+| **Interactive Accent / Highlight** | `#c8452c` | live computed `button` `background-color` (`computed_styles.json`) |
+| **Secondary / Muted Copy** | `#4a4337` | live computed `footer` `color` (`computed_styles.json`) |
+| **Structural Hairline Border** | `#1e1b16` | live computed `header` `border-color` (`computed_styles.json`) |
 | **Variable Token (`--olive`)** | `#8c9a4a` | `var(--olive)` in `:root` |
 | **Variable Token (`--forest`)** | `#2f4a2c` | `var(--forest)` in `:root` |
+| **Variable Token (`--mustard`)** | `#d9a93b` | `var(--mustard)` in `:root` |
 | **Variable Token (`--teal`)** | `#2f8f8b` | `var(--teal)` in `:root` |
-| **Variable Token (`--red`)** | `#c8452c` | `var(--red)` in `:root` |
 | **Variable Token (`--sky`)** | `#a9d3de` | `var(--sky)` in `:root` |
 | **Variable Token (`--dusk`)** | `#f2a27c` | `var(--dusk)` in `:root` |
 | **Variable Token (`--night`)** | `#16233a` | `var(--night)` in `:root` |
@@ -118,10 +117,10 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 
 ### Per-Element Transition & Choreography Rules
 - **Selector `.link-arrow::after`**: `transition: transform .3s var(--ease)` extracted from `ridetorio-com` stylesheet.
-- **Selector `.btn`**: `transition: transform .18s var(--ease), box-shadow .18s var(--ease), backg...` extracted from `ridetorio-com` stylesheet.
 - **Selector `.nav`**: `transition: translate .45s var(--ease), opacity .3s` extracted from `ridetorio-com` stylesheet.
+- **Selector `.nav__links a`**: `transition: background .2s, color .2s` extracted from `ridetorio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.reel>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `native` (max document height `27072px`, deepest scrollY reached `14400px` across `8` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -140,7 +139,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 │ ---------------------------------------------------------------------- │
 │ | HERO STAGE: <section.hero> (w=1440px)                              | │
 │ | H1: The RIDE to RIO                                                | │
-│ | Substrate: #f4ead0 | Ink: #1e1b16 | Accent: #ff0000                | │
+│ | Substrate: #f4ead0 | Ink: #000000 | Accent: #c8452c                | │
 │ ---------------------------------------------------------------------- │
 │ | SHOWCASE GRID (<section.reel>) max-w: 1280px                       | │
 │ | +------------------------------+  +------------------------------+ | │
@@ -149,7 +148,7 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 │ ---------------------------------------------------------------------- │
 │ | DETAIL MODULE (<section.story>) — How to cycle to Brazi            | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.atmos__sky> ) | https://ridetorio.com/               │
+│ [ FOOTER (<footer.nav__mark>  ) | https://ridetorio.com/               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -169,21 +168,21 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 │ ---------------------------------------------------------------------- │
 │ | DETAIL STACK (<section.story>) — 1-Col (How to cycle to Br)        | │
 │ ---------------------------------------------------------------------- │
-│ [ FOOTER (<footer.atmos__sky> ) | Stacked 390px Colophon               │
+│ [ FOOTER (<footer.nav__mark>  ) | Stacked 390px Colophon               │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.nav> — `ridetorio-com`)**:
-   - Landmark `<header class="nav">` (`502x49px`) hosting `The Ride to Rio · Bicycle documentar` navigation (`Trailers · Story · Journey · Film · Contact`), DOM attributes (`data-nav`, `data-hero-video`, `data-play="trailer-2"`, `data-reveal`), and stylesheet rule `after { box-sizing: border-box; }`.
+   - Landmark `<header class="nav">` (`502x49px`) hosting `The Ride to Rio · Bicycle documentar` navigation (`Trailers · Story · Journey · Film · Contact`), DOM attributes (`data-nav`, `data-play="trailer-2"`, `data-reveal`, `data-play="short-teaser"`), and stylesheet rule `html { background: var(--paper); -webkit-text-size-adjust: 100%; scroll-padding... }`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The RIDE to RIO`)**:
-   - Landmark `<section class="hero">` presenting display lead `The RIDE to RIO` and copy excerpt *"LOS ANGELES → TO RIO DE JANEIRO · 2012–13"* over `#f4ead0` canvas and `#1e1b16` ink.
+   - Landmark `<section class="hero">` presenting display lead `The RIDE to RIO` and copy excerpt *"LOS ANGELES → TO RIO DE JANEIRO · 2012–13"* over `#f4ead0` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<section.reel> — `The Ride to Rio`)**:
-   - Landmark `<section class="reel">` rendering section `The Ride to Rio` with copy *"Los Angeles → to Rio de Janeiro · 2012–13"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`, `fraunces-normal-latin.woff2`), and grid rule `html { background: var(--paper); -webkit-text-size-adjust: 100%; scroll-padding... }`.
+   - Landmark `<section class="reel">` rendering section `The Ride to Rio` with copy *"Los Angeles → to Rio de Janeiro · 2012–13"*, asset references (`site.webmanifest`, `fraunces-normal-latin.woff2`, `alfa-slab-one-normal-latin.woff2`, `fonts.css`), and grid rule `img { height: auto; }`.
 4. **Interactive Detail & Feature Matrix (<section.story> — `Also showing`)**:
-   - Landmark `<section class="story">` framing `Also showing` and `How to cycle to Brazil without really knowing how...` (*"Four friends (five, by Panama), thirteen countries and ten thousa"*) with `#fbf4df` surface cards, `#ff0000` accents, and `canvas { display: block; max-width: 100%; }`.
-5. **Colophon & Global Directory Footer (<footer.atmos__sky> — `https://ridetorio.com/`)**:
-   - Landmark `<footer class="atmos__sky">` anchoring `The Ride to Rio · Bicycle docume` footer links (`Trailers · Story · Journey · Film · Contact`), copy *"2012 The Teaser Made in Los Angeles four months before we le"*, and `#fff6e4` structural dividers.
+   - Landmark `<section class="story">` framing `Also showing` and `How to cycle to Brazil without really knowing how...` (*"Four friends (five, by Panama), thirteen countries and ten thousa"*) with `#fbf4df` surface cards, `#c8452c` accents, and `button { font: inherit; color: inherit; background: none; border: 0; padding: 0;... }`.
+5. **Colophon & Global Directory Footer (<footer.nav__mark> — `https://ridetorio.com/`)**:
+   - Landmark `<footer class="nav__mark">` anchoring `The Ride to Rio · Bicycle docume` footer links (`Trailers · Story · Journey · Film · Contact`), copy *"2012 The Teaser Made in Los Angeles four months before we le"*, and `#1e1b16` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `The RIDE to RIO` · sticky/fixed elements: `2`
 - **Step 02** (`y=850px`, `4%`): Active landmark `ALSO SHOWING` · sticky/fixed elements: `1`
@@ -204,13 +203,13 @@ archetype: "Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#f
 You are a principal frontend architect and design systems engineer. Build a complete, production-ready web application replicating the exact design system, DOM landmarks, typographic hierarchy, color tokens, and motion physics of `ridetorio-com` (**The Ride to Rio · Bicycle documentary, Los Angeles to Rio** — `https://ridetorio.com/`).
 
 ### 1. Visual Archetype & Anti-AI-Slop Mandates
-- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#ff0000`).
+- **Archetype**: Light-Gallery WebGL / Canvas Interactive Experience (`#f4ead0` / `#c8452c`).
 - **Identity & Domain Context**: A documentary about five friends who cycled 10,000 miles from Los Angeles to Rio de Janeiro. Watch the trailers and full film, and follow...
-- **Primary Substrate**: `#f4ead0` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#1e1b16`, **Accent / Highlight**: `#ff0000`.
+- **Primary Substrate**: `#f4ead0` (live computed `html` `background-color` (`computed_styles.json`)), **Primary Ink**: `#000000`, **Accent / Highlight**: `#c8452c`.
 - **Site-Specific Differentiators**:
-  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4ead0` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#1e1b16` primary typography and `#ff0000` accents.
+  - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#f4ead0` (live computed `html` `background-color` (`computed_styles.json`)) paired with `#000000` primary typography and `#c8452c` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Alfa Slab One` for display copy (`The RIDE to RIO`) with `Fraunces`.
-  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 4.8px`, padding `6.4px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `1280px` container bounds (`gap: 4.8px`, padding `6.4px`) with `cubic-bezier(.2,.8,.2,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `ridetorio-com` in your global stylesheet:
@@ -238,16 +237,15 @@ Declare and consume these exact custom properties extracted from `ridetorio-com`
 ### 3. Semantic Color & Materiality Contract
 Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Primary Canvas Substrate**: `#f4ead0` — grounded in live computed `html` `background-color` (`computed_styles.json`)
-- **Primary Typography Ink**: `#1e1b16` — grounded in live computed `main` `color` (`computed_styles.json`)
+- **Primary Typography Ink**: `#000000` — grounded in live computed `html` `color` (`computed_styles.json`)
 - **Elevated Surface / Card Substrate**: `#fbf4df` — grounded in `var(--paper-2)` in `:root`
-- **Interactive Accent / Highlight**: `#ff0000` — grounded in `.btn--primary { background: red }` (`#ff0000`)
-- **Secondary / Muted Copy**: `#d9a93b` — grounded in live computed `p` `color` (`computed_styles.json`)
-- **Structural Hairline Border**: `#fff6e4` — grounded in `.btn--ghost { border-color: #fff6e4 }`
-- **Variable Token (`--ink-soft`)**: `#4a4337` — grounded in `var(--ink-soft)` in `:root`
+- **Interactive Accent / Highlight**: `#c8452c` — grounded in live computed `button` `background-color` (`computed_styles.json`)
+- **Secondary / Muted Copy**: `#4a4337` — grounded in live computed `footer` `color` (`computed_styles.json`)
+- **Structural Hairline Border**: `#1e1b16` — grounded in live computed `header` `border-color` (`computed_styles.json`)
 - **Variable Token (`--olive`)**: `#8c9a4a` — grounded in `var(--olive)` in `:root`
 - **Variable Token (`--forest`)**: `#2f4a2c` — grounded in `var(--forest)` in `:root`
+- **Variable Token (`--mustard`)**: `#d9a93b` — grounded in `var(--mustard)` in `:root`
 - **Variable Token (`--teal`)**: `#2f8f8b` — grounded in `var(--teal)` in `:root`
-- **Variable Token (`--red`)**: `#c8452c` — grounded in `var(--red)` in `:root`
 - **Variable Token (`--sky`)**: `#a9d3de` — grounded in `var(--sky)` in `:root`
 - **Variable Token (`--dusk`)**: `#f2a27c` — grounded in `var(--dusk)` in `:root`
 - **Variable Token (`--night`)**: `#16233a` — grounded in `var(--night)` in `:root`
@@ -274,20 +272,20 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `ridetorio-com` (`The Ride to Rio · Bicycle documentary, Los Angeles to Rio`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.nav> — `ridetorio-com`)**:
-   - DOM & Selectors: Landmark `<header class="nav">` (`502x49px`) hosting `The Ride to Rio · Bicycle documentar` navigation (`Trailers · Story · Journey · Film · Contact`), DOM attributes (`data-nav`, `data-hero-video`, `data-play="trailer-2"`, `data-reveal`), and stylesheet rule `after { box-sizing: border-box; }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.nav> — `ridetorio-com`)` (`ridetorio-com`) adapts across `@media (max-width: 48rem)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 30rem)`, `@media (max-width: 36rem)` with `cubic-bezier(.2,.8,.2,1)` transitions and links `Trailers · Story · Journey · Film · Contact`.
+   - DOM & Selectors: Landmark `<header class="nav">` (`502x49px`) hosting `The Ride to Rio · Bicycle documentar` navigation (`Trailers · Story · Journey · Film · Contact`), DOM attributes (`data-nav`, `data-play="trailer-2"`, `data-reveal`, `data-play="short-teaser"`), and stylesheet rule `html { background: var(--paper); -webkit-text-size-adjust: 100%; scroll-padding... }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.nav> — ridetorio-com)** (`ridetorio-com`) adapts across `@media (max-width: 48rem)`, `@media (prefers-reduced-motion: reduce)`, `@media (max-width: 30rem)`, `@media (max-width: 36rem)` with `cubic-bezier(.2,.8,.2,1)` transitions and links `Trailers · Story · Journey · Film · Contact`.
 2. **Hero Stage & Focal Lead (<section.hero> — `The RIDE to RIO`)**:
-   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `The RIDE to RIO` and copy excerpt *"LOS ANGELES → TO RIO DE JANEIRO · 2012–13"* over `#f4ead0` canvas and `#1e1b16` ink.
-   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4ead0` background with `#1e1b16` headline `The RIDE to RIO`.
+   - DOM & Selectors: Landmark `<section class="hero">` presenting display lead `The RIDE to RIO` and copy excerpt *"LOS ANGELES → TO RIO DE JANEIRO · 2012–13"* over `#f4ead0` canvas and `#000000` ink.
+   - Responsive Contract: Hero stage (`1280×6624px` desktop / `390×2616px` mobile) sets `#f4ead0` background with `#000000` headline `The RIDE to RIO`.
 3. **Primary Showcase & Content Grid (<section.reel> — `The Ride to Rio`)**:
-   - DOM & Selectors: Landmark `<section class="reel">` rendering section `The Ride to Rio` with copy *"Los Angeles → to Rio de Janeiro · 2012–13"*, asset references (`favicon.svg`, `apple-touch-icon.png`, `site.webmanifest`, `fraunces-normal-latin.woff2`), and grid rule `html { background: var(--paper); -webkit-text-size-adjust: 100%; scroll-padding... }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.reel> — `The Ride to Rio`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 4.8px`) on desktop and Single-column vertical stack at `390px` viewport width with `6.4px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="reel">` rendering section `The Ride to Rio` with copy *"Los Angeles → to Rio de Janeiro · 2012–13"*, asset references (`site.webmanifest`, `fraunces-normal-latin.woff2`, `alfa-slab-one-normal-latin.woff2`, `fonts.css`), and grid rule `img { height: auto; }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.reel> — The Ride to Rio)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 1280px`, `gap: 4.8px`) on desktop and Single-column vertical stack at `390px` viewport width with `6.4px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.story> — `Also showing`)**:
-   - DOM & Selectors: Landmark `<section class="story">` framing `Also showing` and `How to cycle to Brazil without really knowing how...` (*"Four friends (five, by Panama), thirteen countries and ten thousa"*) with `#fbf4df` surface cards, `#ff0000` accents, and `canvas { display: block; max-width: 100%; }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.story> — `Also showing`)` uses `999px`, `6px`, `30%`, `50%` radii, `#ff0000` highlights, and assets (favicon.svg, apple-touch-icon.png, site.webmanifest).
-5. **Colophon & Global Directory Footer (<footer.atmos__sky> — `https://ridetorio.com/`)**:
-   - DOM & Selectors: Landmark `<footer class="atmos__sky">` anchoring `The Ride to Rio · Bicycle docume` footer links (`Trailers · Story · Journey · Film · Contact`), copy *"2012 The Teaser Made in Los Angeles four months before we le"*, and `#fff6e4` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.atmos__sky> — `https://ridetorio.com/`)` aligns to `1280px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `6.4px` lateral canvas padding with `4.8px` grid gap and attributes (data-nav, data-hero-video, data-play="trailer-2").
+   - DOM & Selectors: Landmark `<section class="story">` framing `Also showing` and `How to cycle to Brazil without really knowing how...` (*"Four friends (five, by Panama), thirteen countries and ten thousa"*) with `#fbf4df` surface cards, `#c8452c` accents, and `button { font: inherit; color: inherit; background: none; border: 0; padding: 0;... }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.story> — Also showing)** uses `999px`, `6px`, `30%`, `50%` radii, `#c8452c` highlights, and assets (site.webmanifest, fraunces-normal-latin.woff2, alfa-slab-one-normal-latin.woff2).
+5. **Colophon & Global Directory Footer (<footer.nav__mark> — `https://ridetorio.com/`)**:
+   - DOM & Selectors: Landmark `<footer class="nav__mark">` anchoring `The Ride to Rio · Bicycle docume` footer links (`Trailers · Story · Journey · Film · Contact`), copy *"2012 The Teaser Made in Los Angeles four months before we le"*, and `#1e1b16` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.nav__mark> — https://ridetorio.com/)** aligns to `1280px` (measured widest bounded `<section>` landmark width on `1440px` desktop) with `6.4px` lateral canvas padding with `4.8px` grid gap and attributes (data-nav, data-play="trailer-2", data-reveal).
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"LOS ANGELES → TO RIO DE JANEIRO · 2012–13"*
@@ -298,21 +296,22 @@ Scaffold `ridetorio-com` (`The Ride to Rio · Bicycle documentary, Los Angeles t
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.2,.8,.2,1)`
 - **Extracted Stylesheet Rules (`ridetorio-com`)**:
-- `after { box-sizing: border-box; }`
 - `html { background: var(--paper); -webkit-text-size-adjust: 100%; scroll-padding... }`
-- `canvas { display: block; max-width: 100%; }`
 - `img { height: auto; }`
-- `blockquote { margin: 0; padding: 0; }`
+- `button { font: inherit; color: inherit; background: none; border: 0; padding: 0;... }`
+- `cite { font-style: italic; }`
+- `.skip:focus { top: 1rem; }`
 - **Per-Selector Transition Rules**:
 - **Selector `.link-arrow::after`**: `transition: transform .3s var(--ease)` extracted from `ridetorio-com` stylesheet.
-- **Selector `.btn`**: `transition: transform .18s var(--ease), box-shadow .18s var(--ease), backg...` extracted from `ridetorio-com` stylesheet.
 - **Selector `.nav`**: `transition: translate .45s var(--ease), opacity .3s` extracted from `ridetorio-com` stylesheet.
+- **Selector `.nav__links a`**: `transition: background .2s, color .2s` extracted from `ridetorio-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.2,.8,.2,1)`)**: Governs interactive state transitions across `<header.nav>` and `<section.reel>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Locomotive Scroll Parallax with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `native` vertical progression up to `27072px` across 8 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: The RIDE to RIO (0%) -> ALSO SHOWING (4%) -> How to cycle to Brazil with... (8%) -> WHERE (15%) -> #story (19%) -> AND NOW (26%) -> Ten thousand miles in one l... (26%) -> #journey (55%).
-- **Hover Micro-Interaction (`primary_cta`)**: Animate `transform` with `0.18s, 0.18s, 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), ease`.
+- **Dynamic Hero Entry Choreography (`ridetorio-com`)**: Orchestrate `<section.hero>` (`The RIDE to RIO`, `242.4px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.2,.8,.2,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`ridetorio-com`)**: Implement `native` progression up to `27072px` across `8` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`ridetorio-com`)**: The RIDE to RIO (0%) -> ALSO SHOWING (4%) -> How to cycle to Brazil with... (8%) -> WHERE (15%) -> #story (19%) -> AND NOW (26%) -> Ten thousand miles in one l... (26%) -> #journey (55%).
+- **Hover Micro-Interaction (`ridetorio-com` · `primary_cta`)**: Animate `transform` with `0.18s, 0.18s, 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), ease` (`whileHover` / `whileTap`).
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `ridetorio-com`.

@@ -1,7 +1,7 @@
 ---
 title: "UI & UX Architecture: straw-page"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 status: analyzed
 capture: live
 capture_tier: tier1_fast
@@ -14,7 +14,7 @@ http_status: 200
 - **Target**: `straw-page` (**Straw.Page - Extremely simple website builder**)
 - **Production URL**: [https://straw.page](https://straw.page)
 - **Capture Provenance**: `capture: live` (`tier1_fast`, HTTP `200`, Desktop `1280×4968px`, Mobile `390×2616px`)
-- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#ffff00` accent)
+- **Visual Archetype**: Light-Substrate Editorial & Modular Grid System (`#ffffff` canvas, `#000000` ink, `#df001d` accent)
 - **Summary**: Straw.Page is the world's simplest website builder. Create unique websites from your mobile device.
 - **Total Clean CSS Variables Extracted**: `4` (curated live-grounded set below)
 
@@ -37,7 +37,7 @@ http_status: 200
 | **Primary Canvas Substrate** | `#ffffff` | live computed `browser-default` `background-color` (`computed_styles.json`) |
 | **Primary Typography Ink** | `#000000` | live computed `body` `color` (`computed_styles.json`) |
 | **Elevated Surface / Card Substrate** | `#ffff00` | live computed `h2` `background-color` (`computed_styles.json`) |
-| **Interactive Accent / Highlight** | `#ffff00` | `.final button:hover { background: yellow }` (`#ffff00`) |
+| **Interactive Accent / Highlight** | `#df001d` | live computed `a` `color` (`computed_styles.json`) |
 | **Secondary / Muted Copy** | `#df001d` | live computed `p` `color` (`computed_styles.json`) |
 | **Structural Hairline Border** | `#eeeeee` | `.fa-border { border: #eeeeee }` |
 
@@ -53,7 +53,7 @@ http_status: 200
 | `--straw-page-bg` | `#ffffff` | Canvas Substrate (from live computed `browser-default` `background-color` (`computed_styles.json`)) |
 | `--straw-page-ink` | `#000000` | Primary Typography Ink (computed-derived) |
 | `--straw-page-surface` | `#ffff00` | Surface Substrate (computed-derived) |
-| `--straw-page-accent` | `#ffff00` | Interactive Accent (computed-derived) |
+| `--straw-page-accent` | `#df001d` | Interactive Accent (computed-derived) |
 | `--straw-page-muted` | `#df001d` | Secondary Ink (computed-derived) |
 | `--straw-page-border` | `#eeeeee` | Structural Border (computed-derived) |
 | `--straw-page-container` | `1440px` | Container Bound (computed-derived) |
@@ -67,12 +67,12 @@ http_status: 200
 
 ## Structural DOM Landmarks (`dom.html`)
 1. **Brand Header & Navigation Bar (<header.first> — `straw-page`)**:
-   - Landmark `<header class="first">` (`1440px`) hosting `Straw.Page - Extremely simple websit` navigation (`Pricing · Twitter · Premium · Email · Terms`), DOM attributes (`data-open="signIn"`, `data-open="signUp"`, `data-cf-beacon="("version":"2024.11.0..."`), and stylesheet rule `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`.
+   - Landmark `<header class="first">` (`1440px`) hosting `Straw.Page - Extremely simple websit` navigation (`Pricing · Twitter · Premium · Email · Terms`), DOM attributes (`data-open="signIn"`, `data-open="signUp"`), and stylesheet rule `.fa-lg { font-size:1.33333em;line-height:.75em;vertical-align:-.0667em }`.
 2. **Hero Stage & Focal Lead (<div.first> — `STRAW.PAGE`)**:
    - Landmark `<div class="first">` presenting display lead `STRAW.PAGE` and copy excerpt *"Check your email for a password reset link. Be sure to check your"* over `#ffffff` canvas and `#000000` ink.
 3. **Primary Showcase & Content Grid (<div.first:nth(2)> — `Forgot password`)**:
-   - Landmark `<div class="first">` rendering section `Forgot password` with copy *"Straw.Page lets you create unique websites straight from your pho"*, asset references (`all.min.css`, `jquery.min.js`, `apple-touch-icon.png`, `favicon-32x32.png`), and grid rule `.fa-xs { font-size:.75em }`.
+   - Landmark `<div class="first">` rendering section `Forgot password` with copy *"Straw.Page lets you create unique websites straight from your pho"*, asset references (`all.min.css`, `straw.page`), and grid rule `.fa-sm { font-size:.875em }`.
 4. **Interactive Detail & Feature Matrix (<div.first:nth(3)> — `Straw.Page`)**:
-   - Landmark `<div class="first">` framing `Straw.Page` and `Extremely simple website builder` (*"Create websites from your phone"*) with `#ffff00` surface cards, `#ffff00` accents, and `.fa-sm { font-size:.875em }`.
+   - Landmark `<div class="first">` framing `Straw.Page` and `Extremely simple website builder` (*"Create websites from your phone"*) with `#ffff00` surface cards, `#df001d` accents, and `.fa-2x { font-size:2em }`.
 5. **Colophon & Global Directory Footer (<footer.innerSun> — `https://straw.page`)**:
    - Landmark `<footer class="innerSun">` anchoring `Straw.Page - Extremely simple we` footer links (`Pricing · Twitter · Premium · Email · Terms`), copy *"A drag and drop website builder that works on mobile."*, and `#eeeeee` structural dividers.

@@ -1,7 +1,7 @@
 ---
 title: "Target Overview: nader-io"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 url: "https://nader.io"
 final_url: "https://nader.io/"
 status: analyzed

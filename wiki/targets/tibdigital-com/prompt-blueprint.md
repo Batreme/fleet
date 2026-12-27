@@ -1,7 +1,7 @@
 ---
 title: "UI Prompt Blueprint: tibdigital-com"
-date: 2026-11-24
-captured_at: 2026-11-24
+date: 2026-12-27
+captured_at: 2026-12-27
 target: "tibdigital-com"
 status: analyzed
 capture: live
@@ -14,6 +14,7 @@ scroll_driver: wheel
 desktop_keyframes: 2
 subpages_crawled: 0
 http_status: 200
+capture_quality_note: "mobile hero step-01 frame low-signal/fade-in (std=0.14)"
 archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#00ff84`)"
 ---
 
@@ -31,12 +32,13 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#
 
 - **Brand Essence & Persona**: **TIB Digital · Built by humans. Powered by AI.** (`https://tibdigital.com`). TIB Digital is an Austin and Hong Kong studio building AI-powered web, mobile and platform software for founders and agencies. Built by h...
 - **Final Redirected URL**: [https://www.tibdigital.com/](https://www.tibdigital.com/)
-- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-11-24`).
+- **Capture Provenance**: Live browser capture (`tier2_webgl`, HTTP `200`, captured `2026-12-27`).
+- **Capture Quality Note**: mobile hero step-01 frame low-signal/fade-in (std=0.14)
 - **Visual Archetype**: **Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#00ff84`)**.
 - **Anti-AI-Slop Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0c10` (live computed `meta-theme-color` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#00ff84` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Geist` for display copy (`Built by Humans. Powered by AI. Made`) with `Geist Fallback` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .35rem`, padding `1px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .35rem`, padding `1px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ---
 
@@ -46,7 +48,7 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#
 - **Captured Journey Filmstrips**: Desktop `1280×1656px` (`assets/desktop-journey.webp`, `2` keyframes up to `y=750px` / doc `11408px`), Mobile `390×1744px` (`assets/mobile-journey.webp`, `2` keyframes).
 - **Master Container Bounds**: `96rem` (non-`@media` desktop container stylesheet rule).
 - **Canvas Lateral Padding & Spacing**: `1px` lateral canvas padding with `.35rem` grid gap.
-- **Border Radius Scale**: `50%`, `.25rem`, `.625rem`, `3rem`.
+- **Border Radius Scale**: `50%`, `0.25rem`, `0.625rem`, `3rem`.
 
 ### Responsive Breakpoint Architecture
 - **Desktop Layout**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .35rem`).
@@ -99,10 +101,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#
 - **Technical / Metadata Stack**: `Geist Mono`.
 
 ### Typographic Scale & Rules (Live Computed & Stylesheet Grounded)
-- **Hero Display (`H1`)**: rule `,.h1` (`font-size: 2.5rem`, `line-height: calc(var(--spacing) *...`, `letter-spacing: -.06em`).
-- **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `,.h2` (`font-size: 2rem`, `line-height: calc(var(--spacing) * 9)`, `letter-spacing: -.06em`, `font-weight: var(--font-we...`).
-- **Body Copy**: CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `,.paragraph` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: -.04em`).
-- **Metadata & Navigation Labels**: CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`, `--font-mono: var(--font-geist-mono)`, `--text-xs: .75rem`.
+- **Hero Display (`H1`)**: live computed `h1 (visible display scale)` (`font-size: 100px`, `line-height: 1.08`, `font-weight: 600`); rule `.h1` (`font-size: 2.5rem`, `line-height: calc(var(--spacing) *...`, `letter-spacing: -.06em`).
+- **Section Heading (`H2`)**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `.h2` (`font-size: 2rem`, `line-height: calc(var(--spacing) * 9)`, `letter-spacing: -.06em`, `font-weight: var(--font-we...`).
+- **Body Copy**: CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: var(--text-xl)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tracking-normal)`, `font-weight: var(--font-we...`).
+- **Metadata & Navigation Labels**: CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`, `--font-mono: var(--font-geist-mono)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`).
 
 ---
 
@@ -112,11 +114,10 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#
 - **Extracted Timing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`.
 
 ### Per-Element Transition & Choreography Rules
-- **Selector `.swiper-wrapper`**: `transition: var(--swiper-wrapper-transition-timing-function,initial)` extracted from `tibdigital-com` stylesheet.
-- **Selector `.swiper-fade.swiper-free-mode .sw...`**: `transition: ease-out` extracted from `tibdigital-com` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `tibdigital-com` stylesheet.
+- **Selector `.btn-face`**: `transition: color .3s` extracted from `tibdigital-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.text-light>` and `<section.bg-grey-light>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### Measured Runtime Scroll & Interaction Telemetry (`behavioral_journey_v2`)
 - **Scroll Driver Mode**: `wheel` (max document height `11408px`, deepest scrollY reached `750px` across `2` desktop keyframes).
 - **Detected Scroll / Motion Libraries**: `Lenis`, `WebGL/Canvas`.
@@ -169,15 +170,15 @@ archetype: "Dark-Substrate WebGL / Canvas Interactive Experience (`#0a0c10` / `#
 
 ### Granular DOM Region Breakdown
 1. **Brand Header & Navigation Bar (<header.text-light> — `tibdigital-com`)**:
-   - Landmark `<header class="text-light top-0">` (`1440px`) hosting `TIB Digital · Built by humans. Power` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-lg="sheen-grad"`), and stylesheet rule `root { --pl-dark:0b0c10;--pl-green:00ff85;--pl-ink:e9eceb }`.
+   - Landmark `<header class="text-light top-0">` (`1440px`) hosting `TIB Digital · Built by humans. Power` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-lg="sheen-grad"`, `data-lg="wipe-t"`, `data-lg="wipe-i"`, `data-lg="wipe-b"`), and stylesheet rule `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`.
 2. **Hero Stage & Focal Lead (<section.relative> — `Built by Humans. Powered by AI. Ma`)**:
    - Landmark `<section class="relative w-full">` presenting display lead `Built by Humans. Powered by AI. Made for what's n...` and copy excerpt *"IRONING OUT DIGITAL PRODUCTS"* over `#0a0c10` canvas and `#ffffff` ink.
 3. **Primary Showcase & Content Grid (<section.bg-grey-light> — `First prototype <24 hrs`)**:
-   - Landmark `<section class="bg-grey-light relative">` rendering section `First prototype <24 hrs` with copy *"Built by Humans. Powered by AI. Made for what's next."*, asset references (`07a39a8a4660cc7c-s.p.0r6juujl39pe...`, `605ce01b664af129-s.p.0wgildi0cnwt...`, `24e2077-fs8_m.css`, `235q64u4xcxu9.css`), and grid rule `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`.
+   - Landmark `<section class="bg-grey-light relative">` rendering section `First prototype <24 hrs` with copy *"NO WRINKLES. NO SHORTCUTS."*, asset references (`07a39a8a4660cc7c-s.p.0r6juujl39pe...`, `605ce01b664af129-s.p.0wgildi0cnwt...`, `24e2077-fs8_m.css`, `235q64u4xcxu9.css`), and grid rule `.pl-wordmark { opacity:0;will-change:opacity, transform;line-height:0 }`.
 4. **Interactive Detail & Feature Matrix (<section.text-rich-black> — `Design systems that ship`)**:
-   - Landmark `<section class="bg-grey-light text-rich-black">` framing `Design systems that ship` and `AI agents in production` (*"NO WRINKLES. NO SHORTCUTS."*) with `#000000` surface cards, `#00ff84` accents, and `.pl-glow { pointer-events:none;width:100%;height:100%;display:block;position:absolu... }`.
+   - Landmark `<section class="bg-grey-light text-rich-black">` framing `Design systems that ship` and `AI agents in production` (*"TIB Digital combines human creativity and advanced AI to build pr"*) with `#000000` surface cards, `#00ff84` accents, and `.pl-dot { color:var(--pl-green);margin:0 .3rem }`.
 5. **Colophon & Global Directory Footer (<footer.text-light> — `https://tibdigital.com`)**:
-   - Landmark `<footer class="text-light relative">` anchoring `TIB Digital · Built by humans. P` footer links (`Overview · Index · Archive · About · Contact`), copy *"TIB Digital combines human creativity and advanced AI to bui"*, and `#008000` structural dividers.
+   - Landmark `<footer class="text-light relative">` anchoring `TIB Digital · Built by humans. P` footer links (`Overview · Index · Archive · About · Contact`), copy *"start your project ) ( s % & t $ · a ( [ r 9 0 t % & y ) ( o"*, and `#008000` structural dividers.
 ### Full Vertical Scroll Sequence (Desktop `1440×900` Keyframes)
 - **Step 01** (`y=0px`, `0%`): Active landmark `Viewport` · sticky/fixed elements: `0`
 - **Step 02** (`y=750px`, `33%`): Active landmark `Hero` · sticky/fixed elements: `3`
@@ -198,7 +199,7 @@ You are a principal frontend architect and design systems engineer. Build a comp
 - **Site-Specific Differentiators**:
   - **Live-Computed Chromatic Polarity**: Anchors the viewport in `#0a0c10` (live computed `meta-theme-color` `background-color` (`computed_styles.json`)) paired with `#ffffff` primary typography and `#00ff84` accents.
   - **Grounded Typographic Hierarchy**: Pairs `Geist` for display copy (`Built by Humans. Powered by AI. Made`) with `Geist Fallback` and `Geist Mono`.
-  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .35rem`, padding `1px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline.
+  - **Calibrated Spatial Grid & Motion**: Combines `96rem` container bounds (`gap: .35rem`, padding `1px`) with `cubic-bezier(.4,0,1,1)` easing and Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface.
 
 ### 2. Ground-Truth CSS Variables (`:root` Token Contract)
 Declare and consume these exact custom properties extracted from `tibdigital-com` in your global stylesheet:
@@ -242,58 +243,59 @@ Map every surface, ink, and border strictly to these source-grounded tokens:
 - **Desktop Grid**: Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .35rem`)
 - **Mobile Adaptation**: Single-column vertical stack at `390px` viewport width with `1px` horizontal padding
 - **Media Queries**: `@media (prefers-reduced-motion:reduce)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)`
-- **Corner Radii**: `50%`, `.25rem`, `.625rem`, `3rem`
+- **Corner Radii**: `50%`, `0.25rem`, `0.625rem`, `3rem`
 
 ### 5. Typography & Editorial Scale Contract
 - **Display Font Stack**: `Geist`
 - **Body Font Stack**: `Geist Fallback`
 - **Monospace / Technical Font Stack**: `Geist Mono`
-- **H1 Display Rule**: rule `,.h1` (`font-size: 2.5rem`, `line-height: calc(var(--spacing) *...`, `letter-spacing: -.06em`)
-- **H2 Section Rule**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `,.h2` (`font-size: 2rem`, `line-height: calc(var(--spacing) * 9)`, `letter-spacing: -.06em`, `font-weight: var(--font-we...`)
-- **Body Copy Rule**: CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `,.paragraph` (`font-size: var(--text-base)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: -.04em`)
-- **Metadata & Index Rule**: CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`, `--font-mono: var(--font-geist-mono)`, `--text-xs: .75rem`
+- **H1 Display Rule**: live computed `h1 (visible display scale)` (`font-size: 100px`, `line-height: 1.08`, `font-weight: 600`); rule `.h1` (`font-size: 2.5rem`, `line-height: calc(var(--spacing) *...`, `letter-spacing: -.06em`)
+- **H2 Section Rule**: CSS variables `--text-2xl: 1.5rem`, `--text-2xl--line-height: calc(2 / 1.5)`; rule `.h2` (`font-size: 2rem`, `line-height: calc(var(--spacing) * 9)`, `letter-spacing: -.06em`, `font-weight: var(--font-we...`)
+- **Body Copy Rule**: CSS variables `--text-base: 1rem`, `--text-base--line-height: calc(1.5 / 1)`; rule `)body` (`font-size: var(--text-xl)`, `line-height: var(--tw-leading,var(...`, `letter-spacing: var(--tracking-normal)`, `font-weight: var(--font-we...`)
+- **Metadata & Index Rule**: CSS variables `--font-geist-mono: "Geist Mono", "Geist Mono Fallback"`, `--font-mono: var(--font-geist-mono)`, `--text-xs: .75rem`; rule `)small` (`font-size: 80%`)
 
 ### 6. Component Hierarchy, Verbatim Copy & Real DOM Landmarks
 Scaffold `tibdigital-com` (`TIB Digital · Built by humans. Powered by AI.`) with these exact structural regions, extracted copy, and CSS rules from `dom.html`:
 1. **Brand Header & Navigation Bar (<header.text-light> — `tibdigital-com`)**:
-   - DOM & Selectors: Landmark `<header class="text-light top-0">` (`1440px`) hosting `TIB Digital · Built by humans. Power` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-precedence="next"`, `data-precedence="next"`, `data-precedence="next"`, `data-lg="sheen-grad"`), and stylesheet rule `root { --pl-dark:0b0c10;--pl-green:00ff85;--pl-ink:e9eceb }`.
-   - Responsive Contract: Header `Brand Header & Navigation Bar (<header.text-light> — `tibdigital-com`)` (`tibdigital-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
+   - DOM & Selectors: Landmark `<header class="text-light top-0">` (`1440px`) hosting `TIB Digital · Built by humans. Power` navigation (`Overview · Index · Archive · About · Contact`), DOM attributes (`data-lg="sheen-grad"`, `data-lg="wipe-t"`, `data-lg="wipe-i"`, `data-lg="wipe-b"`), and stylesheet rule `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`.
+   - Responsive Contract: Header **Brand Header & Navigation Bar (<header.text-light> — tibdigital-com)** (`tibdigital-com`) adapts across `@media (prefers-reduced-motion:reduce)`, `@media (min-width:40rem)`, `@media (min-width:48rem)`, `@media (min-width:64rem)` with `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)` transitions and links `Overview · Index · Archive · About · Contact`.
 2. **Hero Stage & Focal Lead (<section.relative> — `Built by Humans. Powered by AI. Ma`)**:
    - DOM & Selectors: Landmark `<section class="relative w-full">` presenting display lead `Built by Humans. Powered by AI. Made for what's n...` and copy excerpt *"IRONING OUT DIGITAL PRODUCTS"* over `#0a0c10` canvas and `#ffffff` ink.
    - Responsive Contract: Hero stage (`1280×1656px` desktop / `390×1744px` mobile) sets `#0a0c10` background with `#ffffff` headline `Built by Humans. Powered by AI. Made for what's n...`.
 3. **Primary Showcase & Content Grid (<section.bg-grey-light> — `First prototype <24 hrs`)**:
-   - DOM & Selectors: Landmark `<section class="bg-grey-light relative">` rendering section `First prototype <24 hrs` with copy *"Built by Humans. Powered by AI. Made for what's next."*, asset references (`07a39a8a4660cc7c-s.p.0r6juujl39pe...`, `605ce01b664af129-s.p.0wgildi0cnwt...`, `24e2077-fs8_m.css`, `235q64u4xcxu9.css`), and grid rule `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`.
-   - Responsive Contract: Showcase grid `Primary Showcase & Content Grid (<section.bg-grey-light> — `First prototype <24 hrs`)` applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .35rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1px` horizontal padding on mobile.
+   - DOM & Selectors: Landmark `<section class="bg-grey-light relative">` rendering section `First prototype <24 hrs` with copy *"NO WRINKLES. NO SHORTCUTS."*, asset references (`07a39a8a4660cc7c-s.p.0r6juujl39pe...`, `605ce01b664af129-s.p.0wgildi0cnwt...`, `24e2077-fs8_m.css`, `235q64u4xcxu9.css`), and grid rule `.pl-wordmark { opacity:0;will-change:opacity, transform;line-height:0 }`.
+   - Responsive Contract: Showcase grid **Primary Showcase & Content Grid (<section.bg-grey-light> — First prototype <24 hrs)** applies Multi-column CSS Grid / Flexbox layout at `1440px` (`max-width: 96rem`, `gap: .35rem`) on desktop and Single-column vertical stack at `390px` viewport width with `1px` horizontal padding on mobile.
 4. **Interactive Detail & Feature Matrix (<section.text-rich-black> — `Design systems that ship`)**:
-   - DOM & Selectors: Landmark `<section class="bg-grey-light text-rich-black">` framing `Design systems that ship` and `AI agents in production` (*"NO WRINKLES. NO SHORTCUTS."*) with `#000000` surface cards, `#00ff84` accents, and `.pl-glow { pointer-events:none;width:100%;height:100%;display:block;position:absolu... }`.
-   - Responsive Contract: Detail module `Interactive Detail & Feature Matrix (<section.text-rich-black> — `Design systems that ship`)` uses `50%`, `.25rem`, `.625rem`, `3rem` radii, `#00ff84` highlights, and assets (07a39a8a4660cc7c-s.p.0r6juujl39pe..., 605ce01b664af129-s.p.0wgildi0cnwt..., 24e2077-fs8_m.css).
+   - DOM & Selectors: Landmark `<section class="bg-grey-light text-rich-black">` framing `Design systems that ship` and `AI agents in production` (*"TIB Digital combines human creativity and advanced AI to build pr"*) with `#000000` surface cards, `#00ff84` accents, and `.pl-dot { color:var(--pl-green);margin:0 .3rem }`.
+   - Responsive Contract: Detail module **Interactive Detail & Feature Matrix (<section.text-rich-black> — Design systems that ship)** uses `50%`, `0.25rem`, `0.625rem`, `3rem` radii, `#00ff84` highlights, and assets (07a39a8a4660cc7c-s.p.0r6juujl39pe..., 605ce01b664af129-s.p.0wgildi0cnwt..., 24e2077-fs8_m.css).
 5. **Colophon & Global Directory Footer (<footer.text-light> — `https://tibdigital.com`)**:
-   - DOM & Selectors: Landmark `<footer class="text-light relative">` anchoring `TIB Digital · Built by humans. P` footer links (`Overview · Index · Archive · About · Contact`), copy *"TIB Digital combines human creativity and advanced AI to bui"*, and `#008000` structural dividers.
-   - Responsive Contract: Footer `Colophon & Global Directory Footer (<footer.text-light> — `https://tibdigital.com`)` aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `1px` lateral canvas padding with `.35rem` grid gap and attributes (data-precedence="next", data-precedence="next", data-precedence="next").
+   - DOM & Selectors: Landmark `<footer class="text-light relative">` anchoring `TIB Digital · Built by humans. P` footer links (`Overview · Index · Archive · About · Contact`), copy *"start your project ) ( s % & t $ · a ( [ r 9 0 t % & y ) ( o"*, and `#008000` structural dividers.
+   - Responsive Contract: Footer **Colophon & Global Directory Footer (<footer.text-light> — https://tibdigital.com)** aligns to `96rem` (non-`@media` desktop container stylesheet rule) with `1px` lateral canvas padding with `.35rem` grid gap and attributes (data-lg="sheen-grad", data-lg="wipe-t", data-lg="wipe-i").
 
 #### Verbatim DOM Copy Excerpts (`dom.html`)
 - Copy Excerpt 1: *"IRONING OUT DIGITAL PRODUCTS"*
-- Copy Excerpt 2: *"Built by Humans. Powered by AI. Made for what's next."*
-- Copy Excerpt 3: *"NO WRINKLES. NO SHORTCUTS."*
-- Copy Excerpt 4: *"TIB Digital combines human creativity and advanced AI to build products that stand..."*
+- Copy Excerpt 2: *"NO WRINKLES. NO SHORTCUTS."*
+- Copy Excerpt 3: *"TIB Digital combines human creativity and advanced AI to build products that stand..."*
+- Copy Excerpt 4: *"start your project ) ( s % & t $ · a ( [ r 9 0 t % & y ) ( o € · u · € r & % p @ +..."*
 
 ### 7. Motion, Extracted Stylesheet Rules & Interaction Choreography
 - **Primary Easing Functions**: `cubic-bezier(.4,0,1,1)`, `cubic-bezier(0,0,.2,1)`, `cubic-bezier(.4,0,.2,1)`
 - **Extracted Stylesheet Rules (`tibdigital-com`)**:
-- `root { --pl-dark:0b0c10;--pl-green:00ff85;--pl-ink:e9eceb }`
 - `.pl-glow-mount { pointer-events:none;position:absolute;inset:0 }`
-- `.pl-glow { pointer-events:none;width:100%;height:100%;display:block;position:absolu... }`
 - `.pl-wordmark { opacity:0;will-change:opacity, transform;line-height:0 }`
-- `.pl-logo { transform-origin:50%;will-change:transform;width:clamp(14rem,46vw,29rem)... }`
+- `.pl-dot { color:var(--pl-green);margin:0 .3rem }`
+- `.pl-root.pl-trans { z-index:9000;pointer-events:none;opacity:0;visibility:hidden;background:0 0 }`
+- `.pl-root.pl-trans .pl-grain { opacity:0;mix-blend-mode:overlay;animation:9s linear infinite pl-grain-f... }`
 - **Per-Selector Transition Rules**:
-- **Selector `.swiper-wrapper`**: `transition: var(--swiper-wrapper-transition-timing-function,initial)` extracted from `tibdigital-com` stylesheet.
-- **Selector `.swiper-fade.swiper-free-mode .sw...`**: `transition: ease-out` extracted from `tibdigital-com` stylesheet.
 - **Selector `.swiper-pagination`**: `transition: opacity .3s` extracted from `tibdigital-com` stylesheet.
+- **Selector `.btn-face`**: `transition: color .3s` extracted from `tibdigital-com` stylesheet.
 - **Extracted Easing Curve (`cubic-bezier(.4,0,1,1)`)**: Governs interactive state transitions across `<header.text-light>` and `<section.bg-grey-light>`.
-- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), Three.js / WebGL Canvas Pipeline, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
+- **Runtime Interaction Engine**: Integrates Lenis Smooth Scroll (`data-lenis`), HTML5 `<canvas>` Interactive Viewport Surface, Swiper Touch Carousel Engine with `prefers-reduced-motion: reduce` fallback guards.
 ### 7b. Full-Page Scroll Choreography, Interactive States & Multi-Page Routes
-- **Scroll Mechanics**: Implement `wheel` vertical progression up to `11408px` across 2 distinct viewport chapters using Lenis, WebGL/Canvas.
-- **Vertical Chapter Sequence**: Viewport (0%) -> Hero (33%).
+- **Dynamic Hero Entry Choreography (`tibdigital-com`)**: Orchestrate `<section.relative>` (`Built by Humans. Powered by AI. M...`, `100.0px`) over `0ms–900ms` (header fade `100ms`, masked `H1` `clip-path`/`translateY(105%->0%)` stagger `180ms–680ms`, focal media settle `340ms–880ms`) using `cubic-bezier(.4,0,1,1)` and spring `{ stiffness: 280, damping: 30, mass: 0.9 }`.
+- **Scroll & Motion Runtime (`tibdigital-com`)**: Implement `wheel` progression up to `11408px` across `2` chapters via HTML5 Canvas viewport stage + Framer Motion (`motion/react`) HUD + Lenis (`useScroll`+`useTransform` / `whileInView` `viewport={{ once: true, amount: 0.2 }}`, GPU-only `transform`/`opacity`/`clip-path`, coarse-pointer `390px` fallback, and `<MotionConfig reducedMotion="user">` / `prefers-reduced-motion: reduce`).
+- **Vertical Chapter Sequence (`tibdigital-com`)**: Viewport (0%) -> Hero (33%).
+- **Hover & State Micro-Physics (`tibdigital-com`)**: Apply fine-pointer `whileHover` (`y: -2px`) / `whileTap` (`scale: 0.98`) across `<section.relative>` and `<section.bg-grey-light>` with `cubic-bezier(.4,0,1,1)` and `layoutId` active indicators.
 
 ### 8. Technical Deliverables
 - Implement in Next.js (App Router) with TypeScript and Tailwind CSS consuming the `:root` custom properties defined above for `tibdigital-com`.
